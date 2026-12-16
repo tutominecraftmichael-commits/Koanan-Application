@@ -37,12 +37,13 @@ function configOf(d) {
 const inboxOf = (d) => (Array.isArray(d?.encouragements) ? d.encouragements : [])
   .map((e) => ({ id: e.id, senderRole: e.senderRole, generatedMessage: e.generatedMessage, createdAt: e.createdAt, isRead: Boolean(e.isRead), test: Boolean(e.test) }));
 
-/** Réglages du lien + encouragements reçus. */
+/** Réglages du lien + encouragements reçus + bilan e-mail du parent (adresse masquée). */
 export async function parentState(db, uid) {
   const snap = await col(db).doc(uid).get();
-  if (!snap.exists) return { config: null, encouragements: [] };
+  if (!snap.exists) return { config: null, encouragements: [], report: null };
   const d = snap.data();
-  return { config: configOf(d), encouragements: inboxOf(d) };
+  const { reportPublicState } = await import('./_parentReport.js');
+  return { config: configOf(d), encouragements: inboxOf(d), report: reportPublicState(d) };
 }
 
 /** Crée le lien (s'il n'existe pas) et enregistre les interrupteurs. */
@@ -83,15 +84,19 @@ export async function resetParentToken(db, uid) {
 export async function syncParentStats(db, uid, body = {}, nowMs = Date.now()) {
   const ref = col(db).doc(uid);
   const snap = await ref.get();
-  if (!snap.exists || snap.get('isEnabled') === false) return { skipped: true };
+  // Lien coupé : on garde quand même les efforts si un parent reçoit le bilan de la semaine par e-mail
+  if (!snap.exists || (snap.get('isEnabled') === false && snap.get('report')?.status !== 'confirmed')) return { skipped: true };
   const day = ymd(body.day);
   if (!day) return { error: 'BAD_DAY' };
   const d = snap.data();
   const byDay = { ...(d.lessonsByDay || {}), [day]: Math.max(int(body.lessonsToday, 200), Number(d.lessonsByDay?.[day]) || 0) };
   const keep = Object.keys(byDay).sort().slice(-8);
   const lessonsByDay = Object.fromEntries(keep.map((k) => [k, byDay[k]]));
+  // Matières travaillées sur 7 jours (clés courtes, pour le bilan de la semaine)
+  const subjects7 = (Array.isArray(body.subjects7) ? body.subjects7 : [])
+    .map((s) => String(s || '').replace(/[^\p{L}\p{N}_:' -]/gu, '').slice(0, 40)).filter(Boolean).slice(0, 12);
   const update = {
-    stats: { day, streak: int(body.streak, 5000), litToday: Boolean(body.litToday), activeDays7: int(body.activeDays7, 7), at: nowMs },
+    stats: { day, streak: int(body.streak, 5000), litToday: Boolean(body.litToday), activeDays7: int(body.activeDays7, 7), subjects7, at: nowMs },
     lessonsByDay,
   };
   if (body.energyAlert === true && d.shareEnergyAlert === true) update.energy = { day, at: nowMs };

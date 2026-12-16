@@ -10,6 +10,7 @@
 import { leagueCol, publicName, cleanAvatar, DIVISIONS, clampDivision, candleOf } from './_leagueRules.js';
 import { sendPushToUser } from './_pushSend.js';
 import { sanitizeAvatarConfig } from './_avatar.js';
+import { approvedAvatar } from './_photoModeration.js';
 
 export const MAX_FRIENDS = 200;
 export const MAX_PENDING = 50;
@@ -90,6 +91,8 @@ export async function publicCards(db, uids) {
       konanId: resolvedId,
       name: lp.displayName || publicName(us.studentName || us.userAccount?.name || ''),
       avatar: cleanAvatar(lp.avatar || us.userAccount?.customAvatar || us.userAccount?.avatar || ''),
+      // Photo montrée aux autres : seulement la photo de la ligue vérifiée (fondateur, 2026-12-15)
+      publicAvatar: approvedAvatar(lp),
       // Les skins payants non achetés ne sont jamais montrés aux autres (anti-triche)
       avatarConfig: sanitizeAvatarConfig(us.avatarConfig, { isPro, owned: us.unlockedItems || [] })
         || sanitizeAvatarConfig(lp.avatarConfig, { isPro, owned: us.unlockedItems || [] }) || null,
@@ -111,9 +114,9 @@ export async function publicCards(db, uids) {
 
 /** Ce qu'un élève voit d'un autre (fiche publique), selon le lien entre eux et les réglages de l'autre. */
 function cardFor(card, relation) {
-  // KONAN sérieux (2026-12-12) : la photo de profil n'est envoyée qu'aux amis (élèves souvent mineurs) ;
-  // les autres voient les initiales du nom
-  const photo = relation === 'friend' || relation === 'self' ? card.avatar : '';
+  // Fondateur, 2026-12-15 : la photo de profil est vue par tout le monde, une fois vérifiée (jamais de contenu
+  // inapproprié) ; sans photo vérifiée, les initiales du nom
+  const photo = relation === 'self' ? card.avatar : card.publicAvatar || '';
   const base = { konanId: card.konanId, name: card.name, avatar: photo, avatarConfig: card.avatarConfig || null, classLabel: card.classLabel || '', online: Boolean(card.online), relation };
   // Profil réservé aux amis : un inconnu ne voit que le nom, les initiales et l'ID
   if (card.profileVisibility === 'friends' && relation !== 'friend' && relation !== 'self') return { ...base, limited: true, canRequest: card.allowRequests && relation === 'none' };

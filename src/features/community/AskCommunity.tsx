@@ -2,14 +2,15 @@ import React, { useEffect, useRef, useState } from 'react';
 import { CheckCircle2, MessagesSquare } from 'lucide-react';
 import type { InteractiveExercise } from '../../lib/curriculum/types';
 import { checkCommunityText, communityErrorMessage, COMMUNITY_REMINDER } from '../../../api/_communityRules.js';
-import type { QuestionSnapshot } from './communityTypes';
+import type { QuestionAnswerKey, QuestionSnapshot } from './communityTypes';
 import { QuestionBox } from './QuestionBox';
 
 /**
  * « Montrer à la communauté » (étape 2) : petit bouton sur chaque question d'une mini-leçon (QCM, phrase à trou,
  * relier, vrai/faux). Il ouvre une fenêtre avec l'aperçu de la question et un petit mot facultatif, puis publie
- * une Carte Question dans l'onglet Entraide. La question est seulement MONTRÉE : personne n'y répond (fondateur,
- * 2026-12-15). La leçon n'est pas interrompue (fenêtre par-dessus).
+ * une Carte Question dans l'onglet Entraide. Pas de commentaires ; mais les autres peuvent y répondre comme à un
+ * petit quiz (QCM, vrai/faux, phrase à trou) : coche verte ou croix pour eux, l'auteur voit seulement combien ont
+ * répondu (fondateur, 2026-12-15). La leçon n'est pas interrompue (fenêtre par-dessus).
  */
 
 /** Aperçu partagé : énoncé et propositions, JAMAIS la bonne réponse ni l'explication. */
@@ -22,6 +23,19 @@ export function snapshotOf(ex: InteractiveExercise): QuestionSnapshot {
   }
   const options = (ex.options || []).filter(Boolean);
   return options.length ? { prompt: ex.prompt, options, exerciseType: ex.type || 'qcm' } : { prompt: ex.prompt, exerciseType: ex.type || 'qcm' };
+}
+
+/**
+ * Bonne réponse (envoyée au serveur, qui la garde) : seulement pour une question à une bonne proposition.
+ * L'index suit l'ordre des propositions de l'aperçu (propositions vides retirées).
+ */
+export function answerKeyOf(ex: InteractiveExercise): QuestionAnswerKey | null {
+  if (ex.type === 'match' || typeof ex.correctAnswerIndex !== 'number') return null;
+  const all = ex.options || [];
+  if (!all[ex.correctAnswerIndex]) return null;
+  const index = all.slice(0, ex.correctAnswerIndex).filter(Boolean).length;
+  if (all.filter(Boolean).length < 2) return null;
+  return { index, explanation: String(ex.explanation || '').slice(0, 600) };
 }
 
 interface Props {
@@ -56,6 +70,7 @@ const AskCommunitySheet: React.FC<Props & { onClose: () => void }> = ({ exercise
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
   const snapshot = useRef(snapshotOf(exercise)).current;
+  const answer = useRef(answerKeyOf(exercise)).current;
   const timers = useRef<number[]>([]);
 
   useEffect(() => {
@@ -75,7 +90,7 @@ const AskCommunitySheet: React.FC<Props & { onClose: () => void }> = ({ exercise
     setBusy(true);
     setError('');
     const { postCommunityQuestion } = await import('./communityApi');
-    const r = await postCommunityQuestion({ subject, chapterTitle, questionSnapshot: snapshot, content: check.text, authorClass: classLabel });
+    const r = await postCommunityQuestion({ subject, chapterTitle, questionSnapshot: snapshot, answer, content: check.text, authorClass: classLabel });
     setBusy(false);
     if (!r.ok) { setError(communityErrorMessage(r.error)); return; }
     setDone(true);
@@ -106,7 +121,11 @@ const AskCommunitySheet: React.FC<Props & { onClose: () => void }> = ({ exercise
               Annuler
             </button>
             <h2 id="ask-community-title" className="font-display pr-20 text-lg font-bold text-slate-900 dark:text-white">Montrer à la communauté</h2>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Les autres élèves verront cette question dans l'onglet Entraide, sans la réponse.</p>
+            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+              {answer
+                ? 'Les autres élèves pourront y répondre dans l’onglet Entraide. Tu verras combien ont répondu, jamais leurs réponses.'
+                : 'Les autres élèves verront cette question dans l’onglet Entraide, sans la réponse.'}
+            </p>
 
             <QuestionBox subject={subject} chapterTitle={chapterTitle} snapshot={snapshot} className="mt-3" />
 

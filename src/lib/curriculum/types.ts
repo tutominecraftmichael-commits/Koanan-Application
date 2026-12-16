@@ -218,7 +218,8 @@ export type LmdSubjectId =
   | 'lmd_marketing_digital'
   | 'lmd_referencement_web'
   | 'lmd_finances_publiques'
-  | 'lmd_environnement_numerique';
+  | 'lmd_environnement_numerique'
+  | 'lmd_management_grh';
 
 export type StemSubjectId = LyceeSubjectId | LmdSubjectId;
 
@@ -235,6 +236,8 @@ export const LMD_SUBJECT_IDS: LmdSubjectId[] = [
   // Ordre prioritaire pour éviter toute collision entre intitulés proches
   // ENTD 2 en tête : « analyse convexe », « droit pénal des affaires », « marketing digital »
   // doivent passer avant « analyse », « droit », « marketing »
+  // « management et GRH » (L2) avant « management » (Intro au Management, L1)
+  'lmd_management_grh',
   'lmd_analyse_convexe',
   'lmd_droit_penal_affaires',
   'lmd_referencement_web',
@@ -975,6 +978,21 @@ export const STEM_SUBJECTS: Record<StemSubjectId, StemSubjectMeta> = {
       'numerique responsable',
       'green it',
       'edd',
+    ],
+  },
+  lmd_management_grh: {
+    id: 'lmd_management_grh',
+    name: 'Management et gestion des ressources humaines',
+    color: '#D97706',
+    iconName: 'BookOpen',
+    aliases: [
+      'management et gestion des ressources humaines',
+      'management et grh',
+      'management grh',
+      'gestion des ressources humaines',
+      'ressources humaines',
+      'grh',
+      'mgrh',
     ],
   },
 };

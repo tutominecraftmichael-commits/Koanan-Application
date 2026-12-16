@@ -97,6 +97,12 @@ const parentToken =
   typeof window !== 'undefined'
     ? (window.location.pathname.match(/^\/encourager\/([A-Za-z0-9_-]{20,40})\/?$/) || [])[1] || null
     : null;
+// Bilan de la semaine par e-mail (2026-12-15) : le parent accepte ou arrête (/bilan-parent/<jeton>)
+const ParentReportPage = React.lazy(() => import('./features/parent-positivity/ParentReportPage'));
+const reportToken =
+  typeof window !== 'undefined'
+    ? (window.location.pathname.match(/^\/bilan-parent\/([A-Za-z0-9_-]{20,40})\/?$/) || [])[1] || null
+    : null;
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -105,6 +111,10 @@ createRoot(document.getElementById('root')!).render(
         {parentToken ? (
           <React.Suspense fallback={<div className="min-h-screen bg-slate-50 dark:bg-[#0F172A]" />}>
             <ParentPage token={parentToken} />
+          </React.Suspense>
+        ) : reportToken ? (
+          <React.Suspense fallback={<div className="min-h-screen bg-slate-50 dark:bg-[#0F172A]" />}>
+            <ParentReportPage token={reportToken} />
           </React.Suspense>
         ) : isStage2Preview ? (
           <React.Suspense fallback={<div className="min-h-screen bg-[#090D16]" />}>

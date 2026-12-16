@@ -584,6 +584,15 @@ export default async function handler(req, res) {
       stats.examError = String(e?.message || e).slice(0, 120);
     }
 
+    // Bilan de la semaine aux parents par e-mail (dimanche 18 h, parents qui ont accepté seulement)
+    try {
+      const { runWeeklyReports } = await import('./_parentReport.js');
+      const reports = await runWeeklyReports(db, { nowMs });
+      if (reports.due) stats.parentReports = reports;
+    } catch (e) {
+      stats.parentReportError = String(e?.message || e).slice(0, 120);
+    }
+
     return res.status(200).json({ success: true, durationMs: Date.now() - nowMs, stats, timestamp: now.toISOString() });
   } catch (err) {
     const msg = String(err?.message || 'Erreur interne');

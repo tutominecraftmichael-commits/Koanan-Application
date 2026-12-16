@@ -4,10 +4,11 @@
  *
  * - Aucune publication libre : un post est soit une question (énoncé copié de la leçon, sans la réponse),
  *   soit un check-in.
- * - Tout le monde peut réagir en un geste. Une question est seulement MONTRÉE à la communauté : personne n'y
- *   répond (fondateur, 2026-12-15 : « c'est pas pour que quelqu'un réponde, c'est juste pour montrer »).
+ * - Tout le monde peut réagir en un geste. Pas de commentaires sous une question ; mais les autres peuvent y
+ *   RÉPONDRE comme à un petit quiz (fondateur, 2026-12-15) : chacun voit seulement son résultat (coche verte ou
+ *   croix + bonne réponse), l'auteur voit seulement le nombre d'élèves qui ont répondu.
  *   Les check-ins peuvent recevoir des réponses bienveillantes.
- * - Protection des élèves : prénom, avatar et classe seulement (jamais l'école ni la ville). Textes vérifiés
+ * - Protection des élèves : prénom, photo vérifiée et classe seulement (jamais l'école ni la ville). Textes vérifiés
  *   (insultes, moqueries, liens, numéros) avec les mêmes règles que l'appli (_communityRules.js).
  * - Limites par jour (questions, check-ins, réponses) tenues par le serveur.
  * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league, actions community_*).
@@ -15,6 +16,7 @@
 import { FieldPath, FieldValue } from 'firebase-admin/firestore';
 import { leagueCol } from './_leagueRules.js';
 import { firstNameOf } from './_feed.js';
+import { approvedAvatar } from './_photoModeration.js';
 import { COMMUNITY_LIMITS as L, COMMUNITY_REACTIONS, checkCommunityText, classKey, cleanQuestionSnapshot } from './_communityRules.js';
 
 const postsCol = (db) => leagueCol(db, 'community');
@@ -25,16 +27,40 @@ const MOODS = ['great', 'ok', 'tired', 'hard'];
 const dayKeyOf = (ms) => new Date(ms).toISOString().slice(0, 10);
 const newId = (nowMs) => `${nowMs.toString(36)}${Math.random().toString(36).slice(2, 8)}`;
 
-/** Auteur vu par les autres : prénom, classe, avatar (fiche de ligue). */
+/** Auteur vu par les autres : prénom et classe (la photo est lue à chaque affichage, voir communityList). */
 async function authorOf(db, uid, fallbackClass = '') {
   const lp = await leagueCol(db, 'league_players').doc(uid).get().catch(() => null);
   const d = lp?.exists ? lp.data() : {};
   return {
     authorName: firstNameOf(d.displayName),
     authorClass: String(d.classLabel || fallbackClass || '').slice(0, 24),
-    avatarConfig: d.avatarConfig || null,
     konanId: String(d.konanId || ''),
   };
+}
+
+/** Bonne réponse d'une question partagée (gardée par le serveur, jamais envoyée avant que l'élève ait répondu). */
+function cleanAnswerKey(raw, snapshot) {
+  const n = snapshot?.options?.length || 0;
+  if (!raw || typeof raw !== 'object' || n < 2 || !ANSWERABLE.includes(snapshot.exerciseType)) return null;
+  const index = Number(raw.index);
+  if (!Number.isInteger(index) || index < 0 || index >= n) return null;
+  return { index, explanation: String(raw.explanation || '').trim().slice(0, 600) };
+}
+/** Questions auxquelles les autres peuvent répondre : une seule bonne proposition à toucher. */
+const ANSWERABLE = ['mcq', 'qcm', 'true_false', 'fill_words'];
+const MAX_ANSWERS = 2000;
+
+/** Photos vérifiées des auteurs (une lecture groupée) ; sa propre photo toujours. */
+async function authorPhotos(db, uid, uids) {
+  const ids = [...new Set(uids.filter(Boolean))].slice(0, 100);
+  const out = new Map();
+  if (!ids.length) return out;
+  const snaps = await db.getAll(...ids.map((u) => leagueCol(db, 'league_players').doc(u))).catch(() => []);
+  snaps.forEach((s) => {
+    if (!s?.exists) return;
+    out.set(s.id, s.id === uid ? String(s.get('avatar') || '') : approvedAvatar(s.data()));
+  });
+  return out;
 }
 
 /** Compte du jour (questions, check-ins, réponses) ; refuse au-delà de la limite. Transaction. */
@@ -58,16 +84,23 @@ function reactionCounts(map) {
 }
 
 /** Post tel que l'appli le reçoit (pas d'uid des autres élèves). */
-function view(doc, uid, { friends, myClass }) {
+function view(doc, uid, { friends, myClass, photos }) {
   const x = doc.data();
   const mine = x.uid === uid;
+  const answers = x.answersBy || {};
+  const my = !mine && x.answerKey ? answers[uid] : null;
   return {
     id: doc.id,
     type: x.type,
     authorName: x.authorName || 'Un élève',
     authorClass: x.authorClass || '',
-    avatarConfig: x.avatarConfig || null,
+    avatar: photos?.get(x.uid) || '',
     konanId: x.konanId || '',
+    // Petit quiz (fondateur, 2026-12-15) : les autres répondent, chacun voit SON résultat ;
+    // l'auteur ne voit que le nombre d'élèves qui ont répondu (jamais qui, ni juste ou faux)
+    answerable: Boolean(x.answerKey),
+    answerCount: Object.keys(answers).length,
+    myAnswer: my ? { choice: my.c, correct: Boolean(my.ok), correctIndex: x.answerKey.index, explanation: x.answerKey.explanation || '' } : null,
     createdAt: x.createdAt,
     subject: x.subject || undefined,
     chapterTitle: x.chapterTitle || undefined,
@@ -96,12 +129,12 @@ export async function communityList(db, uid) {
   ]);
   const friends = new Set(frSnap.exists && Array.isArray(frSnap.data()?.friends) ? frSnap.data().friends : []);
   const myClass = classKey(me?.exists ? me.get('classLabel') : '');
-  const posts = snap.docs
-    .filter((d) => {
-      const x = d.data();
-      return x.visibility !== 'friends' || x.uid === uid || friends.has(x.uid);
-    })
-    .map((d) => view(d, uid, { friends, myClass }));
+  const docs = snap.docs.filter((d) => {
+    const x = d.data();
+    return x.visibility !== 'friends' || x.uid === uid || friends.has(x.uid);
+  });
+  const photos = await authorPhotos(db, uid, docs.map((d) => d.get('uid')));
+  const posts = docs.map((d) => view(d, uid, { friends, myClass, photos }));
   return { posts, myClass: me?.exists ? String(me.get('classLabel') || '') : '' };
 }
 
@@ -114,6 +147,7 @@ export async function postQuestion(db, uid, body, nowMs = Date.now()) {
   if (!(await takeQuota(db, uid, 'questions', L.questionsPerDay, nowMs))) return { error: 'DAY_LIMIT' };
   const author = await authorOf(db, uid, body.authorClass);
   const ref = postsCol(db).doc(`q_${newId(nowMs)}`);
+  const answerKey = cleanAnswerKey(body.answer, snapshot);
   await ref.create({
     uid, type: 'question', ...author,
     subject: String(body.subject || '').slice(0, 60),
@@ -123,8 +157,35 @@ export async function postQuestion(db, uid, body, nowMs = Date.now()) {
     visibility: 'public',
     createdAt: new Date(nowMs).toISOString(), at: nowMs,
     reactionsBy: {}, replies: [],
+    ...(answerKey ? { answerKey, answersBy: {} } : {}),
   });
-  return { id: ref.id };
+  return { id: ref.id, answerable: Boolean(answerKey) };
+}
+
+/**
+ * Un élève répond à une question partagée (une seule fois). Il apprend tout de suite s'il a juste (coche verte)
+ * ou faux (croix + bonne réponse). L'auteur ne peut pas répondre à sa propre question.
+ */
+export async function answerPost(db, uid, id, rawChoice, nowMs = Date.now()) {
+  const choice = Number(rawChoice);
+  if (!Number.isInteger(choice) || choice < 0) return { error: 'BAD_CHOICE' };
+  const ref = postsCol(db).doc(String(id || '').slice(0, 140));
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    if (!snap.exists) return { error: 'NOT_FOUND' };
+    const key = snap.get('answerKey');
+    if (snap.get('type') !== 'question' || !key) return { error: 'NOT_ANSWERABLE' };
+    if (snap.get('uid') === uid) return { error: 'OWN_POST' };
+    const answers = snap.get('answersBy') || {};
+    const result = (a) => ({ choice: a.c, correct: Boolean(a.ok), correctIndex: key.index, explanation: key.explanation || '' });
+    if (answers[uid]) return { myAnswer: result(answers[uid]), answerCount: Object.keys(answers).length, already: true };
+    const n = snap.get('questionSnapshot')?.options?.length || 0;
+    if (choice >= n) return { error: 'BAD_CHOICE' };
+    if (Object.keys(answers).length >= MAX_ANSWERS) return { error: 'TOO_MANY' };
+    const mine = { c: choice, ok: choice === key.index, at: nowMs };
+    tx.update(ref, new FieldPath('answersBy', uid), mine);
+    return { myAnswer: result(mine), answerCount: Object.keys(answers).length + 1 };
+  });
 }
 
 /** Check-in partagé (amis ou communauté). Une seule publication par check-in (clé fixe), 1 par jour. */

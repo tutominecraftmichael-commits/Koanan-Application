@@ -29,6 +29,7 @@ const SUBJECT_ORDER: StemSubjectId[] = [
   'lmd_optique_geometrique', 'lmd_pde', 'lmd_electrostatique', 'lmd_electrocinetique', 'lmd_electronique_fondamentale', 'lmd_electronique_numerique', 'lmd_mecanique_point',
   'lmd_analyse_economique', 'lmd_intro_droit', 'lmd_anglais',
   'lmd_analyse_convexe', 'lmd_droit_penal_affaires', 'lmd_marketing_digital', 'lmd_referencement_web', 'lmd_finances_publiques', 'lmd_environnement_numerique',
+  'lmd_management_grh',
 ];
 
 type LmdEntdPackKey =
@@ -47,7 +48,8 @@ type LmdEntd2PackKey =
   | 'lmd_entd_l2_marketing_digital'
   | 'lmd_entd_l2_referencement_web'
   | 'lmd_entd_l2_finances_publiques'
-  | 'lmd_entd_l2_environnement';
+  | 'lmd_entd_l2_environnement'
+  | 'lmd_entd_l2_management_grh';
 type LmdPackKey = LmdEntdPackKey | LmdEntd2PackKey | LmdSritPackKey;
 type LyceePackKey = `${'seconde' | 'premiere' | 'terminale'}_${'maths' | 'physique_chimie' | 'svt' | 'francais' | 'histoire_geo' | 'philosophie'}`;
 type PackKey = LyceePackKey | LmdPackKey;
@@ -102,10 +104,12 @@ const LMD_SUBJECT_PACK: Partial<Record<StemSubjectId, LmdPackKey>> = {
   lmd_referencement_web: 'lmd_entd_l2_referencement_web',
   lmd_finances_publiques: 'lmd_entd_l2_finances_publiques',
   lmd_environnement_numerique: 'lmd_entd_l2_environnement',
+  lmd_management_grh: 'lmd_entd_l2_management_grh',
 };
 const ENTD2_PACKS: LmdEntd2PackKey[] = [
   'lmd_entd_l2_analyse_convexe', 'lmd_entd_l2_droit_penal', 'lmd_entd_l2_marketing_digital',
   'lmd_entd_l2_referencement_web', 'lmd_entd_l2_finances_publiques', 'lmd_entd_l2_environnement',
+  'lmd_entd_l2_management_grh',
 ];
 
 const ALL_PACK_ORDER: PackKey[] = [
@@ -146,6 +150,7 @@ const PACK_LOADERS: Partial<Record<PackKey, () => Promise<{ CHAPTERS: Curriculum
   lmd_entd_l2_referencement_web: () => import('../../data/coursePacks/lmd_entd_l2_referencement_web'),
   lmd_entd_l2_finances_publiques: () => import('../../data/coursePacks/lmd_entd_l2_finances_publiques'),
   lmd_entd_l2_environnement: () => import('../../data/coursePacks/lmd_entd_l2_environnement'),
+  lmd_entd_l2_management_grh: () => import('../../data/coursePacks/lmd_entd_l2_management_grh'),
   lmd_srit_l1_maths_info: () => import('../../data/coursePacks/lmd_srit_l1_maths_info'),
   lmd_srit_l1_physique_elec: () => import('../../data/coursePacks/lmd_srit_l1_physique_elec'),
   lmd_srit_l1_eco_droit_lang: () => import('../../data/coursePacks/lmd_srit_l1_eco_droit_lang'),

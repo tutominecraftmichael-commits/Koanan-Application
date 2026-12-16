@@ -24,6 +24,7 @@ import {
   cancelFriendQuest, claimQuestReward, ensureUserGold, getQuestState, nudgeQuestPartner, proposeFriendQuest, recordQuestXp, respondFriendQuest,
 } from './_quests.js';
 import { buyAvatarItem, getAvatarState, sanitizeAvatarConfig, saveAvatarConfig } from './_avatar.js';
+import { approvedAvatar, checkProfilePhoto, ensureAvatarChecked } from './_photoModeration.js';
 import {
   DIVISIONS, GROUP_SIZE, PROMOTE_COUNT, DEMOTE_COUNT, applyXpEvents, candleOf, clampDivision, cleanAvatar, gradeInLeague,
   isParticipant, leagueCol, publicName, rankPlayers, weekEndMs, weekIdOf,
@@ -109,7 +110,9 @@ async function buildBoard(db, player, nowMs) {
       const tier = ['pro', 'plus'].includes(s.get('planTier')) ? s.get('planTier') : 'free';
       return {
         uid: s.id, weekXp: Number(s.get('weekXp')) || 0, xpReachedAt: Number(s.get('xpReachedAt')) || 0,
-        name: s.get('displayName'), classLabel: s.get('classLabel'), avatar: s.get('avatar') || '',
+        name: s.get('displayName'), classLabel: s.get('classLabel'),
+        // Sa propre photo toujours ; celle des autres seulement si elle a été vérifiée (fondateur, 2026-12-15)
+        avatar: s.id === player.uid ? (s.get('avatar') || '') : approvedAvatar(s.data()),
         avatarConfig: sanitizeAvatarConfig(s.get('avatarConfig'), { isPro: tier === 'pro' || tier === 'plus' }),
         tier,
         konanId: s.get('konanId') || konanIdFromUid(s.id),
@@ -118,8 +121,8 @@ async function buildBoard(db, player, nowMs) {
       };
     });
   base.rows = rankPlayers(players).map((p, i) => ({
-    // Photo : seulement la sienne (les autres élèves du groupe voient les initiales ; amis : fiche profil)
-    rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.uid === player.uid ? p.avatar : '', avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
+    // Photo de profil vue par tous, une fois vérifiée (fondateur, 2026-12-15) ; sinon les initiales
+    rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.avatar, avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
     online: p.uid === player.uid || p.online,
   }));
   return base;
@@ -190,6 +193,12 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
     if (feedItems.length) await postFeedItems(db, uid, feedItems, { name: result.next.displayName, konanId: result.next.konanId, avatarConfig: result.next.avatarConfig }, nowMs);
   } catch (e) { console.warn('[feed]', e?.message || e); }
 
+  // Photo de profil : vérifiée une fois (contenu inapproprié jamais montré aux autres)
+  try {
+    const check = await ensureAvatarChecked(db, uid, result.next, { apiKey: String(process.env.GEMINI_API_KEY || '').trim(), nowMs });
+    if (check) result.next = { ...result.next, avatarCheck: check };
+  } catch (e) { console.warn('[photo]', e?.message || e); }
+
   // Place dans un groupe : toute classe admise dans la ligue
   let player = result.next;
   // Groupe vidé par le regroupement de la semaine (ou élève absent de sa liste) : on le replace
@@ -251,13 +260,30 @@ export default async function handler(req, res) {
     }
   }
 
+  // Bilan de la semaine par e-mail (fondateur, 2026-12-15) : le parent accepte ou arrête, sans compte (jeton de l'e-mail)
+  if (body?.action === 'parent_report_view' || body?.action === 'parent_report_decide') {
+    try {
+      const db = await getDb();
+      const r = await import('./_parentReport.js');
+      const tok = str(String(body.token || ''), 60);
+      const out = body.action === 'parent_report_view' ? await r.reportView(db, tok) : await r.reportDecide(db, tok, body.accept === true);
+      if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/parent-report]', err?.message || err);
+      return send(res, 500, { success: false, error: 'SERVER_ERROR' });
+    }
+  }
+
   const authHeader = String(req.headers.authorization || '');
   const token = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
   let uid;
   let admin = false;
+  let userEmail = '';
   try {
     const payload = await verifyFirebaseIdToken(token);
     uid = payload.sub;
+    userEmail = String(payload.email || '');
     admin = isAdminPayload(payload); // compte administrateur : Pro (énergie illimitée, avatars Pro…)
   } catch (e) {
     return send(res, 401, { success: false, error: e?.message === 'TOKEN_EXPIRED' ? 'TOKEN_EXPIRED' : 'UNAUTHORIZED' });
@@ -377,7 +403,20 @@ export default async function handler(req, res) {
   }
 
   // Communauté d'entraide (étape 2, 2026-12-15) : questions de cours montrées (sans réponses) et check-ins, réactions
-  const COMMUNITY_ACTIONS = ['community_list', 'community_question', 'community_checkin', 'community_react', 'community_reply', 'community_delete'];
+  // Photo de profil choisie dans la galerie : vérifiée tout de suite (refusée si inappropriée)
+  if (body?.action === 'photo_check') {
+    try {
+      const db = await getDb();
+      const out = await checkProfilePhoto(db, uid, body.photo, { apiKey: String(process.env.GEMINI_API_KEY || '').trim() });
+      if (out?.error) return send(res, 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/photo]', err?.message || err);
+      return send(res, 500, { success: false, error: 'SERVER_ERROR' });
+    }
+  }
+
+  const COMMUNITY_ACTIONS = ['community_list', 'community_question', 'community_checkin', 'community_react', 'community_reply', 'community_delete', 'community_answer'];
   if (COMMUNITY_ACTIONS.includes(body?.action)) {
     try {
       const db = await getDb();
@@ -390,6 +429,7 @@ export default async function handler(req, res) {
       else if (a === 'community_checkin') out = await c.postCheckIn(db, uid, body);
       else if (a === 'community_react') out = await c.reactPost(db, uid, id, body.reaction ?? null);
       else if (a === 'community_reply') out = await c.replyPost(db, uid, id, body.text);
+      else if (a === 'community_answer') out = await c.answerPost(db, uid, id, body.choice);
       else out = await c.deletePost(db, uid, id);
       if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
       return send(res, 200, { success: true, ...out });
@@ -400,7 +440,7 @@ export default async function handler(req, res) {
   }
 
   // « La Positivité » (étape 3) : côté élève (lien parents, efforts partagés, encouragements reçus)
-  const PARENT_ACTIONS = ['parent_state', 'parent_config', 'parent_reset', 'parent_sync', 'parent_read', 'parent_test'];
+  const PARENT_ACTIONS = ['parent_state', 'parent_config', 'parent_reset', 'parent_sync', 'parent_read', 'parent_test', 'parent_email_invite', 'parent_email_remove', 'parent_report_test'];
   if (PARENT_ACTIONS.includes(body?.action)) {
     try {
       const db = await getDb();
@@ -414,6 +454,20 @@ export default async function handler(req, res) {
       } else if (a === 'parent_reset') out = await p.resetParentToken(db, uid);
       else if (a === 'parent_sync') out = await p.syncParentStats(db, uid, body);
       else if (a === 'parent_read') out = await p.markParentRead(db, uid);
+      else if (a === 'parent_email_invite' || a === 'parent_email_remove' || a === 'parent_report_test') {
+        const r = await import('./_parentReport.js');
+        if (a === 'parent_report_test') {
+          // Administrateur : un exemple de bilan envoyé à sa propre adresse (pour voir l'e-mail)
+          out = admin ? await r.sendSampleReport(db, uid, userEmail, { origin: String(req.headers.origin || '') }) : { error: 'ADMIN_ONLY' };
+        } else if (a === 'parent_email_remove') out = await r.removeParentEmail(db, uid);
+        else {
+          const lp = await leagueCol(db, 'league_players').doc(uid).get().catch(() => null);
+          out = await r.inviteParentByEmail(db, uid, str(String(body.email || ''), 254), {
+            name: (lp?.exists && lp.get('displayName')) || str(String(body.name || ''), 60),
+            origin: String(req.headers.origin || ''),
+          });
+        }
+      }
       else out = admin ? await p.testParentEncouragement(db, uid) : { error: 'ADMIN_ONLY' };
       if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
       return send(res, 200, { success: true, ...out });

@@ -3306,6 +3306,7 @@ export function App() {
             )}
             <DashboardOverview
               studentName={effectiveStudentName}
+              photo={leagueAvatarSrc || undefined}
               academicLevel={effectiveClassLabel}
               subjects={state.subjects}
               classSlots={state.classSlots}

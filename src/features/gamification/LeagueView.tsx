@@ -226,7 +226,7 @@ const LeagueRules: React.FC = () => (
       <ul className="space-y-1 pl-1">
         <li><b className="text-emerald-600 dark:text-emerald-400">Zone de montée (15 premiers)</b> : ils montent d’une division (ou restent en Perle). Leur numéro est en vert.</li>
         <li><b className="text-rose-600 dark:text-rose-400">Zone de relégation (les suivants)</b> : ils descendent d’une division à la fin de la semaine (sauf en Bronze). Leur numéro est en rouge.</li>
-        <li>Le point vert sur une photo : l’élève est en ligne. Dans la ligue, seuls tes amis voient ta photo ; les autres voient tes initiales.</li>
+        <li>Le point vert sur une photo : l’élève est en ligne. Ta photo de profil est vue par tous les élèves après une vérification automatique ; sans photo, on voit tes initiales.</li>
       </ul>
     </div>
   </div>
@@ -334,8 +334,8 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
                       }`}>{row.rank}</span>
                     </span>
                     <span className="relative shrink-0">
-                      {/* Photo : la mienne seulement ; les autres élèves sont montrés par leurs initiales */}
-                      <ProfilePhoto name={row.name} src={row.me ? row.avatar : ''} size={40} />
+                      {/* Photo de profil vérifiée, vue par tous (fondateur 2026-12-15) ; sinon les initiales */}
+                      <ProfilePhoto name={row.name} src={row.avatar} size={40} />
                       {row.online && (
                         <span aria-label="En ligne" title="En ligne" className="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-white bg-emerald-500 dark:border-slate-900" />
                       )}

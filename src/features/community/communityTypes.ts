@@ -14,6 +14,19 @@ export interface QuestionSnapshot {
   exerciseType: string;
 }
 
+export interface CommunityAnswer {
+  choice: number;
+  correct: boolean;
+  correctIndex: number;
+  explanation?: string;
+}
+
+/** Bonne réponse envoyée au serveur à la publication (gardée par lui, jamais montrée avant de répondre). */
+export interface QuestionAnswerKey {
+  index: number;
+  explanation?: string;
+}
+
 export interface CommunityReply {
   id: string;
   authorName: string;
@@ -39,8 +52,17 @@ export interface CommunityPost {
   reactions: { support: number; helpful: number; celebrate: number };
   replies: CommunityReply[];
   // Champs d'affichage envoyés par le serveur
+  /** Photo de profil vérifiée (fondateur, 2026-12-15) ; vide = initiales */
+  avatar?: string;
+  /** Ancien personnage (plus affiché) */
   avatarConfig?: AvatarConfig | null;
   konanId?: string;
+  /** Question à laquelle les autres peuvent répondre (quiz) ; l'auteur, lui, ne répond pas à la sienne */
+  answerable?: boolean;
+  /** Nombre d'élèves qui ont répondu (seule chose que l'auteur voit) */
+  answerCount?: number;
+  /** Ma réponse et son résultat (seulement après avoir répondu) */
+  myAnswer?: CommunityAnswer | null;
   visibility?: 'public' | 'friends';
   myReaction?: CommunityReaction | null;
   mine?: boolean;

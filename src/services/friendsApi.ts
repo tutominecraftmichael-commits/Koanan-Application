@@ -298,11 +298,25 @@ export async function reactFeedItem(id: string, reaction: FeedReaction | null): 
   const r = await call<{ reactions?: Record<string, number>; myReaction?: FeedReaction | null }>({ action: 'feed_react', id, reaction });
   return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
 }
+/**
+ * Photo de profil (fondateur, 2026-12-15) : vérifiée par le serveur avant d'être montrée aux autres.
+ * 'ok' acceptée · 'refused' inappropriée · 'pending' vérification impossible pour l'instant (refaite plus tard).
+ */
+export async function checkProfilePhoto(smallPhoto: string): Promise<'ok' | 'refused' | 'pending' | 'limit'> {
+  const r = await call<{ ok?: boolean; pending?: boolean }>({ action: 'photo_check', photo: smallPhoto });
+  if (!r.ok) return r.error === 'DAY_LIMIT' ? 'limit' : 'pending';
+  if (r.data?.pending) return 'pending';
+  return r.data?.ok ? 'ok' : 'refused';
+}
+
 export interface FeedItem {
   id: string;
   name: string;
   konanId: string;
-  avatarConfig: AvatarConfig | null;
+  /** Photo de profil vérifiée (fondateur, 2026-12-15) ; vide = initiales */
+  avatar?: string;
+  /** Ancien personnage (plus affiché) */
+  avatarConfig?: AvatarConfig | null;
   kind: 'perfect' | 'streak' | 'lessons' | 'chest' | 'quests' | string;
   text: string;
   at: number;

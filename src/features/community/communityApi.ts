@@ -3,7 +3,7 @@
  * connecté, les textes et les limites du jour ; l'appli vérifie les textes avant l'envoi (mêmes règles).
  */
 import { call } from '../../services/friendsApi';
-import type { CommunityPost, CommunityReaction, CommunityReply, QuestionSnapshot } from './communityTypes';
+import type { CommunityAnswer, CommunityPost, CommunityReaction, CommunityReply, QuestionAnswerKey, QuestionSnapshot } from './communityTypes';
 import type { CheckInEntry } from '../checkin/checkInLogic';
 import { markCheckInShared, readCheckInHistory } from '../checkin/checkInLogic';
 
@@ -16,8 +16,12 @@ const wrap = async <T,>(body: Record<string, unknown>): Promise<CommunityResult<
 
 export const fetchCommunity = () => wrap<{ posts: CommunityPost[]; myClass: string }>({ action: 'community_list' });
 
-export const postCommunityQuestion = (input: { subject: string; chapterTitle: string; questionSnapshot: QuestionSnapshot; content: string; authorClass?: string }) =>
-  wrap<{ id: string }>({ action: 'community_question', ...input });
+export const postCommunityQuestion = (input: { subject: string; chapterTitle: string; questionSnapshot: QuestionSnapshot; answer?: QuestionAnswerKey | null; content: string; authorClass?: string }) =>
+  wrap<{ id: string; answerable?: boolean }>({ action: 'community_question', ...input });
+
+/** Répondre à une question partagée (une fois) : le serveur dit si c'est juste et donne la bonne réponse. */
+export const answerCommunity = (id: string, choice: number) =>
+  wrap<{ myAnswer: CommunityAnswer; answerCount: number }>({ action: 'community_answer', id, choice });
 
 export const reactCommunity = (id: string, reaction: CommunityReaction | null) =>
   wrap<{ reactions: CommunityPost['reactions']; myReaction: CommunityReaction | null }>({ action: 'community_react', id, reaction });

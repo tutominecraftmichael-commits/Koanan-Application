@@ -66,7 +66,7 @@ const H = 3600 * 1000;
 const t0 = Date.UTC(2026, 11, 15, 18);
 store.set('league_players/A', { displayName: 'Awa Koné', classLabel: 'Tle D' });
 
-eq('pas de lien au départ', await p.parentState(db, 'A'), { config: null, encouragements: [] });
+eq('pas de lien au départ', await p.parentState(db, 'A'), { config: null, encouragements: [], report: null });
 const { config } = await p.saveParentConfig(db, 'A', {}, { name: 'Awa Koné' });
 eq('lien créé, réglages par défaut', [config.isEnabled, config.shareStreak, config.shareLessonsCount, config.shareEnergyAlert], [true, true, true, false]);
 eq('jeton long et aléatoire', /^[A-Za-z0-9_-]{24}$/.test(config.shareToken), true);
