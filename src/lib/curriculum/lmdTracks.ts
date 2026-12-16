@@ -66,6 +66,7 @@ export const ENTD_L2_SUBJECT_IDS: StemSubjectId[] = [
   'lmd_referencement_web',
   'lmd_finances_publiques',
   'lmd_environnement_numerique',
+  'lmd_management_grh',
 ];
 
 export const SRIT_L1_SUBJECT_IDS: StemSubjectId[] = [

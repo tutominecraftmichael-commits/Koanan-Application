@@ -1620,4 +1620,38 @@ export const LMD_ENTD_L1_TEMPLATES = {
     },
     exemples: [],
   },
+
+  lmd_management_grh: {
+    matiere: 'Management et gestion des ressources humaines',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve de Management et GRH (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_L2_RULES,
+      'Texte clair ; calculs RH (taux de rotation, coût d’un recrutement, masse salariale, retour sur investissement d’une formation) en LaTeX ($...$) seulement quand il y a une formule.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 5,
+        nature: 'Questions de cours',
+        consignes: '5 questions courtes (1 pt chacune) : définition et objectifs de la GRH, rôles du DRH, métier/emploi/poste, étapes du processus de recrutement, GPEC, composantes de la rémunération, niveaux d’évaluation d’une formation, outils de la GRH digitale.',
+      },
+      {
+        numero: 2,
+        points: 7,
+        nature: 'Exercice chiffré — tableau de bord RH',
+        consignes: 'Des données chiffrées sont données dans l’énoncé (effectifs, départs, embauches, frais d’annonce et de sélection, salaires de base et primes, coût et gains d’une formation) : calculer des indicateurs RH (taux de rotation, coût par recrutement, part variable de la rémunération, retour sur investissement d’une formation), puis les interpréter.',
+      },
+      {
+        numero: 3,
+        points: 8,
+        nature: 'Étude de cas — processus RH dans une entreprise',
+        consignes: 'Une entreprise décrite dans l’énoncé fait face à un problème RH (poste clé à pourvoir, compétences numériques manquantes, départs de talents, système de rémunération contesté, projet de SIRH) : diagnostiquer, proposer une démarche structurée (recrutement, GPEC, formation, rémunération ou digitalisation) avec ses étapes et ses outils, puis en signaler les limites, notamment la protection des données personnelles.',
+      },
+    ],
+    notesClasse: {
+      lmd_entd_l2: 'ENTD L2 : fonction RH (objectifs, missions, acteurs, rôles du DRH), recrutement et intégration, GPEC, système de rémunération, formation, évaluation et gestion des carrières, GRH digitale (SIRH, e-recrutement, digital learning, données et IA, protection des données).',
+    },
+    exemples: [],
+  },
 };
