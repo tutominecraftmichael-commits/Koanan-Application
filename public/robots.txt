@@ -3,4 +3,4 @@ Allow: /
 Disallow: /api/
 Disallow: /admin
 
-Sitemap: https://konan-ai.com/sitemap.xml
+Sitemap: https://koanan-application.vercel.app/sitemap.xml
