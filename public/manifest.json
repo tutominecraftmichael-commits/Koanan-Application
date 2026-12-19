@@ -2,7 +2,7 @@
   "id": "/",
   "short_name": "KONAN",
   "name": "KONAN",
-  "description": "Compagnon Académique Anti-Burnout et Planning d'Étude Intelligent",
+  "description": "Cours interactifs, QCM Bac/BEPC, histoires audio et planning d'étude intelligent anti-burnout (Lycée, LMD, BTS).",
   "icons": [
     {
       "src": "/icons/konan-icon-192.png",
