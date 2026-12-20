@@ -11,11 +11,13 @@ import {
   LogOut, 
   Sparkles, 
   CheckCircle2, 
-  AlertTriangle
+  AlertTriangle,
+  Megaphone
 } from 'lucide-react';
 import { AnimatedCounter } from '../../components/common/AnimatedCounter';
 import { getAdminAuthorizationHeader } from '../../lib/adminAuth';
 import { PaymentsPanel } from './PaymentsPanel';
+import { MarketingPanel } from './MarketingPanel';
 
 export interface AdminUserRecord {
   id: string;
@@ -81,6 +83,9 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
   const [secondsAgo, setSecondsAgo] = useState<number>(0);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [serviceAccountNotice, setServiceAccountNotice] = useState<string | null>(null);
+
+  // Onglet actif de la console admin (Supervision & Paiements vs Agent Marketing)
+  const [activeAdminTab, setActiveAdminTab] = useState<'overview' | 'marketing'>('overview');
 
   // Filtres et recherche
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -281,6 +286,39 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           CONTENU PRINCIPAL DU DASHBOARD
           ========================================================================= */}
       <main className="max-w-7xl mx-auto w-full px-4 sm:px-8 pt-6 space-y-6 flex-1">
+
+        {/* Navigation principale de la Console Administrateur */}
+        <div className="flex flex-wrap items-center gap-2 p-1.5 rounded-2xl bg-[#0D1527] border border-slate-800/90 w-fit shadow-lg">
+          <button
+            type="button"
+            onClick={() => setActiveAdminTab('overview')}
+            className={`px-4 py-2 rounded-xl text-xs font-bold inline-flex items-center gap-2 transition-all cursor-pointer ${
+              activeAdminTab === 'overview'
+                ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-md shadow-indigo-600/25'
+                : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            <Users className="w-3.5 h-3.5" />
+            <span>Supervision &amp; Paiements</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveAdminTab('marketing')}
+            className={`px-4 py-2 rounded-xl text-xs font-bold inline-flex items-center gap-2 transition-all cursor-pointer ${
+              activeAdminTab === 'marketing'
+                ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-md shadow-indigo-600/25'
+                : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            <Megaphone className="w-3.5 h-3.5" />
+            <span>Agent Marketing</span>
+          </button>
+        </div>
+
+        {activeAdminTab === 'marketing' ? (
+          <MarketingPanel adminPassword={adminPassword} />
+        ) : (
+        <>
 
         {/* Message d'aide si la clé Firebase Admin n'est pas encore renseignée */}
         {serviceAccountNotice && (
@@ -646,6 +684,9 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           </div>
 
         </div>
+
+        </>
+        )}
 
       </main>
 
