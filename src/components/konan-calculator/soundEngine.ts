@@ -10,6 +10,44 @@
  */
 
 const STORAGE_KEY = 'konan_calc_sound_muted';
+export const CALC_INTRO_SEEN_KEY = 'konan_calc_intro_seen';
+
+let seenIntroInMemory = false;
+
+/** Vrai si la séquence d'ouverture unique ("Boot Tech") a déjà été vue au moins une fois. */
+export function hasSeenCalculatorIntro(): boolean {
+  if (seenIntroInMemory) return true;
+  if (typeof window === 'undefined' && typeof globalThis === 'undefined') return false;
+  try {
+    const store = typeof window !== 'undefined' ? window.localStorage : (globalThis as unknown as { localStorage?: Storage }).localStorage;
+    if (store?.getItem(CALC_INTRO_SEEN_KEY) === 'true') {
+      seenIntroInMemory = true;
+      return true;
+    }
+  } catch {
+    // Stockage indisponible
+  }
+  return false;
+}
+
+/**
+ * Marque IMMÉDIATEMENT la séquence d'intro comme vue (dès t = 0 ms à la 1ère ouverture),
+ * afin qu'elle ne se rejoue plus jamais, même si l'élève ferme, passe ou quitte la leçon.
+ */
+export function markCalculatorIntroSeen(): void {
+  seenIntroInMemory = true;
+  try {
+    const store = typeof window !== 'undefined' ? window.localStorage : (globalThis as unknown as { localStorage?: Storage }).localStorage;
+    store?.setItem(CALC_INTRO_SEEN_KEY, 'true');
+  } catch {
+    // Stockage indisponible : seenIntroInMemory empêche toute répétition dans la session
+  }
+}
+
+/** Pour les tests unitaires uniquement : réinitialise le drapeau en mémoire. */
+export function __resetIntroMemoryForTests(): void {
+  seenIntroInMemory = false;
+}
 
 let audioCtx: AudioContext | null = null;
 
@@ -183,5 +221,76 @@ export const calcSound = {
     gain.connect(ctx.destination);
     osc.start(now);
     osc.stop(now + 0.034);
+  },
+
+  /** Très léger whoosh d'entrée (0 ms) lors de l'unique séquence "Boot Tech". */
+  bootWhoosh(): void {
+    if (isCalculatorSoundMuted()) return;
+    const ctx = getAudioContext();
+    if (!ctx) return;
+
+    const now = ctx.currentTime;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'triangle';
+    osc.frequency.setValueAtTime(135, now);
+    osc.frequency.exponentialRampToValueAtTime(265, now + 0.095);
+
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.linearRampToValueAtTime(0.036, now + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.1);
+
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(now);
+    osc.stop(now + 0.105);
+  },
+
+  /**
+   * Son doux « pim » synchronisé avec les 3 LED vertes de l'intro unique :
+   * - step 1 (150 ms) : Do5 (~523,25 Hz)
+   * - step 2 (330 ms) : Mi5 (~659,25 Hz)
+   * - step 3 (510 ms) : Sol5 (~783,99 Hz, légèrement plus brillant avec court fondu)
+   */
+  bootPim(step: 1 | 2 | 3): void {
+    triggerLightHaptic(step === 3 ? 10 : 6);
+    if (isCalculatorSoundMuted()) return;
+    const ctx = getAudioContext();
+    if (!ctx) return;
+
+    const freq = step === 1 ? 523.25 : step === 2 ? 659.25 : 783.99;
+    const dur = step === 3 ? 0.145 : 0.095;
+    const now = ctx.currentTime;
+
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(freq, now);
+
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.linearRampToValueAtTime(step === 3 ? 0.062 : 0.048, now + 0.006);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(now);
+    osc.stop(now + dur + 0.006);
+
+    // Harmonique cristalline douce (+1 octave) uniquement sur le 3e point vert (Sol5 -> Sol6)
+    if (step === 3) {
+      const shimmer = ctx.createOscillator();
+      const sGain = ctx.createGain();
+      shimmer.type = 'triangle';
+      shimmer.frequency.setValueAtTime(freq * 2, now);
+
+      sGain.gain.setValueAtTime(0.0001, now);
+      sGain.gain.linearRampToValueAtTime(0.016, now + 0.006);
+      sGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.125);
+
+      shimmer.connect(sGain);
+      sGain.connect(ctx.destination);
+      shimmer.start(now);
+      shimmer.stop(now + 0.13);
+    }
   },
 };
