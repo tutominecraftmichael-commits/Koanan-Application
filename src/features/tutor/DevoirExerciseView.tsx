@@ -3,6 +3,7 @@ import { Check, ClipboardList, PenLine, X } from 'lucide-react';
 import type { DevoirExercise } from '../../lib/curriculum/types';
 import { shuffledQuestion } from '../../lib/curriculum/devoirs';
 import { MathRenderer } from '../../components/common/MathRenderer';
+import { KonanCalculatorDrawer } from '../../components/konan-calculator';
 import { soundFX } from '../../lib/audioEffects';
 import { reportStudyAnswer } from '../../lib/studyChrono';
 
@@ -15,6 +16,9 @@ interface Props {
   devoir: DevoirExercise;
   /** « Maths · Leçon 1 · Mini-leçon 2 » */
   label?: string;
+  subjectId?: string;
+  subCategory?: string;
+  subjectName?: string;
   /** Exercice fini : réponses justes du premier coup sur le nombre de questions. */
   onDone: (result: { correct: number; total: number }) => void;
   /** Quitter la mini-leçon (même bouton que pendant les étapes). */
@@ -29,7 +33,7 @@ interface Props {
  * 2. pour chaque question : « Qu'as-tu trouvé ? » (ou « Je n'ai pas su faire »), puis la correction pas à pas ;
  * 3. le bilan. Rien n'est envoyé : la feuille reste à l'élève.
  */
-export const DevoirExerciseView: React.FC<Props> = ({ devoir, label, onDone, onExit, minPaperSec = MIN_PAPER_SEC }) => {
+export const DevoirExerciseView: React.FC<Props> = ({ devoir, label, subjectId, subCategory, subjectName, onDone, onExit, minPaperSec = MIN_PAPER_SEC }) => {
   const total = devoir.questions.length;
   const minutes = devoir.minutes || 6;
   const [stage, setStage] = useState<'paper' | 'correct' | 'done'>('paper');
@@ -214,6 +218,22 @@ export const DevoirExerciseView: React.FC<Props> = ({ devoir, label, onDone, onE
             Continuer
           </button>
         </div>
+      )}
+
+      {(stage === 'paper' || stage === 'correct') && (
+        <KonanCalculatorDrawer
+          questionContext={{
+            allowCalculator: stage === 'correct' ? q?.allowCalculator : undefined,
+            subjectId,
+            subCategory,
+            subjectName: subjectName || label,
+            prompt:
+              stage === 'paper'
+                ? `${devoir.statement}\n${devoir.questions.map((item) => item.ask).join('\n')}`
+                : `${devoir.statement}\n${q?.ask || ''}`,
+            options: stage === 'correct' ? q?.check.options : undefined,
+          }}
+        />
       )}
     </div>
   );

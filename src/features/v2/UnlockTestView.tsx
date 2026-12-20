@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { Check, ClipboardList, Lock, Unlock, X } from 'lucide-react';
 import type { UnlockTest } from '../../lib/curriculum/unlockTest';
 import { MathRenderer, VisualSchemaRenderer } from '../../components/common/MathRenderer';
+import { KonanCalculatorDrawer } from '../../components/konan-calculator';
 import { soundFX } from '../../lib/audioEffects';
 import { reportStudyAnswer, startStudyActivity } from '../../lib/studyChrono';
 
@@ -257,6 +258,20 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
           )}
         </div>
       </div>
+
+      {phase === 'quiz' && q && (
+        <KonanCalculatorDrawer
+          questionContext={{
+            allowCalculator: q.allowCalculator,
+            subjectId: subjectKey ? subjectKey.split(':')[0] : undefined,
+            subCategory: subjectKey && subjectKey.includes(':') ? subjectKey.split(':')[1] : undefined,
+            subjectName: questionLabels?.[idx] || test.targetTitle,
+            chapterTitle: test.targetTitle,
+            prompt: q.prompt,
+            options: q.options,
+          }}
+        />
+      )}
 
       {confirmQuit && (
         <div className="fixed inset-0 z-[95] flex items-end justify-center bg-slate-950/50 p-4 sm:items-center" role="dialog" aria-modal="true" aria-labelledby="unlock-quit">

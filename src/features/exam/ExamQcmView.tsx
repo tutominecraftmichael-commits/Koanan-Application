@@ -14,6 +14,7 @@ import type { StudySession } from '../../types';
 import type { CurriculumGradeLevel, StemSubjectId } from '../../lib/curriculum/types';
 import { MathRenderer } from '../../components/common/MathRenderer';
 import { KonanMascot } from '../../components/common/KonanMascot';
+import { KonanCalculatorDrawer } from '../../components/konan-calculator';
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { buildExamQcmSeries, type ExamQcmItem } from '../../lib/exam/examQcmSeries';
 import { getReviewMap } from '../../lib/curriculum/reviewMemory';
@@ -518,6 +519,19 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
           </button>
         )}
       </div>
+
+      {/* Calculatrice KONAN (uniquement sur les questions de calcul) */}
+      <KonanCalculatorDrawer
+        questionContext={{
+          allowCalculator: exercise.allowCalculator,
+          subjectId: stemSubjectId,
+          subCategory: item.subCategory,
+          subjectName,
+          chapterTitle: item.chapterTitle,
+          prompt: exercise.prompt,
+          options: exercise.options,
+        }}
+      />
     </div>
   );
 };

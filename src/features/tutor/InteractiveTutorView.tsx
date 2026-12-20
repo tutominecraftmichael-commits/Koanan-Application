@@ -77,6 +77,7 @@ import { AskCommunityButton } from '../community/AskCommunity';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
 import { FullscreenReturnIcon, KonanSays, LessonFlame, LessonProgressBar, LessonStreakLine } from './lessonUi';
 import { KonanMascot } from '../../components/common/KonanMascot';
+import { KonanCalculatorDrawer } from '../../components/konan-calculator';
 
 export interface InteractiveTutorViewProps {
   userId: string;
@@ -1802,6 +1803,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           key={currentItem.point.devoir.id}
           devoir={currentItem.point.devoir}
           label={`${subjectTitle} · ${chapterPositionLabel(currentItem)}`}
+          subjectId={stemSubjectId}
+          subCategory={activeSubCategory}
+          subjectName={subjectTitle}
           onDone={handleDevoirDone}
           onExit={() => { try { soundFX.playClick(); } catch {} setShowQuitConfirm(true); }}
         />
@@ -2639,6 +2643,19 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               </div>
             );
           })()}
+
+          {/* Calculatrice KONAN (tiroir gauche → droite, active uniquement sur les questions de calcul) */}
+          <KonanCalculatorDrawer
+            questionContext={{
+              allowCalculator: activeExercise.allowCalculator,
+              subjectId: stemSubjectId,
+              subCategory: activeSubCategory,
+              subjectName: subjectTitle,
+              chapterTitle: currentItem?.chapterTitle,
+              prompt: activeExercise.prompt,
+              options: activeExercise.options,
+            }}
+          />
         </div>
       )}
 
