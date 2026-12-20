@@ -133,6 +133,8 @@ export async function saveMarketingPost(db, postData) {
     facebookPost: cleanStr(postData.facebookPost, 2400),
     whatsappStatus: cleanStr(postData.whatsappStatus, 700),
     whatsappGroup: cleanStr(postData.whatsappGroup, 1100),
+    needsImage: Boolean(postData.needsImage),
+    imageReason: cleanStr(postData.imageReason || '', 300),
     visualBrief: cleanStr(postData.visualBrief, 550),
     bestPostingTip: cleanStr(postData.bestPostingTip, 400),
     imageUrl: cleanStr(postData.imageUrl || '', 500),

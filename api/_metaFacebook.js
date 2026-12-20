@@ -57,7 +57,7 @@ export function getMetaConfigStatus(env = process.env) {
   const hasPageId = pageId.length > 0;
   const hasToken = token.length > 0;
   const pageIdLooksValid = /^\d{6,30}$/.test(pageId);
-  const tokenLooksValid = token.startsWith('EAA') && token.length >= 60 && !/\s/.test(token);
+  const tokenLooksValid = token.startsWith('EA') && token.length >= 60 && !/\s/.test(token);
 
   const issues = [];
   if (!hasPageId) issues.push('META_PAGE_ID manquant.');
@@ -65,7 +65,7 @@ export function getMetaConfigStatus(env = process.env) {
 
   if (!hasToken) issues.push('META_PAGE_ACCESS_TOKEN manquant.');
   else if (!tokenLooksValid) {
-    issues.push('META_PAGE_ACCESS_TOKEN ne commence pas par « EAA » ou semble incomplet (recopie le jeton étendu en entier).');
+    issues.push('META_PAGE_ACCESS_TOKEN semble incomplet ou mal formaté (recopie le jeton étendu en entier).');
   }
 
   return {

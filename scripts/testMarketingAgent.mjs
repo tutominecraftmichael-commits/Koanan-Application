@@ -42,15 +42,16 @@ assert.notEqual(withUpdate.tone.id, 'grand_frere', 'Doit varier le ton par rappo
 
 const noRepeat = pickNextCampaignAngle({
   recentPosts: [
-    { strategy: { framework: 'pas', tone: 'grand_frere', featureFocus: 'cours_guides' } },
-    { strategy: { framework: 'defi_qcm', tone: 'taquin_defi', featureFocus: 'qcm_chrono' } },
-    { strategy: { framework: 'hook_story_offer', tone: 'storyteller', featureFocus: 'histoires_audio' } },
+    { needsImage: true, strategy: { framework: 'pas', tone: 'grand_frere', featureFocus: 'cours_guides' } },
+    { needsImage: false, strategy: { framework: 'defi_qcm', tone: 'taquin_defi', featureFocus: 'qcm_chrono' } },
+    { needsImage: false, strategy: { framework: 'hook_story_offer', tone: 'storyteller', featureFocus: 'histoires_audio' } },
   ],
   activeUpdates: [],
 });
 assert.ok(!['pas', 'defi_qcm', 'hook_story_offer'].includes(noRepeat.framework.id), 'Doit éviter les 3 derniers frameworks');
 assert.ok(!['grand_frere', 'taquin_defi', 'storyteller'].includes(noRepeat.tone.id), 'Doit éviter les 3 derniers tons');
-console.log('   OK (anti-répétition & priorité mises à jour validées)');
+assert.equal(noRepeat.allowImageSuggestion, false, 'Ne doit pas proposer une image 2 posts de suite');
+console.log('   OK (anti-répétition, priorité mises à jour & images non systématiques validées)');
 
 console.log('2) Test filtre anti-clichés IA...');
 const badPack = validateMarketingPack({

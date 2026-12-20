@@ -162,6 +162,8 @@ export function pickNextCampaignAngle({ recentPosts = [], activeUpdates = [], ov
   const usedFrameworks = recent.slice(0, 4).map((p) => p?.strategy?.framework).filter(Boolean);
   const usedTones = recent.slice(0, 3).map((p) => p?.strategy?.tone).filter(Boolean);
   const usedFeatures = recent.slice(0, 5).map((p) => p?.strategy?.featureFocus).filter(Boolean);
+  const lastPostHadImage = Boolean(recent[0]?.needsImage || recent[0]?.imageUrl);
+  const recentImageCount = recent.slice(0, 3).filter((p) => Boolean(p?.needsImage || p?.imageUrl)).length;
 
   // 1. Vérifier s'il y a une grosse mise à jour active à pousser (ou sélectionnée manuellement)
   let chosenUpdate = null;
@@ -221,6 +223,13 @@ export function pickNextCampaignAngle({ recentPosts = [], activeUpdates = [], ov
   const audienceId = overrides.audience || chosenUpdate?.targetAudience || defaultAudience || 'mix_jeunes';
   const audienceObj = TARGET_AUDIENCES.find((a) => a.id === audienceId) || TARGET_AUDIENCES[0];
 
+  // 6. Décider si une image est pertinente (jamais systématique : ~1 post sur 3 max, en support seulement)
+  const isVisualLaunch = Boolean(chosenUpdate && ['annonce', 'demo'].includes(updateStage || ''));
+  const allowImageSuggestion =
+    typeof overrides.needsImage === 'boolean'
+      ? overrides.needsImage
+      : isVisualLaunch || (!lastPostHadImage && recentImageCount === 0);
+
   return {
     framework: frameworkObj,
     tone: toneObj,
@@ -228,6 +237,7 @@ export function pickNextCampaignAngle({ recentPosts = [], activeUpdates = [], ov
     audience: audienceObj,
     update: chosenUpdate,
     updateStage,
+    allowImageSuggestion,
   };
 }
 
@@ -247,6 +257,7 @@ RÈGLES D'OR ABSOLUES (ZERO ROBOT) :
    - Facebook Page : une 1ère ligne accrocheuse (qui stoppe le scroll avant "Voir plus"), un vrai contenu/histoire/défi, un appel simple à commenter ou tester le lien (${url}), et 2 à 3 hashtags propres maximum.
    - Statut WhatsApp : ULTRA COURT (3 à 5 lignes max), punchy, lisible en 3 secondes sur un écran de statut, avec le lien ${url} ou une invitation à répondre.
    - Groupe WhatsApp (classe / fac / potes) : ton naturel de quelqu'un qui partage un vrai bon plan ou lance un défi utile — JAMAIS une pub agressive qui se ferait supprimer par l'admin du groupe.
+7. IMAGES NON SYSTÉMATIQUES : Ne mets PAS d'image à chaque publication ! La majorité des posts (environ 2 sur 3) doivent rester en TEXTE PUR (ça fait beaucoup plus humain sur Facebook et génère plus de commentaires). Ne propose une image (needsImage: true) que de temps en temps, quand elle sert vraiment de support pour encourager, illustrer une grosse nouveauté ou renforcer l'émotion du message.
 
 Tu réponds UNIQUEMENT par un objet JSON valide (sans bloc markdown, sans texte avant ni après).`;
 }
@@ -270,6 +281,11 @@ function buildUserPrompt({ plan, recentPosts = [], customBrief = '', fbTopPosts 
     `- Cible (13–25 ans) : ${plan.audience.label} (${plan.audience.detail})`,
     `- Fonctionnalité phare : ${plan.feature.label} — ${plan.feature.pitch}`,
     `- Lien officiel de l'application : ${url}`,
+    `- Politique image pour CE post : ${
+      plan.allowImageSuggestion
+        ? "Tu PEUX proposer une image (needsImage: true) UNIQUEMENT si elle apporte un vrai plus visuel/émotionnel au message ; sinon mets needsImage: false (texte pur)."
+        : "Ce post doit être en TEXTE PUR (needsImage: false, visualBrief: \"\") pour garder un rythme naturel et humain sans image systématique."
+    }`,
   ];
 
   if (plan.update) {
@@ -311,7 +327,9 @@ function buildUserPrompt({ plan, recentPosts = [], customBrief = '', fbTopPosts 
     `  "facebookPost": "Texte complet prêt à publier sur la Page Facebook (inclut le lien ${url}, aéré, naturel, 60 à 170 mots max)",`,
     `  "whatsappStatus": "Texte ultra-court prêt pour un Statut WhatsApp (3 à 5 lignes max, avec le lien ${url})",`,
     `  "whatsappGroup": "Message naturel prêt à poster dans un groupe WhatsApp d'élèves/étudiants (ton humain, utile, avec le lien ${url})",`,
-    `  "visualBrief": "Idée précise d'image ou d'affiche simple à joindre (scène + texte court de 5 mots max sur l'image)",`,
+    `  "needsImage": true_ou_false,`,
+    `  "imageReason": "Courte explication (1 phrase) de pourquoi ce post est meilleur en texte pur ou avec une image de support",`,
+    `  "visualBrief": "Si needsImage=true : idée précise d'image simple de support (scène + 5 mots max). Si needsImage=false : chaîne vide \\"\\"",`,
     `  "bestPostingTip": "Meilleur créneau en Côte d'Ivoire (heure GMT) + 1 conseil concret d'engagement après publication"`,
     `}`,
   );
@@ -338,20 +356,23 @@ function extractJsonObject(rawText) {
   }
 }
 
-export function validateMarketingPack(parsed) {
+export function validateMarketingPack(parsed, { allowImageSuggestion = true } = {}) {
   if (!parsed || typeof parsed !== 'object') return { ok: false, reason: 'JSON invalide' };
   const cleanStr = (v, max) =>
     typeof v === 'string'
       ? v.replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, max)
       : '';
 
+  const needsImage = allowImageSuggestion ? Boolean(parsed.needsImage) : false;
   const pack = {
     title: cleanStr(parsed.title, 90),
     whyThisAngle: cleanStr(parsed.whyThisAngle, 400),
     facebookPost: cleanStr(parsed.facebookPost, 2200),
     whatsappStatus: cleanStr(parsed.whatsappStatus, 600),
     whatsappGroup: cleanStr(parsed.whatsappGroup, 1000),
-    visualBrief: cleanStr(parsed.visualBrief, 500),
+    needsImage,
+    imageReason: cleanStr(parsed.imageReason, 260) || (needsImage ? 'Visuel de support recommandé pour appuyer le message.' : 'Texte pur privilégié pour un rendu plus naturel et conversationnel.'),
+    visualBrief: needsImage ? cleanStr(parsed.visualBrief, 500) : '',
     bestPostingTip: cleanStr(parsed.bestPostingTip, 350),
   };
 
@@ -445,7 +466,7 @@ export async function generateMarketingPack(
           userPrompt: userPrompt + extraHint,
         });
         const parsed = extractJsonObject(rawText);
-        const checked = validateMarketingPack(parsed);
+        const checked = validateMarketingPack(parsed, { allowImageSuggestion: plan.allowImageSuggestion });
         if (checked.ok) {
           return {
             ok: true,
