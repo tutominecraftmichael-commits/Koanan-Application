@@ -16,6 +16,7 @@ import type { GamificationState } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import { MathRenderer, VisualSchemaRenderer } from '../../components/common/MathRenderer';
 import { KonanMascot } from '../../components/common/KonanMascot';
+import { KonanCalculatorDrawer } from '../../components/konan-calculator';
 import { soundFX } from '../../lib/audioEffects';
 import { getCurriculumChapters, isCurriculumLoadedFor, loadCurriculumFor, normalizeGradeForLookup } from '../../lib/curriculum/curriculumRegistry';
 import { getChapterSubCategory, getStudentProgressMap } from '../../lib/curriculum/studentProgressService';
@@ -419,6 +420,17 @@ export const ExerciseSeriesView: React.FC<ExerciseSeriesViewProps> = ({ userId, 
                 </button>
               )}
             </div>
+
+            <KonanCalculatorDrawer
+              questionContext={{
+                allowCalculator: q.exercise.allowCalculator,
+                subjectId: q.subjectId,
+                subjectName: q.subjectName,
+                chapterTitle: q.chapterTitle,
+                prompt: q.exercise.prompt,
+                options: q.exercise.options,
+              }}
+            />
           </div>
         )}
 

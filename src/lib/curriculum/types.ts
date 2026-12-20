@@ -1191,6 +1191,8 @@ export interface InteractiveExercise {
   hint?: string;
   /** Figure affichée dans la FICHE DE COURS de l'étape qui pose cette question (elle enseigne la notion). */
   courseVisualSchema?: PointVisualSchema;
+  /** Force l'affichage (true) ou le masquage (false) de la Calculatrice KONAN sur cette question. */
+  allowCalculator?: boolean;
 }
 
 export interface PointFormula {
@@ -1305,6 +1307,8 @@ export interface DevoirQuestion {
   steps: string[];
   /** Vérification « Qu'as-tu trouvé ? » : 3 ou 4 propositions, `correct` = index du résultat juste. */
   check: { options: string[]; correct: number };
+  /** Force l'affichage (true) ou le masquage (false) de la Calculatrice KONAN sur cette question. */
+  allowCalculator?: boolean;
 }
 
 export interface CurriculumChapter {
