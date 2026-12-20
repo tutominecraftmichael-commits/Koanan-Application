@@ -1263,7 +1263,7 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
               "460 V"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "U est la racine carrée de (2 × 58,19) divisé par 2,2·10⁻³, soit 230 V."
+            "explanation": "$U = \\sqrt{\\dfrac{2 \\times 58{,}19}{2{,}2 \\times 10^{-3}}} \\approx 230\\text{ V}$."
           }
         },
         {
@@ -1384,7 +1384,7 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
             "460 V"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "U est la racine carrée de (2 × 58,19) divisé par 2,2·10⁻³, soit 230 V."
+          "explanation": "$U = \\sqrt{\\dfrac{2 \\times 58{,}19}{2{,}2 \\times 10^{-3}}} \\approx 230\\text{ V}$."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p05_q5",

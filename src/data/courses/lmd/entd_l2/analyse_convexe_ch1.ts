@@ -762,7 +762,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
           stepTitle: 'Écrire un développement de Taylor d’ordre 2',
           paragraphText:
             "Taylor-Young : f(a + h) ≈ f(a) + ∇f(a) · h + (1 ÷ 2) hᵀ H h.\n" +
-            "• **Terme quadratique** en deux variables : (1 ÷ 2)(fₓₓ s² + 2fₓ_y st + f_yy t²).\n" +
+            "• **Terme quadratique** en deux variables : $\\dfrac{1}{2}(f_{xx} s^2 + 2 f_{xy} st + f_{yy} t^2)$.\n" +
             "• **Exemple** : C en (2, 1), h = (0,1 ; −0,2) ; ordre 1 : 134,7 ; ordre 2 : 134,77.",
           formula: { name: 'Taylor-Young', formula: 'f(a+h) = f(a) + \\nabla f(a)^T h + \\tfrac{1}{2} h^T H h + o(\\|h\\|^2)' },
           exercise: qcm(
@@ -786,9 +786,9 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Conséquence** : une mauvaise approximation peut fausser le diagnostic d’un minimum.",
           exercise: vraiFaux(
             `${C1}_p4_q3`,
-            "Vrai ou faux : dans le terme quadratique de Taylor en deux variables, le terme croisé s’écrit fₓ_y × s × t, sans facteur 2, avant la multiplication par 1 ÷ 2.",
+            "Vrai ou faux : dans le terme quadratique de Taylor en deux variables, le terme croisé s’écrit $f_{xy} \\times s \\times t$, sans facteur $2$, avant la multiplication par $\\dfrac{1}{2}$.",
             false,
-            "Dans hᵀ H h, le terme croisé apparaît deux fois : on écrit 2fₓ_y st, puis on multiplie le tout par 1 ÷ 2.",
+            "Dans $h^{\\top} H h$, le terme croisé apparaît deux fois : on écrit $2 f_{xy} st$, puis on multiplie le tout par $\\dfrac{1}{2}$.",
           ),
         },
         {

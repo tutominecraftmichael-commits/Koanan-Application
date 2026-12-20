@@ -349,7 +349,7 @@ const FIG = {
       { at: [2.5, 4.4], text: 'u (3 ; 4)', color: 'blue', bold: true },
       { at: [4.6, 2.55], text: 'v (4 ; 3)', color: 'violet', bold: true },
       { at: [1.55, 1.45], text: 'θ', color: 'orange', bold: true, size: 13 },
-      { at: [3.4, 5.2], text: 'cos θ = 24 ÷ (5 × 5) = 0,96', color: 'slate', bold: true },
+      { at: [3.4, 5.2], text: 'cos θ = 24 / (5 × 5) = 0,96', color: 'slate', bold: true },
     ],
   }),
   jalons: frise('Trois jalons de l’IA dans la recherche', 'Ce ne sont pas un algorithme unique : les systèmes de recherche sont composites.', [
@@ -1189,11 +1189,11 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
           stepTitle: 'Calculer une similarité cosinus',
           paragraphText:
             "La similarité cosinus mesure la proximité de deux vecteurs.\n" +
-            "• **Produit scalaire** : u · v = u1 × v1 + u2 × v2.\n" +
-            "• **Norme** : ‖u‖ = racine de (u1² + u2²).\n" +
-            "• **Similarité** : produit scalaire divisé par le produit des normes.\n" +
-            "• **Lecture** : 1 = même direction (sens très proche) ; 0 = vecteurs orthogonaux (aucun rapport).\n" +
-            "Exemple : u = (3 ; 4), v = (4 ; 3) : 24 ÷ (5 × 5) = 0,96.",
+            "• **Produit scalaire** : $\\vec{u} \\cdot \\vec{v} = u_1 v_1 + u_2 v_2$.\n" +
+            "• **Norme** : $\\|\\vec{u}\\| = \\sqrt{u_1^2 + u_2^2}$.\n" +
+            "• **Similarité** : $\\cos(\\vec{u}, \\vec{v}) = \\dfrac{\\vec{u} \\cdot \\vec{v}}{\\|\\vec{u}\\| \\cdot \\|\\vec{v}\\|}$ (produit scalaire divisé par le produit des normes).\n" +
+            "• **Lecture** : $1$ = même direction (sens très proche) ; $0$ = vecteurs orthogonaux (aucun rapport).\n" +
+            "Exemple : $\\vec{u} = (3 ; 4)$, $\\vec{v} = (4 ; 3)$ : $\\dfrac{24}{5 \\times 5} = 0{,}96$.",
           visualSchema: FIG.cosinus,
           formula: {
             name: 'Similarité cosinus',
@@ -1201,10 +1201,10 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
           },
           exercise: qcm(
             `${C2}_p3_q2`,
-            "Deux textes ont pour vecteurs simplifiés u = (1 ; 2) et v = (2 ; 1). Quelle est leur similarité cosinus ?",
+            "Deux textes ont pour vecteurs simplifiés $\\vec{u} = (1 ; 2)$ et $\\vec{v} = (2 ; 1)$. Quelle est leur similarité cosinus ?",
             ['0,4', '0,8', '1', '4'],
             1,
-            "u · v = 1 × 2 + 2 × 1 = 4 ; ‖u‖ = ‖v‖ = √5 ; ‖u‖ × ‖v‖ = 5 ; cos = 4 ÷ 5 = 0,8.",
+            "$\\vec{u} \\cdot \\vec{v} = 1 \\times 2 + 2 \\times 1 = 4$ ; $\\|\\vec{u}\\| = \\|\\vec{v}\\| = \\sqrt{5}$ ; $\\|\\vec{u}\\| \\times \\|\\vec{v}\\| = 5$ ; $\\cos(\\vec{u}, \\vec{v}) = \\dfrac{4}{5} = 0{,}8$.",
           ),
         },
         {

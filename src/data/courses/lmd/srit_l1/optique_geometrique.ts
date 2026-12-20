@@ -464,19 +464,19 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         summary:
           'Appliquer l\'optique géométrique aux télécommunications par fibre optique à saut d\'indice : condition de guidage, cône d\'acceptance, ouverture numérique ON et dispersion intermodale.',
         conceptExplanation:
-          'Une fibre optique à saut d\'indice est un guide d\'onde cylindrique constitué d\'un cœur central d\'indice n1 entouré d\'une gaine optique d\'indice n2 légèrement inférieur (n1 > n2). Les rayons injectés dans le cône d\'acceptance d\'ouverture numérique ON = sqrt(n1² - n2²) sont guidés par réflexions totales internes successives.',
+          'Une fibre optique à saut d\'indice est un guide d\'onde cylindrique constitué d\'un cœur central d\'indice $n_1$ entouré d\'une gaine optique d\'indice $n_2$ légèrement inférieur ($n_1 > n_2$). Les rayons injectés dans le cône d\'acceptance d\'ouverture numérique $\\text{ON} = \\sqrt{n_1^2 - n_2^2}$ sont guidés par réflexions totales internes successives.',
         keyRule:
-          'Dans l\'air (n0 = 1), l\'ouverture numérique d\'une fibre optique à saut d\'indice vaut ON = sin(theta_max) = sqrt(n_coeur² - n_gaine²).',
+          'Dans l\'air ($n_0 = 1$), l\'ouverture numérique d\'une fibre optique à saut d\'indice vaut $\\text{ON} = \\sin\\theta_{\\max} = \\sqrt{n_{\\text{cœur}}^2 - n_{\\text{gaine}}^2}$.',
         workedExample: {
           title: 'Calcul de l\'ouverture numérique et du cône d\'acceptance d\'une fibre télécom',
           statement:
-            'Une fibre optique à saut d\'indice possède un cœur d\'indice n1 = 1,48 et une gaine d\'indice n2 = 1,46. Calculer l\'angle limite phi_L à l\'interface cœur-gaine, l\'ouverture numérique ON et le demi-angle d\'acceptance theta_max dans l\'air.',
+            'Une fibre optique à saut d\'indice possède un cœur d\'indice $n_1 = 1{,}48$ et une gaine d\'indice $n_2 = 1{,}46$. Calculer l\'angle limite $\\varphi_L$ à l\'interface cœur-gaine, l\'ouverture numérique $\\text{ON}$ et le demi-angle d\'acceptance $\\theta_{\\max}$ dans l\'air.',
           methodSteps: [
-            '1. Angle limite cœur-gaine : sin(phi_L) = n2 / n1 = 1,46 / 1,48 ≈ 0,9865 ⇒ phi_L ≈ 80,6°.',
-            '2. Ouverture numérique : ON = sqrt(n1² - n2²) = sqrt(1,48² - 1,46²) = sqrt(2,1904 - 2,1316) = sqrt(0,0588) ≈ 0,2425.',
-            '3. Demi-angle du cône d\'acceptance dans l\'air : theta_max = arcsin(ON) = arcsin(0,2425) ≈ 14,0°.',
+            '1. Angle limite cœur-gaine : $\\sin\\varphi_L = \\dfrac{n_2}{n_1} = \\dfrac{1{,}46}{1{,}48} \\approx 0{,}9865 \\implies \\varphi_L \\approx 80{,}6^\\circ$.',
+            '2. Ouverture numérique : $\\text{ON} = \\sqrt{n_1^2 - n_2^2} = \\sqrt{1{,}48^2 - 1{,}46^2} = \\sqrt{2{,}1904 - 2{,}1316} = \\sqrt{0{,}0588} \\approx 0{,}2425$.',
+            '3. Demi-angle du cône d\'acceptance dans l\'air : $\\theta_{\\max} = \\arcsin(\\text{ON}) = \\arcsin(0{,}2425) \\approx 14{,}0^\\circ$.',
           ],
-          conclusion: 'Tout rayon entrant sur la face d\'entrée avec un angle theta <= 14,0° par rapport à l\'axe de la fibre est intégralement guidé.',
+          conclusion: 'Tout rayon entrant sur la face d\'entrée avec un angle $\\theta \\le 14{,}0^\\circ$ par rapport à l\'axe de la fibre est intégralement guidé.',
         },
         structuredSteps: [
           {
@@ -530,10 +530,10 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             formula: {
               name: 'Ouverture numérique (ON) et angle d\'acceptance maximal d\'une fibre optique',
               formula: '\\text{ON} = n_0 \\sin\\theta_{0,\\max} = \\sqrt{n_1^2 - n_2^2} = n_1\\sqrt{2\\Delta}',
-              note: 'Dans l\'air (n0 = 1), sin(theta_max) = sqrt(n1² - n2²). Le cône de demi-angle au sommet theta_max est appelé cône d\'acceptance.',
+              note: 'Dans l\'air ($n_0 = 1$), $\\sin\\theta_{\\max} = \\sqrt{n_1^2 - n_2^2}$. Le cône de demi-angle au sommet $\\theta_{\\max}$ est appelé cône d\'acceptance.',
             },
             keyRule:
-              'Un rayon incident dans l\'air sous un angle theta0 avec l\'axe de la fibre est guidé si et seulement si sin(theta0) <= ON = sqrt(n1² - n2²).',
+              'Un rayon incident dans l\'air sous un angle $\\theta_0$ avec l\'axe de la fibre est guidé si et seulement si $\\sin\\theta_0 \\le \\text{ON} = \\sqrt{n_1^2 - n_2^2}$.',
             konanTip:
               'Attention au piège d\'angles : $\\theta_1$ est l\'angle du rayon avec **l\'axe** de la fibre, tandis que $\\varphi = 90^\\circ - \\theta_1$ est l\'angle d\'incidence avec la **normale** à l\'interface cœur/gaine ($\\sin\\varphi = \\cos\\theta_1$) !',
             exercise: {
@@ -622,7 +622,7 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             paragraphText:
               'Deux pièges classiques apparaissent dans les problèmes de fibres optiques : **1.** L\'ouverture numérique intrinsèque $\\text{ON} = \\sqrt{n_1^2 - n_2^2}$ ne dépend que du cœur et de la gaine, mais le **demi-angle du cône d\'acceptance** $\\theta_{0,\\max}$ dans le milieu extérieur d\'indice $n_0$ vérifie $\\sin\\theta_{0,\\max} = \\frac{\\text{ON}}{n_0}$ : si l\'entrée de la fibre est plongée dans l\'eau ($n_0 = 1{,}33$) au lieu de l\'air ($n_0 = 1$), l\'angle d\'acceptance $\\theta_{0,\\max}$ **diminue** ! **2.** Si la fibre subit une **courbure trop prononcée** (faible rayon de courbure $R$), l\'angle d\'incidence local $\\varphi$ sur la paroi extérieure du virage diminue et peut passer sous l\'angle limite $\\varphi_L$ : une partie de la lumière s\'échappe alors dans la gaine (**pertes par macro-courbure**).',
             keyRule:
-              'En milieu extérieur d\'indice n0 != 1, la formule du cône d\'acceptance est n0 sin(theta0,max) = sqrt(n1² - n2²), soit sin(theta0,max) = ON / n0.',
+              'En milieu extérieur d\'indice $n_0 \\ne 1$, la formule du cône d\'acceptance est $n_0 \\sin\\theta_{0,\\max} = \\sqrt{n_1^2 - n_2^2}$, soit $\\sin\\theta_{0,\\max} = \\dfrac{\\text{ON}}{n_0}$.',
             konanTip:
               'C\'est pour éviter que $\\varphi$ ne devienne inférieur à $\\varphi_L$ que les techniciens télécoms respectent toujours un **rayon de courbure minimal** lors du tirage des jarretières optiques !',
             exercise: {
