@@ -15,6 +15,7 @@ import {
 } from '../api/_marketingBrain.js';
 import { getMetaConfigStatus, verifyMetaPageConnection } from '../api/_metaFacebook.js';
 import { sanitizeMarketingConfig } from '../api/_marketingStore.js';
+import { isMarketingSlotDue } from '../api/_marketingCron.js';
 
 loadLocalEnvIfPresent();
 
@@ -71,7 +72,11 @@ const cfg = sanitizeMarketingConfig({ autoPublishFacebook: true, postsPerWeek: 9
 assert.equal(cfg.autoPublishFacebook, true);
 assert.equal(cfg.postsPerWeek, 5, 'Doit plafonner à 5 posts/semaine anti-spam');
 assert.equal(cfg.preferredHourUtc, 19);
-console.log('   OK (plafonds anti-spam validés)');
+const mon18 = Date.UTC(2026, 11, 21, 18, 2, 0); // Lundi 21 déc 2026, 18h02 GMT
+assert.equal(isMarketingSlotDue({ preferredDays: [1, 3, 5], preferredHourUtc: 18 }, mon18).due, true, 'Lundi 18h doit être actif');
+assert.equal(isMarketingSlotDue({ preferredDays: [1, 3, 5], preferredHourUtc: 18 }, Date.UTC(2026, 11, 22, 18, 2, 0)).due, false, 'Mardi 18h doit être ignoré');
+assert.equal(isMarketingSlotDue({ preferredDays: [1, 3, 5], preferredHourUtc: 18, lastAutoRunAt: new Date(mon18 - 3600_000).toISOString() }, mon18).due, false, 'Ne doit pas relancer moins de 18h après');
+console.log('   OK (plafonds anti-spam & créneaux Cron validés)');
 
 console.log('4) Diagnostic Meta Graph API (sécurisé, aucun secret affiché)...');
 const metaStatus = getMetaConfigStatus();

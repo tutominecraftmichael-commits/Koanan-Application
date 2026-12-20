@@ -593,6 +593,17 @@ export default async function handler(req, res) {
       stats.parentReportError = String(e?.message || e).slice(0, 120);
     }
 
+    // Agent Marketing KONAN (rythme progressif configuré dans la Console Admin : ex. Lun/Mer/Ven à 18 h GMT)
+    try {
+      const { runScheduledMarketing } = await import('./_marketingCron.js');
+      const forceMarketing = params.get('marketing') === '1';
+      const dryMarketing = params.get('dry') === '1';
+      const marketing = await runScheduledMarketing(db, { nowMs, force: forceMarketing, dry: dryMarketing });
+      if (marketing?.due || forceMarketing) stats.marketing = marketing;
+    } catch (e) {
+      stats.marketingError = String(e?.message || e).slice(0, 120);
+    }
+
     return res.status(200).json({ success: true, durationMs: Date.now() - nowMs, stats, timestamp: now.toISOString() });
   } catch (err) {
     const msg = String(err?.message || 'Erreur interne');
