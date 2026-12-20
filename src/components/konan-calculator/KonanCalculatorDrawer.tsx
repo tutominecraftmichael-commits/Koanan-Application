@@ -533,14 +533,14 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
           paddingTop: 'max(0.65rem, env(safe-area-inset-top, 0px))',
           paddingBottom: 'max(0.65rem, env(safe-area-inset-bottom, 0px))',
         }}
-        className={`fixed top-0 left-0 z-[120] w-[90vw] max-w-[388px] rounded-r-3xl bg-gradient-to-b from-[#0A1128]/96 via-[#0D1630]/96 to-[#0F172A]/98 backdrop-blur-2xl border-r border-y border-[#38BDF8]/30 shadow-[12px_0_40px_rgba(2,6,23,0.75)] flex flex-col px-3 sm:px-4 select-none ${
+        className={`fixed top-0 left-0 z-[120] w-[90vw] max-w-[388px] rounded-r-[30px] bg-gradient-to-b from-[#0A1128]/96 via-[#0D1630]/96 to-[#0F172A]/98 backdrop-blur-2xl border-r-[1.5px] border-y-[1.5px] border-[#38BDF8]/50 shadow-[12px_0_40px_rgba(2,6,23,0.78)] flex flex-col px-3 sm:px-4 select-none ${
           isDragging ? '' : hasEverBooted && !playingBootIntro ? 'konan-calc-drawer-fast' : 'konan-calc-drawer-spring'
         }`}
       >
-        {/* Poignée verticale lumineuse cyan centrée sur le BORD DROIT (bord mobile) */}
+        {/* Poignée verticale lumineuse cyan sur le BORD DROIT (fidèle à la maquette) */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute right-1 top-1/2 -translate-y-1/2 w-1 h-12 rounded-full bg-[#38BDF8]/80 shadow-[0_0_10px_#38BDF8] z-50"
+          className="pointer-events-none absolute -right-[2.5px] top-[53%] -translate-y-1/2 w-[5px] h-16 rounded-full bg-[#38BDF8] shadow-[0_0_14px_#38BDF8] z-50"
         />
 
         {/* Séquence d'ouverture technologique UNIQUE (~850 ms, jouée 1 seule fois grâce à konan_calc_intro_seen) */}
