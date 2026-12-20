@@ -23,7 +23,9 @@ import {
   ALERT_KINDS,
   buildStudentContext,
   DEFAULT_TIMEZONE,
+  hourIn,
   isEtudiantUser,
+  waveOfAlert,
   ymdIn,
 } from './_konanVoice.js';
 import { generateKonanMessage, mapWithLimit } from './_konanAI.js';
@@ -168,7 +170,7 @@ function checkEnvelope(env, userData) {
   // L'enveloppe vient du planning de l'appareil que l'élève utilise (le serveur efface toutes les
   // autres) : c'est elle qui fait foi pour la matière et l'heure. La fiche cloud peut être en retard
   // sur ce planning ; on ne s'en sert que pour savoir si la séance est déjà faite.
-  if (userData?.cycleCompletedDate === env.date) return { ok: false, reason: 'programme du jour terminé' };
+  if (env.kind !== 'rappel' && userData?.cycleCompletedDate === env.date) return { ok: false, reason: 'programme du jour terminé' };
   // Étudiant (LMD, BTS) : seulement le rappel « bougie + quête », jamais une alerte de séance (programme du jour).
   // Les anciennes enveloppes de séance d'un étudiant sont écartées ; l'appli à jour dépose le rappel du jour.
   const etudiant = Boolean(env.etudiant) || isEtudiantUser(userData);
@@ -263,9 +265,42 @@ async function inspectUser(db, email, now) {
   };
 }
 
+/**
+ * État réel de la bougie et des quêtes du jour (lu depuis `league_players/{uid}`) pour décider
+ * si un rappel doit partir et de quoi il doit parler :
+ * - En semaine : 2 quêtes attendues ; le week-end : 3 quêtes attendues.
+ * - Si bougie allumée ET toutes les quêtes du jour terminées → on ne dérange plus l'élève.
+ * - Si bougie allumée MAIS quêtes restantes → relance ciblée sur la/les quête(s) restante(s).
+ * - Si bougie éteinte → relance bougie + quête(s) (et alerte série si série >= 2).
+ */
+export function dailyReminderProgress(playerData, nowMs, alert = {}, tz = DEFAULT_TIMEZONE) {
+  const today = new Date(nowMs).toISOString().slice(0, 10);
+  const candle = candleOf(playerData || {}, nowMs);
+  const chests = playerData?.questDay === today && playerData?.questChests && typeof playerData.questChests === 'object'
+    ? playerData.questChests
+    : {};
+  const quetesFaites = Object.keys(chests).length;
+  const utcDow = (new Date(nowMs).getUTCDay() + 6) % 7; // 0 = lundi, 5-6 = samedi/dimanche
+  const quetesAttendues = utcDow >= 5 ? 3 : 2;
+  const quetesRestantes = Math.max(0, quetesAttendues - quetesFaites);
+  const vague = waveOfAlert(alert, hourIn(new Date(nowMs), tz));
+  const shouldSend = !candle.litToday || quetesRestantes > 0;
+  return {
+    shouldSend,
+    progression: {
+      bougieAllumee: candle.litToday,
+      serieBougie: candle.streak,
+      quetesFaites,
+      quetesAttendues,
+      quetesRestantes,
+      vague,
+    },
+  };
+}
+
 /** Derniers messages reçus par l'élève (titres et textes), mémorisés sur sa fiche « appareils ». */
 function recentOf(deviceData) {
-  return Array.isArray(deviceData?.recentMessages) ? deviceData.recentMessages.map(String).slice(0, 12) : [];
+  return Array.isArray(deviceData?.recentMessages) ? deviceData.recentMessages.map(String).slice(0, 24) : [];
 }
 
 async function writeMessage(alert, userData, deviceData, now, recent = recentOf(deviceData), goal = '') {
@@ -280,10 +315,10 @@ async function writeMessage(alert, userData, deviceData, now, recent = recentOf(
   return { ctx, message };
 }
 
-/** Mémorise les messages envoyés (les 12 derniers) pour que KONAN ne se répète pas. */
+/** Mémorise les messages envoyés (les 24 derniers = 12 notifs titre+texte) pour ne jamais se répéter. */
 async function rememberMessages(db, userId, previous, sentMessages) {
   if (!sentMessages.length) return;
-  const recentMessages = [...sentMessages.flatMap((m) => [m.body, m.title]), ...previous].slice(0, 12);
+  const recentMessages = [...sentMessages.flatMap((m) => [m.body, m.title]), ...previous].slice(0, 24);
   try {
     await db.collection('push_queue').doc(`device_${userId}`).set({ recentMessages }, { merge: true });
   } catch {
@@ -395,7 +430,7 @@ async function examReminders(db, nowMs) {
 }
 
 /** Fonctions internes exposées pour les tests à blanc (aucun accès réseau). */
-export const __test = { checkEnvelope, subscriptionsOf, planTierOf, nextWeekEnvelope, dueExamReminder };
+export const __test = { checkEnvelope, subscriptionsOf, planTierOf, nextWeekEnvelope, dueExamReminder, dailyReminderProgress };
 
 // ---------------------------------------------------------------------------
 // Route
@@ -510,13 +545,13 @@ export default async function handler(req, res) {
       .filter((e) => e.data?.type !== 'device_sub' && !e.id.startsWith('device_'));
 
     const people = await loadUsers(db, envelopes.map((e) => e.data.userId));
-    // Rappel du mode libre : seulement si l'élève n'a encore fait aucune mini-leçon aujourd'hui (bougie éteinte)
+    // Rappels « bougie + quête » : on lit l'état réel de la bougie et des quêtes du jour dans la ligue
     const reminderUids = [...new Set(envelopes.filter((e) => e.data?.kind === 'rappel').map((e) => e.data.userId).filter(Boolean))];
-    const studiedToday = new Set();
+    const playerByUid = new Map();
     if (reminderUids.length) {
       try {
         const snaps = await db.getAll(...reminderUids.map((id) => leagueCol(db, 'league_players').doc(id)));
-        snaps.forEach((s, i) => { if (s.exists && candleOf(s.data(), nowMs).litToday) studiedToday.add(reminderUids[i]); });
+        snaps.forEach((s, i) => { if (s.exists) playerByUid.set(reminderUids[i], s.data()); });
       } catch {
         // ligue illisible : on envoie le rappel (au pire l'élève a déjà travaillé)
       }
@@ -534,13 +569,19 @@ export default async function handler(req, res) {
       if (!subs.length) return skip('aucun appareil abonné');
       const check = checkEnvelope(env, person.user);
       if (!check.ok) return skip(check.reason);
-      if (env.kind === 'rappel' && studiedToday.has(env.userId)) return skip('déjà travaillé aujourd’hui');
+      let alertToSend = check.alert;
+      if (env.kind === 'rappel') {
+        const tz = person.device?.timezone || DEFAULT_TIMEZONE;
+        const progressState = dailyReminderProgress(playerByUid.get(env.userId), nowMs, alertToSend, tz);
+        if (!progressState.shouldSend) return skip('bougie allumée et quêtes terminées');
+        alertToSend = { ...alertToSend, progression: progressState.progression };
+      }
 
       const already = sentByUser.get(env.userId) || [];
       const recent = [...already.flatMap((m) => [m.body, m.title]), ...recentOf(person.device)];
-      const { message } = await writeMessage(check.alert, person.user, person.device, now, recent, person.goal);
+      const { message } = await writeMessage(alertToSend, person.user, person.device, now, recent, person.goal);
       if (message.source === 'ia') stats.ai += 1; else stats.fallback += 1;
-      const sent = await sendToDevices(subs, pushPayload(message, check.alert));
+      const sent = await sendToDevices(subs, pushPayload(message, alertToSend));
       if (sent.delivered > 0) sentByUser.set(env.userId, [...already, message]);
       stats.sent += 1;
       stats.delivered += sent.delivered;

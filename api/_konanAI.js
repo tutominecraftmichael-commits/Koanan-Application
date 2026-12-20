@@ -77,7 +77,10 @@ export async function generateKonanMessage(ctx, { apiKey, seed = '', timeoutMs =
     let parsed = null;
     try { parsed = JSON.parse(String(result).trim()); } catch { parsed = null; }
     const checked = validateAiMessage(parsed, ctx);
-    if (checked && recent.includes(checked.body)) return secours('réponse IA identique à un message récent');
+    const recentNorm = new Set((recent || []).map((r) => String(r).trim().toLowerCase()));
+    if (checked && (recentNorm.has(checked.body.trim().toLowerCase()) || recentNorm.has(checked.title.trim().toLowerCase()))) {
+      return secours('réponse IA identique à un message récent');
+    }
     return checked ? { ...checked, source: 'ia', angle } : secours('réponse IA inutilisable');
   } catch (err) {
     const status = err?.status || err?.code || '';

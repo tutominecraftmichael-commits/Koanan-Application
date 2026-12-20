@@ -17,7 +17,13 @@
 import { callPushSync } from './pushApi';
 import type { ClassSlot, StudyPreferences, StudySession, Subject } from '../types';
 import { evaluateDailyCatchup, getTodayDateString } from './sessionRescheduler';
-import { ALERT_KINDS, FREE_REMINDER_ID, type KonanAlertKind, type KonanSituation } from '../../api/_konanVoice.js';
+import {
+  ALERT_KINDS,
+  REMINDER_WAVES,
+  type KonanAlertKind,
+  type KonanReminderWave,
+  type KonanSituation,
+} from '../../api/_konanVoice.js';
 import { usualStudyTime } from './studyHabit';
 import { homeworkToRemind } from '../lib/homework';
 
@@ -42,6 +48,8 @@ export interface PlannedAlert {
   devoir?: { matiere: string; type: 'devoir' | 'interro' | 'examen'; dansJours: number };
   /** Étudiant (LMD, BTS) : rappel « bougie + quête » seulement, jamais le programme du jour. */
   etudiant?: boolean;
+  /** Vague du rappel quotidien (« matin », « soir », « urgence »). */
+  vague?: KonanReminderWave;
 }
 
 export interface AlertPlanInput {
@@ -60,11 +68,11 @@ function alertDocId(uid: string, sessionId: string, ymd: string, kind: KonanAler
   const safe = String(sessionId).replace(/[^A-Za-z0-9_-]/g, '-').slice(0, 120);
   return `${uid}_${safe}_${ymd.replace(/-/g, '')}_${kind}`;
 }
-const PLAN_CACHE_PREFIX = 'konan_push_plan_v3_';
+const PLAN_CACHE_PREFIX = 'konan_push_plan_v4_';
 /** Alertes déposées à l'avance : 14 jours (le serveur prolonge ensuite seul si l'appli n'est pas rouverte). */
 const PLAN_DAYS = 14;
 /** Dernier planning complet envoyé au serveur par CET appareil (empreinte + heure). */
-const ACTIVE_PLAN_PREFIX = 'konan_push_active_v3_';
+const ACTIVE_PLAN_PREFIX = 'konan_push_active_v4_';
 /** Un appareil ouvert reprend la main sur les alertes au moins toutes les 30 minutes. */
 const REPLACE_EVERY_MS = 30 * MINUTE;
 const STARTED_PREFIX = 'konan_started_sessions_';
@@ -130,6 +138,14 @@ function predictCatchupTime(input: AlertPlanInput, session: StudySession, ymd: s
   }
 }
 
+/** Garde l'heure de la vague principale entre 16h00 et 19h30 pour éviter tout chevauchement avec 12h30 et 20h45. */
+function eveningWaveTime(raw: string): string {
+  const [h, m] = String(raw || '18:00').split(':').map(Number);
+  const mins = (Number.isFinite(h) ? h : 18) * 60 + (Number.isFinite(m) ? m : 0);
+  if (mins < 16 * 60 || mins > 19 * 60 + 30) return REMINDER_WAVES.soir.defaultTime;
+  return `${String(Math.floor(mins / 60)).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`;
+}
+
 /**
  * Toutes les alertes prévues de `now` à `now + days`, dont l'heure d'envoi est >= minSendAt.
  */
@@ -143,41 +159,69 @@ export function planAlerts(
   const minSendAt = options.minSendAt ?? now.getTime();
   const subjects = input.subjects || [];
   const out: PlannedAlert[] = [];
-  // Mode libre (aucune séance à heure fixe) : un rappel par jour, à 18 h puis à l'heure habituelle de l'élève.
-  // Le serveur ne l'envoie pas si l'élève a déjà fait une mini-leçon ce jour-là (bougie allumée).
-  // Étudiants (LMD, BTS, fondateur 2026-12-14) : toujours ce rappel-là, « viens allumer ta bougie et faire ta
-  // quête », jamais d'alerte de séance ni de devoir (pas de programme du jour dans leurs notifications).
+  // Mode libre / Étudiants (LMD, BTS) : 3 vagues quotidiennes variées (« bougie + quête ») :
+  //   1) 12h30 (matin/midi) — relance légère
+  //   2) ~18h00 (soir, ou heure habituelle entre 16h et 19h30) — relance principale
+  //   3) 20h45 (urgence) — dernière chance avant minuit
+  // Le serveur vérifie l'état réel de la bougie ET des quêtes avant chaque envoi : dès que tout
+  // est fait, les vagues suivantes sont annulées automatiquement.
   const etudiant = Boolean(input.etudiant);
   const freeMode = etudiant || !(input.studySessions || []).some((s) => s && !s.isExpired);
-  const reminderTime = freeMode ? usualStudyTime() : '';
+  const mainEveningTime = eveningWaveTime(usualStudyTime());
+
+  const pushWave = (
+    ymd: string,
+    vague: KonanReminderWave,
+    time: string,
+    devoir?: PlannedAlert['devoir'],
+  ) => {
+    const sendAt = atLocal(ymd, time);
+    if (sendAt < minSendAt) return;
+    const waveId = REMINDER_WAVES[vague].id;
+    out.push({
+      ...(devoir ? { devoir } : {}),
+      ...(etudiant ? { etudiant: true } : {}),
+      vague,
+      id: alertDocId(uid, waveId, ymd, 'rappel'),
+      key: `${waveId}_${ymd}_rappel`,
+      kind: 'rappel',
+      situation: ALERT_KINDS.rappel.situation,
+      sendAt,
+      sessionId: waveId,
+      date: ymd,
+      subjectId: '',
+      subjectName: 'tes révisions',
+      startTime: time,
+      endTime: time,
+      durationMinutes: 10,
+      rattrapageA: null,
+      isRattrapage: false,
+    });
+  };
 
   for (let d = 0; d < days; d++) {
     const day = addDays(now, d);
     const ymd = getTodayDateString(day);
     const dow = (day.getDay() + 6) % 7;
-    if (input.cycleCompletedDate === ymd) continue; // programme du jour terminé : on laisse l'élève tranquille
     const started = d === 0 ? getStartedSessionIds(ymd) : new Set<string>();
 
     if (freeMode) {
-      const sendAt = atLocal(ymd, reminderTime);
-      if (sendAt >= minSendAt) {
-        const hw = etudiant ? null : homeworkToRemind(uid, ymd);
-        out.push({
-          ...(hw ? { devoir: { matiere: hw.item.subjectTitle || '', type: hw.item.kind, dansJours: hw.daysLeft } } : {}),
-          ...(etudiant ? { etudiant: true } : {}),
-          id: alertDocId(uid, FREE_REMINDER_ID, ymd, 'rappel'),
-          key: `${FREE_REMINDER_ID}_${ymd}_rappel`,
-          kind: 'rappel', situation: ALERT_KINDS.rappel.situation, sendAt,
-          sessionId: FREE_REMINDER_ID, date: ymd, subjectId: '', subjectName: 'tes révisions',
-          startTime: reminderTime, endTime: reminderTime, durationMinutes: 10,
-          rattrapageA: null, isRattrapage: false,
-        });
-      }
+      const hw = etudiant ? null : homeworkToRemind(uid, ymd);
+      const devoir = hw ? { matiere: hw.item.subjectTitle || '', type: hw.item.kind, dansJours: hw.daysLeft } : undefined;
+      pushWave(ymd, 'matin', REMINDER_WAVES.matin.defaultTime);
+      pushWave(ymd, 'soir', mainEveningTime, devoir);
+      pushWave(ymd, 'urgence', REMINDER_WAVES.urgence.defaultTime);
       continue;
     }
 
+    if (input.cycleCompletedDate === ymd) continue; // programme du jour terminé : on laisse l'élève tranquille
+
+    const dayAlertsStart = out.length;
+    let daySessionCount = 0;
+
     for (const raw of input.studySessions || []) {
       if (!raw || raw.dayOfWeek !== dow || raw.isExpired) continue;
+      daySessionCount += 1;
       // Le planning est hebdomadaire : une séance datée d'un autre jour (semaine en cours déjà passée, ou
       // au-delà de 7 jours) sert de modèle pour ce jour-ci. « Faite » ou « replacée » ne valent que pour
       // SON jour : la même séance de la semaine suivante est rappelée normalement.
@@ -225,6 +269,20 @@ export function planAlerts(
         push('manquee', endAt, { rattrapageA: catchup });
       }
       if (catchup) push('rattrapage', atLocal(ymd, catchup) - 5 * MINUTE, { rattrapageA: catchup, isRattrapage: true });
+    }
+
+    // Même avec un emploi du temps fixe : les jours sans séance, 3 vagues bougie+quête ;
+    // les jours avec séance, une vérification du soir à 20h45 si aucune autre alerte n'est proche.
+    if (daySessionCount === 0) {
+      const hw = homeworkToRemind(uid, ymd);
+      const devoir = hw ? { matiere: hw.item.subjectTitle || '', type: hw.item.kind, dansJours: hw.daysLeft } : undefined;
+      pushWave(ymd, 'matin', REMINDER_WAVES.matin.defaultTime);
+      pushWave(ymd, 'soir', mainEveningTime, devoir);
+      pushWave(ymd, 'urgence', REMINDER_WAVES.urgence.defaultTime);
+    } else {
+      const urgenceAt = atLocal(ymd, REMINDER_WAVES.urgence.defaultTime);
+      const nearSessionAlert = out.slice(dayAlertsStart).some((a) => Math.abs(a.sendAt - urgenceAt) < 30 * MINUTE);
+      if (!nearSessionAlert) pushWave(ymd, 'urgence', REMINDER_WAVES.urgence.defaultTime);
     }
   }
   return out.sort((a, b) => a.sendAt - b.sendAt);
@@ -276,6 +334,7 @@ function envelopeOf(uid: string, a: PlannedAlert) {
     isRattrapage: a.isRattrapage,
     ...(a.devoir ? { devoir: a.devoir } : {}),
     ...(a.etudiant ? { etudiant: true } : {}),
+    ...(a.vague ? { vague: a.vague } : {}),
   };
 }
 

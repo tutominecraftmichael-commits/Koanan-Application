@@ -100,10 +100,12 @@ export function cleanEnvelope(data, uid, nowMs = Date.now()) {
     && Number.isInteger(Number(d.dansJours)) && Number(d.dansJours) >= 1 && Number(d.dansJours) <= 3
     ? { matiere: str(d.matiere, 40), type: d.type, dansJours: Number(d.dansJours) }
     : null;
+  const vague = data.kind === 'rappel' && ['matin', 'soir', 'urgence'].includes(data.vague) ? data.vague : null;
   return {
     ...(devoir ? { devoir } : {}),
     // Étudiant (LMD, BTS) : rappel « bougie + quête » seulement (voir isEtudiantUser dans _konanVoice.js)
     ...(data.kind === 'rappel' && data.etudiant === true ? { etudiant: true } : {}),
+    ...(vague ? { vague } : {}),
     userId: uid,
     v: Number(data.v) === 3 ? 3 : 2,
     kind: data.kind,

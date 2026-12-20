@@ -1,5 +1,15 @@
 export type KonanSituation = '5_MIN_AVANT' | 'RETARD_15_MIN' | 'SEANCE_MANQUEE' | 'RAPPEL_JOUR';
 export type KonanAlertKind = 'avant' | 'retard' | 'manquee' | 'rattrapage' | 'rappel';
+export type KonanReminderWave = 'matin' | 'soir' | 'urgence';
+
+export interface KonanProgression {
+  bougieAllumee: boolean;
+  serieBougie: number;
+  quetesFaites: number;
+  quetesAttendues: number;
+  quetesRestantes: number;
+  vague: KonanReminderWave;
+}
 
 export interface KonanAlert {
   kind?: KonanAlertKind;
@@ -14,6 +24,10 @@ export interface KonanAlert {
   date?: string;
   /** Étudiant (LMD, BTS) : rappel « bougie + quête » seulement. */
   etudiant?: boolean;
+  /** Vague du rappel quotidien (« matin », « soir », « urgence »). */
+  vague?: KonanReminderWave;
+  /** État réel bougie + quêtes du jour (calculé côté serveur avant l'envoi). */
+  progression?: KonanProgression;
 }
 
 export interface KonanStudentContext {
@@ -38,11 +52,15 @@ export interface KonanStudentContext {
   objectif?: string;
   /** Étudiant (LMD, BTS) : on ne parle que de la bougie et de la quête du jour. */
   etudiant?: boolean;
+  /** État réel bougie + quêtes du jour pour les rappels quotidiens. */
+  progression?: KonanProgression;
 }
 
 export const SITUATIONS: { AVANT: '5_MIN_AVANT'; RETARD: 'RETARD_15_MIN'; MANQUEE: 'SEANCE_MANQUEE'; RAPPEL: 'RAPPEL_JOUR' };
 export const ALERT_KINDS: Record<KonanAlertKind, { situation: KonanSituation; label: string }>;
 export const FREE_REMINDER_ID: string;
+export const REMINDER_WAVES: Record<KonanReminderWave, { id: string; defaultTime: string }>;
+export function waveOfAlert(alert: Partial<KonanAlert> | null | undefined, hour?: number): KonanReminderWave;
 export function isEtudiantLevel(level: string | null | undefined): boolean;
 export function isEtudiantUser(user: unknown): boolean;
 export function etudiantMessageOk(text: string): boolean;

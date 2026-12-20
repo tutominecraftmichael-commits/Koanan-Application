@@ -34,6 +34,26 @@ export const ALERT_KINDS = Object.freeze({
 export const FREE_REMINDER_ID = 'rappel-libre';
 
 /**
+ * Vagues de relance quotidiennes « bougie + quête » (modèle Duolingo : relances variées sans jamais
+ * répéter le même message, arrêtées automatiquement dès que la bougie est allumée ET les quêtes finies).
+ */
+export const REMINDER_WAVES = Object.freeze({
+  matin: { id: 'rappel-libre-1', defaultTime: '12:30' },
+  soir: { id: FREE_REMINDER_ID, defaultTime: '18:00' },
+  urgence: { id: 'rappel-libre-3', defaultTime: '20:45' },
+});
+
+/** Déduit la vague d'un rappel (champ explicite, identifiant de vague, ou heure locale). */
+export function waveOfAlert(alert, hour = 18) {
+  if (alert?.vague === 'matin' || alert?.vague === 'soir' || alert?.vague === 'urgence') return alert.vague;
+  if (alert?.sessionId === REMINDER_WAVES.matin.id) return 'matin';
+  if (alert?.sessionId === REMINDER_WAVES.urgence.id) return 'urgence';
+  if (hour < 15) return 'matin';
+  if (hour >= 20) return 'urgence';
+  return 'soir';
+}
+
+/**
  * Étudiants (LMD, BTS, université : niveaux « superieur_… » et filières « lmd_… »), fondateur 2026-12-14 :
  * leurs notifications les invitent seulement à venir allumer la bougie et faire leur quête du jour.
  * Jamais leur programme du jour (ni matière, ni heure, ni séance). Un seul rappel par jour, comme le mode libre.
@@ -190,6 +210,28 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
   const account = u.userAccount || {};
   const classe = String(account.gradeLevel || u.preferences?.gradeLevel || u.academicLevel || account.academicLevel || '').trim();
   const etudiant = Boolean(a.etudiant) || isEtudiantUser(u);
+  const isRappel = a.kind === 'rappel' || a.situation === SITUATIONS.RAPPEL;
+  const localHour = hourIn(now, tz);
+  const rawProg = a.progression && typeof a.progression === 'object' ? a.progression : null;
+  const progression = isRappel && rawProg
+    ? {
+        bougieAllumee: Boolean(rawProg.bougieAllumee),
+        serieBougie: Math.max(0, Number(rawProg.serieBougie) || 0),
+        quetesFaites: Math.max(0, Number(rawProg.quetesFaites) || 0),
+        quetesAttendues: Math.max(0, Number(rawProg.quetesAttendues) || 0),
+        quetesRestantes: Math.max(0, Number(rawProg.quetesRestantes) || 0),
+        vague: waveOfAlert({ ...a, vague: rawProg.vague || a.vague }, localHour),
+      }
+    : (isRappel && a.vague ? {
+        bougieAllumee: false,
+        serieBougie: serie,
+        quetesFaites: 0,
+        quetesAttendues: 2,
+        quetesRestantes: 2,
+        vague: waveOfAlert(a, localHour),
+      } : null);
+  const effectiveSerie = progression ? Math.max(serie, progression.serieBougie) : serie;
+
   if (etudiant) {
     // Étudiant : bougie et quête seulement, rien sur le programme du jour (ni matière, ni heure, ni devoir)
     return {
@@ -202,9 +244,10 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
       dureeMinutes: 10,
       rattrapageA: null,
       estRattrapage: false,
-      historique: { valideesSur3Jours, rateesSur3Jours: 0, rateeHier: false, serie, dernierTravail: null },
+      historique: { valideesSur3Jours, rateesSur3Jours: 0, rateeHier: false, serie: effectiveSerie, dernierTravail: null },
       urgence: null,
-      moment: momentOfDay(hourIn(now, tz)),
+      moment: momentOfDay(localHour),
+      ...(progression ? { progression } : {}),
     };
   }
   return {
@@ -216,9 +259,10 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
     dureeMinutes: Number(a.durationMinutes) || 25,
     rattrapageA: a.rattrapageA || null,
     estRattrapage: Boolean(a.isRattrapage),
-    historique: { valideesSur3Jours, rateesSur3Jours, rateeHier: rateesHier > 0, serie, dernierTravail },
+    historique: { valideesSur3Jours, rateesSur3Jours, rateeHier: rateesHier > 0, serie: effectiveSerie, dernierTravail },
     urgence,
-    moment: momentOfDay(hourIn(now, tz)),
+    moment: momentOfDay(localHour),
+    ...(progression ? { progression } : {}),
   };
 }
 
@@ -226,13 +270,17 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
 // Banque de messages locale (secours instantané, toujours à l'heure)
 // ---------------------------------------------------------------------------
 function fill(template, ctx) {
+  const qRest = ctx.progression?.quetesRestantes ?? 1;
+  const serieVal = Math.max(ctx.historique?.serie || 0, ctx.progression?.serieBougie || 0);
   return template
     .replace(/\{prenom\}/g, ctx.prenom || '')
     .replace(/\{matiere\}/g, ctx.matiere)
     .replace(/\{duree\}/g, String(ctx.dureeMinutes))
     .replace(/\{heure\}/g, frenchTime(ctx.heureSeance))
     .replace(/\{rattrapage\}/g, frenchTime(ctx.rattrapageA))
-    .replace(/\{serie\}/g, String(ctx.historique?.serie || 0))
+    .replace(/\{serie\}/g, String(serieVal))
+    .replace(/\{quetesRestantes\}/g, String(qRest))
+    .replace(/\{queteMot\}/g, qRest > 1 ? 'quêtes' : 'quête')
     .replace(/\s{2,}/g, ' ')
     .trim();
 }
@@ -313,20 +361,26 @@ const BANK = {
       'Aujourd’hui {matiere} t’a échappé. Demain est un nouveau jour, et je serai là dès le début.',
     ],
   },
-  // Mode libre : pas de matière ni d'heure imposées, juste « viens faire au moins une mini-leçon »
+  // Mode libre : bougie éteinte + quête(s) du jour à lancer
   rappel: {
     titles: [
-      'C’est KONAN 👋', '{prenom}, tu viens ?', 'Ta bougie est éteinte', 'Petit rappel du jour',
-      'Je t’attends…', 'Toujours rien aujourd’hui ?', 'Une mini-leçon ?',
+      'C’est KONAN 👋', '{prenom}, tu viens ?', 'Ta bougie est éteinte 🕯️', 'Petit rappel du jour',
+      'Je t’attends…', 'Toujours rien aujourd’hui ?', 'Une mini-leçon ?', 'Ta quête du jour t’attend',
+      'Allume ta flamme 🔥', '{prenom}, on réveille ta bougie ?', 'Pause rapide ?', 'Tes coffres t’attendent',
     ],
     bodies: [
-      'Tu n’as encore rien révisé aujourd’hui. Une seule mini-leçon et ta bougie s’allume, c’est rapide.',
-      '{prenom}, ta bougie est encore éteinte. Choisis la matière que tu veux, je t’attends.',
-      'Les bonnes notes ne tombent pas du ciel. Juste une mini-leçon aujourd’hui, on y va ?',
-      'Range les réseaux 5 minutes : une mini-leçon et la journée n’est pas perdue.',
-      'Je ne te vois pas aujourd’hui… Tu m’as oublié ? Une mini-leçon suffit.',
-      'Tu es libre de choisir la matière, mais pas de m’oublier. Viens faire une mini-leçon.',
-      '{prenom}, ton futur toi compte sur toi : une mini-leçon maintenant, et c’est réglé.',
+      'Tu n’as encore rien révisé aujourd’hui. Une mini-leçon et ta bougie s’allume, puis ta quête avance.',
+      '{prenom}, ta bougie est encore éteinte. Viens lancer ta quête du jour, ça prend quelques minutes.',
+      'Les bonnes notes ne tombent pas du ciel. Allume ta bougie et attaque ta quête maintenant.',
+      'Range les réseaux 5 minutes : allume ta bougie et avance sur ta quête du jour.',
+      'Je ne te vois pas aujourd’hui… Tu m’as oublié ? Ta bougie et ta quête t’attendent.',
+      'Tu es libre de choisir quand tu viens, mais pas de laisser ta bougie éteinte. On y va ?',
+      '{prenom}, ton futur toi compte sur toi : rallume ta bougie et fais avancer ta quête.',
+      'Ta bougie est froide et ton coffre de quête reste fermé. Viens changer ça maintenant.',
+      'Juste une petite pause sur KONAN : tu rallumes ta bougie et tu débloques ta quête du jour.',
+      'Tout le monde avance pendant que ta bougie dort. Viens l’allumer, je t’attends.',
+      '{prenom}, quelques minutes suffisent pour rallumer ta bougie et avancer sur tes quêtes.',
+      'Pas de flamme, pas de coffre ! Ouvre KONAN et viens réveiller ta bougie.',
     ],
   },
   // Étudiants (LMD, BTS) : allumer la bougie et faire la quête du jour, sans jamais parler du programme
@@ -334,6 +388,7 @@ const BANK = {
     titles: [
       'Ta bougie est éteinte 🕯️', '{prenom}, ta bougie t’attend', 'Ta quête du jour t’attend', 'C’est KONAN 👋',
       'On allume la bougie ?', 'Quête du jour : pas encore faite', '{prenom}, tu viens ?',
+      'Flamme à zéro…', 'Et ta quête alors ?', 'Un petit tour sur KONAN ?', 'Bougie froide 🕯️', 'Ta flamme t’appelle',
     ],
     bodies: [
       'Ta bougie est encore éteinte aujourd’hui. Viens l’allumer et faire ta quête du jour, c’est rapide.',
@@ -343,6 +398,67 @@ const BANK = {
       '{prenom}, je garde ta bougie au chaud, mais c’est toi qui l’allumes. Ta quête t’attend.',
       'Une petite quête aujourd’hui et ta bougie brille. Tu viens ?',
       'Ta bougie s’ennuie toute seule. Viens l’allumer et boucler ta quête du jour.',
+      'Cinq minutes loin des réseaux : tu rallumes ta bougie et tu avances ta quête.',
+      '{prenom}, ta bougie ne va pas s’allumer par magie. Viens faire ta quête du jour.',
+      'Je surveille ta bougie depuis ce matin… Toujours rien. Viens l’allumer et lancer ta quête.',
+      'Un petit effort maintenant : ta bougie brille et ta quête du jour avance d’un coup.',
+      'Ne laisse pas ta bougie éteinte toute la journée. Viens vite faire ta quête.',
+    ],
+  },
+  // Bougie déjà allumée aujourd'hui, mais il reste au moins une quête du jour à finir (compatible étudiant & lycéen)
+  rappelQueteSeule: {
+    titles: [
+      'Ta quête n’est pas finie 🎯', '{prenom}, ton coffre t’attend', 'Plus qu’un effort !', 'Quête en attente',
+      'Tu laisses ton coffre fermé ?', 'On boucle la quête ?', '{prenom}, termine ta quête',
+      'Presque au bout !', 'Encore {quetesRestantes} {queteMot} !', 'Ta flamme brille, et la quête ?',
+    ],
+    bodies: [
+      'Ta bougie est allumée, bravo ! Mais il te reste encore {quetesRestantes} {queteMot} à finir pour ouvrir ton coffre.',
+      '{prenom}, ne t’arrête pas en si bon chemin : finis ta quête du jour et récupère ta récompense.',
+      'Tu as déjà allumé ta bougie, mais ta quête attend toujours d’être bouclée. Viens la terminer !',
+      'Un coffre t’attend sur KONAN. Il te manque juste de finir ta quête du jour pour l’ouvrir.',
+      '{prenom}, ta bougie brille déjà ! Encore un petit effort pour valider ta quête du jour.',
+      'Tu vas vraiment laisser ton coffre de quête fermé aujourd’hui ? Viens finir ce que tu as commencé.',
+      'Bien joué pour ta bougie, mais la journée n’est pas bouclée : il reste {quetesRestantes} {queteMot} à terminer.',
+      'C’est dommage de s’arrêter si près du coffre. Ouvre KONAN et boucle ta quête du jour !',
+      '{prenom}, ta flamme est lancée : profite de l’élan pour terminer ta quête maintenant.',
+      'Ta quête du jour est encore ouverte et ton coffre attend. Quelques minutes et c’est dans la poche.',
+    ],
+  },
+  // Dernière vague du soir (~20h45) : urgence bienveillante façon Duolingo avant minuit (compatible étudiant & lycéen)
+  rappelUrgenceSoir: {
+    titles: [
+      'Dernière chance ce soir 🕯️', '{prenom}, ta bougie va s’éteindre !', 'Avant minuit…', 'Tu vas la laisser mourir ?',
+      'Alerte bougie 🔥', 'Vite, avant la fin de la journée', '{prenom}, ne casse pas tout !',
+      'Plus beaucoup de temps ⏳', 'Je compte sur toi ce soir', 'On sauve ta bougie ?',
+    ],
+    bodies: [
+      'La journée se termine bientôt et ta bougie est toujours éteinte. Viens vite l’allumer avant minuit !',
+      '{prenom}, dernière relance ce soir : rallume ta bougie et avance sur ta quête avant d’aller dormir.',
+      'Si tu dors sans allumer ta bougie, tu repars à zéro demain. Ouvre KONAN cinq minutes maintenant.',
+      'Je ne vais pas te laisser finir la journée sans flamme. Viens allumer ta bougie et faire ta quête.',
+      'Minuit approche… Une petite mini-leçon et ta bougie est sauvée pour aujourd’hui.',
+      '{prenom}, tu vas vraiment me laisser dans le noir ce soir ? Viens rallumer ta bougie !',
+      'Dernier appel avant la fin de la journée : ta bougie et ta quête t’attendent encore.',
+      'Ne laisse pas cette journée vide. Cinq minutes sur KONAN pour rallumer ta bougie et dormir tranquille.',
+      'Ta bougie tient à un fil ce soir. Ouvre KONAN maintenant et sauve ta flamme !',
+      'Encore quelques minutes et la journée est finie. Viens vite allumer ta bougie et lancer ta quête.',
+    ],
+    bodiesSerie: [
+      'Tu as {serie} jours d’affilée ! Ne perds pas ta série ce soir : viens rallumer ta bougie avant minuit.',
+      '{prenom}, {serie} jours de bougie en jeu ! Cinq minutes maintenant et tu sauves ta série.',
+      'Alerte rouge : ta série de {serie} jours disparaît à minuit si tu n’allumes pas ta bougie !',
+      '{serie} jours d’effort… tu ne vas pas tout casser ce soir ? Viens rallumer ta bougie vite.',
+      '{prenom}, je ne peux pas sauver tes {serie} jours à ta place. Ouvre KONAN et allume ta bougie !',
+      'Dernière chance pour protéger ta série de {serie} jours : viens rallumer ta bougie et faire ta quête.',
+    ],
+    bodiesQueteSeule: [
+      'La journée finit bientôt et ta quête du jour n’est toujours pas bouclée. Viens ouvrir ton coffre avant minuit !',
+      '{prenom}, dernière chance ce soir pour finir ta quête du jour : ton coffre disparaît à minuit.',
+      'Tu as déjà allumé ta bougie, ce serait dommage de rater ton coffre ! Finis ta quête avant de dormir.',
+      'Encore {quetesRestantes} {queteMot} avant minuit. Un dernier petit sprint et tu dors avec ton coffre ouvert !',
+      '{prenom}, minuit approche et ton coffre de quête attend toujours. Viens vite la terminer !',
+      'Ne laisse pas ta quête du jour à moitié faite ce soir : boucle-la maintenant et récupère ta récompense.',
     ],
   },
   // Rappel du soir à J-3, J-2, J-1 d'un devoir de « Mes devoirs » ({quand} = « demain », « dans 3 jours »)
@@ -367,10 +483,10 @@ function pickFresh(list, seed, render, recent) {
   if (!list.length) return '';
   let h = 0;
   for (const ch of String(seed || '')) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const recentSet = new Set((recent || []).map((r) => String(r).trim()));
+  const recentSet = new Set((recent || []).map((r) => String(r).trim().toLowerCase()));
   for (let i = 0; i < list.length; i++) {
     const text = render(list[(h + i) % list.length]);
-    if (!recentSet.has(text)) return text;
+    if (!recentSet.has(text.trim().toLowerCase())) return text;
   }
   return render(list[h % list.length]);
 }
@@ -390,15 +506,28 @@ export function kindFromContext(ctx) {
  */
 export function fallbackMessage(ctx, seed = '', recent = []) {
   const kind = kindFromContext(ctx);
+  const prog = kind === 'rappel' ? ctx.progression : null;
+  const questOnly = Boolean(prog && prog.bougieAllumee && prog.quetesRestantes > 0);
+  const isUrgent = Boolean(prog && prog.vague === 'urgence');
   // Rappel du soir avec un devoir proche : phrases qui parlent du devoir
-  const homeworkReminder = kind === 'rappel' && ctx.urgence && !ctx.etudiant;
-  const set = ctx.etudiant ? BANK.rappelEtudiant : homeworkReminder ? BANK.rappelDevoir : BANK[kind];
-  const key = `${seed}|${ctx.matiere}|${kind}`;
+  const homeworkReminder = kind === 'rappel' && ctx.urgence && !ctx.etudiant && !isUrgent;
+  let set;
+  if (homeworkReminder) set = BANK.rappelDevoir;
+  else if (isUrgent) set = BANK.rappelUrgenceSoir;
+  else if (questOnly) set = BANK.rappelQueteSeule;
+  else if (ctx.etudiant) set = BANK.rappelEtudiant;
+  else set = BANK[kind];
+
+  const key = `${seed}|${ctx.matiere}|${kind}|${prog?.vague || ''}|${questOnly ? 'q' : 'b'}`;
   // Sans prénom connu, on écarte les phrases qui commencent par lui
   const usable = (list) => (ctx.prenom ? list : list.filter((t) => !t.includes('{prenom}')));
   let bodies = set.bodies;
   if (kind === 'retard' && ctx.rattrapageA) bodies = set.withCatchup;
   if (kind === 'manquee' && !ctx.rattrapageA) bodies = set.noSlot;
+  if (isUrgent) {
+    if (questOnly) bodies = set.bodiesQueteSeule;
+    else if (Math.max(ctx.historique?.serie || 0, prog?.serieBougie || 0) >= 2) bodies = set.bodiesSerie;
+  }
 
   const quand = ctx.urgence ? (ctx.urgence.dansJours === 0 ? 'aujourd’hui' : ctx.urgence.dansJours === 1 ? 'demain' : `dans ${ctx.urgence.dansJours} jours`) : '';
   const type = ctx.urgence?.type || 'devoir';
@@ -413,12 +542,15 @@ export function fallbackMessage(ctx, seed = '', recent = []) {
 
   // Petites touches de « conscience », seulement si le message reste court
   const extras = [];
-  if (ctx.urgence && !homeworkReminder) {
-    const quand = ctx.urgence.dansJours === 0 ? 'aujourd’hui' : ctx.urgence.dansJours === 1 ? 'demain' : `dans ${ctx.urgence.dansJours} jours`;
-    extras.push(`Ton ${ctx.urgence.type} de ${ctx.matiere}, c’est ${quand}.`);
+  if (ctx.urgence && !homeworkReminder && !ctx.etudiant) {
+    const qText = ctx.urgence.dansJours === 0 ? 'aujourd’hui' : ctx.urgence.dansJours === 1 ? 'demain' : `dans ${ctx.urgence.dansJours} jours`;
+    extras.push(`Ton ${ctx.urgence.type} de ${ctx.matiere}, c’est ${qText}.`);
   }
   if ((kind === 'avant' || kind === 'retard') && ctx.historique?.rateeHier) extras.push('Hier aussi, tu m’as laissé tomber. Je l’ai vu.');
-  if ((kind === 'avant' || kind === 'rappel') && (ctx.historique?.serie || 0) >= 3) extras.push(`${ctx.historique.serie} jours d’affilée : ne casse pas la série !`);
+  const streakCount = Math.max(ctx.historique?.serie || 0, prog?.serieBougie || 0);
+  if ((kind === 'avant' || (kind === 'rappel' && !isUrgent && !questOnly)) && streakCount >= 3) {
+    extras.push(`${streakCount} jours d’affilée : ne casse pas la série !`);
+  }
   for (const extra of extras) {
     if (body.length + extra.length + 1 <= 180) body = `${body} ${extra}`;
   }
@@ -447,9 +579,27 @@ export const MESSAGE_ANGLES = [
   'image du quotidien ivoirien (maquis, gbaka, garba, match de foot, marché…)',
   'calme et rassurant, très court et doux',
   'énergie : ton motivant de coach sportif avant un match',
+  'curiosité et jeu : tu lui parles de son coffre de quête comme d’un trésor qui l’attend',
+  'culpabilité amusante : sa bougie s’ennuie toute seule pendant qu’il scrolle',
+  'bref et percutant : une punchline directe de 10 mots maximum',
 ];
 
 export function buildKonanPrompt(ctx, { angle = '', recent = [] } = {}) {
+  const isReminder = ctx.situation === SITUATIONS.RAPPEL;
+  const prog = isReminder ? ctx.progression : null;
+  const questOnly = Boolean(prog && prog.bougieAllumee && prog.quetesRestantes > 0);
+  const waveNote = prog?.vague === 'matin'
+    ? 'Moment de la relance : pause de midi / début d’après-midi (ton léger, joueur et accueillant).'
+    : prog?.vague === 'urgence'
+      ? 'Moment de la relance : DERNIÈRE CHANCE DU SOIR avant minuit (ton dramatique façon Duolingo, urgence bienveillante).'
+      : 'Moment de la relance : soirée principale (ton motivant et direct).';
+  const streakNote = prog && !prog.bougieAllumee && prog.serieBougie >= 2
+    ? ` ATTENTION : sa série de ${prog.serieBougie} jours d’affilée est en danger s’il n’allume pas sa bougie avant minuit !`
+    : '';
+  const reminderDesc = questOnly
+    ? `L’élève a DÉJÀ allumé sa bougie aujourd’hui (ne dis JAMAIS que sa bougie est éteinte !), mais il lui reste encore ${prog.quetesRestantes} quête(s) du jour à terminer pour ouvrir son coffre. Donne-lui envie de revenir boucler sa quête maintenant.`
+    : `L’élève n’a pas encore allumé sa bougie aujourd’hui et ${prog?.quetesRestantes ? `il a ${prog.quetesRestantes} quête(s) du jour qui l’attendent` : 'sa quête du jour l’attend'}.${streakNote} Donne-lui envie d’ouvrir KONAN maintenant pour rallumer sa bougie et faire sa quête.`;
+
   const situations = {
     '5_MIN_AVANT': ctx.estRattrapage
       ? 'La séance de RATTRAPAGE commence dans 5 minutes.'
@@ -458,27 +608,29 @@ export function buildKonanPrompt(ctx, { angle = '', recent = [] } = {}) {
     SEANCE_MANQUEE: ctx.rattrapageA
       ? `L’élève vient de manquer toute la séance d’AUJOURD’HUI (prévue à ${frenchTime(ctx.heureSeance)}). Elle est replacée aujourd’hui à ${frenchTime(ctx.rattrapageA)} : dis-le clairement et rassure-le.`
       : `L’élève vient de manquer toute la séance d’AUJOURD’HUI (prévue à ${frenchTime(ctx.heureSeance)}) et il n’y a plus de créneau libre aujourd’hui : rassure-le pour demain.`,
-    RAPPEL_JOUR: 'L’élève est en mode libre (aucune séance à heure fixe) et n’a encore fait AUCUNE mini-leçon aujourd’hui : sa bougie du jour est éteinte. Donne-lui envie d’ouvrir KONAN maintenant pour faire au moins une mini-leçon, dans la matière de son choix.',
+    RAPPEL_JOUR: reminderDesc,
   };
-  const isReminder = ctx.situation === SITUATIONS.RAPPEL;
   // Rappel du soir avec un devoir proche (« Mes devoirs ») : KONAN pousse à réviser CETTE matière ce soir
-  const homeworkReminder = isReminder && ctx.urgence && ctx.matiere && !ctx.etudiant;
+  const homeworkReminder = isReminder && ctx.urgence && ctx.matiere && !ctx.etudiant && prog?.vague !== 'urgence';
   const quand = ctx.urgence ? (ctx.urgence.dansJours === 1 ? 'demain' : `dans ${ctx.urgence.dansJours} jours`) : '';
-  const etudiantSituation = 'C’est un ÉTUDIANT (université, LMD ou BTS). Il n’a encore fait AUCUNE mini-leçon aujourd’hui : sa bougie du jour est éteinte et sa quête du jour n’est pas faite. Invite-le à venir allumer sa bougie et faire sa quête du jour dans KONAN.';
+  const etudiantSituation = questOnly
+    ? `C’est un ÉTUDIANT (université, LMD ou BTS). Sa bougie est DÉJÀ allumée aujourd’hui (ne dis jamais qu’elle est éteinte), mais il lui reste ${prog.quetesRestantes} quête(s) du jour à finir pour ouvrir son coffre. Invite-le à venir terminer sa quête du jour dans KONAN.`
+    : `C’est un ÉTUDIANT (université, LMD ou BTS). Sa bougie du jour est encore éteinte et sa quête du jour n’est pas faite.${streakNote} Invite-le à venir allumer sa bougie et faire sa quête du jour dans KONAN.`;
   return [
     `Situation : ${ctx.etudiant ? etudiantSituation : situations[ctx.situation] || situations['5_MIN_AVANT']}`,
+    isReminder && prog ? waveNote : '',
     ctx.etudiant
-      ? 'Parle UNIQUEMENT de sa bougie et de sa quête du jour (cite au moins l’une des deux). Ne dis RIEN de son programme du jour : aucune matière, aucune heure, aucune séance, aucun cours, aucun devoir.'
+      ? 'Parle UNIQUEMENT de sa bougie et/ou de sa quête du jour (cite au moins l’une des deux). Ne dis RIEN de son programme du jour : aucune matière, aucune heure, aucune séance, aucun cours, aucun devoir.'
       : homeworkReminder
       ? `L’élève a un ${ctx.urgence.type} de « ${ctx.matiere} » ${quand}. Pousse-le à réviser « ${ctx.matiere} » ce soir (ses mini-leçons du devoir l’attendent dans KONAN). Ne cite aucune autre matière, ni aucune heure.`
       : isReminder
-        ? 'Aucune matière n’est imposée : ne cite AUCUNE matière, ni aucune heure.'
+        ? 'Aucune matière n’est imposée : ne cite AUCUNE matière, ni aucune heure. Parle de sa bougie et/ou de sa quête du jour.'
         : `La séance porte UNIQUEMENT sur « ${ctx.matiere} » : ne cite aucune autre matière.`,
     'Rappel : « historique.rateeHier » parle de la veille ; la séance de la situation est celle d’aujourd’hui.',
     `Contexte de l’élève (JSON) : ${JSON.stringify(ctx)}`,
     angle ? `Angle à utiliser pour CE message : ${angle}.` : '',
     recent.length
-      ? `Derniers messages déjà reçus par l’élève (ne reprends ni leurs phrases, ni leurs titres, ni leurs tournures) : ${JSON.stringify(recent.slice(0, 6))}`
+      ? `Derniers messages déjà reçus par l’élève (tu relances plusieurs fois dans la journée : INTERDICTION de reprendre leurs phrases, leurs titres, leurs idées ou leurs tournures) : ${JSON.stringify(recent.slice(0, 12))}`
       : '',
     // KONAN Plus : ton selon l'objectif de l'élève (12, 16, major), qui passe avant l'angle ci-dessus
     ...goalLines(ctx.objectif, 'notification'),
