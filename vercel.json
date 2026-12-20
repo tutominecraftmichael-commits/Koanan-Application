@@ -3,6 +3,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
+    "api/admin-data.js": { "maxDuration": 60 },
     "api/cron-notifications.js": { "maxDuration": 60 },
     "api/feynman.js": { "maxDuration": 60 },
     "api/exam-sujet.js": { "maxDuration": 300 },

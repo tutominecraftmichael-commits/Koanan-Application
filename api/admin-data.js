@@ -17,6 +17,7 @@ import { initializeApp, getApps, cert } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
 import { loadLocalEnvIfPresent, providedSecret } from './_env.js';
 import { verifyAdminIdToken } from './_firebaseToken.js';
+import { handleMarketingAdminRequest } from './_marketingHandler.js';
 
 function getFirebaseAdmin() {
   loadLocalEnvIfPresent();
@@ -113,6 +114,20 @@ export default async function handler(req, res) {
   }
 
   const { db } = fb;
+
+  // 2b. ROUTE AGENT MARKETING (?scope=marketing ou POST) — reste dans les 12 fonctions Vercel Hobby
+  if (requestUrl.searchParams.get('scope') === 'marketing' || String(req.method || 'GET').toUpperCase() === 'POST') {
+    try {
+      return await handleMarketingAdminRequest({ req, db, sendJson });
+    } catch (err) {
+      console.error('[admin-data:marketing] Erreur :', err);
+      return sendJson(500, {
+        success: false,
+        error: 'MARKETING_INTERNAL_ERROR',
+        message: "Une erreur interne est survenue dans l'Agent Marketing. Réessaie dans un instant.",
+      });
+    }
+  }
 
   // Cache en mémoire pour préserver le quota Firestore (valable 60 secondes sauf si ?force=true)
   const urlObj = new URL(req.url, 'http://localhost');
