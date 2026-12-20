@@ -10,7 +10,7 @@
  */
 
 const STORAGE_KEY = 'konan_calc_sound_muted';
-export const CALC_INTRO_SEEN_KEY = 'konan_calc_intro_seen';
+export const CALC_INTRO_SEEN_KEY = 'konan_calc_intro_seen_v2';
 
 let seenIntroInMemory = false;
 
