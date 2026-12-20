@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom';
 import { Calculator, Check, ChevronRight, Copy, History, Volume2, VolumeX } from 'lucide-react';
 import koneSeriousImg from '../../assets/kone-calculator-serious.png';
+import { CalculatorBootIntro } from './CalculatorBootIntro';
 import { CalculatorDisplay } from './CalculatorDisplay';
 import { CalculatorHistorySheet, type CalcHistoryItem } from './CalculatorHistorySheet';
 import { CalculatorKeypad, type CalcMode } from './CalculatorKeypad';
@@ -32,7 +33,13 @@ import {
   type ExactFraction,
 } from './mathEngine';
 import { shouldShowCalculator, type CalculatorQuestionContext } from './shouldShowCalculator';
-import { calcSound, isCalculatorSoundMuted, setCalculatorSoundMuted } from './soundEngine';
+import {
+  calcSound,
+  hasSeenCalculatorIntro,
+  isCalculatorSoundMuted,
+  markCalculatorIntroSeen,
+  setCalculatorSoundMuted,
+} from './soundEngine';
 import './konanCalculator.css';
 
 export interface KonanCalculatorDrawerProps {
@@ -92,10 +99,37 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
   const [clearSweepNonce, setClearSweepNonce] = useState(0);
   const [resultPopNonce, setResultPopNonce] = useState(0);
 
+  // Séquence d'ouverture unique ("Boot Tech" ~850 ms) : jouée UNE SEULE FOIS dans toute la vie de l'app
+  const [playingBootIntro, setPlayingBootIntro] = useState(false);
+  const [keypadRevealActive, setKeypadRevealActive] = useState(false);
+  const [hasEverBooted, setHasEverBooted] = useState<boolean>(() => hasSeenCalculatorIntro());
+
   // Suivi fluide du geste tactile (ouverture → deltaX > 0, fermeture ← deltaX < 0)
   const [dragOffsetPx, setDragOffsetPx] = useState<number | null>(null);
   const drawerRef = useRef<HTMLElement | null>(null);
   const effectiveOpen = shouldShow && isOpen;
+
+  /** Ouvre le tiroir en appliquant strictement la règle « intro 1 seule fois » (localStorage konan_calc_intro_seen). */
+  const openCalculatorDrawer = useCallback(() => {
+    if (!hasSeenCalculatorIntro()) {
+      // Marque IMMÉDIATEMENT comme vu dès t = 0 ms (même si l'élève ferme, passe ou quitte la leçon)
+      markCalculatorIntroSeen();
+      setHasEverBooted(true);
+      setPlayingBootIntro(true);
+      setKeypadRevealActive(false);
+    } else {
+      setHasEverBooted(true);
+      setPlayingBootIntro(false);
+      calcSound.switchTab();
+    }
+    setIsOpen(true);
+  }, []);
+
+  const closeCalculatorDrawer = useCallback(() => {
+    setPlayingBootIntro(false);
+    setKeypadRevealActive(false);
+    setIsOpen(false);
+  }, []);
 
   // Accessibilité clavier (Échap ferme le tiroir)
   useEffect(() => {
@@ -103,12 +137,12 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         if (showHistory) setShowHistory(false);
-        else setIsOpen(false);
+        else closeCalculatorDrawer();
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [effectiveOpen, showHistory]);
+  }, [effectiveOpen, showHistory, closeCalculatorDrawer]);
 
   // =========================================================================
   // GESTE D'OUVERTURE GLOBAL : GLISSEMENT VERS LA DROITE (→, deltaX > 60px)
@@ -182,8 +216,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
         const dx = endTouch ? endTouch.clientX - startX : 0;
         setDragOffsetPx(null);
         if (dx > SWIPE_THRESHOLD_PX) {
-          calcSound.switchTab();
-          setIsOpen(true);
+          openCalculatorDrawer();
         }
       }
       lockedAxis = null;
@@ -200,7 +233,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
       window.removeEventListener('touchend', onTouchEnd);
       window.removeEventListener('touchcancel', onTouchEnd);
     };
-  }, [shouldShow, effectiveOpen]);
+  }, [shouldShow, effectiveOpen, openCalculatorDrawer]);
 
   // Geste direct sur la languette gauche (tirer vers la droite →)
   const tabTouchRef = useRef<{ startX: number; moved: boolean } | null>(null);
@@ -224,8 +257,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
     tabTouchRef.current = null;
     setDragOffsetPx(null);
     if (!wasMoved || dx > 30) {
-      calcSound.switchTab();
-      setIsOpen(true);
+      openCalculatorDrawer();
     }
   };
 
@@ -261,7 +293,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
     setDragOffsetPx(null);
     if (dx < -SWIPE_THRESHOLD_PX) {
       calcSound.switchTab();
-      setIsOpen(false);
+      closeCalculatorDrawer();
     }
   };
 
@@ -450,10 +482,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
       {!isOpen && !isDragging && (
         <button
           type="button"
-          onClick={() => {
-            calcSound.switchTab();
-            setIsOpen(true);
-          }}
+          onClick={openCalculatorDrawer}
           onTouchStart={onTabTouchStart}
           onTouchMove={onTabTouchMove}
           onTouchEnd={onTabTouchEnd}
@@ -474,7 +503,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
         onClick={() => {
           if (isOpen) {
             calcSound.switchTab();
-            setIsOpen(false);
+            closeCalculatorDrawer();
           }
         }}
         style={{
@@ -505,15 +534,36 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
           paddingBottom: 'max(0.65rem, env(safe-area-inset-bottom, 0px))',
         }}
         className={`fixed top-0 left-0 z-[120] w-[90vw] max-w-[388px] rounded-r-3xl bg-gradient-to-b from-[#0A1128]/96 via-[#0D1630]/96 to-[#0F172A]/98 backdrop-blur-2xl border-r border-y border-[#38BDF8]/30 shadow-[12px_0_40px_rgba(2,6,23,0.75)] flex flex-col px-3 sm:px-4 select-none ${
-          isDragging ? '' : 'konan-calc-drawer-spring'
+          isDragging ? '' : hasEverBooted && !playingBootIntro ? 'konan-calc-drawer-fast' : 'konan-calc-drawer-spring'
         }`}
       >
         {/* Poignée verticale lumineuse cyan centrée sur le BORD DROIT (bord mobile) */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute right-1 top-1/2 -translate-y-1/2 w-1 h-12 rounded-full bg-[#38BDF8]/80 shadow-[0_0_10px_#38BDF8]"
+          className="pointer-events-none absolute right-1 top-1/2 -translate-y-1/2 w-1 h-12 rounded-full bg-[#38BDF8]/80 shadow-[0_0_10px_#38BDF8] z-50"
         />
 
+        {/* Séquence d'ouverture technologique UNIQUE (~850 ms, jouée 1 seule fois grâce à konan_calc_intro_seen) */}
+        {playingBootIntro && (
+          <CalculatorBootIntro
+            muted={muted}
+            imgFailed={imgFailed}
+            fallbackMascot={<KoneSeriousFallbackSvg />}
+            onImgError={() => setImgFailed(true)}
+            onToggleSound={handleToggleSound}
+            onCloseDrawer={() => {
+              calcSound.switchTab();
+              closeCalculatorDrawer();
+            }}
+            onStartExit={() => setKeypadRevealActive(true)}
+            onComplete={() => {
+              setKeypadRevealActive(true);
+              setPlayingBootIntro(false);
+            }}
+          />
+        )}
+
+        <div className={`flex-1 min-h-0 flex flex-col ${keypadRevealActive ? 'konan-calc-keypad-reveal' : ''}`}>
         {/* ===================================================================
             1. EN-TÊTE DU TIROIR (UNE SEULE LIGNE PROPRE)
                Gauche : point rouge corail • Centre : Standard | f(x) • Droite : Son + Koné sérieux IMMOBILE
@@ -524,7 +574,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
             type="button"
             onClick={() => {
               calcSound.switchTab();
-              setIsOpen(false);
+              closeCalculatorDrawer();
             }}
             aria-label="Fermer la calculatrice"
             title="Fermer (ou glisser ←)"
@@ -708,6 +758,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
           onClear={handleClear}
           onEquals={handleEquals}
         />
+        </div>
 
         {/* Mini-panneau superposé d'historique */}
         {showHistory && (

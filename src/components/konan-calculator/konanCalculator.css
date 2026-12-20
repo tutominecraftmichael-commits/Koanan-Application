@@ -84,16 +84,46 @@
 }
 
 .konan-calc-drawer-spring {
-  transition: transform 320ms cubic-bezier(0.22, 1.08, 0.36, 1);
+  transition: transform 300ms cubic-bezier(0.22, 1.08, 0.36, 1);
   will-change: transform;
 }
 
+/* Ouvertures suivantes (~200 ms, directes et fluides sans écran de chargement) */
+.konan-calc-drawer-fast {
+  transition: transform 205ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.konan-calc-led-dot {
+  transition: transform 130ms cubic-bezier(0.2, 1.2, 0.35, 1), opacity 120ms ease-out;
+  will-change: transform, opacity;
+}
+
+.konan-calc-led-halo {
+  transition: transform 160ms cubic-bezier(0.2, 1.15, 0.35, 1), opacity 150ms ease-out;
+  will-change: transform, opacity;
+}
+
+@keyframes konanCalcKeypadReveal {
+  from {
+    opacity: 0.25;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .konan-calc-backdrop-fade {
-  transition: opacity 260ms ease-out;
+  transition: opacity 220ms ease-out;
   will-change: opacity;
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .konan-calc-keypad-reveal {
+    animation: konanCalcKeypadReveal 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
   .konan-calc-node-enter {
     animation: konanCalcNodeEnter 170ms cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
   }
@@ -113,7 +143,10 @@
 
 @media (prefers-reduced-motion: reduce) {
   .konan-calc-drawer-spring,
+  .konan-calc-drawer-fast,
   .konan-calc-backdrop-fade,
+  .konan-calc-led-dot,
+  .konan-calc-led-halo,
   .konan-calc-key {
     transition-duration: 0.01ms !important;
   }
@@ -121,7 +154,8 @@
   .konan-calc-node-enter,
   .konan-calc-result-pop,
   .konan-calc-sweep,
-  .konan-calc-slot-pulse {
+  .konan-calc-slot-pulse,
+  .konan-calc-keypad-reveal {
     animation: none !important;
   }
 }

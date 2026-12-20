@@ -21,6 +21,12 @@ import {
   type CalcDocument,
 } from '../src/components/konan-calculator/mathEngine';
 import { shouldShowCalculator } from '../src/components/konan-calculator/shouldShowCalculator';
+import {
+  CALC_INTRO_SEEN_KEY,
+  __resetIntroMemoryForTests,
+  hasSeenCalculatorIntro,
+  markCalculatorIntroSeen,
+} from '../src/components/konan-calculator/soundEngine';
 import { loadAllCurriculum, getCurriculumChapters } from '../src/lib/curriculum/curriculumRegistry';
 
 function typeDigits(doc: CalcDocument, str: string): CalcDocument {
@@ -233,3 +239,24 @@ assert.equal(
 assert.equal(shouldShowCalculator({ allowCalculator: true, subjectId: 'lmd_droit_penal_affaires', prompt: 'Texte' }), true);
 assert.equal(shouldShowCalculator({ allowCalculator: false, subjectId: 'maths', prompt: 'Calcule 2 + 2' }), false);
 console.log('   OK (détection hybride SEO/Maths/Droit et allowCalculator validés)');
+
+console.log('4) Séquence d’ouverture unique "Boot Tech" (règle stricte 1 seule fois)...');
+{
+  const fakeStore = new Map<string, string>();
+  (globalThis as unknown as { localStorage: unknown }).localStorage = {
+    getItem: (k: string) => fakeStore.get(k) ?? null,
+    setItem: (k: string, v: string) => { fakeStore.set(k, String(v)); },
+    removeItem: (k: string) => { fakeStore.delete(k); },
+  };
+  __resetIntroMemoryForTests();
+
+  assert.equal(hasSeenCalculatorIntro(), false, 'Avant la 1ère ouverture, intro non vue');
+  markCalculatorIntroSeen();
+  assert.equal(fakeStore.get(CALC_INTRO_SEEN_KEY), 'true', 'Doit écrire immédiatement konan_calc_intro_seen=true');
+  assert.equal(hasSeenCalculatorIntro(), true, 'Après démarrage, ne doit plus jamais rejouer');
+
+  // Simule un redémarrage complet de l'application (mémoire vive réinitialisée, localStorage conservé)
+  __resetIntroMemoryForTests();
+  assert.equal(hasSeenCalculatorIntro(), true, 'Même après redémarrage de l’app, l’intro ne se rejoue jamais');
+}
+console.log('   OK (persistance stricte konan_calc_intro_seen=true validée)');
