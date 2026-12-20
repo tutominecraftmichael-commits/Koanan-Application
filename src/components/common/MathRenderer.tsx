@@ -15,12 +15,13 @@ import { renderScene } from '../../lib/scenes/sceneRenderer';
 export { StackedFraction, renderTextWithStackedFractions };
 
 /**
- * Helper qui applique un remplacement regex UNIQUEMENT en dehors des blocs mathématiques ($...$ et $$...$$).
- * Protège les formules déjà balisées contre toute altération accidentelle.
+ * Helper qui applique un remplacement regex UNIQUEMENT en dehors des blocs mathématiques ($...$ et $$...$$)
+ * et des extraits de code informatique entre accents graves (`...`).
+ * Protège les formules déjà balisées et le code informatique (ex. `math.sqrt(2)`) contre toute altération.
  */
 function replaceNotInMath(str: string, regex: RegExp, replacer: (...args: any[]) => string): string {
   if (!str) return '';
-  const subParts = str.split(/(\$\$[\s\S]+?\$\$|\$[^\$\n]+?\$)/g);
+  const subParts = str.split(/(\$\$[\s\S]+?\$\$|\$[^\$\n]+?\$|`[^`\n]+`)/g);
   return subParts
     .map((subChunk, subIdx) => {
       if (subIdx % 2 === 1) return subChunk;
@@ -250,10 +251,86 @@ export function cleanFormulasAndIndices(text: string): string {
     t = replaceNotInMath(t, /\by\s*=\s*0\b/g, () => '$y = 0$');
     t = replaceNotInMath(t, /\(x₀\s*=\s*0,\s*y₀\s*=\s*h\)/g, () => '($x_0 = 0$, $y_0 = h$)');
 
-    // Normes de vecteurs (ex: ||v(t_i)||, ||v(t)||, ||F_{A/B}||)
+    // Normes de vecteurs : ASCII ||v|| et Unicode ‖x‖, ‖x‖₂, ‖x − a‖, ‖h‖²
     t = replaceNotInMath(t, /\|\|\s*([a-zA-Z])(?:\(([a-zA-Z0-9_{}\-+]+)\))?\s*\|\|/g, (_, sym, arg) => {
       return arg ? `$\\|${sym}(${arg})\\|$` : `$\\|${sym}\\|$`;
     });
+    t = replaceNotInMath(
+      t,
+      /‖([^‖\n]{1,28})‖([₀₁₂₃₄₅₆₇₈₉∞]?)([²³⁴]?)/g,
+      (_, inner, sub, sup) => `$\\|${inner.trim()}\\|${sub}${sup}$`,
+    );
+
+    // Dérivées partielles écrites avec ÷ : ∂Fᵢ ÷ ∂xⱼ -> \dfrac{\partial F_i}{\partial x_j}
+    t = replaceNotInMath(
+      t,
+      /∂([a-zA-Z][₀₁₂₃₄₅₆₇₈₉ᵢⱼₙₘₖa-zA-Z0-9]*)\s*÷\s*∂([a-zA-Z][₀₁₂₃₄₅₆₇₈₉ᵢⱼₙₘₖa-zA-Z0-9]*)/g,
+      (_, num, den) => `$\\dfrac{\\partial ${num}}{\\partial ${den}}$`,
+    );
+
+    // Quotient dont le dénominateur est une racine : xy ÷ √(x² + y²) ou a ÷ √5
+    t = replaceNotInMath(
+      t,
+      /([a-zA-Z0-9²³⁴₀₁₂₃₄₅₆₇₈₉]+)\s*÷\s*√\(\s*([^()\n]{1,50})\s*\)/g,
+      (_, num, rad) => `$\\dfrac{${num}}{\\sqrt{${rad}}}$`,
+    );
+    t = replaceNotInMath(
+      t,
+      /([a-zA-Z0-9²³⁴₀₁₂₃₄₅₆₇₈₉]+)\s*÷\s*√(\d+(?:,\d+)?|[a-zA-Z][₀₁₂₃₄₅₆₇₈₉²³]?)/g,
+      (_, num, rad) => `$\\dfrac{${num}}{\\sqrt{${rad}}}$`,
+    );
+
+    // Divisions écrites avec ÷ : transformées en vraies fractions horizontales KaTeX (\dfrac{...}{...})
+    // (ex: 24 ÷ (5 × 5), xy ÷ (x² + y²), (1 ÷ 2), 4 ÷ 5, 1 ÷ k, 10 000 ÷ 250)
+    const DIV_ATOM = String.raw`(?:\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:,\d+)?|\d+(?:,\d+)?(?:[²³⁴]|·10[⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹]+)?|[a-zA-ZΔπΣλμστωρ][a-zA-Z0-9₀₁₂₃₄₅₆₇₈₉²³⁴']{0,4})`;
+    // Parenthèses contenant une fraction simple : (1 ÷ 2) -> \dfrac{1}{2} (sans double parenthèse inutile)
+    t = replaceNotInMath(
+      t,
+      new RegExp(String.raw`\(\s*(${DIV_ATOM})\s*÷\s*(${DIV_ATOM})\s*\)`, 'g'),
+      (_, num, den) => `$\\dfrac{${num.trim()}}{${den.trim()}}$`,
+    );
+    t = replaceNotInMath(
+      t,
+      /\(\s*([^()\n]{1,55})\s*\)\s*÷\s*\(\s*([^()\n]{1,55})\s*\)/g,
+      (_, num, den) => `$\\dfrac{${num.trim()}}{${den.trim()}}$`,
+    );
+    t = replaceNotInMath(
+      t,
+      new RegExp(String.raw`(?<![A-Za-zÀ-ÿ0-9_,])(${DIV_ATOM})\s*÷\s*\(\s*([^()\n]{1,55})\s*\)`, 'g'),
+      (_, num, den) => `$\\dfrac{${num.trim()}}{${den.trim()}}$`,
+    );
+    t = replaceNotInMath(
+      t,
+      new RegExp(String.raw`\(\s*([^()\n]{1,55})\s*\)\s*÷\s*(${DIV_ATOM})(?![A-Za-zÀ-ÿ0-9_,])`, 'g'),
+      (_, num, den) => `$\\dfrac{${num.trim()}}{${den.trim()}}$`,
+    );
+    t = replaceNotInMath(
+      t,
+      new RegExp(String.raw`(?<![A-Za-zÀ-ÿ0-9_,])(${DIV_ATOM})\s*÷\s*(${DIV_ATOM})(?![A-Za-zÀ-ÿ0-9_,])`, 'g'),
+      (_, num, den) => `$\\dfrac{${num.trim()}}{${den.trim()}}$`,
+    );
+
+    // Racines carrées écrites en mots (« racine de (u1² + u2²) »), en code brut (« sqrt(...) ») ou en Unicode (« √(...) », « √5 »)
+    t = replaceNotInMath(
+      t,
+      /\bracine\s+(?:carr[ée]e\s+)?de\s*\(\s*([^()\n]{1,60})\s*\)/gi,
+      (_, inner) => `$\\sqrt{${inner.trim()}}$`,
+    );
+    t = replaceNotInMath(
+      t,
+      /(?<![A-Za-zÀ-ÿ0-9_.])\bsqrt\(\s*([^()\n]{1,60})\s*\)/g,
+      (_, inner) => `$\\sqrt{${inner.trim()}}$`,
+    );
+    t = replaceNotInMath(
+      t,
+      /√\(\s*([^()\n]{1,60})\s*\)/g,
+      (_, inner) => `$\\sqrt{${inner.trim()}}$`,
+    );
+    t = replaceNotInMath(
+      t,
+      /√(\d+(?:,\d+)?|[a-zA-Z](?:[₀₁₂₃₄₅₆₇₈₉]|²|³)?)(?![A-Za-zÀ-ÿ0-9_(])/g,
+      (_, inner) => `$\\sqrt{${inner}}$`,
+    );
 
     // Fonctions avec variables ou indices (ex: v(t_i), v(t), v(t_1))
     t = replaceNotInMath(t, /\bv\((t_?[i0-9]?)\)/g, (_, arg) => `$v(${arg})$`);
@@ -519,6 +596,8 @@ export function sanitizeFormulaForKatex(raw: string): string {
   s = s.replace(/⟹/g, '\\Longrightarrow ').replace(/⟺/g, '\\iff ').replace(/⟶/g, '\\longrightarrow ');
   s = s.replace(/↓/g, '\\downarrow ').replace(/↑/g, '\\uparrow ').replace(/∑/g, '\\sum ').replace(/∅/g, '\\emptyset ');
   s = s.replace(/∩/g, '\\cap ').replace(/∪/g, '\\cup ').replace(/÷/g, '\\div ').replace(/°/g, '^{\\circ}');
+  s = s.replace(/‖/g, '\\|').replace(/∂/g, '\\partial ').replace(/∇/g, '\\nabla ');
+  s = s.replace(/⟨/g, '\\langle ').replace(/⟩/g, '\\rangle ').replace(/ᵀ/g, '^{\\top}');
 
   // Phrases avec égalité littérale en français (ex: Nombre de protons = Nombre d'électrons)
   if (/^[A-Za-zÀ-ÿ\s'()-]+\s*=\s*[A-Za-zÀ-ÿ\s'()-]+$/.test(s) && !s.includes('\\')) {
@@ -647,12 +726,16 @@ export function sanitizeFormulaForKatex(raw: string): string {
   // Indice de plusieurs lettres sans accolades (U_AK -> U_{AK}, m_atome -> m_{atome}) ; jamais H_3O ni C_1V_1
   s = s.replace(/_([A-Za-zÀ-ÖØ-öø-ÿ]{2,})(?![_^{A-Za-zÀ-ÖØ-öø-ÿ])/g, '_{$1}');
 
-  // 9. Racines carrées
+  // 9. Racines carrées (y compris questions à trous « ___ » : √(k / ___) -> \sqrt{\frac{k}{\underline{\phantom{xx}}}})
+  s = s.replace(/\\sqrt\{\s*([a-zA-Z0-9]+)\s*\/\s*_{2,}\s*\}/g, '\\sqrt{\\frac{$1}{\\underline{\\phantom{xx}}}}');
+  s = s.replace(/\\sqrt\{\s*_{2,}\s*\/\s*([a-zA-Z0-9]+)\s*\}/g, '\\sqrt{\\frac{\\underline{\\phantom{xx}}}{$1}}');
   s = s.replace(/√\(([^)]+)\)/g, '\\sqrt{$1}');
   s = s.replace(/√([a-zA-Z0-9]+)/g, '\\sqrt{$1}');
   // √(a / b) -> racine d'une vraie fraction ; √a / √b -> fraction de racines
   s = s.replace(/\\sqrt\{\s*([a-zA-Z0-9]+)\s*\/\s*([a-zA-Z0-9]+)\s*\}/g, '\\sqrt{\\frac{$1}{$2}}');
   s = s.replace(/\\sqrt\{([^{}]+)\}\s*\/\s*\\sqrt\{([^{}]+)\}/g, '\\frac{\\sqrt{$1}}{\\sqrt{$2}}');
+  // Trous « ___ » restants dans une formule : ligne vierge propre en KaTeX (évite l'erreur de double indice)
+  s = s.replace(/_{2,}/g, '\\underline{\\phantom{xx}}');
 
   // 10. Vraies fractions horizontales de manuel scolaire (\frac{...}{...})
   // 10.1 Parenthèses complexes : (A) / (B) ou (A) / B ou A / (B)
@@ -1097,7 +1180,7 @@ export const VisualSchemaRenderer: React.FC<VisualSchemaProps> = ({ schema, clas
     <div className={`p-4 rounded-2xl bg-white dark:bg-slate-900 border-2 border-indigo-200/80 dark:border-indigo-500/30 shadow-xs space-y-2.5 my-3 ${className}`}>
       {schema.title && (
         <div className="flex items-center justify-between text-xs font-black uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
-          <span>{isScene ? 'Illustration' : 'Figure / Support Visuel'} : {schema.title}</span>
+          <span>{isScene ? 'Illustration' : 'Figure / Support Visuel'} : <MathRenderer text={schema.title} /></span>
           <span className="text-[10px] px-2 py-0.5 rounded-md bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
             {isScene
               ? 'Dessin'
@@ -1141,7 +1224,7 @@ export const VisualSchemaRenderer: React.FC<VisualSchemaProps> = ({ schema, clas
         </div>
       )}
       {schema.imageSrc && schema.caption && (
-        <p className="text-xs sm:text-[13px] text-slate-600 dark:text-slate-400 leading-snug">{schema.caption}</p>
+        <p className="text-xs sm:text-[13px] text-slate-600 dark:text-slate-400 leading-snug"><MathRenderer text={schema.caption} /></p>
       )}
 
       {/* Figures dessinées « au feutre » (courbes exactes calculées par le code) */}
@@ -1201,7 +1284,7 @@ export const VisualSchemaRenderer: React.FC<VisualSchemaProps> = ({ schema, clas
 
       {schema.caption && (
         <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium italic text-center">
-          {schema.caption}
+          <MathRenderer text={schema.caption} />
         </p>
       )}
     </div>

@@ -148,7 +148,7 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
               "1,5 A"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "I est la racine carrée de 540 divisé par (20 × 300), soit la racine de 0,09 : I = 0,3 A."
+            "explanation": "$I = \\sqrt{\\dfrac{540}{20 \\times 300}} = \\sqrt{0{,}09} = 0{,}3\\text{ A}$."
           }
         },
         {
@@ -265,7 +265,7 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
             "1,5 A"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "I est la racine carrée de 540 divisé par (20 × 300), soit la racine de 0,09 : I = 0,3 A."
+          "explanation": "$I = \\sqrt{\\dfrac{540}{20 \\times 300}} = \\sqrt{0{,}09} = 0{,}3\\text{ A}$."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q6",

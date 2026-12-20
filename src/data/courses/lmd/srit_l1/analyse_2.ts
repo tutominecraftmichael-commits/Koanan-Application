@@ -59,7 +59,7 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         keyRule:
           'Si une fonction $f$ admet un $DL_n(0)$, sa partie régulière polynomiale est unique : si $f$ est paire, elle ne contient que des puissances paires ; si $f$ est impaire, elle ne contient que des puissances impaires.',
         workedExample: {
-          title: 'Développement limité à l’ordre 3 en 0 de f(x) = sqrt(1 + x)',
+          title: 'Développement limité à l’ordre 3 en 0 de $f(x) = \\sqrt{1 + x}$',
           statement:
             'Déterminer le développement limité à l’ordre 3 au voisinage de $0$ de $f(x) = \\sqrt{1 + x} = (1+x)^{1/2}$.',
           methodSteps: [
@@ -210,7 +210,7 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             formula: {
               name: 'Développement binomial généralisé en 0',
               formula: '(1+x)^\\alpha = 1 + \\alpha x + \\frac{\\alpha(\\alpha-1)}{2!}x^2 + \\frac{\\alpha(\\alpha-1)(\\alpha-2)}{3!}x^3 + o(x^3)',
-              note: 'En particulier : 1/sqrt(1+x) = 1 - (1/2)x + (3/8)x^2 - (5/16)x^3 + o(x^3).',
+              note: 'En particulier : $\\dfrac{1}{\\sqrt{1+x}} = 1 - \\dfrac{1}{2}x + \\dfrac{3}{8}x^2 - \\dfrac{5}{16}x^3 + o(x^3)$.',
             },
             keyRule:
               'Mémorisez par cœur les trois premiers termes de $\\sqrt{1+x} = 1 + \\frac{x}{2} - \\frac{x^2}{8} + o(x^2)$ et $\\frac{1}{\\sqrt{1+x}} = 1 - \\frac{x}{2} + \\frac{3x^2}{8} + o(x^2)$.',
