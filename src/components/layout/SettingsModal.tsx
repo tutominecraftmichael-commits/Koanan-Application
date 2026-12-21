@@ -480,7 +480,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 {onSetAdminTier
                   ? 'Tu ne paies pas : passe de Pro à Plus pour voir l’application exactement comme un élève de chaque formule.'
                   : currentPlan === 'free'
-                  ? 'Devoirs au format officiel, énergie illimitée, méthodes Feynman et Time Blocking : découvre KONAN Pro.'
+                  ? 'Devoirs au format officiel corrigés sur 20, KONE tuteur IA (30 messages/jour) et méthode Feynman à l’oral : découvre KONAN Pro.'
                   : 'Retrouve ton abonnement et prolonge-le quand tu veux : les jours restants sont conservés.'}
               </p>
               {/* Compte administrateur : il ne paie pas, il choisit la formule à essayer */}

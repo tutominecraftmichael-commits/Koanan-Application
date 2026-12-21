@@ -79,7 +79,7 @@ export const ProFeatureModal: React.FC<ProFeatureModalProps> = ({
           </h3>
 
           <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            {featureDescription || "Cette fonctionnalité avancée fait partie intégrante de Konan Pro. Profitez de la version PRO ouverte pour réorganiser votre emploi du temps et synchroniser vos rappels d'étude."}
+            {featureDescription || "Cette fonctionnalité fait partie de KONAN Pro. Débloque la préparation aux devoirs corrigés sur 20, KONE tuteur IA et la méthode Feynman à l’oral."}
           </p>
         </div>
 
@@ -87,15 +87,15 @@ export const ProFeatureModal: React.FC<ProFeatureModalProps> = ({
         <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-100 dark:border-slate-800/80 space-y-2 text-xs">
           <div className="flex items-center gap-2 text-slate-700 dark:text-slate-300">
             <Check className="w-3.5 h-3.5 text-slate-900 dark:text-white shrink-0" />
-            <span>Méthodes exclusives (Feynman, Time Blocking, Multi-méthodes)</span>
+            <span>Préparation aux devoirs : sujets de 2 h corrigés sur 20</span>
           </div>
           <div className="flex items-center gap-2 text-slate-700 dark:text-slate-300">
             <Check className="w-3.5 h-3.5 text-slate-900 dark:text-white shrink-0" />
-            <span>Surpondération automatique des devoirs et examens</span>
+            <span>KONE, ton tuteur IA (« Je ne comprends pas ») : 30 messages / jour</span>
           </div>
           <div className="flex items-center gap-2 text-slate-700 dark:text-slate-300">
             <Check className="w-3.5 h-3.5 text-slate-900 dark:text-white shrink-0" />
-            <span>Export et rappels automatiques Google Agenda</span>
+            <span>Méthode Feynman à l’oral (3 / jour) et imports d’emploi du temps illimités</span>
           </div>
         </div>
 
