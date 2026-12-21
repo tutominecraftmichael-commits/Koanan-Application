@@ -8,6 +8,7 @@ import React, { useEffect, useState } from 'react';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { CandleIcon } from './CandleIcon';
 import { LookingPlush } from '../landing/film/LookingPlush';
+import { SantaKone } from './SantaKone';
 import { dayPhaseAt, greetingAt, type DayPhase } from '../../lib/dayPhase';
 import { isSnowSeason, SnowCap, SnowFall } from '../../components/konan-holiday-event/HolidaySnow';
 type SkyKind = DayPhase;
@@ -144,8 +145,8 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
 
       {/* Fêtes : flocons qui tombent dans le ciel */}
       {snow && <SnowFall count={18} />}
-      {/* La peluche KONAN, posée sur l'horizon, qui suit le doigt des yeux */}
-      <div className="absolute -bottom-1 right-0"><LookingPlush size={128} /></div>
+      {/* La peluche KONÉ, posée sur l'horizon, qui suit le doigt des yeux ; pendant les Fêtes, en Père Noël qui fait coucou */}
+      <div className="absolute -bottom-1 right-0">{snow ? <SantaKone size={128} /> : <LookingPlush size={128} />}</div>
     </section>
     </div>
   );

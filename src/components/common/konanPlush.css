@@ -30,8 +30,8 @@
 .kp--tier-strike .kp-body { animation-duration: 5.2s; }
 .kp--tier-strike.kp--ringed .kp-stage--bust { box-shadow: 0 0 0 3px #fff, 0 8px 22px rgba(153, 27, 27, 0.55); }
 .dark .kp--tier-strike.kp--ringed .kp-stage--bust { box-shadow: 0 0 0 3px #0f172a, 0 0 0 5px rgba(185, 28, 28, 0.8), 0 10px 26px rgba(0, 0, 0, 0.65); }
-.kp-body { position: absolute; inset: 0; transform-origin: 50% 92%; animation: kp-breathe 3.2s ease-in-out infinite; }
-@keyframes kp-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.008, 1.018); } }
+/* Fondateur 2026-12-21 : les personnages ne respirent plus (nulle part). Les gestes en images restent. */
+.kp-body { position: absolute; inset: 0; transform-origin: 50% 92%; }
 
 /* Images du geste : la nouvelle apparaît en fondu (70 ms) PAR-DESSUS la précédente, qui reste opaque dessous
    le temps du fondu : la peluche ne devient jamais transparente, et le mouvement reste fluide. */
