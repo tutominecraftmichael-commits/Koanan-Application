@@ -21,6 +21,7 @@ import { paymentsEnabled } from './_subscriptionRules.js';
 import { isOutsideCI, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
 import { isRealAudio, isRealImage } from './_fileCheck.js';
+import { cleanTutorText, englishExpected } from './_aiText.js';
 
 export const TUTOR_DAILY_LIMIT = 30;
 // KONAN Plus (étape 2, 2026-11-23) : KONE presque sans limite, photo de l'exercice et question à l'oral.
@@ -248,7 +249,10 @@ export function buildTutorSystem(ctx, memory = null, nowMs = Date.now()) {
       ? '- RESPECTE STRICTEMENT LE MODE SERVICE MINIMUM : 2 à 3 phrases maximum au total, ton sec mais taquin, un tout petit indice seulement, et refus net si l’élève insiste ou redemande plus de détails.'
       : '- Messages COURTS : 120 mots au plus (sauf résumé final), des paragraphes de 1 à 3 phrases, des listes « - » si utile. Tutoiement, jamais de méchanceté.',
     '- Aucune formule genrée (pas de « mon grand », « ma grande », « mon petit »), aucun accord qui désigne l’élève au masculin ou au féminin.',
-    '- Formules et calculs en LaTeX entre $…$ (ex. $\\frac{a}{b}$, $x^2$, $\\vec{AB}$). Jamais de bloc de code.',
+    '- Formules et calculs en LaTeX entre $…$ (ex. $\\frac{a}{b}$, $x^2$, $\\vec{AB}$). Jamais de bloc de code, de Markdown « ``` », de JSON ni de \\( \\) ou \\[ \\] dans ton message.',
+    englishExpected(ctx.matiere)
+      ? '- Langue : tu expliques en français ; les mots et phrases d’anglais étudiés sont permis.'
+      : '- Langue : tu écris UNIQUEMENT en français, jamais un mot ou une phrase d’anglais (pas de « Let’s », « Step », « Check », « So »…), et jamais tes notes pour toi-même.',
     '- Tu EXPLIQUES mais tu ne fais JAMAIS un devoir, une interrogation ou un exposé à sa place : s’il colle un exercice à rendre, aide-le à trouver la méthode étape par étape et laisse-le calculer.',
     '- S’il parle d’autre chose que les études, ramène-le gentiment vers ses cours en une phrase.',
     '- S’il exprime une détresse (violence, idées noires), réponds avec douceur et invite-le à parler tout de suite à un adulte de confiance (parent, professeur, éducateur).',
@@ -423,7 +427,10 @@ export async function askTutor(apiKey, ctx, contents, { totalMs = 55_000, memory
         },
       });
       const reply = parseTutorReply(response.text);
-      if (reply) return { ...reply, model };
+      // Fondateur 2026-12-21 : jamais d'anglais (brouillon de l'IA) ni de code dans le message de KONE.
+      // Message entièrement en anglais ou vide après nettoyage → modèle suivant.
+      const texte = reply ? cleanTutorText(reply.texte, { keepEnglish: englishExpected(ctx.matiere) }) : '';
+      if (reply && texte.length >= 2) return { ...reply, texte, model };
       lastErr = new Error('BAD_AI_ANSWER');
     } catch (e) {
       lastErr = e;

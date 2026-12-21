@@ -1022,6 +1022,20 @@ export const SmartKeyFormulaBox: React.FC<SmartKeyFormulaBoxProps> = ({
   );
 };
 
+/**
+ * Formules cassées par une ancienne lecture du JSON de l'IA (sujets générés avant le 2026-12-21, gardés sur
+ * le téléphone) : « \frac » y était devenu « saut de page + rac », « \times » « tabulation + imes »…
+ * On remet la barre : l'élève ne voit plus « rac{1}{2} imes 3 ». Même règle que api/_aiText.js.
+ */
+export function restoreLatexControls(t: string): string {
+  if (!/[\u0008\u000C\t\r]/.test(t)) return t;
+  return t
+    .replace(/\u000C(?=[a-zA-Z])/g, '\\f')
+    .replace(/\u0008(?=[a-zA-Z])/g, '\\b')
+    .replace(/\t(?=(?:imes|ext|extbf|heta|an|au|o|op|riangle|ilde)\b)/g, '\\t')
+    .replace(/\r(?=(?:ight|ho|angle|m|ceil|floor|ightarrow)\b)/g, '\\r');
+}
+
 export interface MathRendererProps {
   text: string;
   className?: string;
@@ -1038,7 +1052,7 @@ export const MathRenderer: React.FC<MathRendererProps> = ({ text, className = ''
     if (!text) return null;
 
     // Prétraitement intelligent pour éliminer tout '_' ou '/' dans les notations
-    const pretreated = cleanFormulasAndIndices(text);
+    const pretreated = cleanFormulasAndIndices(restoreLatexControls(text));
 
     // Détection de délimiteurs de formules ($...$, $$...$$, \[...\], \(...\))
     const hasMathDelimiters = /(\$\$[\s\S]+?\$\$|\$[^\$\n]+?\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\))/.test(pretreated);

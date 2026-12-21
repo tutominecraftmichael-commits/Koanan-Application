@@ -5,6 +5,7 @@
 import { loadLocalEnvIfPresent } from './_env.js';
 import { isAdminPayload, verifyFirebaseIdToken } from './_firebaseToken.js';
 import { paymentsEnabled } from './_subscriptionRules.js';
+import { parseAiJson, protectLatexEscapes, restoreLatexControls } from './_aiText.js';
 
 export const MODELS = ['gemini-3.5-flash', 'gemini-3.5-flash-lite'];
 
@@ -150,20 +151,8 @@ export function classifyAiError(e) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-/**
- * JSON de l'IA. Gemini écrit souvent le LaTeX sans doubler les barres (« \vec », « \frac ») : JSON invalide.
- * En cas d'échec seulement, on double toute barre qui n'ouvre pas un vrai échappement : \" \\ \/ \uXXXX,
- * et \n \r \t quand ils ne sont pas suivis d'une minuscule (\neq, \right, \times restent du LaTeX).
- */
-export function parseAiJson(text) {
-  try {
-    return JSON.parse(text);
-  } catch (e) {
-    const repaired = text.replace(/\\(?:(\\|"|\/|u[0-9a-fA-F]{4}|[nrt](?![a-z]))|(.))/gs, (m, keep, bad) => (keep !== undefined ? m : `\\\\${bad}`));
-    if (repaired === text) throw e;
-    return JSON.parse(repaired);
-  }
-}
+// JSON de l'IA : LaTeX protégé avant la lecture (« \frac » n'est plus lu « saut de page + rac »), voir _aiText.js
+export { parseAiJson, protectLatexEscapes, restoreLatexControls };
 
 /**
  * Demande une réponse JSON à Gemini et la valide avec `clean`. Pour ne pas laisser l'élève sur une erreur :
