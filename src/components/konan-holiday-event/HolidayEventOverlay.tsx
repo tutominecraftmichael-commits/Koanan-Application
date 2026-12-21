@@ -110,7 +110,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
     document.addEventListener('visibilitychange', play);
     return () => { document.removeEventListener('visibilitychange', play); stopHolidayMusic(); };
   }, [isOpen]);
-  useEffect(() => { setHolidayMusicLevel(inGame ? 0.45 : 1); }, [inGame]);
+  useEffect(() => { setHolidayMusicLevel(inGame ? 0.7 : 1.6); }, [inGame]);
   const toggleMute = () => { const m = !muted; setRaceMuted(m); setMuted(m); if (!m) { unlockRaceAudio(); startHolidayMusic(); } };
 
   useEffect(() => {

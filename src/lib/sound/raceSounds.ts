@@ -174,10 +174,9 @@ export function intensifyRaceMusic(): void { music.intense = true; music.bpm = 1
 export function stopRaceMusic(): void { music.on = false; clearInterval(music.timer); }
 
 /* ---------------------------------------------------------------------------------------------
- * Musique de l'Événement Fêtes (2026-12-21) : petite valse de boîte à musique, composée pour KONAN.
- * Couplet en la mineur (doux, un peu triste : la nostalgie des fêtes), refrain en do majeur (joyeux,
- * grelots légers), puis retour au couplet. Basse douce, nappe d'accords, cloches avec réverbération.
- * Boucle d'environ 34 s ; coupée avec le bouton son de l'événement et le « son coupé » de l'appli.
+ * Musique de l'Événement Fêtes (2026-12-21) : mélodie de boîte à musique composée pour KONAN.
+ * Couplet en la mineur (doux, un peu triste : la nostalgie des fêtes), refrain en do majeur (joyeux),
+ * jouée en remix pop (voir plus bas). Boucle d'environ 33 s ; coupée avec le bouton son de l'événement et le « son coupé » de l'appli.
  * --------------------------------------------------------------------------------------------- */
 let holVerbNode: ConvolverNode | null = null;
 let holVerbOut: GainNode | null = null;
@@ -206,7 +205,7 @@ const XM_CHORDS: { root: number; notes: number[] }[] = [
   { root: 48, notes: [55, 60, 64] }, { root: 43, notes: [55, 59, 62] }, { root: 45, notes: [57, 60, 64] }, { root: 41, notes: [57, 60, 65] },
   { root: 48, notes: [55, 60, 64] }, { root: 43, notes: [55, 59, 62] }, { root: 41, notes: [57, 60, 65] }, { root: 40, notes: [56, 59, 64] },
 ];
-const xmas = { on: false, next: 0, step: 0, timer: 0 as unknown as ReturnType<typeof setInterval>, level: 1 };
+const xmas = { on: false, next: 0, step: 0, timer: 0 as unknown as ReturnType<typeof setInterval>, level: 1.6 };
 
 function musicBox(m: number, t: number, v: number): void {
   const f = N(m);
@@ -215,34 +214,82 @@ function musicBox(m: number, t: number, v: number): void {
   voice({ f: f * 4.01, t, a: 0.002, d: 0.12, v: v * 0.1, holiday: true });
 }
 
+/*
+ * REMIX (fondateur, 2026-12-21 : « un remix, plus entraînant ») : la même mélodie de boîte à musique,
+ * passée en 4/4 sur un rythme pop de Noël (132 bpm). Intro de 2 mesures (accords plaqués + grelots),
+ * couplet en la mineur allégé (grosse caisse, claquement doux, grelots), montée de cloches, puis refrain
+ * en do majeur à fond (claps sur 2 et 4, grelots en continu, accords plaqués « pa-pa-pa », basse qui marche,
+ * cymbale à l'entrée). Rien n'est repris d'une chanson existante : mélodie et arrangement KONAN.
+ */
+// Place des 6 croches de la valse dans une mesure de 8 croches (la 1re note est tenue : rythme syncopé)
+const REMIX_POS = [0, -1, 3, 4, 6, 7];
+const XM_INTRO: { root: number; notes: number[] }[] = [{ root: 48, notes: [60, 64, 67] }, { root: 43, notes: [59, 62, 67] }];
+
+function kick(t: number, v = 0.42): void { voice({ f: 150, f2: 46, t, a: 0.002, d: 0.24, v, holiday: true }); }
+function clap(t: number, v = 0.16): void {
+  noise({ t, d: 0.1, v, type: 'bandpass', f: 1700, q: 1.2, holiday: true });
+  noise({ t: t + 0.012, d: 0.14, v: v * 0.7, type: 'bandpass', f: 2200, q: 1, holiday: true });
+}
+function bells(t: number, v: number): void { noise({ t, d: 0.06, v, type: 'highpass', f: 7200, holiday: true }); }
+function stab(notes: number[], t: number, v: number): void {
+  notes.forEach((n) => {
+    voice({ type: 'triangle', f: N(n), t, a: 0.004, d: 0.2, v, holiday: true });
+    voice({ f: N(n + 12), t, a: 0.003, d: 0.14, v: v * 0.45, holiday: true });
+  });
+}
+
 /** Lance la musique des Fêtes (à appeler après un toucher de l'élève). */
 export function startHolidayMusic(): void {
   const c = ac(); if (!c || !hol || xmas.on) return;
   xmas.on = true;
   hol.gain.cancelScheduledValues(c.currentTime);
-  hol.gain.setTargetAtTime(xmas.level, c.currentTime, 0.6);
+  hol.gain.setTargetAtTime(xmas.level, c.currentTime, 0.4);
   xmas.step = 0;
-  xmas.next = c.currentTime + 0.15;
-  const eighth = 60 / 84 / 2;
+  xmas.next = c.currentTime + 0.12;
+  const eighth = 60 / 132 / 2;
+  const introSteps = XM_INTRO.length * 8;
   xmas.timer = setInterval(() => {
     if (!ctx) return;
     while (xmas.next < ctx.currentTime + 0.2) {
       const t = xmas.next - ctx.currentTime;
-      const bar = Math.floor(xmas.step / 6) % XM_MEL.length;
-      const s = xmas.step % 6;
-      const ch = XM_CHORDS[bar];
-      const chorus = bar >= 8;
-      if (s === 0) {
-        voice({ type: 'triangle', f: N(ch.root), t, a: 0.02, d: 1.9, v: 0.13, holiday: true });
-        ch.notes.forEach((n) => voice({ f: N(n), t, a: 0.35, d: 2.1, v: 0.022, rev: 0.5, holiday: true }));
-        if (chorus && bar % 2 === 0) noise({ t, d: 0.3, v: 0.025, type: 'highpass', f: 7500, holiday: true });
+      const step = xmas.step;
+      const s = step % 8;
+      if (step < introSteps) {
+        // Intro : accords plaqués sur chaque temps, grelots qui montent
+        const ch = XM_INTRO[Math.floor(step / 8)];
+        if (s % 2 === 0) stab(ch.notes, t, s === 0 ? 0.04 : 0.03);
+        if (s === 0) voice({ type: 'triangle', f: N(ch.root), t, a: 0.01, d: 0.7, v: 0.14, holiday: true });
+        bells(t, 0.015 + (step / introSteps) * 0.03);
+        if (step === introSteps - 2) [84, 88, 91, 96].forEach((m, i) => musicBox(m, t + i * 0.055, 0.05));
+      } else {
+        const bar = Math.floor((step - introSteps) / 8) % XM_MEL.length;
+        const ch = XM_CHORDS[bar];
+        const chorus = bar >= 8;
+        // Batterie
+        if (s === 0 || s === 4) kick(t, chorus ? 0.46 : 0.34);
+        if (chorus && s === 7 && bar % 2 === 1) kick(t, 0.22);
+        if (s === 2 || s === 6) { if (chorus) clap(t); else if (s === 6) clap(t, 0.07); }
+        if (chorus) bells(t, s % 2 ? 0.05 : 0.03); else if (s % 2) bells(t, 0.028);
+        if (chorus && bar === 8 && s === 0) noise({ t, d: 1.4, v: 0.07, type: 'highpass', f: 4500, holiday: true });
+        // Basse qui marche : fondamentale / quinte (croches au refrain)
+        const root = N(ch.root);
+        if (chorus) { if (s % 2 === 0) voice({ type: 'triangle', f: s === 4 ? root * 1.5 : s === 6 ? root * 2 : root, t, a: 0.005, d: 0.2, v: 0.16, holiday: true }); }
+        else if (s === 0 || s === 4) voice({ type: 'triangle', f: s === 4 ? root * 1.5 : root, t, a: 0.01, d: 0.5, v: 0.14, holiday: true });
+        // Accords : nappe au couplet, « pa-pa-pa » plaqués au refrain
+        if (chorus) { if (s === 2 || s === 4 || s === 6) stab(ch.notes, t, 0.03); }
+        else if (s === 0) ch.notes.forEach((n) => voice({ f: N(n), t, a: 0.25, d: 1.6, v: 0.022, rev: 0.5, holiday: true }));
+        // Montée de cloches à la fin du couplet, juste avant le refrain
+        if (bar === 7 && s === 4) [76, 79, 81, 84, 88].forEach((m, i) => musicBox(m, t + i * 0.07, 0.055));
+        // Mélodie : la boîte à musique, doublée d'un petit synthé lumineux au refrain
+        const k = REMIX_POS.indexOf(s);
+        const m = k >= 0 ? XM_MEL[bar][k] : 0;
+        if (m) {
+          musicBox(m, t, chorus ? 0.095 : 0.085);
+          if (chorus) voice({ type: 'square', f: N(m), t, a: 0.01, d: 0.3, v: 0.022, filter: { f: 2600 }, rev: 0.3, holiday: true });
+        }
       }
-      if (s === 2 || s === 4) voice({ f: N(ch.notes[s === 2 ? 1 : 2] + 12), t, a: 0.004, d: 0.55, v: 0.03, rev: 0.4, holiday: true });
-      if (chorus && (s === 3 || s === 5)) noise({ t, d: 0.06, v: 0.018, type: 'highpass', f: 8000, holiday: true });
-      const m = XM_MEL[bar][s];
-      if (m) musicBox(m, t, chorus ? 0.1 : 0.085);
       xmas.next += eighth;
-      xmas.step++;
+      xmas.step = step + 1 >= introSteps + XM_MEL.length * 8 ? introSteps : step + 1; // boucle sans réjouer l'intro
     }
   }, 30);
 }
