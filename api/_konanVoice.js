@@ -232,6 +232,9 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
       } : null);
   const effectiveSerie = progression ? Math.max(serie, progression.serieBougie) : serie;
 
+  const todayYmd = ymdIn(now, tz);
+  const feteDuJour = todayYmd === '2026-12-25' ? 'noel' : todayYmd === '2027-01-01' ? 'nouvel_an' : null;
+
   if (etudiant) {
     // Étudiant : bougie et quête seulement, rien sur le programme du jour (ni matière, ni heure, ni devoir)
     return {
@@ -247,6 +250,7 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
       historique: { valideesSur3Jours, rateesSur3Jours: 0, rateeHier: false, serie: effectiveSerie, dernierTravail: null },
       urgence: null,
       moment: momentOfDay(localHour),
+      ...(feteDuJour ? { feteDuJour } : {}),
       ...(progression ? { progression } : {}),
     };
   }
@@ -262,6 +266,7 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
     historique: { valideesSur3Jours, rateesSur3Jours, rateeHier: rateesHier > 0, serie: effectiveSerie, dernierTravail },
     urgence,
     moment: momentOfDay(localHour),
+    ...(feteDuJour ? { feteDuJour } : {}),
     ...(progression ? { progression } : {}),
   };
 }
@@ -461,6 +466,21 @@ const BANK = {
       'Ne laisse pas ta quête du jour à moitié faite ce soir : boucle-la maintenant et récupère ta récompense.',
     ],
   },
+  // Notifications spéciales 25 décembre (Noël) et 1er janvier (Nouvel An 2027) — compatibles étudiant & lycéen
+  rappelNoel: {
+    titles: ['Joyeux Noël ! 🎄', '{prenom}, bonne fête de Noël 🎄', 'Noël sur KONAN ✨'],
+    bodies: [
+      'Bonne fête de Noël ! Valide quelques questions rapides pour allumer ta bougie et ta quête, puis va bien fêter.',
+      '{prenom}, joyeux Noël ! Allume ta bougie et avance ta quête en 5 minutes, ensuite profite à fond de ta journée.',
+    ],
+  },
+  rappelNouvelAn: {
+    titles: ['Bonne année 2027 ! 🎉', '{prenom}, bonne année 2027 ✨', 'Bienvenue en 2027 🎉'],
+    bodies: [
+      'Bonne année 2027 ! Allume ta première bougie de l’année et valide ta quête, puis profite de ta journée.',
+      '{prenom}, bonne année 2027 ! Une petite série rapide pour lancer ta bougie et ta quête, et c’est parti.',
+    ],
+  },
   // Rappel du soir à J-3, J-2, J-1 d'un devoir de « Mes devoirs » ({quand} = « demain », « dans 3 jours »)
   rappelDevoir: {
     titles: [
@@ -512,7 +532,9 @@ export function fallbackMessage(ctx, seed = '', recent = []) {
   // Rappel du soir avec un devoir proche : phrases qui parlent du devoir
   const homeworkReminder = kind === 'rappel' && ctx.urgence && !ctx.etudiant && !isUrgent;
   let set;
-  if (homeworkReminder) set = BANK.rappelDevoir;
+  if (kind === 'rappel' && ctx.feteDuJour === 'noel') set = BANK.rappelNoel;
+  else if (kind === 'rappel' && ctx.feteDuJour === 'nouvel_an') set = BANK.rappelNouvelAn;
+  else if (homeworkReminder) set = BANK.rappelDevoir;
   else if (isUrgent) set = BANK.rappelUrgenceSoir;
   else if (questOnly) set = BANK.rappelQueteSeule;
   else if (ctx.etudiant) set = BANK.rappelEtudiant;
@@ -618,6 +640,11 @@ export function buildKonanPrompt(ctx, { angle = '', recent = [] } = {}) {
     : `C’est un ÉTUDIANT (université, LMD ou BTS). Sa bougie du jour est encore éteinte et sa quête du jour n’est pas faite.${streakNote} Invite-le à venir allumer sa bougie et faire sa quête du jour dans KONAN.`;
   return [
     `Situation : ${ctx.etudiant ? etudiantSituation : situations[ctx.situation] || situations['5_MIN_AVANT']}`,
+    ctx.feteDuJour === 'noel'
+      ? 'JOUR SPÉCIAL : c’est le 25 décembre (Noël) ! Souhaite joyeux Noël chaleureusement et invite-le à valider quelques questions rapides (bougie / quête) avant d’aller bien fêter.'
+      : ctx.feteDuJour === 'nouvel_an'
+        ? 'JOUR SPÉCIAL : c’est le 1er janvier 2027 ! Souhaite une bonne année 2027 et invite-le à faire une petite série (bougie / quête) puis profiter de sa journée.'
+        : '',
     isReminder && prog ? waveNote : '',
     ctx.etudiant
       ? 'Parle UNIQUEMENT de sa bougie et/ou de sa quête du jour (cite au moins l’une des deux). Ne dis RIEN de son programme du jour : aucune matière, aucune heure, aucune séance, aucun cours, aucun devoir.'

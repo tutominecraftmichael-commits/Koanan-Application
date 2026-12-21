@@ -9,6 +9,7 @@ import { ArrowLeft, BarChart3, Camera, Check, ChevronRight, Copy, CreditCard, Mo
 import { useTheme } from '../../context/ThemeContext';
 import { resizeImageToAvatar } from '../../lib/avatar';
 import { ProfilePhoto } from './ProfilePhoto';
+import { AvatarFrameWrapper, type ProfileFrameId } from '../../components/konan-holiday-event';
 import {
   fetchPublicProfile, friendErrorMessage, readLocalFriendPrivacy, removeFriend, respondFriendRequest, saveFriendPrivacy, sendFriendRequest,
   type FriendCard, type FriendsState,
@@ -78,6 +79,7 @@ const raisedButton = 'inline-flex items-center justify-center gap-2 rounded-xl b
 const ProfileHero: React.FC<{
   name: string;
   photo?: string;
+  equippedFrame?: ProfileFrameId | null;
   konanId: string;
   classLabel?: string;
   online?: boolean;
@@ -86,7 +88,7 @@ const ProfileHero: React.FC<{
   closeIcon?: 'x' | 'back';
   onSettings?: () => void;
   onChangePhoto?: (dataUrl: string) => void;
-}> = ({ name, photo, konanId, classLabel, online, stats, onClose, closeIcon = 'x', onSettings, onChangePhoto }) => {
+}> = ({ name, photo, equippedFrame = null, konanId, classLabel, online, stats, onClose, closeIcon = 'x', onSettings, onChangePhoto }) => {
   const [copied, setCopied] = useState(false);
   const [photoMsg, setPhotoMsg] = useState('');
   const [busy, setBusy] = useState(false);
@@ -138,8 +140,10 @@ const ProfileHero: React.FC<{
         </div>
         <div className="mt-3 flex flex-col items-center text-center">
           <span className="relative">
-            <ProfilePhoto name={name} src={photo} size={104} />
-            {online && <span aria-label="En ligne" title="En ligne" className="absolute bottom-1.5 right-1.5 h-5 w-5 rounded-full border-[3px] border-white bg-emerald-500 dark:border-[#0B1120]" />}
+            <AvatarFrameWrapper frameId={equippedFrame} size={104}>
+              <ProfilePhoto name={name} src={photo} size={104} />
+            </AvatarFrameWrapper>
+            {online && <span aria-label="En ligne" title="En ligne" className="absolute bottom-1.5 right-1.5 z-20 h-5 w-5 rounded-full border-[3px] border-white bg-emerald-500 dark:border-[#0B1120]" />}
           </span>
           {onChangePhoto && (
             <>
@@ -381,6 +385,10 @@ export interface ProfilePageProps {
   initialScreen?: 'menu' | 'friends' | 'privacy';
   /** Carte « La Positivité — Lien Parents » (étape 3), affichée dans le menu */
   parentCard?: React.ReactNode;
+  /** Cadres animés acquis (conservés à vie après l'événement Fêtes). */
+  ownedFrames?: ProfileFrameId[];
+  equippedFrame?: ProfileFrameId | null;
+  onEquipFrame?: (frameId: ProfileFrameId | null) => void;
 }
 
 export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
@@ -388,6 +396,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
     onClose, name, photo, onChangePhoto, classLabel, konanId, planTier,
     totalXp, friends, friendsError, leaguePeers = [], onReloadFriends, onOpenPlans, onOpenSettings, onOpenPrivacyPolicy,
     onOpenLeague, onOpenStats, onOpenSubjectSettings, divisionName,
+    ownedFrames = [], equippedFrame = null, onEquipFrame,
   } = props;
   const { toggleTheme, isLight } = useTheme();
   const [screen, setScreen] = useState<'menu' | 'friends' | 'privacy'>(props.initialScreen || 'menu');
@@ -527,6 +536,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
           <ProfileHero
             name={name}
             photo={photo}
+            equippedFrame={equippedFrame}
             konanId={konanId}
             classLabel={classLabel}
             stats={profileStats(classLabel, friendsCount, totalXp)}
@@ -558,6 +568,40 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
               <KonanIdCopySquare id={konanId} />
             </div>
             {props.parentCard && <div id="parent-positivity-card">{props.parentCard}</div>}
+            {ownedFrames.length > 0 && onEquipFrame && (
+              <div className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] space-y-2.5">
+                <p className="m-0 text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                  Encadrements de profil
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  <button
+                    type="button"
+                    onClick={() => onEquipFrame(null)}
+                    className={`px-3 py-1.5 rounded-full text-xs font-bold border cursor-pointer ${
+                      equippedFrame === null
+                        ? 'bg-blue-600 text-white border-blue-600'
+                        : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-white/10'
+                    }`}
+                  >
+                    Aucun
+                  </button>
+                  {ownedFrames.map((fid) => (
+                    <button
+                      key={fid}
+                      type="button"
+                      onClick={() => onEquipFrame(fid)}
+                      className={`px-3 py-1.5 rounded-full text-xs font-bold border cursor-pointer ${
+                        equippedFrame === fid
+                          ? 'bg-blue-600 text-white border-blue-600'
+                          : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-white/10'
+                      }`}
+                    >
+                      {fid === 'frame_christmas' ? 'Noël animé' : 'Jujutsu Kaisen'}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
             {(onOpenLeague || onOpenStats || onOpenSubjectSettings) && (
               <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] divide-y divide-slate-100 dark:divide-white/[0.06] overflow-hidden">
                 {onOpenLeague && (

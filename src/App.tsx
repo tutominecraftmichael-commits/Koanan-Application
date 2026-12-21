@@ -88,6 +88,18 @@ import {
 import type { AvatarConfig } from './lib/avatar/avatarCatalog';
 import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
+import {
+  canClaimTodayLoginReward,
+  equipHolidayFrame,
+  getHolidayThemeConfig,
+  HOLIDAY_STATE_EVENT,
+  HOLIDAY_THEME_EVENT,
+  HolidayEventOverlay,
+  isXpBoostActive,
+  readHolidayState,
+  writeHolidayState,
+  type ProfileFrameId,
+} from './components/konan-holiday-event';
 import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
 import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
@@ -253,6 +265,8 @@ export function App() {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
   const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy'>(null);
+  const [holidayOpen, setHolidayOpen] = useState(false);
+  const [holidayTick, setHolidayTick] = useState(0);
   // « La Positivité » (étape 3) : après un check-in difficile, « Inviter mes parents » ouvre le Profil sur la carte
   useEffect(() => {
     const open = () => {
@@ -956,6 +970,44 @@ export function App() {
   const candleUidRef = useRef('local_student');
   candleUidRef.current = state.userAccount?.googleId || 'local_student';
   const candle = useCandle(state.userAccount?.googleId || 'local_student');
+
+  // Événement Fêtes (21 déc. 2026 → 4 janv. 2027) : lecture automatique des dates + cadres conservés à vie
+  useEffect(() => {
+    const bump = () => setHolidayTick((n) => n + 1);
+    window.addEventListener(HOLIDAY_THEME_EVENT, bump);
+    window.addEventListener(HOLIDAY_STATE_EVENT, bump);
+    return () => {
+      window.removeEventListener(HOLIDAY_THEME_EVENT, bump);
+      window.removeEventListener(HOLIDAY_STATE_EVENT, bump);
+    };
+  }, []);
+
+  const holidayUid = state.userAccount?.googleId || 'local_student';
+  const holidayTheme = useMemo(() => {
+    void holidayTick;
+    return getHolidayThemeConfig();
+  }, [holidayTick]);
+  const holidayState = useMemo(() => {
+    void holidayTick;
+    return readHolidayState(holidayUid);
+  }, [holidayUid, holidayTick]);
+  const holidayLoginReady = holidayTheme.isActive && canClaimTodayLoginReward(holidayState, holidayTheme.ymd);
+
+  const handleHolidayCoinsChanged = useCallback((nextCoins: number) => {
+    setUserGold(nextCoins);
+    setState((prev) => ({ ...prev, gold: nextCoins }));
+    try {
+      window.dispatchEvent(new CustomEvent(GOLD_EVENT, { detail: { gold: nextCoins } }));
+    } catch {
+      // non bloquant
+    }
+  }, []);
+
+  const handleEquipHolidayFrame = useCallback((frameId: ProfileFrameId | null) => {
+    const current = readHolidayState(holidayUid);
+    const next = equipHolidayFrame(current, frameId);
+    writeHolidayState(holidayUid, next);
+  }, [holidayUid]);
   const leagueBusy = useRef(false);
   const leagueGrade = tryResolveGradeLevel(studentGradeRaw);
   // Ligue : Seconde à Terminale, plus LMD et BTS (au chronomètre)
@@ -3521,6 +3573,7 @@ export function App() {
                   if (stats.total > 0) {
                     // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
                     if (stats.total >= 2) addQuestLesson(uid, key);
+                    const xpBoostMult = isXpBoostActive(readHolidayState(uid)) ? 2 : 1;
                     updateGamification((prev) => awardMiniLesson(prev.gamification, {
                       subjectKey: key,
                       pointId,
@@ -3528,7 +3581,7 @@ export function App() {
                       firstTry: stats.firstTry,
                       seconds: stats.seconds,
                       inSession: !activeTutorSession.focusPointId,
-                      multiplier: Math.max(1, after),
+                      multiplier: Math.max(1, after) * xpBoostMult,
                       firstTimeToday,
                     }).gamification);
                   }
@@ -3792,8 +3845,46 @@ export function App() {
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
             <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
+          ownedFrames={holidayState.ownedFrames}
+          equippedFrame={holidayState.equippedFrame}
+          onEquipFrame={handleEquipHolidayFrame}
         />
       )}
+
+      {/* Bouton latéral Événement Fêtes (21 déc. 2026 → 4 janv. 2027), auto-masqué après le 4 janv. */}
+      {holidayTheme.isActive && (state.userAccount?.isLoggedIn || state.isDemoMode) && (activeView === 'dashboard' || activeView === 'matieres') && !holidayOpen && !profileScreen && (
+        <button
+          type="button"
+          onClick={() => setHolidayOpen(true)}
+          style={{ backgroundColor: holidayTheme.headerBg, borderColor: holidayTheme.headerBorder }}
+          className="fixed right-0 top-[44%] z-40 flex items-center gap-1.5 rounded-l-2xl border border-r-0 px-3 py-2.5 text-white shadow-lg transition-transform hover:-translate-x-0.5 active:scale-95 cursor-pointer"
+          aria-label="Ouvrir l’Événement Fêtes KONAN"
+        >
+          <span className="relative text-sm leading-none" aria-hidden="true">
+            {holidayTheme.phase === 'new_year' ? '🎉' : '🎄'}
+            {holidayLoginReady && (
+              <span className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-amber-400" />
+            )}
+          </span>
+          <span className="text-[11px] font-black tracking-tight whitespace-nowrap">
+            {holidayTheme.buttonLabel}
+          </span>
+        </button>
+      )}
+
+      {/* Overlay Événement Fêtes / Noël */}
+      <HolidayEventOverlay
+        isOpen={holidayOpen}
+        onClose={() => setHolidayOpen(false)}
+        userId={holidayUid}
+        grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+        studentName={effectiveStudentName}
+        photoSrc={leagueAvatarSrc}
+        coins={userGold}
+        onCoinsChanged={handleHolidayCoinsChanged}
+        allowDatePreview={isAdminAccount || import.meta.env.DEV}
+        onToast={(m) => showToast(m, 4000)}
+      />
 
       {/* « La Positivité » (étape 3) : encouragements des parents (bandeau 4 s, cloche) */}
       {state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId && (
