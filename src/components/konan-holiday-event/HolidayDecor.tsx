@@ -1,9 +1,8 @@
 import React, { useMemo } from 'react';
-import { KonanMascot, type KonanMascotPose } from '../common/KonanMascot';
 
 /**
  * Décor de l'Événement Fêtes, dessiné en code (rien à télécharger) :
- * neige / confettis, bonnet de KONAN, lanternes du chemin, paquet-cadeau, pluie de pièces.
+ * neige / confettis, KONAN en Père Noël (image), lanternes du chemin, paquet-cadeau, pluie de pièces.
  * Animations en transform/opacity seulement ; tout s'arrête avec « réduire les animations ».
  */
 
@@ -88,32 +87,20 @@ export const HolidayParticles: React.FC<{ kind: 'snow' | 'confetti' | 'none' }> 
   );
 };
 
-/** Bonnet de Noël (rouge, bord blanc, pompon). */
-export const SantaHat: React.FC<{ className?: string; style?: React.CSSProperties }> = ({ className = '', style }) => (
-  <svg viewBox="0 0 120 92" className={className} style={style} aria-hidden="true">
-    <defs>
-      <linearGradient id="khe-hat-red" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stopColor="#F43F5E" />
-        <stop offset="1" stopColor="#B91C1C" />
-      </linearGradient>
-    </defs>
-    <path d="M14 70 C 22 36, 50 8, 84 10 C 98 11, 108 22, 106 40 C 104 30, 96 26, 88 30 C 76 36, 80 56, 92 68 Z" fill="url(#khe-hat-red)" stroke="#7F1D1D" strokeWidth="3" strokeLinejoin="round" />
-    <path d="M40 34 C 52 22, 66 18, 78 20" stroke="#FDA4AF" strokeWidth="4" strokeLinecap="round" fill="none" opacity=".6" />
-    <rect x="6" y="62" width="96" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2.5" />
-    <circle cx="107" cy="44" r="11" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2.5" />
-  </svg>
-);
-
-/** KONAN en tenue de fête : son dessin + bonnet posé sur le haut du cube. */
-export const FestiveKonan: React.FC<{ pose?: KonanMascotPose; size: number; hat?: boolean; still?: boolean }> = ({ pose = 'wave', size, hat = true, still }) => (
-  <span className="relative inline-block" style={{ width: size, height: Math.round(size * 1.1) }}>
-    <KonanMascot pose={pose} size={size} still={still} />
-    {hat && (
-      <SantaHat
-        className="absolute"
-        style={{ width: size * 0.5, left: size * 0.18, top: -size * 0.04, transform: 'rotate(-9deg)', filter: 'drop-shadow(0 2px 2px rgba(0,0,0,.18))' }}
-      />
-    )}
+/**
+ * KONAN en Père Noël : l'image donnée par le fondateur (2026-12-21, public/konan-noel/konan.webp, fond retiré),
+ * à la place de l'ancien dessin + bonnet. Une seule pose (il fait coucou) : `pose` et `still` restent acceptés
+ * pour ne rien changer aux écrans qui l'utilisent. Immobile, aucune respiration.
+ */
+export const FestiveKonan: React.FC<{ pose?: string; size: number; still?: boolean }> = ({ size }) => (
+  <span className="relative inline-flex items-end justify-center" style={{ width: size, height: Math.round(size * 1.1) }} aria-hidden="true">
+    <img
+      src="/konan-noel/konan.webp"
+      alt=""
+      draggable={false}
+      className="pointer-events-none h-full w-auto max-w-none select-none"
+      style={{ filter: 'drop-shadow(0 3px 4px rgba(0,0,0,.22))' }}
+    />
   </span>
 );
 

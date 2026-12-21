@@ -1,13 +1,13 @@
 /**
  * KONÉ en Père Noël, en haut de l'accueil pendant les Fêtes (fondateur, 2026-12-21 : la photo « exactement
- * comme ça », nouvelle version de KONÉ, il ne respire pas, mais il bouge : il fait coucou).
+ * comme ça », nouvelle version de KONÉ, il ne respire pas ; 2e retour : « baisse son bras », qu'il cligne
+ * des yeux et regarde là où on bouge / touche).
  *
  * La photo du fondateur est découpée en calques (public/kone-noel/, tous dans le même cadre carré) :
- *   - base.webp : KONÉ sans son bras levé (cligne.webp : la même, yeux fermés) ;
- *   - arm.webp  : le bras levé seul, qui pivote autour de l'épaule → le « coucou » ;
- *   - full.webp : la photo entière, immobile (réglage « moins d'animations » du téléphone).
- * Comme la peluche de l'accueil habituelle, il suit le doigt (ou le curseur) des yeux et cligne de temps en
- * temps. Il fait coucou à l'arrivée, puis de temps en temps, et quand on le touche. Aucune respiration.
+ *   - bas.webp        : KONÉ les deux bras baissés (bas_cligne.webp : la même, yeux fermés).
+ *   (L'ancienne pose bras levé avec coucou, refusée par le fondateur, reste dans l'historique git : e36e698.)
+ * Comme la peluche de l'accueil habituelle, il suit le doigt (ou le curseur) des yeux et de la tête, et cligne
+ * de temps en temps (parfois deux fois de suite). Aucune respiration.
  */
 import React, { useEffect, useRef, useState } from 'react';
 
@@ -16,7 +16,6 @@ const DIR = '/kone-noel/';
 const HEAD = { cx: 0.5146, cy: 0.3788, rx: 0.2, ry: 0.16 };
 const EYES = [{ cx: 0.4438, cy: 0.3569 }, { cx: 0.5853, cy: 0.3569 }];
 const EYE_R = 0.055;
-const PIVOT = { x: 0.2596, y: 0.5765 };
 
 const softMask = (gradient: string): React.CSSProperties => ({
   maskImage: gradient,
@@ -31,34 +30,27 @@ export const SantaKone: React.FC<{ size: number; className?: string }> = ({ size
   const headRef = useRef<HTMLImageElement>(null);
   const eyeRefs = [useRef<HTMLImageElement>(null), useRef<HTMLImageElement>(null)];
   const [blink, setBlink] = useState(false);
-  const [wave, setWave] = useState(0); // change de valeur = un nouveau coucou
   const [still] = useState(() => Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches));
 
-  // Clignement de temps en temps
+  // Clignement bien visible toutes les 2,5 à 5 s, parfois double
   useEffect(() => {
     if (still) return;
     let t: ReturnType<typeof setTimeout>;
+    const close = (then: () => void) => {
+      setBlink(true);
+      t = setTimeout(() => { setBlink(false); then(); }, 190);
+    };
     const next = () => {
       t = setTimeout(() => {
-        setBlink(true);
-        t = setTimeout(() => { setBlink(false); next(); }, 150);
-      }, 2800 + Math.random() * 3600);
+        if (Math.random() < 0.25) close(() => { t = setTimeout(() => close(next), 170); });
+        else close(next);
+      }, 2500 + Math.random() * 2500);
     };
-    next();
+    t = setTimeout(() => close(next), 900);
     return () => clearTimeout(t);
   }, [still]);
 
-  // Coucou à l'arrivée, puis toutes les 7 à 11 secondes
-  useEffect(() => {
-    if (still) return;
-    let t = setTimeout(function again() {
-      setWave((w) => w + 1);
-      t = setTimeout(again, 7000 + Math.random() * 4000);
-    }, 600);
-    return () => clearTimeout(t);
-  }, [still]);
-
-  // Le regard suit le doigt ou le curseur (même principe que LookingPlush)
+  // Le regard suit le doigt ou le curseur, partout sur l'écran (même principe que LookingPlush)
   useEffect(() => {
     const box = boxRef.current;
     if (!box || still) return;
@@ -70,26 +62,27 @@ export const SantaKone: React.FC<{ size: number; className?: string }> = ({ size
     let visible = false;
     const aim = (clientX: number, clientY: number) => {
       const r = box.getBoundingClientRect();
-      const reach = Math.max(260, window.innerWidth * 0.32);
+      const reach = Math.max(220, window.innerWidth * 0.28);
       target.x = Math.max(-1, Math.min(1, (clientX - (r.left + r.width / 2)) / reach));
       target.y = Math.max(-1, Math.min(1, (clientY - (r.top + r.height * 0.36)) / reach));
       lastPointer = performance.now();
     };
     const onMove = (e: PointerEvent) => aim(e.clientX, e.clientY);
+    const onTouch = (e: TouchEvent) => { const p = e.touches[0]; if (p) aim(p.clientX, p.clientY); };
     const frame = (now: number) => {
       raf = 0;
-      if (now - lastPointer > 2500 && now > wanderAt) {
+      if (now - lastPointer > 3000 && now > wanderAt) {
         target.x = (Math.random() * 2 - 1) * 0.6;
         target.y = (Math.random() * 2 - 1) * 0.35;
         wanderAt = now + 1800 + Math.random() * 2200;
       }
-      cur.x += (target.x - cur.x) * 0.12;
-      cur.y += (target.y - cur.y) * 0.12;
+      cur.x += (target.x - cur.x) * 0.14;
+      cur.y += (target.y - cur.y) * 0.14;
       const { x, y } = cur;
       if (bodyRef.current) bodyRef.current.style.transform = `rotateY(${x * 12}deg) rotateX(${-y * 7}deg)`;
-      if (headRef.current) headRef.current.style.transform = `translate3d(${x * size * 0.022}px, ${y * size * 0.016}px, 0)`;
+      if (headRef.current) headRef.current.style.transform = `translate3d(${x * size * 0.024}px, ${y * size * 0.018}px, 0)`;
       for (const ref of eyeRefs) {
-        if (ref.current) ref.current.style.transform = `translate3d(${x * size * 0.036}px, ${y * size * 0.028}px, 0)`;
+        if (ref.current) ref.current.style.transform = `translate3d(${x * size * 0.038}px, ${y * size * 0.03}px, 0)`;
       }
       if (visible) raf = requestAnimationFrame(frame);
     };
@@ -100,10 +93,14 @@ export const SantaKone: React.FC<{ size: number; className?: string }> = ({ size
     io.observe(box);
     window.addEventListener('pointermove', onMove, { passive: true });
     window.addEventListener('pointerdown', onMove, { passive: true });
+    window.addEventListener('touchstart', onTouch, { passive: true });
+    window.addEventListener('touchmove', onTouch, { passive: true });
     return () => {
       io.disconnect();
       window.removeEventListener('pointermove', onMove);
       window.removeEventListener('pointerdown', onMove);
+      window.removeEventListener('touchstart', onTouch);
+      window.removeEventListener('touchmove', onTouch);
       if (raf) cancelAnimationFrame(raf);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -119,19 +116,18 @@ export const SantaKone: React.FC<{ size: number; className?: string }> = ({ size
     return (
       <div className={className} aria-hidden="true" style={{ position: 'relative', width: size, height: size }}>
         {shadow}
-        <img src={`${DIR}full.webp`} alt="" draggable={false} style={img} />
+        <img src={`${DIR}bas.webp`} alt="" draggable={false} style={img} />
       </div>
     );
   }
 
-  const src = `${DIR}${blink ? 'cligne' : 'base'}.webp`;
+  const src = `${DIR}${blink ? 'bas_cligne' : 'bas'}.webp`;
   return (
     <div
       ref={boxRef}
       className={className}
       aria-hidden="true"
-      onPointerDown={() => setWave((w) => w + 1)}
-      style={{ position: 'relative', width: size, height: size, perspective: size * 3, WebkitTapHighlightColor: 'transparent' }}
+      style={{ position: 'relative', width: size, height: size, perspective: size * 3 }}
     >
       {shadow}
       <div ref={bodyRef} style={{ position: 'absolute', inset: 0, transformStyle: 'preserve-3d', willChange: 'transform' }}>
@@ -153,18 +149,9 @@ export const SantaKone: React.FC<{ size: number; className?: string }> = ({ size
             style={{ ...img, ...softMask(`radial-gradient(circle ${(EYE_R * size).toFixed(1)}px at ${pct(e.cx)} ${pct(e.cy)}, #000 62%, transparent 100%)`), willChange: 'transform', display: blink ? 'none' : undefined }}
           />
         ))}
-        {/* Le bras levé : il pivote autour de l'épaule (key = nouveau coucou, l'animation repart de zéro) */}
-        <img
-          key={wave}
-          src={`${DIR}arm.webp`}
-          alt=""
-          draggable={false}
-          className={wave ? 'kone-noel-wave' : undefined}
-          style={{ ...img, transformOrigin: `${pct(PIVOT.x)} ${pct(PIVOT.y)}` }}
-        />
       </div>
-      {/* Images chargées d'avance : le clignement ne « saute » pas au premier coup */}
-      <img src={`${DIR}cligne.webp`} alt="" style={{ display: 'none' }} />
+      {/* Image chargée d'avance : le clignement ne « saute » pas au premier coup */}
+      <img src={`${DIR}bas_cligne.webp`} alt="" style={{ display: 'none' }} />
     </div>
   );
 };
