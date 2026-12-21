@@ -238,12 +238,49 @@ function stab(notes: number[], t: number, v: number): void {
   });
 }
 
+/*
+ * Chanson chantée (optionnelle) : si le fichier public/audio/konan-fetes.mp3 existe, il est joué en boucle
+ * à la place du remix synthétisé, par le même volume (bouton son de l'événement, « son coupé », plus bas
+ * pendant une partie). Sans fichier, rien ne change : le remix joue.
+ */
+const SONG_URL = '/audio/konan-fetes.mp3';
+let songOk: boolean | null = null;
+let songCheck: Promise<boolean> | null = null;
+let songEl: HTMLAudioElement | null = null;
+function checkSong(): Promise<boolean> {
+  if (!songCheck) {
+    songCheck = fetch(SONG_URL, { method: 'HEAD' })
+      .then((r) => r.ok && (r.headers.get('content-type') || '').startsWith('audio'))
+      .catch(() => false)
+      .then((ok) => { songOk = ok; return ok; });
+  }
+  return songCheck;
+}
+function playSong(): void {
+  const c = ctx; if (!c || !hol) return;
+  if (!songEl) {
+    songEl = new Audio(SONG_URL);
+    songEl.loop = true;
+    songEl.preload = 'auto';
+    const g = c.createGain(); g.gain.value = 2.4; // la chanson passe par le même bus que la musique (assez bas)
+    c.createMediaElementSource(songEl).connect(g); g.connect(hol);
+  }
+  void songEl.play().catch(() => { songOk = false; startSynth(); });
+}
+
 /** Lance la musique des Fêtes (à appeler après un toucher de l'élève). */
 export function startHolidayMusic(): void {
   const c = ac(); if (!c || !hol || xmas.on) return;
   xmas.on = true;
   hol.gain.cancelScheduledValues(c.currentTime);
   hol.gain.setTargetAtTime(xmas.level, c.currentTime, 0.4);
+  if (songOk === null) { void checkSong().then((ok) => { if (xmas.on) { if (ok) playSong(); else startSynth(); } }); return; }
+  if (songOk) playSong(); else startSynth();
+}
+
+function startSynth(): void {
+  const c = ctx; if (!c || !xmas.on) return;
+  clearInterval(xmas.timer);
   xmas.step = 0;
   xmas.next = c.currentTime + 0.12;
   const eighth = 60 / 132 / 2;
@@ -304,5 +341,6 @@ export function stopHolidayMusic(): void {
   if (!xmas.on) return;
   xmas.on = false;
   clearInterval(xmas.timer);
+  songEl?.pause();
   if (ctx && hol) hol.gain.setTargetAtTime(0, ctx.currentTime, 0.25);
 }

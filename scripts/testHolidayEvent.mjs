@@ -118,9 +118,9 @@ test('boutique : Pièces KONAN uniquement, pas de bouclier de bougie, cadres une
   assert.equal(SHOP.heart_full.price, 150);
   const s = normalizeState(null, '2026-12-22', T0);
   assert.equal(applyPurchase(s, 'heart_1', 500, [], T0).error, 'HEARTS_FULL');
-  assert.equal(applyPurchase(s, 'frame_occult', 299, [], T0).error, 'NOT_ENOUGH_GOLD');
-  assert.equal(applyPurchase(s, 'frame_occult', 300, [], T0).frame, 'frame_occult');
-  assert.equal(applyPurchase(s, 'frame_occult', 900, ['frame_occult'], T0).error, 'ALREADY_OWNED');
+  assert.equal(applyPurchase(s, 'frame_occult', 1999, [], T0).error, 'NOT_ENOUGH_GOLD');
+  assert.equal(applyPurchase(s, 'frame_occult', 2000, [], T0).frame, 'frame_occult');
+  assert.equal(applyPurchase(s, 'frame_occult', 2500, ['frame_occult'], T0).error, 'ALREADY_OWNED');
 });
 
 test(`chemin : ${LANTERNS_FOR_FRAME} lanternes = cadre Noël offert, une fois`, () => {

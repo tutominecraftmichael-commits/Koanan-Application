@@ -33,7 +33,7 @@ export const SHOP = {
   heart_full: { price: 150 },
   second_chance: { price: 70 },
   quest_boost: { price: 100 },
-  frame_occult: { price: 300, frame: 'frame_occult' },
+  frame_occult: { price: 2000, frame: 'frame_occult' }, // fondateur 2026-12-21 : plus prestigieux (≈ une semaine de quêtes)
 };
 
 export const FRAMES = ['frame_christmas', 'frame_occult'];

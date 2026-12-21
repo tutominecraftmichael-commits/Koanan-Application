@@ -1,4 +1,17 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
+
+/** Mode jour affiché en ce moment (classe « light » sur <html>), suivi en direct. */
+export function useLightMode(): boolean {
+  const read = () => typeof document !== 'undefined' && document.documentElement.classList.contains('light');
+  const [light, setLight] = useState(read);
+  useEffect(() => {
+    const mo = new MutationObserver(() => setLight(read()));
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+    setLight(read());
+    return () => mo.disconnect();
+  }, []);
+  return light;
+}
 
 /**
  * Neige de l'accueil pendant l'Événement Fêtes (fondateur, 2026-12-21) : un tas de neige posé sur le bord
@@ -44,29 +57,31 @@ export const SnowCap: React.FC<{ height?: number; overhang?: number; bumps?: num
   const gid = React.useId().replace(/:/g, '');
   const d = useMemo(() => capPath(bumps), [bumps]);
   const sparkles = useMemo(() => [12, 31, 52, 68, 86].map((x, i) => ({ x, d: i * 0.7 })), []);
+  // Mode jour : la neige blanche se perdrait sur le fond clair → contour bleu-gris, ombre plus marquée, dessous bleuté
+  const light = useLightMode();
   return (
     <span aria-hidden="true" className={`pointer-events-none absolute z-[3] block ${className}`} style={{ height, top: -(height - overhang) }}>
-      <svg viewBox="0 0 200 26" preserveAspectRatio="none" className="absolute inset-0 h-full w-full overflow-visible" style={{ filter: 'drop-shadow(0 2px 2px rgba(15,23,42,0.22))' }}>
+      <svg viewBox="0 0 200 26" preserveAspectRatio="none" className="absolute inset-0 h-full w-full overflow-visible" style={{ filter: light ? 'drop-shadow(0 3px 3px rgba(30,58,138,0.35))' : 'drop-shadow(0 2px 2px rgba(15,23,42,0.22))' }}>
         <defs>
           <linearGradient id={`sn${gid}`} x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stopColor="#FFFFFF" />
-            <stop offset=".62" stopColor="#F8FBFF" />
-            <stop offset="1" stopColor="#D6E4FF" />
+            <stop offset=".55" stopColor={light ? '#F1F6FF' : '#F8FBFF'} />
+            <stop offset="1" stopColor={light ? '#B9CEF3' : '#D6E4FF'} />
           </linearGradient>
         </defs>
-        <path d={d} fill={`url(#sn${gid})`} />
+        <path d={d} fill={`url(#sn${gid})`} stroke={light ? '#7D93B8' : 'none'} strokeWidth={light ? 1.3 : 0} vectorEffect="non-scaling-stroke" strokeLinejoin="round" />
       </svg>
       {/* Petites coulées de neige qui pendent du bord */}
       {drips.map((x, i) => (
-        <span key={`d${i}`} className="absolute rounded-b-full" style={{ left: `${x}%`, top: height - 2, width: 7 + (i % 2) * 3, height: 5 + (i % 3) * 2.5, background: '#E4EDFF' }} />
+        <span key={`d${i}`} className="absolute rounded-b-full" style={{ left: `${x}%`, top: height - 2, width: 7 + (i % 2) * 3, height: 5 + (i % 3) * 2.5, background: light ? '#CFDDF7' : '#E4EDFF', boxShadow: light ? '0 1px 0 #7D93B8, 1px 0 0 #7D93B8, -1px 0 0 #7D93B8' : undefined }} />
       ))}
       {/* Scintillements sur la neige */}
       {sparkles.map((s, i) => (
-        <span key={`s${i}`} className="k-snow-glint absolute h-[3px] w-[3px] rounded-full bg-sky-300" style={{ left: `${s.x}%`, top: height * 0.38, animationDelay: `${s.d}s` }} />
+        <span key={`s${i}`} className={`k-snow-glint absolute h-[3px] w-[3px] rounded-full ${light ? 'bg-sky-500' : 'bg-sky-300'}`} style={{ left: `${s.x}%`, top: height * 0.38, animationDelay: `${s.d}s` }} />
       ))}
       {/* Un flocon se détache du bord de temps en temps */}
       {drips.map((x, i) => (
-        <span key={`f${i}`} className="k-snow-drop absolute h-[4px] w-[4px] rounded-full bg-white shadow-[0_0_4px_rgba(255,255,255,0.9)]" style={{ left: `calc(${x}% + 2px)`, top: height + 2, animationDelay: `${1.2 + i * 1.7}s` }} />
+        <span key={`f${i}`} className={`k-snow-drop absolute h-[4px] w-[4px] rounded-full ${light ? 'bg-sky-200 ring-1 ring-slate-400/70' : 'bg-white shadow-[0_0_4px_rgba(255,255,255,0.9)]'}`} style={{ left: `calc(${x}% + 2px)`, top: height + 2, animationDelay: `${1.2 + i * 1.7}s` }} />
       ))}
     </span>
   );

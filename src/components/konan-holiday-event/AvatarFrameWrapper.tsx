@@ -1,5 +1,6 @@
 import React, { useId, useMemo } from 'react';
 import type { ProfileFrameId } from './eventConfig';
+import { useLightMode } from './HolidaySnow';
 
 export interface AvatarFrameWrapperProps {
   frameId: ProfileFrameId | null | undefined;
@@ -37,6 +38,8 @@ const FlameShape: React.FC<{ w: number; h: number; gid: string; core?: boolean }
  */
 export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId, size, children, className = '' }) => {
   const uid = useId().replace(/:/g, '');
+  // Mode jour : couleurs plus profondes et contours, sinon flammes, halo et flocons disparaissent sur le fond clair
+  const light = useLightMode();
   const pad = Math.max(6, Math.round(size * 0.14));
   const outer = size + pad * 2;
   const c = outer / 2;
@@ -99,9 +102,10 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
       {frameId === 'frame_christmas' && (
         <>
           {/* Halo doré qui respire */}
-          <span aria-hidden="true" className="khe-f-anim pointer-events-none absolute rounded-full" style={{ inset: -pad * 0.35, background: 'radial-gradient(circle, transparent 58%, rgba(250,204,21,.45) 66%, transparent 76%)', animation: 'khe-f-glow 2.6s ease-in-out infinite' }} />
+          <span aria-hidden="true" className="khe-f-anim pointer-events-none absolute rounded-full" style={{ inset: -pad * 0.35, background: light ? 'radial-gradient(circle, transparent 57%, rgba(217,119,6,.55) 65%, transparent 77%)' : 'radial-gradient(circle, transparent 58%, rgba(250,204,21,.45) 66%, transparent 76%)', animation: 'khe-f-glow 2.6s ease-in-out infinite' }} />
           <svg className="pointer-events-none absolute inset-0 overflow-visible" width={outer} height={outer} viewBox={`0 0 ${outer} ${outer}`} aria-hidden="true">
             {/* Couronne : trois épaisseurs d'aiguilles */}
+            {light && <circle cx={c} cy={c} r={ringR} fill="none" stroke="#052E16" strokeWidth={pad * 1.1 + 2.5} />}
             <circle cx={c} cy={c} r={ringR} fill="none" stroke="#14532D" strokeWidth={pad * 1.1} />
             <circle cx={c} cy={c} r={ringR} fill="none" stroke="#22C55E" strokeWidth={pad * 0.62} strokeDasharray={`${pad * 0.5} ${pad * 0.42}`} strokeLinecap="round" />
             <circle cx={c} cy={c} r={ringR + pad * 0.22} fill="none" stroke="#15803D" strokeWidth={pad * 0.36} strokeDasharray={`${pad * 0.32} ${pad * 0.7}`} strokeLinecap="round" />
@@ -121,7 +125,7 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
               const a = (i / 14) * Math.PI * 2;
               const x = c + Math.cos(a) * (ringR - pad * 0.15);
               const y = c + Math.sin(a) * (ringR - pad * 0.15);
-              const col = ['#FDE047', '#FFFFFF', '#F87171', '#60A5FA'][i % 4];
+              const col = (light ? ['#FACC15', '#FEF9C3', '#EF4444', '#3B82F6'] : ['#FDE047', '#FFFFFF', '#F87171', '#60A5FA'])[i % 4];
               return (
                 <g key={`l${i}`}>
                   <circle cx={x} cy={y} r={pad * 0.34} fill={col} opacity=".25" className="khe-f-anim" style={{ transformOrigin: `${x}px ${y}px`, animation: `khe-f-tw 1.68s ease-in-out ${i * 0.12}s infinite` }} />
@@ -141,7 +145,7 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
           </svg>
           {/* Flocons qui tombent sur la couronne */}
           {snow.map((s) => (
-            <span key={s.key} aria-hidden="true" className="khe-f-motion pointer-events-none absolute rounded-full bg-white shadow-[0_0_4px_rgba(255,255,255,0.9)]" style={{ left: s.x, top: s.y, width: s.s, height: s.s, animation: `khe-f-snow ${s.dur}s linear ${s.delay}s infinite`, ['--fx' as string]: s.fx, ['--fy' as string]: s.fy }} />
+            <span key={s.key} aria-hidden="true" className={`khe-f-motion pointer-events-none absolute rounded-full ${light ? 'bg-sky-100 ring-1 ring-sky-500/70' : 'bg-white shadow-[0_0_4px_rgba(255,255,255,0.9)]'}`} style={{ left: s.x, top: s.y, width: s.s, height: s.s, animation: `khe-f-snow ${s.dur}s linear ${s.delay}s infinite`, ['--fx' as string]: s.fx, ['--fy' as string]: s.fy }} />
           ))}
         </>
       )}
@@ -151,26 +155,28 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
           <svg width="0" height="0" className="absolute" aria-hidden="true">
             <defs>
               <linearGradient id={`fo-${uid}`} x1="0" y1="1" x2="0" y2="0">
-                <stop offset="0" stopColor="#6D28D9" stopOpacity=".95" />
-                <stop offset=".45" stopColor="#7C3AED" stopOpacity=".85" />
-                <stop offset="1" stopColor="#C084FC" stopOpacity="0" />
+                <stop offset="0" stopColor={light ? '#4C1D95' : '#6D28D9'} stopOpacity={light ? 1 : 0.95} />
+                <stop offset=".45" stopColor={light ? '#6D28D9' : '#7C3AED'} stopOpacity={light ? 0.95 : 0.85} />
+                <stop offset="1" stopColor={light ? '#8B5CF6' : '#C084FC'} stopOpacity={light ? 0.25 : 0} />
               </linearGradient>
               <linearGradient id={`fi-${uid}`} x1="0" y1="1" x2="0" y2="0">
-                <stop offset="0" stopColor="#2563EB" />
-                <stop offset=".5" stopColor="#38BDF8" />
-                <stop offset="1" stopColor="#A5F3FC" stopOpacity=".1" />
+                <stop offset="0" stopColor={light ? '#1E40AF' : '#2563EB'} />
+                <stop offset=".5" stopColor={light ? '#0284C7' : '#38BDF8'} />
+                <stop offset="1" stopColor={light ? '#22D3EE' : '#A5F3FC'} stopOpacity={light ? 0.35 : 0.1} />
               </linearGradient>
             </defs>
           </svg>
           {/* Lueur d'énergie derrière tout */}
-          <span aria-hidden="true" className="khe-f-anim pointer-events-none absolute rounded-full blur-[7px]" style={{ inset: -pad * 0.2, background: 'radial-gradient(circle, rgba(56,189,248,.6) 50%, rgba(124,58,237,.5) 64%, transparent 74%)', animation: 'khe-f-glow 1.8s ease-in-out infinite' }} />
+          <span aria-hidden="true" className="khe-f-anim pointer-events-none absolute rounded-full blur-[7px]" style={{ inset: -pad * 0.2, background: light ? 'radial-gradient(circle, rgba(37,99,235,.55) 50%, rgba(91,33,182,.6) 64%, transparent 75%)' : 'radial-gradient(circle, rgba(56,189,248,.6) 50%, rgba(124,58,237,.5) 64%, transparent 74%)', animation: 'khe-f-glow 1.8s ease-in-out infinite' }} />
           {/* Flammes qui montent (couche violette derrière, couche bleue devant) */}
           {flames.map((f) => (
             <span
               key={f.key}
               aria-hidden="true"
               className="pointer-events-none absolute"
-              style={{ left: f.x - f.w / 2, top: f.y - f.h, width: f.w, height: f.h, zIndex: f.layer === 'outer' ? 1 : 2, filter: f.layer === 'outer' ? 'blur(.6px)' : 'drop-shadow(0 0 3px rgba(56,189,248,.9))' }}
+              style={{ left: f.x - f.w / 2, top: f.y - f.h, width: f.w, height: f.h, zIndex: f.layer === 'outer' ? 1 : 2, filter: light
+                ? (f.layer === 'outer' ? 'drop-shadow(0 0 1px rgba(46,16,101,.9))' : 'drop-shadow(0 0 1px rgba(30,58,138,.95)) drop-shadow(0 0 3px rgba(2,132,199,.6))')
+                : (f.layer === 'outer' ? 'blur(.6px)' : 'drop-shadow(0 0 3px rgba(56,189,248,.9))') }}
             >
               <span className="khe-f-anim block h-full w-full" style={{ transformOrigin: '50% 100%', animation: `khe-f-flame ${f.dur}s ease-out ${f.delay}s infinite` }}>
                 <span className="khe-f-anim block h-full w-full" style={{ transformOrigin: '50% 100%', animation: `khe-f-sway ${f.dur * 0.7}s ease-in-out ${f.delay}s infinite` }}>
@@ -183,7 +189,7 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
           <span aria-hidden="true" className="pointer-events-none absolute rounded-full" style={{ width: size + pad * 0.7, height: size + pad * 0.7, zIndex: 3, background: '#0B1024', boxShadow: `0 0 0 ${Math.max(1.5, pad * 0.16)}px #38BDF8, 0 0 ${pad}px rgba(56,189,248,.8)` }} />
           {/* Braises qui s'envolent */}
           {embers.map((e) => (
-            <span key={e.key} aria-hidden="true" className="khe-f-motion pointer-events-none absolute rounded-full" style={{ left: e.x, top: e.y, width: e.s, height: e.s, zIndex: 4, background: e.key % 2 ? '#A5F3FC' : '#DDD6FE', boxShadow: `0 0 ${e.s * 2}px ${e.key % 2 ? '#22D3EE' : '#A78BFA'}`, animation: `khe-f-ember ${e.dur}s ease-out ${e.delay}s infinite`, ['--ex' as string]: e.ex, ['--ey' as string]: e.ey }} />
+            <span key={e.key} aria-hidden="true" className="khe-f-motion pointer-events-none absolute rounded-full" style={{ left: e.x, top: e.y, width: e.s, height: e.s, zIndex: 4, background: light ? (e.key % 2 ? '#0EA5E9' : '#7C3AED') : (e.key % 2 ? '#A5F3FC' : '#DDD6FE'), boxShadow: `0 0 ${e.s * 2}px ${e.key % 2 ? '#22D3EE' : '#A78BFA'}`, animation: `khe-f-ember ${e.dur}s ease-out ${e.delay}s infinite`, ['--ex' as string]: e.ex, ['--ey' as string]: e.ey }} />
           ))}
         </>
       )}
