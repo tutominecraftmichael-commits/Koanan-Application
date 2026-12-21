@@ -2396,6 +2396,23 @@ button.k-card:active, a.k-card:active { transform: scale(0.98); }
 .k-btn:hover { background: #1D4ED8; }
 .k-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #1E40AF; }
 
+/* Neige de l'Événement Fêtes sur l'accueil (HolidaySnow.tsx) : flocons qui tombent, scintillements, flocon qui se détache */
+.k-snow-fall { animation: k-snow-fall 7s linear infinite; }
+@keyframes k-snow-fall {
+  0% { transform: translate3d(0, -10px, 0); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: .9; }
+  100% { transform: translate3d(var(--k-dx, 10px), 230px, 0); opacity: 0; }
+}
+.k-snow-glint { opacity: 0; animation: k-snow-glint 3.5s ease-in-out infinite; }
+@keyframes k-snow-glint { 0%, 100% { opacity: 0; transform: scale(.4); } 45% { opacity: 1; transform: scale(1.3); } 60% { opacity: 0; } }
+.k-snow-drop { opacity: 0; animation: k-snow-drop 5.2s ease-in infinite; }
+@keyframes k-snow-drop { 0%, 70% { transform: translateY(0); opacity: 0; } 72% { opacity: 1; } 100% { transform: translateY(26px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .k-snow-fall, .k-snow-drop { display: none; }
+  .k-snow-glint { animation: none; opacity: .6; }
+}
+
 /* Barre de progression : la partie remplie (largeur fixe) arrive en glissant depuis la gauche (transform) */
 .k-bar { position: relative; height: 10px; border-radius: 999px; background: #DCE4EF; overflow: hidden; }
 .dark .k-bar { background: rgba(148, 178, 255, 0.12); }
