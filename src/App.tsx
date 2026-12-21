@@ -97,7 +97,6 @@ import {
   saveWidgetSnapshot,
   shouldShowPostLessonWidgetPrompt,
   WidgetPermissionModal,
-  WidgetSettingsPanel,
 } from './components/konan-widgets';
 import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
@@ -263,9 +262,9 @@ export function App() {
   const [isAcademicGoalModalOpen, setIsAcademicGoalModalOpen] = useState(false);
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
-  const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy' | 'widgets'>(null);
+  const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy'>(null);
   const [widgetPromptOpen, setWidgetPromptOpen] = useState(false);
-  const pendingWidgetInviteRef = useRef(false);
+  const widgetAutoAskedRef = useRef(false);
   // « La Positivité » (étape 3) : après un check-in difficile, « Inviter mes parents » ouvre le Profil sur la carte
   useEffect(() => {
     const open = () => {
@@ -997,16 +996,19 @@ export function App() {
     saveWidgetSnapshot(snap);
   }, [candle.streak, widgetDailyGoalPercent, widgetLessonsRemaining, widgetResumeLesson]);
 
-  // Invitation discrète après une première leçon validée (jamais pendant la leçon)
+  // Demande automatique à l'arrivée sur l'app si l'utilisateur n'a pas encore activé ni refusé
   useEffect(() => {
-    if (activeView !== 'tutor' && pendingWidgetInviteRef.current) {
-      pendingWidgetInviteRef.current = false;
-      if (shouldShowPostLessonWidgetPrompt()) {
-        const timer = window.setTimeout(() => setWidgetPromptOpen(true), 600);
-        return () => window.clearTimeout(timer);
-      }
+    if (widgetAutoAskedRef.current) return;
+    if (!state.userAccount?.isLoggedIn || state.isDemoMode) return;
+    if (activeView !== 'dashboard' && activeView !== 'matieres') return;
+    if (!shouldShowPostLessonWidgetPrompt()) return;
+    if (typeof window !== 'undefined' && 'Notification' in window && Notification.permission === 'granted') {
+      return;
     }
-  }, [activeView]);
+    widgetAutoAskedRef.current = true;
+    const timer = window.setTimeout(() => setWidgetPromptOpen(true), 1200);
+    return () => window.clearTimeout(timer);
+  }, [activeView, state.userAccount?.isLoggedIn, state.isDemoMode]);
 
   const handleRequestWidgetNotifications = useCallback(async (): Promise<{ ok: boolean; note?: string }> => {
     if (typeof window === 'undefined' || !('Notification' in window)) {
@@ -3587,7 +3589,6 @@ export function App() {
                   const uid = state.userAccount?.googleId || 'local_student';
                   const { after } = recordCandleActivity(uid, key);
                   recordWidgetLessonActivity();
-                  if (shouldShowPostLessonWidgetPrompt()) pendingWidgetInviteRef.current = true;
                   const firstTimeToday = markPointDoneToday(uid, pointId);
                   recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
                   if (stats.total > 0) {
@@ -3864,20 +3865,10 @@ export function App() {
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
             <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
-          widgetPanel={(
-            <WidgetSettingsPanel
-              streakDays={candle.streak}
-              dailyGoalPercent={widgetDailyGoalPercent}
-              lessonsRemainingToday={widgetLessonsRemaining}
-              resumeLesson={widgetResumeLesson}
-              onRequestNotifications={handleRequestWidgetNotifications}
-              onWidgetAction={() => { setProfileScreen(null); setActiveView('matieres'); }}
-            />
-          )}
         />
       )}
 
-      {/* Invitation discrète aux widgets KONAN & KONÉ (après une première leçon validée) */}
+      {/* Demande automatique à l'arrivée sur l'app : activer les rappels KONAN & KONÉ en 1 clic */}
       <WidgetPermissionModal
         isOpen={widgetPromptOpen}
         onClose={() => setWidgetPromptOpen(false)}
