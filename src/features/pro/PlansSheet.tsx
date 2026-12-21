@@ -60,8 +60,8 @@ const FAMILY_FEATURES = [
 const PRO_FEATURES = [
   'Préparation aux devoirs : sujets de 2 h corrigés sur 20',
   'KONE, ton tuteur IA : 30 messages / jour',
-  'Énergie illimitée pour les séries d’exercices',
   'Méthode Feynman à l’oral (3 / jour)',
+  'Imports d’emploi du temps illimités (PDF, photo ou texte)',
 ];
 
 type Tone = 'amber' | 'cyan' | 'slate';

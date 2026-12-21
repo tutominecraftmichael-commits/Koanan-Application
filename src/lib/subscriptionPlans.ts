@@ -143,12 +143,10 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     available: true,
     features: [
       { title: 'Ton emploi du temps importé', detail: 'PDF, photo ou texte : 3 imports.' },
-      { title: 'Ton planning de révision', detail: 'Créé pour ta classe, avec tes matières et coefficients.' },
-      { title: 'Cours guidés du programme officiel', detail: 'De la Seconde à la Terminale : mini-leçons, QCM et rattrapage de tes erreurs.' },
+      { title: 'Cours guidés du programme officiel', detail: 'Seconde à Terminale, Licence 1 (ENTD & SRIT) et Licence 2 ENTD : mini-leçons, QCM et rattrapage de tes erreurs.' },
+      { title: 'Quêtes du jour et bougie quotidienne', detail: 'Des objectifs de révision chaque jour avec rappels automatiques.' },
       { title: 'KONAN retient tes erreurs', detail: 'Il te les repose au bon moment, dans « Révisions ».' },
-      { title: 'Notifications avant chaque séance', detail: 'Un seul bouton à toucher : « Activer les notifications ».' },
       { title: 'Ligue de la semaine', detail: 'Gagne des XP et affronte 30 élèves, de Bronze à Perle.' },
-      { title: 'Séries d’exercices', detail: 'Avec 25 ⚡ d’énergie (−5 ⚡ par série, l’énergie se recharge).' },
       { title: 'Un rythme de travail réglé pour toi', detail: 'Des pauses au bon moment, rien à choisir.' },
     ],
   },
@@ -164,12 +162,8 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     features: [
       { title: 'Préparation aux devoirs (Seconde, Première, Terminale, Licence 1 ENTD et SRIT, Licence 2 ENTD)', detail: 'Séries de 30 questions, sujets de 2 h au format officiel, copie corrigée sur 20.' },
       { title: 'Mode « Je ne comprends pas »', detail: 'KONE, le meilleur ami de KONAN, devient ton professeur particulier : il t’explique, te fait faire des exercices et vérifie que tu as compris. Toutes les matières, 30 messages par jour.' },
-      { title: 'Énergie illimitée ∞', detail: 'Autant de séries d’exercices que tu veux.' },
-      { title: 'Méthode Feynman à l’oral', detail: 'Explique ta leçon à voix haute, KONE te corrige : 3 vocaux par jour.' },
-      { title: 'Time Blocking', detail: 'De longs blocs en mode concentration, sans distraction.' },
-      { title: 'Jusqu’à 3 méthodes combinées', detail: 'Dans le même planning, selon tes matières.' },
-      { title: 'Planning configuré avec KONAN, pas à pas' },
-      { title: 'Imports d’emploi du temps illimités' },
+      { title: 'Méthode Feynman à l’oral', detail: 'Explique ta leçon à voix haute après tes mini-leçons, KONE te corrige : 3 vocaux par jour.' },
+      { title: 'Imports d’emploi du temps illimités', detail: 'PDF, photo ou texte, sans limite d’imports.' },
     ],
   },
   {
@@ -211,8 +205,8 @@ export const PAYMENTS_OPEN = true;
 /** Avertissement montré AVANT de payer Pro aux classes qui n'ont pas encore les cours guidés ni les devoirs. */
 export const PRO_NO_COURSES_NOTICE =
   'Ta classe n’a pas encore les cours guidés ni la préparation aux devoirs dans KONAN. '
-  + 'Avec Pro, tu as le planning complet, les méthodes Pro, le mode « Je ne comprends pas » (toutes les matières) '
-  + 'et l’énergie illimitée, mais pas encore de cours.';
+  + 'Avec Pro, tu as le mode « Je ne comprends pas » (KONE dans toutes les matières, 30 messages par jour), '
+  + 'la méthode Feynman à l’oral et les imports d’emploi du temps illimités, mais pas encore de cours.';
 
 /** Formules affichées aux élèves. */
 export const VISIBLE_DISPLAY_PLANS: DisplayPlan[] = DISPLAY_PLANS.filter((p) => p.id !== 'plus' || PLUS_VISIBLE);
