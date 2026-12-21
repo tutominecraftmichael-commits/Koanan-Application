@@ -4,7 +4,7 @@ import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
 import { buildAllSubjectCards } from '../../lib/curriculum/mastery';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
-import { isRaceMuted, raceSfx, setHolidayMusicLevel, setRaceMuted, startHolidayMusic, stopHolidayMusic, unlockRaceAudio } from '../../lib/sound/raceSounds';
+import { claimHolidayMusic, isRaceMuted, raceSfx, releaseHolidayMusic, setHolidayMusicLevel, setRaceMuted, unlockRaceAudio } from '../../lib/sound/raceSounds';
 import { AvatarFrameWrapper } from './AvatarFrameWrapper';
 import { categoryOfSubject, formatKonanCoins, HOLIDAY_END_YMD, type HolidayView } from './eventConfig';
 import { holidayTheme } from './eventDateTheme';
@@ -101,17 +101,16 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
   const [cats, setCats] = useState<{ maths: boolean; pc: boolean }>({ maths: true, pc: true });
   const [muted, setMuted] = useState(isRaceMuted());
 
-  // Petite musique de Noël (boîte à musique) tant que l'événement est ouvert ; plus douce pendant une partie
+  // La chanson des Fêtes « Les lumières de KONAN » tant que l'événement est ouvert (elle passe devant le
+  // remix de l'accueil, qui reprend à la fermeture) ; plus douce pendant une partie. L'arrière-plan et le
+  // son coupé sont gérés par raceSounds.
   useEffect(() => {
     if (!isOpen) return;
-    const play = () => { if (document.visibilityState === 'visible') startHolidayMusic(); else stopHolidayMusic(); };
-    unlockRaceAudio();
-    play();
-    document.addEventListener('visibilitychange', play);
-    return () => { document.removeEventListener('visibilitychange', play); stopHolidayMusic(); };
+    claimHolidayMusic('event', 'song', { priority: 2, level: 1.6 });
+    return () => releaseHolidayMusic('event');
   }, [isOpen]);
-  useEffect(() => { setHolidayMusicLevel(inGame ? 0.7 : 1.6); }, [inGame]);
-  const toggleMute = () => { const m = !muted; setRaceMuted(m); setMuted(m); if (!m) { unlockRaceAudio(); startHolidayMusic(); } };
+  useEffect(() => { setHolidayMusicLevel('event', inGame ? 0.7 : 1.6); }, [inGame]);
+  const toggleMute = () => { const m = !muted; unlockRaceAudio(); setRaceMuted(m); setMuted(m); };
 
   useEffect(() => {
     if (!isOpen) { setInGame(false); return; }

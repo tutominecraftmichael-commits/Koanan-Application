@@ -31,7 +31,11 @@ export function setRaceMuted(m: boolean): void {
   muted = m;
   try { localStorage.setItem(MUTE_KEY, m ? '1' : '0'); } catch { /* stockage indisponible */ }
   if (ctx && master) master.gain.setTargetAtTime(m ? 0 : 0.9, ctx.currentTime, 0.05);
+  applyHolidayMusic(); // son coupé : la musique des Fêtes s'arrête vraiment (pas de calcul pour rien)
+  try { window.dispatchEvent(new Event(RACE_MUTE_EVENT)); } catch { /* hors navigateur */ }
 }
+/** Envoyé quand le son des jeux est coupé ou remis (les boutons son de l'accueil et de l'événement suivent). */
+export const RACE_MUTE_EVENT = 'konan-race-muted';
 
 function ac(): AudioContext | null {
   if (ctx) {
@@ -205,7 +209,7 @@ const XM_CHORDS: { root: number; notes: number[] }[] = [
   { root: 48, notes: [55, 60, 64] }, { root: 43, notes: [55, 59, 62] }, { root: 45, notes: [57, 60, 64] }, { root: 41, notes: [57, 60, 65] },
   { root: 48, notes: [55, 60, 64] }, { root: 43, notes: [55, 59, 62] }, { root: 41, notes: [57, 60, 65] }, { root: 40, notes: [56, 59, 64] },
 ];
-const xmas = { on: false, next: 0, step: 0, timer: 0 as unknown as ReturnType<typeof setInterval>, level: 1.6 };
+const xmas = { next: 0, step: 0, timer: 0 as unknown as ReturnType<typeof setInterval> };
 
 function musicBox(m: number, t: number, v: number): void {
   const f = N(m);
@@ -239,10 +243,21 @@ function stab(notes: number[], t: number, v: number): void {
 }
 
 /*
- * Chanson chantée (optionnelle) : si le fichier public/audio/konan-fetes.mp3 existe, il est joué en boucle
- * à la place du remix synthétisé, par le même volume (bouton son de l'événement, « son coupé », plus bas
- * pendant une partie). Sans fichier, rien ne change : le remix joue.
+ * Deux musiques des Fêtes (fondateur, 2026-12-21) :
+ *  - l'ACCUEIL joue le remix synthétisé ci-dessous, dès qu'on y entre (pendant la saison des Fêtes) ;
+ *  - l'ÉVÉNEMENT joue la chanson chantée « Les lumières de KONAN » (public/audio/konan-fetes.mp3,
+ *    montage de 81 s : intro, couplet 1, refrain 1, puis la vraie fin de la chanson).
+ * Chaque écran « réclame » sa musique ; la réclamation la plus prioritaire joue (l'événement passe
+ * devant l'accueil, et à sa fermeture le remix de l'accueil reprend). Rien ne joue quand le son est
+ * coupé ou que l'appli est en arrière-plan. Sans fichier chanson, l'événement joue le remix.
  */
+export type HolidayTrack = 'synth' | 'song' | 'none'; // 'none' : un écran demande le silence (ex. KONÉ qui parle)
+interface HolidayClaim { owner: string; track: HolidayTrack; level: number; priority: number; order: number }
+const claims: HolidayClaim[] = [];
+let claimOrder = 0;
+let playing: HolidayTrack | null = null;
+let songRestart = false;
+
 const SONG_URL = '/audio/konan-fetes.mp3';
 let songOk: boolean | null = null;
 let songCheck: Promise<boolean> | null = null;
@@ -262,24 +277,83 @@ function playSong(): void {
     songEl = new Audio(SONG_URL);
     songEl.loop = true;
     songEl.preload = 'auto';
-    const g = c.createGain(); g.gain.value = 2.4; // la chanson passe par le même bus que la musique (assez bas)
+    songEl.addEventListener('error', () => { songOk = false; if (playing === 'song') { playing = null; applyHolidayMusic(); } });
+    const g = c.createGain(); g.gain.value = 0.8; // chanson masterisée (bien plus forte que le remix) : ramenée au même niveau
     c.createMediaElementSource(songEl).connect(g); g.connect(hol);
   }
-  void songEl.play().catch(() => { songOk = false; startSynth(); });
+  if (songRestart) { songRestart = false; try { songEl.currentTime = 0; } catch { /* pas encore chargée */ } }
+  void songEl.play().catch(() => { songOk = false; if (playing === 'song') { playing = null; applyHolidayMusic(); } });
 }
 
-/** Lance la musique des Fêtes (à appeler après un toucher de l'élève). */
-export function startHolidayMusic(): void {
-  const c = ac(); if (!c || !hol || xmas.on) return;
-  xmas.on = true;
+function topClaim(): HolidayClaim | null {
+  let top: HolidayClaim | null = null;
+  for (const c of claims) if (!top || c.priority > top.priority || (c.priority === top.priority && c.order > top.order)) top = c;
+  return top;
+}
+
+/** Met la bonne musique (ou le silence) selon les réclamations, le son coupé et l'arrière-plan. */
+function applyHolidayMusic(): void {
+  const c = ctx; if (!c || !hol) return;
+  const top = topClaim();
+  const visible = typeof document === 'undefined' || document.visibilityState === 'visible';
+  let want: HolidayTrack | null = top && visible && !muted && top.track !== 'none' ? top.track : null;
+  if (want === 'song' && songOk === null) {
+    // Vérifie une seule fois que le fichier existe, puis recommence
+    void checkSong().then(() => applyHolidayMusic());
+    want = null;
+  } else if (want === 'song' && songOk === false) want = 'synth';
+  if (want !== playing) {
+    if (playing === 'synth') clearInterval(xmas.timer);
+    if (playing === 'song') songEl?.pause();
+    playing = want;
+    if (want === 'synth') startSynth();
+    if (want === 'song') playSong();
+  }
   hol.gain.cancelScheduledValues(c.currentTime);
-  hol.gain.setTargetAtTime(xmas.level, c.currentTime, 0.4);
-  if (songOk === null) { void checkSong().then((ok) => { if (xmas.on) { if (ok) playSong(); else startSynth(); } }); return; }
-  if (songOk) playSong(); else startSynth();
+  hol.gain.setTargetAtTime(want && top ? top.level : 0, c.currentTime, want ? 0.4 : 0.25);
+}
+
+let visHooked = false;
+/**
+ * Un écran réclame la musique des Fêtes : 'synth' (remix, accueil) ou 'song' (chanson, événement).
+ * priority : la plus haute joue (événement 2, accueil 1). À appeler après un toucher de l'élève.
+ */
+export function claimHolidayMusic(owner: string, track: HolidayTrack, opts: { level?: number; priority?: number } = {}): void {
+  if (track !== 'none') { const c = ac(); if (!c || !hol) return; } // le silence n'a pas besoin du son
+  if (!visHooked && typeof document !== 'undefined') {
+    visHooked = true;
+    document.addEventListener('visibilitychange', () => applyHolidayMusic());
+  }
+  const existing = claims.find((x) => x.owner === owner);
+  if (existing) {
+    existing.track = track;
+    if (opts.level !== undefined) existing.level = opts.level;
+    if (opts.priority !== undefined) existing.priority = opts.priority;
+  } else {
+    claims.push({ owner, track, level: opts.level ?? 1.6, priority: opts.priority ?? 1, order: ++claimOrder });
+    if (track === 'song') songRestart = true; // l'événement s'ouvre : la chanson repart du début
+  }
+  applyHolidayMusic();
+}
+
+/** L'écran se ferme : sa musique s'arrête (celle de l'écran en dessous reprend, s'il y en a une). */
+export function releaseHolidayMusic(owner: string): void {
+  const i = claims.findIndex((x) => x.owner === owner);
+  if (i < 0) return;
+  claims.splice(i, 1);
+  applyHolidayMusic();
+}
+
+/** Volume d'une réclamation (ex. l'événement baisse la chanson pendant une partie). */
+export function setHolidayMusicLevel(owner: string, level: number): void {
+  const cl = claims.find((x) => x.owner === owner);
+  if (!cl) return;
+  cl.level = level;
+  if (ctx && hol && topClaim() === cl && playing) hol.gain.setTargetAtTime(level, ctx.currentTime, 0.4);
 }
 
 function startSynth(): void {
-  const c = ctx; if (!c || !xmas.on) return;
+  const c = ctx; if (!c || playing !== 'synth') return;
   clearInterval(xmas.timer);
   xmas.step = 0;
   xmas.next = c.currentTime + 0.12;
@@ -331,16 +405,3 @@ function startSynth(): void {
   }, 30);
 }
 
-/** Volume de la musique des Fêtes : 1 sur l'accueil de l'événement, plus bas pendant une partie. */
-export function setHolidayMusicLevel(level: number): void {
-  xmas.level = level;
-  if (ctx && hol && xmas.on) hol.gain.setTargetAtTime(level, ctx.currentTime, 0.4);
-}
-
-export function stopHolidayMusic(): void {
-  if (!xmas.on) return;
-  xmas.on = false;
-  clearInterval(xmas.timer);
-  songEl?.pause();
-  if (ctx && hol) hol.gain.setTargetAtTime(0, ctx.currentTime, 0.25);
-}

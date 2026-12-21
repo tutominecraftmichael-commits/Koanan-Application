@@ -14,6 +14,7 @@ import { getReviewMap } from '../../lib/curriculum/reviewMemory';
 import { STEM_SUBJECTS } from '../../lib/curriculum/types';
 import { getStudentCountry } from '../../lib/curriculum/subjectVisibility';
 import { isOnline, useOnlineStatus } from '../../lib/useOnlineStatus';
+import { claimHolidayMusic, releaseHolidayMusic } from '../../lib/sound/raceSounds';
 
 /** KONE réfléchit sur le serveur : sans Internet, il ne peut pas répondre (les cours, eux, restent disponibles). */
 const OFFLINE_TEXT = 'Pas d’Internet : KONE a besoin d’une connexion pour te répondre. Ton message n’a pas été envoyé. Tes cours déjà ouverts restent disponibles hors ligne.';
@@ -394,6 +395,11 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     document.body.style.overflow = 'hidden';
     return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = prev; };
   }, [onClose]);
+  // Fêtes : la musique de l'accueil se tait pendant qu'on parle avec KONÉ
+  useEffect(() => {
+    claimHolidayMusic('kone', 'none', { priority: 3 });
+    return () => releaseHolidayMusic('kone');
+  }, []);
 
   const lastKonan = [...state.messages].reverse().find((m) => m.role === 'konan');
   const niveau = lastKonan?.niveau ?? 0;
