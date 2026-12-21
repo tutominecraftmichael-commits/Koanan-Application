@@ -26,7 +26,11 @@ const softMask = (gradient: string): React.CSSProperties => ({
   WebkitMaskRepeat: 'no-repeat',
 });
 
-export const LookingPlush: React.FC<{ size: number; className?: string; debug?: boolean }> = ({ size, className = '', debug = false }) => {
+/**
+ * `still` : immobile, ne suit ni le doigt ni le curseur, cligne seulement des yeux. Fondateur 2026-12-21, pour
+ * l'accueil : « pourquoi il va suivre le curseur ? Il n'a qu'à rester statique ».
+ */
+export const LookingPlush: React.FC<{ size: number; className?: string; debug?: boolean; still?: boolean }> = ({ size, className = '', debug = false, still = false }) => {
   const boxRef = useRef<HTMLDivElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
   const headRef = useRef<HTMLImageElement>(null);
@@ -49,7 +53,7 @@ export const LookingPlush: React.FC<{ size: number; className?: string; debug?: 
   useEffect(() => {
     const box = boxRef.current;
     // Animations réduites (réglage du téléphone) : la peluche reste immobile
-    if (!box || debug || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    if (!box || debug || still || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
     const target = { x: 0, y: 0 };
     const cur = { x: 0, y: 0 };
     let lastPointer = 0;
@@ -99,7 +103,7 @@ export const LookingPlush: React.FC<{ size: number; className?: string; debug?: 
       if (raf) cancelAnimationFrame(raf);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [size, debug]);
+  }, [size, debug, still]);
 
   const src = blink ? SRC.blink : SRC.open;
   const img: React.CSSProperties = { position: 'absolute', inset: 0, width: size, height: size, userSelect: 'none', pointerEvents: 'none' };
