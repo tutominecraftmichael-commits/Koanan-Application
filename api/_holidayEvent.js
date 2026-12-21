@@ -17,7 +17,7 @@
  *   l'élève peut retenter la question ; bien répondue, elle compte +1. La vie reste perdue.
  * - Boost ×2 : 15 min où chaque bonne réponse compte double sur les quêtes (jamais sur l'XP de la ligue).
  * - Lanternes : la quête « 10 bonnes réponses » finie allume la lanterne du jour ; 7 lanternes = cadre
- *   « Noël animé » + titre « Lumière des Fêtes » + fond « Nuit de Noël » offerts (exclusifs). Les autres cadres,
+ *   « Noël animé » + titre « Lumière des Fêtes » offerts (exclusifs). Les autres cadres,
  *   titres et fonds s'achètent (règles et prix : api/_holidayRules.js).
  * - Cadeaux J1 → J7 : un par jour calendaire, sans pénalité si un jour est manqué, puis le cycle recommence.
  * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league).

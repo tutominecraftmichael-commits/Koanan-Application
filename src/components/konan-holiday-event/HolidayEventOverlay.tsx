@@ -36,7 +36,7 @@ function daysLeft(day: string): number {
   return Math.max(0, Math.round((b - a) / 86400000) + 1);
 }
 
-/** Chemin des lanternes : chaque « Défi du jour » réussi allume une lanterne ; au bout, le cadre Noël animé, le titre « Lumière des Fêtes » et le fond « Nuit de Noël ». */
+/** Chemin des lanternes : chaque « Défi du jour » réussi allume une lanterne ; au bout, le cadre Noël animé et le titre « Lumière des Fêtes ». */
 const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: string; photoSrc?: string; onToast?: (m: string) => void }> = ({
   view, api, studentName, photoSrc, onToast,
 }) => {
@@ -49,7 +49,7 @@ const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: s
   const claim = async () => {
     unlockRaceAudio();
     const r = await api.claimPath();
-    if (r.ok) { raceSfx.win(); setBurst(true); setTimeout(() => setBurst(false), 1600); onToast?.('Cadre « Noël animé », titre « Lumière des Fêtes » et fond « Nuit de Noël » gagnés et portés sur ton profil !'); }
+    if (r.ok) { raceSfx.win(); setBurst(true); setTimeout(() => setBurst(false), 1600); onToast?.('Cadre « Noël animé » et titre « Lumière des Fêtes » gagnés et portés sur ton profil !'); }
     else onToast?.(holidayErrorText(r.error || ''));
   };
 
@@ -61,10 +61,10 @@ const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: s
       </div>
       <p className="m-0 mt-0.5 text-[13px] text-slate-600 dark:text-slate-300">
         {view.pathClaimed
-          ? 'Chemin terminé : le cadre Noël animé, le titre « Lumière des Fêtes » et le fond « Nuit de Noël » sont à toi pour toujours.'
+          ? 'Chemin terminé : le cadre Noël animé et le titre « Lumière des Fêtes » sont à toi pour toujours.'
           : todayLit
             ? 'Lanterne du jour allumée. Reviens demain pour la suivante !'
-            : 'Réussis le Défi du jour (10 bonnes réponses) pour allumer la lanterne d’aujourd’hui. Au bout : cadre, titre et fond de profil exclusifs.'}
+            : 'Réussis le Défi du jour (10 bonnes réponses) pour allumer la lanterne d’aujourd’hui. Au bout : un cadre et un titre de profil exclusifs.'}
       </p>
 
       <div className="relative mt-4 flex items-end justify-between">

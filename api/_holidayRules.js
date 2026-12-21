@@ -38,8 +38,11 @@ export const BACKGROUNDS = ['bg_nuit', 'bg_feux'];
 export const COSMETICS = [...FRAMES, ...TITLES, ...BACKGROUNDS];
 /** Emplacement d'une récompense : 'equipped' (cadre), 'title' ou 'background'. */
 export const slotOf = (id) => (FRAMES.includes(id) ? 'equipped' : TITLES.includes(id) ? 'title' : BACKGROUNDS.includes(id) ? 'background' : null);
-/** Chemin des 7 lanternes : cadre « Noël animé » + titre « Lumière des Fêtes » + fond « Nuit de Noël » (exclusifs). */
-export const PATH_REWARDS = ['frame_christmas', 'title_lumiere', 'bg_nuit'];
+/**
+ * Chemin des 7 lanternes : cadre « Noël animé » + titre « Lumière des Fêtes » (exclusifs). Fondateur 2026-12-21 :
+ * le fond « Nuit de Noël » s'achète (il n'est plus offert par le chemin).
+ */
+export const PATH_REWARDS = ['frame_christmas', 'title_lumiere'];
 
 export const SHOP = {
   heart_1: { price: 40 },
@@ -48,8 +51,10 @@ export const SHOP = {
   quest_boost: { price: 100 },
   frame_occult: { price: 2000, cosmetic: 'frame_occult' }, // fondateur 2026-12-21 : plus prestigieux (≈ une semaine de quêtes)
   frame_newyear: { price: 1000, cosmetic: 'frame_newyear' },
+  // Fondateur 2026-12-21 : tous les titres à 300
   title_esprit: { price: 300, cosmetic: 'title_esprit' },
-  title_star: { price: 600, cosmetic: 'title_star' },
+  title_star: { price: 300, cosmetic: 'title_star' },
+  bg_nuit: { price: 500, cosmetic: 'bg_nuit' },
   bg_feux: { price: 500, cosmetic: 'bg_feux' },
 };
 

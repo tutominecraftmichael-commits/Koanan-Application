@@ -25,6 +25,7 @@ import {
 } from './_quests.js';
 import { buyAvatarItem, getAvatarState, sanitizeAvatarConfig, saveAvatarConfig } from './_avatar.js';
 import { approvedAvatar, checkProfilePhoto, ensureAvatarChecked } from './_photoModeration.js';
+import { BACKGROUNDS, FRAMES, TITLES } from './_holidayRules.js';
 import {
   DIVISIONS, GROUP_SIZE, PROMOTE_COUNT, DEMOTE_COUNT, applyXpEvents, candleOf, clampDivision, cleanAvatar, gradeInLeague,
   isParticipant, leagueCol, publicName, rankPlayers, weekEndMs, weekIdOf,
@@ -118,12 +119,17 @@ async function buildBoard(db, player, nowMs) {
         konanId: s.get('konanId') || konanIdFromUid(s.id),
         // En ligne : l'appli ouverte se synchronise toutes les 2 minutes (updatedAt)
         online: nowMs - (Date.parse(s.get('updatedAt') || '') || 0) < ONLINE_WINDOW_MS,
+        // Événement Fêtes : fond (et cadre, titre) portés, écrits par le serveur seulement → vus par tous
+        frame: FRAMES.includes(s.get('frame')) ? s.get('frame') : null,
+        title: TITLES.includes(s.get('title')) ? s.get('title') : null,
+        background: BACKGROUNDS.includes(s.get('background')) ? s.get('background') : null,
       };
     });
   base.rows = rankPlayers(players).map((p, i) => ({
     // Photo de profil vue par tous, une fois vérifiée (fondateur, 2026-12-15) ; sinon les initiales
     rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.avatar, avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
     online: p.uid === player.uid || p.online,
+    frame: p.frame, title: p.title, background: p.background,
   }));
   return base;
 }

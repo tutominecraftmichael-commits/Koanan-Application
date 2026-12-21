@@ -9,21 +9,61 @@ import React, { useMemo } from 'react';
 import { Sparkles, Star, TreePine } from 'lucide-react';
 import { BACKGROUND_LABELS, TITLE_LABELS, type ProfileBackgroundId, type ProfileTitleId } from './eventConfig';
 
-const TITLE_STYLES: Record<ProfileTitleId, { cls: string; Icon: typeof Star }> = {
-  // Couleurs pleines et texte contrasté : lisible en mode jour comme en mode nuit
-  title_lumiere: { cls: 'bg-gradient-to-r from-amber-300 to-yellow-200 text-amber-950 ring-1 ring-amber-500/70', Icon: Sparkles },
-  title_esprit: { cls: 'bg-gradient-to-r from-red-600 to-rose-500 text-white ring-1 ring-red-700/60', Icon: TreePine },
-  title_star: { cls: 'bg-gradient-to-r from-violet-700 to-indigo-600 text-yellow-200 ring-1 ring-violet-900/60', Icon: Star },
+/**
+ * Titres animés et lumineux (fondateur 2026-12-21 : « ça doit être animé, lumineux… propre », sans barre blanche
+ * qui passe) : les couleurs du badge glissent lentement, une lueur de sa couleur respire autour, l'icône
+ * scintille et de petites étoiles s'allument à tour de rôle sur les bords.
+ */
+const TITLE_STYLES: Record<ProfileTitleId, { colors: string; text: string; edge: string; glow: string; star: string; Icon: typeof Star }> = {
+  title_lumiere: { colors: '#F59E0B, #FDE047, #FBBF24, #F97316, #F59E0B', text: '#451A03', edge: '#B45309', glow: 'rgba(251,191,36,.85)', star: '#FEF08A', Icon: Sparkles },
+  title_esprit: { colors: '#B91C1C, #F43F5E, #15803D, #DC2626, #B91C1C', text: '#FFFFFF', edge: '#7F1D1D', glow: 'rgba(244,63,94,.7)', star: '#FECACA', Icon: TreePine },
+  title_star: { colors: '#5B21B6, #4F46E5, #DB2777, #7C3AED, #5B21B6', text: '#FEF08A', edge: '#3B0764', glow: 'rgba(139,92,246,.8)', star: '#FDE68A', Icon: Star },
 };
+
+const TITLE_CSS = `
+@keyframes khe-tt-flow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+@keyframes khe-tt-glow { 0%,100% { box-shadow: 0 0 4px 0 var(--tt-glow), 0 1px 2px rgba(0,0,0,.25); } 50% { box-shadow: 0 0 14px 3px var(--tt-glow), 0 1px 2px rgba(0,0,0,.25); } }
+@keyframes khe-tt-icon { 0%,100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.22) rotate(12deg); } }
+@keyframes khe-tt-star { 0%,100% { transform: scale(0); opacity: 0; } 45%,55% { transform: scale(1); opacity: 1; } }
+.khe-tt { background-size: 300% 300%; animation: khe-tt-flow 5s ease-in-out infinite, khe-tt-glow 2.4s ease-in-out infinite; }
+.khe-tt-icon { animation: khe-tt-icon 1.8s ease-in-out infinite; }
+.khe-tt-star { animation: khe-tt-star 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .khe-tt, .khe-tt-icon { animation: none; } .khe-tt-star { display: none; } }
+`;
+
+/** Petite étoile à 4 branches. */
+const Twinkle: React.FC<{ color: string; edge: string; size: number; style: React.CSSProperties }> = ({ color, edge, size, style }) => (
+  // Contour de la couleur du badge : l'étoile reste visible sur le fond blanc du mode jour
+  <svg viewBox="0 0 10 10" width={size} height={size} aria-hidden="true" className="khe-tt-star pointer-events-none absolute" style={{ filter: `drop-shadow(0 0 1px ${edge}) drop-shadow(0 0 1px ${edge})`, ...style }}>
+    <path d="M5 0 L6.1 3.9 L10 5 L6.1 6.1 L5 10 L3.9 6.1 L0 5 L3.9 3.9 Z" fill={color} />
+  </svg>
+);
 
 export const ProfileTitleBadge: React.FC<{ titleId: ProfileTitleId | null | undefined; small?: boolean; className?: string }> = ({ titleId, small = false, className = '' }) => {
   if (!titleId || !TITLE_STYLES[titleId]) return null;
-  const { cls, Icon } = TITLE_STYLES[titleId];
+  const st = TITLE_STYLES[titleId];
+  const Icon = st.Icon;
+  const s = small ? 7 : 9;
   return (
     // keep-dark : couleurs fixes déjà contrastées, le filet de sécurité du mode jour (index.css) n'y touche pas
-    <span className={`keep-dark inline-flex items-center gap-1 rounded-full font-bold shadow-sm ${small ? 'px-2 py-0.5 text-[11px]' : 'px-3 py-1 text-[13px]'} ${cls} ${className}`}>
-      <Icon className={small ? 'h-3 w-3' : 'h-3.5 w-3.5'} strokeWidth={2.4} aria-hidden="true" />
-      {TITLE_LABELS[titleId]}
+    <span className={`keep-dark relative inline-flex ${className}`}>
+      <style>{TITLE_CSS}</style>
+      <span
+        className={`khe-tt inline-flex items-center gap-1 rounded-full font-extrabold tracking-[0.01em] ${small ? 'px-2 py-0.5 text-[11px]' : 'px-3 py-1 text-[13px]'}`}
+        style={{
+          backgroundImage: `linear-gradient(110deg, ${st.colors})`,
+          color: st.text,
+          border: `1px solid ${st.edge}`,
+          textShadow: st.text === '#451A03' ? '0 1px 0 rgba(255,255,255,.35)' : `0 0 6px ${st.glow}`,
+          ['--tt-glow' as string]: st.glow,
+        }}
+      >
+        <Icon className={`khe-tt-icon ${small ? 'h-3 w-3' : 'h-3.5 w-3.5'}`} strokeWidth={2.6} aria-hidden="true" />
+        {TITLE_LABELS[titleId]}
+      </span>
+      <Twinkle color={st.star} edge={st.edge} size={s} style={{ top: -s * 0.45, left: s * 0.6, animationDelay: '0s' }} />
+      <Twinkle color={st.star} edge={st.edge} size={s} style={{ top: -s * 0.3, right: s * 0.2, animationDelay: '-0.8s' }} />
+      <Twinkle color={st.star} edge={st.edge} size={s * 0.8} style={{ bottom: -s * 0.4, right: s * 1.4, animationDelay: '-1.6s' }} />
     </span>
   );
 };

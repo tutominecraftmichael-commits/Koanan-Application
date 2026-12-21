@@ -125,13 +125,15 @@ test('boutique : Pièces KONAN uniquement, pas de bouclier de bougie, cadres une
   assert.equal(applyPurchase(s, 'frame_newyear', 999, [], T0).error, 'NOT_ENOUGH_GOLD');
   assert.equal(applyPurchase(s, 'frame_newyear', 1000, [], T0).cosmetic, 'frame_newyear');
   assert.equal(applyPurchase(s, 'title_esprit', 300, [], T0).cosmetic, 'title_esprit');
-  assert.equal(applyPurchase(s, 'title_star', 600, ['title_star'], T0).error, 'ALREADY_OWNED');
+  assert.equal(applyPurchase(s, 'title_star', 300, ['title_star'], T0).error, 'ALREADY_OWNED');
   assert.equal(applyPurchase(s, 'bg_feux', 500, [], T0).cosmetic, 'bg_feux');
-  // Les récompenses du chemin ne s'achètent jamais
-  assert.ok(!SHOP.frame_christmas && !SHOP.title_lumiere && !SHOP.bg_nuit);
+  assert.equal(applyPurchase(s, 'bg_nuit', 500, [], T0).cosmetic, 'bg_nuit'); // fondateur : payant
+  // Tous les titres à 300 ; les récompenses du chemin ne s'achètent jamais
+  assert.ok(Object.entries(SHOP).filter(([k]) => k.startsWith('title_')).every(([, v]) => v.price === 300));
+  assert.ok(!SHOP.frame_christmas && !SHOP.title_lumiere);
 });
 
-test(`chemin : ${LANTERNS_FOR_FRAME} lanternes = cadre + titre + fond offerts, une fois`, () => {
+test(`chemin : ${LANTERNS_FOR_FRAME} lanternes = cadre + titre offerts, une fois`, () => {
   const s = { ...normalizeState(null, '2026-12-28', T0), lanterns: ['a', 'b', 'c', 'd', 'e', 'f'] };
   assert.equal(applyPathClaim(s, []).error, 'NOT_DONE');
   const full = { ...s, lanterns: [...s.lanterns, 'g'] };

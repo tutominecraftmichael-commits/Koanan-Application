@@ -17,7 +17,7 @@ export type ProfileBackgroundId = 'bg_nuit' | 'bg_feux';
 export type ProfileCosmeticId = ProfileFrameId | ProfileTitleId | ProfileBackgroundId;
 /** Emplacement porté : 'equipped' = le cadre (nom historique du champ côté serveur). */
 export type CosmeticSlot = 'equipped' | 'title' | 'background';
-export type HolidayShopItemId = 'heart_1' | 'heart_full' | 'second_chance' | 'quest_boost' | 'frame_occult' | 'frame_newyear' | 'title_esprit' | 'title_star' | 'bg_feux';
+export type HolidayShopItemId = 'heart_1' | 'heart_full' | 'second_chance' | 'quest_boost' | 'frame_occult' | 'frame_newyear' | 'title_esprit' | 'title_star' | 'bg_nuit' | 'bg_feux';
 export type HolidayCategory = 'maths' | 'pc' | 'other';
 
 export const QUESTIONS_PER_GAME = 10;
@@ -49,7 +49,8 @@ export const SHOP_LABELS: Record<HolidayShopItemId, { title: string; description
   frame_newyear: { title: 'Cadre « Feux du Nouvel An »', description: 'Anneau doré et feux d’artifice qui éclatent autour de ta photo. Gardé à vie.' },
   title_esprit: { title: 'Titre « Esprit de Noël »', description: 'Affiché sous ton nom. Gardé à vie.' },
   title_star: { title: 'Titre « Star du Nouvel An »', description: 'Affiché sous ton nom. Gardé à vie.' },
-  bg_feux: { title: 'Fond « Feux d’artifice »', description: 'Derrière ta photo de profil. Gardé à vie.' },
+  bg_nuit: { title: 'Fond « Nuit de Noël »', description: 'Derrière ta photo de profil et sur ta ligne de la ligue. Gardé à vie.' },
+  bg_feux: { title: 'Fond « Feux d’artifice »', description: 'Derrière ta photo de profil et sur ta ligne de la ligue. Gardé à vie.' },
 };
 
 export const FRAME_LABELS: Record<ProfileFrameId, string> = {
@@ -70,7 +71,7 @@ export const ALL_FRAMES: ProfileFrameId[] = ['frame_christmas', 'frame_newyear',
 export const ALL_TITLES: ProfileTitleId[] = ['title_lumiere', 'title_esprit', 'title_star'];
 export const ALL_BACKGROUNDS: ProfileBackgroundId[] = ['bg_nuit', 'bg_feux'];
 /** Récompenses exclusives du chemin des 7 lanternes (jamais en boutique). */
-export const PATH_COSMETICS: ProfileCosmeticId[] = ['frame_christmas', 'title_lumiere', 'bg_nuit'];
+export const PATH_COSMETICS: ProfileCosmeticId[] = ['frame_christmas', 'title_lumiere'];
 export const isTitleId = (v: unknown): v is ProfileTitleId => typeof v === 'string' && (ALL_TITLES as string[]).includes(v);
 export const isBackgroundId = (v: unknown): v is ProfileBackgroundId => typeof v === 'string' && (ALL_BACKGROUNDS as string[]).includes(v);
 export const isFrameId = (v: unknown): v is ProfileFrameId => typeof v === 'string' && (ALL_FRAMES as string[]).includes(v);

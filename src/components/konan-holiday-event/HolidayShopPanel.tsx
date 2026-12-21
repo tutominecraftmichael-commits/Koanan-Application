@@ -22,8 +22,8 @@ const ItemIcon: React.FC<{ id: HolidayShopItemId }> = ({ id }) => {
 
 /**
  * Boutique des Fêtes : paiement en Pièces KONAN seulement, aucun bouclier de bougie.
- * Récompenses de profil (cadres, titres, fonds) : le chemin des lanternes offre « Noël animé », « Lumière des
- * Fêtes » et « Nuit de Noël » ; les autres s'achètent.
+ * Récompenses de profil (cadres, titres, fonds) : le chemin des lanternes offre « Noël animé » et « Lumière des
+ * Fêtes » ; les autres s'achètent.
  */
 export const HolidayShopPanel: React.FC<{
   view: HolidayView; api: HolidayApi; now: number; studentName: string; photoSrc?: string; onToast?: (m: string) => void;
@@ -153,7 +153,7 @@ export const HolidayShopPanel: React.FC<{
 
       <p className="m-0 mt-5 text-[12.5px] text-slate-600 dark:text-slate-300">
         Cadres, titres et fonds de profil : gardés à vie, même après l’événement, et vus par les autres élèves.
-        Les {view.lanternsForFrame} lanternes offrent le cadre, le titre et le fond « exclusifs ».
+        Les {view.lanternsForFrame} lanternes offrent le cadre et le titre « exclusifs ». Ton fond se voit aussi sur ta ligne de la ligue.
       </p>
       {section('Cadres de profil', ALL_FRAMES, 'equipped')}
       {section('Titres', ALL_TITLES, 'title')}
