@@ -3,11 +3,11 @@
  * Bande-son validée par le fondateur dans la maquette : pas en bois, cloche qui monte avec la série,
  * musique de course (grosse caisse, shaker, basse, balafon) qui accélère dans la dernière ligne droite,
  * fanfare de cuivres pour le gagnant, trombone triste pour le perdant.
- * Respecte le réglage « son coupé » de l'appli, plus un bouton son propre au jeu (mémorisé).
+ * Respecte les réglages « Musique » et « Sons » des Paramètres (lib/soundSettings) : plus aucun bouton
+ * son sur les écrans (fondateur, 2026-12-21).
  */
-import { soundFX } from '../audioEffects';
+import { isMusicOn, isSfxOn, SOUND_SETTINGS_EVENT } from '../soundSettings';
 
-const MUTE_KEY = 'konan_race_muted';
 let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
 let sfx: GainNode | null = null;
@@ -16,26 +16,8 @@ let verb: ConvolverNode | null = null;
 let hol: GainNode | null = null; // musique de l'Événement Fêtes (volume réglable à part)
 let noiseBuf: AudioBuffer | null = null;
 
-function readMuted(): boolean {
-  try {
-    const v = localStorage.getItem(MUTE_KEY);
-    return v === null ? soundFX.getMuted() : v === '1';
-  } catch {
-    return soundFX.getMuted();
-  }
-}
-let muted = readMuted();
-
-export function isRaceMuted(): boolean { return muted; }
-export function setRaceMuted(m: boolean): void {
-  muted = m;
-  try { localStorage.setItem(MUTE_KEY, m ? '1' : '0'); } catch { /* stockage indisponible */ }
-  if (ctx && master) master.gain.setTargetAtTime(m ? 0 : 0.9, ctx.currentTime, 0.05);
-  applyHolidayMusic(); // son coupé : la musique des Fêtes s'arrête vraiment (pas de calcul pour rien)
-  try { window.dispatchEvent(new Event(RACE_MUTE_EVENT)); } catch { /* hors navigateur */ }
-}
-/** Envoyé quand le son des jeux est coupé ou remis (les boutons son de l'accueil et de l'événement suivent). */
-export const RACE_MUTE_EVENT = 'konan-race-muted';
+// Réglage changé dans les Paramètres : la musique des Fêtes s'arrête (ou reprend) tout de suite
+if (typeof window !== 'undefined') window.addEventListener(SOUND_SETTINGS_EVENT, () => applyHolidayMusic());
 
 function ac(): AudioContext | null {
   if (ctx) {
@@ -47,7 +29,7 @@ function ac(): AudioContext | null {
   try {
     const c = new C();
     ctx = c;
-    master = c.createGain(); master.gain.value = muted ? 0 : 0.9; master.connect(c.destination);
+    master = c.createGain(); master.gain.value = 0.9; master.connect(c.destination);
     const comp = c.createDynamicsCompressor(); comp.threshold.value = -16; comp.ratio.value = 4; comp.connect(master);
     sfx = c.createGain(); sfx.gain.value = 0.9; sfx.connect(comp);
     mus = c.createGain(); mus.gain.value = 0.28; mus.connect(comp);
@@ -71,9 +53,10 @@ export function unlockRaceAudio(): void { ac(); }
 const N = (m: number) => 440 * Math.pow(2, (m - 69) / 12);
 interface VoiceOpts { type?: OscillatorType; f?: number; f2?: number; t?: number; a?: number; d?: number; v?: number; music?: boolean; holiday?: boolean; rev?: number; filter?: { f: number; f2?: number; type?: BiquadFilterType; q?: number }; detune?: number; vib?: number }
 function voice(o: VoiceOpts): void {
-  const c = ac(); if (!c || !sfx || !mus || !verb) return;
   const { type = 'sine', f = 440, f2 = 0, t = 0, a = 0.005, d = 0.2, v = 0.2, holiday = false, rev = 0, filter, detune = 0, vib = 0 } = o;
   const music = o.music || holiday;
+  if (music ? !isMusicOn() : !isSfxOn()) return; // réglages « Musique » / « Sons » des Paramètres
+  const c = ac(); if (!c || !sfx || !mus || !verb) return;
   const t0 = c.currentTime + t;
   const osc = c.createOscillator(); osc.type = type; osc.frequency.setValueAtTime(f, t0);
   if (f2) osc.frequency.exponentialRampToValueAtTime(f2, t0 + a + d);
@@ -99,8 +82,9 @@ function voice(o: VoiceOpts): void {
 }
 interface NoiseOpts { t?: number; d?: number; v?: number; type?: BiquadFilterType; f?: number; f2?: number; q?: number; music?: boolean; holiday?: boolean }
 function noise(o: NoiseOpts): void {
-  const c = ac(); if (!c || !sfx || !mus) return;
   const { t = 0, d = 0.1, v = 0.2, type = 'bandpass', f = 1000, f2 = 0, q = 1, music = false, holiday = false } = o;
+  if (music || holiday ? !isMusicOn() : !isSfxOn()) return;
+  const c = ac(); if (!c || !sfx || !mus) return;
   if (!noiseBuf) {
     noiseBuf = c.createBuffer(1, c.sampleRate, c.sampleRate);
     const dd = noiseBuf.getChannelData(0);
@@ -244,12 +228,13 @@ function stab(notes: number[], t: number, v: number): void {
 
 /*
  * Deux musiques des Fêtes (fondateur, 2026-12-21) :
- *  - l'ACCUEIL joue le remix synthétisé ci-dessous, dès qu'on y entre (pendant la saison des Fêtes) ;
+ *  - PARTOUT dans l'appli, le remix synthétisé ci-dessous joue en fond (saison des Fêtes, HolidayAmbientMusic) ;
  *  - l'ÉVÉNEMENT joue la chanson chantée « Les lumières de KONAN » (public/audio/konan-fetes.mp3,
- *    montage de 81 s : intro, couplet 1, refrain 1, puis la vraie fin de la chanson).
+ *    montage de 81 s : intro, couplet 1, puis le dernier refrain complet et la vraie fin).
  * Chaque écran « réclame » sa musique ; la réclamation la plus prioritaire joue (l'événement passe
- * devant l'accueil, et à sa fermeture le remix de l'accueil reprend). Rien ne joue quand le son est
- * coupé ou que l'appli est en arrière-plan. Sans fichier chanson, l'événement joue le remix.
+ * devant le remix, qui reprend à sa fermeture ; KONÉ, l'oral et la Course demandent le silence). Rien ne
+ * joue quand « Musique » est coupée dans les Paramètres ou que l'appli est en arrière-plan.
+ * Sans fichier chanson, l'événement joue le remix.
  */
 export type HolidayTrack = 'synth' | 'song' | 'none'; // 'none' : un écran demande le silence (ex. KONÉ qui parle)
 interface HolidayClaim { owner: string; track: HolidayTrack; level: number; priority: number; order: number }
@@ -296,7 +281,7 @@ function applyHolidayMusic(): void {
   const c = ctx; if (!c || !hol) return;
   const top = topClaim();
   const visible = typeof document === 'undefined' || document.visibilityState === 'visible';
-  let want: HolidayTrack | null = top && visible && !muted && top.track !== 'none' ? top.track : null;
+  let want: HolidayTrack | null = top && visible && isMusicOn() && top.track !== 'none' ? top.track : null;
   if (want === 'song' && songOk === null) {
     // Vérifie une seule fois que le fichier existe, puis recommence
     void checkSong().then(() => applyHolidayMusic());

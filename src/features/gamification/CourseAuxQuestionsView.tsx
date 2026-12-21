@@ -8,7 +8,7 @@
  * ou l'entraînement KONAN (annoncé comme tel). Le serveur arbitre : il rejoue la course et verse les récompenses.
  */
 import React, { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, Flame, Globe, Lock, Users, Volume2, VolumeX, X, Zap } from 'lucide-react';
+import { ArrowLeft, Flame, Globe, Lock, Users, X, Zap } from 'lucide-react';
 import type { GamificationState } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
@@ -27,7 +27,7 @@ import {
   type DuelFinishResult, type DuelInvite, type DuelLiveView, type DuelStartResult, type FriendCard,
 } from '../../services/friendsApi';
 import {
-  intensifyRaceMusic, isRaceMuted, raceSfx, setRaceMuted, startRaceMusic, stopRaceMusic, unlockRaceAudio,
+  claimHolidayMusic, intensifyRaceMusic, raceSfx, releaseHolidayMusic, startRaceMusic, stopRaceMusic, unlockRaceAudio,
 } from '../../lib/sound/raceSounds';
 
 const CELLS = 15;
@@ -220,7 +220,6 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
   userId, gradeLevel, gamification, planTier, playerName, playerClass, avatarConfig, avatarSeed, onSpend, onFinished, onBack, onUpgrade,
 }) => {
   const [screen, setScreen] = useState<Screen>('home');
-  const [muted, setMuted] = useState(isRaceMuted());
   const [now, setNow] = useState(() => Date.now());
   const [stats, setStats] = useState({ rewardedToday: 0, dailyCap: 5, totalWins: 0, bestRun: 0 });
   const [message, setMessage] = useState('');
@@ -256,7 +255,8 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
     const t = setInterval(load, 4000);
     return () => clearInterval(t);
   }, [screen]);
-  useEffect(() => () => stopRaceMusic(), []);
+  // La course a sa propre musique : celle des Fêtes se tait pendant le jeu
+  useEffect(() => { claimHolidayMusic('race', 'none', { priority: 3 }); return () => { stopRaceMusic(); releaseHolidayMusic('race'); }; }, []);
 
   // Questions : leçons déjà faites (même verrou qu'XP à gogo)
   const wantedSubjects = useMemo(() => (gradeLevel ? unlockedSubjects(getStudentProgressMap(userId), normalizeGradeForLookup(gradeLevel)) : []), [userId, gradeLevel]);
@@ -288,7 +288,6 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
     });
   }, [scope, gradeLevel]);
 
-  const toggleMute = () => { unlockRaceAudio(); const m = !muted; setMuted(m); setRaceMuted(m); };
 
   /* ---------- Recherche → VS → compte à rebours ---------- */
   const cancelled = useRef(false);
@@ -675,11 +674,7 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
 
   /* ------------------------------------------------------------------ Rendu */
   const btn = 'cq-btn w-full min-h-[52px] rounded-[18px] border-2 font-black flex items-center justify-center gap-2 cursor-pointer disabled:cursor-not-allowed disabled:opacity-60 touch-manipulation';
-  const muteBtn = (
-    <button type="button" onClick={toggleMute} aria-label={muted ? 'Activer le son' : 'Couper le son'} className="cq-btn w-11 h-11 rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 flex items-center justify-center cursor-pointer shrink-0">
-      {muted ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
-    </button>
-  );
+
   const oppName = opp?.name || '';
   const oppSub = !opp ? '' : opp.kind === 'training' ? 'Entraînement'
     : opp.kind === 'ghost' ? `Fantôme · partie ${playedAgo(opp.playedAt)}`
@@ -698,7 +693,7 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
               <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-white/10 text-amber-600 dark:text-amber-300 font-black text-sm tabular-nums">
                 <Zap className="w-4 h-4 fill-current" />{unlimited ? 'Illimité' : `${energy.energy}/${ENERGY_MAX}`}
               </span>
-              <span className="flex-1" />{muteBtn}
+              <span className="flex-1" />
             </div>
             <div className="relative rounded-[26px] overflow-hidden aspect-video bg-[#070D1F]">
               <img src={THUMB} alt="Deux élèves font la course vers l’arche d’arrivée, encouragés par la peluche KONAN." className="w-full h-full object-cover" />
@@ -754,7 +749,6 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
 
         {screen === 'search' && (
           <div className="cq-screen rounded-[22px] border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 p-4 flex flex-col items-center gap-2 text-center">
-            <div className="flex w-full justify-end">{muteBtn}</div>
             <h2 className="m-0 text-2xl font-black">Recherche d’un adversaire</h2>
             <div className="relative h-[230px] w-full grid place-items-center">
               {['', 'd1', 'd2'].map((d) => <span key={d} className={`cq-ring ${d} absolute w-[120px] h-[120px] rounded-full border-4 border-sky-500 opacity-0`} />)}
@@ -772,7 +766,7 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
           <div className="cq-screen flex flex-col gap-3">
             <div className="flex items-center gap-2">
               <button type="button" onClick={() => { raceSfx.tap(); setScreen('home'); }} aria-label="Retour" className="cq-btn w-11 h-11 rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 flex items-center justify-center cursor-pointer"><ArrowLeft className="w-5 h-5" /></button>
-              <h2 className="m-0 flex-1 text-2xl font-black">Défier un ami</h2>{muteBtn}
+              <h2 className="m-0 flex-1 text-2xl font-black">Défier un ami</h2>
             </div>
             <section className="rounded-[22px] border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 p-3 flex flex-col gap-2">
               {friendList === null && <p className="m-0 p-3 text-sm font-bold text-slate-500">Je charge tes amis…</p>}
@@ -823,11 +817,10 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
 
         {screen === 'race' && opp && (
           <div className="flex flex-col gap-2.5">
-            <div className="grid grid-cols-[auto_minmax(0,1fr)_minmax(0,1fr)_auto] gap-2 items-center">
+            <div className="grid grid-cols-[auto_minmax(0,1fr)_minmax(0,1fr)] gap-2 items-center">
               <button type="button" onClick={() => setQuitAsk(true)} aria-label="Abandonner la partie" className="cq-btn w-11 h-11 rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 flex items-center justify-center cursor-pointer"><X className="w-5 h-5" /></button>
               <div className="flex items-center gap-2 rounded-2xl border-2 border-sky-500 bg-white dark:bg-slate-900 px-2 py-1.5 min-w-0"><AvatarV2 config={avatarConfig} seed={avatarSeed} size={34} /><div className="min-w-0"><b className="block text-[13px] leading-tight truncate">{playerName || 'Toi'}</b><span className="text-sm font-black text-sky-700 dark:text-sky-300 tabular-nums">{hud.me}/{CELLS}</span></div></div>
               <div className="flex items-center gap-2 rounded-2xl border-2 border-pink-500 bg-white dark:bg-slate-900 px-2 py-1.5 min-w-0"><OppFace opp={opp} size={34} /><div className="min-w-0"><b className="block text-[13px] leading-tight truncate">{oppName}</b><span className="text-sm font-black text-pink-700 dark:text-pink-300 tabular-nums">{hud.opp}/{CELLS}</span></div></div>
-              {muteBtn}
             </div>
             <div className="relative rounded-[24px] overflow-hidden border-2 border-slate-200 dark:border-white/10 bg-[#9ED98F]">
               <Board me={meFace} opp={<OppFace opp={opp} size={38} />} meRef={meRef} oppRef={oppRef} svgRef={svgRef} />

@@ -11,6 +11,7 @@ import { getStudentCountry } from '../../lib/curriculum/subjectVisibility';
 import { KonanPlush, type PlushMood } from '../../components/common/KonanPlush';
 import { MathRenderer } from '../../components/common/MathRenderer';
 import { speakTutor, type TutorContext } from '../../services/tutorApi';
+import { claimHolidayMusic, releaseHolidayMusic } from '../../lib/sound/raceSounds';
 
 const MAX_SECONDS = 60;
 const MIN_SECONDS = 3;
@@ -71,6 +72,11 @@ export const FeynmanChallenge: React.FC<Props> = ({ notion, reference, classe, m
   const [voiceNote, setVoiceNote] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   useEffect(() => () => { audioRef.current?.pause(); }, []);
+  // Fêtes : la musique de fond se tait pendant l'oral (elle passerait dans l'enregistrement)
+  useEffect(() => {
+    claimHolidayMusic('feynman', 'none', { priority: 3 });
+    return () => releaseHolidayMusic('feynman');
+  }, []);
   const [secondsLeft, setSecondsLeft] = useState(MAX_SECONDS);
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   const [remaining, setRemaining] = useState<number | null>(null);

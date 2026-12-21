@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from 'react';
-import { Play, Volume2, VolumeX, X } from 'lucide-react';
+import { Play, X } from 'lucide-react';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
 import { buildAllSubjectCards } from '../../lib/curriculum/mastery';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
-import { claimHolidayMusic, isRaceMuted, raceSfx, releaseHolidayMusic, setHolidayMusicLevel, setRaceMuted, unlockRaceAudio } from '../../lib/sound/raceSounds';
+import { claimHolidayMusic, raceSfx, releaseHolidayMusic, setHolidayMusicLevel, unlockRaceAudio } from '../../lib/sound/raceSounds';
 import { AvatarFrameWrapper } from './AvatarFrameWrapper';
 import { categoryOfSubject, formatKonanCoins, HOLIDAY_END_YMD, type HolidayView } from './eventConfig';
 import { holidayTheme } from './eventDateTheme';
@@ -99,7 +99,6 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
   const [inGame, setInGame] = useState(false);
   const [now, setNow] = useState(Date.now());
   const [cats, setCats] = useState<{ maths: boolean; pc: boolean }>({ maths: true, pc: true });
-  const [muted, setMuted] = useState(isRaceMuted());
 
   // La chanson des Fêtes « Les lumières de KONAN » tant que l'événement est ouvert (elle passe devant le
   // remix de l'accueil, qui reprend à la fermeture) ; plus douce pendant une partie. L'arrière-plan et le
@@ -110,7 +109,6 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
     return () => releaseHolidayMusic('event');
   }, [isOpen]);
   useEffect(() => { setHolidayMusicLevel('event', inGame ? 0.7 : 1.6); }, [inGame]);
-  const toggleMute = () => { const m = !muted; unlockRaceAudio(); setRaceMuted(m); setMuted(m); };
 
   useEffect(() => {
     if (!isOpen) { setInGame(false); return; }
@@ -177,9 +175,6 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
             <div className="sticky top-0 z-20 -mx-4 flex items-center gap-2 px-4 py-2">
               <button type="button" onClick={onClose} aria-label="Fermer l’événement" className="grid h-10 w-10 place-items-center rounded-full bg-white text-slate-600 shadow-sm dark:bg-slate-800 dark:text-slate-200 cursor-pointer">
                 <X className="h-5 w-5" />
-              </button>
-              <button type="button" onClick={toggleMute} aria-label={muted ? 'Activer la musique' : 'Couper la musique'} className="grid h-10 w-10 place-items-center rounded-full bg-white text-slate-600 shadow-sm dark:bg-slate-800 dark:text-slate-200 cursor-pointer">
-                {muted ? <VolumeX className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
               </button>
               <div className="flex-1" />
               <span className="flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-sm font-black tabular-nums text-amber-700 shadow-sm dark:bg-slate-800 dark:text-amber-200">

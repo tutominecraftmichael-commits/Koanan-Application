@@ -13,7 +13,8 @@ import {
   GraduationCap,
   Save
 } from 'lucide-react';
-import { Zap, Sun, Moon, Crown, Target, Gem, Clock3 } from 'lucide-react';
+import { Zap, Sun, Moon, Crown, Target, Gem, Clock3, Music, Volume2 } from 'lucide-react';
+import { isMusicOn, isSfxOn, setMusicOn, setSfxOn } from '../../lib/soundSettings';
 import { studyGoalInfo } from '../../lib/studyGoals';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { getDisplayAvatar } from '../../lib/avatar';
@@ -41,6 +42,28 @@ const PREDEFINED_LYCEE_CLASSES = [
   'Terminale D',
   'BTS / Prépa',
 ];
+
+/** Ligne d'interrupteur des réglages « Sons et musique ». */
+const SoundSwitch: React.FC<{ icon: React.ReactNode; label: string; hint: string; on: boolean; onChange: (on: boolean) => void }> = ({ icon, label, hint, on, onChange }) => (
+  <button
+    type="button"
+    role="switch"
+    aria-checked={on}
+    onClick={() => onChange(!on)}
+    className="w-full flex items-center gap-3 p-3.5 text-left cursor-pointer"
+  >
+    <span className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${on ? 'bg-blue-50 text-blue-700 ring-1 ring-blue-200 dark:bg-blue-500/15 dark:text-blue-300 dark:ring-blue-400/30' : 'bg-slate-100 text-slate-500 ring-1 ring-slate-200 dark:bg-slate-900 dark:text-slate-500 dark:ring-slate-800'}`}>
+      {icon}
+    </span>
+    <span className="min-w-0 flex-1">
+      <span className="block text-sm font-bold text-slate-900 dark:text-white">{label}</span>
+      <span className="block text-[11px] leading-snug text-slate-600 dark:text-slate-400">{hint}</span>
+    </span>
+    <span aria-hidden="true" className={`relative h-7 w-12 shrink-0 rounded-full transition-colors ${on ? 'bg-blue-600' : 'bg-slate-300 dark:bg-slate-700'}`}>
+      <span className={`absolute top-0.5 h-6 w-6 rounded-full bg-white shadow transition-[left] ${on ? 'left-[22px]' : 'left-0.5'}`} />
+    </span>
+  </button>
+);
 
 interface SettingsModalProps {
   isOpen: boolean;
@@ -136,6 +159,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   const [editFiliere, setEditFiliere] = useState('');
   const [editCountry, setEditCountry] = useState(PROGRAM_COUNTRY);
   const [saveSuccess, setSaveSuccess] = useState(false);
+  const [musicOn, setMusicState] = useState(isMusicOn);
+  const [sfxOn, setSfxState] = useState(isSfxOn);
 
   const currentPlan = planTier || userAccount?.planTier || 'free';
 
@@ -624,6 +649,35 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
             <p className="text-[11px] text-slate-500 dark:text-slate-400">
               {themePreference === 'auto' ? 'Mode nuit de 19 h à 5 h, mode jour le reste du temps.' : 'Mode imposé : il ne change plus avec l’heure.'}
             </p>
+          </div>
+
+          {/* SECTION 1.9: SONS ET MUSIQUE (fondateur, 2026-12-21 : réglés ici, plus de bouton son sur les écrans) */}
+          <div className="space-y-3">
+            <div>
+              <span className="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider flex items-center gap-1.5">
+                <Volume2 className="w-3.5 h-3.5 text-sky-700 dark:text-sky-300" />
+                Sons et musique
+              </span>
+              <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+                Réglé sur ce téléphone. Les voix de KONE et de l’oral ne sont pas concernées.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-slate-50 border border-slate-200 dark:bg-slate-950/60 dark:border-slate-800/80 divide-y divide-slate-200 dark:divide-slate-800/80">
+              <SoundSwitch
+                icon={<Music className="w-4 h-4" />}
+                label="Musique"
+                hint="Musique de fond des Fêtes, chanson de l’événement, musique des jeux."
+                on={musicOn}
+                onChange={(v) => { setMusicOn(v); setMusicState(v); }}
+              />
+              <SoundSwitch
+                icon={<Volume2 className="w-4 h-4" />}
+                label="Sons"
+                hint="Petits sons quand tu touches, bonnes et mauvaises réponses, calculatrice."
+                on={sfxOn}
+                onChange={(v) => { setSfxOn(v); setSfxState(v); if (v) soundFX.playCheckmarkPop(); }}
+              />
+            </div>
           </div>
 
           {/* SECTION 2: GESTION DES DONNÉES */}

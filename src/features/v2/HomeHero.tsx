@@ -10,8 +10,6 @@ import { CandleIcon } from './CandleIcon';
 import { LookingPlush } from '../landing/film/LookingPlush';
 import { dayPhaseAt, greetingAt, type DayPhase } from '../../lib/dayPhase';
 import { isSnowSeason, SnowCap, SnowFall } from '../../components/konan-holiday-event/HolidaySnow';
-import { HomeHolidayMusic } from '../../components/konan-holiday-event/HomeHolidayMusic';
-
 type SkyKind = DayPhase;
 
 const SKY: Record<SkyKind, { bg: string; glow: string }> = {
@@ -146,9 +144,6 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
 
       {/* Fêtes : flocons qui tombent dans le ciel */}
       {snow && <SnowFall count={18} />}
-      {/* Fêtes : le remix de Noël joue sur l'accueil, avec son petit bouton son */}
-      {snow && <HomeHolidayMusic className="absolute right-2 top-3 z-[2]" />}
-
       {/* La peluche KONAN, posée sur l'horizon, qui suit le doigt des yeux */}
       <div className="absolute -bottom-1 right-0"><LookingPlush size={128} /></div>
     </section>

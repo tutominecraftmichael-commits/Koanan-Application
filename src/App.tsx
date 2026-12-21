@@ -91,6 +91,7 @@ import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage'
 import { useHolidayEvent } from './components/konan-holiday-event/eventState';
 import { holidayTheme as holidayThemeOf } from './components/konan-holiday-event/eventDateTheme';
 const HolidayEventOverlay = lazyView(() => import('./components/konan-holiday-event/HolidayEventOverlay').then((m) => m.HolidayEventOverlay));
+const HolidayAmbientMusic = lazyView(() => import('./components/konan-holiday-event/HolidayAmbientMusic').then((m) => m.HolidayAmbientMusic));
 import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
 import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
@@ -3835,6 +3836,11 @@ export function App() {
           </button>
         );
       })()}
+
+      {/* Fêtes : le remix de Noël en fond, partout dans l'appli (se coupe dans les Paramètres) */}
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && (
+        <Suspense fallback={null}><HolidayAmbientMusic /></Suspense>
+      )}
 
       {/* Écran de l'Événement Fêtes (chargé seulement à l'ouverture) */}
       {holidayOpen && (
