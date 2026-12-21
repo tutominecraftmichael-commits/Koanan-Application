@@ -12,7 +12,7 @@ export const MAX_HEARTS = 5;
 export const HEART_MS = 30 * 60 * 1000;
 export const BOOST_MS = 15 * 60 * 1000;
 /** Délai minimal entre deux réponses (anti-robot) et plafond de bonnes réponses comptées par jour. */
-export const MIN_ANSWER_GAP_MS = 1200;
+export const MIN_ANSWER_GAP_MS = 800; // le téléphone espace lui-même ses envois (file d'attente) : la correction reste instantanée
 export const MAX_COUNTED_PER_DAY = 150;
 /** Une 2e chance doit être utilisée dans les 5 minutes qui suivent l'erreur. */
 export const RETRY_WINDOW_MS = 5 * 60 * 1000;

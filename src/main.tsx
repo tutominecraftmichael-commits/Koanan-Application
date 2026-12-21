@@ -5,9 +5,12 @@ import './index.css'
 import App from './App.tsx'
 import { initPwaAutoUpdate } from './services/pwaUpdateService'
 import { installShineOnTap } from './lib/shineClick'
+import { startContrastGuard } from './lib/contrastGuard'
 
 // Barre de lumière au toucher des boutons « propres » (valider la séance, rattrapage…)
 installShineOnTap()
+// Plus aucun texte invisible (foncé sur foncé, clair sur clair), en mode jour comme en mode nuit
+startContrastGuard()
 
 interface Props {
   children: ReactNode;

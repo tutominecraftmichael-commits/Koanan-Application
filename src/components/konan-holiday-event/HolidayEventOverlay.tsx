@@ -1,15 +1,15 @@
 import React, { useEffect, useState } from 'react';
-import { Play, X } from 'lucide-react';
+import { Play, Volume2, VolumeX, X } from 'lucide-react';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
 import { buildAllSubjectCards } from '../../lib/curriculum/mastery';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
-import { raceSfx, unlockRaceAudio } from '../../lib/sound/raceSounds';
+import { isRaceMuted, raceSfx, setHolidayMusicLevel, setRaceMuted, startHolidayMusic, stopHolidayMusic, unlockRaceAudio } from '../../lib/sound/raceSounds';
 import { AvatarFrameWrapper } from './AvatarFrameWrapper';
 import { categoryOfSubject, formatKonanCoins, HOLIDAY_END_YMD, type HolidayView } from './eventConfig';
 import { holidayTheme } from './eventDateTheme';
 import { formatClock, holidayErrorText, remainingMs, writePreviewDay, type HolidayApi } from './eventState';
-import { CoinBurst, CoinIcon, FestiveKonan, HeartIcon, HOLIDAY_CSS, HolidayParticles, Lantern } from './HolidayDecor';
+import { BigHeart, CoinBurst, CoinIcon, FestiveKonan, Garland, GarlandSide, HOLIDAY_CSS, HolidayParticles, Lantern } from './HolidayDecor';
 import { HolidayLoginRewards } from './HolidayLoginRewards';
 import { HolidayQuestsPanel } from './HolidayQuestsPanel';
 import { HolidayQuizSession, type HolidayPoolItem } from './HolidayQuizSession';
@@ -99,6 +99,19 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
   const [inGame, setInGame] = useState(false);
   const [now, setNow] = useState(Date.now());
   const [cats, setCats] = useState<{ maths: boolean; pc: boolean }>({ maths: true, pc: true });
+  const [muted, setMuted] = useState(isRaceMuted());
+
+  // Petite musique de Noël (boîte à musique) tant que l'événement est ouvert ; plus douce pendant une partie
+  useEffect(() => {
+    if (!isOpen) return;
+    const play = () => { if (document.visibilityState === 'visible') startHolidayMusic(); else stopHolidayMusic(); };
+    unlockRaceAudio();
+    play();
+    document.addEventListener('visibilitychange', play);
+    return () => { document.removeEventListener('visibilitychange', play); stopHolidayMusic(); };
+  }, [isOpen]);
+  useEffect(() => { setHolidayMusicLevel(inGame ? 0.45 : 1); }, [inGame]);
+  const toggleMute = () => { const m = !muted; setRaceMuted(m); setMuted(m); if (!m) { unlockRaceAudio(); startHolidayMusic(); } };
 
   useEffect(() => {
     if (!isOpen) { setInGame(false); return; }
@@ -144,8 +157,13 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
       <div className="pointer-events-none fixed inset-0" style={{ background: theme.bgLight }} />
       <div className="pointer-events-none fixed inset-0 hidden dark:block" style={{ background: theme.bgDark }} />
       <div className="pointer-events-none fixed inset-0"><HolidayParticles kind={theme.particles} /></div>
+      {theme.particles === 'confetti' && <div className="pointer-events-none fixed inset-0 opacity-60"><HolidayParticles kind="snow" /></div>}
+      {/* Guirlandes lumineuses autour de l'écran */}
+      <div className="pointer-events-none fixed inset-x-0 top-0 z-[1] pt-[env(safe-area-inset-top)]"><Garland /></div>
+      <GarlandSide side="left" />
+      <GarlandSide side="right" />
 
-      <div className="relative mx-auto max-w-xl px-4 pb-16 pt-[max(0.75rem,env(safe-area-inset-top))]">
+      <div className="relative z-[2] mx-auto max-w-xl px-4 pb-16 pt-[max(2.1rem,calc(env(safe-area-inset-top)+1.6rem))]">
         {!view ? (
           <div className="flex min-h-[80vh] flex-col items-center justify-center gap-3">
             <FestiveKonan pose="wave" size={120} />
@@ -161,12 +179,15 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
               <button type="button" onClick={onClose} aria-label="Fermer l’événement" className="grid h-10 w-10 place-items-center rounded-full bg-white text-slate-600 shadow-sm dark:bg-slate-800 dark:text-slate-200 cursor-pointer">
                 <X className="h-5 w-5" />
               </button>
+              <button type="button" onClick={toggleMute} aria-label={muted ? 'Activer la musique' : 'Couper la musique'} className="grid h-10 w-10 place-items-center rounded-full bg-white text-slate-600 shadow-sm dark:bg-slate-800 dark:text-slate-200 cursor-pointer">
+                {muted ? <VolumeX className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
+              </button>
               <div className="flex-1" />
               <span className="flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-sm font-black tabular-nums text-amber-700 shadow-sm dark:bg-slate-800 dark:text-amber-200">
                 <CoinIcon size={18} /> {view.gold}
               </span>
               {view.active && <span className="flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-sm font-black tabular-nums text-rose-600 shadow-sm dark:bg-slate-800 dark:text-rose-300">
-                <HeartIcon full={view.hearts > 0} size={18} /> {view.hearts}
+                <BigHeart full={view.hearts > 0} size={20} /> {view.hearts}
                 {view.hearts < view.maxHearts && <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400">+1 dans {formatClock(nextHeart)}</span>}
               </span>}
             </div>
@@ -175,7 +196,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
             <div className="mt-1 flex items-end gap-2">
               <FestiveKonan pose={theme.phase === 'new_year' ? 'jump' : 'wave'} size={112} />
               <div className="mb-6 min-w-0 flex-1">
-                <span className="inline-block rounded-full px-2.5 py-0.5 text-[11px] font-black uppercase tracking-wider text-white" style={{ background: theme.accent }}>
+                <span className="keep-dark inline-block rounded-full px-2.5 py-0.5 text-[11px] font-black uppercase tracking-wider text-white" style={{ background: theme.accent }}>
                   {theme.badge}
                 </span>
                 <h1 className="m-0 mt-1.5 text-[26px] font-black leading-tight text-slate-900 dark:text-white">{theme.title}</h1>
@@ -196,7 +217,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
             ) : (
               <div className="mt-3 space-y-4">
                 {/* Bouton principal : une partie de 10 questions */}
-                <section className="rounded-3xl p-4 text-white shadow-lg" style={{ background: `linear-gradient(135deg, ${theme.accent} 0%, #1E3A8A 100%)` }}>
+                <section className="keep-dark rounded-3xl p-4 text-white shadow-lg" style={{ background: `linear-gradient(135deg, ${theme.accent} 0%, #1E3A8A 100%)` }}>
                   <p className="m-0 text-xs font-black uppercase tracking-wider text-white/80">Fin dans {daysLeft(view.day)} jour{daysLeft(view.day) > 1 ? 's' : ''}</p>
                   <h2 className="m-0 mt-1 text-xl font-black">Partie de 10 questions</h2>
                   <p className="m-0 mt-1 text-[13.5px] leading-snug text-white/85">Des questions au hasard sur tes leçons déjà vues. Aucune nouvelle leçon.</p>

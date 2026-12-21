@@ -1,4 +1,4 @@
-import React, { useId } from 'react';
+import React, { useId, useMemo } from 'react';
 import type { ProfileFrameId } from './eventConfig';
 
 export interface AvatarFrameWrapperProps {
@@ -8,106 +8,183 @@ export interface AvatarFrameWrapperProps {
   className?: string;
 }
 
+const FRAME_CSS = `
+@keyframes khe-f-tw { 0%,100% { opacity: .25; transform: scale(.75); } 50% { opacity: 1; transform: scale(1.15); } }
+@keyframes khe-f-glow { 0%,100% { opacity: .45; } 50% { opacity: .9; } }
+@keyframes khe-f-snow { 0% { transform: translate3d(0,0,0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate3d(var(--fx), var(--fy), 0); opacity: 0; } }
+@keyframes khe-f-bow { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes khe-f-flame { 0% { transform: translateY(8%) scale(.55, .45); opacity: 0; } 18% { opacity: 1; } 55% { transform: translateY(-14%) scale(1, 1); opacity: .95; } 100% { transform: translateY(-58%) scale(.35, .8); opacity: 0; } }
+@keyframes khe-f-sway { 0%,100% { transform: skewX(-6deg); } 50% { transform: skewX(6deg); } }
+@keyframes khe-f-ember { 0% { transform: translate(0,0) scale(1); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--ex), var(--ey)) scale(.2); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .khe-f-anim { animation: none !important; } .khe-f-motion { display: none !important; } }
+`;
+
+/** Une langue de flamme (goutte pointue vers le haut) avec cœur clair. */
+const FlameShape: React.FC<{ w: number; h: number; gid: string; core?: boolean }> = ({ w, h, gid, core = true }) => (
+  <svg viewBox="0 0 20 32" width={w} height={h} aria-hidden="true" style={{ display: 'block', overflow: 'visible' }}>
+    <path d="M10 0 C 12 7, 19 11, 18.5 21 C 18 28, 13.5 32, 10 32 C 6.5 32, 2 28, 1.5 21 C 1 13, 7 9.5, 10 0 Z" fill={`url(#${gid})`} />
+    {core && <path d="M10 12 C 11.5 16, 15 18, 14.5 23.5 C 14 28, 12 30, 10 30 C 8 30, 6 28, 5.5 23.5 C 5.2 19, 8.5 16.5, 10 12 Z" fill="#F0F9FF" opacity=".85" />}
+  </svg>
+);
+
 /**
  * Cadres de profil de l'Événement Fêtes (gardés à vie) :
- * - frame_christmas « Noël animé » : couronne de sapin, baies rouges, guirlande lumineuse qui scintille, nœud doré ;
- * - frame_occult « Énergie occulte » : aura bleu électrique, cyan et violet qui tourne, étincelles.
- * Animations en transform/opacity ; immobiles avec « réduire les animations » (classes khe-* de HolidayDecor).
+ * - frame_christmas « Noël animé » : couronne de sapin, baies, guirlande dont les ampoules s'allument à tour de rôle,
+ *   flocons qui tombent sur la couronne, nœud doré qui se balance, halo doré qui respire ;
+ * - frame_occult « Énergie occulte » : une aura de flammes bleues et violettes qui MONTENT autour de la photo
+ *   (les plus hautes au-dessus de la tête), des braises qui s'envolent. Rien ne tourne en rond.
+ * Immobiles avec « réduire les animations ».
  */
 export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId, size, children, className = '' }) => {
   const uid = useId().replace(/:/g, '');
-  if (!frameId) return <span className={`relative inline-flex shrink-0 ${className}`}>{children}</span>;
-
   const pad = Math.max(6, Math.round(size * 0.14));
   const outer = size + pad * 2;
   const c = outer / 2;
   const ringR = size / 2 + pad * 0.48;
 
+  // Flammes : réparties autour de la photo, plus hautes sur le dessus, décalées dans le temps
+  const flames = useMemo(() => {
+    const out: { key: string; x: number; y: number; w: number; h: number; dur: number; delay: number; layer: 'outer' | 'inner' }[] = [];
+    const n = 22;
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2 - Math.PI / 2 + (i % 2 ? 0.09 : 0);
+      const up = Math.max(0, -Math.sin(a)); // 1 en haut, 0 sur les côtés et en bas
+      const side = Math.abs(Math.cos(a));
+      const low = Math.max(0, Math.sin(a)); // bas : petites flammes qui lèchent le bord
+      const r = size / 2 + pad * 0.3;
+      const scale = 0.6 + up * 1.05 + side * 0.4 - low * 0.15;
+      for (const layer of ['outer', 'inner'] as const) {
+        const w = pad * (layer === 'outer' ? 2.1 : 1.35) * (0.75 + scale * 0.3);
+        const h = pad * (layer === 'outer' ? 2.7 : 1.95) * scale;
+        out.push({
+          key: `${layer}${i}`,
+          x: c + Math.cos(a) * r,
+          y: c + Math.sin(a) * r + h * 0.42,
+          w,
+          h,
+          dur: (layer === 'outer' ? 1.5 : 1.1) + ((i * 7) % 5) * 0.12,
+          delay: -(((i * 5) % 9) * 0.17 + (layer === 'inner' ? 0.3 : 0)),
+          layer,
+        });
+      }
+    }
+    return out;
+  }, [size, pad, c]);
+
+  const embers = useMemo(() => Array.from({ length: 7 }, (_, i) => {
+    const a = -Math.PI / 2 + (i - 3) * 0.42;
+    return {
+      key: i,
+      x: c + Math.cos(a) * ringR,
+      y: c + Math.sin(a) * ringR,
+      ex: `${(i - 3) * pad * 0.35}px`,
+      ey: `${-pad * (2.6 + (i % 3) * 0.7)}px`,
+      dur: 1.6 + (i % 3) * 0.45,
+      delay: -i * 0.37,
+      s: Math.max(2, pad * (0.16 + (i % 2) * 0.08)),
+    };
+  }), [c, ringR, pad]);
+
+  const snow = useMemo(() => Array.from({ length: 6 }, (_, i) => {
+    const a = -Math.PI * 0.85 + i * 0.34;
+    return { key: i, x: c + Math.cos(a) * (ringR + pad * 0.2), y: c + Math.sin(a) * (ringR + pad * 0.2) - pad * 0.6, fx: `${(i % 2 ? 1 : -1) * pad * 0.4}px`, fy: `${pad * 2.2}px`, dur: 2.4 + (i % 3) * 0.6, delay: -i * 0.55, s: Math.max(2, pad * 0.22) };
+  }), [c, ringR, pad]);
+
+  if (!frameId) return <span className={`relative inline-flex shrink-0 ${className}`}>{children}</span>;
+
   return (
     <span className={`relative inline-flex shrink-0 items-center justify-center ${className}`} style={{ width: outer, height: outer }}>
-      <style>{`
-        @keyframes khe-f-spin { to { transform: rotate(360deg); } }
-        @keyframes khe-f-spin-rev { to { transform: rotate(-360deg); } }
-        @keyframes khe-f-tw { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
-        @keyframes khe-f-pulse { 0%,100% { opacity: .55; transform: scale(.97); } 50% { opacity: 1; transform: scale(1.04); } }
-        @media (prefers-reduced-motion: reduce) { .khe-f-anim { animation: none !important; } }
-      `}</style>
+      <style>{FRAME_CSS}</style>
 
       {frameId === 'frame_christmas' && (
-        <svg className="pointer-events-none absolute inset-0" width={outer} height={outer} viewBox={`0 0 ${outer} ${outer}`} aria-hidden="true">
-          {/* Couronne : deux épaisseurs de branches */}
-          <circle cx={c} cy={c} r={ringR} fill="none" stroke="#166534" strokeWidth={pad * 1.05} />
-          <circle cx={c} cy={c} r={ringR} fill="none" stroke="#22C55E" strokeWidth={pad * 0.62} strokeDasharray={`${pad * 0.5} ${pad * 0.42}`} strokeLinecap="round" />
-          <circle cx={c} cy={c} r={ringR + pad * 0.2} fill="none" stroke="#15803D" strokeWidth={pad * 0.36} strokeDasharray={`${pad * 0.32} ${pad * 0.7}`} strokeLinecap="round" />
-          {/* Baies rouges */}
-          {Array.from({ length: 9 }, (_, i) => {
-            const a = (i / 9) * Math.PI * 2 + 0.35;
-            return <circle key={`b${i}`} cx={c + Math.cos(a) * ringR} cy={c + Math.sin(a) * ringR} r={pad * 0.2} fill="#DC2626" stroke="#7F1D1D" strokeWidth={0.8} />;
-          })}
-          {/* Guirlande lumineuse qui scintille */}
-          {Array.from({ length: 12 }, (_, i) => {
-            const a = (i / 12) * Math.PI * 2;
-            return (
-              <circle
-                key={`l${i}`}
-                className="khe-f-anim"
-                cx={c + Math.cos(a) * (ringR - pad * 0.18)}
-                cy={c + Math.sin(a) * (ringR - pad * 0.18)}
-                r={pad * 0.13}
-                fill={i % 3 === 0 ? '#FDE68A' : i % 3 === 1 ? '#FFFFFF' : '#FCA5A5'}
-                style={{ animation: `khe-f-tw ${1.4 + (i % 3) * 0.5}s ease-in-out ${(i % 4) * 0.35}s infinite` }}
-              />
-            );
-          })}
-          {/* Nœud doré en bas */}
-          <g transform={`translate(${c} ${c + ringR})`}>
-            <path d={`M0 0 C ${-pad} ${-pad * 0.9}, ${-pad * 1.5} ${pad * 0.2}, ${-pad * 0.2} ${pad * 0.25} Z`} fill="#F59E0B" stroke="#B45309" strokeWidth={1} />
-            <path d={`M0 0 C ${pad} ${-pad * 0.9}, ${pad * 1.5} ${pad * 0.2}, ${pad * 0.2} ${pad * 0.25} Z`} fill="#F59E0B" stroke="#B45309" strokeWidth={1} />
-            <path d={`M-2 2 l ${-pad * 0.45} ${pad * 0.9} M2 2 l ${pad * 0.45} ${pad * 0.9}`} stroke="#D97706" strokeWidth={pad * 0.22} strokeLinecap="round" />
-            <circle r={pad * 0.24} fill="#FBBF24" stroke="#B45309" strokeWidth={1} />
-          </g>
-        </svg>
+        <>
+          {/* Halo doré qui respire */}
+          <span aria-hidden="true" className="khe-f-anim pointer-events-none absolute rounded-full" style={{ inset: -pad * 0.35, background: 'radial-gradient(circle, transparent 58%, rgba(250,204,21,.45) 66%, transparent 76%)', animation: 'khe-f-glow 2.6s ease-in-out infinite' }} />
+          <svg className="pointer-events-none absolute inset-0 overflow-visible" width={outer} height={outer} viewBox={`0 0 ${outer} ${outer}`} aria-hidden="true">
+            {/* Couronne : trois épaisseurs d'aiguilles */}
+            <circle cx={c} cy={c} r={ringR} fill="none" stroke="#14532D" strokeWidth={pad * 1.1} />
+            <circle cx={c} cy={c} r={ringR} fill="none" stroke="#22C55E" strokeWidth={pad * 0.62} strokeDasharray={`${pad * 0.5} ${pad * 0.42}`} strokeLinecap="round" />
+            <circle cx={c} cy={c} r={ringR + pad * 0.22} fill="none" stroke="#15803D" strokeWidth={pad * 0.36} strokeDasharray={`${pad * 0.32} ${pad * 0.7}`} strokeLinecap="round" />
+            <circle cx={c} cy={c} r={ringR - pad * 0.26} fill="none" stroke="#4ADE80" strokeWidth={pad * 0.18} strokeDasharray={`${pad * 0.22} ${pad * 0.6}`} strokeLinecap="round" opacity=".8" />
+            {/* Baies rouges */}
+            {Array.from({ length: 9 }, (_, i) => {
+              const a = (i / 9) * Math.PI * 2 + 0.35;
+              return (
+                <g key={`b${i}`}>
+                  <circle cx={c + Math.cos(a) * ringR} cy={c + Math.sin(a) * ringR} r={pad * 0.22} fill="#DC2626" stroke="#7F1D1D" strokeWidth={0.8} />
+                  <circle cx={c + Math.cos(a) * ringR - pad * 0.07} cy={c + Math.sin(a) * ringR - pad * 0.07} r={pad * 0.07} fill="#FECACA" />
+                </g>
+              );
+            })}
+            {/* Guirlande : les ampoules s'allument l'une après l'autre (chenillard) */}
+            {Array.from({ length: 14 }, (_, i) => {
+              const a = (i / 14) * Math.PI * 2;
+              const x = c + Math.cos(a) * (ringR - pad * 0.15);
+              const y = c + Math.sin(a) * (ringR - pad * 0.15);
+              const col = ['#FDE047', '#FFFFFF', '#F87171', '#60A5FA'][i % 4];
+              return (
+                <g key={`l${i}`}>
+                  <circle cx={x} cy={y} r={pad * 0.34} fill={col} opacity=".25" className="khe-f-anim" style={{ transformOrigin: `${x}px ${y}px`, animation: `khe-f-tw 1.68s ease-in-out ${i * 0.12}s infinite` }} />
+                  <circle cx={x} cy={y} r={pad * 0.15} fill={col} className="khe-f-anim" style={{ transformOrigin: `${x}px ${y}px`, animation: `khe-f-tw 1.68s ease-in-out ${i * 0.12}s infinite` }} />
+                </g>
+              );
+            })}
+            {/* Nœud doré en bas, qui se balance */}
+            <g transform={`translate(${c} ${c + ringR})`}>
+              <g className="khe-f-anim" style={{ transformOrigin: '0px 0px', animation: 'khe-f-bow 2.4s ease-in-out infinite' }}>
+                <path d={`M0 0 C ${-pad} ${-pad * 0.9}, ${-pad * 1.5} ${pad * 0.2}, ${-pad * 0.2} ${pad * 0.25} Z`} fill="#F59E0B" stroke="#B45309" strokeWidth={1} />
+                <path d={`M0 0 C ${pad} ${-pad * 0.9}, ${pad * 1.5} ${pad * 0.2}, ${pad * 0.2} ${pad * 0.25} Z`} fill="#F59E0B" stroke="#B45309" strokeWidth={1} />
+                <path d={`M-2 2 l ${-pad * 0.45} ${pad * 0.9} M2 2 l ${pad * 0.45} ${pad * 0.9}`} stroke="#D97706" strokeWidth={pad * 0.22} strokeLinecap="round" />
+                <circle r={pad * 0.24} fill="#FBBF24" stroke="#B45309" strokeWidth={1} />
+              </g>
+            </g>
+          </svg>
+          {/* Flocons qui tombent sur la couronne */}
+          {snow.map((s) => (
+            <span key={s.key} aria-hidden="true" className="khe-f-motion pointer-events-none absolute rounded-full bg-white shadow-[0_0_4px_rgba(255,255,255,0.9)]" style={{ left: s.x, top: s.y, width: s.s, height: s.s, animation: `khe-f-snow ${s.dur}s linear ${s.delay}s infinite`, ['--fx' as string]: s.fx, ['--fy' as string]: s.fy }} />
+          ))}
+        </>
       )}
 
       {frameId === 'frame_occult' && (
         <>
-          <span
-            aria-hidden="true"
-            className="khe-f-anim pointer-events-none absolute rounded-full blur-[6px]"
-            style={{ inset: pad * 0.1, background: 'radial-gradient(circle, rgba(56,189,248,.55) 55%, rgba(124,58,237,.45) 68%, transparent 74%)', animation: 'khe-f-pulse 2.2s ease-in-out infinite' }}
-          />
-          <svg className="pointer-events-none absolute inset-0" width={outer} height={outer} viewBox={`0 0 ${outer} ${outer}`} aria-hidden="true">
+          <svg width="0" height="0" className="absolute" aria-hidden="true">
             <defs>
-              <linearGradient id={`occ-a-${uid}`} x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stopColor="#22D3EE" />
-                <stop offset=".5" stopColor="#3B82F6" />
-                <stop offset="1" stopColor="#7C3AED" />
+              <linearGradient id={`fo-${uid}`} x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stopColor="#6D28D9" stopOpacity=".95" />
+                <stop offset=".45" stopColor="#7C3AED" stopOpacity=".85" />
+                <stop offset="1" stopColor="#C084FC" stopOpacity="0" />
+              </linearGradient>
+              <linearGradient id={`fi-${uid}`} x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stopColor="#2563EB" />
+                <stop offset=".5" stopColor="#38BDF8" />
+                <stop offset="1" stopColor="#A5F3FC" stopOpacity=".1" />
               </linearGradient>
             </defs>
-            <circle cx={c} cy={c} r={ringR} fill="none" stroke="#0F172A" strokeWidth={pad * 0.9} />
-            <g className="khe-f-anim" style={{ transformOrigin: `${c}px ${c}px`, animation: 'khe-f-spin 3.2s linear infinite' }}>
-              <circle cx={c} cy={c} r={ringR} fill="none" stroke={`url(#occ-a-${uid})`} strokeWidth={pad * 0.55} strokeDasharray={`${ringR * 1.6} ${ringR * 0.5} ${ringR * 0.9} ${ringR * 0.7}`} strokeLinecap="round" />
-            </g>
-            <g className="khe-f-anim" style={{ transformOrigin: `${c}px ${c}px`, animation: 'khe-f-spin-rev 5s linear infinite' }}>
-              <circle cx={c} cy={c} r={ringR + pad * 0.28} fill="none" stroke="#A78BFA" strokeWidth={pad * 0.18} strokeDasharray={`${ringR * 0.5} ${ringR * 1.1}`} strokeLinecap="round" opacity=".9" />
-              <circle cx={c} cy={c} r={ringR - pad * 0.3} fill="none" stroke="#67E8F9" strokeWidth={pad * 0.14} strokeDasharray={`${ringR * 0.3} ${ringR * 0.8}`} strokeLinecap="round" opacity=".9" />
-            </g>
-            {Array.from({ length: 6 }, (_, i) => {
-              const a = (i / 6) * Math.PI * 2 + 0.5;
-              const rr = ringR + pad * 0.45;
-              return (
-                <circle
-                  key={i}
-                  className="khe-f-anim"
-                  cx={c + Math.cos(a) * rr}
-                  cy={c + Math.sin(a) * rr}
-                  r={pad * 0.12}
-                  fill={i % 2 ? '#67E8F9' : '#C4B5FD'}
-                  style={{ animation: `khe-f-tw ${0.9 + (i % 3) * 0.4}s ease-in-out ${i * 0.2}s infinite` }}
-                />
-              );
-            })}
           </svg>
+          {/* Lueur d'énergie derrière tout */}
+          <span aria-hidden="true" className="khe-f-anim pointer-events-none absolute rounded-full blur-[7px]" style={{ inset: -pad * 0.2, background: 'radial-gradient(circle, rgba(56,189,248,.6) 50%, rgba(124,58,237,.5) 64%, transparent 74%)', animation: 'khe-f-glow 1.8s ease-in-out infinite' }} />
+          {/* Flammes qui montent (couche violette derrière, couche bleue devant) */}
+          {flames.map((f) => (
+            <span
+              key={f.key}
+              aria-hidden="true"
+              className="pointer-events-none absolute"
+              style={{ left: f.x - f.w / 2, top: f.y - f.h, width: f.w, height: f.h, zIndex: f.layer === 'outer' ? 1 : 2, filter: f.layer === 'outer' ? 'blur(.6px)' : 'drop-shadow(0 0 3px rgba(56,189,248,.9))' }}
+            >
+              <span className="khe-f-anim block h-full w-full" style={{ transformOrigin: '50% 100%', animation: `khe-f-flame ${f.dur}s ease-out ${f.delay}s infinite` }}>
+                <span className="khe-f-anim block h-full w-full" style={{ transformOrigin: '50% 100%', animation: `khe-f-sway ${f.dur * 0.7}s ease-in-out ${f.delay}s infinite` }}>
+                  <FlameShape w={f.w} h={f.h} gid={f.layer === 'outer' ? `fo-${uid}` : `fi-${uid}`} core={f.layer === 'inner'} />
+                </span>
+              </span>
+            </span>
+          ))}
+          {/* Anneau sombre net autour de la photo */}
+          <span aria-hidden="true" className="pointer-events-none absolute rounded-full" style={{ width: size + pad * 0.7, height: size + pad * 0.7, zIndex: 3, background: '#0B1024', boxShadow: `0 0 0 ${Math.max(1.5, pad * 0.16)}px #38BDF8, 0 0 ${pad}px rgba(56,189,248,.8)` }} />
+          {/* Braises qui s'envolent */}
+          {embers.map((e) => (
+            <span key={e.key} aria-hidden="true" className="khe-f-motion pointer-events-none absolute rounded-full" style={{ left: e.x, top: e.y, width: e.s, height: e.s, zIndex: 4, background: e.key % 2 ? '#A5F3FC' : '#DDD6FE', boxShadow: `0 0 ${e.s * 2}px ${e.key % 2 ? '#22D3EE' : '#A78BFA'}`, animation: `khe-f-ember ${e.dur}s ease-out ${e.delay}s infinite`, ['--ex' as string]: e.ex, ['--ey' as string]: e.ey }} />
+          ))}
         </>
       )}
 

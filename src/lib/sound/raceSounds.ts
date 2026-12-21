@@ -13,6 +13,7 @@ let master: GainNode | null = null;
 let sfx: GainNode | null = null;
 let mus: GainNode | null = null;
 let verb: ConvolverNode | null = null;
+let hol: GainNode | null = null; // musique de l'Événement Fêtes (volume réglable à part)
 let noiseBuf: AudioBuffer | null = null;
 
 function readMuted(): boolean {
@@ -46,6 +47,7 @@ function ac(): AudioContext | null {
     const comp = c.createDynamicsCompressor(); comp.threshold.value = -16; comp.ratio.value = 4; comp.connect(master);
     sfx = c.createGain(); sfx.gain.value = 0.9; sfx.connect(comp);
     mus = c.createGain(); mus.gain.value = 0.28; mus.connect(comp);
+    hol = c.createGain(); hol.gain.value = 0; hol.connect(mus);
     const len = Math.floor(c.sampleRate * 1.7);
     const buf = c.createBuffer(2, len, c.sampleRate);
     for (let ch = 0; ch < 2; ch++) {
@@ -63,10 +65,11 @@ function ac(): AudioContext | null {
 export function unlockRaceAudio(): void { ac(); }
 
 const N = (m: number) => 440 * Math.pow(2, (m - 69) / 12);
-interface VoiceOpts { type?: OscillatorType; f?: number; f2?: number; t?: number; a?: number; d?: number; v?: number; music?: boolean; rev?: number; filter?: { f: number; f2?: number; type?: BiquadFilterType; q?: number }; detune?: number; vib?: number }
+interface VoiceOpts { type?: OscillatorType; f?: number; f2?: number; t?: number; a?: number; d?: number; v?: number; music?: boolean; holiday?: boolean; rev?: number; filter?: { f: number; f2?: number; type?: BiquadFilterType; q?: number }; detune?: number; vib?: number }
 function voice(o: VoiceOpts): void {
   const c = ac(); if (!c || !sfx || !mus || !verb) return;
-  const { type = 'sine', f = 440, f2 = 0, t = 0, a = 0.005, d = 0.2, v = 0.2, music = false, rev = 0, filter, detune = 0, vib = 0 } = o;
+  const { type = 'sine', f = 440, f2 = 0, t = 0, a = 0.005, d = 0.2, v = 0.2, holiday = false, rev = 0, filter, detune = 0, vib = 0 } = o;
+  const music = o.music || holiday;
   const t0 = c.currentTime + t;
   const osc = c.createOscillator(); osc.type = type; osc.frequency.setValueAtTime(f, t0);
   if (f2) osc.frequency.exponentialRampToValueAtTime(f2, t0 + a + d);
@@ -82,14 +85,18 @@ function voice(o: VoiceOpts): void {
     if (filter.f2) fl.frequency.exponentialRampToValueAtTime(filter.f2, t0 + a + d);
     fl.Q.value = filter.q || 0.8; osc.connect(fl); node = fl;
   }
-  node.connect(g); g.connect(music ? mus : sfx);
-  if (rev) { const s = c.createGain(); s.gain.value = rev; g.connect(s); s.connect(verb); }
+  node.connect(g); g.connect(holiday && hol ? hol : music ? mus : sfx);
+  if (rev) {
+    const s = c.createGain(); s.gain.value = rev; g.connect(s);
+    // La réverbération de la musique des Fêtes passe par son propre volume (elle s'éteint avec elle)
+    s.connect(holiday && hol ? holVerb() : verb);
+  }
   osc.start(t0); osc.stop(t0 + a + d + 0.05);
 }
-interface NoiseOpts { t?: number; d?: number; v?: number; type?: BiquadFilterType; f?: number; f2?: number; q?: number; music?: boolean }
+interface NoiseOpts { t?: number; d?: number; v?: number; type?: BiquadFilterType; f?: number; f2?: number; q?: number; music?: boolean; holiday?: boolean }
 function noise(o: NoiseOpts): void {
   const c = ac(); if (!c || !sfx || !mus) return;
-  const { t = 0, d = 0.1, v = 0.2, type = 'bandpass', f = 1000, f2 = 0, q = 1, music = false } = o;
+  const { t = 0, d = 0.1, v = 0.2, type = 'bandpass', f = 1000, f2 = 0, q = 1, music = false, holiday = false } = o;
   if (!noiseBuf) {
     noiseBuf = c.createBuffer(1, c.sampleRate, c.sampleRate);
     const dd = noiseBuf.getChannelData(0);
@@ -98,7 +105,7 @@ function noise(o: NoiseOpts): void {
   const t0 = c.currentTime + t; const s = c.createBufferSource(); s.buffer = noiseBuf;
   const fl = c.createBiquadFilter(); fl.type = type; fl.frequency.setValueAtTime(f, t0); if (f2) fl.frequency.exponentialRampToValueAtTime(f2, t0 + d); fl.Q.value = q;
   const g = c.createGain(); g.gain.setValueAtTime(v, t0); g.gain.exponentialRampToValueAtTime(0.0001, t0 + d);
-  s.connect(fl); fl.connect(g); g.connect(music ? mus : sfx);
+  s.connect(fl); fl.connect(g); g.connect(holiday && hol ? hol : music ? mus : sfx);
   s.start(t0); s.stop(t0 + d + 0.05);
 }
 
@@ -165,3 +172,90 @@ export function startRaceMusic(): void {
 }
 export function intensifyRaceMusic(): void { music.intense = true; music.bpm = 126; }
 export function stopRaceMusic(): void { music.on = false; clearInterval(music.timer); }
+
+/* ---------------------------------------------------------------------------------------------
+ * Musique de l'Événement Fêtes (2026-12-21) : petite valse de boîte à musique, composée pour KONAN.
+ * Couplet en la mineur (doux, un peu triste : la nostalgie des fêtes), refrain en do majeur (joyeux,
+ * grelots légers), puis retour au couplet. Basse douce, nappe d'accords, cloches avec réverbération.
+ * Boucle d'environ 34 s ; coupée avec le bouton son de l'événement et le « son coupé » de l'appli.
+ * --------------------------------------------------------------------------------------------- */
+let holVerbNode: ConvolverNode | null = null;
+let holVerbOut: GainNode | null = null;
+function holVerb(): AudioNode {
+  const c = ctx!;
+  if (!holVerbNode && verb && hol) {
+    holVerbNode = c.createConvolver(); holVerbNode.buffer = verb.buffer;
+    holVerbOut = c.createGain(); holVerbOut.gain.value = 0.5;
+    holVerbNode.connect(holVerbOut); holVerbOut.connect(hol);
+  }
+  return holVerbNode || verb!;
+}
+
+// 6 croches par mesure (3/4). 0 = silence. Mélodie originale.
+const XM_MEL: number[][] = [
+  // Couplet (la mineur)
+  [76, 0, 77, 76, 72, 0], [69, 0, 72, 0, 77, 0], [76, 0, 74, 72, 74, 0], [71, 0, 67, 0, 0, 0],
+  [76, 0, 77, 76, 72, 0], [69, 0, 72, 77, 81, 0], [80, 0, 76, 0, 71, 0], [81, 0, 0, 0, 0, 0],
+  // Refrain (do majeur)
+  [79, 0, 84, 0, 83, 81], [79, 0, 74, 0, 79, 0], [81, 0, 84, 0, 83, 81], [77, 0, 81, 0, 0, 0],
+  [79, 0, 84, 0, 86, 84], [83, 0, 79, 0, 74, 0], [77, 0, 76, 0, 74, 0], [76, 0, 0, 0, 0, 0],
+];
+const XM_CHORDS: { root: number; notes: number[] }[] = [
+  { root: 45, notes: [57, 60, 64] }, { root: 41, notes: [57, 60, 65] }, { root: 48, notes: [55, 60, 64] }, { root: 43, notes: [55, 59, 62] },
+  { root: 45, notes: [57, 60, 64] }, { root: 41, notes: [57, 60, 65] }, { root: 40, notes: [56, 59, 64] }, { root: 45, notes: [57, 60, 64] },
+  { root: 48, notes: [55, 60, 64] }, { root: 43, notes: [55, 59, 62] }, { root: 45, notes: [57, 60, 64] }, { root: 41, notes: [57, 60, 65] },
+  { root: 48, notes: [55, 60, 64] }, { root: 43, notes: [55, 59, 62] }, { root: 41, notes: [57, 60, 65] }, { root: 40, notes: [56, 59, 64] },
+];
+const xmas = { on: false, next: 0, step: 0, timer: 0 as unknown as ReturnType<typeof setInterval>, level: 1 };
+
+function musicBox(m: number, t: number, v: number): void {
+  const f = N(m);
+  voice({ f, t, a: 0.004, d: 1.5, v, rev: 0.7, holiday: true });
+  voice({ f: f * 2, t, a: 0.003, d: 0.45, v: v * 0.22, holiday: true });
+  voice({ f: f * 4.01, t, a: 0.002, d: 0.12, v: v * 0.1, holiday: true });
+}
+
+/** Lance la musique des Fêtes (à appeler après un toucher de l'élève). */
+export function startHolidayMusic(): void {
+  const c = ac(); if (!c || !hol || xmas.on) return;
+  xmas.on = true;
+  hol.gain.cancelScheduledValues(c.currentTime);
+  hol.gain.setTargetAtTime(xmas.level, c.currentTime, 0.6);
+  xmas.step = 0;
+  xmas.next = c.currentTime + 0.15;
+  const eighth = 60 / 84 / 2;
+  xmas.timer = setInterval(() => {
+    if (!ctx) return;
+    while (xmas.next < ctx.currentTime + 0.2) {
+      const t = xmas.next - ctx.currentTime;
+      const bar = Math.floor(xmas.step / 6) % XM_MEL.length;
+      const s = xmas.step % 6;
+      const ch = XM_CHORDS[bar];
+      const chorus = bar >= 8;
+      if (s === 0) {
+        voice({ type: 'triangle', f: N(ch.root), t, a: 0.02, d: 1.9, v: 0.13, holiday: true });
+        ch.notes.forEach((n) => voice({ f: N(n), t, a: 0.35, d: 2.1, v: 0.022, rev: 0.5, holiday: true }));
+        if (chorus && bar % 2 === 0) noise({ t, d: 0.3, v: 0.025, type: 'highpass', f: 7500, holiday: true });
+      }
+      if (s === 2 || s === 4) voice({ f: N(ch.notes[s === 2 ? 1 : 2] + 12), t, a: 0.004, d: 0.55, v: 0.03, rev: 0.4, holiday: true });
+      if (chorus && (s === 3 || s === 5)) noise({ t, d: 0.06, v: 0.018, type: 'highpass', f: 8000, holiday: true });
+      const m = XM_MEL[bar][s];
+      if (m) musicBox(m, t, chorus ? 0.1 : 0.085);
+      xmas.next += eighth;
+      xmas.step++;
+    }
+  }, 30);
+}
+
+/** Volume de la musique des Fêtes : 1 sur l'accueil de l'événement, plus bas pendant une partie. */
+export function setHolidayMusicLevel(level: number): void {
+  xmas.level = level;
+  if (ctx && hol && xmas.on) hol.gain.setTargetAtTime(level, ctx.currentTime, 0.4);
+}
+
+export function stopHolidayMusic(): void {
+  if (!xmas.on) return;
+  xmas.on = false;
+  clearInterval(xmas.timer);
+  if (ctx && hol) hol.gain.setTargetAtTime(0, ctx.currentTime, 0.25);
+}

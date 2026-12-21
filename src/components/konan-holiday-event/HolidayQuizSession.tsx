@@ -8,9 +8,25 @@ import { buildAllSubjectCards } from '../../lib/curriculum/mastery';
 import { getReviewMap } from '../../lib/curriculum/reviewMemory';
 import type { CurriculumGradeLevel, InteractiveExercise, StemSubjectId } from '../../lib/curriculum/types';
 import { raceSfx, unlockRaceAudio } from '../../lib/sound/raceSounds';
-import { categoryOfSubject, QUEST_LABELS, QUESTIONS_PER_GAME, type HolidayView } from './eventConfig';
-import { FestiveKonan, HeartIcon, Lantern } from './HolidayDecor';
+import { categoryOfSubject, QUEST_LABELS, QUESTIONS_PER_GAME, type HolidayCategory, type HolidayView } from './eventConfig';
+import { BigHeart, FestiveKonan, HeartsRow, Lantern, StarProgress } from './HolidayDecor';
 import { formatClock, holidayErrorText, markSeenToday, readSeenToday, remainingMs, type HolidayApi } from './eventState';
+
+/** Écart entre deux envois au serveur (il refuse les réponses à moins de 0,8 s d'intervalle). */
+const SEND_GAP_MS = 900;
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+interface Pending { hearts: number; chances: number; prog: Record<string, number> }
+const NO_PENDING: Pending = { hearts: 0, chances: 0, prog: {} };
+function addPending(a: Pending, b: Pending, sign = 1): Pending {
+  const prog = { ...a.prog };
+  for (const [k, v] of Object.entries(b.prog)) {
+    prog[k] = (prog[k] || 0) + sign * v;
+    if (prog[k] <= 0) delete prog[k];
+  }
+  return { hearts: Math.max(0, a.hearts + sign * b.hearts), chances: Math.max(0, a.chances + sign * b.chances), prog };
+}
+const subtractPending = (a: Pending, b: Pending) => addPending(a, b, -1);
 
 interface PoolItem {
   id: string;
@@ -94,15 +110,18 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
   const [phase, setPhase] = useState<Phase>('loading');
   const [picked, setPicked] = useState<number | null>(null);
   const [disabledOpts, setDisabledOpts] = useState<number[]>([]);
-  const [busy, setBusy] = useState(false);
   const [retrying, setRetrying] = useState(false);
-  const [feedback, setFeedback] = useState<{ correct: boolean; canRetry: boolean; progressed: string[]; note?: string; retry?: boolean } | null>(null);
+  const [feedback, setFeedback] = useState<{ correct: boolean; canRetry: boolean; heartLost: boolean; progressed: string[]; retry?: boolean } | null>(null);
   const [good, setGood] = useState(0);
   const [combo, setCombo] = useState(0);
   const [lanternsAtStart, setLanternsAtStart] = useState(view.lanterns.length);
-  const [heartShake, setHeartShake] = useState(0);
   const [now, setNow] = useState(Date.now());
-  const answeredAt = useRef(0);
+  const [syncNote, setSyncNote] = useState('');
+  // Réponses déjà affichées mais pas encore confirmées par le serveur (la correction est instantanée)
+  const [pend, setPend] = useState<Pending>(NO_PENDING);
+  const queue = useRef<Promise<void>>(Promise.resolve());
+  const lastSentAt = useRef(0);
+  const contentRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let alive = true;
@@ -132,24 +151,51 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
   } : null), [current]);
 
   const nextHeart = remainingMs(view.nextHeartMs, api.receivedAt, now);
-  const outOfHearts = view.hearts <= 0;
+  // Ce que l'élève voit = état du serveur + réponses pas encore confirmées
+  const hearts = Math.max(0, view.hearts - pend.hearts);
+  const chances = Math.max(0, view.chances - pend.chances);
+  const questProgress = (id: string, base: number, target: number) => Math.min(target, base + (pend.prog[id] || 0));
+  const outOfHearts = hearts <= 0;
 
-  const choose = async (opt: number) => {
-    if (!current || busy || phase !== 'question' || disabledOpts.includes(opt)) return;
+  /** Envoie la réponse au serveur en arrière-plan, dans l'ordre, en respectant l'écart minimal entre deux réponses. */
+  const send = (correct: boolean, cat: HolidayCategory, retry: boolean, delta: Pending) => {
+    queue.current = queue.current.then(async () => {
+      const gap = SEND_GAP_MS - (Date.now() - lastSentAt.current);
+      if (gap > 0) await sleep(gap);
+      lastSentAt.current = Date.now();
+      let r = await api.answer(correct, cat, retry);
+      for (let i = 0; i < 2 && !r.ok && r.error === 'TOO_FAST'; i++) {
+        await sleep(SEND_GAP_MS);
+        lastSentAt.current = Date.now();
+        r = await api.answer(correct, cat, retry);
+      }
+      // Le serveur a répondu : son état contient maintenant cette réponse (ou l'a refusée)
+      setPend((p) => subtractPending(p, delta));
+      if (!r.ok) setSyncNote(`${holidayErrorText(r.error || '')} Une réponse n’a pas été comptée.`);
+    }).catch(() => {
+      setPend((p) => subtractPending(p, delta));
+      setSyncNote('Connexion difficile : une réponse n’a pas été comptée.');
+    });
+  };
+
+  const choose = (opt: number) => {
+    if (!current || phase !== 'question' || disabledOpts.includes(opt)) return;
     if (!retrying && outOfHearts) return;
     unlockRaceAudio();
     const correct = opt === current.exercise.correctAnswerIndex;
-    // Laisse au moins le temps de lire (le serveur refuse les réponses données en rafale)
-    const wait = 1300 - (Date.now() - answeredAt.current);
-    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
-    setBusy(true);
+    const cat = categoryOfSubject(current.subjectId);
+    // Correction tout de suite, calculée avec les mêmes règles que le serveur
+    const step = remainingMs(view.boostMs, api.receivedAt, Date.now()) > 0 ? 2 : 1;
+    const open = view.quests.filter((q) => !q.claimed && (q.cat === 'any' || q.cat === cat) && questProgress(q.id, q.progress, q.target) < q.target);
+    const delta: Pending = { hearts: 0, chances: retrying ? 1 : 0, prog: {} };
+    if (correct) for (const q of open) delta.prog[q.id] = step;
+    if (!correct && !retrying) delta.hearts = 1;
+    const canRetry = !correct && !retrying && chances > 0 && open.length > 0;
+    setPend((p) => addPending(p, delta));
+    send(correct, cat, retrying, delta);
+
     setPicked(opt);
-    const r = await api.answer(correct, categoryOfSubject(current.subjectId), retrying);
-    setBusy(false);
-    answeredAt.current = Date.now();
     markSeenToday(userId, view.day, current.id);
-    if (!r.ok && r.error === 'NO_HEARTS') { setPhase('end'); return; }
-    const outcome = r.outcome;
     if (correct) {
       raceSfx.correct(combo + 1);
       setGood((n) => n + 1);
@@ -157,15 +203,11 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
     } else {
       raceSfx.wrong();
       setCombo(0);
-      if (!retrying) setHeartShake((n) => n + 1);
+      try { navigator.vibrate?.(retrying ? 60 : [90, 40, 90]); } catch { /* pas de vibreur */ }
+      const el = contentRef.current;
+      if (el) { el.classList.remove('khe-shake-x'); void el.offsetWidth; el.classList.add('khe-shake-x'); }
     }
-    setFeedback({
-      correct,
-      retry: retrying,
-      canRetry: Boolean(outcome?.canRetry),
-      progressed: outcome?.progressed || [],
-      note: r.ok ? undefined : `${holidayErrorText(r.error || '')} (réponse non comptée)`,
-    });
+    setFeedback({ correct, retry: retrying, canRetry, heartLost: delta.hearts > 0, progressed: open.filter(() => correct).map((q) => q.id) });
     setRetrying(false);
     setPhase('feedback');
   };
@@ -184,7 +226,7 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
     setFeedback(null);
     setPicked(null);
     setDisabledOpts([]);
-    if (index + 1 >= game.length || view.hearts <= 0) {
+    if (index + 1 >= game.length || hearts <= 0) {
       setPhase('end');
       if (good >= Math.ceil(game.length / 2)) raceSfx.win();
       return;
@@ -205,25 +247,24 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
     setPhase('question');
   };
 
-  // ---------- En-tête du jeu (fermer, progression, vies) ----------
+  // ---------- En-tête du jeu : fermer + étoile qui avance, puis les 5 vies ----------
+  const total = Math.max(1, game.length || QUESTIONS_PER_GAME);
+  const answered = phase === 'end' ? total : index + (phase === 'feedback' ? 1 : 0);
   const header = (
-    <div className="flex items-center gap-3">
-      <button type="button" onClick={onExit} aria-label="Quitter la partie" className="grid h-10 w-10 shrink-0 place-items-center rounded-full text-slate-500 hover:bg-slate-900/5 dark:text-slate-300 dark:hover:bg-white/10 cursor-pointer">
-        <X className="h-6 w-6" />
-      </button>
-      <div className="flex h-4 flex-1 gap-1">
-        {Array.from({ length: Math.max(1, game.length || QUESTIONS_PER_GAME) }, (_, i) => (
-          <span
-            key={i}
-            className={`h-full flex-1 rounded-full transition-colors duration-300 ${
-              i < index || (i === index && phase === 'feedback') || phase === 'end' ? 'bg-emerald-500' : i === index ? 'bg-blue-500/70' : 'bg-slate-200 dark:bg-white/10'
-            }`}
-          />
-        ))}
+    <div>
+      <div className="flex items-center gap-1">
+        <button type="button" onClick={onExit} aria-label="Quitter la partie" className="grid h-10 w-10 shrink-0 place-items-center rounded-full text-slate-500 hover:bg-slate-900/5 dark:text-slate-300 dark:hover:bg-white/10 cursor-pointer">
+          <X className="h-6 w-6" />
+        </button>
+        <StarProgress value={answered} total={total} />
+        <span className="w-11 shrink-0 text-right text-[13px] font-black tabular-nums text-amber-700 dark:text-amber-300">{Math.min(answered, total)}/{total}</span>
       </div>
-      <span key={heartShake} className={`flex items-center gap-1 rounded-full bg-white/80 px-2.5 py-1 text-sm font-black text-rose-600 shadow-sm dark:bg-white/10 dark:text-rose-300 ${heartShake ? 'khe-shake' : ''}`}>
-        <HeartIcon full={view.hearts > 0} size={18} /> {view.hearts}
-      </span>
+      <div className="mt-2.5 flex items-center justify-between gap-2 pl-1">
+        <HeartsRow hearts={hearts} max={view.maxHearts} size={30} />
+        {hearts < view.maxHearts && (
+          <span className="text-[12px] font-bold tabular-nums text-slate-500 dark:text-slate-400">+1 vie dans {formatClock(nextHeart)}</span>
+        )}
+      </div>
     </div>
   );
 
@@ -252,15 +293,15 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
   }
 
   if (phase === 'end') {
-    const total = Math.min(game.length, index + 1);
-    const ratio = total > 0 ? good / total : 0;
+    const played = Math.min(game.length, index + 1);
+    const ratio = played > 0 ? good / played : 0;
     const stars = ratio >= 0.9 ? 3 : ratio >= 0.7 ? 2 : ratio >= 0.5 ? 1 : 0;
     const newLantern = view.lanterns.length > lanternsAtStart;
     return (
       <div className="flex min-h-[80vh] flex-col items-center px-1 pt-4 text-center">
         <FestiveKonan pose={stars >= 2 ? 'jump' : stars === 1 ? 'done' : 'encourage'} size={140} />
         <h2 className="m-0 mt-3 text-2xl font-black text-slate-900 dark:text-white">
-          {outOfHearts && total < game.length ? 'Plus de vies !' : stars >= 2 ? 'Superbe partie !' : stars === 1 ? 'Bien joué !' : 'Partie terminée'}
+          {outOfHearts && played < game.length ? 'Plus de vies !' : stars >= 2 ? 'Superbe partie !' : stars === 1 ? 'Bien joué !' : 'Partie terminée'}
         </h2>
         <div className="mt-3 flex items-center gap-2" aria-label={`${stars} étoile${stars > 1 ? 's' : ''} sur 3`}>
           {[0, 1, 2].map((i) => (
@@ -268,8 +309,9 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
           ))}
         </div>
         <p className="m-0 mt-2 text-[15px] font-bold text-slate-600 dark:text-slate-300">
-          {good} bonne{good > 1 ? 's' : ''} réponse{good > 1 ? 's' : ''} sur {total}
+          {good} bonne{good > 1 ? 's' : ''} réponse{good > 1 ? 's' : ''} sur {played}
         </p>
+        {syncNote && <p className="m-0 mt-1 text-xs font-bold text-slate-500 dark:text-slate-400">{syncNote}</p>}
 
         {newLantern && (
           <div className="khe-pop mt-4 flex w-full max-w-sm items-center gap-3 rounded-2xl border border-amber-300 bg-amber-50 p-3 text-left dark:border-amber-400/40 dark:bg-amber-400/10" style={{ animationDelay: '.7s' }}>
@@ -281,19 +323,22 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
         )}
 
         <div className="mt-4 w-full max-w-sm space-y-2 text-left">
-          {view.quests.filter((q) => !q.claimed).map((q) => (
-            <div key={q.id} className="rounded-2xl border border-slate-200 bg-white/90 p-3 dark:border-white/10 dark:bg-white/5">
-              <div className="flex items-center justify-between gap-2 text-[13px] font-bold text-slate-700 dark:text-slate-200">
-                <span className="min-w-0 truncate">{QUEST_LABELS[q.id] || q.id}</span>
-                {q.progress >= q.target
-                  ? <span className="shrink-0 rounded-full bg-amber-400 px-2 py-0.5 text-[11px] font-black uppercase text-slate-950">À réclamer</span>
-                  : <span className="shrink-0 tabular-nums">{q.progress}/{q.target}</span>}
+          {view.quests.filter((q) => !q.claimed).map((q) => {
+            const p = questProgress(q.id, q.progress, q.target);
+            return (
+              <div key={q.id} className="rounded-2xl border border-slate-200 bg-white/90 p-3 dark:border-white/10 dark:bg-white/5">
+                <div className="flex items-center justify-between gap-2 text-[13px] font-bold text-slate-700 dark:text-slate-200">
+                  <span className="min-w-0 truncate">{QUEST_LABELS[q.id] || q.id}</span>
+                  {p >= q.target
+                    ? <span className="shrink-0 rounded-full bg-amber-400 px-2 py-0.5 text-[11px] font-black uppercase text-slate-950">À réclamer</span>
+                    : <span className="shrink-0 tabular-nums">{p}/{q.target}</span>}
+                </div>
+                <div className="mt-2 h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-white/10">
+                  <div className={`h-full rounded-full transition-all duration-700 ${p >= q.target ? 'bg-amber-400' : 'bg-blue-500'}`} style={{ width: `${(p / q.target) * 100}%` }} />
+                </div>
               </div>
-              <div className="mt-2 h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-white/10">
-                <div className={`h-full rounded-full transition-all duration-700 ${q.progress >= q.target ? 'bg-amber-400' : 'bg-blue-500'}`} style={{ width: `${(q.progress / q.target) * 100}%` }} />
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {outOfHearts && (
@@ -332,7 +377,7 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
     <div className="flex min-h-[calc(100dvh-2rem)] flex-col">
       {header}
 
-      <div className={`mt-5 flex-1 ${calcShown ? 'pl-9' : ''} ${showResult ? 'pb-72' : ''}`}>
+      <div ref={contentRef} className={`mt-5 flex-1 ${calcShown ? 'pl-9' : ''} ${showResult ? 'pb-72' : ''}`}>
         <div className="flex flex-wrap items-center gap-2">
           <span className="rounded-full bg-blue-600/10 px-3 py-1 text-xs font-black uppercase tracking-wide text-blue-700 dark:bg-blue-400/15 dark:text-blue-200">
             {current.subjectTitle}
@@ -374,12 +419,11 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
                 key={i}
                 type="button"
                 data-opt={i}
-                disabled={phase !== 'question' || busy || off}
+                disabled={phase !== 'question' || off}
                 onClick={() => choose(i)}
                 className={`flex w-full items-center gap-3 rounded-2xl border-2 px-4 py-3.5 text-left text-[15px] font-semibold transition-colors active:translate-y-[2px] disabled:active:translate-y-0 cursor-pointer disabled:cursor-default ${cls}`}
               >
                 <span className="min-w-0 flex-1"><MathRenderer text={opt} /></span>
-                {isPicked && busy && <Loader2 className="h-4 w-4 shrink-0 animate-spin" />}
               </button>
             );
           })}
@@ -389,15 +433,27 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
       {/* Bandeau de correction (en bas, comme une vraie partie) */}
       {showResult && (
         <div className={`khe-slide-up fixed inset-x-0 bottom-0 z-30 mx-auto max-h-[70dvh] max-w-xl overflow-y-auto rounded-t-3xl px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-5 shadow-[0_-8px_30px_rgba(15,23,42,0.12)] ${feedback!.correct ? 'bg-emerald-100 dark:bg-emerald-950' : 'bg-rose-100 dark:bg-rose-950'}`}>
-          <p className={`m-0 text-xl font-black ${feedback!.correct ? 'text-emerald-800 dark:text-emerald-200' : 'text-rose-800 dark:text-rose-200'}`}>
-            {feedback!.correct ? (combo >= 3 ? 'Incroyable !' : 'Bien joué !') : retryUsedWrong ? 'Toujours pas…' : 'Pas tout à fait… −1 vie'}
-          </p>
+          <div className="flex items-center justify-between gap-3">
+            <p className={`m-0 text-xl font-black ${feedback!.correct ? 'text-emerald-800 dark:text-emerald-200' : 'text-rose-800 dark:text-rose-200'}`}>
+              {feedback!.correct ? (combo >= 3 ? 'Incroyable !' : 'Bien joué !') : retryUsedWrong ? 'Toujours pas…' : 'Pas tout à fait…'}
+            </p>
+            {feedback!.heartLost && (
+              <span className="khe-pop inline-flex shrink-0 items-center gap-1.5 rounded-full border-2 border-rose-300 bg-white px-3 py-1 text-[15px] font-black text-rose-600 dark:border-rose-400/40 dark:bg-rose-500/15 dark:text-rose-200" style={{ animationDelay: '.15s' }}>
+                <BigHeart full size={20} /> −1 vie
+              </span>
+            )}
+          </div>
           {feedback!.progressed.length > 0 && (
             <p className="m-0 mt-1 text-sm font-bold text-emerald-800 dark:text-emerald-200">
               {feedback!.progressed.map((id) => {
                 const q = view.quests.find((x) => x.id === id);
-                return q ? `${QUEST_SHORT[id] || id} ${q.progress}/${q.target}` : null;
+                return q ? `${QUEST_SHORT[id] || id} ${questProgress(q.id, q.progress, q.target)}/${q.target}` : null;
               }).filter(Boolean).join(' · ')}
+            </p>
+          )}
+          {feedback!.heartLost && (
+            <p className="m-0 mt-1 text-[13px] font-bold text-rose-800/80 dark:text-rose-200/80">
+              {hearts > 0 ? `Il te reste ${hearts} vie${hearts > 1 ? 's' : ''}.` : 'C’était ta dernière vie.'}
             </p>
           )}
           {!feedback!.correct && !feedback!.canRetry && (
@@ -412,10 +468,10 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
           )}
           {feedback!.canRetry && (
             <p className="m-0 mt-1.5 text-sm font-semibold text-rose-900 dark:text-rose-100">
-              Tu peux retenter la question avec une 2e chance (il t’en reste {view.chances}). Réussie, elle compte +1 sur ta quête.
+              Tu peux retenter la question avec une 2e chance (il t’en reste {chances}). Réussie, elle compte +1 sur ta quête.
             </p>
           )}
-          {feedback!.note && <p className="m-0 mt-2 text-xs font-bold text-slate-600 dark:text-slate-300">{feedback!.note}</p>}
+          {syncNote && <p className="m-0 mt-2 text-xs font-bold text-slate-600 dark:text-slate-300">{syncNote}</p>}
 
           <div className="mt-4 flex flex-col gap-2.5">
             {feedback!.canRetry && (

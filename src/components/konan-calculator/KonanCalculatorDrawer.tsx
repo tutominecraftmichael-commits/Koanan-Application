@@ -533,7 +533,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
           paddingTop: 'max(0.65rem, env(safe-area-inset-top, 0px))',
           paddingBottom: 'max(0.65rem, env(safe-area-inset-bottom, 0px))',
         }}
-        className={`fixed top-0 left-0 z-[120] w-[90vw] max-w-[388px] rounded-r-[30px] bg-gradient-to-b from-[#0A1128]/96 via-[#0D1630]/96 to-[#0F172A]/98 backdrop-blur-2xl border-r-[1.5px] border-y-[1.5px] border-[#38BDF8]/50 ${isOpen || isDragging ? 'shadow-[12px_0_40px_rgba(2,6,23,0.78)]' : ''} flex flex-col px-3 sm:px-4 select-none ${
+        className={`keep-dark fixed top-0 left-0 z-[120] w-[90vw] max-w-[388px] rounded-r-[30px] bg-gradient-to-b from-[#0A1128]/96 via-[#0D1630]/96 to-[#0F172A]/98 backdrop-blur-2xl border-r-[1.5px] border-y-[1.5px] border-[#38BDF8]/50 ${isOpen || isDragging ? 'shadow-[12px_0_40px_rgba(2,6,23,0.78)]' : ''} flex flex-col px-3 sm:px-4 select-none ${
           isDragging ? '' : hasEverBooted && !playingBootIntro ? 'konan-calc-drawer-fast' : 'konan-calc-drawer-spring'
         }`}
       >
