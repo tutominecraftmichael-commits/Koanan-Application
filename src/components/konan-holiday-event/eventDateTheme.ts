@@ -1,149 +1,82 @@
 /**
- * Lecture automatique des dates de l'Événement Fêtes (21 déc. 2026 → 4 janv. 2027)
- * + mode aperçu discret pour tester 21/12, 25/12, 01/01 et 05/01 sans attendre.
+ * Habillage de l'Événement Fêtes selon la phase donnée par le SERVEUR (date du serveur, jamais celle du
+ * téléphone) : Congés (21–24, 26–30 déc., 2–4 janv.), Noël (25/12), Nouvel An (31/12 et 01/01).
  */
-import {
-  CHRISTMAS_YMD,
-  HOLIDAY_END_YMD,
-  HOLIDAY_START_YMD,
-  NEW_YEAR_EVE_YMD,
-  NEW_YEAR_YMD,
-  type HolidayPhase,
-} from './eventConfig';
+import type { HolidayPhase } from './eventConfig';
 
-const PREVIEW_DATE_KEY = 'konan_holiday_preview_ymd';
-export const HOLIDAY_THEME_EVENT = 'konan:holiday-preview-changed';
-
-export interface HolidayThemeConfig {
+export interface HolidayTheme {
   phase: HolidayPhase;
-  ymd: string;
-  isActive: boolean;
-  badgeLabel: string;
-  buttonLabel: string;
+  title: string;
+  badge: string;
   greeting: string;
+  buttonLabel: string;
   particles: 'snow' | 'confetti' | 'none';
-  accentClass: string;
-  headerBg: string;
-  headerBorder: string;
+  /** Fond de l'écran : clair (jour) puis sombre (nuit). */
+  bgLight: string;
+  bgDark: string;
+  /** Couleur forte de la phase (boutons, lanternes allumées). */
+  accent: string;
+  accentSoft: string;
 }
 
-export function formatLocalYmd(date: Date = new Date()): string {
-  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
-}
+const BASE = {
+  bgLight: 'linear-gradient(180deg, #E0F2FE 0%, #F0F9FF 38%, #FFFFFF 100%)',
+  bgDark: 'linear-gradient(180deg, #071330 0%, #0B1A3D 45%, #0B1120 100%)',
+};
 
-/** Retourne la date simulée en mode aperçu (si définie), sinon la date locale réelle. */
-export function getEffectiveHolidayYmd(date: Date = new Date()): string {
-  try {
-    const override = localStorage.getItem(PREVIEW_DATE_KEY);
-    if (override && /^\d{4}-\d{2}-\d{2}$/.test(override)) return override;
-  } catch {
-    // stockage indisponible
-  }
-  return formatLocalYmd(date);
-}
-
-export function getHolidayPreviewOverride(): string | null {
-  try {
-    const raw = localStorage.getItem(PREVIEW_DATE_KEY);
-    return raw && /^\d{4}-\d{2}-\d{2}$/.test(raw) ? raw : null;
-  } catch {
-    return null;
-  }
-}
-
-export function setHolidayPreviewOverride(ymd: string | null): void {
-  try {
-    if (ymd && /^\d{4}-\d{2}-\d{2}$/.test(ymd)) {
-      localStorage.setItem(PREVIEW_DATE_KEY, ymd);
-    } else {
-      localStorage.removeItem(PREVIEW_DATE_KEY);
-    }
-    if (typeof window !== 'undefined') {
-      window.dispatchEvent(new Event(HOLIDAY_THEME_EVENT));
-    }
-  } catch {
-    // stockage indisponible
-  }
-}
-
-/**
- * Détermine automatiquement la phase de l'événement à partir d'une date (Date ou 'AAAA-MM-JJ') :
- * - 25 déc. 2026                 → 'christmas'
- * - 31 déc. 2026 & 1er janv. 2027 → 'new_year'
- * - 21–24 déc., 26–30 déc., 2–4 janv. → 'winter_holiday'
- * - avant 21/12/2026 ou >= 05/01/2027 → 'post_event'
- */
-export function getHolidayPhase(dateOrYmd: Date | string = new Date()): HolidayPhase {
-  const ymd = typeof dateOrYmd === 'string' ? dateOrYmd : formatLocalYmd(dateOrYmd);
-  if (ymd < HOLIDAY_START_YMD || ymd > HOLIDAY_END_YMD) return 'post_event';
-  if (ymd === CHRISTMAS_YMD) return 'christmas';
-  if (ymd === NEW_YEAR_EVE_YMD || ymd === NEW_YEAR_YMD) return 'new_year';
-  return 'winter_holiday';
-}
-
-export function getHolidayThemeConfig(dateOrYmd?: Date | string): HolidayThemeConfig {
-  const ymd = typeof dateOrYmd === 'string'
-    ? dateOrYmd
-    : dateOrYmd
-      ? formatLocalYmd(dateOrYmd)
-      : getEffectiveHolidayYmd();
-  const phase = getHolidayPhase(ymd);
-
+export function holidayTheme(phase: HolidayPhase): HolidayTheme {
   if (phase === 'christmas') {
     return {
+      ...BASE,
       phase,
-      ymd,
-      isActive: true,
-      badgeLabel: 'Joyeux Noël • 25 déc.',
+      title: 'Joyeux Noël !',
+      badge: '25 décembre',
+      greeting: 'Joyeux Noël ! Fais ta quête de Noël en quelques minutes, puis va bien fêter.',
       buttonLabel: 'Noël',
-      greeting: "Bonne fête de Noël ! Qu'est-ce que tu as prévu aujourd'hui ? Valide quelques questions rapides et va bien fêter.",
       particles: 'snow',
-      accentClass: 'text-amber-300',
-      headerBg: '#4A1219',
-      headerBorder: '#9F2B36',
+      bgLight: 'linear-gradient(180deg, #FEE2E2 0%, #FFF7ED 40%, #FFFFFF 100%)',
+      bgDark: 'linear-gradient(180deg, #2A0A12 0%, #1A0F24 45%, #0B1120 100%)',
+      accent: '#DC2626',
+      accentSoft: '#FCA5A5',
     };
   }
-
   if (phase === 'new_year') {
     return {
+      ...BASE,
       phase,
-      ymd,
-      isActive: true,
-      badgeLabel: 'Nouvel An 2027',
+      title: 'Bonne année 2027 !',
+      badge: 'Nouvel An',
+      greeting: 'Bonne année 2027 ! Lance l’année avec une petite partie, puis profite de ta journée.',
       buttonLabel: '2027',
-      greeting: 'Bonne année 2027 ! Fais une petite série maintenant, puis profite de ta journée.',
       particles: 'confetti',
-      accentClass: 'text-amber-300',
-      headerBg: '#12213F',
-      headerBorder: '#B4882D',
+      bgLight: 'linear-gradient(180deg, #FEF3C7 0%, #EFF6FF 45%, #FFFFFF 100%)',
+      bgDark: 'linear-gradient(180deg, #0A1433 0%, #14123A 45%, #0B1120 100%)',
+      accent: '#D97706',
+      accentSoft: '#FCD34D',
     };
   }
-
   if (phase === 'winter_holiday') {
     return {
+      ...BASE,
       phase,
-      ymd,
-      isActive: true,
-      badgeLabel: 'Événement Fêtes • 21 déc. – 4 janv.',
-      buttonLabel: 'Événement Noël',
+      title: 'Les Fêtes KONAN',
+      badge: '21 déc. → 4 janv.',
       greeting: 'Mode Congés • Révise léger, garde le rythme.',
+      buttonLabel: 'Événement Noël',
       particles: 'snow',
-      accentClass: 'text-sky-300',
-      headerBg: '#0F223D',
-      headerBorder: '#2A4E7C',
+      accent: '#2563EB',
+      accentSoft: '#93C5FD',
     };
   }
-
   return {
+    ...BASE,
     phase: 'post_event',
-    ymd,
-    isActive: false,
-    badgeLabel: 'Événement terminé',
+    title: 'Les Fêtes KONAN',
+    badge: 'Terminé',
+    greeting: 'Merci d’avoir participé ! On se retrouve pour le prochain événement.',
     buttonLabel: '',
-    greeting: '',
     particles: 'none',
-    accentClass: 'text-slate-400',
-    headerBg: '#0F172A',
-    headerBorder: '#334155',
+    accent: '#2563EB',
+    accentSoft: '#93C5FD',
   };
 }

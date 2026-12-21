@@ -379,6 +379,21 @@ export default async function handler(req, res) {
     }
   }
 
+  // Événement Fêtes (21 déc. 2026 → 4 janv. 2027) : vies, quêtes, cadeaux, boutique et cadres tenus par le serveur
+  const HOLIDAY_ACTIONS = ['holiday_state', 'holiday_answer', 'holiday_claim_quest', 'holiday_claim_login', 'holiday_buy', 'holiday_claim_path', 'holiday_equip'];
+  if (HOLIDAY_ACTIONS.includes(body?.action)) {
+    try {
+      const db = await getDb();
+      const { holidayAction } = await import('./_holidayEvent.js');
+      const out = await holidayAction(db, uid, body.action, body, { admin });
+      if (out?.error) return send(res, out.error === 'TOO_FAST' ? 429 : 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/holiday]', err?.message || err);
+      return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
+    }
+  }
+
   // Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime » pour tous, commentaires entre amis
   const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_react', 'feed_comment', 'feed_share'];
   if (FEED_ACTIONS.includes(body?.action)) {

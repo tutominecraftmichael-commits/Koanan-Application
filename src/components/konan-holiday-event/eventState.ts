@@ -1,369 +1,142 @@
 /**
- * État persistant de l'Événement Fêtes :
- * - 5 vies indépendantes des leçons normales (+1 vie / 30 min, 5/5 à minuit)
- * - Quêtes sans remise à zéro en cas d'erreur
- * - Bouclier de quête (+1 sur la quête en cas d'erreur, ne protège PAS les vies)
- * - Récompenses de connexion Jour 1 → Jour 7 (Pièces KONAN croissantes)
- * - Boost ×2 XP (15 min)
- * - Cadres de profil achetés et équipés (conservés à vie même après le 4 janvier 2027)
+ * Événement Fêtes : état tenu par le SERVEUR (/api/league, actions holiday_*), plus rien de décisif dans
+ * le téléphone. Les Pièces KONAN gagnées ou dépensées sont celles du compte (même solde que le reste).
+ * Le seul stockage local : la date simulée de l'admin et les questions déjà vues aujourd'hui.
  */
-import {
-  HEART_RECHARGE_MS,
-  HOLIDAY_LOGIN_REWARDS,
-  HOLIDAY_QUESTS,
-  HOLIDAY_SHOP_ITEMS,
-  MAX_HOLIDAY_HEARTS,
-  XP_BOOST_DURATION_MS,
-  type HolidayQuestDef,
-  type HolidayQuestSubjectFilter,
-  type HolidayShopItemId,
-  type ProfileFrameId,
-} from './eventConfig';
-import { getEffectiveHolidayYmd } from './eventDateTheme';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { call } from '../../services/friendsApi';
+import { HOLIDAY_ERRORS, type HolidayCategory, type HolidayShopItemId, type HolidayView, type ProfileFrameId } from './eventConfig';
 
-const STATE_KEY_PREFIX = 'konan_holiday_event_v1_';
-export const HOLIDAY_STATE_EVENT = 'konan:holiday-state-changed';
+const PREVIEW_KEY = 'konan_holiday_preview_ymd';
+export const HOLIDAY_PREVIEW_EVENT = 'konan:holiday-preview-changed';
 
-export interface HolidayEventState {
-  /** Vies propres à l'événement (0..5). */
-  hearts: number;
-  /** Date locale du dernier reset minuit des vies ('AAAA-MM-JJ'). */
-  heartsDay: string;
-  /** Timestamp (ms) de début de recharge vers la prochaine vie (null si 5/5). */
-  heartRechargeStartedAt: number | null;
-  /** Charges de bouclier de quête possédées. */
-  questShields: number;
-  /** Timestamp (ms) de fin du boost ×2 XP (null si inactif). */
-  xpBoostUntil: number | null;
-  /** Progression par quête (ne retombe JAMAIS à 0 sur erreur). */
-  questProgress: Record<string, number>;
-  /** Identifiants des quêtes dont les Pièces KONAN ont déjà été réclamées. */
-  questClaimed: string[];
-  /** Nombre de jours de connexion déjà réclamés (0..7). */
-  loginDaysClaimed: number;
-  /** Dernier jour calendaire où la récompense de connexion a été réclamée ('AAAA-MM-JJ'). */
-  lastLoginClaimYmd: string | null;
-  /** Cadres de profil achetés (conservés définitivement après le 4 janvier 2027). */
-  ownedFrames: ProfileFrameId[];
-  /** Cadre actuellement équipé sur la photo de profil (ou null). */
-  equippedFrame: ProfileFrameId | null;
-}
-
-export function createInitialHolidayState(todayYmd: string = getEffectiveHolidayYmd()): HolidayEventState {
-  return {
-    hearts: MAX_HOLIDAY_HEARTS,
-    heartsDay: todayYmd,
-    heartRechargeStartedAt: null,
-    questShields: 0,
-    xpBoostUntil: null,
-    questProgress: {},
-    questClaimed: [],
-    loginDaysClaimed: 0,
-    lastLoginClaimYmd: null,
-    ownedFrames: [],
-    equippedFrame: null,
-  };
-}
-
-/** Applique le reset minuit (5/5) et la recharge +1 vie / 30 min. */
-export function syncHolidayHearts(
-  raw: HolidayEventState,
-  nowMs: number = Date.now(),
-  todayYmd: string = getEffectiveHolidayYmd(new Date(nowMs)),
-): HolidayEventState {
-  let state = raw;
-
-  // Remise à 5/5 à minuit
-  if (state.heartsDay !== todayYmd) {
-    state = {
-      ...state,
-      hearts: MAX_HOLIDAY_HEARTS,
-      heartsDay: todayYmd,
-      heartRechargeStartedAt: null,
-    };
-  }
-
-  // Recharge progressive +1 vie toutes les 30 minutes
-  if (state.hearts < MAX_HOLIDAY_HEARTS) {
-    const started = state.heartRechargeStartedAt ?? nowMs;
-    const elapsed = Math.max(0, nowMs - started);
-    const gained = Math.floor(elapsed / HEART_RECHARGE_MS);
-    if (gained > 0) {
-      const nextHearts = Math.min(MAX_HOLIDAY_HEARTS, state.hearts + gained);
-      state = {
-        ...state,
-        hearts: nextHearts,
-        heartRechargeStartedAt: nextHearts >= MAX_HOLIDAY_HEARTS ? null : started + gained * HEART_RECHARGE_MS,
-      };
-    } else if (state.heartRechargeStartedAt === null) {
-      state = { ...state, heartRechargeStartedAt: nowMs };
-    }
-  } else if (state.heartRechargeStartedAt !== null) {
-    state = { ...state, heartRechargeStartedAt: null };
-  }
-
-  // Expire le boost XP si terminé
-  if (state.xpBoostUntil && state.xpBoostUntil <= nowMs) {
-    state = { ...state, xpBoostUntil: null };
-  }
-
-  return state;
-}
-
-export function msUntilNextHeart(state: HolidayEventState, nowMs: number = Date.now()): number {
-  if (state.hearts >= MAX_HOLIDAY_HEARTS || !state.heartRechargeStartedAt) return 0;
-  const elapsed = Math.max(0, nowMs - state.heartRechargeStartedAt);
-  return Math.max(0, HEART_RECHARGE_MS - (elapsed % HEART_RECHARGE_MS));
-}
-
-export function isXpBoostActive(state: HolidayEventState, nowMs: number = Date.now()): boolean {
-  return Boolean(state.xpBoostUntil && state.xpBoostUntil > nowMs);
-}
-
-export function msRemainingXpBoost(state: HolidayEventState, nowMs: number = Date.now()): number {
-  if (!state.xpBoostUntil || state.xpBoostUntil <= nowMs) return 0;
-  return state.xpBoostUntil - nowMs;
-}
-
-export function readHolidayState(uid: string, nowMs: number = Date.now(), todayYmd?: string): HolidayEventState {
-  const ymd = todayYmd || getEffectiveHolidayYmd(new Date(nowMs));
+/** Date simulée (admin seulement : le serveur l'ignore pour tout autre compte). */
+export function readPreviewDay(): string | null {
   try {
-    const raw = localStorage.getItem(`${STATE_KEY_PREFIX}${uid}`);
-    if (!raw) return createInitialHolidayState(ymd);
-    const parsed = JSON.parse(raw) as Partial<HolidayEventState>;
-    const merged: HolidayEventState = {
-      ...createInitialHolidayState(ymd),
-      ...parsed,
-      ownedFrames: Array.isArray(parsed.ownedFrames) ? parsed.ownedFrames : [],
-      questClaimed: Array.isArray(parsed.questClaimed) ? parsed.questClaimed : [],
-      questProgress: parsed.questProgress && typeof parsed.questProgress === 'object' ? parsed.questProgress : {},
-    };
-    return syncHolidayHearts(merged, nowMs, ymd);
+    const v = localStorage.getItem(PREVIEW_KEY);
+    return v && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : null;
   } catch {
-    return createInitialHolidayState(ymd);
+    return null;
   }
 }
 
-export function writeHolidayState(uid: string, state: HolidayEventState): void {
+export function writePreviewDay(day: string | null): void {
   try {
-    localStorage.setItem(`${STATE_KEY_PREFIX}${uid}`, JSON.stringify(state));
-    if (typeof window !== 'undefined') {
-      window.dispatchEvent(new CustomEvent(HOLIDAY_STATE_EVENT, { detail: { uid, state } }));
-    }
-  } catch {
-    // stockage indisponible
-  }
+    if (day) localStorage.setItem(PREVIEW_KEY, day);
+    else localStorage.removeItem(PREVIEW_KEY);
+  } catch { /* stockage indisponible */ }
+  window.dispatchEvent(new Event(HOLIDAY_PREVIEW_EVENT));
 }
 
-/** Retourne les quêtes actives pour une date donnée (les quêtes spéciales 25/12 et 01/01 n'apparaissent que ce jour-là). */
-export function getActiveHolidayQuests(todayYmd: string = getEffectiveHolidayYmd()): HolidayQuestDef[] {
-  return HOLIDAY_QUESTS.filter((q) => !q.onlyOnDate || q.onlyOnDate === todayYmd);
+export function holidayErrorText(code: string): string {
+  return HOLIDAY_ERRORS[code] || 'Action impossible pour le moment.';
 }
 
-/** Vérifie si une matière de question correspond au filtre de la quête. */
-export function subjectMatchesQuestFilter(subjectId: string, filter: HolidayQuestSubjectFilter): boolean {
-  if (filter === 'any') return true;
-  const s = String(subjectId || '').toLowerCase();
-  if (filter === 'maths') {
-    return s === 'maths' || s.includes('math') || s.includes('algebre') || s.includes('analyse') || s.includes('stat');
-  }
-  if (filter === 'physique_chimie') {
-    return s === 'physique_chimie' || s.includes('physique') || s.includes('chimie') || s.includes('electro') || s.includes('optique') || s.includes('mecanique');
-  }
-  return false;
+export interface HolidayActionResult {
+  ok: boolean;
+  error?: string;
+  view?: HolidayView;
+  coinsAwarded?: number;
+  dayNumber?: number;
+  frameAwarded?: ProfileFrameId;
+  outcome?: { correct: boolean; retry: boolean; heartLost: boolean; canRetry: boolean; progressed: string[] };
 }
 
-export interface HolidayAnswerResult {
-  nextState: HolidayEventState;
-  heartLost: boolean;
-  shieldConsumed: boolean;
-  progressedQuestIds: string[];
+type Raw = HolidayView & Omit<HolidayActionResult, 'ok' | 'view' | 'error'>;
+
+async function holidayCall(action: string, extra: Record<string, unknown>, previewDay: string | null): Promise<HolidayActionResult> {
+  const r = await call<Raw>({ action, ...extra, ...(previewDay ? { previewDay } : {}) });
+  if (!r.ok) return { ok: false, error: r.error };
+  const { coinsAwarded, dayNumber, frameAwarded, outcome, ...view } = r.data as Raw & { success?: boolean };
+  delete (view as { success?: boolean }).success;
+  return { ok: true, view: view as HolidayView, coinsAwarded, dayNumber, frameAwarded, outcome };
 }
 
 /**
- * Applique une réponse dans HolidayQuizSession :
- * - Bonne réponse : +1 sur chaque quête active correspondante non terminée, 0 vie perdue.
- * - Mauvaise réponse :
- *     • TOUJOURS -1 vie (le bouclier ne protège JAMAIS les vies).
- *     • AUCUNE remise à zéro de quête.
- *     • Si un bouclier de quête est disponible et qu'au moins une quête correspondante est incomplète,
- *       le bouclier est consommé (-1 charge) et la quête avance quand même de +1.
+ * État de l'événement pour l'élève connecté. `enabled` = compte connecté (pas de mode démo).
+ * Les compte à rebours (vie suivante, boost) avancent en direct à partir de l'heure du serveur.
  */
-export function applyHolidayAnswer(
-  rawState: HolidayEventState,
-  params: { subjectId: string; isCorrect: boolean; nowMs?: number; todayYmd?: string },
-): HolidayAnswerResult {
-  const nowMs = params.nowMs ?? Date.now();
-  const todayYmd = params.todayYmd ?? getEffectiveHolidayYmd(new Date(nowMs));
-  const synced = syncHolidayHearts(rawState, nowMs, todayYmd);
-  const activeQuests = getActiveHolidayQuests(todayYmd);
+export function useHolidayEvent(enabled: boolean, allowPreview: boolean, onGold: (gold: number) => void) {
+  const [view, setView] = useState<HolidayView | null>(null);
+  const [receivedAt, setReceivedAt] = useState(0);
+  const [previewDay, setPreviewDay] = useState<string | null>(() => (allowPreview ? readPreviewDay() : null));
+  const onGoldRef = useRef(onGold);
+  onGoldRef.current = onGold;
 
-  const matchingIncomplete = activeQuests.filter((q) => {
-    if (!subjectMatchesQuestFilter(params.subjectId, q.subjectFilter)) return false;
-    const current = synced.questProgress[q.id] || 0;
-    return current < q.target;
-  });
+  const adopt = useCallback((v: HolidayView | undefined) => {
+    if (!v) return;
+    setView(v);
+    setReceivedAt(Date.now());
+    if (typeof v.gold === 'number') onGoldRef.current(v.gold);
+  }, []);
 
-  const nextProgress = { ...synced.questProgress };
-  const progressedQuestIds: string[] = [];
+  const refresh = useCallback(async () => {
+    if (!enabled) return;
+    const r = await holidayCall('holiday_state', {}, previewDay);
+    if (r.ok) adopt(r.view);
+  }, [enabled, previewDay, adopt]);
 
-  if (params.isCorrect) {
-    for (const q of matchingIncomplete) {
-      nextProgress[q.id] = Math.min(q.target, (nextProgress[q.id] || 0) + 1);
-      progressedQuestIds.push(q.id);
-    }
-    return {
-      nextState: { ...synced, questProgress: nextProgress },
-      heartLost: false,
-      shieldConsumed: false,
-      progressedQuestIds,
-    };
-  }
+  useEffect(() => {
+    if (!allowPreview) { setPreviewDay(null); return; }
+    const on = () => setPreviewDay(readPreviewDay());
+    on();
+    window.addEventListener(HOLIDAY_PREVIEW_EVENT, on);
+    return () => window.removeEventListener(HOLIDAY_PREVIEW_EVENT, on);
+  }, [allowPreview]);
 
-  // Mauvaise réponse : perte de 1 vie dans TOUS les cas
-  const nextHearts = Math.max(0, synced.hearts - 1);
-  const nextRechargeStart =
-    nextHearts < MAX_HOLIDAY_HEARTS ? (synced.heartRechargeStartedAt ?? nowMs) : null;
+  useEffect(() => {
+    if (!enabled) { setView(null); return; }
+    void refresh();
+    const onVisible = () => { if (document.visibilityState === 'visible') void refresh(); };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, [enabled, refresh]);
 
-  let nextShields = synced.questShields;
-  let shieldConsumed = false;
-
-  if (nextShields > 0 && matchingIncomplete.length > 0) {
-    nextShields -= 1;
-    shieldConsumed = true;
-    for (const q of matchingIncomplete) {
-      nextProgress[q.id] = Math.min(q.target, (nextProgress[q.id] || 0) + 1);
-      progressedQuestIds.push(q.id);
-    }
-  }
+  const act = useCallback(async (action: string, extra: Record<string, unknown> = {}): Promise<HolidayActionResult> => {
+    const r = await holidayCall(action, extra, previewDay);
+    if (r.ok) adopt(r.view);
+    else void refresh();
+    return r;
+  }, [previewDay, adopt, refresh]);
 
   return {
-    nextState: {
-      ...synced,
-      hearts: nextHearts,
-      heartRechargeStartedAt: nextRechargeStart,
-      questShields: nextShields,
-      questProgress: nextProgress,
-    },
-    heartLost: synced.hearts > 0,
-    shieldConsumed,
-    progressedQuestIds,
+    view,
+    receivedAt,
+    previewDay,
+    refresh,
+    answer: (correct: boolean, cat: HolidayCategory, retry = false) => act('holiday_answer', { correct, cat, retry }),
+    claimQuest: (questId: string) => act('holiday_claim_quest', { questId }),
+    claimLogin: () => act('holiday_claim_login'),
+    buy: (itemId: HolidayShopItemId) => act('holiday_buy', { itemId }),
+    claimPath: () => act('holiday_claim_path'),
+    equip: (frame: ProfileFrameId | null) => act('holiday_equip', { frame }),
   };
 }
 
-/** Réclame les Pièces KONAN d'une quête terminée. */
-export function claimHolidayQuest(
-  state: HolidayEventState,
-  questId: string,
-  todayYmd: string = getEffectiveHolidayYmd(),
-): { ok: boolean; coinsAwarded: number; nextState: HolidayEventState } {
-  const quest = getActiveHolidayQuests(todayYmd).find((q) => q.id === questId);
-  if (!quest) return { ok: false, coinsAwarded: 0, nextState: state };
-  if (state.questClaimed.includes(questId)) return { ok: false, coinsAwarded: 0, nextState: state };
-  if ((state.questProgress[questId] || 0) < quest.target) return { ok: false, coinsAwarded: 0, nextState: state };
+export type HolidayApi = ReturnType<typeof useHolidayEvent>;
 
-  return {
-    ok: true,
-    coinsAwarded: quest.rewardCoins,
-    nextState: {
-      ...state,
-      questClaimed: [...state.questClaimed, questId],
-    },
-  };
+/** Millisecondes restantes d'un compte à rebours reçu du serveur, recalculées à l'instant `nowMs`. */
+export const remainingMs = (ms: number, receivedAt: number, nowMs: number) => Math.max(0, ms - (nowMs - receivedAt));
+
+export function formatClock(ms: number): string {
+  const sec = Math.max(0, Math.ceil(ms / 1000));
+  return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
 }
 
-/** Vérifie si la récompense de connexion du jour (Jour 1 → Jour 7) peut être réclamée. */
-export function canClaimTodayLoginReward(
-  state: HolidayEventState,
-  todayYmd: string = getEffectiveHolidayYmd(),
-): boolean {
-  if (state.loginDaysClaimed >= HOLIDAY_LOGIN_REWARDS.length) return false;
-  return state.lastLoginClaimYmd !== todayYmd;
+/** Questions déjà posées aujourd'hui (pas de répétition dans la journée tant qu'il en reste de nouvelles). */
+const SEEN_KEY = 'konan_holiday_seen_';
+export function readSeenToday(uid: string, day: string): Set<string> {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SEEN_KEY + uid) || '{}');
+    return new Set(raw.day === day && Array.isArray(raw.ids) ? raw.ids : []);
+  } catch {
+    return new Set();
+  }
 }
-
-/** Réclame la prochaine récompense de connexion (J1..J7), sans punir les jours manqués. */
-export function claimTodayLoginReward(
-  state: HolidayEventState,
-  todayYmd: string = getEffectiveHolidayYmd(),
-): { ok: boolean; day: number; coinsAwarded: number; nextState: HolidayEventState } {
-  if (!canClaimTodayLoginReward(state, todayYmd)) {
-    return { ok: false, day: state.loginDaysClaimed, coinsAwarded: 0, nextState: state };
-  }
-  const reward = HOLIDAY_LOGIN_REWARDS[state.loginDaysClaimed];
-  return {
-    ok: true,
-    day: reward.day,
-    coinsAwarded: reward.coins,
-    nextState: {
-      ...state,
-      loginDaysClaimed: state.loginDaysClaimed + 1,
-      lastLoginClaimYmd: todayYmd,
-    },
-  };
-}
-
-/** Achat dans la boutique spéciale Fêtes (paiement en Pièces KONAN). */
-export function purchaseHolidayItem(
-  rawState: HolidayEventState,
-  itemId: HolidayShopItemId,
-  currentCoins: number,
-  nowMs: number = Date.now(),
-  todayYmd: string = getEffectiveHolidayYmd(new Date(nowMs)),
-): { ok: boolean; reason?: string; nextCoins: number; nextState: HolidayEventState } {
-  const state = syncHolidayHearts(rawState, nowMs, todayYmd);
-  const item = HOLIDAY_SHOP_ITEMS.find((i) => i.id === itemId);
-  if (!item) return { ok: false, reason: 'Article introuvable.', nextCoins: currentCoins, nextState: state };
-
-  if ((item.id === 'heart_1' || item.id === 'heart_full') && state.hearts >= MAX_HOLIDAY_HEARTS) {
-    return { ok: false, reason: 'Tes vies sont déjà au maximum (5/5).', nextCoins: currentCoins, nextState: state };
-  }
-  if (item.frameId && state.ownedFrames.includes(item.frameId)) {
-    return { ok: false, reason: 'Tu possèdes déjà cet encadrement.', nextCoins: currentCoins, nextState: state };
-  }
-  if (currentCoins < item.priceCoins) {
-    return { ok: false, reason: 'Pas assez de Pièces KONAN.', nextCoins: currentCoins, nextState: state };
-  }
-
-  const nextCoins = currentCoins - item.priceCoins;
-  let nextState: HolidayEventState = { ...state };
-
-  switch (item.id) {
-    case 'heart_1': {
-      const nextHearts = Math.min(MAX_HOLIDAY_HEARTS, state.hearts + 1);
-      nextState = {
-        ...state,
-        hearts: nextHearts,
-        heartRechargeStartedAt: nextHearts >= MAX_HOLIDAY_HEARTS ? null : state.heartRechargeStartedAt,
-      };
-      break;
-    }
-    case 'heart_full':
-      nextState = { ...state, hearts: MAX_HOLIDAY_HEARTS, heartRechargeStartedAt: null };
-      break;
-    case 'quest_shield':
-      nextState = { ...state, questShields: state.questShields + 1 };
-      break;
-    case 'xp_boost_2x': {
-      const base = state.xpBoostUntil && state.xpBoostUntil > nowMs ? state.xpBoostUntil : nowMs;
-      nextState = { ...state, xpBoostUntil: base + XP_BOOST_DURATION_MS };
-      break;
-    }
-    case 'frame_christmas':
-    case 'frame_jjk': {
-      const fid = item.frameId!;
-      nextState = {
-        ...state,
-        ownedFrames: [...state.ownedFrames, fid],
-        equippedFrame: fid,
-      };
-      break;
-    }
-  }
-
-  return { ok: true, nextCoins, nextState };
-}
-
-export function equipHolidayFrame(state: HolidayEventState, frameId: ProfileFrameId | null): HolidayEventState {
-  if (frameId && !state.ownedFrames.includes(frameId)) return state;
-  return { ...state, equippedFrame: frameId };
+export function markSeenToday(uid: string, day: string, id: string): void {
+  try {
+    const seen = readSeenToday(uid, day);
+    seen.add(id);
+    localStorage.setItem(SEEN_KEY + uid, JSON.stringify({ day, ids: [...seen].slice(-600) }));
+  } catch { /* stockage indisponible */ }
 }

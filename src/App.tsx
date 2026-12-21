@@ -88,18 +88,9 @@ import {
 import type { AvatarConfig } from './lib/avatar/avatarCatalog';
 import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
-import {
-  canClaimTodayLoginReward,
-  equipHolidayFrame,
-  getHolidayThemeConfig,
-  HOLIDAY_STATE_EVENT,
-  HOLIDAY_THEME_EVENT,
-  HolidayEventOverlay,
-  isXpBoostActive,
-  readHolidayState,
-  writeHolidayState,
-  type ProfileFrameId,
-} from './components/konan-holiday-event';
+import { useHolidayEvent } from './components/konan-holiday-event/eventState';
+import { holidayTheme as holidayThemeOf } from './components/konan-holiday-event/eventDateTheme';
+const HolidayEventOverlay = lazyView(() => import('./components/konan-holiday-event/HolidayEventOverlay').then((m) => m.HolidayEventOverlay));
 import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
 import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
@@ -266,7 +257,6 @@ export function App() {
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
   const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy'>(null);
   const [holidayOpen, setHolidayOpen] = useState(false);
-  const [holidayTick, setHolidayTick] = useState(0);
   // « La Positivité » (étape 3) : après un check-in difficile, « Inviter mes parents » ouvre le Profil sur la carte
   useEffect(() => {
     const open = () => {
@@ -971,43 +961,6 @@ export function App() {
   candleUidRef.current = state.userAccount?.googleId || 'local_student';
   const candle = useCandle(state.userAccount?.googleId || 'local_student');
 
-  // Événement Fêtes (21 déc. 2026 → 4 janv. 2027) : lecture automatique des dates + cadres conservés à vie
-  useEffect(() => {
-    const bump = () => setHolidayTick((n) => n + 1);
-    window.addEventListener(HOLIDAY_THEME_EVENT, bump);
-    window.addEventListener(HOLIDAY_STATE_EVENT, bump);
-    return () => {
-      window.removeEventListener(HOLIDAY_THEME_EVENT, bump);
-      window.removeEventListener(HOLIDAY_STATE_EVENT, bump);
-    };
-  }, []);
-
-  const holidayUid = state.userAccount?.googleId || 'local_student';
-  const holidayTheme = useMemo(() => {
-    void holidayTick;
-    return getHolidayThemeConfig();
-  }, [holidayTick]);
-  const holidayState = useMemo(() => {
-    void holidayTick;
-    return readHolidayState(holidayUid);
-  }, [holidayUid, holidayTick]);
-  const holidayLoginReady = holidayTheme.isActive && canClaimTodayLoginReward(holidayState, holidayTheme.ymd);
-
-  const handleHolidayCoinsChanged = useCallback((nextCoins: number) => {
-    setUserGold(nextCoins);
-    setState((prev) => ({ ...prev, gold: nextCoins }));
-    try {
-      window.dispatchEvent(new CustomEvent(GOLD_EVENT, { detail: { gold: nextCoins } }));
-    } catch {
-      // non bloquant
-    }
-  }, []);
-
-  const handleEquipHolidayFrame = useCallback((frameId: ProfileFrameId | null) => {
-    const current = readHolidayState(holidayUid);
-    const next = equipHolidayFrame(current, frameId);
-    writeHolidayState(holidayUid, next);
-  }, [holidayUid]);
   const leagueBusy = useRef(false);
   const leagueGrade = tryResolveGradeLevel(studentGradeRaw);
   // Ligue : Seconde à Terminale, plus LMD et BTS (au chronomètre)
@@ -1318,6 +1271,9 @@ export function App() {
   // Compte administrateur (autorisation « admin » posée par scripts/set-admin-claim.mjs, connexion Google) :
   // la console s'ouvre aussi EN LIGNE, pour confirmer les paiements depuis le téléphone
   const [isAdminAccount, setIsAdminAccount] = useState(false);
+  // Événement Fêtes (21 déc. 2026 → 4 janv. 2027) : tout est tenu par le serveur (date, vies, quêtes, Pièces KONAN,
+  // cadres gardés à vie) ; le solde renvoyé met à jour le compteur de pièces de l'appli
+  const holiday = useHolidayEvent(Boolean(subscriptionAccount), isAdminAccount || import.meta.env.DEV, (gold) => setUserGold(gold));
   useEffect(() => {
     let alive = true;
     const user = auth?.currentUser;
@@ -3573,7 +3529,6 @@ export function App() {
                   if (stats.total > 0) {
                     // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
                     if (stats.total >= 2) addQuestLesson(uid, key);
-                    const xpBoostMult = isXpBoostActive(readHolidayState(uid)) ? 2 : 1;
                     updateGamification((prev) => awardMiniLesson(prev.gamification, {
                       subjectKey: key,
                       pointId,
@@ -3581,7 +3536,7 @@ export function App() {
                       firstTry: stats.firstTry,
                       seconds: stats.seconds,
                       inSession: !activeTutorSession.focusPointId,
-                      multiplier: Math.max(1, after) * xpBoostMult,
+                      multiplier: Math.max(1, after),
                       firstTimeToday,
                     }).gamification);
                   }
@@ -3845,46 +3800,58 @@ export function App() {
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
             <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
-          ownedFrames={holidayState.ownedFrames}
-          equippedFrame={holidayState.equippedFrame}
-          onEquipFrame={handleEquipHolidayFrame}
+          ownedFrames={holiday.view?.frames.owned || []}
+          equippedFrame={holiday.view?.frames.equipped || null}
+          onEquipFrame={(frame) => {
+            void holiday.equip(frame).then((r) => showToast(r.ok ? (frame ? 'Cadre porté sur ton profil.' : 'Cadre retiré.') : 'Action impossible pour le moment.', 3000));
+          }}
         />
       )}
 
-      {/* Bouton latéral Événement Fêtes (21 déc. 2026 → 4 janv. 2027), auto-masqué après le 4 janv. */}
-      {holidayTheme.isActive && (state.userAccount?.isLoggedIn || state.isDemoMode) && (activeView === 'dashboard' || activeView === 'matieres') && !holidayOpen && !profileScreen && (
-        <button
-          type="button"
-          onClick={() => setHolidayOpen(true)}
-          style={{ backgroundColor: holidayTheme.headerBg, borderColor: holidayTheme.headerBorder }}
-          className="fixed right-0 top-[44%] z-40 flex items-center gap-1.5 rounded-l-2xl border border-r-0 px-3 py-2.5 text-white shadow-lg transition-transform hover:-translate-x-0.5 active:scale-95 cursor-pointer"
-          aria-label="Ouvrir l’Événement Fêtes KONAN"
-        >
-          <span className="relative text-sm leading-none" aria-hidden="true">
-            {holidayTheme.phase === 'new_year' ? '🎉' : '🎄'}
-            {holidayLoginReady && (
-              <span className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-amber-400" />
-            )}
-          </span>
-          <span className="text-[11px] font-black tracking-tight whitespace-nowrap">
-            {holidayTheme.buttonLabel}
-          </span>
-        </button>
-      )}
+      {/* Bouton latéral « Événement Noël » (21 déc. 2026 → 4 janv. 2027, date du serveur), masqué après le 4 janv. */}
+      {holiday.view?.active && (activeView === 'dashboard' || activeView === 'matieres') && !holidayOpen && !profileScreen && (() => {
+        const v = holiday.view;
+        const t = holidayThemeOf(v.phase);
+        const ready = !v.login.claimedToday || v.quests.some((q) => q.progress >= q.target && !q.claimed) || (v.lanterns.length >= v.lanternsForFrame && !v.pathClaimed);
+        return (
+          <button
+            type="button"
+            onClick={() => setHolidayOpen(true)}
+            style={{ background: `linear-gradient(160deg, ${t.accent} 0%, #1E3A8A 100%)` }}
+            className="fixed right-0 top-[42%] z-40 flex flex-col items-center gap-1 rounded-l-2xl border-2 border-r-0 border-white/70 px-2 py-2.5 text-white shadow-[0_6px_18px_rgba(30,58,138,0.35)] transition-transform active:scale-95 cursor-pointer"
+            aria-label="Ouvrir l’Événement Noël KONAN"
+          >
+            <span className="relative" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width={30} height={30}>
+                <rect x="7" y="20" width="34" height="23" rx="3" fill="#FFFFFF" />
+                <rect x="21" y="20" width="6" height="23" fill="#F59E0B" />
+                <rect x="4" y="13" width="40" height="9" rx="3" fill="#F1F5F9" />
+                <rect x="21" y="13" width="6" height="9" fill="#F59E0B" />
+                <path d="M24 13 C 18 4, 10 6, 13 11 C 15 14, 21 13, 24 13 Z M24 13 C 30 4, 38 6, 35 11 C 33 14, 27 13, 24 13 Z" fill="#F59E0B" />
+              </svg>
+              {ready && <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-white bg-rose-500" />}
+            </span>
+            <span className="max-w-[54px] text-center text-[10px] font-black leading-tight">{t.buttonLabel}</span>
+          </button>
+        );
+      })()}
 
-      {/* Overlay Événement Fêtes / Noël */}
-      <HolidayEventOverlay
-        isOpen={holidayOpen}
-        onClose={() => setHolidayOpen(false)}
-        userId={holidayUid}
-        grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-        studentName={effectiveStudentName}
-        photoSrc={leagueAvatarSrc}
-        coins={userGold}
-        onCoinsChanged={handleHolidayCoinsChanged}
-        allowDatePreview={isAdminAccount || import.meta.env.DEV}
-        onToast={(m) => showToast(m, 4000)}
-      />
+      {/* Écran de l'Événement Fêtes (chargé seulement à l'ouverture) */}
+      {holidayOpen && (
+        <Suspense fallback={null}>
+          <HolidayEventOverlay
+            isOpen={holidayOpen}
+            onClose={() => setHolidayOpen(false)}
+            api={holiday}
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            studentName={effectiveStudentName}
+            photoSrc={leagueAvatarSrc}
+            allowDatePreview={isAdminAccount || import.meta.env.DEV}
+            onToast={(m) => showToast(m, 4000)}
+          />
+        </Suspense>
+      )}
 
       {/* « La Positivité » (étape 3) : encouragements des parents (bandeau 4 s, cloche) */}
       {state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId && (

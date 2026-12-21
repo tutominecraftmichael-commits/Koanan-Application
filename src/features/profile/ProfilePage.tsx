@@ -9,7 +9,8 @@ import { ArrowLeft, BarChart3, Camera, Check, ChevronRight, Copy, CreditCard, Mo
 import { useTheme } from '../../context/ThemeContext';
 import { resizeImageToAvatar } from '../../lib/avatar';
 import { ProfilePhoto } from './ProfilePhoto';
-import { AvatarFrameWrapper, type ProfileFrameId } from '../../components/konan-holiday-event';
+import { AvatarFrameWrapper } from '../../components/konan-holiday-event/AvatarFrameWrapper';
+import { FRAME_LABELS, type ProfileFrameId } from '../../components/konan-holiday-event/eventConfig';
 import {
   fetchPublicProfile, friendErrorMessage, readLocalFriendPrivacy, removeFriend, respondFriendRequest, saveFriendPrivacy, sendFriendRequest,
   type FriendCard, type FriendsState,
@@ -596,7 +597,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                           : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-white/10'
                       }`}
                     >
-                      {fid === 'frame_christmas' ? 'Noël animé' : 'Jujutsu Kaisen'}
+                      {FRAME_LABELS[fid] || fid}
                     </button>
                   ))}
                 </div>

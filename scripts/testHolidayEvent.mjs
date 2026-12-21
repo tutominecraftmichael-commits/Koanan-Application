@@ -1,151 +1,142 @@
 /**
- * Tests unitaires complets pour l'Événement Fêtes / Noël (21 déc. 2026 → 4 janv. 2027).
- * Exécution : npx --yes tsx scripts/testHolidayEvent.mjs
+ * Tests de l'Événement Fêtes (logique serveur, api/_holidayEvent.js) — refonte 2026-12-21.
+ * Exécution : node scripts/testHolidayEvent.mjs
  */
 import assert from 'node:assert/strict';
 import {
-  formatKonanCoins,
-  HOLIDAY_LOGIN_REWARDS,
-  HOLIDAY_SHOP_ITEMS,
-  MAX_HOLIDAY_HEARTS,
-} from '../src/components/konan-holiday-event/eventConfig.ts';
-import {
-  getHolidayPhase,
-  getHolidayThemeConfig,
-} from '../src/components/konan-holiday-event/eventDateTheme.ts';
-import {
-  applyHolidayAnswer,
-  claimHolidayQuest,
-  claimTodayLoginReward,
-  createInitialHolidayState,
-  equipHolidayFrame,
-  getActiveHolidayQuests,
-  purchaseHolidayItem,
-  syncHolidayHearts,
-} from '../src/components/konan-holiday-event/eventState.ts';
-import {
-  buildStudentContext,
-  etudiantMessageOk,
-  fallbackMessage,
-  SITUATIONS,
-} from '../api/_konanVoice.js';
+  applyAnswer, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim,
+  HEART_MS, LANTERNS_FOR_FRAME, LOGIN_REWARDS, MAX_HEARTS, MIN_ANSWER_GAP_MS, normalizeState, phaseOf, questsOfDay, SHOP,
+} from '../api/_holidayRules.js';
+import { fallbackMessage, SITUATIONS } from '../api/_konanVoice.js';
 
-// 1. Les 4 phases de date
-assert.equal(getHolidayPhase('2026-12-21'), 'winter_holiday');
-assert.equal(getHolidayPhase('2026-12-24'), 'winter_holiday');
-assert.equal(getHolidayPhase('2026-12-25'), 'christmas');
-assert.equal(getHolidayPhase('2026-12-28'), 'winter_holiday');
-assert.equal(getHolidayPhase('2026-12-31'), 'new_year');
-assert.equal(getHolidayPhase('2027-01-01'), 'new_year');
-assert.equal(getHolidayPhase('2027-01-04'), 'winter_holiday');
-assert.equal(getHolidayPhase('2027-01-05'), 'post_event');
-assert.equal(getHolidayThemeConfig('2027-01-05').isActive, false);
-assert.equal(getHolidayThemeConfig('2026-12-25').particles, 'snow');
-assert.equal(getHolidayThemeConfig('2027-01-01').particles, 'confetti');
+const T0 = Date.UTC(2026, 11, 22, 10, 0, 0);
+const gap = MIN_ANSWER_GAP_MS + 1;
+let ok = 0;
+const test = (name, fn) => { fn(); ok += 1; console.log(`✓ ${name}`); };
 
-// 2. Quête Physique-Chimie : Bonne → Mauvaise → Bonne = 2/4 (jamais 0/4) et -1 vie
-{
-  let st = createInitialHolidayState('2026-12-21');
-  const t0 = Date.parse('2026-12-21T14:00:00Z');
-  const r1 = applyHolidayAnswer(st, { subjectId: 'physique_chimie', isCorrect: true, nowMs: t0, todayYmd: '2026-12-21' });
-  st = r1.nextState;
-  assert.equal(st.questProgress.q_pc_4, 1);
-  assert.equal(st.hearts, 5);
+const answer = (s, correct, cat, at, retry = false) => {
+  const r = applyAnswer(s, { correct, cat, retry }, at);
+  assert.ok(!r.error, `réponse refusée : ${r.error}`);
+  return r;
+};
 
-  const r2 = applyHolidayAnswer(st, { subjectId: 'physique_chimie', isCorrect: false, nowMs: t0 + 1000, todayYmd: '2026-12-21' });
-  st = r2.nextState;
-  assert.equal(st.questProgress.q_pc_4, 1, 'Une erreur ne doit JAMAIS remettre la quête à 0');
-  assert.equal(st.hearts, 4, 'Une erreur doit retirer 1 vie');
-  assert.equal(r2.shieldConsumed, false);
+test('phases des 4 dates clés (+ 2–4 janvier et fin)', () => {
+  assert.equal(phaseOf('2026-12-20'), 'post_event');
+  assert.equal(phaseOf('2026-12-21'), 'winter_holiday');
+  assert.equal(phaseOf('2026-12-25'), 'christmas');
+  assert.equal(phaseOf('2026-12-31'), 'new_year');
+  assert.equal(phaseOf('2027-01-01'), 'new_year');
+  assert.equal(phaseOf('2027-01-04'), 'winter_holiday');
+  assert.equal(phaseOf('2027-01-05'), 'post_event');
+});
 
-  const r3 = applyHolidayAnswer(st, { subjectId: 'physique_chimie', isCorrect: true, nowMs: t0 + 2000, todayYmd: '2026-12-21' });
-  st = r3.nextState;
-  assert.equal(st.questProgress.q_pc_4, 2);
-  assert.equal(st.hearts, 4);
+test('quêtes spéciales seulement le 25/12 et le 01/01', () => {
+  assert.ok(questsOfDay('2026-12-25').some((q) => q.id === 'xmas_5'));
+  assert.ok(!questsOfDay('2026-12-24').some((q) => q.id === 'xmas_5'));
+  assert.ok(questsOfDay('2027-01-01').some((q) => q.id === 'ny_5'));
+  assert.ok(!questsOfDay('2026-12-31').some((q) => q.id === 'ny_5'));
+});
 
-  // 3. Bouclier de quête actif : mauvaise réponse consomme le bouclier, compte +1 sur la quête, ET retire -1 vie
-  const bought = purchaseHolidayItem(st, 'quest_shield', 200, t0 + 3000, '2026-12-21');
-  assert.equal(bought.ok, true);
-  assert.equal(bought.nextCoins, 130);
-  st = bought.nextState;
-  assert.equal(st.questShields, 1);
+test('Bonne → Mauvaise → Bonne = 2/4 en PC et −1 vie (aucune remise à zéro)', () => {
+  let s = normalizeState(null, '2026-12-22', T0);
+  s = answer(s, true, 'pc', T0).state;
+  const wrong = answer(s, false, 'pc', T0 + gap);
+  assert.equal(wrong.outcome.heartLost, true);
+  s = answer(wrong.state, true, 'pc', T0 + 2 * gap).state;
+  assert.equal(s.progress.pc_4, 2);
+  assert.equal(s.progress.any_10, 2);
+  assert.equal(s.hearts, MAX_HEARTS - 1);
+});
 
-  const r4 = applyHolidayAnswer(st, { subjectId: 'physique_chimie', isCorrect: false, nowMs: t0 + 4000, todayYmd: '2026-12-21' });
-  st = r4.nextState;
-  assert.equal(r4.shieldConsumed, true);
-  assert.equal(st.questShields, 0);
-  assert.equal(st.questProgress.q_pc_4, 3, 'Le bouclier doit compter +1 sur la quête malgré l’erreur');
-  assert.equal(st.hearts, 3, 'Le bouclier ne protège JAMAIS les vies (-1 vie quand même)');
+test('0 vie bloque les questions de l\'événement', () => {
+  let s = normalizeState(null, '2026-12-22', T0);
+  for (let i = 0; i < MAX_HEARTS; i++) s = answer(s, false, 'maths', T0 + i * gap).state;
+  assert.equal(s.hearts, 0);
+  assert.equal(applyAnswer(s, { correct: true, cat: 'maths' }, T0 + 10 * gap).error, 'NO_HEARTS');
+});
 
-  // Recharge automatique +1 vie après 30 min, et 5/5 à minuit
-  const after30 = syncHolidayHearts(st, t0 + 30 * 60_000 + 5000, '2026-12-21');
-  assert.equal(after30.hearts, 4);
-  const nextMidnight = syncHolidayHearts(after30, Date.parse('2026-12-22T00:05:00Z'), '2026-12-22');
-  assert.equal(nextMidnight.hearts, MAX_HOLIDAY_HEARTS);
+test('+1 vie toutes les 30 min, 5/5 le lendemain', () => {
+  let s = normalizeState(null, '2026-12-22', T0);
+  s = answer(s, false, 'maths', T0).state;
+  s = answer(s, false, 'maths', T0 + gap).state;
+  assert.equal(normalizeState(s, '2026-12-22', T0 + HEART_MS - 1).hearts, 3);
+  assert.equal(normalizeState(s, '2026-12-22', T0 + HEART_MS + 1).hearts, 4);
+  assert.equal(normalizeState(s, '2026-12-22', T0 + 2 * HEART_MS + 1).hearts, 5);
+  const next = normalizeState(s, '2026-12-23', T0 + 60_000);
+  assert.equal(next.hearts, MAX_HEARTS);
+  assert.deepEqual(next.progress, {});
+});
 
-  // Complète et réclame la quête PC (4/4 → +70 Pièces KONAN)
-  const r5 = applyHolidayAnswer(st, { subjectId: 'physique_chimie', isCorrect: true, nowMs: t0 + 5000, todayYmd: '2026-12-21' });
-  st = r5.nextState;
-  assert.equal(st.questProgress.q_pc_4, 4);
-  const claimed = claimHolidayQuest(st, 'q_pc_4', '2026-12-21');
-  assert.equal(claimed.ok, true);
-  assert.equal(claimed.coinsAwarded, 70);
-}
+test('2e chance : la vie est perdue, la question retentée et réussie compte +1', () => {
+  let s = { ...normalizeState(null, '2026-12-22', T0), chances: 1 };
+  const wrong = answer(s, false, 'maths', T0);
+  assert.equal(wrong.outcome.canRetry, true);
+  assert.equal(wrong.state.hearts, MAX_HEARTS - 1);
+  const retry = answer(wrong.state, true, 'maths', T0 + gap, true);
+  assert.equal(retry.state.chances, 0);
+  assert.equal(retry.state.progress.maths_5, 1);
+  assert.equal(retry.state.hearts, MAX_HEARTS - 1, 'la 2e chance ne protège jamais les vies');
+  // Sans erreur préalable, pas de 2e chance possible
+  s = { ...normalizeState(null, '2026-12-22', T0), chances: 1 };
+  assert.equal(applyAnswer(s, { correct: true, cat: 'maths', retry: true }, T0).error, 'NO_RETRY');
+});
 
-// 4. Aucun bouclier de bougie, devise exacte, J1→J7 strictement croissants
-{
-  assert.ok(!HOLIDAY_SHOP_ITEMS.some((i) => /bougie|candle/i.test(`${i.id} ${i.title} ${i.description}`)), 'Aucun bouclier de bougie autorisé');
-  assert.equal(formatKonanCoins(1), '1 Pièce KONAN');
-  assert.equal(formatKonanCoins(250), '250 Pièces KONAN');
-  for (let i = 1; i < HOLIDAY_LOGIN_REWARDS.length; i++) {
-    assert.ok(HOLIDAY_LOGIN_REWARDS[i].coins > HOLIDAY_LOGIN_REWARDS[i - 1].coins, `J${i + 1} doit dépasser J${i}`);
-  }
+test('réponses trop rapides refusées', () => {
+  const s = answer(normalizeState(null, '2026-12-22', T0), true, 'maths', T0).state;
+  assert.equal(applyAnswer(s, { correct: true, cat: 'maths' }, T0 + 100).error, 'TOO_FAST');
+});
 
-  let st = createInitialHolidayState('2026-12-21');
-  const c1 = claimTodayLoginReward(st, '2026-12-21');
-  assert.equal(c1.ok, true);
-  assert.equal(c1.coinsAwarded, 30);
-  // Même jour : pas de double réclamation
-  assert.equal(claimTodayLoginReward(c1.nextState, '2026-12-21').ok, false);
-  // 3 jours plus tard (jour manqué non puni) : avance au Jour 2 (50)
-  const c2 = claimTodayLoginReward(c1.nextState, '2026-12-24');
-  assert.equal(c2.ok, true);
-  assert.equal(c2.day, 2);
-  assert.equal(c2.coinsAwarded, 50);
-}
+test('boost ×2 : double la progression des quêtes', () => {
+  const bought = applyPurchase(normalizeState(null, '2026-12-22', T0), 'quest_boost', 500, [], T0);
+  const s = answer(bought.state, true, 'maths', T0 + gap).state;
+  assert.equal(s.progress.maths_5, 2);
+});
 
-// 5. Quêtes spéciales 25/12 et 01/01 + achat & conservation des cadres animés
-{
-  assert.ok(getActiveHolidayQuests('2026-12-25').some((q) => q.id === 'q_xmas_5'));
-  assert.ok(!getActiveHolidayQuests('2026-12-21').some((q) => q.id === 'q_xmas_5'));
-  assert.ok(getActiveHolidayQuests('2027-01-01').some((q) => q.id === 'q_ny_5'));
+test('quête finie → réclamée une seule fois ; lanterne du jour allumée', () => {
+  let s = normalizeState(null, '2026-12-22', T0);
+  for (let i = 0; i < 10; i++) s = answer(s, true, 'other', T0 + i * gap).state;
+  assert.deepEqual(s.lanterns, ['2026-12-22']);
+  const c = applyQuestClaim(s, 'any_10');
+  assert.equal(c.coins, 120);
+  assert.equal(applyQuestClaim(c.state, 'any_10').error, 'ALREADY_CLAIMED');
+  assert.equal(applyQuestClaim(s, 'maths_5').error, 'NOT_DONE');
+});
 
-  let st = createInitialHolidayState('2026-12-25');
-  const buyJjk = purchaseHolidayItem(st, 'frame_jjk', 400, Date.parse('2026-12-25T10:00:00Z'), '2026-12-25');
-  assert.equal(buyJjk.ok, true);
-  assert.equal(buyJjk.nextCoins, 100);
-  st = buyJjk.nextState;
-  assert.ok(st.ownedFrames.includes('frame_jjk'));
-  assert.equal(st.equippedFrame, 'frame_jjk');
-  // Après le 4 janvier, le cadre reste acquis et équipable
-  const afterEvent = syncHolidayHearts(st, Date.parse('2027-01-10T10:00:00Z'), '2027-01-10');
-  assert.ok(afterEvent.ownedFrames.includes('frame_jjk'));
-  assert.equal(equipHolidayFrame(afterEvent, null).equippedFrame, null);
-  assert.equal(equipHolidayFrame(afterEvent, 'frame_jjk').equippedFrame, 'frame_jjk');
-}
+test('cadeaux J1 → J7 croissants, un par jour, jours manqués sans pénalité', () => {
+  for (let i = 1; i < LOGIN_REWARDS.length; i++) assert.ok(LOGIN_REWARDS[i] > LOGIN_REWARDS[i - 1]);
+  let s = normalizeState(null, '2026-12-22', T0);
+  const j1 = applyLoginClaim(s);
+  assert.equal(j1.coins, 30);
+  assert.equal(applyLoginClaim(j1.state).error, 'ALREADY_CLAIMED');
+  s = normalizeState(j1.state, '2026-12-27', T0); // 4 jours manqués
+  assert.equal(applyLoginClaim(s).coins, 50);
+});
 
-// 6. Notifications dédiées 25/12 et 01/01 (compatibles étudiant)
-{
-  const user = { studentName: 'Kouassi', userAccount: { gradeLevel: 'superieur_lmd' } };
-  const xmasCtx = buildStudentContext(user, { kind: 'rappel', situation: SITUATIONS.RAPPEL, sessionId: 'rappel-libre', etudiant: true }, new Date('2026-12-25T10:00:00Z'));
-  const xmasMsg = fallbackMessage(xmasCtx, 'xmas', []);
-  assert.ok(/Noël/i.test(`${xmasMsg.title} ${xmasMsg.body}`));
-  assert.ok(etudiantMessageOk(`${xmasMsg.title} ${xmasMsg.body}`));
+test('boutique : Pièces KONAN uniquement, pas de bouclier de bougie, cadres une fois', () => {
+  assert.ok(!Object.keys(SHOP).some((k) => /bougie|candle|streak/i.test(k)));
+  assert.equal(SHOP.heart_1.price, 40);
+  assert.equal(SHOP.heart_full.price, 150);
+  const s = normalizeState(null, '2026-12-22', T0);
+  assert.equal(applyPurchase(s, 'heart_1', 500, [], T0).error, 'HEARTS_FULL');
+  assert.equal(applyPurchase(s, 'frame_occult', 299, [], T0).error, 'NOT_ENOUGH_GOLD');
+  assert.equal(applyPurchase(s, 'frame_occult', 300, [], T0).frame, 'frame_occult');
+  assert.equal(applyPurchase(s, 'frame_occult', 900, ['frame_occult'], T0).error, 'ALREADY_OWNED');
+});
 
-  const nyCtx = buildStudentContext(user, { kind: 'rappel', situation: SITUATIONS.RAPPEL, sessionId: 'rappel-libre', etudiant: true }, new Date('2027-01-01T10:00:00Z'));
-  const nyMsg = fallbackMessage(nyCtx, 'ny', []);
-  assert.ok(/2027|année/i.test(`${nyMsg.title} ${nyMsg.body}`));
-  assert.ok(etudiantMessageOk(`${nyMsg.title} ${nyMsg.body}`));
-}
+test(`chemin : ${LANTERNS_FOR_FRAME} lanternes = cadre Noël offert, une fois`, () => {
+  const s = { ...normalizeState(null, '2026-12-28', T0), lanterns: ['a', 'b', 'c', 'd', 'e', 'f'] };
+  assert.equal(applyPathClaim(s, []).error, 'NOT_DONE');
+  const full = { ...s, lanterns: [...s.lanterns, 'g'] };
+  assert.equal(applyPathClaim(full, []).frame, 'frame_christmas');
+  assert.equal(applyPathClaim(full, ['frame_christmas']).error, 'ALREADY_CLAIMED');
+});
 
-console.log('OK: tous les tests de l’Événement Fêtes / Noël (21/12 → 04/01) ont réussi !');
+test('notifications de fête (25/12 et 01/01)', () => {
+  const base = { situation: SITUATIONS.RAPPEL, prenom: 'Élève', etudiant: true, historique: {}, moment: 'matin' };
+  const xmas = fallbackMessage({ ...base, feteDuJour: 'noel' }, 'a');
+  assert.match(`${xmas.title} ${xmas.body}`, /No[eë]l/i);
+  const ny = fallbackMessage({ ...base, feteDuJour: 'nouvel_an' }, 'a');
+  assert.match(`${ny.title} ${ny.body}`, /2027/);
+});
+
+console.log(`\n${ok} tests réussis.`);

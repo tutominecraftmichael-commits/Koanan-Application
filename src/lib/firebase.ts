@@ -792,6 +792,8 @@ export async function syncUserStateToCloud(uid: string, data: any): Promise<{ su
     // L'Or (gold) et les skins achetés (unlockedItems) sont strictement gérés côté serveur : ne jamais les écraser par un cache local
     delete sanitized.gold;
     delete sanitized.unlockedItems;
+    // Cadres de l'Événement Fêtes (gardés à vie) : écrits seulement par le serveur (api/_holidayEvent.js)
+    delete sanitized.frames;
 
     // GARDE STRICTE DE CONFIDENTIALITÉ / RGPD :
     // Tant que l'utilisateur n'a pas accepté la politique de confidentialité,
