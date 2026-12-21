@@ -5,7 +5,7 @@
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { call } from '../../services/friendsApi';
-import { HOLIDAY_ERRORS, type HolidayCategory, type HolidayShopItemId, type HolidayView, type ProfileFrameId } from './eventConfig';
+import { HOLIDAY_ERRORS, type CosmeticSlot, type HolidayCategory, type HolidayShopItemId, type HolidayView, type ProfileCosmeticId, type ProfileFrameId } from './eventConfig';
 
 const PREVIEW_KEY = 'konan_holiday_preview_ymd';
 export const HOLIDAY_PREVIEW_EVENT = 'konan:holiday-preview-changed';
@@ -110,6 +110,8 @@ export function useHolidayEvent(enabled: boolean, allowPreview: boolean, onGold:
     buy: (itemId: HolidayShopItemId) => act('holiday_buy', { itemId }),
     claimPath: () => act('holiday_claim_path'),
     equip: (frame: ProfileFrameId | null) => act('holiday_equip', { frame }),
+    /** Porter (ou retirer avec null) un titre, un fond ou un cadre. */
+    equipCosmetic: (slot: CosmeticSlot, id: ProfileCosmeticId | null) => act('holiday_equip', { slot, id }),
   };
 }
 

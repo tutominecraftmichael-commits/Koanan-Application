@@ -28,15 +28,45 @@ export const QUESTS = [
 
 export const LOGIN_REWARDS = [30, 50, 75, 100, 140, 190, 250];
 
+/**
+ * Récompenses de profil, gardées à vie (fondateur 2026-12-21 : « le cadre seulement, ça ne suffit pas ») :
+ * cadres autour de la photo, titres sous le nom, fonds derrière la photo du profil. Un seul de chaque porté.
+ */
+export const FRAMES = ['frame_christmas', 'frame_occult', 'frame_newyear'];
+export const TITLES = ['title_lumiere', 'title_esprit', 'title_star'];
+export const BACKGROUNDS = ['bg_nuit', 'bg_feux'];
+export const COSMETICS = [...FRAMES, ...TITLES, ...BACKGROUNDS];
+/** Emplacement d'une récompense : 'equipped' (cadre), 'title' ou 'background'. */
+export const slotOf = (id) => (FRAMES.includes(id) ? 'equipped' : TITLES.includes(id) ? 'title' : BACKGROUNDS.includes(id) ? 'background' : null);
+/** Chemin des 7 lanternes : cadre « Noël animé » + titre « Lumière des Fêtes » + fond « Nuit de Noël » (exclusifs). */
+export const PATH_REWARDS = ['frame_christmas', 'title_lumiere', 'bg_nuit'];
+
 export const SHOP = {
   heart_1: { price: 40 },
   heart_full: { price: 150 },
   second_chance: { price: 70 },
   quest_boost: { price: 100 },
-  frame_occult: { price: 2000, frame: 'frame_occult' }, // fondateur 2026-12-21 : plus prestigieux (≈ une semaine de quêtes)
+  frame_occult: { price: 2000, cosmetic: 'frame_occult' }, // fondateur 2026-12-21 : plus prestigieux (≈ une semaine de quêtes)
+  frame_newyear: { price: 1000, cosmetic: 'frame_newyear' },
+  title_esprit: { price: 300, cosmetic: 'title_esprit' },
+  title_star: { price: 600, cosmetic: 'title_star' },
+  bg_feux: { price: 500, cosmetic: 'bg_feux' },
 };
 
-export const FRAMES = ['frame_christmas', 'frame_occult'];
+/** Récompenses de profil (users/{uid}.frames) : liste possédée + ce qui est porté dans chaque emplacement. */
+export function normalizeCosmetics(raw) {
+  const f = obj(raw);
+  const owned = [...new Set(arr(f.owned).filter((x) => COSMETICS.includes(x)))];
+  const pick = (v, slot) => (typeof v === 'string' && owned.includes(v) && slotOf(v) === slot ? v : null);
+  return { owned, equipped: pick(f.equipped, 'equipped'), title: pick(f.title, 'title'), background: pick(f.background, 'background') };
+}
+
+/** Porter (ou retirer avec id = null) une récompense possédée dans son emplacement. */
+export function applyEquip(cos, slot, id) {
+  if (!['equipped', 'title', 'background'].includes(slot)) return { error: 'BAD_SLOT' };
+  if (id !== null && (!cos.owned.includes(id) || slotOf(id) !== slot)) return { error: 'NOT_OWNED' };
+  return { cosmetics: { ...cos, [slot]: id } };
+}
 
 export const serverDay = (ms) => new Date(ms).toISOString().slice(0, 10);
 export const isEventDay = (day) => day >= HOLIDAY_START && day <= HOLIDAY_END;
@@ -161,11 +191,11 @@ export function applyLoginClaim(s0) {
   return { state: { ...s0, loginCount: s0.loginCount + 1, loginDay: s0.day }, coins: LOGIN_REWARDS[index], dayNumber: index + 1 };
 }
 
-/** Achat : renvoie le nouvel état, le prix et le cadre acquis éventuel. */
-export function applyPurchase(s0, itemId, gold, ownedFrames, nowMs) {
+/** Achat : renvoie le nouvel état, le prix et la récompense de profil acquise éventuelle (cadre, titre, fond). */
+export function applyPurchase(s0, itemId, gold, ownedCosmetics, nowMs) {
   const item = SHOP[itemId];
   if (!item) return { error: 'BAD_ITEM' };
-  if (item.frame && ownedFrames.includes(item.frame)) return { error: 'ALREADY_OWNED' };
+  if (item.cosmetic && ownedCosmetics.includes(item.cosmetic)) return { error: 'ALREADY_OWNED' };
   if ((itemId === 'heart_1' || itemId === 'heart_full') && s0.hearts >= MAX_HEARTS) return { error: 'HEARTS_FULL' };
   if (gold < item.price) return { error: 'NOT_ENOUGH_GOLD' };
   let s = { ...s0 };
@@ -179,13 +209,14 @@ export function applyPurchase(s0, itemId, gold, ownedFrames, nowMs) {
   } else if (itemId === 'quest_boost') {
     s = { ...s, boostUntil: Math.max(s.boostUntil, nowMs) + BOOST_MS };
   }
-  return { state: s, price: item.price, frame: item.frame || null };
+  return { state: s, price: item.price, cosmetic: item.cosmetic || null };
 }
 
-export function applyPathClaim(s0, ownedFrames) {
-  if (s0.pathClaimed || ownedFrames.includes('frame_christmas')) return { error: 'ALREADY_CLAIMED' };
+/** 7 lanternes : les 3 récompenses exclusives du chemin (celles déjà possédées ne sont pas redonnées). */
+export function applyPathClaim(s0, ownedCosmetics) {
+  if (s0.pathClaimed || ownedCosmetics.includes('frame_christmas')) return { error: 'ALREADY_CLAIMED' };
   if (s0.lanterns.length < LANTERNS_FOR_FRAME) return { error: 'NOT_DONE' };
-  return { state: { ...s0, pathClaimed: true }, frame: 'frame_christmas' };
+  return { state: { ...s0, pathClaimed: true }, frame: 'frame_christmas', rewards: PATH_REWARDS.filter((id) => !ownedCosmetics.includes(id)) };
 }
 
 

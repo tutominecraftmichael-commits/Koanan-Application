@@ -26,6 +26,10 @@ export interface FriendCard {
   litToday?: boolean;
   canRequest?: boolean;
   at?: number;
+  /** Événement Fêtes : cadre, titre et fond de profil portés (ids vérifiés par le serveur) */
+  frame?: string | null;
+  title?: string | null;
+  background?: string | null;
 }
 export interface FriendNotice { id: string; kind: 'request' | 'accepted' | 'declined'; at: number; from: FriendCard }
 export interface FriendsState {

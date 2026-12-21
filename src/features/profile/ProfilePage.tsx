@@ -10,7 +10,11 @@ import { useTheme } from '../../context/ThemeContext';
 import { resizeImageToAvatar } from '../../lib/avatar';
 import { ProfilePhoto } from './ProfilePhoto';
 import { AvatarFrameWrapper } from '../../components/konan-holiday-event/AvatarFrameWrapper';
-import { FRAME_LABELS, type ProfileFrameId } from '../../components/konan-holiday-event/eventConfig';
+import {
+  BACKGROUND_LABELS, FRAME_LABELS, isBackgroundId, isFrameId, isTitleId, TITLE_LABELS,
+  type CosmeticSlot, type ProfileBackgroundId, type ProfileCosmeticId, type ProfileFrameId, type ProfileTitleId,
+} from '../../components/konan-holiday-event/eventConfig';
+import { ProfileBackdrop, ProfileTitleBadge } from '../../components/konan-holiday-event/ProfileCosmetics';
 import {
   fetchPublicProfile, friendErrorMessage, readLocalFriendPrivacy, removeFriend, respondFriendRequest, saveFriendPrivacy, sendFriendRequest,
   type FriendCard, type FriendsState,
@@ -81,6 +85,9 @@ const ProfileHero: React.FC<{
   name: string;
   photo?: string;
   equippedFrame?: ProfileFrameId | null;
+  /** Événement Fêtes : titre sous le nom et fond derrière la photo (gardés à vie). */
+  title?: ProfileTitleId | null;
+  background?: ProfileBackgroundId | null;
   konanId: string;
   classLabel?: string;
   online?: boolean;
@@ -89,7 +96,7 @@ const ProfileHero: React.FC<{
   closeIcon?: 'x' | 'back';
   onSettings?: () => void;
   onChangePhoto?: (dataUrl: string) => void;
-}> = ({ name, photo, equippedFrame = null, konanId, classLabel, online, stats, onClose, closeIcon = 'x', onSettings, onChangePhoto }) => {
+}> = ({ name, photo, equippedFrame = null, title = null, background = null, konanId, classLabel, online, stats, onClose, closeIcon = 'x', onSettings, onChangePhoto }) => {
   const [copied, setCopied] = useState(false);
   const [photoMsg, setPhotoMsg] = useState('');
   const [busy, setBusy] = useState(false);
@@ -127,19 +134,26 @@ const ProfileHero: React.FC<{
   };
   return (
     <>
-      <div className="border-b border-slate-200 bg-white px-4 pb-5 pt-[max(0.75rem,env(safe-area-inset-top))] dark:border-white/[0.08] dark:bg-[#0B1120]">
-        <div className="flex items-center justify-between">
-          <button type="button" onClick={onClose} aria-label={closeIcon === 'x' ? 'Fermer' : 'Retour'} className="flex h-10 w-10 items-center justify-center rounded-xl text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 cursor-pointer">
+      <div className="relative border-b border-slate-200 bg-white px-4 pb-5 pt-[max(0.75rem,env(safe-area-inset-top))] dark:border-white/[0.08] dark:bg-[#0B1120]">
+        {/* Fond de profil (Événement Fêtes) : derrière la barre du haut et la photo, fondu vers la page en bas */}
+        {background && (
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-[calc(200px+env(safe-area-inset-top))] overflow-hidden">
+            <ProfileBackdrop id={background} />
+            <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-b from-transparent to-white dark:to-[#0B1120]" />
+          </div>
+        )}
+        <div className="relative flex items-center justify-between">
+          <button type="button" onClick={onClose} aria-label={closeIcon === 'x' ? 'Fermer' : 'Retour'} className={`flex h-10 w-10 items-center justify-center rounded-xl cursor-pointer ${background ? 'bg-white/85 text-slate-700 shadow-sm hover:bg-white dark:bg-slate-900/75 dark:text-slate-100' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'}`}>
             {closeIcon === 'x' ? <X className="h-6 w-6" strokeWidth={2.2} /> : <ArrowLeft className="h-6 w-6" strokeWidth={2.2} />}
           </button>
-          <span className="text-[15px] font-semibold text-slate-900 dark:text-white">Profil</span>
+          <span className={`text-[15px] font-semibold ${background ? 'rounded-lg bg-white/85 px-2.5 py-0.5 text-slate-900 shadow-sm dark:bg-slate-900/75 dark:text-white' : 'text-slate-900 dark:text-white'}`}>Profil</span>
           {onSettings ? (
-            <button type="button" onClick={onSettings} aria-label="Paramètres" className="flex h-10 w-10 items-center justify-center rounded-xl text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 cursor-pointer">
+            <button type="button" onClick={onSettings} aria-label="Paramètres" className={`flex h-10 w-10 items-center justify-center rounded-xl cursor-pointer ${background ? 'bg-white/85 text-slate-700 shadow-sm hover:bg-white dark:bg-slate-900/75 dark:text-slate-100' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'}`}>
               <Settings className="h-6 w-6" strokeWidth={2} />
             </button>
           ) : <span className="w-10" />}
         </div>
-        <div className="mt-3 flex flex-col items-center text-center">
+        <div className="relative mt-3 flex flex-col items-center text-center">
           <span className="relative">
             <AvatarFrameWrapper frameId={equippedFrame} size={104}>
               <ProfilePhoto name={name} src={photo} size={104} />
@@ -167,6 +181,7 @@ const ProfileHero: React.FC<{
             </>
           )}
           <p className="m-0 mt-2 max-w-full truncate text-[20px] font-semibold text-slate-900 dark:text-white">{name}</p>
+          {title && <ProfileTitleBadge titleId={title} className="mt-1.5" />}
           <button
             type="button"
             onClick={() => { navigator.clipboard?.writeText(konanId).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1500); }).catch(() => {}); }}
@@ -310,6 +325,9 @@ export const PublicProfileSheet: React.FC<{ konanId: string; onClose: () => void
             <ProfileHero
               name={card.name}
               photo={card.avatar}
+              equippedFrame={isFrameId(card.frame) ? card.frame : null}
+              title={isTitleId(card.title) ? card.title : null}
+              background={isBackgroundId(card.background) ? card.background : null}
               konanId={card.konanId}
               classLabel={card.classLabel}
               online={card.online}
@@ -386,19 +404,43 @@ export interface ProfilePageProps {
   initialScreen?: 'menu' | 'friends' | 'privacy';
   /** Carte « La Positivité — Lien Parents » (étape 3), affichée dans le menu */
   parentCard?: React.ReactNode;
-  /** Cadres animés acquis (conservés à vie après l'événement Fêtes). */
-  ownedFrames?: ProfileFrameId[];
+  /** Récompenses de profil acquises (cadres, titres, fonds ; conservées à vie après l'événement Fêtes). */
+  ownedCosmetics?: ProfileCosmeticId[];
   equippedFrame?: ProfileFrameId | null;
-  onEquipFrame?: (frameId: ProfileFrameId | null) => void;
+  equippedTitle?: ProfileTitleId | null;
+  equippedBackground?: ProfileBackgroundId | null;
+  onEquipCosmetic?: (slot: CosmeticSlot, id: ProfileCosmeticId | null) => void;
 }
+
+/** Une rangée « Cadre / Titre / Fond » : Aucun + ce que l'élève possède. */
+const CosmeticChips: React.FC<{ label: string; items: Array<{ id: string; label: string }>; current: string | null; onPick: (id: string | null) => void }> = ({ label, items, current, onPick }) => {
+  if (!items.length) return null;
+  const chip = (active: boolean) => `px-3 py-1.5 rounded-full text-xs font-bold border cursor-pointer ${active
+    ? 'bg-blue-600 text-white border-blue-600'
+    : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-white/10'}`;
+  return (
+    <div>
+      <p className="m-0 mb-1.5 text-[12px] font-semibold text-slate-500 dark:text-slate-400">{label}</p>
+      <div className="flex flex-wrap gap-2">
+        <button type="button" onClick={() => onPick(null)} className={chip(current === null)}>Aucun</button>
+        {items.map((it) => (
+          <button key={it.id} type="button" onClick={() => onPick(it.id)} className={chip(current === it.id)}>{it.label}</button>
+        ))}
+      </div>
+    </div>
+  );
+};
 
 export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
   const {
     onClose, name, photo, onChangePhoto, classLabel, konanId, planTier,
     totalXp, friends, friendsError, leaguePeers = [], onReloadFriends, onOpenPlans, onOpenSettings, onOpenPrivacyPolicy,
     onOpenLeague, onOpenStats, onOpenSubjectSettings, divisionName,
-    ownedFrames = [], equippedFrame = null, onEquipFrame,
+    ownedCosmetics = [], equippedFrame = null, equippedTitle = null, equippedBackground = null, onEquipCosmetic,
   } = props;
+  const ownedFrames = ownedCosmetics.filter(isFrameId);
+  const ownedTitles = ownedCosmetics.filter(isTitleId);
+  const ownedBackgrounds = ownedCosmetics.filter(isBackgroundId);
   const { toggleTheme, isLight } = useTheme();
   const [screen, setScreen] = useState<'menu' | 'friends' | 'privacy'>(props.initialScreen || 'menu');
   const [openCard, setOpenCard] = useState<string | null>(null);
@@ -538,6 +580,8 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
             name={name}
             photo={photo}
             equippedFrame={equippedFrame}
+            title={equippedTitle}
+            background={equippedBackground}
             konanId={konanId}
             classLabel={classLabel}
             stats={profileStats(classLabel, friendsCount, totalXp)}
@@ -569,38 +613,14 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
               <KonanIdCopySquare id={konanId} />
             </div>
             {props.parentCard && <div id="parent-positivity-card">{props.parentCard}</div>}
-            {ownedFrames.length > 0 && onEquipFrame && (
-              <div className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] space-y-2.5">
+            {ownedCosmetics.length > 0 && onEquipCosmetic && (
+              <div className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] space-y-3">
                 <p className="m-0 text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                  Encadrements de profil
+                  Mon look de profil
                 </p>
-                <div className="flex flex-wrap gap-2">
-                  <button
-                    type="button"
-                    onClick={() => onEquipFrame(null)}
-                    className={`px-3 py-1.5 rounded-full text-xs font-bold border cursor-pointer ${
-                      equippedFrame === null
-                        ? 'bg-blue-600 text-white border-blue-600'
-                        : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-white/10'
-                    }`}
-                  >
-                    Aucun
-                  </button>
-                  {ownedFrames.map((fid) => (
-                    <button
-                      key={fid}
-                      type="button"
-                      onClick={() => onEquipFrame(fid)}
-                      className={`px-3 py-1.5 rounded-full text-xs font-bold border cursor-pointer ${
-                        equippedFrame === fid
-                          ? 'bg-blue-600 text-white border-blue-600'
-                          : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-white/10'
-                      }`}
-                    >
-                      {FRAME_LABELS[fid] || fid}
-                    </button>
-                  ))}
-                </div>
+                <CosmeticChips label="Cadre" items={ownedFrames.map((id) => ({ id, label: FRAME_LABELS[id] }))} current={equippedFrame} onPick={(id) => onEquipCosmetic('equipped', id as ProfileFrameId | null)} />
+                <CosmeticChips label="Titre" items={ownedTitles.map((id) => ({ id, label: TITLE_LABELS[id] }))} current={equippedTitle} onPick={(id) => onEquipCosmetic('title', id as ProfileTitleId | null)} />
+                <CosmeticChips label="Fond" items={ownedBackgrounds.map((id) => ({ id, label: BACKGROUND_LABELS[id] }))} current={equippedBackground} onPick={(id) => onEquipCosmetic('background', id as ProfileBackgroundId | null)} />
               </div>
             )}
             {(onOpenLeague || onOpenStats || onOpenSubjectSettings) && (

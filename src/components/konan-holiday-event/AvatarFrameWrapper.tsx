@@ -17,6 +17,8 @@ const FRAME_CSS = `
 @keyframes khe-f-flame { 0% { transform: translateY(8%) scale(.55, .45); opacity: 0; } 18% { opacity: 1; } 55% { transform: translateY(-14%) scale(1, 1); opacity: .95; } 100% { transform: translateY(-58%) scale(.35, .8); opacity: 0; } }
 @keyframes khe-f-sway { 0%,100% { transform: skewX(-6deg); } 50% { transform: skewX(6deg); } }
 @keyframes khe-f-ember { 0% { transform: translate(0,0) scale(1); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--ex), var(--ey)) scale(.2); opacity: 0; } }
+@keyframes khe-f-burst { 0%, 8% { transform: scale(.15); opacity: 0; } 16% { opacity: 1; } 55% { transform: scale(1); opacity: .95; } 78%, 100% { transform: scale(1.18); opacity: 0; } }
+@keyframes khe-f-shine { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .khe-f-anim { animation: none !important; } .khe-f-motion { display: none !important; } }
 `;
 
@@ -33,7 +35,9 @@ const FlameShape: React.FC<{ w: number; h: number; gid: string; core?: boolean }
  * - frame_christmas « Noël animé » : couronne de sapin, baies, guirlande dont les ampoules s'allument à tour de rôle,
  *   flocons qui tombent sur la couronne, nœud doré qui se balance, halo doré qui respire ;
  * - frame_occult « Énergie occulte » : une aura de flammes bleues et violettes qui MONTENT autour de la photo
- *   (les plus hautes au-dessus de la tête), des braises qui s'envolent. Rien ne tourne en rond.
+ *   (les plus hautes au-dessus de la tête), des braises qui s'envolent. Rien ne tourne en rond ;
+ * - frame_newyear « Feux du Nouvel An » (2026-12-21) : anneau doré, étoiles qui scintillent dessus et feux
+ *   d'artifice qui éclatent l'un après l'autre autour de la photo.
  * Immobiles avec « réduire les animations ».
  */
 export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId, size, children, className = '' }) => {
@@ -92,6 +96,18 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
     const a = -Math.PI * 0.85 + i * 0.34;
     return { key: i, x: c + Math.cos(a) * (ringR + pad * 0.2), y: c + Math.sin(a) * (ringR + pad * 0.2) - pad * 0.6, fx: `${(i % 2 ? 1 : -1) * pad * 0.4}px`, fy: `${pad * 2.2}px`, dur: 2.4 + (i % 3) * 0.6, delay: -i * 0.55, s: Math.max(2, pad * 0.22) };
   }), [c, ringR, pad]);
+
+  // Feux du Nouvel An : bouquets d'étincelles qui éclatent l'un après l'autre autour de la photo
+  const bursts = useMemo(() => {
+    // Angles (× π) : seulement au-dessus et sur les côtés, jamais sous la photo (là où est écrit le nom)
+    const spots = [-0.5, -0.18, -0.82, 0.06, -1.06, -0.34, -0.66];
+    const cols = light ? ['#B45309', '#BE185D', '#0369A1', '#7C3AED', '#C2410C', '#047857', '#B45309'] : ['#FDE047', '#F9A8D4', '#67E8F9', '#C4B5FD', '#FDBA74', '#86EFAC', '#FFFFFF'];
+    return spots.map((t, i) => {
+      const a = t * Math.PI; // surtout au-dessus et sur les côtés
+      const r = ringR + pad * (0.6 + (i % 3) * 0.14);
+      return { key: i, x: c + Math.cos(a) * r, y: c + Math.sin(a) * r, len: pad * (0.72 + (i % 2) * 0.22), col: cols[i], dur: 2.1 + (i % 3) * 0.35, delay: -i * 0.62 };
+    });
+  }, [c, ringR, pad, light]);
 
   if (!frameId) return <span className={`relative inline-flex shrink-0 ${className}`}>{children}</span>;
 
@@ -191,6 +207,66 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
           {embers.map((e) => (
             <span key={e.key} aria-hidden="true" className="khe-f-motion pointer-events-none absolute rounded-full" style={{ left: e.x, top: e.y, width: e.s, height: e.s, zIndex: 4, background: light ? (e.key % 2 ? '#0EA5E9' : '#7C3AED') : (e.key % 2 ? '#A5F3FC' : '#DDD6FE'), boxShadow: `0 0 ${e.s * 2}px ${e.key % 2 ? '#22D3EE' : '#A78BFA'}`, animation: `khe-f-ember ${e.dur}s ease-out ${e.delay}s infinite`, ['--ex' as string]: e.ex, ['--ey' as string]: e.ey }} />
           ))}
+        </>
+      )}
+
+      {frameId === 'frame_newyear' && (
+        <>
+          {/* Halo doré */}
+          <span aria-hidden="true" className="khe-f-anim pointer-events-none absolute rounded-full" style={{ inset: -pad * 0.3, background: light ? 'radial-gradient(circle, transparent 58%, rgba(180,83,9,.4) 66%, transparent 78%)' : 'radial-gradient(circle, transparent 58%, rgba(253,224,71,.42) 66%, transparent 78%)', animation: 'khe-f-shine 2.2s ease-in-out infinite' }} />
+          <svg className="pointer-events-none absolute inset-0 overflow-visible" width={outer} height={outer} viewBox={`0 0 ${outer} ${outer}`} aria-hidden="true">
+            <defs>
+              <linearGradient id={`ny-${uid}`} x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stopColor={light ? '#FBBF24' : '#FEF08A'} />
+                <stop offset=".45" stopColor={light ? '#B45309' : '#F59E0B'} />
+                <stop offset=".7" stopColor={light ? '#F59E0B' : '#FDE68A'} />
+                <stop offset="1" stopColor={light ? '#92400E' : '#D97706'} />
+              </linearGradient>
+            </defs>
+            {/* Anneau doré épais, filet sombre pour le mode jour */}
+            {light && <circle cx={c} cy={c} r={ringR} fill="none" stroke="#78350F" strokeWidth={pad * 0.78 + 2} />}
+            <circle cx={c} cy={c} r={ringR} fill="none" stroke={`url(#ny-${uid})`} strokeWidth={pad * 0.78} />
+            <circle cx={c} cy={c} r={ringR + pad * 0.24} fill="none" stroke={light ? '#FDE68A' : '#FFFBEB'} strokeWidth={Math.max(1, pad * 0.08)} opacity=".75" />
+            {/* Petites étoiles dorées posées sur l'anneau, qui scintillent */}
+            {Array.from({ length: 8 }, (_, i) => {
+              const a = (i / 8) * Math.PI * 2 + 0.2;
+              const x = c + Math.cos(a) * ringR;
+              const y = c + Math.sin(a) * ringR;
+              const s = pad * 0.3;
+              return (
+                <path
+                  key={`s${i}`}
+                  d={`M${x} ${y - s} L${x + s * 0.28} ${y - s * 0.28} L${x + s} ${y} L${x + s * 0.28} ${y + s * 0.28} L${x} ${y + s} L${x - s * 0.28} ${y + s * 0.28} L${x - s} ${y} L${x - s * 0.28} ${y - s * 0.28} Z`}
+                  fill={light ? '#FFFBEB' : '#FFFFFF'}
+                  stroke={light ? '#92400E' : 'none'}
+                  strokeWidth={0.6}
+                  className="khe-f-anim"
+                  style={{ transformOrigin: `${x}px ${y}px`, animation: `khe-f-tw 1.9s ease-in-out ${i * 0.24}s infinite` }}
+                />
+              );
+            })}
+            {/* Feux d'artifice : rayons qui éclatent puis s'éteignent */}
+            {bursts.map((b) => (
+              <g key={`f${b.key}`} className="khe-f-motion" style={{ transformOrigin: `${b.x}px ${b.y}px`, animation: `khe-f-burst ${b.dur}s ease-out ${b.delay}s infinite` }}>
+                {Array.from({ length: 10 }, (_, k) => {
+                  const a = (k / 10) * Math.PI * 2;
+                  return (
+                    <line
+                      key={k}
+                      x1={b.x + Math.cos(a) * b.len * 0.3}
+                      y1={b.y + Math.sin(a) * b.len * 0.3}
+                      x2={b.x + Math.cos(a) * b.len}
+                      y2={b.y + Math.sin(a) * b.len}
+                      stroke={b.col}
+                      strokeWidth={Math.max(1.2, pad * 0.13)}
+                      strokeLinecap="round"
+                    />
+                  );
+                })}
+                <circle cx={b.x} cy={b.y} r={Math.max(1, pad * 0.1)} fill={b.col} />
+              </g>
+            ))}
+          </svg>
         </>
       )}
 

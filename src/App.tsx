@@ -3835,10 +3835,13 @@ export function App() {
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
             <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
-          ownedFrames={holiday.view?.frames.owned || []}
+          ownedCosmetics={holiday.view?.frames.owned || []}
           equippedFrame={holiday.view?.frames.equipped || null}
-          onEquipFrame={(frame) => {
-            void holiday.equip(frame).then((r) => showToast(r.ok ? (frame ? 'Cadre porté sur ton profil.' : 'Cadre retiré.') : 'Action impossible pour le moment.', 3000));
+          equippedTitle={holiday.view?.frames.title || null}
+          equippedBackground={holiday.view?.frames.background || null}
+          onEquipCosmetic={(slot, id) => {
+            const what = slot === 'equipped' ? 'Cadre' : slot === 'title' ? 'Titre' : 'Fond';
+            void holiday.equipCosmetic(slot, id).then((r) => showToast(r.ok ? (id ? `${what} porté sur ton profil.` : `${what} retiré.`) : 'Action impossible pour le moment.', 3000));
           }}
         />
       )}

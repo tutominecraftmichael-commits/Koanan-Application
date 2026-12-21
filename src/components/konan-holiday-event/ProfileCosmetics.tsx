@@ -1,0 +1,125 @@
+/**
+ * Récompenses de profil de l'Événement Fêtes, en plus des cadres (fondateur 2026-12-21 : « le cadre seulement,
+ * ça ne suffit pas ») :
+ * - un TITRE affiché sous le nom (badge) ;
+ * - un FOND dessiné derrière la photo du profil (le haut de la page Profil et de la fiche publique).
+ * Tout est dessiné en code (rien à télécharger). Gardés à vie ; immobiles avec « réduire les animations ».
+ */
+import React, { useMemo } from 'react';
+import { Sparkles, Star, TreePine } from 'lucide-react';
+import { BACKGROUND_LABELS, TITLE_LABELS, type ProfileBackgroundId, type ProfileTitleId } from './eventConfig';
+
+const TITLE_STYLES: Record<ProfileTitleId, { cls: string; Icon: typeof Star }> = {
+  // Couleurs pleines et texte contrasté : lisible en mode jour comme en mode nuit
+  title_lumiere: { cls: 'bg-gradient-to-r from-amber-300 to-yellow-200 text-amber-950 ring-1 ring-amber-500/70', Icon: Sparkles },
+  title_esprit: { cls: 'bg-gradient-to-r from-red-600 to-rose-500 text-white ring-1 ring-red-700/60', Icon: TreePine },
+  title_star: { cls: 'bg-gradient-to-r from-violet-700 to-indigo-600 text-yellow-200 ring-1 ring-violet-900/60', Icon: Star },
+};
+
+export const ProfileTitleBadge: React.FC<{ titleId: ProfileTitleId | null | undefined; small?: boolean; className?: string }> = ({ titleId, small = false, className = '' }) => {
+  if (!titleId || !TITLE_STYLES[titleId]) return null;
+  const { cls, Icon } = TITLE_STYLES[titleId];
+  return (
+    // keep-dark : couleurs fixes déjà contrastées, le filet de sécurité du mode jour (index.css) n'y touche pas
+    <span className={`keep-dark inline-flex items-center gap-1 rounded-full font-bold shadow-sm ${small ? 'px-2 py-0.5 text-[11px]' : 'px-3 py-1 text-[13px]'} ${cls} ${className}`}>
+      <Icon className={small ? 'h-3 w-3' : 'h-3.5 w-3.5'} strokeWidth={2.4} aria-hidden="true" />
+      {TITLE_LABELS[titleId]}
+    </span>
+  );
+};
+
+const BACKDROP_CSS = `
+@keyframes khe-bd-snow { from { transform: translateY(-12px); } to { transform: translateY(212px); } }
+@keyframes khe-bd-tw { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+@keyframes khe-bd-burst { 0%, 6% { transform: scale(.1); opacity: 0; } 14% { opacity: 1; } 55% { transform: scale(1); opacity: .95; } 80%, 100% { transform: scale(1.15); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .khe-bd-anim { animation: none !important; } }
+`;
+
+/** Fond dessiné, qui remplit son conteneur (position absolue). */
+export const ProfileBackdrop: React.FC<{ id: ProfileBackgroundId | null | undefined; className?: string }> = ({ id, className = '' }) => {
+  const flakes = useMemo(() => Array.from({ length: 26 }, (_, i) => ({
+    key: i, x: (i * 37) % 400, r: 1.2 + (i % 3) * 0.7, dur: 6 + (i % 5) * 1.4, delay: -((i * 1.7) % 9),
+  })), []);
+  const bursts = useMemo(() => [
+    { x: 70, y: 52, r: 30, col: '#FDE047', dur: 2.6, delay: 0 },
+    { x: 330, y: 44, r: 34, col: '#F472B6', dur: 2.9, delay: -0.9 },
+    { x: 200, y: 30, r: 22, col: '#67E8F9', dur: 2.4, delay: -1.6 },
+    { x: 130, y: 110, r: 24, col: '#C4B5FD', dur: 3.1, delay: -2.1 },
+    { x: 285, y: 118, r: 26, col: '#FDBA74', dur: 2.7, delay: -0.4 },
+    { x: 372, y: 140, r: 18, col: '#86EFAC', dur: 2.5, delay: -1.2 },
+    { x: 28, y: 140, r: 18, col: '#FFFFFF', dur: 2.8, delay: -1.9 },
+  ], []);
+  if (!id) return null;
+  return (
+    <div aria-hidden="true" className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`} title={BACKGROUND_LABELS[id]}>
+      <style>{BACKDROP_CSS}</style>
+      <svg className="absolute inset-0 h-full w-full" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+        {id === 'bg_nuit' && (
+          <>
+            <defs>
+              <linearGradient id="khe-bd-nuit" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stopColor="#0B1B45" />
+                <stop offset="1" stopColor="#1E3A8A" />
+              </linearGradient>
+              <radialGradient id="khe-bd-moon" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stopColor="#FEF9C3" stopOpacity=".55" />
+                <stop offset="1" stopColor="#FEF9C3" stopOpacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="400" height="200" fill="url(#khe-bd-nuit)" />
+            {/* Étoiles */}
+            {Array.from({ length: 18 }, (_, i) => (
+              <circle key={`st${i}`} cx={(i * 53 + 17) % 400} cy={(i * 29 + 11) % 110} r={i % 4 === 0 ? 1.6 : 1} fill="#FFFFFF" className="khe-bd-anim" style={{ animation: `khe-bd-tw ${2 + (i % 4) * 0.6}s ease-in-out ${-i * 0.3}s infinite` }} />
+            ))}
+            {/* Lune */}
+            <circle cx="338" cy="46" r="34" fill="url(#khe-bd-moon)" />
+            <circle cx="338" cy="46" r="17" fill="#FEF3C7" />
+            <circle cx="345" cy="41" r="15" fill="#13265C" opacity=".9" />
+            {/* Sapins et collines enneigées */}
+            {[[40, 150, 26], [78, 160, 20], [300, 155, 24], [360, 148, 30]].map(([x, y, h], i) => (
+              <g key={`t${i}`}>
+                <path d={`M${x} ${y - h} L${x + h * 0.45} ${y} L${x - h * 0.45} ${y} Z`} fill="#065F46" />
+                <path d={`M${x} ${y - h} L${x + h * 0.2} ${y - h * 0.55} L${x - h * 0.2} ${y - h * 0.55} Z`} fill="#ECFEFF" opacity=".85" />
+              </g>
+            ))}
+            <path d="M0 168 C 70 146, 140 176, 210 160 C 280 146, 340 170, 400 156 L400 200 L0 200 Z" fill="#E0F2FE" />
+            <path d="M0 182 C 90 166, 170 190, 260 176 C 320 168, 360 184, 400 176 L400 200 L0 200 Z" fill="#FFFFFF" />
+            {/* Neige qui tombe */}
+            {flakes.map((f) => (
+              <circle key={`f${f.key}`} cx={f.x} cy={0} r={f.r} fill="#FFFFFF" opacity=".9" className="khe-bd-anim" style={{ animation: `khe-bd-snow ${f.dur}s linear ${f.delay}s infinite` }} />
+            ))}
+          </>
+        )}
+        {id === 'bg_feux' && (
+          <>
+            <defs>
+              <linearGradient id="khe-bd-feux" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stopColor="#1E1B4B" />
+                <stop offset=".7" stopColor="#3B0764" />
+                <stop offset="1" stopColor="#581C87" />
+              </linearGradient>
+            </defs>
+            <rect width="400" height="200" fill="url(#khe-bd-feux)" />
+            {Array.from({ length: 14 }, (_, i) => (
+              <circle key={`st${i}`} cx={(i * 61 + 9) % 400} cy={(i * 37 + 7) % 160} r={0.9} fill="#FFFFFF" opacity=".7" />
+            ))}
+            {bursts.map((b, i) => (
+              <g key={`b${i}`} className="khe-bd-anim" style={{ transformOrigin: `${b.x}px ${b.y}px`, animation: `khe-bd-burst ${b.dur}s ease-out ${b.delay}s infinite` }}>
+                {Array.from({ length: 14 }, (_, k) => {
+                  const a = (k / 14) * Math.PI * 2;
+                  return <line key={k} x1={b.x + Math.cos(a) * b.r * 0.25} y1={b.y + Math.sin(a) * b.r * 0.25} x2={b.x + Math.cos(a) * b.r} y2={b.y + Math.sin(a) * b.r} stroke={b.col} strokeWidth="2" strokeLinecap="round" />;
+                })}
+                {Array.from({ length: 14 }, (_, k) => {
+                  const a = (k / 14) * Math.PI * 2 + 0.22;
+                  return <circle key={`d${k}`} cx={b.x + Math.cos(a) * b.r * 1.12} cy={b.y + Math.sin(a) * b.r * 1.12} r="1.4" fill={b.col} />;
+                })}
+              </g>
+            ))}
+            {/* Ville la nuit, en silhouette */}
+            <path d="M0 200 L0 170 L24 170 L24 156 L46 156 L46 172 L70 172 L70 150 L84 150 L84 140 L96 140 L96 166 L128 166 L128 158 L150 158 L150 176 L176 176 L176 148 L198 148 L198 170 L230 170 L230 160 L252 160 L252 144 L268 144 L268 172 L300 172 L300 154 L326 154 L326 168 L352 168 L352 150 L372 150 L372 174 L400 174 L400 200 Z" fill="#0F0A2E" />
+          </>
+        )}
+      </svg>
+    </div>
+  );
+};

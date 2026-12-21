@@ -4,7 +4,7 @@
  */
 import assert from 'node:assert/strict';
 import {
-  applyAnswer, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim,
+  applyAnswer, applyEquip, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim, COSMETICS, normalizeCosmetics, PATH_REWARDS, slotOf,
   HEART_MS, LANTERNS_FOR_FRAME, LOGIN_REWARDS, MAX_HEARTS, MIN_ANSWER_GAP_MS, normalizeState, phaseOf, questsOfDay, SHOP,
 } from '../api/_holidayRules.js';
 import { fallbackMessage, SITUATIONS } from '../api/_konanVoice.js';
@@ -119,16 +119,40 @@ test('boutique : Pièces KONAN uniquement, pas de bouclier de bougie, cadres une
   const s = normalizeState(null, '2026-12-22', T0);
   assert.equal(applyPurchase(s, 'heart_1', 500, [], T0).error, 'HEARTS_FULL');
   assert.equal(applyPurchase(s, 'frame_occult', 1999, [], T0).error, 'NOT_ENOUGH_GOLD');
-  assert.equal(applyPurchase(s, 'frame_occult', 2000, [], T0).frame, 'frame_occult');
+  assert.equal(applyPurchase(s, 'frame_occult', 2000, [], T0).cosmetic, 'frame_occult');
   assert.equal(applyPurchase(s, 'frame_occult', 2500, ['frame_occult'], T0).error, 'ALREADY_OWNED');
+  // Nouveautés du 2026-12-21 : cadre Nouvel An, titres et fond achetables une seule fois
+  assert.equal(applyPurchase(s, 'frame_newyear', 999, [], T0).error, 'NOT_ENOUGH_GOLD');
+  assert.equal(applyPurchase(s, 'frame_newyear', 1000, [], T0).cosmetic, 'frame_newyear');
+  assert.equal(applyPurchase(s, 'title_esprit', 300, [], T0).cosmetic, 'title_esprit');
+  assert.equal(applyPurchase(s, 'title_star', 600, ['title_star'], T0).error, 'ALREADY_OWNED');
+  assert.equal(applyPurchase(s, 'bg_feux', 500, [], T0).cosmetic, 'bg_feux');
+  // Les récompenses du chemin ne s'achètent jamais
+  assert.ok(!SHOP.frame_christmas && !SHOP.title_lumiere && !SHOP.bg_nuit);
 });
 
-test(`chemin : ${LANTERNS_FOR_FRAME} lanternes = cadre Noël offert, une fois`, () => {
+test(`chemin : ${LANTERNS_FOR_FRAME} lanternes = cadre + titre + fond offerts, une fois`, () => {
   const s = { ...normalizeState(null, '2026-12-28', T0), lanterns: ['a', 'b', 'c', 'd', 'e', 'f'] };
   assert.equal(applyPathClaim(s, []).error, 'NOT_DONE');
   const full = { ...s, lanterns: [...s.lanterns, 'g'] };
-  assert.equal(applyPathClaim(full, []).frame, 'frame_christmas');
+  const r = applyPathClaim(full, []);
+  assert.equal(r.frame, 'frame_christmas');
+  assert.deepEqual(r.rewards, PATH_REWARDS);
   assert.equal(applyPathClaim(full, ['frame_christmas']).error, 'ALREADY_CLAIMED');
+});
+
+test('porter : seulement ce qu’on possède, dans le bon emplacement', () => {
+  const c = normalizeCosmetics({ owned: ['frame_occult', 'title_esprit', 'bg_feux', 'inconnu'], equipped: 'title_esprit', title: 'title_esprit', background: 'bg_nuit' });
+  assert.deepEqual(c.owned, ['frame_occult', 'title_esprit', 'bg_feux']);
+  assert.equal(c.equipped, null); // un titre n'est pas un cadre
+  assert.equal(c.title, 'title_esprit');
+  assert.equal(c.background, null); // pas possédé
+  assert.equal(applyEquip(c, 'background', 'bg_feux').cosmetics.background, 'bg_feux');
+  assert.equal(applyEquip(c, 'title', 'title_star').error, 'NOT_OWNED');
+  assert.equal(applyEquip(c, 'equipped', 'title_esprit').error, 'NOT_OWNED');
+  assert.equal(applyEquip(c, 'title', null).cosmetics.title, null);
+  assert.equal(applyEquip(c, 'chapeau', null).error, 'BAD_SLOT');
+  assert.deepEqual(COSMETICS.map(slotOf).filter((x) => !x), []);
 });
 
 test('notifications de fête (25/12 et 01/01)', () => {

@@ -36,7 +36,7 @@ function daysLeft(day: string): number {
   return Math.max(0, Math.round((b - a) / 86400000) + 1);
 }
 
-/** Chemin des lanternes : chaque « Défi du jour » réussi allume une lanterne ; au bout, le cadre Noël animé. */
+/** Chemin des lanternes : chaque « Défi du jour » réussi allume une lanterne ; au bout, le cadre Noël animé, le titre « Lumière des Fêtes » et le fond « Nuit de Noël ». */
 const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: string; photoSrc?: string; onToast?: (m: string) => void }> = ({
   view, api, studentName, photoSrc, onToast,
 }) => {
@@ -49,7 +49,7 @@ const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: s
   const claim = async () => {
     unlockRaceAudio();
     const r = await api.claimPath();
-    if (r.ok) { raceSfx.win(); setBurst(true); setTimeout(() => setBurst(false), 1600); onToast?.('Cadre « Noël animé » gagné et porté sur ton profil !'); }
+    if (r.ok) { raceSfx.win(); setBurst(true); setTimeout(() => setBurst(false), 1600); onToast?.('Cadre « Noël animé », titre « Lumière des Fêtes » et fond « Nuit de Noël » gagnés et portés sur ton profil !'); }
     else onToast?.(holidayErrorText(r.error || ''));
   };
 
@@ -61,10 +61,10 @@ const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: s
       </div>
       <p className="m-0 mt-0.5 text-[13px] text-slate-600 dark:text-slate-300">
         {view.pathClaimed
-          ? 'Chemin terminé : le cadre Noël animé est à toi pour toujours.'
+          ? 'Chemin terminé : le cadre Noël animé, le titre « Lumière des Fêtes » et le fond « Nuit de Noël » sont à toi pour toujours.'
           : todayLit
             ? 'Lanterne du jour allumée. Reviens demain pour la suivante !'
-            : 'Réussis le Défi du jour (10 bonnes réponses) pour allumer la lanterne d’aujourd’hui.'}
+            : 'Réussis le Défi du jour (10 bonnes réponses) pour allumer la lanterne d’aujourd’hui. Au bout : cadre, titre et fond de profil exclusifs.'}
       </p>
 
       <div className="relative mt-4 flex items-end justify-between">
@@ -85,10 +85,10 @@ const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: s
 
       {canClaim && (
         <button type="button" onClick={claim} className="khe-pop mt-4 w-full rounded-2xl bg-rose-500 py-3 text-[15px] font-black uppercase tracking-wide text-white shadow-[0_4px_0_#9F1239] active:translate-y-1 active:shadow-none cursor-pointer">
-          Récupérer mon cadre Noël animé
+          Récupérer mes récompenses
         </button>
       )}
-      {burst && <CoinBurst amount={0} label="Cadre gagné !" />}
+      {burst && <CoinBurst amount={0} label="Récompenses gagnées !" />}
     </section>
   );
 };
@@ -203,7 +203,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
             {!view.active ? (
               <section className="mt-4 rounded-3xl border border-slate-200 bg-white/90 p-5 text-center shadow-sm dark:border-white/10 dark:bg-white/[0.05]">
                 <p className="m-0 text-base font-black text-slate-900 dark:text-white">L’événement Fêtes s’est terminé le 4 janvier 2027.</p>
-                <p className="m-0 mt-1 text-sm text-slate-600 dark:text-slate-300">Tes Pièces KONAN ({formatKonanCoins(view.gold)}) et tes cadres restent à toi.</p>
+                <p className="m-0 mt-1 text-sm text-slate-600 dark:text-slate-300">Tes Pièces KONAN ({formatKonanCoins(view.gold)}) et tes cadres, titres et fonds restent à toi.</p>
                 {view.frames.owned.length > 0 && (
                   <div className="mt-4 text-left"><HolidayShopPanel view={view} api={api} now={now} studentName={studentName} photoSrc={photoSrc} onToast={onToast} framesOnly /></div>
                 )}

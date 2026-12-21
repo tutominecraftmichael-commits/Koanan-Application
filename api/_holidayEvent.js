@@ -17,7 +17,8 @@
  *   l'élève peut retenter la question ; bien répondue, elle compte +1. La vie reste perdue.
  * - Boost ×2 : 15 min où chaque bonne réponse compte double sur les quêtes (jamais sur l'XP de la ligue).
  * - Lanternes : la quête « 10 bonnes réponses » finie allume la lanterne du jour ; 7 lanternes = cadre
- *   « Noël animé » offert (exclusif). Le cadre « Énergie occulte » s'achète.
+ *   « Noël animé » + titre « Lumière des Fêtes » + fond « Nuit de Noël » offerts (exclusifs). Les autres cadres,
+ *   titres et fonds s'achètent (règles et prix : api/_holidayRules.js).
  * - Cadeaux J1 → J7 : un par jour calendaire, sans pénalité si un jour est manqué, puis le cycle recommence.
  * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league).
  */
@@ -25,26 +26,22 @@ import { FieldValue } from 'firebase-admin/firestore';
 import { leagueCol } from './_leagueRules.js';
 import { INITIAL_GOLD } from './_quests.js';
 import {
-  applyAnswer, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim, FRAMES, isEventDay, normalizeState, publicView, serverDay,
+  applyAnswer, applyEquip, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim, isEventDay, normalizeCosmetics, normalizeState, publicView, serverDay, slotOf,
 } from './_holidayRules.js';
 
 export * from './_holidayRules.js';
 
 const COLLECTION = 'holiday_event_2026';
 const YMD_RE = /^\d{4}-\d{2}-\d{2}$/;
-const obj = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
-const arr = (v) => (Array.isArray(v) ? v.filter((x) => typeof x === 'string') : []);
 
 function goldOf(snap) {
   const g = snap.exists ? snap.data()?.gold : undefined;
   return typeof g === 'number' && Number.isFinite(g) ? { gold: Math.max(0, Math.floor(g)), numeric: true } : { gold: INITIAL_GOLD, numeric: false };
 }
 
+/** Cadres, titres et fonds de profil (users/{uid}.frames : owned + equipped (cadre) + title + background). */
 function framesOf(snap) {
-  const f = obj(snap.exists ? snap.data()?.frames : null);
-  const owned = arr(f.owned).filter((x) => FRAMES.includes(x));
-  const equipped = typeof f.equipped === 'string' && owned.includes(f.equipped) ? f.equipped : null;
-  return { owned, equipped };
+  return normalizeCosmetics(snap.exists ? snap.data()?.frames : null);
 }
 
 /**
@@ -60,8 +57,9 @@ export async function holidayAction(db, uid, action, body, { admin = false, nowM
 
   return db.runTransaction(async (tx) => {
     const [sSnap, uSnap, lSnap] = await Promise.all([tx.get(stateRef), tx.get(userRef), tx.get(leagueRef)]);
-    // Cadre porté recopié dans la fiche de ligue (vue par les autres) : seulement si l'élève y a déjà une fiche
-    const showFrame = (frame) => { if (lSnap.exists) tx.set(leagueRef, { frame: frame || null }, { merge: true }); };
+    // Cadre, titre et fond portés recopiés dans la fiche de ligue (vus par les autres) : seulement si l'élève y a
+    // déjà une fiche
+    const showCosmetics = (c) => { if (lSnap.exists) tx.set(leagueRef, { frame: c.equipped || null, title: c.title || null, background: c.background || null }, { merge: true }); };
     let s = normalizeState(sSnap.exists ? sSnap.data() : null, day, nowMs);
     const { gold, numeric } = goldOf(uSnap);
     let frames = framesOf(uSnap);
@@ -74,11 +72,15 @@ export async function holidayAction(db, uid, action, body, { admin = false, nowM
     if (action === 'holiday_state') {
       // lecture seule (l'état normalisé est enregistré pour garder la recharge des vies cohérente)
     } else if (action === 'holiday_equip') {
-      const frame = body?.frame === null || body?.frame === '' ? null : String(body?.frame || '');
-      if (frame && !frames.owned.includes(frame)) return fail('NOT_OWNED');
-      frames = { ...frames, equipped: frame };
+      // { frame } (ancien appel, cadre) ou { slot: 'equipped' | 'title' | 'background', id } ; null = retirer
+      const slot = typeof body?.slot === 'string' ? body.slot : 'equipped';
+      const rawId = typeof body?.slot === 'string' ? body?.id : body?.frame;
+      const id = rawId === null || rawId === '' || rawId === undefined ? null : String(rawId);
+      const eq = applyEquip(frames, slot, id);
+      if (eq.error) return fail(eq.error);
+      frames = eq.cosmetics;
       tx.set(userRef, { frames }, { merge: true });
-      showFrame(frame);
+      showCosmetics(frames);
     } else {
       if (!active) return fail('EVENT_CLOSED');
       let r;
@@ -95,23 +97,30 @@ export async function holidayAction(db, uid, action, body, { admin = false, nowM
         r = applyPurchase(s, String(body?.itemId || ''), gold, frames.owned, nowMs);
         if (!r.error) {
           goldDelta = -r.price;
-          if (r.frame) frames = { owned: [...frames.owned, r.frame], equipped: r.frame };
+          // Récompense de profil achetée : gardée à vie et portée tout de suite dans son emplacement
+          if (r.cosmetic) frames = { ...frames, owned: [...frames.owned, r.cosmetic], [slotOf(r.cosmetic)]: r.cosmetic };
           extra = { bought: String(body?.itemId || '') };
         }
       } else if (action === 'holiday_claim_path') {
         r = applyPathClaim(s, frames.owned);
-        if (!r.error) { frames = { owned: [...frames.owned, r.frame], equipped: r.frame }; extra = { frameAwarded: r.frame }; }
+        if (!r.error) {
+          // Cadre + titre + fond du chemin des lanternes, tous portés tout de suite
+          frames = { ...frames, owned: [...frames.owned, ...r.rewards] };
+          for (const id of r.rewards) frames[slotOf(id)] = id;
+          extra = { frameAwarded: r.frame, rewardsAwarded: r.rewards };
+        }
       } else {
         return fail('BAD_ACTION');
       }
       if (r.error) return fail(r.error);
       s = r.state;
-      if (goldDelta !== 0 || r.frame) {
+      const cosmeticsChanged = Boolean(r.cosmetic || r.rewards);
+      if (goldDelta !== 0 || cosmeticsChanged) {
         const patch = {};
         if (goldDelta !== 0) patch.gold = numeric ? FieldValue.increment(goldDelta) : gold + goldDelta;
-        if (r.frame) patch.frames = frames;
+        if (cosmeticsChanged) patch.frames = frames;
         tx.set(userRef, patch, { merge: true });
-        if (r.frame) showFrame(frames.equipped);
+        if (cosmeticsChanged) showCosmetics(frames);
       }
     }
 
