@@ -7,6 +7,8 @@ export interface AvatarFrameWrapperProps {
   size: number;
   children: React.ReactNode;
   className?: string;
+  /** Figé (cartes de la boutique : beaucoup d'aperçus animés à la fois ralentissaient les téléphones). */
+  still?: boolean;
 }
 
 const FRAME_CSS = `
@@ -19,13 +21,20 @@ const FRAME_CSS = `
 @keyframes khe-f-ember { 0% { transform: translate(0,0) scale(1); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--ex), var(--ey)) scale(.2); opacity: 0; } }
 @keyframes khe-f-burst { 0%, 8% { transform: scale(.15); opacity: 0; } 16% { opacity: 1; } 55% { transform: scale(1); opacity: .95; } 78%, 100% { transform: scale(1.18); opacity: 0; } }
 @keyframes khe-f-shine { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+.khe-f-still .khe-f-anim, .khe-f-still .khe-f-motion { animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) { .khe-f-anim { animation: none !important; } .khe-f-motion { display: none !important; } }
 `;
 
-/** Une langue de flamme (goutte pointue vers le haut) avec cœur clair. */
-const FlameShape: React.FC<{ w: number; h: number; gid: string; core?: boolean }> = ({ w, h, gid, core = true }) => (
+const FLAME_PATH = 'M10 0 C 12 7, 19 11, 18.5 21 C 18 28, 13.5 32, 10 32 C 6.5 32, 2 28, 1.5 21 C 1 13, 7 9.5, 10 0 Z';
+
+/**
+ * Une langue de flamme (goutte pointue vers le haut) avec cœur clair. Contour et lueur dessinés DANS le SVG
+ * (plus de filtre CSS par flamme : recalculé à chaque image, il faisait ramer les téléphones).
+ */
+const FlameShape: React.FC<{ w: number; h: number; gid: string; core?: boolean; edge?: string; halo?: string }> = ({ w, h, gid, core = true, edge, halo }) => (
   <svg viewBox="0 0 20 32" width={w} height={h} aria-hidden="true" style={{ display: 'block', overflow: 'visible' }}>
-    <path d="M10 0 C 12 7, 19 11, 18.5 21 C 18 28, 13.5 32, 10 32 C 6.5 32, 2 28, 1.5 21 C 1 13, 7 9.5, 10 0 Z" fill={`url(#${gid})`} />
+    {halo && <path d={FLAME_PATH} fill={halo} transform="translate(10 32) scale(1.3) translate(-10 -32)" opacity=".35" />}
+    <path d={FLAME_PATH} fill={`url(#${gid})`} stroke={edge} strokeWidth={edge ? 1.1 : 0} />
     {core && <path d="M10 12 C 11.5 16, 15 18, 14.5 23.5 C 14 28, 12 30, 10 30 C 8 30, 6 28, 5.5 23.5 C 5.2 19, 8.5 16.5, 10 12 Z" fill="#F0F9FF" opacity=".85" />}
   </svg>
 );
@@ -35,12 +44,13 @@ const FlameShape: React.FC<{ w: number; h: number; gid: string; core?: boolean }
  * - frame_christmas « Noël animé » : couronne de sapin, baies, guirlande dont les ampoules s'allument à tour de rôle,
  *   flocons qui tombent sur la couronne, nœud doré qui se balance, halo doré qui respire ;
  * - frame_occult « Énergie occulte » : une aura de flammes bleues et violettes qui MONTENT autour de la photo
- *   (les plus hautes au-dessus de la tête), des braises qui s'envolent. Rien ne tourne en rond ;
+ *   (les plus hautes au-dessus de la tête), quelques petites qui passent devant le bord de la photo, des braises
+ *   qui s'envolent. Rien ne tourne en rond ;
  * - frame_newyear « Feux du Nouvel An » (2026-12-21) : anneau doré, étoiles qui scintillent dessus et feux
  *   d'artifice qui éclatent l'un après l'autre autour de la photo.
  * Immobiles avec « réduire les animations ».
  */
-export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId, size, children, className = '' }) => {
+export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId, size, children, className = '', still = false }) => {
   const uid = useId().replace(/:/g, '');
   // Mode jour : couleurs plus profondes et contours, sinon flammes, halo et flocons disparaissent sur le fond clair
   const light = useLightMode();
@@ -52,7 +62,7 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
   // Flammes : réparties autour de la photo, plus hautes sur le dessus, décalées dans le temps
   const flames = useMemo(() => {
     const out: { key: string; x: number; y: number; w: number; h: number; dur: number; delay: number; layer: 'outer' | 'inner' }[] = [];
-    const n = 22;
+    const n = 18;
     for (let i = 0; i < n; i++) {
       const a = (i / n) * Math.PI * 2 - Math.PI / 2 + (i % 2 ? 0.09 : 0);
       const up = Math.max(0, -Math.sin(a)); // 1 en haut, 0 sur les côtés et en bas
@@ -77,6 +87,24 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
     }
     return out;
   }, [size, pad, c]);
+
+  // Flammes DEVANT la photo (fondateur 2026-12-21 : « ça doit brûler un peu devant aussi… je dis bien un peu ») :
+  // quelques petites langues bleues qui partent du bord de la photo, sur les côtés et en bas, jamais sur le visage
+  const frontFlames = useMemo(() => [-0.2, 0.02, 0.24, 0.5, 0.76, 0.98, 1.2].map((t, i) => {
+    const a = t * Math.PI;
+    const low = Math.max(0, Math.sin(a)); // en bas : plus petites
+    const w = pad * (1.05 - low * 0.25);
+    const h = pad * (1.75 - low * 0.55);
+    return {
+      key: i,
+      x: c + Math.cos(a) * (size / 2 - pad * 0.05),
+      y: c + Math.sin(a) * (size / 2 - pad * 0.05) + h * 0.3,
+      w,
+      h,
+      dur: 1.05 + (i % 3) * 0.16,
+      delay: -i * 0.29,
+    };
+  }), [size, pad, c]);
 
   const embers = useMemo(() => Array.from({ length: 7 }, (_, i) => {
     const a = -Math.PI / 2 + (i - 3) * 0.42;
@@ -112,7 +140,7 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
   if (!frameId) return <span className={`relative inline-flex shrink-0 ${className}`}>{children}</span>;
 
   return (
-    <span className={`relative inline-flex shrink-0 items-center justify-center ${className}`} style={{ width: outer, height: outer }}>
+    <span className={`relative inline-flex shrink-0 items-center justify-center ${still ? 'khe-f-still' : ''} ${className}`} style={{ width: outer, height: outer }}>
       <style>{FRAME_CSS}</style>
 
       {frameId === 'frame_christmas' && (
@@ -190,13 +218,18 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
               key={f.key}
               aria-hidden="true"
               className="pointer-events-none absolute"
-              style={{ left: f.x - f.w / 2, top: f.y - f.h, width: f.w, height: f.h, zIndex: f.layer === 'outer' ? 1 : 2, filter: light
-                ? (f.layer === 'outer' ? 'drop-shadow(0 0 1px rgba(46,16,101,.9))' : 'drop-shadow(0 0 1px rgba(30,58,138,.95)) drop-shadow(0 0 3px rgba(2,132,199,.6))')
-                : (f.layer === 'outer' ? 'blur(.6px)' : 'drop-shadow(0 0 3px rgba(56,189,248,.9))') }}
+              style={{ left: f.x - f.w / 2, top: f.y - f.h, width: f.w, height: f.h, zIndex: f.layer === 'outer' ? 1 : 2 }}
             >
               <span className="khe-f-anim block h-full w-full" style={{ transformOrigin: '50% 100%', animation: `khe-f-flame ${f.dur}s ease-out ${f.delay}s infinite` }}>
                 <span className="khe-f-anim block h-full w-full" style={{ transformOrigin: '50% 100%', animation: `khe-f-sway ${f.dur * 0.7}s ease-in-out ${f.delay}s infinite` }}>
-                  <FlameShape w={f.w} h={f.h} gid={f.layer === 'outer' ? `fo-${uid}` : `fi-${uid}`} core={f.layer === 'inner'} />
+                  <FlameShape
+                    w={f.w}
+                    h={f.h}
+                    gid={f.layer === 'outer' ? `fo-${uid}` : `fi-${uid}`}
+                    core={f.layer === 'inner'}
+                    edge={light ? (f.layer === 'outer' ? 'rgba(46,16,101,.85)' : 'rgba(30,58,138,.9)') : undefined}
+                    halo={f.layer === 'inner' ? (light ? 'rgba(2,132,199,.7)' : 'rgba(56,189,248,.9)') : undefined}
+                  />
                 </span>
               </span>
             </span>
@@ -273,6 +306,15 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
       <span className="relative z-10 inline-flex items-center justify-center overflow-hidden rounded-full" style={{ width: size, height: size }}>
         {children}
       </span>
+
+      {/* Énergie occulte : quelques petites flammes qui passent DEVANT la photo */}
+      {frameId === 'frame_occult' && frontFlames.map((f) => (
+        <span key={`ff${f.key}`} aria-hidden="true" className="pointer-events-none absolute" style={{ left: f.x - f.w / 2, top: f.y - f.h, width: f.w, height: f.h, zIndex: 11, opacity: 0.92 }}>
+          <span className="khe-f-anim block h-full w-full" style={{ transformOrigin: '50% 100%', animation: `khe-f-flame ${f.dur}s ease-out ${f.delay}s infinite` }}>
+            <FlameShape w={f.w} h={f.h} gid={`fi-${uid}`} edge={light ? 'rgba(30,58,138,.9)' : undefined} halo={light ? undefined : 'rgba(56,189,248,.9)'} />
+          </span>
+        </span>
+      ))}
     </span>
   );
 };

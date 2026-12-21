@@ -327,7 +327,7 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
               const bg = isBackgroundId(row.background) ? row.background : null;
               return (
                 <React.Fragment key={`${row.rank}-${row.name}`}>
-                  <li className={`relative flex items-center gap-3 overflow-hidden px-3.5 sm:px-4 py-2.5 ${bg ? 'keep-dark' : row.me ? 'bg-blue-50 dark:bg-blue-500/10' : ''}`}>
+                  <li data-contrast-skip={bg ? '' : undefined} className={`relative flex items-center gap-3 overflow-hidden px-3.5 sm:px-4 py-2.5 ${bg ? 'keep-dark' : row.me ? 'bg-blue-50 dark:bg-blue-500/10' : ''}`}>
                     {bg && <LeagueRowBackdrop id={bg} />}
                     {bg && row.me && <span aria-hidden="true" className="pointer-events-none absolute inset-0 border-2 border-sky-300" />}
                     {/* Toucher un élève ouvre sa fiche */}
