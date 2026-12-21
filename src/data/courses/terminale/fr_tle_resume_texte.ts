@@ -108,7 +108,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q4",
             "type": "mcq",
-            "prompt": "Quelle est la deuxième question de compréhension du sujet ?",
+            "prompt": "Dans un sujet de résumé de texte argumentatif, les questions de compréhension vont du plus simple au plus précis : thème, thèse, puis visée. Après la question sur le thème, quelle question vient ?",
             "options": [
               "Quelle est la visée argumentative de l'auteur ?",
               "Quel est le thème de ce texte ?",
@@ -233,7 +233,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q4",
           "type": "mcq",
-          "prompt": "Quelle est la deuxième question de compréhension du sujet ?",
+          "prompt": "Dans un sujet de résumé de texte argumentatif, les questions de compréhension vont du plus simple au plus précis : thème, thèse, puis visée. Après la question sur le thème, quelle question vient ?",
           "options": [
             "Quelle est la visée argumentative de l'auteur ?",
             "Quel est le thème de ce texte ?",

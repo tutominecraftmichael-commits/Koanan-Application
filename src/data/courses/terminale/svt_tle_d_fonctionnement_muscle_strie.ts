@@ -1421,7 +1421,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "prompt": "La glycolyse dégrade le glucose en :",
             "options": [
               "Un seul acide lactique directement",
-              "Deux acides pyruviques, avec production de 8 ATP selon le texte",
+              "Deux acides pyruviques, avec production de 8 ATP",
               "Dioxyde de carbone et eau sans ATP",
               "Glycogène"
             ],
@@ -1570,7 +1570,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "prompt": "La glycolyse dégrade le glucose en :",
           "options": [
             "Un seul acide lactique directement",
-            "Deux acides pyruviques, avec production de 8 ATP selon le texte",
+            "Deux acides pyruviques, avec production de 8 ATP",
             "Dioxyde de carbone et eau sans ATP",
             "Glycogène"
           ],

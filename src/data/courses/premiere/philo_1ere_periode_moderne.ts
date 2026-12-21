@@ -973,7 +973,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q6",
             "type": "mcq",
-            "prompt": "Le sentiment des idées innées gravées dans l'âme est, dans le texte de Locke :",
+            "prompt": "Locke rappelle qu’il est « généralement établi » que l’âme reçoit, dès sa naissance, des idées innées gravées en elle ; puis il soutient que l’esprit est d’abord une table rase que l’expérience remplit. Pour Locke, ce sentiment des idées innées est donc :",
             "options": [
               "Sa propre thèse définitive",
               "Un sentiment généralement établi qu'il examine et écarte au profit de la table rase",
@@ -1082,7 +1082,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q6",
           "type": "mcq",
-          "prompt": "Le sentiment des idées innées gravées dans l'âme est, dans le texte de Locke :",
+          "prompt": "Locke rappelle qu’il est « généralement établi » que l’âme reçoit, dès sa naissance, des idées innées gravées en elle ; puis il soutient que l’esprit est d’abord une table rase que l’expérience remplit. Pour Locke, ce sentiment des idées innées est donc :",
           "options": [
             "Sa propre thèse définitive",
             "Un sentiment généralement établi qu'il examine et écarte au profit de la table rase",

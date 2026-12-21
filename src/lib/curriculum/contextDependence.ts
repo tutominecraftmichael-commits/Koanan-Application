@@ -5,6 +5,7 @@
  * Règle KONAN : chaque question redonne TOUTES ses données — celles-ci sont à réécrire.
  */
 import { missingVisualRef } from './visualReference';
+import { missingTextRef } from './textReference';
 
 const CONTEXT_REF = new RegExp(
   [
@@ -38,6 +39,8 @@ export function dependsOnLessonContext(prompt: string | undefined): boolean {
   if (CONTEXT_REF.test(prompt)) return true;
   // « Sur le schéma… », « D'après le tableau… » : l'illustration n'est jamais affichée dans un test
   if (missingVisualRef(prompt)) return true;
+  // « Le thème du sujet 1 », « Selon le texte… » : le texte n'est jamais affiché non plus
+  if (missingTextRef(prompt)) return true;
   const m = DEMONSTRATIVE.exec(prompt);
   return Boolean(m && !INTRODUCED_BEFORE.test(prompt.slice(0, m.index)));
 }

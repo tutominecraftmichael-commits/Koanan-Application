@@ -1230,7 +1230,7 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q5",
             "type": "mcq",
-            "prompt": "Selon le texte de Bergson proposé en exercice, toute définition de la liberté :",
+            "prompt": "Pour Bergson, définir la liberté, c’est figer l’activité du moi : la spontanéité se résout alors en inertie et la liberté en nécessité. Selon lui, toute définition de la liberté :",
             "options": [
               "Prouve l'existentialisme chrétien",
               "Donnera raison au déterminisme",
@@ -1347,7 +1347,7 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q5",
           "type": "mcq",
-          "prompt": "Selon le texte de Bergson proposé en exercice, toute définition de la liberté :",
+          "prompt": "Pour Bergson, définir la liberté, c’est figer l’activité du moi : la spontanéité se résout alors en inertie et la liberté en nécessité. Selon lui, toute définition de la liberté :",
           "options": [
             "Prouve l'existentialisme chrétien",
             "Donnera raison au déterminisme",

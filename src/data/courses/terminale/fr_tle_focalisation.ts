@@ -977,7 +977,7 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p04_q6",
             "type": "mcq",
-            "prompt": "Dans La Chartreuse de Parme, Stendhal écrit que Fabrice « s'aperçut de sa grande hauteur » et que son regard « plongeait » sur les jardins du château de son père. Dans ce passage, le narrateur :",
+            "prompt": "Dans La Chartreuse de Parme, Stendhal écrit que Fabrice « s'aperçut de sa grande hauteur » et que son regard « plongeait » sur les jardins du château de son père. Dans ces lignes, le narrateur :",
             "options": [
               "Sait tout de tous les personnages",
               "Décrit sans précision ce qu'il voit",
@@ -1086,7 +1086,7 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p04_q6",
           "type": "mcq",
-          "prompt": "Dans La Chartreuse de Parme, Stendhal écrit que Fabrice « s'aperçut de sa grande hauteur » et que son regard « plongeait » sur les jardins du château de son père. Dans ce passage, le narrateur :",
+          "prompt": "Dans La Chartreuse de Parme, Stendhal écrit que Fabrice « s'aperçut de sa grande hauteur » et que son regard « plongeait » sur les jardins du château de son père. Dans ces lignes, le narrateur :",
           "options": [
             "Sait tout de tous les personnages",
             "Décrit sans précision ce qu'il voit",

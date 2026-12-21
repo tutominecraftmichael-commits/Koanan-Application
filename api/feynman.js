@@ -16,6 +16,7 @@ import { isRealAudio } from './_fileCheck.js';
 import { paymentsEnabled } from './_subscriptionRules.js';
 import { isOutsideCI, neutralizeForCountry, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
+import { parseAiJson } from './_aiText.js';
 
 export const DAILY_LIMITS = { audio: 3, text: 10 };
 const MAX_AUDIO_BYTES = 3 * 1024 * 1024; // ~3 Mo : largement plus qu'une minute de voix compressée
@@ -152,8 +153,8 @@ async function askGemini(apiKey, parts) {
           httpOptions: { timeout: Math.max(10_000, i < MODELS.length - 1 ? Math.min(25_000, left - 15_000) : left - 1_000) },
         },
       });
-      const text = String(response.text || '').trim().replace(/^```json\s*|```$/g, '');
-      const verdict = cleanVerdict(JSON.parse(text));
+      // LaTeX de l'explication modèle protégé (« \frac » n'est plus lu « saut de page + rac »)
+      const verdict = cleanVerdict(parseAiJson(response.text));
       if (verdict) return verdict;
       lastErr = new Error('BAD_AI_ANSWER');
     } catch (e) {

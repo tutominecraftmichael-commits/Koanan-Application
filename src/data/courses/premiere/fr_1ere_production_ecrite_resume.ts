@@ -342,7 +342,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q2",
             "type": "mcq",
-            "prompt": "La thèse soutenue par Alphonse Boolamou de Ligouri est que :",
+            "prompt": "Dans « Foot africain : danger ! », Alphonse Boolamou de Ligouri décrit les entraves du football en Afrique (manque de moyens, départ des joueurs vers les clubs européens), mais souligne que les talents continuent d’éclore. Quelle est sa thèse ?",
             "options": [
               "Le football africain émerge malgré les difficultés rencontrées",
               "Le football africain a disparu",
@@ -363,7 +363,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q3",
             "type": "mcq",
-            "prompt": "Dans « Foot africain : danger ! », la visée argumentative de l’auteur est de soutenir que :",
+            "prompt": "Dans « Foot africain : danger ! », Alphonse Boolamou de Ligouri décrit les entraves du football en Afrique, mais montre que le continent a vite réduit son retard grâce à ses joueurs. Quelle est sa visée argumentative ? Il veut faire admettre que :",
             "options": [
               "Les talents africains doivent rester inconnus",
               "Le racisme doit être encouragé",
@@ -384,7 +384,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q4",
             "type": "mcq",
-            "prompt": "Le titre donné au paragraphe 4 dans la structure du texte est :",
+            "prompt": "Dans « Foot africain : danger ! », le paragraphe 4 affirme que l’Afrique a vite réduit l’écart de son retard dans le football, tant ses joueurs de talent sont nombreux. Quel titre donner à ce paragraphe ?",
             "options": [
               "Difficultés financières du football africain",
               "Football africain, faitière de talents",
@@ -405,7 +405,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q5",
             "type": "mcq",
-            "prompt": "Le paragraphe 6 de la structure porte sur :",
+            "prompt": "Dans « Foot africain : danger ! », le paragraphe 6 explique que les sélections nationales africaines n’obtiennent plus la libération de leurs joueurs, retenus par les clubs européens qui les paient. Quel titre donner à ce paragraphe ?",
             "options": [
               "Les menaces des sélections nationales face aux exigences des clubs internationaux",
               "Le constat de l’infortune des footballeurs africains",
@@ -504,7 +504,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q2",
           "type": "mcq",
-          "prompt": "La thèse soutenue par Alphonse Boolamou de Ligouri est que :",
+          "prompt": "Dans « Foot africain : danger ! », Alphonse Boolamou de Ligouri décrit les entraves du football en Afrique (manque de moyens, départ des joueurs vers les clubs européens), mais souligne que les talents continuent d’éclore. Quelle est sa thèse ?",
           "options": [
             "Le football africain émerge malgré les difficultés rencontrées",
             "Le football africain a disparu",
@@ -517,7 +517,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q3",
           "type": "mcq",
-          "prompt": "Dans « Foot africain : danger ! », la visée argumentative de l’auteur est de soutenir que :",
+          "prompt": "Dans « Foot africain : danger ! », Alphonse Boolamou de Ligouri décrit les entraves du football en Afrique, mais montre que le continent a vite réduit son retard grâce à ses joueurs. Quelle est sa visée argumentative ? Il veut faire admettre que :",
           "options": [
             "Les talents africains doivent rester inconnus",
             "Le racisme doit être encouragé",
@@ -530,7 +530,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q4",
           "type": "mcq",
-          "prompt": "Le titre donné au paragraphe 4 dans la structure du texte est :",
+          "prompt": "Dans « Foot africain : danger ! », le paragraphe 4 affirme que l’Afrique a vite réduit l’écart de son retard dans le football, tant ses joueurs de talent sont nombreux. Quel titre donner à ce paragraphe ?",
           "options": [
             "Difficultés financières du football africain",
             "Football africain, faitière de talents",
@@ -543,7 +543,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q5",
           "type": "mcq",
-          "prompt": "Le paragraphe 6 de la structure porte sur :",
+          "prompt": "Dans « Foot africain : danger ! », le paragraphe 6 explique que les sélections nationales africaines n’obtiennent plus la libération de leurs joueurs, retenus par les clubs européens qui les paient. Quel titre donner à ce paragraphe ?",
           "options": [
             "Les menaces des sélections nationales face aux exigences des clubs internationaux",
             "Le constat de l’infortune des footballeurs africains",
@@ -1530,7 +1530,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q3",
             "type": "mcq",
-            "prompt": "La reformulation de l’opinion du sujet est : il s’agit de justifier que :",
+            "prompt": "Sujet : « S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard…, c’est bien dans celui du football. » Étayez cette assertion. Quelle reformulation de l’opinion est juste ? Il s’agit de justifier que :",
             "options": [
               "L’Afrique a rattrapé l’Occident, connu le développement sur le plan footballistique",
               "L’Europe a rattrapé l’Afrique dans le football",
@@ -1551,7 +1551,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q4",
             "type": "mcq",
-            "prompt": "Les domaines de recherche retenus par la leçon sont :",
+            "prompt": "Pour étayer l’assertion « S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard…, c’est bien dans celui du football », quels domaines de recherche des idées conviennent ?",
             "options": [
               "La météo, la géographie, l’histoire et la cuisine",
               "Les infrastructures, l’impact des footballeurs, leur valeur marchande et leur compétitivité",
@@ -1559,7 +1559,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "La biographie de l’auteur du sujet"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les quatre domaines nommés dans la recherche et l’organisation des idées des séances 6 à 8."
+            "explanation": "Infrastructures, impact des footballeurs, valeur marchande et compétitivité : ces quatre domaines permettent de prouver que l’Afrique a rattrapé son retard dans le football."
           }
         },
         {
@@ -1593,7 +1593,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q6",
             "type": "mcq",
-            "prompt": "Au niveau des infrastructures, l’idée retenue par la leçon est que :",
+            "prompt": "Pour étayer l’idée que l’Afrique a vite réduit son retard dans le football, quelle idée convient au niveau des infrastructures ?",
             "options": [
               "L’Afrique compte aujourd’hui de nombreux stades homologués capables de tenir de grands rendez-vous",
               "L’Afrique n’a aucun stade homologué",
@@ -1684,7 +1684,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q3",
           "type": "mcq",
-          "prompt": "La reformulation de l’opinion du sujet est : il s’agit de justifier que :",
+          "prompt": "Sujet : « S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard…, c’est bien dans celui du football. » Étayez cette assertion. Quelle reformulation de l’opinion est juste ? Il s’agit de justifier que :",
           "options": [
             "L’Afrique a rattrapé l’Occident, connu le développement sur le plan footballistique",
             "L’Europe a rattrapé l’Afrique dans le football",
@@ -1697,7 +1697,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q4",
           "type": "mcq",
-          "prompt": "Les domaines de recherche retenus par la leçon sont :",
+          "prompt": "Pour étayer l’assertion « S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard…, c’est bien dans celui du football », quels domaines de recherche des idées conviennent ?",
           "options": [
             "La météo, la géographie, l’histoire et la cuisine",
             "Les infrastructures, l’impact des footballeurs, leur valeur marchande et leur compétitivité",
@@ -1705,7 +1705,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "La biographie de l’auteur du sujet"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les quatre domaines nommés dans la recherche et l’organisation des idées des séances 6 à 8."
+          "explanation": "Infrastructures, impact des footballeurs, valeur marchande et compétitivité : ces quatre domaines permettent de prouver que l’Afrique a rattrapé son retard dans le football."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q5",
@@ -1723,7 +1723,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q6",
           "type": "mcq",
-          "prompt": "Au niveau des infrastructures, l’idée retenue par la leçon est que :",
+          "prompt": "Pour étayer l’idée que l’Afrique a vite réduit son retard dans le football, quelle idée convient au niveau des infrastructures ?",
           "options": [
             "L’Afrique compte aujourd’hui de nombreux stades homologués capables de tenir de grands rendez-vous",
             "L’Afrique n’a aucun stade homologué",
@@ -2191,15 +2191,15 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q5",
             "type": "mcq",
-            "prompt": "Dans l’introduction rédigée du sujet 1, la source de la citation est :",
+            "prompt": "L’introduction d’une production écrite commence par une phrase d’Alphonse Boolamou de Ligouri tirée de son article « Foot africain : danger ! ». Que faut-il indiquer avec cette citation ?",
             "options": [
-              "Le vol du vampire, paru en 1981",
-              "Une saison en enfer",
-              "Les Fleurs du mal",
-              "Stades d’Afrique n° 31 du mercredi 05 avril 2006"
+              "Sa source précise : l’auteur, le titre, le journal ou l’ouvrage et la date",
+              "Le nombre de mots de la citation",
+              "La biographie complète de l’auteur",
+              "Rien : on suppose la citation déjà connue du correcteur"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est la source donnée dans l’accrochage de l’introduction rédigée : le texte de Ligouri est extrait de Stades d’Afrique n° 31."
+            "correctAnswerIndex": 0,
+            "explanation": "On donne la source exacte : ici, la phrase de Ligouri est tirée de « Foot africain : danger ! », paru dans Stades d’Afrique n° 31 du mercredi 05 avril 2006."
           }
         },
         {
@@ -2231,7 +2231,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q7",
             "type": "mcq",
-            "prompt": "L’ouverture de la conclusion rédigée du sujet 1 propose de :",
+            "prompt": "Une production écrite a montré que l’Afrique a vite réduit son retard dans le football. Quelle ouverture convient pour sa conclusion ? Elle propose de :",
             "options": [
               "Abandonner le football professionnel",
               "Doter ce sport de moyens et d’infrastructures conséquents pour redorer le blason du continent africain",
@@ -2350,15 +2350,15 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q5",
           "type": "mcq",
-          "prompt": "Dans l’introduction rédigée du sujet 1, la source de la citation est :",
+          "prompt": "L’introduction d’une production écrite commence par une phrase d’Alphonse Boolamou de Ligouri tirée de son article « Foot africain : danger ! ». Que faut-il indiquer avec cette citation ?",
           "options": [
-            "Le vol du vampire, paru en 1981",
-            "Une saison en enfer",
-            "Les Fleurs du mal",
-            "Stades d’Afrique n° 31 du mercredi 05 avril 2006"
+            "Sa source précise : l’auteur, le titre, le journal ou l’ouvrage et la date",
+            "Le nombre de mots de la citation",
+            "La biographie complète de l’auteur",
+            "Rien : on suppose la citation déjà connue du correcteur"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est la source donnée dans l’accrochage de l’introduction rédigée : le texte de Ligouri est extrait de Stades d’Afrique n° 31."
+          "correctAnswerIndex": 0,
+          "explanation": "On donne la source exacte : ici, la phrase de Ligouri est tirée de « Foot africain : danger ! », paru dans Stades d’Afrique n° 31 du mercredi 05 avril 2006."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q6",
@@ -2374,7 +2374,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q7",
           "type": "mcq",
-          "prompt": "L’ouverture de la conclusion rédigée du sujet 1 propose de :",
+          "prompt": "Une production écrite a montré que l’Afrique a vite réduit son retard dans le football. Quelle ouverture convient pour sa conclusion ? Elle propose de :",
           "options": [
             "Abandonner le football professionnel",
             "Doter ce sport de moyens et d’infrastructures conséquents pour redorer le blason du continent africain",

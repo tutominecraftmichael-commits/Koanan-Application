@@ -11,6 +11,10 @@ import { leagueCol, publicName, cleanAvatar, DIVISIONS, clampDivision, candleOf 
 import { sendPushToUser } from './_pushSend.js';
 import { sanitizeAvatarConfig } from './_avatar.js';
 import { approvedAvatar } from './_photoModeration.js';
+import { BACKGROUNDS, FRAMES, TITLES } from './_holidayRules.js';
+
+/** Récompenses de profil portées (recopiées par le serveur dans la fiche de ligue) : seulement des valeurs connues. */
+const known = (list, v) => (typeof v === 'string' && list.includes(v) ? v : null);
 
 export const MAX_FRIENDS = 200;
 export const MAX_PENDING = 50;
@@ -101,6 +105,10 @@ export async function publicCards(db, uids) {
       classLabel: String(lp.classLabel || '').slice(0, 40),
       online: Date.now() - (Date.parse(lp.updatedAt || '') || 0) < 5 * 60 * 1000,
       totalXp: Number(lp.totalXp) || 0,
+      // Événement Fêtes : cadre, titre et fond de profil portés (gardés à vie)
+      frame: known(FRAMES, lp.frame),
+      title: known(TITLES, lp.title),
+      background: known(BACKGROUNDS, lp.background),
       // Série de la bougie (page « Série » → onglet « Entre amis »)
       ...(() => { const c = candleOf(lp, Date.now()); return { streak: c.streak, litToday: c.litToday }; })(),
       division: lp.division ? DIVISIONS[clampDivision(lp.division) - 1].name : null,
@@ -117,7 +125,7 @@ function cardFor(card, relation) {
   // Fondateur, 2026-12-15 : la photo de profil est vue par tout le monde, une fois vérifiée (jamais de contenu
   // inapproprié) ; sans photo vérifiée, les initiales du nom
   const photo = relation === 'self' ? card.avatar : card.publicAvatar || '';
-  const base = { konanId: card.konanId, name: card.name, avatar: photo, avatarConfig: card.avatarConfig || null, classLabel: card.classLabel || '', online: Boolean(card.online), relation };
+  const base = { konanId: card.konanId, name: card.name, avatar: photo, avatarConfig: card.avatarConfig || null, classLabel: card.classLabel || '', online: Boolean(card.online), relation, frame: card.frame || null, title: card.title || null, background: card.background || null };
   // Profil réservé aux amis : un inconnu ne voit que le nom, les initiales et l'ID
   if (card.profileVisibility === 'friends' && relation !== 'friend' && relation !== 'self') return { ...base, limited: true, canRequest: card.allowRequests && relation === 'none' };
   return { ...base, totalXp: card.totalXp, friendsCount: card.friendsCount, tier: card.tier, division: card.division, streak: card.streak || 0, litToday: Boolean(card.litToday), canRequest: card.allowRequests && relation === 'none' };

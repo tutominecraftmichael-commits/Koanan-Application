@@ -325,7 +325,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q1",
             "type": "mcq",
-            "prompt": "L'idée générale du « Palais hanté », selon la leçon, est :",
+            "prompt": "« Le palais hanté » d'Edgar Allan Poe décrit d'abord un palais royal rayonnant, « dans la plus verte de nos vallées », puis le même palais envahi par des êtres maléfiques et plongé dans le déclin. Quelle idée générale peut-on retenir ?",
             "options": [
               "La célébration d'un palais encore puissant",
               "Le regret de la gloire passée d'un palais royal",
@@ -333,7 +333,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "L'éloge des êtres maléfiques"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Thème, nature poétique, tonalité pathétique et idée générale du regret de la gloire passée : c'est la construction du sens donnée par la leçon."
+            "explanation": "Le contraste entre le palais glorieux d'autrefois et le palais hanté d'aujourd'hui exprime le regret de la gloire passée, sur une tonalité pathétique."
           }
         },
         {
@@ -366,7 +366,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q3",
             "type": "mcq",
-            "prompt": "Les deux thèmes directeurs du centre 1 du « Palais hanté » sont :",
+            "prompt": "Dans « Le palais hanté » d'Edgar Allan Poe, le premier centre d'intérêt, « la gloire ambiante du palais », s'appuie sur des indices comme « rayonnant », « dorées » ou « dressait son front ». Quels sont ses deux thèmes directeurs ?",
             "options": [
               "La décadence et l'ensorcellement",
               "Un palais somptueux et un palais plein d'aura",
@@ -374,7 +374,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "Le passé et le présent"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Somptueux et plein d'aura décrivent la gloire du palais ; décadence et ensorcellement appartiennent au centre 2, les déboires."
+            "explanation": "Somptueux et plein d'aura décrivent la gloire du palais ; la décadence et l'ensorcellement appartiennent au second centre, les déboires du palais."
           }
         },
         {
@@ -426,7 +426,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q6",
             "type": "mcq",
-            "prompt": "Dans le centre 2, la conjonction « mais » a, selon la leçon, une valeur :",
+            "prompt": "Dans « Le palais hanté » d'Edgar Allan Poe, après la description du palais glorieux, un vers s'ouvre par « Mais » pour introduire les êtres maléfiques qui l'envahissent. Ce « mais » a une valeur :",
             "options": [
               "D'addition simple",
               "De rupture, entre le passé glorieux et le présent terne",
@@ -474,7 +474,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q1",
           "type": "mcq",
-          "prompt": "L'idée générale du « Palais hanté », selon la leçon, est :",
+          "prompt": "« Le palais hanté » d'Edgar Allan Poe décrit d'abord un palais royal rayonnant, « dans la plus verte de nos vallées », puis le même palais envahi par des êtres maléfiques et plongé dans le déclin. Quelle idée générale peut-on retenir ?",
           "options": [
             "La célébration d'un palais encore puissant",
             "Le regret de la gloire passée d'un palais royal",
@@ -482,7 +482,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "L'éloge des êtres maléfiques"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Thème, nature poétique, tonalité pathétique et idée générale du regret de la gloire passée : c'est la construction du sens donnée par la leçon."
+          "explanation": "Le contraste entre le palais glorieux d'autrefois et le palais hanté d'aujourd'hui exprime le regret de la gloire passée, sur une tonalité pathétique."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q2",
@@ -499,7 +499,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q3",
           "type": "mcq",
-          "prompt": "Les deux thèmes directeurs du centre 1 du « Palais hanté » sont :",
+          "prompt": "Dans « Le palais hanté » d'Edgar Allan Poe, le premier centre d'intérêt, « la gloire ambiante du palais », s'appuie sur des indices comme « rayonnant », « dorées » ou « dressait son front ». Quels sont ses deux thèmes directeurs ?",
           "options": [
             "La décadence et l'ensorcellement",
             "Un palais somptueux et un palais plein d'aura",
@@ -507,7 +507,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "Le passé et le présent"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Somptueux et plein d'aura décrivent la gloire du palais ; décadence et ensorcellement appartiennent au centre 2, les déboires."
+          "explanation": "Somptueux et plein d'aura décrivent la gloire du palais ; la décadence et l'ensorcellement appartiennent au second centre, les déboires du palais."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q4",
@@ -535,7 +535,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q6",
           "type": "mcq",
-          "prompt": "Dans le centre 2, la conjonction « mais » a, selon la leçon, une valeur :",
+          "prompt": "Dans « Le palais hanté » d'Edgar Allan Poe, après la description du palais glorieux, un vers s'ouvre par « Mais » pour introduire les êtres maléfiques qui l'envahissent. Ce « mais » a une valeur :",
           "options": [
             "D'addition simple",
             "De rupture, entre le passé glorieux et le présent terne",
@@ -601,7 +601,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q1",
             "type": "mcq",
-            "prompt": "La première phrase de la rédaction du centre 1 du « Palais hanté » sert à :",
+            "prompt": "Dans un commentaire du « Palais hanté » d'Edgar Allan Poe, le premier centre d'intérêt porte sur la gloire ambiante du palais. À quoi sert la première phrase de sa rédaction ?",
             "options": [
               "Conclure tout le commentaire",
               "Annoncer les deux aspects du centre : un palais somptueux et un palais plein d'aura",
@@ -683,7 +683,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q5",
             "type": "mcq",
-            "prompt": "La fin de la rédaction du centre 1 assure la transition en annonçant :",
+            "prompt": "Un commentaire du « Palais hanté » d'Edgar Allan Poe étudie d'abord la gloire du palais, puis les déboires qu'il subit. À la fin de la rédaction du premier centre d'intérêt, la transition annonce :",
             "options": [
               "L'ouverture de la conclusion",
               "Les déboires subis par le palais, objet du centre 2",
@@ -750,7 +750,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q1",
           "type": "mcq",
-          "prompt": "La première phrase de la rédaction du centre 1 du « Palais hanté » sert à :",
+          "prompt": "Dans un commentaire du « Palais hanté » d'Edgar Allan Poe, le premier centre d'intérêt porte sur la gloire ambiante du palais. À quoi sert la première phrase de sa rédaction ?",
           "options": [
             "Conclure tout le commentaire",
             "Annoncer les deux aspects du centre : un palais somptueux et un palais plein d'aura",
@@ -800,7 +800,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q5",
           "type": "mcq",
-          "prompt": "La fin de la rédaction du centre 1 assure la transition en annonçant :",
+          "prompt": "Un commentaire du « Palais hanté » d'Edgar Allan Poe étudie d'abord la gloire du palais, puis les déboires qu'il subit. À la fin de la rédaction du premier centre d'intérêt, la transition annonce :",
           "options": [
             "L'ouverture de la conclusion",
             "Les déboires subis par le palais, objet du centre 2",
@@ -919,7 +919,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q3",
             "type": "mcq",
-            "prompt": "L'annonce qui clôt l'introduction du « Palais hanté » présente les centres dans cet ordre :",
+            "prompt": "Le libellé d'un commentaire du « Palais hanté » d'Edgar Allan Poe propose d'étudier la gloire ambiante du palais, puis les déboires qu'il subit. Dans quel ordre l'introduction annonce-t-elle les centres d'intérêt ?",
             "options": [
               "Les déboires, puis la gloire ambiante",
               "La gloire ambiante du palais, puis les déboires qu'il subit",
@@ -960,7 +960,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q5",
             "type": "mcq",
-            "prompt": "L'ouverture de la conclusion du « Palais hanté » rapproche le texte :",
+            "prompt": "« Le palais hanté » d'Edgar Allan Poe exprime le regret d'une gloire passée. La conclusion d'un commentaire s'ouvre sur un autre poème qui exprime le même regret. Elle rapproche donc « Le palais hanté » :",
             "options": [
               "De « Ma Bohème » de Rimbaud",
               "De Scènes de la vie de bohème de Murger",
@@ -968,7 +968,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "De « L'Ennemi » de Baudelaire, extrait des Fleurs du mal"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le rapprochement proposé par la conclusion de la leçon : même sentiment de regret chez Baudelaire, dans « L'Ennemi »."
+            "explanation": "« L'Ennemi » de Baudelaire (Les Fleurs du mal) exprime lui aussi le regret d'un passé perdu : c'est un rapprochement pertinent pour l'ouverture."
           }
         },
         {
@@ -1052,7 +1052,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q3",
           "type": "mcq",
-          "prompt": "L'annonce qui clôt l'introduction du « Palais hanté » présente les centres dans cet ordre :",
+          "prompt": "Le libellé d'un commentaire du « Palais hanté » d'Edgar Allan Poe propose d'étudier la gloire ambiante du palais, puis les déboires qu'il subit. Dans quel ordre l'introduction annonce-t-elle les centres d'intérêt ?",
           "options": [
             "Les déboires, puis la gloire ambiante",
             "La gloire ambiante du palais, puis les déboires qu'il subit",
@@ -1077,7 +1077,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q5",
           "type": "mcq",
-          "prompt": "L'ouverture de la conclusion du « Palais hanté » rapproche le texte :",
+          "prompt": "« Le palais hanté » d'Edgar Allan Poe exprime le regret d'une gloire passée. La conclusion d'un commentaire s'ouvre sur un autre poème qui exprime le même regret. Elle rapproche donc « Le palais hanté » :",
           "options": [
             "De « Ma Bohème » de Rimbaud",
             "De Scènes de la vie de bohème de Murger",
@@ -1085,7 +1085,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "De « L'Ennemi » de Baudelaire, extrait des Fleurs du mal"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le rapprochement proposé par la conclusion de la leçon : même sentiment de regret chez Baudelaire, dans « L'Ennemi »."
+          "explanation": "« L'Ennemi » de Baudelaire (Les Fleurs du mal) exprime lui aussi le regret d'un passé perdu : c'est un rapprochement pertinent pour l'ouverture."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q6",
@@ -1176,7 +1176,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q2",
             "type": "mcq",
-            "prompt": "L'idée générale du poème de Lamartine, selon le plan détaillé, est :",
+            "prompt": "Dans un poème de Lamartine, le poète, d'abord replié sur ses propres peines (« je », « mon », « ma »), finit par avoir le cœur « élargi aux douleurs de ses frères ». Quelle idée générale peut-on retenir ?",
             "options": [
               "Le poète se lamente durablement sur son propre sort",
               "Le poète chante uniquement son amour perdu",
@@ -1197,7 +1197,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q3",
             "type": "fill_words",
-            "prompt": "Dans le poème de Lamartine, la fréquence de « je », « mon » et « ma » montre une conscience tournée sur ___.",
+            "prompt": "Dans un poème de Lamartine, la fréquence de « je », « mon » et « ma » montre une conscience tournée sur ___.",
             "options": [
               "elle-même",
               "la foule",
@@ -1217,7 +1217,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q4",
             "type": "mcq",
-            "prompt": "La transition du commentaire de Lamartine annonce :",
+            "prompt": "Un commentaire d'un poème de Lamartine étudie d'abord le poète replié sur ses propres peines, puis le poète au cœur « élargi aux douleurs de ses frères ». Que doit annoncer la transition entre ces deux parties ?",
             "options": [
               "Le bilan final du devoir",
               "L'ouverture sur Aimé Césaire",
@@ -1238,7 +1238,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q5",
             "type": "mcq",
-            "prompt": "Dans le centre 2, « tous leurs maux », « la foule » et « mes frères » expriment :",
+            "prompt": "Dans un poème de Lamartine où le poète finit par s'ouvrir aux peines du monde, les expressions « tous leurs maux », « la foule » et « mes frères » expriment :",
             "options": [
               "Le repli du poète sur lui-même",
               "L'aveu de la faiblesse du poète",
@@ -1246,7 +1246,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "La conscience de la vocation sociale du poète, au service de la communauté humaine"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ces indices de la communauté des hommes fondent le sous-thème 3 du centre 2 : la vocation sociale du poète."
+            "explanation": "Ces indices de la communauté des hommes montrent la conscience de la vocation sociale du poète, au service des autres."
           }
         },
         {
@@ -1278,7 +1278,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_relier",
             "type": "match",
-            "prompt": "Commentaire composé complet sur le poème de Lamartine : relie chaque élément à ce qui lui correspond.",
+            "prompt": "Commentaire composé d'un poème de Lamartine où le poète passe de ses propres peines aux douleurs de ses frères : relie chaque élément à ce qui lui correspond.",
             "pairs": [
               {
                 "left": "« je », « mon », « ma »",
@@ -1317,7 +1317,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q2",
           "type": "mcq",
-          "prompt": "L'idée générale du poème de Lamartine, selon le plan détaillé, est :",
+          "prompt": "Dans un poème de Lamartine, le poète, d'abord replié sur ses propres peines (« je », « mon », « ma »), finit par avoir le cœur « élargi aux douleurs de ses frères ». Quelle idée générale peut-on retenir ?",
           "options": [
             "Le poète se lamente durablement sur son propre sort",
             "Le poète chante uniquement son amour perdu",
@@ -1330,7 +1330,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q3",
           "type": "fill_words",
-          "prompt": "Dans le poème de Lamartine, la fréquence de « je », « mon » et « ma » montre une conscience tournée sur ___.",
+          "prompt": "Dans un poème de Lamartine, la fréquence de « je », « mon » et « ma » montre une conscience tournée sur ___.",
           "options": [
             "elle-même",
             "la foule",
@@ -1342,7 +1342,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q4",
           "type": "mcq",
-          "prompt": "La transition du commentaire de Lamartine annonce :",
+          "prompt": "Un commentaire d'un poème de Lamartine étudie d'abord le poète replié sur ses propres peines, puis le poète au cœur « élargi aux douleurs de ses frères ». Que doit annoncer la transition entre ces deux parties ?",
           "options": [
             "Le bilan final du devoir",
             "L'ouverture sur Aimé Césaire",
@@ -1355,7 +1355,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q5",
           "type": "mcq",
-          "prompt": "Dans le centre 2, « tous leurs maux », « la foule » et « mes frères » expriment :",
+          "prompt": "Dans un poème de Lamartine où le poète finit par s'ouvrir aux peines du monde, les expressions « tous leurs maux », « la foule » et « mes frères » expriment :",
           "options": [
             "Le repli du poète sur lui-même",
             "L'aveu de la faiblesse du poète",
@@ -1363,7 +1363,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "La conscience de la vocation sociale du poète, au service de la communauté humaine"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ces indices de la communauté des hommes fondent le sous-thème 3 du centre 2 : la vocation sociale du poète."
+          "explanation": "Ces indices de la communauté des hommes montrent la conscience de la vocation sociale du poète, au service des autres."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q6",
@@ -1379,7 +1379,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_relier",
           "type": "match",
-          "prompt": "Commentaire composé complet sur le poème de Lamartine : relie chaque élément à ce qui lui correspond.",
+          "prompt": "Commentaire composé d'un poème de Lamartine où le poète passe de ses propres peines aux douleurs de ses frères : relie chaque élément à ce qui lui correspond.",
           "pairs": [
             {
               "left": "« je », « mon », « ma »",

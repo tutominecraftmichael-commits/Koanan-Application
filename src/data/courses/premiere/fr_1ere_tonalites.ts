@@ -641,7 +641,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q3",
             "type": "mcq",
-            "prompt": "Laquelle de ces phrases est citée comme question à charge pathétique dans le texte ?",
+            "prompt": "Dans un texte pathétique, un condamné à mort pense à sa mère, à sa femme et à sa fille, qui vont souffrir de sa condamnation. Laquelle de ces questions est chargée d’émotion, indice du pathétique ?",
             "options": [
               "« Où est la guillotine ? »",
               "« À quoi bon ? »",
@@ -649,7 +649,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
               "« Quelle heure est-il ? »"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "« À quoi bon ? » et « qu’ont-elles fait ? » sont les questions relevées dans l’étude du pathétique."
+            "explanation": "« À quoi bon ? » exprime le découragement et la douleur : c’est une question chargée d’émotion, comme « qu’ont-elles fait ? »."
           }
         },
         {
@@ -662,7 +662,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q4",
             "type": "mcq",
-            "prompt": "La répétition de « trois » dans ce passage sert à :",
+            "prompt": "Un condamné à mort écrit : « trois femmes, sans fils, sans mari, sans père ; trois orphelines de différente espèce ; trois veuves du fait de la loi ». La répétition de « trois » sert à :",
             "options": [
               "Compter les juges du procès",
               "Insister sur les trois innocentes — mère, femme et fille — frappées par la condamnation",
@@ -774,7 +774,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q3",
           "type": "mcq",
-          "prompt": "Laquelle de ces phrases est citée comme question à charge pathétique dans le texte ?",
+          "prompt": "Dans un texte pathétique, un condamné à mort pense à sa mère, à sa femme et à sa fille, qui vont souffrir de sa condamnation. Laquelle de ces questions est chargée d’émotion, indice du pathétique ?",
           "options": [
             "« Où est la guillotine ? »",
             "« À quoi bon ? »",
@@ -782,12 +782,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "« Quelle heure est-il ? »"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "« À quoi bon ? » et « qu’ont-elles fait ? » sont les questions relevées dans l’étude du pathétique."
+          "explanation": "« À quoi bon ? » exprime le découragement et la douleur : c’est une question chargée d’émotion, comme « qu’ont-elles fait ? »."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q4",
           "type": "mcq",
-          "prompt": "La répétition de « trois » dans ce passage sert à :",
+          "prompt": "Un condamné à mort écrit : « trois femmes, sans fils, sans mari, sans père ; trois orphelines de différente espèce ; trois veuves du fait de la loi ». La répétition de « trois » sert à :",
           "options": [
             "Compter les juges du procès",
             "Insister sur les trois innocentes — mère, femme et fille — frappées par la condamnation",

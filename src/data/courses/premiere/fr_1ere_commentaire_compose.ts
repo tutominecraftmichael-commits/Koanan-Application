@@ -325,7 +325,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q1",
             "type": "mcq",
-            "prompt": "La tonalité du texte « Lettres de France », selon la leçon, est :",
+            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, mariée par ses parents à un homme qu’elle ne connaissait que par une photo, se retrouve seule et malheureuse en France ; elle dit sa souffrance et ses sentiments. Quelle est la tonalité de ce récit ?",
             "options": [
               "Comique et ironique",
               "Épique et guerrière",
@@ -346,7 +346,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q2",
             "type": "mcq",
-            "prompt": "L’idée générale retenue pour « Lettres de France » est :",
+            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi croyait trouver le bonheur en France auprès de son mari ; dès son arrivée, son rêve se brise et elle se souvient avec nostalgie de son pays. Quelle idée générale peut-on retenir ?",
             "options": [
               "La réussite de Nafi en France",
               "Le regret du bonheur à son arrivée en France",
@@ -474,7 +474,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q1",
           "type": "mcq",
-          "prompt": "La tonalité du texte « Lettres de France », selon la leçon, est :",
+          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, mariée par ses parents à un homme qu’elle ne connaissait que par une photo, se retrouve seule et malheureuse en France ; elle dit sa souffrance et ses sentiments. Quelle est la tonalité de ce récit ?",
           "options": [
             "Comique et ironique",
             "Épique et guerrière",
@@ -487,7 +487,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q2",
           "type": "mcq",
-          "prompt": "L’idée générale retenue pour « Lettres de France » est :",
+          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi croyait trouver le bonheur en France auprès de son mari ; dès son arrivée, son rêve se brise et elle se souvient avec nostalgie de son pays. Quelle idée générale peut-on retenir ?",
           "options": [
             "La réussite de Nafi en France",
             "Le regret du bonheur à son arrivée en France",
@@ -641,7 +641,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q3",
             "type": "mcq",
-            "prompt": "Dans le tableau du centre 1, « Je suis victime d’un mirage » est analysé comme :",
+            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, attirée en France par la photo d’un mari qu’elle ne connaissait pas, écrit : « Je suis victime d’un mirage ». Comment analyser cette phrase ?",
             "options": [
               "Une interrogation rhétorique sur Paris",
               "Une phrase déclarative renvoyant au mirage, au leurre",
@@ -662,7 +662,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q4",
             "type": "mcq",
-            "prompt": "Selon le tableau du centre 1, Paris est devenu pour Nafi :",
+            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi avait rêvé de Paris comme d’un paradis ; une fois sur place, elle écrit « Je suis seule, si seule… » et trouve que « tout est fade ». Paris est devenu pour elle :",
             "options": [
               "Un lieu de réussite sociale",
               "Un espace paradisiaque enfin atteint",
@@ -774,7 +774,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q3",
           "type": "mcq",
-          "prompt": "Dans le tableau du centre 1, « Je suis victime d’un mirage » est analysé comme :",
+          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, attirée en France par la photo d’un mari qu’elle ne connaissait pas, écrit : « Je suis victime d’un mirage ». Comment analyser cette phrase ?",
           "options": [
             "Une interrogation rhétorique sur Paris",
             "Une phrase déclarative renvoyant au mirage, au leurre",
@@ -787,7 +787,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q4",
           "type": "mcq",
-          "prompt": "Selon le tableau du centre 1, Paris est devenu pour Nafi :",
+          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi avait rêvé de Paris comme d’un paradis ; une fois sur place, elle écrit « Je suis seule, si seule… » et trouve que « tout est fade ». Paris est devenu pour elle :",
           "options": [
             "Un lieu de réussite sociale",
             "Un espace paradisiaque enfin atteint",
@@ -937,7 +937,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q4",
             "type": "mcq",
-            "prompt": "Dans la rédaction du centre 1, « Je suis seule, si seule… » est présenté comme :",
+            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, isolée à Paris, écrit : « Je suis seule, si seule… ». Dans le commentaire composé, cette phrase est présentée comme :",
             "options": [
               "Une simple phrase déclarative sans effet",
               "Une métaphore doublée d’une gradation ascendante, qui assimile la vie de Nafi à un enfer",
@@ -1062,7 +1062,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q4",
           "type": "mcq",
-          "prompt": "Dans la rédaction du centre 1, « Je suis seule, si seule… » est présenté comme :",
+          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, isolée à Paris, écrit : « Je suis seule, si seule… ». Dans le commentaire composé, cette phrase est présentée comme :",
           "options": [
             "Une simple phrase déclarative sans effet",
             "Une métaphore doublée d’une gradation ascendante, qui assimile la vie de Nafi à un enfer",
@@ -1195,7 +1195,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q3",
             "type": "mcq",
-            "prompt": "La généralité de l’introduction de « Lettres de France » porte sur :",
+            "prompt": "« Lettres de France » de Sembène Ousmane raconte la désillusion de Nafi, partie en France rejoindre un mari idéalisé. Pour l’introduction d’un commentaire composé de « Lettres de France », quelle généralité (perspective générale) convient ?",
             "options": [
               "La poésie féminine contemporaine",
               "L’enfance insouciante",
@@ -1236,7 +1236,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q5",
             "type": "mcq",
-            "prompt": "L’ouverture de la conclusion de « Lettres de France » rapproche le texte :",
+            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi découvre avec désillusion le mari qu’on lui a choisi. La conclusion du commentaire s’ouvre sur une œuvre qui raconte la même découverte désenchantée du conjoint après le mariage. Elle rapproche donc le texte :",
             "options": [
               "De « Maturité » de Denise Jallais",
               "De Sous le voile de la mariée de Mathurin Goli Bi Irié",
@@ -1328,7 +1328,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q3",
           "type": "mcq",
-          "prompt": "La généralité de l’introduction de « Lettres de France » porte sur :",
+          "prompt": "« Lettres de France » de Sembène Ousmane raconte la désillusion de Nafi, partie en France rejoindre un mari idéalisé. Pour l’introduction d’un commentaire composé de « Lettres de France », quelle généralité (perspective générale) convient ?",
           "options": [
             "La poésie féminine contemporaine",
             "L’enfance insouciante",
@@ -1353,7 +1353,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q5",
           "type": "mcq",
-          "prompt": "L’ouverture de la conclusion de « Lettres de France » rapproche le texte :",
+          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi découvre avec désillusion le mari qu’on lui a choisi. La conclusion du commentaire s’ouvre sur une œuvre qui raconte la même découverte désenchantée du conjoint après le mariage. Elle rapproche donc le texte :",
           "options": [
             "De « Maturité » de Denise Jallais",
             "De Sous le voile de la mariée de Mathurin Goli Bi Irié",

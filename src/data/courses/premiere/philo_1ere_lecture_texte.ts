@@ -148,7 +148,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q6",
             "type": "mcq",
-            "prompt": "Le texte d’Epictète utilisé en application parle principalement :",
+            "prompt": "Un texte d’Epictète critique le philosophe malpropre, qui fait fuir ceux qui l’écoutent, et demande au philosophe et à son disciple d’être propres et décents. Il parle principalement :",
             "options": [
               "De la philosophie comme système clos",
               "De la tenue du philosophe et de son disciple",
@@ -257,7 +257,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q6",
           "type": "mcq",
-          "prompt": "Le texte d’Epictète utilisé en application parle principalement :",
+          "prompt": "Un texte d’Epictète critique le philosophe malpropre, qui fait fuir ceux qui l’écoutent, et demande au philosophe et à son disciple d’être propres et décents. Il parle principalement :",
           "options": [
             "De la philosophie comme système clos",
             "De la tenue du philosophe et de son disciple",
@@ -979,7 +979,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q6",
             "type": "mcq",
-            "prompt": "Le problème du texte d’Epictète est formulé ainsi :",
+            "prompt": "Un texte d’Epictète a pour thème la tenue du philosophe et de son disciple ; il conclut : « ayons donc de la propreté et de la décence ». Quel est son problème, formulé sous forme de question ?",
             "options": [
               "La tenue du philosophe et de son disciple",
               "La valeur de la philosophie",
@@ -1088,7 +1088,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q6",
           "type": "mcq",
-          "prompt": "Le problème du texte d’Epictète est formulé ainsi :",
+          "prompt": "Un texte d’Epictète a pour thème la tenue du philosophe et de son disciple ; il conclut : « ayons donc de la propreté et de la décence ». Quel est son problème, formulé sous forme de question ?",
           "options": [
             "La tenue du philosophe et de son disciple",
             "La valeur de la philosophie",
@@ -1234,7 +1234,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q5",
             "type": "mcq",
-            "prompt": "Le deuxième mouvement du texte d’Epictète porte sur :",
+            "prompt": "Dans la seconde partie d’un texte d’Epictète sur la tenue du philosophe, l’auteur explique que ce qui compte avant tout, c’est la qualité morale de l’âme, plus que l’apparence du corps. Quelle formulation résume l’idée principale de ce mouvement ?",
             "options": [
               "La nécessité de la décence",
               "La primauté de la beauté intérieure sur la beauté du corps",
@@ -1351,7 +1351,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q5",
           "type": "mcq",
-          "prompt": "Le deuxième mouvement du texte d’Epictète porte sur :",
+          "prompt": "Dans la seconde partie d’un texte d’Epictète sur la tenue du philosophe, l’auteur explique que ce qui compte avant tout, c’est la qualité morale de l’âme, plus que l’apparence du corps. Quelle formulation résume l’idée principale de ce mouvement ?",
           "options": [
             "La nécessité de la décence",
             "La primauté de la beauté intérieure sur la beauté du corps",
@@ -1552,7 +1552,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q7",
             "type": "mcq",
-            "prompt": "Le premier mouvement du texte d’Epictète porte sur la nécessité de la décence chez le philosophe. Une idée secondaire de ce mouvement est :",
+            "prompt": "Le premier mouvement d’un texte d’Epictète défend la nécessité de la décence chez le philosophe : l’auteur y compare le philosophe sale à un criminel sorti du cachot, qui fait fuir les gens. Quelle idée secondaire soutient ce mouvement ?",
             "options": [
               "La primauté de la beauté intérieure",
               "La beauté du corps présuppose la beauté intérieure",
@@ -1674,7 +1674,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q7",
           "type": "mcq",
-          "prompt": "Le premier mouvement du texte d’Epictète porte sur la nécessité de la décence chez le philosophe. Une idée secondaire de ce mouvement est :",
+          "prompt": "Le premier mouvement d’un texte d’Epictète défend la nécessité de la décence chez le philosophe : l’auteur y compare le philosophe sale à un criminel sorti du cachot, qui fait fuir les gens. Quelle idée secondaire soutient ce mouvement ?",
           "options": [
             "La primauté de la beauté intérieure",
             "La beauté du corps présuppose la beauté intérieure",

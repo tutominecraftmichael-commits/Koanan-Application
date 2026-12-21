@@ -323,7 +323,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q1",
             "type": "mcq",
-            "prompt": "Quel est le thème du sujet de production écrite ?",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quel est le thème de ce sujet ?",
             "options": [
               "La dépigmentation",
               "La pauvreté dans le monde",
@@ -344,7 +344,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q2",
             "type": "mcq",
-            "prompt": "Quelle est la thèse du sujet ?",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quelle est la thèse de ce sujet ?",
             "options": [
               "Les jeunes Africains doivent rester dans leur pays",
               "Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine",
@@ -405,7 +405,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q5",
             "type": "mcq",
-            "prompt": "Si la question demande le thème du sujet, quelle réponse est correcte ?",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Si l'on demande le thème de ce sujet, quelle réponse est correcte ?",
             "options": [
               "L'immigration clandestine",
               "Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine",
@@ -472,7 +472,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q1",
           "type": "mcq",
-          "prompt": "Quel est le thème du sujet de production écrite ?",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quel est le thème de ce sujet ?",
           "options": [
             "La dépigmentation",
             "La pauvreté dans le monde",
@@ -485,7 +485,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q2",
           "type": "mcq",
-          "prompt": "Quelle est la thèse du sujet ?",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quelle est la thèse de ce sujet ?",
           "options": [
             "Les jeunes Africains doivent rester dans leur pays",
             "Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine",
@@ -522,7 +522,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q5",
           "type": "mcq",
-          "prompt": "Si la question demande le thème du sujet, quelle réponse est correcte ?",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Si l'on demande le thème de ce sujet, quelle réponse est correcte ?",
           "options": [
             "L'immigration clandestine",
             "Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine",

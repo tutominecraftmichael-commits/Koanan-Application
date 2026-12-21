@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useMemo, useCallback, Suspense, startTransition } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef, useMemo, useCallback, Suspense, startTransition } from 'react';
 import { GraduationCap } from 'lucide-react';
 import type { AppState } from './services/storage';
 import {
@@ -88,6 +88,10 @@ import {
 import type { AvatarConfig } from './lib/avatar/avatarCatalog';
 import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
+import { useHolidayEvent } from './components/konan-holiday-event/eventState';
+import { holidayTheme as holidayThemeOf } from './components/konan-holiday-event/eventDateTheme';
+const HolidayEventOverlay = lazyView(() => import('./components/konan-holiday-event/HolidayEventOverlay').then((m) => m.HolidayEventOverlay));
+const HolidayAmbientMusic = lazyView(() => import('./components/konan-holiday-event/HolidayAmbientMusic').then((m) => m.HolidayAmbientMusic));
 import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
 import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
@@ -100,6 +104,7 @@ import {
   type TutorStatus,
 } from './services/tutorApi';
 import { LeaguePage } from './features/gamification/LeagueView';
+import { LeagueClimb, computeLeagueClimb, type LeagueClimbData } from './features/gamification/LeagueClimb';
 import { nextNameChangeAt } from '../api/_nameRules.js';
 import { leagueAvatarOf } from './lib/gamification/leagueAvatar';
 import { getDisplayAvatar } from './lib/avatar';
@@ -253,6 +258,7 @@ export function App() {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
   const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy'>(null);
+  const [holidayOpen, setHolidayOpen] = useState(false);
   // « La Positivité » (étape 3) : après un check-in difficile, « Inviter mes parents » ouvre le Profil sur la carte
   useEffect(() => {
     const open = () => {
@@ -956,6 +962,7 @@ export function App() {
   const candleUidRef = useRef('local_student');
   candleUidRef.current = state.userAccount?.googleId || 'local_student';
   const candle = useCandle(state.userAccount?.googleId || 'local_student');
+
   const leagueBusy = useRef(false);
   const leagueGrade = tryResolveGradeLevel(studentGradeRaw);
   // Ligue : Seconde à Terminale, plus LMD et BTS (au chronomètre)
@@ -1000,7 +1007,8 @@ export function App() {
   const pendingCount = state.gamification?.pendingEvents?.length || 0;
   useEffect(() => {
     if (!gamificationEnabled) return;
-    const first = setTimeout(syncLeague, pendingCount ? 1500 : 3000);
+    // Gain d'XP juste après une leçon (devoir, chrono) : vite, pour que la montée au classement suive aussitôt
+    const first = setTimeout(syncLeague, pendingCount ? (inSessionView ? 1500 : 300) : 3000);
     // Seulement appli visible : la ligue montre « en ligne » (point vert) à partir de ces synchronisations
     const every = setInterval(() => { if (document.visibilityState === 'visible') syncLeague(); }, 2 * 60 * 1000);
     const onVisible = () => { if (document.visibilityState === 'visible') syncLeague(); };
@@ -1010,7 +1018,37 @@ export function App() {
       clearInterval(every);
       document.removeEventListener('visibilitychange', onVisible);
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [gamificationEnabled, syncLeague, pendingCount]);
+
+  // Montée au classement (fondateur, 2026-12-21) : à la fin d'une leçon, si l'élève a dépassé des adversaires,
+  // on montre le classement (sa ligne monte au-dessus d'eux) AVANT l'accueil.
+  // - climbBaseRef : le classement d'avant, retenu au premier gain d'XP de la leçon ;
+  // - à la sortie de la leçon, dès que le serveur a compté les gains, on compare avec le nouveau classement.
+  const [leagueClimb, setLeagueClimb] = useState<LeagueClimbData | null>(null);
+  const climbBaseRef = useRef<LeagueBoard | null>(null);
+  const leftSessionAtRef = useRef(0);
+  const prevPendingRef = useRef(pendingCount);
+  const wasInSessionRef = useRef(inSessionView);
+  useLayoutEffect(() => {
+    if (wasInSessionRef.current && !inSessionView) leftSessionAtRef.current = Date.now();
+    wasInSessionRef.current = inSessionView;
+  }, [inSessionView]);
+  useLayoutEffect(() => {
+    const grew = pendingCount > prevPendingRef.current;
+    prevPendingRef.current = pendingCount;
+    const justLeft = Date.now() - leftSessionAtRef.current < 5000;
+    if (grew && !climbBaseRef.current && leagueBoard?.eligible && (inSessionView || justLeft)) climbBaseRef.current = leagueBoard;
+  }, [pendingCount, inSessionView, leagueBoard]);
+  useLayoutEffect(() => {
+    const base = climbBaseRef.current;
+    if (!base || inSessionView || pendingCount > 0 || !leagueBoard || leagueBoard === base) return;
+    climbBaseRef.current = null;
+    // Trop tard (pas de connexion pendant longtemps) : on ne surgit pas au milieu d'autre chose
+    if (Date.now() - leftSessionAtRef.current > 20000) return;
+    const climb = computeLeagueClimb(base, leagueBoard);
+    if (climb) setLeagueClimb(climb);
+  }, [inSessionView, pendingCount, leagueBoard]);
 
   // Abonnement payé (étape 4) : voir subscriptionInfo / paidMode / serverTier plus haut.
   const [subscriptionLoading, setSubscriptionLoading] = useState(false);
@@ -1266,6 +1304,9 @@ export function App() {
   // Compte administrateur (autorisation « admin » posée par scripts/set-admin-claim.mjs, connexion Google) :
   // la console s'ouvre aussi EN LIGNE, pour confirmer les paiements depuis le téléphone
   const [isAdminAccount, setIsAdminAccount] = useState(false);
+  // Événement Fêtes (21 déc. 2026 → 4 janv. 2027) : tout est tenu par le serveur (date, vies, quêtes, Pièces KONAN,
+  // cadres gardés à vie) ; le solde renvoyé met à jour le compteur de pièces de l'appli
+  const holiday = useHolidayEvent(Boolean(subscriptionAccount), isAdminAccount || import.meta.env.DEV, (gold) => setUserGold(gold));
   useEffect(() => {
     let alive = true;
     const user = auth?.currentUser;
@@ -3681,6 +3722,8 @@ export function App() {
 
       {/* KONAN V2 : animation centrée quand la bougie bleue change d'état */}
       <CandleCelebration />
+      {/* Montée au classement après une leçon : par-dessus l'accueil (et les quêtes du jour), avant de les voir */}
+      {leagueClimb && <LeagueClimb data={leagueClimb} onClose={() => setLeagueClimb(null)} />}
       {/* Lot E : suggestion de pause après 45 min de travail continu (ou erreurs en série tard le soir) */}
       {(state.userAccount?.isLoggedIn || state.isDemoMode) && (
         <BreakSuggestion
@@ -3792,7 +3835,65 @@ export function App() {
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
             <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
+          ownedCosmetics={holiday.view?.frames.owned || []}
+          equippedFrame={holiday.view?.frames.equipped || null}
+          equippedTitle={holiday.view?.frames.title || null}
+          equippedBackground={holiday.view?.frames.background || null}
+          onEquipCosmetic={(slot, id) => {
+            const what = slot === 'equipped' ? 'Cadre' : slot === 'title' ? 'Titre' : 'Fond';
+            void holiday.equipCosmetic(slot, id).then((r) => showToast(r.ok ? (id ? `${what} porté sur ton profil.` : `${what} retiré.`) : 'Action impossible pour le moment.', 3000));
+          }}
         />
+      )}
+
+      {/* Bouton latéral « Événement Noël » (21 déc. 2026 → 4 janv. 2027, date du serveur), masqué après le 4 janv. */}
+      {holiday.view?.active && (activeView === 'dashboard' || activeView === 'matieres') && !holidayOpen && !profileScreen && (() => {
+        const v = holiday.view;
+        const t = holidayThemeOf(v.phase);
+        const ready = !v.login.claimedToday || v.quests.some((q) => q.progress >= q.target && !q.claimed) || (v.lanterns.length >= v.lanternsForFrame && !v.pathClaimed);
+        return (
+          <button
+            type="button"
+            onClick={() => setHolidayOpen(true)}
+            style={{ background: `linear-gradient(160deg, ${t.accent} 0%, #1E3A8A 100%)` }}
+            className="fixed right-0 top-[42%] z-40 flex flex-col items-center gap-1 rounded-l-2xl border-2 border-r-0 border-white/70 px-2 py-2.5 text-white shadow-[0_6px_18px_rgba(30,58,138,0.35)] transition-transform active:scale-95 cursor-pointer"
+            aria-label="Ouvrir l’Événement Noël KONAN"
+          >
+            <span className="relative" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width={30} height={30}>
+                <rect x="7" y="20" width="34" height="23" rx="3" fill="#FFFFFF" />
+                <rect x="21" y="20" width="6" height="23" fill="#F59E0B" />
+                <rect x="4" y="13" width="40" height="9" rx="3" fill="#F1F5F9" />
+                <rect x="21" y="13" width="6" height="9" fill="#F59E0B" />
+                <path d="M24 13 C 18 4, 10 6, 13 11 C 15 14, 21 13, 24 13 Z M24 13 C 30 4, 38 6, 35 11 C 33 14, 27 13, 24 13 Z" fill="#F59E0B" />
+              </svg>
+              {ready && <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-white bg-rose-500" />}
+            </span>
+            <span className="max-w-[54px] text-center text-[10px] font-black leading-tight">{t.buttonLabel}</span>
+          </button>
+        );
+      })()}
+
+      {/* Fêtes : le remix de Noël en fond, partout dans l'appli (se coupe dans les Paramètres) */}
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && (
+        <Suspense fallback={null}><HolidayAmbientMusic /></Suspense>
+      )}
+
+      {/* Écran de l'Événement Fêtes (chargé seulement à l'ouverture) */}
+      {holidayOpen && (
+        <Suspense fallback={null}>
+          <HolidayEventOverlay
+            isOpen={holidayOpen}
+            onClose={() => setHolidayOpen(false)}
+            api={holiday}
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            studentName={effectiveStudentName}
+            photoSrc={leagueAvatarSrc}
+            allowDatePreview={isAdminAccount || import.meta.env.DEV}
+            onToast={(m) => showToast(m, 4000)}
+          />
+        </Suspense>
       )}
 
       {/* « La Positivité » (étape 3) : encouragements des parents (bandeau 4 s, cloche) */}

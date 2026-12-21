@@ -1189,7 +1189,7 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q3",
             "type": "mcq",
-            "prompt": "Quelle est la thèse du texte de Hume ?",
+            "prompt": "Hume explique que l'homme, effrayé par les malheurs de la vie et l'incertitude de l'avenir, se tourne vers la religion pour y trouver du réconfort. Quelle est sa thèse ?",
             "options": [
               "La religion est une pure illusion",
               "La religion n'a aucun rôle",
@@ -1322,7 +1322,7 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q3",
           "type": "mcq",
-          "prompt": "Quelle est la thèse du texte de Hume ?",
+          "prompt": "Hume explique que l'homme, effrayé par les malheurs de la vie et l'incertitude de l'avenir, se tourne vers la religion pour y trouver du réconfort. Quelle est sa thèse ?",
           "options": [
             "La religion est une pure illusion",
             "La religion n'a aucun rôle",

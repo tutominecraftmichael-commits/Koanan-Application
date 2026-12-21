@@ -14,6 +14,7 @@ import { HomeHero } from './HomeHero';
 import { SubjectTile } from './SubjectGlyph';
 import { IconTile } from '../onboarding/burnout/ui';
 import { DailyCheckIn } from '../checkin/DailyCheckIn';
+import { isSnowSeason, SnowCap } from '../../components/konan-holiday-event/HolidaySnow';
 
 /**
  * Accueil, KONAN sérieux (fondateur, 2026-12-12 ; maquette « KONAN sérieux » validée) :
@@ -157,7 +158,8 @@ export const HomeV2: React.FC<Props> = ({
               <span className="shrink-0 font-display text-[15px] font-black tabular-nums" style={{ color: card.color }}>{chapter.percent} %</span>
             </div>
             {point ? (
-              <button type="button" onClick={() => launch(point.id)} className="k-btn mt-5">
+              <button type="button" onClick={() => launch(point.id)} className="k-btn relative mt-5">
+                {isSnowSeason() && <SnowCap height={17} overhang={6} bumps={8} className="inset-x-1" drips={[20, 56, 80]} />}
                 <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />
                 {started ? 'Continuer la leçon' : 'Commencer la leçon'}
               </button>

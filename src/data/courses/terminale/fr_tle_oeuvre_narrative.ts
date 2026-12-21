@@ -1150,7 +1150,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q1",
             "type": "mcq",
-            "prompt": "L'hypothèse générale formulée pour le passage des pages 11-12 est :",
+            "prompt": "Au début des Soleils des indépendances d'Ahmadou Kourouma, Fama, dernier prince Doumbouya, ruiné depuis les indépendances, court en retard aux funérailles de Koné Ibrahima, où des « vautours » et une « bande d'hyènes » viennent chercher leur part. Quelle hypothèse générale peut-on formuler pour ces pages ?",
             "options": [
               "Texte théâtral à tonalité lyrique",
               "Récit satirique présentant la déchéance de Fama",
@@ -1158,7 +1158,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
               "Récit célébrant le prestige retrouvé de Fama"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le passage des pages 11-12 est lu comme un récit satirique présentant la déchéance de Fama."
+            "explanation": "Le narrateur se moque de Fama, prince devenu misérable : ces pages forment un récit satirique présentant la déchéance de Fama."
           }
         },
         {
@@ -1171,7 +1171,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q2",
             "type": "mcq",
-            "prompt": "Dans l'analyse des temps verbaux, l'imparfait a ici une valeur :",
+            "prompt": "Au début des Soleils des indépendances, le narrateur décrit Fama et les funérailles de Koné Ibrahima. Dans cette description, l'imparfait a une valeur :",
             "options": [
               "D'avenir",
               "Descriptive",
@@ -1232,7 +1232,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q5",
             "type": "mcq",
-            "prompt": "Selon l'interprétation des types de phrases, Fama est désenchanté parce qu'il :",
+            "prompt": "Au début des Soleils des indépendances, Fama, dernier descendant des princes du Horodougou, se plaint et s'emporte sans cesse. Il est désenchanté parce qu'il :",
             "options": [
               "A gagné un nouveau royaume",
               "A perdu son prestige de prince avec l'avènement des indépendances",
@@ -1299,7 +1299,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q1",
           "type": "mcq",
-          "prompt": "L'hypothèse générale formulée pour le passage des pages 11-12 est :",
+          "prompt": "Au début des Soleils des indépendances d'Ahmadou Kourouma, Fama, dernier prince Doumbouya, ruiné depuis les indépendances, court en retard aux funérailles de Koné Ibrahima, où des « vautours » et une « bande d'hyènes » viennent chercher leur part. Quelle hypothèse générale peut-on formuler pour ces pages ?",
           "options": [
             "Texte théâtral à tonalité lyrique",
             "Récit satirique présentant la déchéance de Fama",
@@ -1307,12 +1307,12 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "Récit célébrant le prestige retrouvé de Fama"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le passage des pages 11-12 est lu comme un récit satirique présentant la déchéance de Fama."
+          "explanation": "Le narrateur se moque de Fama, prince devenu misérable : ces pages forment un récit satirique présentant la déchéance de Fama."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q2",
           "type": "mcq",
-          "prompt": "Dans l'analyse des temps verbaux, l'imparfait a ici une valeur :",
+          "prompt": "Au début des Soleils des indépendances, le narrateur décrit Fama et les funérailles de Koné Ibrahima. Dans cette description, l'imparfait a une valeur :",
           "options": [
             "D'avenir",
             "Descriptive",
@@ -1349,7 +1349,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q5",
           "type": "mcq",
-          "prompt": "Selon l'interprétation des types de phrases, Fama est désenchanté parce qu'il :",
+          "prompt": "Au début des Soleils des indépendances, Fama, dernier descendant des princes du Horodougou, se plaint et s'emporte sans cesse. Il est désenchanté parce qu'il :",
           "options": [
             "A gagné un nouveau royaume",
             "A perdu son prestige de prince avec l'avènement des indépendances",
@@ -1426,7 +1426,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q1",
             "type": "mcq",
-            "prompt": "Le fil conducteur de la lecture dirigée est :",
+            "prompt": "Une lecture dirigée des Soleils des indépendances d'Ahmadou Kourouma suit le personnage de Fama, prince ruiné après les indépendances. Quel fil conducteur convient à cette lecture ?",
             "options": [
               "La célébration de la dynastie des Doumbouya",
               "Le regard sur la déchéance de Fama",
@@ -1447,7 +1447,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q2",
             "type": "mcq",
-            "prompt": "Le fragment 1 montre principalement :",
+            "prompt": "Dans Les soleils des indépendances, un fragment montre Fama, dernier prince Doumbouya, réduit à vivre des dons faits aux funérailles, sans pouvoir ni respect. Il illustre principalement :",
             "options": [
               "La richesse retrouvée de Fama",
               "La déchéance sociale de Fama Doumbouya",
@@ -1455,7 +1455,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
               "Un voyage sans incident"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le titre donné au fragment 1 dans la leçon est la déchéance sociale de Fama Doumbouya."
+            "explanation": "Le prince d'autrefois vit désormais de la charité : le fragment montre la déchéance sociale de Fama Doumbouya."
           }
         },
         {
@@ -1468,7 +1468,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q3",
             "type": "mcq",
-            "prompt": "Les négations du fragment 2 expriment :",
+            "prompt": "Dans un fragment des Soleils des indépendances, de nombreuses négations décrivent la situation des Doumbouya depuis les indépendances. Elles expriment :",
             "options": [
               "La richesse et l'abondance",
               "Le manque, l'absence et la pauvreté matérielle",
@@ -1476,7 +1476,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
               "La puissance militaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'analyse du fragment 2 relie ces négations au manque et à la pauvreté matérielle des Doumbouya."
+            "explanation": "Les négations disent ce que les Doumbouya n'ont plus : elles expriment le manque, l'absence et la pauvreté matérielle."
           }
         },
         {
@@ -1575,7 +1575,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q1",
           "type": "mcq",
-          "prompt": "Le fil conducteur de la lecture dirigée est :",
+          "prompt": "Une lecture dirigée des Soleils des indépendances d'Ahmadou Kourouma suit le personnage de Fama, prince ruiné après les indépendances. Quel fil conducteur convient à cette lecture ?",
           "options": [
             "La célébration de la dynastie des Doumbouya",
             "Le regard sur la déchéance de Fama",
@@ -1588,7 +1588,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q2",
           "type": "mcq",
-          "prompt": "Le fragment 1 montre principalement :",
+          "prompt": "Dans Les soleils des indépendances, un fragment montre Fama, dernier prince Doumbouya, réduit à vivre des dons faits aux funérailles, sans pouvoir ni respect. Il illustre principalement :",
           "options": [
             "La richesse retrouvée de Fama",
             "La déchéance sociale de Fama Doumbouya",
@@ -1596,12 +1596,12 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "Un voyage sans incident"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le titre donné au fragment 1 dans la leçon est la déchéance sociale de Fama Doumbouya."
+          "explanation": "Le prince d'autrefois vit désormais de la charité : le fragment montre la déchéance sociale de Fama Doumbouya."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q3",
           "type": "mcq",
-          "prompt": "Les négations du fragment 2 expriment :",
+          "prompt": "Dans un fragment des Soleils des indépendances, de nombreuses négations décrivent la situation des Doumbouya depuis les indépendances. Elles expriment :",
           "options": [
             "La richesse et l'abondance",
             "Le manque, l'absence et la pauvreté matérielle",
@@ -1609,7 +1609,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "La puissance militaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'analyse du fragment 2 relie ces négations au manque et à la pauvreté matérielle des Doumbouya."
+          "explanation": "Les négations disent ce que les Doumbouya n'ont plus : elles expriment le manque, l'absence et la pauvreté matérielle."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q4",

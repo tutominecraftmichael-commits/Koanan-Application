@@ -8,8 +8,9 @@ import React, { useEffect, useState } from 'react';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { CandleIcon } from './CandleIcon';
 import { LookingPlush } from '../landing/film/LookingPlush';
+import { SantaKone } from './SantaKone';
 import { dayPhaseAt, greetingAt, type DayPhase } from '../../lib/dayPhase';
-
+import { isSnowSeason, SnowCap, SnowFall } from '../../components/konan-holiday-event/HolidaySnow';
 type SkyKind = DayPhase;
 
 const SKY: Record<SkyKind, { bg: string; glow: string }> = {
@@ -76,12 +77,16 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
   const date = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   const dateLabel = date.charAt(0).toUpperCase() + date.slice(1);
   const starry = kind === 'night' || kind === 'dusk';
+  const snow = isSnowSeason();
   const nameClass = plan === 'plus' ? 'plus-multicolor-shimmer-text' : plan === 'pro' ? 'gold-shimmer-text' : '';
 
   return (
+    <div className={`relative ${snow ? 'mt-2.5' : ''}`}>
+    {/* Fêtes : un tas de neige posé sur le bord du haut de l'en-tête */}
+    {snow && <SnowCap height={26} overhang={9} bumps={9} className="inset-x-2" drips={[12, 34, 57, 79]} />}
     <section
       aria-label="Bienvenue"
-      className="k-hero relative isolate overflow-hidden rounded-[28px] px-5 pb-5 pt-5 text-white shadow-[0_18px_40px_-22px_rgba(30,64,175,0.75)]"
+      className={`k-hero relative isolate overflow-hidden rounded-[28px] px-5 pb-5 ${snow ? 'pt-6' : 'pt-5'} text-white shadow-[0_18px_40px_-22px_rgba(30,64,175,0.75)]`}
       style={{ background: sky.bg, minHeight: 176 }}
     >
       {/* Ciel : astre et halo, étoiles la nuit */}
@@ -138,8 +143,11 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
         <span className="truncate">{candleLine(candle)}</span>
       </div>
 
-      {/* La peluche KONAN, posée sur l'horizon, qui suit le doigt des yeux */}
-      <div className="absolute -bottom-1 right-0"><LookingPlush size={128} /></div>
+      {/* Fêtes : flocons qui tombent dans le ciel */}
+      {snow && <SnowFall count={18} />}
+      {/* La peluche KONÉ, posée sur l'horizon, qui suit le doigt des yeux ; pendant les Fêtes, en Père Noël qui fait coucou */}
+      <div className="absolute -bottom-1 right-0">{snow ? <SantaKone size={128} /> : <LookingPlush size={128} />}</div>
     </section>
+    </div>
   );
 };

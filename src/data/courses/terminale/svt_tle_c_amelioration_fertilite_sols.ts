@@ -336,7 +336,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q2",
             "type": "mcq",
-            "prompt": "Parmi les exemples suivants, lequel est un engrais organique d'origine animale cité dans le texte ?",
+            "prompt": "Parmi les exemples suivants, lequel est un engrais organique d'origine animale ?",
             "options": [
               "Le sang desséché et les cornes torréfiées des déchets d'abattoirs",
               "L'engrais vert de légumineuses",
@@ -344,7 +344,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
               "Le sulfate de calcium"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte cite les déchets d'abattoirs (sang desséché, cornes torréfiées, déchets de poissons) comme engrais organiques d'origine animale."
+            "explanation": "Les déchets d'abattoirs (sang desséché, cornes torréfiées) et les déchets de poissons sont des engrais organiques d'origine animale."
           }
         },
         {
@@ -418,7 +418,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q6",
             "type": "mcq",
-            "prompt": "Parmi les rôles suivants, lequel est attribué aux engrais verts dans le texte ?",
+            "prompt": "Parmi les rôles suivants, lequel est un rôle des engrais verts ?",
             "options": [
               "Provoquer l'érosion pour aérer le sol",
               "Couvrir rapidement le sol et protéger la surface contre l'érosion",
@@ -426,7 +426,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
               "Augmenter la toxicité du sol"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le premier rôle listé pour les engrais verts est la couverture rapide du sol et sa protection contre la battance des pluies et l'érosion."
+            "explanation": "Les engrais verts couvrent rapidement le sol et le protègent contre la battance des pluies et l'érosion."
           }
         },
         {
@@ -477,7 +477,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q2",
           "type": "mcq",
-          "prompt": "Parmi les exemples suivants, lequel est un engrais organique d'origine animale cité dans le texte ?",
+          "prompt": "Parmi les exemples suivants, lequel est un engrais organique d'origine animale ?",
           "options": [
             "Le sang desséché et les cornes torréfiées des déchets d'abattoirs",
             "L'engrais vert de légumineuses",
@@ -485,7 +485,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "Le sulfate de calcium"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte cite les déchets d'abattoirs (sang desséché, cornes torréfiées, déchets de poissons) comme engrais organiques d'origine animale."
+          "explanation": "Les déchets d'abattoirs (sang desséché, cornes torréfiées) et les déchets de poissons sont des engrais organiques d'origine animale."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q3",
@@ -527,7 +527,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q6",
           "type": "mcq",
-          "prompt": "Parmi les rôles suivants, lequel est attribué aux engrais verts dans le texte ?",
+          "prompt": "Parmi les rôles suivants, lequel est un rôle des engrais verts ?",
           "options": [
             "Provoquer l'érosion pour aérer le sol",
             "Couvrir rapidement le sol et protéger la surface contre l'érosion",
@@ -535,7 +535,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "Augmenter la toxicité du sol"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le premier rôle listé pour les engrais verts est la couverture rapide du sol et sa protection contre la battance des pluies et l'érosion."
+          "explanation": "Les engrais verts couvrent rapidement le sol et le protègent contre la battance des pluies et l'érosion."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_relier",

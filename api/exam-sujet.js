@@ -13,7 +13,8 @@
 import { getExamTemplate, canonicalExamGrade, COMMON_STYLE_RULES, EXAM_KINDS, levelRules, templateForKind } from './_examTemplates.js';
 import { isOutsideCI, neutralizeForCountry, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
-import { guard, readBody, send, str, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb, startExamTimer, examKind } from './_examCommon.js';
+import { guard, readBody, send, str, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb, startExamTimer, examKind, restoreLatexControls } from './_examCommon.js';
+import { codeExpected, codeProblem, englishExpected, englishProblem } from './_aiText.js';
 
 export const DAILY_SUJETS = 1;
 
@@ -174,6 +175,12 @@ function buildSujetPromptCI({ template, classe, gradeId, matiere, chapitres, obj
     ...DOCUMENT_RULES,
     'Dans chaque exercice, la somme des points des questions est égale aux points de l’exercice, sauf pour un exercice « au choix » : chaque sujet proposé y vaut tous les points de l’exercice.',
     'Les retours à la ligne voulus (lignes d’un texte, vers d’un poème, items a), b), c)) sont écrits avec \\n dans les chaînes JSON.',
+    englishExpected(template.matiere)
+      ? ''
+      : 'LANGUE : le sujet ET le corrigé sont rédigés entièrement en français. Aucun mot ni aucune phrase en anglais (jamais « Step », « Answer », « Therefore », « Let », « Check »…), aucune note pour toi-même.',
+    codeExpected(template.matiere)
+      ? 'Le code éventuel (programme, algorithme) est écrit lignes par lignes dans le texte, sans balises ``` ni Markdown.'
+      : 'TEXTES PROPRES : jamais de code, de Markdown (```, **), de JSON ni de commande LaTeX de mise en page (\\begin{tabular}, \\item, \\hline, \\section) dans les textes. Les formules seulement, en LaTeX entre $…$ ; un tableau va dans « tableau ».',
   ].filter(Boolean).join('\n');
 }
 
@@ -285,7 +292,7 @@ const num = (v) => {
  * balises HTML (« <div> ») → retours à la ligne, « 1ème » → « 1ère ».
  */
 export function tidyText(t) {
-  return fixSciNotation(t)
+  return fixSciNotation(restoreLatexControls(t))
     .replace(/<\s*br\s*\/?>/gi, '\n')
     .replace(/\n?[ \t]*<\s*(div|p|li)\b[^>]*>/gi, '\n')
     .replace(/<\/?\s*(div|p|span|ul|ol|li|b|i|strong|em)\b[^>]*>/gi, '')
@@ -326,6 +333,31 @@ export function partNumbers(questions) {
     if (!part || new RegExp(`^${part}[.\\-]`, 'i').test(q.numero)) return q;
     return { ...q, numero: `${part}.${q.numero}` };
   });
+}
+
+/**
+ * Anglais mélangé au français, ou bouts de code (JSON, ```, mise en page LaTeX, programme), dans un sujet ou
+ * son corrigé ? Renvoie la raison (pour le journal), sinon ''. L'anglais est permis en cours d'anglais et en
+ * programmation ; le code est permis dans les matières d'informatique (le JSON jamais).
+ */
+export function sujetTextProblem(exercices, corrige, matiere) {
+  const fields = [];
+  for (const e of exercices) {
+    fields.push([`exercice ${e.numero}`, [e.consigne, e.contexte, e.donnees, ...(e.questions || []).map((q) => q.texte)]]);
+    for (const d of e.documents || []) fields.push([`exercice ${e.numero}, ${d.id}`, [d.titre, d.texte, ...(d.tableau ? [d.tableau.colonnes.join(' '), ...d.tableau.lignes.map((r) => r.join(' '))] : [])]]);
+    if (e.tableau) fields.push([`exercice ${e.numero}, tableau`, [e.tableau.colonnes.join(' '), ...e.tableau.lignes.map((r) => r.join(' '))]]);
+  }
+  for (const c of corrige) fields.push([`corrigé ${c.exercice}.${c.question}`, [...c.etapes, c.resultat]]);
+  const checkEnglish = !englishExpected(matiere);
+  const programming = codeExpected(matiere);
+  for (const [where, texts] of fields) {
+    const t = texts.filter(Boolean).join('\n');
+    const code = codeProblem(t, { programming });
+    if (code) return `${where} : ${code}`;
+    const en = checkEnglish ? englishProblem(t) : '';
+    if (en) return `${where} : ${en}`;
+  }
+  return '';
 }
 
 export function cleanSujet(raw, template) {
@@ -395,6 +427,12 @@ export function cleanSujet(raw, template) {
         .slice(0, 140)
     : [];
   if (corrige.length < exercices.length) return null;
+  // Français seulement, sans bout de code (fondateur 2026-12-21) : sinon le sujet est refusé et refait
+  const textProblem = sujetTextProblem(exercices, corrige, template.matiere);
+  if (textProblem) {
+    console.warn('[exam-sujet] sujet refusé :', textProblem);
+    return null;
+  }
   // Titre : jamais l'en-tête du ministère (déjà affiché à part) ni un titre trop long
   const titreBrut = tidyText(str(raw.titre, 200)).replace(/\s+/g, ' ').trim();
   const mot = EXAM_KINDS[template.kind]?.titre || 'Devoir';

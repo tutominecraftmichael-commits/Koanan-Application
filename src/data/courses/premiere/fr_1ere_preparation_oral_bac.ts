@@ -1091,7 +1091,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q5",
             "type": "mcq",
-            "prompt": "Le bilan de « Le procès » dégage, selon la leçon :",
+            "prompt": "Dans « Le procès », extrait du Mariage de Figaro de Beaumarchais, le valet Figaro, par son intelligence, ridiculise la cour de justice dirigée par des nobles. Quel bilan peut-on dégager de cette étude ?",
             "options": [
               "Un éloge de la justice du XVIIIe siècle",
               "Une satire du système judiciaire du XVIIIe siècle, dirigé par des nobles incompétents et grotesques",
@@ -1099,7 +1099,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "Un résumé de tout le Mariage de Figaro"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le résultat de l’étude formulé dans le bilan modèle de la leçon."
+            "explanation": "La confrontation entre le valet et ses maîtres fait la satire du système judiciaire du XVIIIe siècle, dirigé par des nobles complaisants, incompétents et grotesques."
           }
         },
         {
@@ -1187,7 +1187,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q5",
           "type": "mcq",
-          "prompt": "Le bilan de « Le procès » dégage, selon la leçon :",
+          "prompt": "Dans « Le procès », extrait du Mariage de Figaro de Beaumarchais, le valet Figaro, par son intelligence, ridiculise la cour de justice dirigée par des nobles. Quel bilan peut-on dégager de cette étude ?",
           "options": [
             "Un éloge de la justice du XVIIIe siècle",
             "Une satire du système judiciaire du XVIIIe siècle, dirigé par des nobles incompétents et grotesques",
@@ -1195,7 +1195,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "Un résumé de tout le Mariage de Figaro"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le résultat de l’étude formulé dans le bilan modèle de la leçon."
+          "explanation": "La confrontation entre le valet et ses maîtres fait la satire du système judiciaire du XVIIIe siècle, dirigé par des nobles complaisants, incompétents et grotesques."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_relier",

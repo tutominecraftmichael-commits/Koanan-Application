@@ -848,7 +848,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q5",
             "type": "mcq",
-            "prompt": "Dans le texte de Monénembo, le narrateur connaît les pensées de Samba, ce qui prouve :",
+            "prompt": "Dans un roman de Tierno Monénembo, le narrateur connaît les pensées de son personnage, Samba. Cela prouve :",
             "options": [
               "Une focalisation externe de témoin neutre",
               "Une focalisation zéro : il voit tout et sait tout de son personnage",
@@ -944,7 +944,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q5",
           "type": "mcq",
-          "prompt": "Dans le texte de Monénembo, le narrateur connaît les pensées de Samba, ce qui prouve :",
+          "prompt": "Dans un roman de Tierno Monénembo, le narrateur connaît les pensées de son personnage, Samba. Cela prouve :",
           "options": [
             "Une focalisation externe de témoin neutre",
             "Une focalisation zéro : il voit tout et sait tout de son personnage",

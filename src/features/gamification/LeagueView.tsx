@@ -3,6 +3,8 @@ import { ArrowDown, ArrowUp, Clock, Info, Lock, Trophy, X } from 'lucide-react';
 import type { LeagueBoard } from '../../services/leagueApi';
 import { DIVISION_STYLES } from '../../services/leagueApi';
 import { ProfilePhoto } from '../profile/ProfilePhoto';
+import { LeagueRowBackdrop } from '../../components/konan-holiday-event/LeagueRowBackdrop';
+import { isBackgroundId } from '../../components/konan-holiday-event/eventConfig';
 
 /**
  * Ligue : carte du tableau de bord + écran du classement de la semaine (format Duolingo).
@@ -321,17 +323,22 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
               const zone = zoneOf(board, row.rank);
               const lastUp = row.rank === Math.min(promoteLimit, size);
               const hasDownZone = board.division > 1 && size > promoteLimit;
+              // Fond de profil porté (Événement Fêtes) : dessiné sur toute la ligne, texte en clair par-dessus
+              const bg = isBackgroundId(row.background) ? row.background : null;
               return (
                 <React.Fragment key={`${row.rank}-${row.name}`}>
-                  <li className={`relative flex items-center gap-3 px-3.5 sm:px-4 py-2.5 ${row.me ? 'bg-blue-50 dark:bg-blue-500/10' : ''}`}>
+                  <li className={`relative flex items-center gap-3 overflow-hidden px-3.5 sm:px-4 py-2.5 ${bg ? 'keep-dark' : row.me ? 'bg-blue-50 dark:bg-blue-500/10' : ''}`}>
+                    {bg && <LeagueRowBackdrop id={bg} />}
+                    {bg && row.me && <span aria-hidden="true" className="pointer-events-none absolute inset-0 border-2 border-sky-300" />}
                     {/* Toucher un élève ouvre sa fiche */}
                     {onOpenPlayer && row.konanId && (
                       <button type="button" onClick={() => onOpenPlayer(row.konanId!)} aria-label={`Voir le profil de ${row.name}`} className="absolute inset-0 z-10 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-500" />
                     )}
-                    <span className="flex w-8 shrink-0 justify-center">
-                      <span className={`text-[15px] font-semibold tabular-nums ${
-                        zone === 'down' ? 'text-red-700 dark:text-red-400' : zone === 'stay' ? 'text-slate-500 dark:text-slate-400' : 'text-emerald-700 dark:text-emerald-400'
-                      }`}>{row.rank}</span>
+                    <span className="relative flex w-8 shrink-0 justify-center">
+                      <span className={`text-[15px] font-semibold tabular-nums ${bg
+                        ? (zone === 'down' ? 'text-red-300' : zone === 'stay' ? 'text-slate-200' : 'text-emerald-300')
+                        : zone === 'down' ? 'text-red-700 dark:text-red-400' : zone === 'stay' ? 'text-slate-500 dark:text-slate-400' : 'text-emerald-700 dark:text-emerald-400'
+                      }`} style={bg ? { textShadow: '0 1px 2px rgba(0,0,0,.8)' } : undefined}>{row.rank}</span>
                     </span>
                     <span className="relative shrink-0">
                       {/* Photo de profil vérifiée, vue par tous (fondateur 2026-12-15) ; sinon les initiales */}
@@ -340,13 +347,13 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
                         <span aria-label="En ligne" title="En ligne" className="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-white bg-emerald-500 dark:border-slate-900" />
                       )}
                     </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[15px] font-medium text-slate-900 dark:text-slate-100">{row.name}{row.me ? ' (moi)' : ''}</span>
-                      <span className="block truncate text-[12px] text-slate-500 dark:text-slate-400">
+                    <span className="relative min-w-0 flex-1" style={bg ? { textShadow: '0 1px 3px rgba(0,0,0,.85)' } : undefined}>
+                      <span className={`block truncate text-[15px] font-medium ${bg ? 'text-white' : 'text-slate-900 dark:text-slate-100'}`}>{row.name}{row.me ? ' (moi)' : ''}</span>
+                      <span className={`block truncate text-[12px] ${bg ? 'text-slate-100' : 'text-slate-500 dark:text-slate-400'}`}>
                         {row.classLabel}{row.me && gapToNext ? `${row.classLabel ? ' · ' : ''}encore ${gapToNext} XP pour la ${ordinal(row.rank - 1)} place` : ''}
                       </span>
                     </span>
-                    <span className={`shrink-0 text-[14px] font-semibold tabular-nums ${row.me ? 'text-blue-600 dark:text-blue-300' : 'text-slate-600 dark:text-slate-400'}`}>
+                    <span className={`relative shrink-0 text-[14px] font-semibold tabular-nums ${bg ? (row.me ? 'text-sky-200' : 'text-white') : row.me ? 'text-blue-600 dark:text-blue-300' : 'text-slate-600 dark:text-slate-400'}`} style={bg ? { textShadow: '0 1px 3px rgba(0,0,0,.85)' } : undefined}>
                       {row.xp} XP
                     </span>
                   </li>

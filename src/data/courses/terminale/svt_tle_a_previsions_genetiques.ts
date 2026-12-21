@@ -1250,7 +1250,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q6",
             "type": "mcq",
-            "prompt": "Un motif de demande de conseil génétique cité par le texte est :",
+            "prompt": "Les couples demandent un conseil génétique pour des raisons variées. Lequel de ces motifs en est un ?",
             "options": [
               "Le choix du sexe de l'enfant",
               "La crainte liée à certains antécédents familiaux",
@@ -1359,7 +1359,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q6",
           "type": "mcq",
-          "prompt": "Un motif de demande de conseil génétique cité par le texte est :",
+          "prompt": "Les couples demandent un conseil génétique pour des raisons variées. Lequel de ces motifs en est un ?",
           "options": [
             "Le choix du sexe de l'enfant",
             "La crainte liée à certains antécédents familiaux",
