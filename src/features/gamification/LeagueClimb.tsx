@@ -9,7 +9,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowUp } from 'lucide-react';
 import type { LeagueBoard, LeagueRow } from '../../services/leagueApi';
 import { DIVISION_STYLES } from '../../services/leagueApi';
-import { ProfilePhoto } from '../profile/ProfilePhoto';
+import { LeagueAvatar } from '../../components/konan-holiday-event/LeagueAvatar';
 import { DivisionBadge } from './LeagueView';
 import { raceSfx } from '../../lib/sound/raceSounds';
 
@@ -156,7 +156,7 @@ export const LeagueClimb: React.FC<{ data: LeagueClimbData; onClose: () => void 
                 }}
               >
                 <span className={`flex w-8 shrink-0 justify-center text-[15px] font-semibold tabular-nums ${row.me ? 'text-blue-700 dark:text-blue-300' : 'text-slate-500 dark:text-slate-400'}`}>{r.rank}</span>
-                <ProfilePhoto name={r.name} src={r.avatar} size={40} />
+                <LeagueAvatar name={r.name} src={r.avatar} frame={r.frame} size={40} />
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-[15px] font-medium text-slate-900 dark:text-slate-100">{r.name}{row.me ? ' (moi)' : ''}</span>
                   {r.classLabel && <span className="block truncate text-[12px] text-slate-500 dark:text-slate-400">{r.classLabel}</span>}

@@ -2,8 +2,8 @@ import React from 'react';
 import { ArrowDown, ArrowUp, Clock, Info, Lock, Trophy, X } from 'lucide-react';
 import type { LeagueBoard } from '../../services/leagueApi';
 import { DIVISION_STYLES } from '../../services/leagueApi';
-import { ProfilePhoto } from '../profile/ProfilePhoto';
 import { LeagueRowBackdrop } from '../../components/konan-holiday-event/LeagueRowBackdrop';
+import { LeagueAvatar } from '../../components/konan-holiday-event/LeagueAvatar';
 import { isBackgroundId } from '../../components/konan-holiday-event/eventConfig';
 
 /**
@@ -327,7 +327,8 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
               const bg = isBackgroundId(row.background) ? row.background : null;
               return (
                 <React.Fragment key={`${row.rank}-${row.name}`}>
-                  <li data-contrast-skip={bg ? '' : undefined} className={`relative flex items-center gap-3 overflow-hidden px-3.5 sm:px-4 py-2.5 ${bg ? 'keep-dark' : row.me ? 'bg-blue-50 dark:bg-blue-500/10' : ''}`}>
+                  {/* Pas d'overflow-hidden : les flammes d'un cadre peuvent dépasser un peu de la ligne (le fond se coupe tout seul) */}
+                  <li data-contrast-skip={bg ? '' : undefined} className={`relative flex items-center gap-3 px-3.5 sm:px-4 py-2.5 ${bg ? 'keep-dark' : row.me ? 'bg-blue-50 dark:bg-blue-500/10' : ''}`}>
                     {bg && <LeagueRowBackdrop id={bg} />}
                     {bg && row.me && <span aria-hidden="true" className="pointer-events-none absolute inset-0 border-2 border-sky-300" />}
                     {/* Toucher un élève ouvre sa fiche */}
@@ -342,7 +343,8 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
                     </span>
                     <span className="relative shrink-0">
                       {/* Photo de profil vérifiée, vue par tous (fondateur 2026-12-15) ; sinon les initiales */}
-                      <ProfilePhoto name={row.name} src={row.avatar} size={40} />
+                      {/* Avec le cadre porté (Événement Fêtes), vu par tous */}
+                      <LeagueAvatar name={row.name} src={row.avatar} frame={row.frame} size={40} />
                       {row.online && (
                         <span aria-label="En ligne" title="En ligne" className="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-white bg-emerald-500 dark:border-slate-900" />
                       )}

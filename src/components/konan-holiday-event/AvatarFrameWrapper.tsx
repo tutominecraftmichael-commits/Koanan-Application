@@ -25,6 +25,9 @@ const FRAME_CSS = `
 @media (prefers-reduced-motion: reduce) { .khe-f-anim { animation: none !important; } .khe-f-motion { display: none !important; } }
 `;
 
+/** Marge du cadre autour d'une photo de `size` px (même calcul que dans le cadre). */
+export const framePad = (size: number) => Math.max(6, Math.round(size * 0.14));
+
 const FLAME_PATH = 'M10 0 C 12 7, 19 11, 18.5 21 C 18 28, 13.5 32, 10 32 C 6.5 32, 2 28, 1.5 21 C 1 13, 7 9.5, 10 0 Z';
 
 /**
@@ -54,7 +57,9 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
   const uid = useId().replace(/:/g, '');
   // Mode jour : couleurs plus profondes et contours, sinon flammes, halo et flocons disparaissent sur le fond clair
   const light = useLightMode();
-  const pad = Math.max(6, Math.round(size * 0.14));
+  const pad = framePad(size);
+  // Petites photos (ligue : jusqu'à 30 lignes) : moins de flammes, pour rester fluide sur les téléphones modestes
+  const small = size < 60;
   const outer = size + pad * 2;
   const c = outer / 2;
   const ringR = size / 2 + pad * 0.48;
@@ -62,7 +67,7 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
   // Flammes : réparties autour de la photo, plus hautes sur le dessus, décalées dans le temps
   const flames = useMemo(() => {
     const out: { key: string; x: number; y: number; w: number; h: number; dur: number; delay: number; layer: 'outer' | 'inner' }[] = [];
-    const n = 18;
+    const n = small ? 12 : 18;
     for (let i = 0; i < n; i++) {
       const a = (i / n) * Math.PI * 2 - Math.PI / 2 + (i % 2 ? 0.09 : 0);
       const up = Math.max(0, -Math.sin(a)); // 1 en haut, 0 sur les côtés et en bas
@@ -86,11 +91,11 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
       }
     }
     return out;
-  }, [size, pad, c]);
+  }, [size, pad, c, small]);
 
   // Flammes DEVANT la photo (fondateur 2026-12-21 : « ça doit brûler un peu devant aussi… je dis bien un peu ») :
   // quelques petites langues bleues qui partent du bord de la photo, sur les côtés et en bas, jamais sur le visage
-  const frontFlames = useMemo(() => [-0.2, 0.02, 0.24, 0.5, 0.76, 0.98, 1.2].map((t, i) => {
+  const frontFlames = useMemo(() => (small ? [-0.2, 0.24, 0.5, 0.76, 1.2] : [-0.2, 0.02, 0.24, 0.5, 0.76, 0.98, 1.2]).map((t, i) => {
     const a = t * Math.PI;
     const low = Math.max(0, Math.sin(a)); // en bas : plus petites
     const w = pad * (1.05 - low * 0.25);
@@ -104,7 +109,7 @@ export const AvatarFrameWrapper: React.FC<AvatarFrameWrapperProps> = ({ frameId,
       dur: 1.05 + (i % 3) * 0.16,
       delay: -i * 0.29,
     };
-  }), [size, pad, c]);
+  }), [size, pad, c, small]);
 
   const embers = useMemo(() => Array.from({ length: 7 }, (_, i) => {
     const a = -Math.PI / 2 + (i - 3) * 0.42;

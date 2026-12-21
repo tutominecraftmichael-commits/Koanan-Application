@@ -11,6 +11,7 @@ import { X } from 'lucide-react';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { AvatarFrameWrapper } from './AvatarFrameWrapper';
 import { LeagueRowBackdrop } from './LeagueRowBackdrop';
+import { LeagueAvatar } from './LeagueAvatar';
 import { ProfileBackdrop, ProfileTitleBadge } from './ProfileCosmetics';
 import type { CosmeticSlot, ProfileBackgroundId, ProfileFrameId, ProfileTitleId } from './eventConfig';
 
@@ -89,30 +90,44 @@ export const CosmeticPreviewSheet: React.FC<{
           </div>
         </div>
 
-        {/* Dans la ligue : sa ligne avec le fond, vue par tous les élèves du groupe */}
-        {slot === 'background' && look.background && (
+        {/* Dans la ligue : sa ligne avec son cadre et son fond, vue par tous les élèves du groupe */}
+        {(slot === 'background' || slot === 'equipped') && (
           <>
             <p className="m-0 mt-4 text-[13px] font-black text-slate-700 dark:text-slate-200">Dans la ligue</p>
             <ol className="m-0 mt-2 list-none divide-y divide-slate-100 overflow-hidden rounded-2xl border border-slate-200 p-0 dark:divide-white/[0.06] dark:border-white/10">
               <GhostRow rank={2} />
-              {/* data-contrast-skip : le fond est un dessin, le garde-fou de contraste croirait le texte blanc sur fond clair */}
-              <li data-contrast-skip="" className="keep-dark relative flex items-center gap-3 overflow-hidden px-3.5 py-2.5">
-                <LeagueRowBackdrop id={look.background} />
-                <span aria-hidden="true" className="pointer-events-none absolute inset-0 border-2 border-sky-300" />
-                <span className="relative w-6 text-center text-[15px] font-semibold tabular-nums text-emerald-300" style={{ textShadow: '0 1px 2px rgba(0,0,0,.8)' }}>3</span>
-                <span className="relative shrink-0"><ProfilePhoto name={studentName} src={photoSrc} size={40} /></span>
-                <span className="relative min-w-0 flex-1" style={{ textShadow: '0 1px 3px rgba(0,0,0,.85)' }}>
-                  <span className="block truncate text-[15px] font-medium text-white">{studentName} (moi)</span>
-                  <span className="block truncate text-[12px] text-slate-100">Ta ligne dans le classement</span>
-                </span>
-                <span aria-hidden="true" className="relative h-3 w-12 shrink-0 rounded bg-white/45" />
-              </li>
+              {look.background ? (
+                // data-contrast-skip : le fond est un dessin, le garde-fou de contraste croirait le texte blanc sur fond clair
+                <li data-contrast-skip="" className="keep-dark relative flex items-center gap-3 px-3.5 py-2.5">
+                  <LeagueRowBackdrop id={look.background} />
+                  <span aria-hidden="true" className="pointer-events-none absolute inset-0 border-2 border-sky-300" />
+                  <span className="relative w-6 text-center text-[15px] font-semibold tabular-nums text-emerald-300" style={{ textShadow: '0 1px 2px rgba(0,0,0,.8)' }}>3</span>
+                  <span className="relative shrink-0"><LeagueAvatar name={studentName} src={photoSrc} frame={look.frame} /></span>
+                  <span className="relative min-w-0 flex-1" style={{ textShadow: '0 1px 3px rgba(0,0,0,.85)' }}>
+                    <span className="block truncate text-[15px] font-medium text-white">{studentName} (moi)</span>
+                    <span className="block truncate text-[12px] text-slate-100">Ta ligne dans le classement</span>
+                  </span>
+                  <span aria-hidden="true" className="relative h-3 w-12 shrink-0 rounded bg-white/45" />
+                </li>
+              ) : (
+                <li className="relative flex items-center gap-3 bg-blue-50 px-3.5 py-2.5 dark:bg-blue-500/10">
+                  <span className="w-6 text-center text-[15px] font-semibold tabular-nums text-emerald-700 dark:text-emerald-400">3</span>
+                  <span className="relative shrink-0"><LeagueAvatar name={studentName} src={photoSrc} frame={look.frame} /></span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-[15px] font-medium text-slate-900 dark:text-slate-100">{studentName} (moi)</span>
+                    <span className="block truncate text-[12px] text-slate-500 dark:text-slate-400">Ta ligne dans le classement</span>
+                  </span>
+                  <span aria-hidden="true" className="h-3 w-12 shrink-0 rounded bg-blue-200/70 dark:bg-blue-400/20" />
+                </li>
+              )}
               <GhostRow rank={4} />
             </ol>
-            <p className="m-0 mt-1.5 text-[12px] text-slate-500 dark:text-slate-400">Tous les élèves de ton groupe voient ce fond sur ta ligne.</p>
+            <p className="m-0 mt-1.5 text-[12px] text-slate-500 dark:text-slate-400">
+              {slot === 'background' ? 'Tous les élèves de ton groupe voient ce fond sur ta ligne.' : 'Tous les élèves de ton groupe voient ce cadre autour de ta photo.'}
+            </p>
           </>
         )}
-        {slot !== 'background' && (
+        {slot === 'title' && (
           <p className="m-0 mt-2 text-[12px] text-slate-500 dark:text-slate-400">Les autres élèves le voient quand ils ouvrent ton profil.</p>
         )}
 
