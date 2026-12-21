@@ -5,7 +5,7 @@
  * La fiche publique d'un élève (ligue, liste d'amis) est ici aussi.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, BarChart3, Camera, Check, ChevronRight, Copy, CreditCard, Moon, Search, Settings, Settings2, Shield, Sun, Trophy, UserCheck, UserPlus, Users, X } from 'lucide-react';
+import { ArrowLeft, BarChart3, Camera, Check, ChevronRight, Copy, CreditCard, LayoutGrid, Moon, Search, Settings, Settings2, Shield, Sun, Trophy, UserCheck, UserPlus, Users, X } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { resizeImageToAvatar } from '../../lib/avatar';
 import { ProfilePhoto } from './ProfilePhoto';
@@ -378,9 +378,11 @@ export interface ProfilePageProps {
   onOpenStats?: () => void;
   onOpenSubjectSettings?: () => void;
   /** Ouvrir directement un écran (ex. « Ajouter des amis » depuis la cloche) */
-  initialScreen?: 'menu' | 'friends' | 'privacy';
+  initialScreen?: 'menu' | 'friends' | 'privacy' | 'widgets';
   /** Carte « La Positivité — Lien Parents » (étape 3), affichée dans le menu */
   parentCard?: React.ReactNode;
+  /** Écran « Widgets & Rappels » (KONAN & KONÉ 2×2 / 4×2) */
+  widgetPanel?: React.ReactNode;
 }
 
 export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
@@ -390,7 +392,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
     onOpenLeague, onOpenStats, onOpenSubjectSettings, divisionName,
   } = props;
   const { toggleTheme, isLight } = useTheme();
-  const [screen, setScreen] = useState<'menu' | 'friends' | 'privacy'>(props.initialScreen || 'menu');
+  const [screen, setScreen] = useState<'menu' | 'friends' | 'privacy' | 'widgets'>(props.initialScreen || 'menu');
   const [openCard, setOpenCard] = useState<string | null>(null);
   const [search, setSearch] = useState('');
   const [searchCard, setSearchCard] = useState<FriendCard | null>(null);
@@ -543,7 +545,9 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
             <button type="button" onClick={() => setScreen('menu')} aria-label="Retour" className="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 flex items-center justify-center cursor-pointer">
               <ArrowLeft className="w-5 h-5 text-slate-700 dark:text-slate-200" />
             </button>
-            <span className="text-[15px] font-extrabold text-slate-900 dark:text-white">{screen === 'friends' ? 'Mes amis' : 'Confidentialité'}</span>
+            <span className="text-[15px] font-extrabold text-slate-900 dark:text-white">
+              {screen === 'friends' ? 'Mes amis' : screen === 'widgets' ? 'Widgets & Rappels' : 'Confidentialité'}
+            </span>
             <span className="w-10" />
           </div>
         )}
@@ -592,6 +596,14 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                 detail={<span className="text-xs font-bold text-slate-500 dark:text-slate-400">{friendsCount} {friendsCount === 1 ? 'ami' : 'amis'}</span>}
                 onClick={() => setScreen('friends')}
               />
+              {props.widgetPanel && (
+                <MenuItem
+                  icon={<LayoutGrid className="w-[18px] h-[18px]" />}
+                  label="Widgets & Rappels"
+                  detail={<span className="text-xs font-semibold text-blue-600 dark:text-sky-400">2×2 • 4×2</span>}
+                  onClick={() => setScreen('widgets')}
+                />
+              )}
               <MenuItem
                 icon={<Shield className="w-[18px] h-[18px]" />}
                 label="Confidentialité"
@@ -786,6 +798,8 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
             </button>
           </div>
         )}
+
+        {screen === 'widgets' && props.widgetPanel}
       </div>
 
       {openCard && <PublicProfileSheet konanId={openCard} onClose={() => setOpenCard(null)} onChanged={changed} />}

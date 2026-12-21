@@ -91,12 +91,16 @@ import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage'
 import {
   computeWidgetSnapshot,
   hoursSinceLastWidgetActivity,
+  KonanWidgetCard,
   readWidgetEnabled,
   readWidgetLayoutPreference,
   recordWidgetLessonActivity,
   saveWidgetSnapshot,
   shouldShowPostLessonWidgetPrompt,
+  WIDGET_SNAPSHOT_EVENT,
   WidgetPermissionModal,
+  WidgetSettingsPanel,
+  type WidgetLayoutPreference,
 } from './components/konan-widgets';
 import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
@@ -262,8 +266,10 @@ export function App() {
   const [isAcademicGoalModalOpen, setIsAcademicGoalModalOpen] = useState(false);
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
-  const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy'>(null);
+  const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy' | 'widgets'>(null);
   const [widgetPromptOpen, setWidgetPromptOpen] = useState(false);
+  const [widgetEnabled, setWidgetEnabled] = useState<boolean>(() => readWidgetEnabled());
+  const [widgetLayoutMode, setWidgetLayoutMode] = useState<WidgetLayoutPreference>(() => readWidgetLayoutPreference());
   const widgetAutoAskedRef = useRef(false);
   // « La Positivité » (étape 3) : après un check-in difficile, « Inviter mes parents » ouvre le Profil sur la carte
   useEffect(() => {
@@ -983,32 +989,40 @@ export function App() {
   const widgetDailyGoalPercent = candle.litToday ? Math.min(100, Math.max(50, candle.level * 34)) : 0;
   const widgetLessonsRemaining = candle.litToday ? Math.max(0, 2 - candle.subjectsToday) : 2;
 
-  useEffect(() => {
-    const snap = computeWidgetSnapshot({
-      streakDays: candle.streak,
-      dailyGoalPercent: widgetDailyGoalPercent,
-      lessonsRemainingToday: widgetLessonsRemaining,
-      hoursSinceLastSession: hoursSinceLastWidgetActivity(),
-      resumeLesson: widgetResumeLesson,
-      enabled: readWidgetEnabled(),
-      layoutPreference: readWidgetLayoutPreference(),
-    });
-    saveWidgetSnapshot(snap);
-  }, [candle.streak, widgetDailyGoalPercent, widgetLessonsRemaining, widgetResumeLesson]);
+  const currentWidgetSnapshot = useMemo(() => computeWidgetSnapshot({
+    streakDays: candle.streak,
+    dailyGoalPercent: widgetDailyGoalPercent,
+    lessonsRemainingToday: widgetLessonsRemaining,
+    hoursSinceLastSession: hoursSinceLastWidgetActivity(),
+    resumeLesson: widgetResumeLesson,
+    enabled: widgetEnabled,
+    layoutPreference: widgetLayoutMode,
+  }), [candle.streak, widgetDailyGoalPercent, widgetLessonsRemaining, widgetResumeLesson, widgetEnabled, widgetLayoutMode]);
 
-  // Demande automatique à l'arrivée sur l'app si l'utilisateur n'a pas encore activé ni refusé
+  useEffect(() => {
+    saveWidgetSnapshot(currentWidgetSnapshot);
+  }, [currentWidgetSnapshot]);
+
+  // Synchronise en temps réel si l'utilisateur change le switch ou le format dans Profil → Widgets
+  useEffect(() => {
+    const syncFromEvent = () => {
+      setWidgetEnabled(readWidgetEnabled());
+      setWidgetLayoutMode(readWidgetLayoutPreference());
+    };
+    window.addEventListener(WIDGET_SNAPSHOT_EVENT, syncFromEvent);
+    return () => window.removeEventListener(WIDGET_SNAPSHOT_EVENT, syncFromEvent);
+  }, []);
+
+  // Demande automatique à l'arrivée pour TOUT utilisateur qui n'a pas encore activé le widget (ni cliqué Plus tard)
   useEffect(() => {
     if (widgetAutoAskedRef.current) return;
     if (!state.userAccount?.isLoggedIn || state.isDemoMode) return;
     if (activeView !== 'dashboard' && activeView !== 'matieres') return;
-    if (!shouldShowPostLessonWidgetPrompt()) return;
-    if (typeof window !== 'undefined' && 'Notification' in window && Notification.permission === 'granted') {
-      return;
-    }
+    if (widgetEnabled || !shouldShowPostLessonWidgetPrompt()) return;
     widgetAutoAskedRef.current = true;
-    const timer = window.setTimeout(() => setWidgetPromptOpen(true), 1200);
+    const timer = window.setTimeout(() => setWidgetPromptOpen(true), 900);
     return () => window.clearTimeout(timer);
-  }, [activeView, state.userAccount?.isLoggedIn, state.isDemoMode]);
+  }, [activeView, state.userAccount?.isLoggedIn, state.isDemoMode, widgetEnabled]);
 
   const handleRequestWidgetNotifications = useCallback(async (): Promise<{ ok: boolean; note?: string }> => {
     if (typeof window === 'undefined' || !('Notification' in window)) {
@@ -3305,30 +3319,42 @@ export function App() {
               )
             )}
 
-            {/* KONAN V2 : Accueil = chapitre en cours + chemin des mini-leçons + KONAN */}
+            {/* KONAN V2 : Accueil = widget actif (si activé) + chapitre en cours + chemin des mini-leçons + KONAN */}
             {activeView === 'dashboard' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
-              <HomeV2
-                userId={state.userAccount?.googleId || 'local_student'}
-                grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-                studentName={effectiveStudentName}
-                onLaunchLesson={handleLaunchMapLesson}
-                onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
-                onToast={(m) => showToast(m, 4000)}
-                subjects={state.subjects}
-                classSlots={state.classSlots}
-                onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
-                onOpenHomework={openHomeworkPage}
-                classLabel={effectiveClassLabel}
-                onOpenSchedule={() => setActiveView('schedule')}
-                rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
-                planTier={effectivePlanTier}
-                league={leagueBoard?.eligible ? (() => {
-                  const me = leagueBoard.rows.find((r) => r.me);
-                  return { divisionName: leagueBoard.divisionName, rank: me?.rank ?? null, size: leagueBoard.rows.length };
-                })() : null}
-                onOpenLeague={() => setActiveView('league')}
-                onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
-              />
+              <>
+                {widgetEnabled && (
+                  <div className={`mx-auto mb-4 px-1 ${currentWidgetSnapshot.currentWidget.format === 'square_2x2' ? 'max-w-[230px]' : 'max-w-xl'}`}>
+                    <KonanWidgetCard
+                      widget={currentWidgetSnapshot.currentWidget}
+                      streakDays={currentWidgetSnapshot.streakDays}
+                      progressPercent={currentWidgetSnapshot.resumeLesson?.progressPercent}
+                      onAction={() => setActiveView('matieres')}
+                    />
+                  </div>
+                )}
+                <HomeV2
+                  userId={state.userAccount?.googleId || 'local_student'}
+                  grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+                  studentName={effectiveStudentName}
+                  onLaunchLesson={handleLaunchMapLesson}
+                  onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
+                  onToast={(m) => showToast(m, 4000)}
+                  subjects={state.subjects}
+                  classSlots={state.classSlots}
+                  onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
+                  onOpenHomework={openHomeworkPage}
+                  classLabel={effectiveClassLabel}
+                  onOpenSchedule={() => setActiveView('schedule')}
+                  rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
+                  planTier={effectivePlanTier}
+                  league={leagueBoard?.eligible ? (() => {
+                    const me = leagueBoard.rows.find((r) => r.me);
+                    return { divisionName: leagueBoard.divisionName, rank: me?.rank ?? null, size: leagueBoard.rows.length };
+                  })() : null}
+                  onOpenLeague={() => setActiveView('league')}
+                  onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
+                />
+              </>
             )}
 
             {/* KONAN V2 : Matières (cartes, maîtrise en %, chapitres et mini-leçons) */}
@@ -3865,15 +3891,30 @@ export function App() {
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
             <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
+          widgetPanel={(
+            <WidgetSettingsPanel
+              streakDays={candle.streak}
+              dailyGoalPercent={widgetDailyGoalPercent}
+              lessonsRemainingToday={widgetLessonsRemaining}
+              resumeLesson={widgetResumeLesson}
+              onRequestNotifications={handleRequestWidgetNotifications}
+              onWidgetAction={() => { setProfileScreen(null); setActiveView('matieres'); }}
+            />
+          )}
         />
       )}
 
-      {/* Demande automatique à l'arrivée sur l'app : activer les rappels KONAN & KONÉ en 1 clic */}
+      {/* Demande automatique à l'arrivée sur l'app : activer le widget KONAN & KONÉ en 1 clic */}
       <WidgetPermissionModal
         isOpen={widgetPromptOpen}
         onClose={() => setWidgetPromptOpen(false)}
         streakDays={candle.streak}
+        previewWidget={currentWidgetSnapshot.currentWidget}
         onRequestNotifications={handleRequestWidgetNotifications}
+        onEnabled={() => {
+          setWidgetEnabled(true);
+          showToast('Widget KONAN & KONÉ activé sur ton accueil !', 4000);
+        }}
       />
 
       {/* « La Positivité » (étape 3) : encouragements des parents (bandeau 4 s, cloche) */}
