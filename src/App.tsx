@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useMemo, useCallback, Suspense, startTransition } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef, useMemo, useCallback, Suspense, startTransition } from 'react';
 import { GraduationCap } from 'lucide-react';
 import type { AppState } from './services/storage';
 import {
@@ -104,6 +104,7 @@ import {
   type TutorStatus,
 } from './services/tutorApi';
 import { LeaguePage } from './features/gamification/LeagueView';
+import { LeagueClimb, computeLeagueClimb, type LeagueClimbData } from './features/gamification/LeagueClimb';
 import { nextNameChangeAt } from '../api/_nameRules.js';
 import { leagueAvatarOf } from './lib/gamification/leagueAvatar';
 import { getDisplayAvatar } from './lib/avatar';
@@ -1006,7 +1007,8 @@ export function App() {
   const pendingCount = state.gamification?.pendingEvents?.length || 0;
   useEffect(() => {
     if (!gamificationEnabled) return;
-    const first = setTimeout(syncLeague, pendingCount ? 1500 : 3000);
+    // Gain d'XP juste après une leçon (devoir, chrono) : vite, pour que la montée au classement suive aussitôt
+    const first = setTimeout(syncLeague, pendingCount ? (inSessionView ? 1500 : 300) : 3000);
     // Seulement appli visible : la ligue montre « en ligne » (point vert) à partir de ces synchronisations
     const every = setInterval(() => { if (document.visibilityState === 'visible') syncLeague(); }, 2 * 60 * 1000);
     const onVisible = () => { if (document.visibilityState === 'visible') syncLeague(); };
@@ -1016,7 +1018,37 @@ export function App() {
       clearInterval(every);
       document.removeEventListener('visibilitychange', onVisible);
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [gamificationEnabled, syncLeague, pendingCount]);
+
+  // Montée au classement (fondateur, 2026-12-21) : à la fin d'une leçon, si l'élève a dépassé des adversaires,
+  // on montre le classement (sa ligne monte au-dessus d'eux) AVANT l'accueil.
+  // - climbBaseRef : le classement d'avant, retenu au premier gain d'XP de la leçon ;
+  // - à la sortie de la leçon, dès que le serveur a compté les gains, on compare avec le nouveau classement.
+  const [leagueClimb, setLeagueClimb] = useState<LeagueClimbData | null>(null);
+  const climbBaseRef = useRef<LeagueBoard | null>(null);
+  const leftSessionAtRef = useRef(0);
+  const prevPendingRef = useRef(pendingCount);
+  const wasInSessionRef = useRef(inSessionView);
+  useLayoutEffect(() => {
+    if (wasInSessionRef.current && !inSessionView) leftSessionAtRef.current = Date.now();
+    wasInSessionRef.current = inSessionView;
+  }, [inSessionView]);
+  useLayoutEffect(() => {
+    const grew = pendingCount > prevPendingRef.current;
+    prevPendingRef.current = pendingCount;
+    const justLeft = Date.now() - leftSessionAtRef.current < 5000;
+    if (grew && !climbBaseRef.current && leagueBoard?.eligible && (inSessionView || justLeft)) climbBaseRef.current = leagueBoard;
+  }, [pendingCount, inSessionView, leagueBoard]);
+  useLayoutEffect(() => {
+    const base = climbBaseRef.current;
+    if (!base || inSessionView || pendingCount > 0 || !leagueBoard || leagueBoard === base) return;
+    climbBaseRef.current = null;
+    // Trop tard (pas de connexion pendant longtemps) : on ne surgit pas au milieu d'autre chose
+    if (Date.now() - leftSessionAtRef.current > 20000) return;
+    const climb = computeLeagueClimb(base, leagueBoard);
+    if (climb) setLeagueClimb(climb);
+  }, [inSessionView, pendingCount, leagueBoard]);
 
   // Abonnement payé (étape 4) : voir subscriptionInfo / paidMode / serverTier plus haut.
   const [subscriptionLoading, setSubscriptionLoading] = useState(false);
@@ -3690,6 +3722,8 @@ export function App() {
 
       {/* KONAN V2 : animation centrée quand la bougie bleue change d'état */}
       <CandleCelebration />
+      {/* Montée au classement après une leçon : par-dessus l'accueil (et les quêtes du jour), avant de les voir */}
+      {leagueClimb && <LeagueClimb data={leagueClimb} onClose={() => setLeagueClimb(null)} />}
       {/* Lot E : suggestion de pause après 45 min de travail continu (ou erreurs en série tard le soir) */}
       {(state.userAccount?.isLoggedIn || state.isDemoMode) && (
         <BreakSuggestion
