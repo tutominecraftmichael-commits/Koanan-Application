@@ -22,7 +22,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "order": 1,
       "title": "Analyser le sujet",
       "summary": "Distinguer l'information et la consigne, puis comprendre le sujet pour dégager sa problématique.",
-      "conceptExplanation": "La dissertation littéraire est un sujet de réflexion qui porte sur un problème d'ordre littéraire touchant à la poésie, au théâtre, au roman.\nL'analyse du sujet consiste à distinguer, dans un premier temps, les différentes parties du sujet : l'information et la consigne. L'information est la partie du sujet qui contient le thème à développer et la thèse de l'auteur. La consigne est la tâche à accomplir : elle permet de choisir le type de plan à adopter dans le développement.\nPour comprendre le sujet, il faut déterminer le thème abordé à partir de l'analyse de l'information, identifier les mots ou expressions clés puis les expliquer en contexte, reformuler le sujet, et poser le problème que soulève le sujet, c'est-à-dire la problématique.\nDans le sujet 1, tiré de L'extase matérielle de Jean Marie Le Clézio (1967), l'information est « l'écrivain est celui qui montre du doigt une parcelle du monde » : le thème est la fonction de l'écrivain, et la thèse est que l'écrivain montre du doigt une parcelle du monde.",
+      "conceptExplanation": "La dissertation littéraire est un sujet de réflexion qui porte sur un problème d'ordre littéraire touchant à la poésie, au théâtre, au roman.\nL'analyse du sujet consiste à distinguer, dans un premier temps, les différentes parties du sujet : l'information et la consigne. L'information est la partie du sujet qui contient le thème à développer et la thèse de l'auteur. La consigne est la tâche à accomplir : elle permet de choisir le type de plan à adopter dans le développement.\nPour comprendre le sujet, il faut déterminer le thème abordé à partir de l'analyse de l'information, identifier les mots ou expressions clés puis les expliquer en contexte, reformuler le sujet, et poser le problème que soulève le sujet, c'est-à-dire la problématique.\nDans le sujet de Le Clézio, tiré de L'extase matérielle de Jean Marie Le Clézio (1967), l'information est « l'écrivain est celui qui montre du doigt une parcelle du monde » : le thème est la fonction de l'écrivain, et la thèse est que l'écrivain montre du doigt une parcelle du monde.",
       "keyRule": "Avant toute recherche d'idées, distingue l'information et la consigne, explique les mots clés, reformule le sujet et pose la problématique.",
       "formulas": [],
       "workedExample": {
@@ -44,7 +44,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "stepTitle": "L'information du sujet",
           "stepTheme": "L'information du sujet",
           "stepBadge": "L'information du sujet",
-          "paragraphText": "• Information : partie du sujet qui contient le thème à développer et la thèse de l'auteur.\nDans le sujet 1, l'information est « l'écrivain est celui qui montre du doigt une parcelle du monde ».",
+          "paragraphText": "• Information : partie du sujet qui contient le thème à développer et la thèse de l'auteur.\nDans le sujet de Le Clézio, l'information est « l'écrivain est celui qui montre du doigt une parcelle du monde ».",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q1",
             "type": "fill_words",
@@ -84,11 +84,11 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Expliquer les mots clés en contexte",
           "stepTheme": "Expliquer les mots clés en contexte",
           "stepBadge": "Expliquer les mots clés en contexte",
-          "paragraphText": "Méthode : identifier les mots ou expressions clés du sujet, puis les expliquer en contexte.\nDans le sujet 1 : l'écrivain est la personne qui écrit des œuvres littéraires ; montrer du doigt signifie présenter, exposer, dénoncer une situation ; une parcelle du monde désigne certains aspects, certaines réalités de la société.",
+          "paragraphText": "Méthode : identifier les mots ou expressions clés du sujet, puis les expliquer en contexte.\nDans le sujet de Le Clézio (« l'écrivain est celui qui montre du doigt une parcelle du monde ») : l'écrivain est la personne qui écrit des œuvres littéraires ; montrer du doigt signifie présenter, exposer, dénoncer une situation ; une parcelle du monde désigne certains aspects, certaines réalités de la société.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q3",
             "type": "true_false",
-            "prompt": "Dans un sujet de Le Clézio sur le rôle de l'écrivain, « montrer du doigt » signifie présenter, exposer, dénoncer une situation.",
+            "prompt": "Dans le sujet « L'écrivain est celui qui montre du doigt une parcelle du monde » (Jean Marie Le Clézio), « montrer du doigt » signifie présenter, exposer, dénoncer une situation.",
             "options": [
               "Vrai",
               "Faux"
@@ -107,7 +107,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q4",
             "type": "mcq",
-            "prompt": "La reformulation du sujet 1 de Le Clézio, selon la leçon, est :",
+            "prompt": "Sujet : « L'écrivain est celui qui montre du doigt une parcelle du monde » (Jean Marie Le Clézio, L'extase matérielle, 1967). Quelle est la bonne reformulation de ce sujet ?",
             "options": [
               "Le rôle de l'écrivain est de mettre à nu certaines réalités sociales",
               "Lire les romans procure du plaisir",
@@ -128,7 +128,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q5",
             "type": "mcq",
-            "prompt": "Laquelle de ces parties est la consigne du sujet 2 de Georges Sand ?",
+            "prompt": "Sujet : « Lire les romans, c'est apprendre à se donner du plaisir » (Georges Sand). Expliquez et discutez cette affirmation. Laquelle de ces parties est la consigne ?",
             "options": [
               "« Lire les romans, c'est apprendre à se donner du plaisir »",
               "Le Roman, Édition du Seuil, 1971",
@@ -142,14 +142,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le sujet 2 de Georges Sand analysé",
-          "stepTheme": "Le sujet 2 de Georges Sand analysé",
-          "stepBadge": "Le sujet 2 de Georges Sand analysé",
-          "paragraphText": "Exemple d'application donné dans la leçon : pour le sujet 2, l'information est « Lire les romans, c'est apprendre à se donner du plaisir ».\nLes mots clés y sont expliqués : le roman est une œuvre d'imagination constituée par un récit en prose d'une certaine longueur ; le plaisir est un sentiment, une sensation agréable, un divertissement. Problématique : en quoi la lecture d'un roman procure-t-elle du plaisir au lecteur ? Le roman n'a-t-il pas d'autres effets sur le lecteur ?",
+          "stepTitle": "Le sujet de Georges Sand analysé",
+          "stepTheme": "Le sujet de Georges Sand analysé",
+          "stepBadge": "Le sujet de Georges Sand analysé",
+          "paragraphText": "Exemple d'application donné dans la leçon : pour le sujet de Georges Sand, l'information est « Lire les romans, c'est apprendre à se donner du plaisir ».\nLes mots clés y sont expliqués : le roman est une œuvre d'imagination constituée par un récit en prose d'une certaine longueur ; le plaisir est un sentiment, une sensation agréable, un divertissement. Problématique : en quoi la lecture d'un roman procure-t-elle du plaisir au lecteur ? Le roman n'a-t-il pas d'autres effets sur le lecteur ?",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q6",
             "type": "mcq",
-            "prompt": "Dans le sujet de Georges Sand, le mot « plaisir » est expliqué comme :",
+            "prompt": "Dans le sujet « Lire les romans, c'est apprendre à se donner du plaisir » (Georges Sand), le mot « plaisir » s'explique comme :",
             "options": [
               "Une œuvre d'imagination en prose",
               "Un sentiment, une sensation agréable, un divertissement",
@@ -157,7 +157,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
               "Une parcelle du monde"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'explication en contexte du mot clé « plaisir » dans l'application de la leçon sur le sujet 2."
+            "explanation": "En contexte, le plaisir est un sentiment, une sensation agréable, un divertissement : c'est ce que la lecture des romans procure selon Georges Sand."
           }
         },
         {
@@ -221,7 +221,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q3",
           "type": "true_false",
-          "prompt": "Dans un sujet de Le Clézio sur le rôle de l'écrivain, « montrer du doigt » signifie présenter, exposer, dénoncer une situation.",
+          "prompt": "Dans le sujet « L'écrivain est celui qui montre du doigt une parcelle du monde » (Jean Marie Le Clézio), « montrer du doigt » signifie présenter, exposer, dénoncer une situation.",
           "options": [
             "Vrai",
             "Faux"
@@ -232,7 +232,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q4",
           "type": "mcq",
-          "prompt": "La reformulation du sujet 1 de Le Clézio, selon la leçon, est :",
+          "prompt": "Sujet : « L'écrivain est celui qui montre du doigt une parcelle du monde » (Jean Marie Le Clézio, L'extase matérielle, 1967). Quelle est la bonne reformulation de ce sujet ?",
           "options": [
             "Le rôle de l'écrivain est de mettre à nu certaines réalités sociales",
             "Lire les romans procure du plaisir",
@@ -245,7 +245,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q5",
           "type": "mcq",
-          "prompt": "Laquelle de ces parties est la consigne du sujet 2 de Georges Sand ?",
+          "prompt": "Sujet : « Lire les romans, c'est apprendre à se donner du plaisir » (Georges Sand). Expliquez et discutez cette affirmation. Laquelle de ces parties est la consigne ?",
           "options": [
             "« Lire les romans, c'est apprendre à se donner du plaisir »",
             "Le Roman, Édition du Seuil, 1971",
@@ -258,7 +258,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q6",
           "type": "mcq",
-          "prompt": "Dans le sujet de Georges Sand, le mot « plaisir » est expliqué comme :",
+          "prompt": "Dans le sujet « Lire les romans, c'est apprendre à se donner du plaisir » (Georges Sand), le mot « plaisir » s'explique comme :",
           "options": [
             "Une œuvre d'imagination en prose",
             "Un sentiment, une sensation agréable, un divertissement",
@@ -266,7 +266,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
             "Une parcelle du monde"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'explication en contexte du mot clé « plaisir » dans l'application de la leçon sur le sujet 2."
+          "explanation": "En contexte, le plaisir est un sentiment, une sensation agréable, un divertissement : c'est ce que la lecture des romans procure selon Georges Sand."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_relier",
@@ -299,7 +299,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "order": 2,
       "title": "Rechercher les idées",
       "summary": "Trouver, pêle-mêle, les arguments et les exemples qui répondent au problème posé par le sujet.",
-      "conceptExplanation": "La recherche des idées consiste à trouver des arguments pêle-mêle qui répondent au problème posé par le sujet. Cette étape se fait sans que les idées ne soient ordonnées.\nPour éviter de faire un hors-sujet, il faut se rappeler la thèse, la problématique du sujet et le champ de recherche des idées. En fonction de l'orientation — champ de recherche des exemples : roman, poésie, théâtre ou même la littérature — il faut se rappeler les œuvres lues ou étudiées qui traitent du problème relevé dans l'analyse du sujet.\nPour le sujet 1, la leçon trouve notamment : l'écrivain expose des aspects néfastes des pratiques socio-culturelles (Rebelle de Fatou Keïta, dénonciation de l'excision) ; il est le défenseur des victimes de discriminations ou d'injustices sociales (Le vieux nègre et la médaille de Ferdinand Oyono, à travers Méka) ; il dénonce les abus des pouvoirs politiques (Les Châtiments de Victor Hugo) ; il dénonce les travers sociaux (Dom Juan de Molière et le libertinage des nobles).",
+      "conceptExplanation": "La recherche des idées consiste à trouver des arguments pêle-mêle qui répondent au problème posé par le sujet. Cette étape se fait sans que les idées ne soient ordonnées.\nPour éviter de faire un hors-sujet, il faut se rappeler la thèse, la problématique du sujet et le champ de recherche des idées. En fonction de l'orientation — champ de recherche des exemples : roman, poésie, théâtre ou même la littérature — il faut se rappeler les œuvres lues ou étudiées qui traitent du problème relevé dans l'analyse du sujet.\nPour le sujet de Le Clézio, la leçon trouve notamment : l'écrivain expose des aspects néfastes des pratiques socio-culturelles (Rebelle de Fatou Keïta, dénonciation de l'excision) ; il est le défenseur des victimes de discriminations ou d'injustices sociales (Le vieux nègre et la médaille de Ferdinand Oyono, à travers Méka) ; il dénonce les abus des pouvoirs politiques (Les Châtiments de Victor Hugo) ; il dénonce les travers sociaux (Dom Juan de Molière et le libertinage des nobles).",
       "keyRule": "Cherche les idées pêle-mêle, mais garde toujours sous les yeux la thèse, la problématique et le champ de recherche pour éviter le hors-sujet.",
       "formulas": [],
       "workedExample": {
@@ -382,11 +382,11 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Dénoncer les injustices : Oyono",
           "stepTheme": "Dénoncer les injustices : Oyono",
           "stepBadge": "Dénoncer les injustices : Oyono",
-          "paragraphText": "Exemple de la recherche pour le sujet 1 : l'écrivain est le défenseur des victimes de discriminations ou d'injustices sociales.\nIllustration : Le vieux nègre et la médaille de Ferdinand Oyono met à nu les injustices subies par les Noirs pendant la colonisation, à travers le personnage de Méka.",
+          "paragraphText": "Exemple de la recherche pour le sujet de Le Clézio : l'écrivain est le défenseur des victimes de discriminations ou d'injustices sociales.\nIllustration : Le vieux nègre et la médaille de Ferdinand Oyono met à nu les injustices subies par les Noirs pendant la colonisation, à travers le personnage de Méka.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q4",
             "type": "mcq",
-            "prompt": "Dans la recherche du sujet 1, Le vieux nègre et la médaille illustre :",
+            "prompt": "Pour expliquer l'affirmation de Le Clézio « L'écrivain est celui qui montre du doigt une parcelle du monde », on cite Le vieux nègre et la médaille de Ferdinand Oyono. Ce roman illustre :",
             "options": [
               "Le plaisir de lire un roman",
               "La défense des victimes de discriminations ou d'injustices sociales",
@@ -422,11 +422,11 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Rebelle et Dom Juan dans la recherche",
           "stepTheme": "Rebelle et Dom Juan dans la recherche",
           "stepBadge": "Rebelle et Dom Juan dans la recherche",
-          "paragraphText": "Deux autres idées trouvées pour le sujet 1 : l'écrivain expose les aspects néfastes des pratiques socio-culturelles, comme l'excision dénoncée dans Rebelle de Fatou Keïta.\nIl dénonce aussi les travers sociaux : Dom Juan de Molière expose le libertinage dont font preuve les nobles de la société française du XVIIe siècle.",
+          "paragraphText": "Deux autres idées trouvées pour le sujet de Le Clézio : l'écrivain expose les aspects néfastes des pratiques socio-culturelles, comme l'excision dénoncée dans Rebelle de Fatou Keïta.\nIl dénonce aussi les travers sociaux : Dom Juan de Molière expose le libertinage dont font preuve les nobles de la société française du XVIIe siècle.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q6",
             "type": "mcq",
-            "prompt": "Rebelle de Fatou Keïta est cité dans la recherche du sujet 1 pour :",
+            "prompt": "Pour expliquer l'affirmation de Le Clézio « L'écrivain est celui qui montre du doigt une parcelle du monde », on cite Rebelle de Fatou Keïta. Ce roman sert à illustrer :",
             "options": [
               "Le divertissement du lecteur",
               "L'expression de l'amour",
@@ -511,7 +511,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q4",
           "type": "mcq",
-          "prompt": "Dans la recherche du sujet 1, Le vieux nègre et la médaille illustre :",
+          "prompt": "Pour expliquer l'affirmation de Le Clézio « L'écrivain est celui qui montre du doigt une parcelle du monde », on cite Le vieux nègre et la médaille de Ferdinand Oyono. Ce roman illustre :",
           "options": [
             "Le plaisir de lire un roman",
             "La défense des victimes de discriminations ou d'injustices sociales",
@@ -535,7 +535,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q6",
           "type": "mcq",
-          "prompt": "Rebelle de Fatou Keïta est cité dans la recherche du sujet 1 pour :",
+          "prompt": "Pour expliquer l'affirmation de Le Clézio « L'écrivain est celui qui montre du doigt une parcelle du monde », on cite Rebelle de Fatou Keïta. Ce roman sert à illustrer :",
           "options": [
             "Le divertissement du lecteur",
             "L'expression de l'amour",
@@ -576,7 +576,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "order": 3,
       "title": "Élaborer un plan",
       "summary": "Regrouper les idées convergentes, les hiérarchiser et choisir le plan imposé par la consigne.",
-      "conceptExplanation": "Pour réussir l'élaboration du plan, il faut regrouper toutes les idées convergentes et trouver des titres correspondants. Il faut aussi hiérarchiser ces idées, c'est-à-dire les classer selon un ordre logique et d'importance.\nL'élaboration du plan est fonction du verbe de la consigne. En se référant à la consigne « expliquez et discutez », le plan qui s'impose est le plan dialectique. La thèse est la justification de la pensée de l'auteur ; l'antithèse présente les limites ou les insuffisances de la thèse.\nPour le sujet 1, la thèse — le rôle de l'écrivain consiste à dénoncer certaines tares sociales — se déploie sur les plans politique (mauvaise gouvernance, abus du pouvoir), social (inégalités, injustices), culturel (pratiques culturelles néfastes, désorganisation de la structure culturelle locale) et dans la critique des mœurs. Après la transition — peut-on confiner l'écrivain dans l'unique fonction de dénonciateur ? — l'antithèse présente les autres rôles assignés à l'écrivain : expression des sentiments personnels, divertissement, recherche du beau et de l'esthétique.",
+      "conceptExplanation": "Pour réussir l'élaboration du plan, il faut regrouper toutes les idées convergentes et trouver des titres correspondants. Il faut aussi hiérarchiser ces idées, c'est-à-dire les classer selon un ordre logique et d'importance.\nL'élaboration du plan est fonction du verbe de la consigne. En se référant à la consigne « expliquez et discutez », le plan qui s'impose est le plan dialectique. La thèse est la justification de la pensée de l'auteur ; l'antithèse présente les limites ou les insuffisances de la thèse.\nPour le sujet de Le Clézio, la thèse — le rôle de l'écrivain consiste à dénoncer certaines tares sociales — se déploie sur les plans politique (mauvaise gouvernance, abus du pouvoir), social (inégalités, injustices), culturel (pratiques culturelles néfastes, désorganisation de la structure culturelle locale) et dans la critique des mœurs. Après la transition — peut-on confiner l'écrivain dans l'unique fonction de dénonciateur ? — l'antithèse présente les autres rôles assignés à l'écrivain : expression des sentiments personnels, divertissement, recherche du beau et de l'esthétique.",
       "keyRule": "Regroupe les idées convergentes, hiérarchise-les, et laisse la consigne choisir le plan : « expliquez et discutez » impose le plan dialectique.",
       "formulas": [],
       "workedExample": {
@@ -637,7 +637,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Thèse et antithèse",
           "stepTheme": "Thèse et antithèse",
           "stepBadge": "Thèse et antithèse",
-          "paragraphText": "• Thèse : justification de la pensée de l'auteur.\n• Antithèse : partie qui présente les limites ou les insuffisances de la thèse.\nDans le sujet 1, la thèse soutient que l'écrivain dénonce des tares sociales ; l'antithèse présente ses autres rôles.",
+          "paragraphText": "• Thèse : justification de la pensée de l'auteur.\n• Antithèse : partie qui présente les limites ou les insuffisances de la thèse.\nDans le sujet de Le Clézio, la thèse soutient que l'écrivain dénonce des tares sociales ; l'antithèse présente ses autres rôles.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q3",
             "type": "fill_words",
@@ -675,14 +675,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La thèse du sujet 1 : dénoncer",
-          "stepTheme": "La thèse du sujet 1 : dénoncer",
-          "stepBadge": "La thèse du sujet 1 : dénoncer",
-          "paragraphText": "Exemple : la thèse du sujet 1 classe la dénonciation sur plusieurs plans.\n• Plan politique : mauvaise gouvernance (Tribaliques d'Henri Lopes), abus du pouvoir (Les Châtiments de Victor Hugo)\n• Plan social : inégalités (Ville cruelle d'Eza Boto), injustices (Le vieux nègre et la médaille)\n• Plan culturel : pratiques néfastes (Rebelle) et critique des mœurs (Dom Juan)",
+          "stepTitle": "La thèse du sujet de Le Clézio : dénoncer",
+          "stepTheme": "La thèse du sujet de Le Clézio : dénoncer",
+          "stepBadge": "La thèse du sujet de Le Clézio : dénoncer",
+          "paragraphText": "Exemple : la thèse du sujet de Le Clézio classe la dénonciation sur plusieurs plans.\n• Plan politique : mauvaise gouvernance (Tribaliques d'Henri Lopes), abus du pouvoir (Les Châtiments de Victor Hugo)\n• Plan social : inégalités (Ville cruelle d'Eza Boto), injustices (Le vieux nègre et la médaille)\n• Plan culturel : pratiques néfastes (Rebelle) et critique des mœurs (Dom Juan)",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q5",
             "type": "mcq",
-            "prompt": "Dans le plan de la thèse du sujet 1, Tribaliques d'Henri Lopes est rangé :",
+            "prompt": "Pour montrer que l'écrivain « montre du doigt une parcelle du monde » (Le Clézio), le plan de la thèse classe la dénonciation sur plusieurs plans. Où ranger Tribaliques d'Henri Lopes ?",
             "options": [
               "Dans la recherche du beau",
               "Dans le divertissement",
@@ -696,9 +696,9 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'antithèse du sujet 1 : d'autres rôles",
-          "stepTheme": "L'antithèse du sujet 1 : d'autres rôles",
-          "stepBadge": "L'antithèse du sujet 1 : d'autres rôles",
+          "stepTitle": "L'antithèse du sujet de Le Clézio : d'autres rôles",
+          "stepTheme": "L'antithèse du sujet de Le Clézio : d'autres rôles",
+          "stepBadge": "L'antithèse du sujet de Le Clézio : d'autres rôles",
           "paragraphText": "Exemple : après la transition « peut-on confiner l'écrivain dans l'unique fonction de dénonciateur ? », l'antithèse présente les autres rôles de l'écrivain.\n• Expression des sentiments personnels : l'amour (Phèdre de Racine, « À une passante » de Baudelaire), la haine (Les Frasques d'Ebinto)\n• Divertissement : comique et humour (L'Avare de Molière), évasion et rêve (L'Île aux trésors de Stevenson)\n• Recherche du beau et de l'esthétique : le style, la beauté typographique (Calligrammes d'Apollinaire)",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q6",
@@ -799,7 +799,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q5",
           "type": "mcq",
-          "prompt": "Dans le plan de la thèse du sujet 1, Tribaliques d'Henri Lopes est rangé :",
+          "prompt": "Pour montrer que l'écrivain « montre du doigt une parcelle du monde » (Le Clézio), le plan de la thèse classe la dénonciation sur plusieurs plans. Où ranger Tribaliques d'Henri Lopes ?",
           "options": [
             "Dans la recherche du beau",
             "Dans le divertissement",
@@ -851,7 +851,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "order": 4,
       "title": "Rédiger le développement",
       "summary": "Rédiger chaque idée en paragraphe argumentatif selon un schéma rigoureux, avec des transitions.",
-      "conceptExplanation": "La rédaction du développement demande beaucoup de rigueur. Chaque idée constitue une sous-partie du développement. Ce développement doit être présenté en paragraphes argumentatifs, et chaque paragraphe doit obéir au schéma suivant : présentation de l'idée directrice ; explication ou démonstration de l'idée directrice ; insertion et explication de l'exemple ; phrase conclusive et annonce de l'argument suivant.\nUne transition est nécessaire pour passer d'une grande partie du développement à une autre : elle consiste à résumer brièvement ce qui précède et à annoncer ce qui va suivre.\nLa rédaction collective de la leçon applique ce schéma au sujet 1 : au plan politique, la mauvaise gouvernance se reconnaît aux détournements des deniers publics et à la corruption (Tribaliques d'Henri Lopes, Les Voix dans le vent de Bernard Dadié et le roi Nahoubou 1er) ; au plan social, les inégalités sont évoquées dans Ville cruelle d'Eza Boto, avec le « tanga nord » d'une minorité de riches opposé au « tanga sud » d'une majorité pauvre, et les injustices frappent Méka dans Le vieux nègre et la médaille.",
+      "conceptExplanation": "La rédaction du développement demande beaucoup de rigueur. Chaque idée constitue une sous-partie du développement. Ce développement doit être présenté en paragraphes argumentatifs, et chaque paragraphe doit obéir au schéma suivant : présentation de l'idée directrice ; explication ou démonstration de l'idée directrice ; insertion et explication de l'exemple ; phrase conclusive et annonce de l'argument suivant.\nUne transition est nécessaire pour passer d'une grande partie du développement à une autre : elle consiste à résumer brièvement ce qui précède et à annoncer ce qui va suivre.\nLa rédaction collective de la leçon applique ce schéma au sujet de Le Clézio : au plan politique, la mauvaise gouvernance se reconnaît aux détournements des deniers publics et à la corruption (Tribaliques d'Henri Lopes, Les Voix dans le vent de Bernard Dadié et le roi Nahoubou 1er) ; au plan social, les inégalités sont évoquées dans Ville cruelle d'Eza Boto, avec le « tanga nord » d'une minorité de riches opposé au « tanga sud » d'une majorité pauvre, et les injustices frappent Méka dans Le vieux nègre et la médaille.",
       "keyRule": "Chaque paragraphe suit le même schéma : idée directrice, explication, exemple inséré et expliqué, phrase conclusive qui annonce la suite.",
       "formulas": [],
       "workedExample": {
@@ -932,9 +932,9 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le paragraphe politique du sujet 1",
-          "stepTheme": "Le paragraphe politique du sujet 1",
-          "stepBadge": "Le paragraphe politique du sujet 1",
+          "stepTitle": "Le paragraphe politique du sujet de Le Clézio",
+          "stepTheme": "Le paragraphe politique du sujet de Le Clézio",
+          "stepBadge": "Le paragraphe politique du sujet de Le Clézio",
           "paragraphText": "Exemple de rédaction collective : au plan politique, la mauvaise gouvernance se reconnaît par les détournements des deniers publics et la corruption.\nTribaliques d'Henri Lopes est l'expression d'un réquisitoire contre ces maux qui minent les sociétés africaines modernes ; Les Voix dans le vent de Bernard Dadié présente le roi Nahoubou 1er dans ses excès d'abus de pouvoir.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q4",
@@ -1128,7 +1128,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "order": 5,
       "title": "Rédiger l'introduction et la conclusion",
       "summary": "Construire, en un seul paragraphe chacune, une introduction en quatre étapes et une conclusion en trois étapes.",
-      "conceptExplanation": "L'introduction se rédige en un seul paragraphe et comprend : la perspective générale, qui part d'une généralité en rapport avec le thème, d'un constat ou d'une citation, et qui doit déboucher naturellement sur l'étape suivante ; l'annonce du sujet, présenté sous sa forme initiale s'il est court et reformulé s'il est long ; la problématique, qui dégage les différents aspects du problème posé ; l'annonce du plan, qui dit simplement et clairement les grands points du développement.\nTout comme l'introduction, la conclusion se rédige en un seul paragraphe et comprend trois étapes : le bilan, synthèse ou rappel des grandes idées du développement ; l'opinion personnelle, jugement porté sur l'affirmation développée ou dépassement des deux thèses pour les concilier ; l'ouverture, qui considère un aspect du sujet pour en faire une autre préoccupation.\nL'exemple d'introduction du sujet 1 part d'une citation d'Aimé Césaire : « Ma bouche sera la bouche des malheurs qui n'ont point de bouche, ma voix, la liberté de celles qui s'affaissent au cachot du désespoir ».",
+      "conceptExplanation": "L'introduction se rédige en un seul paragraphe et comprend : la perspective générale, qui part d'une généralité en rapport avec le thème, d'un constat ou d'une citation, et qui doit déboucher naturellement sur l'étape suivante ; l'annonce du sujet, présenté sous sa forme initiale s'il est court et reformulé s'il est long ; la problématique, qui dégage les différents aspects du problème posé ; l'annonce du plan, qui dit simplement et clairement les grands points du développement.\nTout comme l'introduction, la conclusion se rédige en un seul paragraphe et comprend trois étapes : le bilan, synthèse ou rappel des grandes idées du développement ; l'opinion personnelle, jugement porté sur l'affirmation développée ou dépassement des deux thèses pour les concilier ; l'ouverture, qui considère un aspect du sujet pour en faire une autre préoccupation.\nL'exemple d'introduction du sujet de Le Clézio part d'une citation d'Aimé Césaire : « Ma bouche sera la bouche des malheurs qui n'ont point de bouche, ma voix, la liberté de celles qui s'affaissent au cachot du désespoir ».",
       "keyRule": "Introduction en un paragraphe et en quatre étapes ; conclusion en un paragraphe et en trois étapes : bilan, opinion personnelle, ouverture.",
       "formulas": [],
       "workedExample": {
@@ -1248,14 +1248,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'introduction du sujet 1 par Césaire",
-          "stepTheme": "L'introduction du sujet 1 par Césaire",
-          "stepBadge": "L'introduction du sujet 1 par Césaire",
-          "paragraphText": "Exemple : l'introduction du sujet 1 part de la citation d'Aimé Césaire sur la bouche des malheurs qui n'ont point de bouche.\nElle enchaîne : Le Clézio ne dit pas autre chose quand il affirme que le rôle primordial de l'écrivain est de stigmatiser les maux liés aux conditions de l'existence humaine ; problématique : peut-on dire que le rôle de l'écrivain se limite uniquement à dévoiler les tares de la société ? ; annonce du plan en deux temps.",
+          "stepTitle": "L'introduction du sujet de Le Clézio par Césaire",
+          "stepTheme": "L'introduction du sujet de Le Clézio par Césaire",
+          "stepBadge": "L'introduction du sujet de Le Clézio par Césaire",
+          "paragraphText": "Exemple : l'introduction du sujet de Le Clézio part de la citation d'Aimé Césaire sur la bouche des malheurs qui n'ont point de bouche.\nElle enchaîne : Le Clézio ne dit pas autre chose quand il affirme que le rôle primordial de l'écrivain est de stigmatiser les maux liés aux conditions de l'existence humaine ; problématique : peut-on dire que le rôle de l'écrivain se limite uniquement à dévoiler les tares de la société ? ; annonce du plan en deux temps.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q6",
             "type": "mcq",
-            "prompt": "La perspective générale de l'introduction du sujet 1 part :",
+            "prompt": "Une dissertation porte sur l'affirmation de Le Clézio « L'écrivain est celui qui montre du doigt une parcelle du monde ». Quelle perspective générale convient pour ouvrir l'introduction ? Elle part :",
             "options": [
               "D'un exemple de Ville cruelle",
               "D'une citation d'Aimé Césaire sur la bouche des malheurs",
@@ -1263,7 +1263,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
               "De la définition du roman"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'exemple de la leçon ouvre par la citation de Césaire, qui précise le rôle de l'écrivain et débouche sur le sujet de Le Clézio."
+            "explanation": "La citation de Césaire (« Ma bouche sera la bouche des malheurs qui n'ont point de bouche ») parle déjà du rôle de l'écrivain : elle amène naturellement le sujet de Le Clézio."
           }
         },
         {
@@ -1364,7 +1364,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q6",
           "type": "mcq",
-          "prompt": "La perspective générale de l'introduction du sujet 1 part :",
+          "prompt": "Une dissertation porte sur l'affirmation de Le Clézio « L'écrivain est celui qui montre du doigt une parcelle du monde ». Quelle perspective générale convient pour ouvrir l'introduction ? Elle part :",
           "options": [
             "D'un exemple de Ville cruelle",
             "D'une citation d'Aimé Césaire sur la bouche des malheurs",
@@ -1372,7 +1372,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
             "De la définition du roman"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'exemple de la leçon ouvre par la citation de Césaire, qui précise le rôle de l'écrivain et débouche sur le sujet de Le Clézio."
+          "explanation": "La citation de Césaire (« Ma bouche sera la bouche des malheurs qui n'ont point de bouche ») parle déjà du rôle de l'écrivain : elle amène naturellement le sujet de Le Clézio."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_relier",

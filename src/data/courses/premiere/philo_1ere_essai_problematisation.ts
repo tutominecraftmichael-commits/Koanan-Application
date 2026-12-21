@@ -1084,7 +1084,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q1",
             "type": "mcq",
-            "prompt": "Dans l’axe 1, le pouvoir de l’homme sur la nature est appuyé par :",
+            "prompt": "Sujet : « Doit-on condamner le progrès technique ? » Le premier axe montre que le progrès technique est facteur de développement, car il a donné à l’homme un pouvoir sur la nature. Quelles références appuient cet argument ?",
             "options": [
               "Rabelais et Rousseau",
               "Le mythe de Prométhée chez Platon et Descartes, Discours de la méthode",
@@ -1105,7 +1105,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q2",
             "type": "mcq",
-            "prompt": "Les exemples de l’amélioration des conditions de vie sont donnés au niveau :",
+            "prompt": "Sujet : « Doit-on condamner le progrès technique ? » Pour montrer que le progrès technique améliore les conditions de vie de l’homme, on donne des exemples au niveau :",
             "options": [
               "De la morale et de la religion uniquement",
               "Des manipulations génétiques",
@@ -1113,7 +1113,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
               "De la division du travail"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Médecine, transport et communication : les trois exemples de l’axe 1."
+            "explanation": "Médecine, transport et communication : trois domaines où le progrès technique a amélioré la vie de l’homme."
           }
         },
         {
@@ -1126,13 +1126,13 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q3",
             "type": "true_false",
-            "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », l’axe 2 soutient que le progrès technique est uniquement facteur de développement.",
+            "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », le premier axe montre que le progrès technique est facteur de développement ; le second axe soutient qu’il est, lui aussi, uniquement facteur de développement.",
             "options": [
               "Vrai",
               "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : l’axe 1 montre que le progrès technique est facteur de développement ; l’axe 2 montre qu’il suscite des inquiétudes."
+            "explanation": "Faux : le premier axe montre que le progrès technique est facteur de développement ; le second montre qu’il suscite des inquiétudes (mœurs perverties, manipulations génétiques, oubli de l’âme)."
           }
         },
         {
@@ -1165,7 +1165,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q5",
             "type": "mcq",
-            "prompt": "Les exemples des risques des manipulations génétiques sont :",
+            "prompt": "Sujet : « Doit-on condamner le progrès technique ? » Pour montrer que le progrès technique entraîne des risques liés aux manipulations génétiques, quels exemples conviennent ?",
             "options": [
               "La médecine, le transport, la communication",
               "Le clonage, les IVG, les OGM",
@@ -1173,7 +1173,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
               "L’ennui, le vice et le besoin"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Clonage, IVG et OGM : exemples du deuxième argument de l’axe 2."
+            "explanation": "Le clonage, les IVG et les OGM illustrent les risques des manipulations génétiques."
           }
         },
         {
@@ -1254,7 +1254,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q1",
           "type": "mcq",
-          "prompt": "Dans l’axe 1, le pouvoir de l’homme sur la nature est appuyé par :",
+          "prompt": "Sujet : « Doit-on condamner le progrès technique ? » Le premier axe montre que le progrès technique est facteur de développement, car il a donné à l’homme un pouvoir sur la nature. Quelles références appuient cet argument ?",
           "options": [
             "Rabelais et Rousseau",
             "Le mythe de Prométhée chez Platon et Descartes, Discours de la méthode",
@@ -1267,7 +1267,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q2",
           "type": "mcq",
-          "prompt": "Les exemples de l’amélioration des conditions de vie sont donnés au niveau :",
+          "prompt": "Sujet : « Doit-on condamner le progrès technique ? » Pour montrer que le progrès technique améliore les conditions de vie de l’homme, on donne des exemples au niveau :",
           "options": [
             "De la morale et de la religion uniquement",
             "Des manipulations génétiques",
@@ -1275,18 +1275,18 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
             "De la division du travail"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Médecine, transport et communication : les trois exemples de l’axe 1."
+          "explanation": "Médecine, transport et communication : trois domaines où le progrès technique a amélioré la vie de l’homme."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q3",
           "type": "true_false",
-          "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », l’axe 2 soutient que le progrès technique est uniquement facteur de développement.",
+          "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », le premier axe montre que le progrès technique est facteur de développement ; le second axe soutient qu’il est, lui aussi, uniquement facteur de développement.",
           "options": [
             "Vrai",
             "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : l’axe 1 montre que le progrès technique est facteur de développement ; l’axe 2 montre qu’il suscite des inquiétudes."
+          "explanation": "Faux : le premier axe montre que le progrès technique est facteur de développement ; le second montre qu’il suscite des inquiétudes (mœurs perverties, manipulations génétiques, oubli de l’âme)."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q4",
@@ -1303,7 +1303,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q5",
           "type": "mcq",
-          "prompt": "Les exemples des risques des manipulations génétiques sont :",
+          "prompt": "Sujet : « Doit-on condamner le progrès technique ? » Pour montrer que le progrès technique entraîne des risques liés aux manipulations génétiques, quels exemples conviennent ?",
           "options": [
             "La médecine, le transport, la communication",
             "Le clonage, les IVG, les OGM",
@@ -1311,7 +1311,7 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
             "L’ennui, le vice et le besoin"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Clonage, IVG et OGM : exemples du deuxième argument de l’axe 2."
+          "explanation": "Le clonage, les IVG et les OGM illustrent les risques des manipulations génétiques."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q6",

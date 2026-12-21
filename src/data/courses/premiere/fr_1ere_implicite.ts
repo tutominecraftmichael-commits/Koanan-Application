@@ -849,7 +849,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p04_q5",
             "type": "mcq",
-            "prompt": "Selon la leçon, l’information explicite commune aux deux phrases est :",
+            "prompt": "On compare deux phrases : la première emploie « rencontré », la seconde « rencontrée ». Quelle information est explicite, commune aux deux phrases ?",
             "options": [
               "La règle d’accord complète",
               "Que rencontré et rencontrée sont les participes passés du verbe rencontrer",
@@ -945,7 +945,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p04_q5",
           "type": "mcq",
-          "prompt": "Selon la leçon, l’information explicite commune aux deux phrases est :",
+          "prompt": "On compare deux phrases : la première emploie « rencontré », la seconde « rencontrée ». Quelle information est explicite, commune aux deux phrases ?",
           "options": [
             "La règle d’accord complète",
             "Que rencontré et rencontrée sont les participes passés du verbe rencontrer",

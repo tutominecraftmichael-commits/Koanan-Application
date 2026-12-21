@@ -149,7 +149,7 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p01_q6",
             "type": "mcq",
-            "prompt": "Que signifie « plaindre » dans ce sujet ?",
+            "prompt": "Que signifie « plaindre » dans le sujet « Il faut plaindre celui qui vit en société » ?",
             "options": [
               "Accuser quelqu'un devant un tribunal",
               "Admirer quelqu'un",
@@ -258,7 +258,7 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p01_q6",
           "type": "mcq",
-          "prompt": "Que signifie « plaindre » dans ce sujet ?",
+          "prompt": "Que signifie « plaindre » dans le sujet « Il faut plaindre celui qui vit en société » ?",
           "options": [
             "Accuser quelqu'un devant un tribunal",
             "Admirer quelqu'un",

@@ -307,7 +307,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q2",
             "type": "mcq",
-            "prompt": "Dans le texte des baigneurs, la conclusion générale repose sur :",
+            "prompt": "Un texte observe qu’Akissi, Gnagne et Wassia, qui se sont jetés à la mer, en sont tous sortis mouillés, puis conclut : « Tous ceux qui se jettent à la mer en sortent mouillés. » Sur quoi repose cette conclusion générale ?",
             "options": [
               "Un seul cas isolé sans observation",
               "Une définition de dictionnaire",
@@ -427,7 +427,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q2",
           "type": "mcq",
-          "prompt": "Dans le texte des baigneurs, la conclusion générale repose sur :",
+          "prompt": "Un texte observe qu’Akissi, Gnagne et Wassia, qui se sont jetés à la mer, en sont tous sortis mouillés, puis conclut : « Tous ceux qui se jettent à la mer en sortent mouillés. » Sur quoi repose cette conclusion générale ?",
           "options": [
             "Un seul cas isolé sans observation",
             "Une définition de dictionnaire",
@@ -1090,7 +1090,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q5",
             "type": "mcq",
-            "prompt": "Le raisonnement de cet extrait repose d’abord sur :",
+            "prompt": "« Les ouvriers de l’usine de Clermont ont été augmentés ; il n’y a pas de raison que nous n’ayons pas nous aussi une augmentation. » Le raisonnement de ce passage repose d’abord sur :",
             "options": [
               "Une comparaison entre deux situations semblables, celle de Clermont et la nôtre",
               "Une définition du mot usine",
@@ -1186,7 +1186,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q5",
           "type": "mcq",
-          "prompt": "Le raisonnement de cet extrait repose d’abord sur :",
+          "prompt": "« Les ouvriers de l’usine de Clermont ont été augmentés ; il n’y a pas de raison que nous n’ayons pas nous aussi une augmentation. » Le raisonnement de ce passage repose d’abord sur :",
           "options": [
             "Une comparaison entre deux situations semblables, celle de Clermont et la nôtre",
             "Une définition du mot usine",

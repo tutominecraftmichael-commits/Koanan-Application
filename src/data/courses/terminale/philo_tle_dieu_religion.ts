@@ -1144,7 +1144,7 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q1",
             "type": "mcq",
-            "prompt": "Que signifie « redouter » dans le sujet ?",
+            "prompt": "Que signifie « redouter » dans le sujet « Faut-il redouter la religion ? » ?",
             "options": [
               "Aimer profondément",
               "Ignorer",
@@ -1293,7 +1293,7 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q1",
           "type": "mcq",
-          "prompt": "Que signifie « redouter » dans le sujet ?",
+          "prompt": "Que signifie « redouter » dans le sujet « Faut-il redouter la religion ? » ?",
           "options": [
             "Aimer profondément",
             "Ignorer",

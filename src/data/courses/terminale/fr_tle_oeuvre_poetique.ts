@@ -660,7 +660,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q4",
             "type": "mcq",
-            "prompt": "Dans l'extrait des Châtiments, le champ lexical de l'injustice comprend notamment :",
+            "prompt": "Dans un poème des Châtiments, Victor Hugo dénonce la condamnation et l'exécution d'un homme sur ordre du pouvoir. Quel groupe de mots forme le champ lexical de l'injustice ?",
             "options": [
               "Fleur, colline et bien-aimée",
               "Travail, champ et trésor",
@@ -785,7 +785,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q4",
           "type": "mcq",
-          "prompt": "Dans l'extrait des Châtiments, le champ lexical de l'injustice comprend notamment :",
+          "prompt": "Dans un poème des Châtiments, Victor Hugo dénonce la condamnation et l'exécution d'un homme sur ordre du pouvoir. Quel groupe de mots forme le champ lexical de l'injustice ?",
           "options": [
             "Fleur, colline et bien-aimée",
             "Travail, champ et trésor",

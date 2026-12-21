@@ -148,7 +148,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q6",
             "type": "mcq",
-            "prompt": "L'axe d'étude retenu pour le texte CHAKA est :",
+            "prompt": "Dans le poème dramatique « Chaka » de Senghor, Chaka, héros zoulou qui a combattu l'envahisseur blanc, justifie le meurtre de sa fiancée Nolivé, sacrifiée à sa mission envers son peuple. Quel axe d'étude peut-on retenir pour l'étudier ?",
             "options": [
               "La satire des indépendances en Afrique",
               "La quête de l'ailleurs",
@@ -156,7 +156,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "La représentation du héros épique dans le théâtre historique africain"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'axe indiqué à la fin de l'introduction, après la présentation de l'auteur, de l'œuvre et du contexte."
+            "explanation": "Chaka y apparaît comme un héros historique prêt à tout sacrifier pour son peuple : l'axe d'étude est la représentation du héros épique dans le théâtre historique africain."
           }
         },
         {
@@ -257,7 +257,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q6",
           "type": "mcq",
-          "prompt": "L'axe d'étude retenu pour le texte CHAKA est :",
+          "prompt": "Dans le poème dramatique « Chaka » de Senghor, Chaka, héros zoulou qui a combattu l'envahisseur blanc, justifie le meurtre de sa fiancée Nolivé, sacrifiée à sa mission envers son peuple. Quel axe d'étude peut-on retenir pour l'étudier ?",
           "options": [
             "La satire des indépendances en Afrique",
             "La quête de l'ailleurs",
@@ -265,7 +265,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "La représentation du héros épique dans le théâtre historique africain"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'axe indiqué à la fin de l'introduction, après la présentation de l'auteur, de l'œuvre et du contexte."
+          "explanation": "Chaka y apparaît comme un héros historique prêt à tout sacrifier pour son peuple : l'axe d'étude est la représentation du héros épique dans le théâtre historique africain."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_relier",
@@ -934,7 +934,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q4",
             "type": "mcq",
-            "prompt": "Les expressions relevées dans l'axe 1 renvoient au champ lexical :",
+            "prompt": "Dans « Chaka » de Senghor, après le meurtre de Nolivé, Chaka parle de « ce carcan qui étranglait toute action » et de « cette longue nuit sans sommeil ». Ces expressions renvoient au champ lexical :",
             "options": [
               "De la joie",
               "De la souffrance",
@@ -955,14 +955,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q5",
             "type": "fill_words",
-            "prompt": "Dans « Chaka » de Senghor, le passage étudié se situe après l'assassinat de ___ par Chaka.",
+            "prompt": "Dans le poème dramatique « Chaka » de Senghor, Chaka se justifie devant la Voix Blanche d'avoir tué sa fiancée, ___.",
             "options": [
               "Nolivé",
               "Soundjata",
               "Fama"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La situation de la lecture méthodique indique que le passage fait suite à l'assassinat de Nolivé."
+            "explanation": "Chaka a tué Nolivé, sa fiancée : il se justifie après l'acte, devant la Voix Blanche qui l'accuse."
           }
         },
         {
@@ -975,7 +975,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q6",
             "type": "mcq",
-            "prompt": "Dans le texte, la Voix Blanche dit de Chaka qu'il est :",
+            "prompt": "Dans le poème dramatique « Chaka » de Senghor, la Voix Blanche, qui accuse Chaka, se moque de ses talents d'orateur et de chef. Elle dit de lui qu'il est :",
             "options": [
               "Un griot et un laboureur",
               "Un poète, un beau parleur, un politicien",
@@ -1059,7 +1059,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q4",
           "type": "mcq",
-          "prompt": "Les expressions relevées dans l'axe 1 renvoient au champ lexical :",
+          "prompt": "Dans « Chaka » de Senghor, après le meurtre de Nolivé, Chaka parle de « ce carcan qui étranglait toute action » et de « cette longue nuit sans sommeil ». Ces expressions renvoient au champ lexical :",
           "options": [
             "De la joie",
             "De la souffrance",
@@ -1072,19 +1072,19 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q5",
           "type": "fill_words",
-          "prompt": "Dans « Chaka » de Senghor, le passage étudié se situe après l'assassinat de ___ par Chaka.",
+          "prompt": "Dans le poème dramatique « Chaka » de Senghor, Chaka se justifie devant la Voix Blanche d'avoir tué sa fiancée, ___.",
           "options": [
             "Nolivé",
             "Soundjata",
             "Fama"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La situation de la lecture méthodique indique que le passage fait suite à l'assassinat de Nolivé."
+          "explanation": "Chaka a tué Nolivé, sa fiancée : il se justifie après l'acte, devant la Voix Blanche qui l'accuse."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q6",
           "type": "mcq",
-          "prompt": "Dans le texte, la Voix Blanche dit de Chaka qu'il est :",
+          "prompt": "Dans le poème dramatique « Chaka » de Senghor, la Voix Blanche, qui accuse Chaka, se moque de ses talents d'orateur et de chef. Elle dit de lui qu'il est :",
           "options": [
             "Un griot et un laboureur",
             "Un poète, un beau parleur, un politicien",
@@ -1149,7 +1149,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q1",
             "type": "mcq",
-            "prompt": "Les descriptions de Nolivé dans l'axe 2 sont analysées comme :",
+            "prompt": "Dans « Chaka » de Senghor, Chaka décrit Nolivé : « Ma négresse blonde d'huile de palme à la taille de plume », « Seins de rizières mûres et de collines d'acacias sous le Vent d'Est ». Ces images, développées sur plusieurs vers, sont :",
             "options": [
               "Des phrases déclaratives sans image",
               "Des métaphores filées",
@@ -1298,7 +1298,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q1",
           "type": "mcq",
-          "prompt": "Les descriptions de Nolivé dans l'axe 2 sont analysées comme :",
+          "prompt": "Dans « Chaka » de Senghor, Chaka décrit Nolivé : « Ma négresse blonde d'huile de palme à la taille de plume », « Seins de rizières mûres et de collines d'acacias sous le Vent d'Est ». Ces images, développées sur plusieurs vers, sont :",
           "options": [
             "Des phrases déclaratives sans image",
             "Des métaphores filées",

@@ -6,6 +6,8 @@
  * « dans le pedigree », « ci-dessous »… Une étape qui affiche elle-même un schéma, un tableau ou une
  * figure (visualSchema, tableData, flowchart, scene…) peut en parler ; les autres décrivent le contenu en mots.
  * Règle : src/lib/curriculum/visualReference.ts. Le script s'arrête avec un code d'erreur si un renvoi est trouvé.
+ * Même chose pour les TEXTES absents (2026-12-21) : une question ne parle jamais du « sujet 1 », du
+ * « texte d'Epictète » ou de « cet extrait » sans les redonner (src/lib/curriculum/textReference.ts).
  */
 import { registerHooks } from 'node:module';
 registerHooks({
@@ -19,6 +21,7 @@ registerHooks({
 const { getCurriculumChapters, loadAllCurriculum } = await import('../src/lib/curriculum/curriculumRegistry');
 await loadAllCurriculum();
 const { missingVisualRef } = await import('../src/lib/curriculum/visualReference');
+const { missingTextRef } = await import('../src/lib/curriculum/textReference');
 const { ENTD_L1_SUBJECT_IDS, ENTD_L2_SUBJECT_IDS, SRIT_L1_SUBJECT_IDS } = await import('../src/lib/curriculum/lmdTracks');
 
 const GRADES = ['6eme', '5eme', '4eme', '3eme', 'seconde_a', 'seconde_c', 'premiere_a1', 'premiere_a2', 'premiere_c', 'premiere_d', 'terminale_a1', 'terminale_a2', 'terminale_c', 'terminale_d', 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1'];
@@ -61,6 +64,17 @@ for (const grade of GRADES) {
           const shown = promptsWithVisual.has(q.prompt) || VISUAL_KEYS.test(JSON.stringify(q));
           check('exercises.prompt', q.prompt, shown, where);
           check('exercises.explanation', q.explanation, shown, where);
+        }
+        // Textes absents : « le sujet 1 », « le texte d'Epictète », « Selon le texte »… (aucun texte n'est affiché avec la question)
+        const questions = [...((p.structuredSteps || []) as any[]).map((s) => s.exercise).filter(Boolean), ...((p.exercises || []) as any[])];
+        for (const q of questions) {
+          if (typeof q.prompt !== 'string') continue;
+          const ref = missingTextRef(q.prompt);
+          if (!ref) continue;
+          const key = `texte|${q.prompt}`;
+          if (seen.has(key)) continue;
+          seen.add(key);
+          problems.push(`${where} [question] texte absent « ${ref} » : ${q.prompt.slice(0, 110)}${q.prompt.length > 110 ? '…' : ''}`);
         }
       }
     }

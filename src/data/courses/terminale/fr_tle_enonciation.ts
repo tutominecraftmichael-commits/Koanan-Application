@@ -423,7 +423,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p02_q6",
             "type": "mcq",
-            "prompt": "Dans le texte de Giono, les conseils sur la réussite relèvent, selon la leçon :",
+            "prompt": "Dans un texte de Giono, le locuteur rappelle d'abord une opinion contraire à la sienne, puis donne au présent ses propres conseils sur la réussite. Ces conseils relèvent :",
             "options": [
               "D'un passé lointain sans rapport avec le locuteur",
               "Du moment de l'énonciation",
@@ -532,7 +532,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p02_q6",
           "type": "mcq",
-          "prompt": "Dans le texte de Giono, les conseils sur la réussite relèvent, selon la leçon :",
+          "prompt": "Dans un texte de Giono, le locuteur rappelle d'abord une opinion contraire à la sienne, puis donne au présent ses propres conseils sur la réussite. Ces conseils relèvent :",
           "options": [
             "D'un passé lointain sans rapport avec le locuteur",
             "Du moment de l'énonciation",
@@ -719,7 +719,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p03_relier",
             "type": "match",
-            "prompt": "Le vocabulaire évaluatif dans le texte de Jean Cazeneuve : relie chaque élément à ce qui lui correspond.",
+            "prompt": "Le vocabulaire évaluatif dans un texte de Jean Cazeneuve qui critique les théories favorables à la guerre : relie chaque élément à ce qui lui correspond.",
             "pairs": [
               {
                 "left": "Vocabulaire évaluatif",
@@ -820,7 +820,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p03_relier",
           "type": "match",
-          "prompt": "Le vocabulaire évaluatif dans le texte de Jean Cazeneuve : relie chaque élément à ce qui lui correspond.",
+          "prompt": "Le vocabulaire évaluatif dans un texte de Jean Cazeneuve qui critique les théories favorables à la guerre : relie chaque élément à ce qui lui correspond.",
           "pairs": [
             {
               "left": "Vocabulaire évaluatif",
@@ -994,7 +994,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p04_relier",
             "type": "match",
-            "prompt": "Le vocabulaire affectif dans le texte de Jean Cazeneuve : relie chaque élément à ce qui lui correspond.",
+            "prompt": "Le vocabulaire affectif dans un texte de Jean Cazeneuve qui critique les théories favorables à la guerre : relie chaque élément à ce qui lui correspond.",
             "pairs": [
               {
                 "left": "Vocabulaire affectif",
@@ -1095,7 +1095,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p04_relier",
           "type": "match",
-          "prompt": "Le vocabulaire affectif dans le texte de Jean Cazeneuve : relie chaque élément à ce qui lui correspond.",
+          "prompt": "Le vocabulaire affectif dans un texte de Jean Cazeneuve qui critique les théories favorables à la guerre : relie chaque élément à ce qui lui correspond.",
           "pairs": [
             {
               "left": "Vocabulaire affectif",
@@ -1249,15 +1249,15 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p05_q6",
             "type": "mcq",
-            "prompt": "Dans le texte de Jean Cazeneuve sur la guerre, que constate-t-on à propos des adverbes modalisateurs comme « évidemment » ou « peut-être » ?",
+            "prompt": "En étudiant les modalisateurs d'un texte, on n'y trouve aucun adverbe comme « évidemment » ou « peut-être ». Que faut-il écrire dans l'analyse ?",
             "options": [
-              "Qu'ils sont très nombreux dans le texte",
-              "Qu'il n'y a pas d'exemple dans le texte",
-              "Qu'ils sont tous au début du texte",
-              "Qu'ils remplacent les verbes d'opinion"
+              "Qu'il n'y a pas d'exemple de ce procédé dans le texte",
+              "En inventer un pour ne pas laisser la case vide",
+              "Mettre un verbe d'opinion à la place",
+              "Dire que tous les mots du texte sont des modalisateurs"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte n'en contient aucun, pas plus que de conditionnel : on relève seulement les indices réellement présents."
+            "correctAnswerIndex": 0,
+            "explanation": "On relève seulement les indices réellement présents : s'il n'y en a pas, on l'écrit. C'est le cas du texte de Jean Cazeneuve sur la guerre, sans adverbe modalisateur ni conditionnel."
           }
         },
         {
@@ -1358,15 +1358,15 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p05_q6",
           "type": "mcq",
-          "prompt": "Dans le texte de Jean Cazeneuve sur la guerre, que constate-t-on à propos des adverbes modalisateurs comme « évidemment » ou « peut-être » ?",
+          "prompt": "En étudiant les modalisateurs d'un texte, on n'y trouve aucun adverbe comme « évidemment » ou « peut-être ». Que faut-il écrire dans l'analyse ?",
           "options": [
-            "Qu'ils sont très nombreux dans le texte",
-            "Qu'il n'y a pas d'exemple dans le texte",
-            "Qu'ils sont tous au début du texte",
-            "Qu'ils remplacent les verbes d'opinion"
+            "Qu'il n'y a pas d'exemple de ce procédé dans le texte",
+            "En inventer un pour ne pas laisser la case vide",
+            "Mettre un verbe d'opinion à la place",
+            "Dire que tous les mots du texte sont des modalisateurs"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte n'en contient aucun, pas plus que de conditionnel : on relève seulement les indices réellement présents."
+          "correctAnswerIndex": 0,
+          "explanation": "On relève seulement les indices réellement présents : s'il n'y en a pas, on l'écrit. C'est le cas du texte de Jean Cazeneuve sur la guerre, sans adverbe modalisateur ni conditionnel."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p05_relier",
@@ -1466,7 +1466,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p06_q3",
             "type": "mcq",
-            "prompt": "Dans l'extrait de Badian, Sibiri oppose son camp à celui de Birama au moyen :",
+            "prompt": "Dans un extrait de Seydou Badian, Sibiri lance à Birama : « C'est nous qui décidons » et dénonce « votre conduite, à vous ». Il oppose les deux camps au moyen :",
             "options": [
               "Des indicateurs de lieu",
               "Des modalisateurs uniquement",
@@ -1526,7 +1526,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p06_q6",
             "type": "mcq",
-            "prompt": "Pour le vocabulaire affectif dans le texte de Vialatte, la leçon conclut :",
+            "prompt": "En étudiant un texte de Vialatte sur la télévision, on ne trouve aucun mot qui exprime les sentiments du locuteur. Que note-t-on pour le vocabulaire affectif ?",
             "options": [
               "Qu'il est très abondant",
               "Qu'il se confond avec les modalisateurs",
@@ -1534,7 +1534,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
               "Qu'il porte tout le texte"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "« Vocabulaire affectif : pas de cas » : la leçon montre qu'une famille d'indices peut être absente d'un texte, et qu'il faut le dire."
+            "explanation": "« Vocabulaire affectif : pas de cas » : une famille d'indices peut être absente d'un texte, et il faut le dire."
           }
         },
         {
@@ -1599,7 +1599,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q3",
           "type": "mcq",
-          "prompt": "Dans l'extrait de Badian, Sibiri oppose son camp à celui de Birama au moyen :",
+          "prompt": "Dans un extrait de Seydou Badian, Sibiri lance à Birama : « C'est nous qui décidons » et dénonce « votre conduite, à vous ». Il oppose les deux camps au moyen :",
           "options": [
             "Des indicateurs de lieu",
             "Des modalisateurs uniquement",
@@ -1635,7 +1635,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q6",
           "type": "mcq",
-          "prompt": "Pour le vocabulaire affectif dans le texte de Vialatte, la leçon conclut :",
+          "prompt": "En étudiant un texte de Vialatte sur la télévision, on ne trouve aucun mot qui exprime les sentiments du locuteur. Que note-t-on pour le vocabulaire affectif ?",
           "options": [
             "Qu'il est très abondant",
             "Qu'il se confond avec les modalisateurs",
@@ -1643,7 +1643,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "Qu'il porte tout le texte"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "« Vocabulaire affectif : pas de cas » : la leçon montre qu'une famille d'indices peut être absente d'un texte, et qu'il faut le dire."
+          "explanation": "« Vocabulaire affectif : pas de cas » : une famille d'indices peut être absente d'un texte, et il faut le dire."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_relier",

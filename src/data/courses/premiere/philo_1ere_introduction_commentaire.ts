@@ -772,7 +772,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q1",
             "type": "fill_words",
-            "prompt": "Le texte d’Epictète sur la tenue du philosophe et de son disciple est extrait de Maximes et ___.",
+            "prompt": "Un texte d’Epictète sur la tenue du philosophe et de son disciple est extrait du recueil Maximes et ___.",
             "options": [
               "Pensées",
               "Discours",
@@ -833,7 +833,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q4",
             "type": "mcq",
-            "prompt": "Le texte d’Epictète sur la tenue du philosophe s’articule en deux mouvements. Le premier porte sur :",
+            "prompt": "Un texte d’Epictète sur la tenue du philosophe s’articule en deux mouvements : d’abord l’auteur compare le philosophe malpropre à un criminel qui fait fuir les gens, puis il affirme que la beauté intérieure compte plus que celle du corps. Sur quoi porte le premier mouvement ?",
             "options": [
               "La nécessité de la décence chez le philosophe et son disciple",
               "La primauté de la beauté intérieure",
@@ -921,7 +921,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q1",
           "type": "fill_words",
-          "prompt": "Le texte d’Epictète sur la tenue du philosophe et de son disciple est extrait de Maximes et ___.",
+          "prompt": "Un texte d’Epictète sur la tenue du philosophe et de son disciple est extrait du recueil Maximes et ___.",
           "options": [
             "Pensées",
             "Discours",
@@ -958,7 +958,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q4",
           "type": "mcq",
-          "prompt": "Le texte d’Epictète sur la tenue du philosophe s’articule en deux mouvements. Le premier porte sur :",
+          "prompt": "Un texte d’Epictète sur la tenue du philosophe s’articule en deux mouvements : d’abord l’auteur compare le philosophe malpropre à un criminel qui fait fuir les gens, puis il affirme que la beauté intérieure compte plus que celle du corps. Sur quoi porte le premier mouvement ?",
           "options": [
             "La nécessité de la décence chez le philosophe et son disciple",
             "La primauté de la beauté intérieure",

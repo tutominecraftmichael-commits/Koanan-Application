@@ -677,7 +677,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q5",
             "type": "mcq",
-            "prompt": "Selon le texte, l'Être est dans l'instant présent :",
+            "prompt": "Pour Parménide, l’Être ne naît pas et ne meurt pas : il ne connaît aucun changement. Dans l’instant présent, l’Être est donc :",
             "options": [
               "Divisé et discontinu",
               "Tout entier, un et continu",
@@ -794,7 +794,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q5",
           "type": "mcq",
-          "prompt": "Selon le texte, l'Être est dans l'instant présent :",
+          "prompt": "Pour Parménide, l’Être ne naît pas et ne meurt pas : il ne connaît aucun changement. Dans l’instant présent, l’Être est donc :",
           "options": [
             "Divisé et discontinu",
             "Tout entier, un et continu",

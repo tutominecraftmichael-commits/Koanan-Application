@@ -1223,7 +1223,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q5",
             "type": "mcq",
-            "prompt": "Selon le texte sur la fermentation lactique, la quantité d’ATP produite est :",
+            "prompt": "Lors de la fermentation lactique, la cellule musculaire dégrade le glucose sans dioxygène, dans le hyaloplasme. Quelle quantité d’ATP produit-elle par molécule de glucose ?",
             "options": [
               "38 ATP",
               "2 ATP",
@@ -1231,7 +1231,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Aucun ATP"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte de la voie fermentaire donne une faible quantité de 2 ATP."
+            "explanation": "La voie fermentaire ne produit que 2 ATP par molécule de glucose, contre 38 pour la respiration."
           }
         },
         {
@@ -1340,7 +1340,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q5",
           "type": "mcq",
-          "prompt": "Selon le texte sur la fermentation lactique, la quantité d’ATP produite est :",
+          "prompt": "Lors de la fermentation lactique, la cellule musculaire dégrade le glucose sans dioxygène, dans le hyaloplasme. Quelle quantité d’ATP produit-elle par molécule de glucose ?",
           "options": [
             "38 ATP",
             "2 ATP",
@@ -1348,7 +1348,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Aucun ATP"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte de la voie fermentaire donne une faible quantité de 2 ATP."
+          "explanation": "La voie fermentaire ne produit que 2 ATP par molécule de glucose, contre 38 pour la respiration."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q6",

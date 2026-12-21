@@ -425,7 +425,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p02_q6",
             "type": "mcq",
-            "prompt": "Selon la leçon, le rythme régulier de ce vers évoque :",
+            "prompt": "Dans l’alexandrin « N’ai-je donc tant vécu // que pour cette infamie ? », coupé en deux moitiés égales, le rythme régulier évoque :",
             "options": [
               "La joie triomphante du héros",
               "Le désespoir régulier du poète, qui suscite en lui des inquiétudes",
@@ -433,7 +433,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
               "L’indifférence du personnage"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’interprétation écrite sous l’exemple : le rythme évoque le désespoir régulier du poète."
+            "explanation": "Le retour régulier des deux moitiés du vers traduit le désespoir du personnage, qui suscite en lui des inquiétudes."
           }
         },
         {
@@ -534,7 +534,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p02_q6",
           "type": "mcq",
-          "prompt": "Selon la leçon, le rythme régulier de ce vers évoque :",
+          "prompt": "Dans l’alexandrin « N’ai-je donc tant vécu // que pour cette infamie ? », coupé en deux moitiés égales, le rythme régulier évoque :",
           "options": [
             "La joie triomphante du héros",
             "Le désespoir régulier du poète, qui suscite en lui des inquiétudes",
@@ -542,7 +542,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "L’indifférence du personnage"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’interprétation écrite sous l’exemple : le rythme évoque le désespoir régulier du poète."
+          "explanation": "Le retour régulier des deux moitiés du vers traduit le désespoir du personnage, qui suscite en lui des inquiétudes."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p02_relier",

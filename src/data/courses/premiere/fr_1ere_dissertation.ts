@@ -22,7 +22,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
       "order": 1,
       "title": "Analyser le sujet",
       "summary": "Identifier les parties du sujet, expliquer les mots-clés, puis dégager le thème, la thèse et la problématique.",
-      "conceptExplanation": "Les sujets de dissertation sont composés selon deux modèles principaux : soit ils comportent un jugement ou une opinion, parfois donné sous la forme d’une citation avec le nom de l’auteur et la source ; soit le sujet est constitué d’une consigne sans citation, adressée au candidat de façon directe. Dans les deux cas, un sujet de dissertation littéraire comporte deux parties : une information et une consigne. L’information est le jugement ou l’opinion d’un auteur ou d’un critique sur un thème, souvent donnée sous la forme d’une citation. La consigne est formulée à partir d’un groupe verbal sous la forme injonctive à l’impératif ; elle oriente la démarche à mettre en œuvre dans le développement.\nL’analyse du sujet se poursuit par l’identification et l’explication des mots-clés de l’information et de la consigne, dont on dégage le sens en contexte. Pour le sujet 1 de Roger Caillois — « Toute littérature participe d’une civilisation, aucun livre ne sort des battements d’un cœur. Une littérature existe dans une société et en reçoit l’empreinte » — : toute littérature, c’est tout livre, toute production littéraire (roman, théâtre ou poésie) ; civilisation signifie culture ; participe signifie prendre part, concourir, collaborer, contribuer ; battements d’un cœur est une image (métonymie) pour désigner le sentiment, l’émotion, l’imagination ; existe dans une société signifie liée à une société, à son milieu, ancrage dans la société ; l’empreinte, c’est la marque, le cachet. Reformulation : les productions littéraires ne proviennent pas de l’imagination mais de la société qui les a vu naître et en portent la marque.\nLe thème est la notion sur laquelle porte la réflexion ; on le dégage en se demandant : « De quoi s’agit-il ? », à partir des termes récurrents ou du champ lexical — ici, le rapport entre la littérature et la société. La thèse de l’auteur est l’opinion qu’il soutient sur le thème et qui s’oppose à d’autres thèses possibles ; on la dégage en se demandant : « Quel est le point de vue de l’auteur sur le thème ? » — ici, la production littéraire est influencée, impactée par la société. La problématique est l’ensemble des questions liées au sujet ; une bonne problématique se formule en tenant compte de la thèse de l’auteur et de l’orientation du verbe de la consigne — ici : quel rapport y a-t-il entre la production littéraire et la société ? La société est-elle la seule source d’inspiration du livre ?",
+      "conceptExplanation": "Les sujets de dissertation sont composés selon deux modèles principaux : soit ils comportent un jugement ou une opinion, parfois donné sous la forme d’une citation avec le nom de l’auteur et la source ; soit le sujet est constitué d’une consigne sans citation, adressée au candidat de façon directe. Dans les deux cas, un sujet de dissertation littéraire comporte deux parties : une information et une consigne. L’information est le jugement ou l’opinion d’un auteur ou d’un critique sur un thème, souvent donnée sous la forme d’une citation. La consigne est formulée à partir d’un groupe verbal sous la forme injonctive à l’impératif ; elle oriente la démarche à mettre en œuvre dans le développement.\nL’analyse du sujet se poursuit par l’identification et l’explication des mots-clés de l’information et de la consigne, dont on dégage le sens en contexte. Pour le sujet de Roger Caillois — « Toute littérature participe d’une civilisation, aucun livre ne sort des battements d’un cœur. Une littérature existe dans une société et en reçoit l’empreinte » — : toute littérature, c’est tout livre, toute production littéraire (roman, théâtre ou poésie) ; civilisation signifie culture ; participe signifie prendre part, concourir, collaborer, contribuer ; battements d’un cœur est une image (métonymie) pour désigner le sentiment, l’émotion, l’imagination ; existe dans une société signifie liée à une société, à son milieu, ancrage dans la société ; l’empreinte, c’est la marque, le cachet. Reformulation : les productions littéraires ne proviennent pas de l’imagination mais de la société qui les a vu naître et en portent la marque.\nLe thème est la notion sur laquelle porte la réflexion ; on le dégage en se demandant : « De quoi s’agit-il ? », à partir des termes récurrents ou du champ lexical — ici, le rapport entre la littérature et la société. La thèse de l’auteur est l’opinion qu’il soutient sur le thème et qui s’oppose à d’autres thèses possibles ; on la dégage en se demandant : « Quel est le point de vue de l’auteur sur le thème ? » — ici, la production littéraire est influencée, impactée par la société. La problématique est l’ensemble des questions liées au sujet ; une bonne problématique se formule en tenant compte de la thèse de l’auteur et de l’orientation du verbe de la consigne — ici : quel rapport y a-t-il entre la production littéraire et la société ? La société est-elle la seule source d’inspiration du livre ?",
       "keyRule": "Analyse en chaîne : parties du sujet, mots-clés expliqués, reformulation, thème, thèse, problématique — chaque étape prépare la suivante.",
       "formulas": [],
       "workedExample": {
@@ -64,7 +64,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Les deux modèles de sujets",
           "stepTheme": "Les deux modèles de sujets",
           "stepBadge": "Les deux modèles de sujets",
-          "paragraphText": "• Premier modèle : le sujet comporte un jugement ou une opinion, parfois sous la forme d’une citation avec le nom de l’auteur et la source, comme le sujet 1 de Roger Caillois.\n• Deuxième modèle : le sujet est constitué d’une consigne sans citation, adressée au candidat de façon directe.",
+          "paragraphText": "• Premier modèle : le sujet comporte un jugement ou une opinion, parfois sous la forme d’une citation avec le nom de l’auteur et la source, comme le sujet de Roger Caillois : « Toute littérature participe d’une civilisation (…). Une littérature existe dans une société et en reçoit l’empreinte. » Expliquez et discutez.\n• Deuxième modèle : le sujet est constitué d’une consigne sans citation, adressée au candidat de façon directe.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q2",
             "type": "mcq",
@@ -76,7 +76,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
               "De la question de cours sans opinion"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le sujet 1 cite intégralement le point de vue de Roger Caillois avant la consigne « expliquez et discutez »."
+            "explanation": "Le sujet cite intégralement le point de vue de Roger Caillois avant la consigne « expliquez et discutez »."
           }
         },
         {
@@ -85,7 +85,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Expliquer les mots-clés en contexte",
           "stepTheme": "Expliquer les mots-clés en contexte",
           "stepBadge": "Expliquer les mots-clés en contexte",
-          "paragraphText": "Méthode : identifier les mots-clés et difficiles de l’information et de la consigne, et en dégager le sens en contexte.\nDans le sujet 1 : civilisation vaut culture ; participe vaut prendre part, contribuer ; l’empreinte vaut la marque, le cachet.",
+          "paragraphText": "Méthode : identifier les mots-clés et difficiles de l’information et de la consigne, et en dégager le sens en contexte.\nDans le sujet de Roger Caillois (« Toute littérature participe d’une civilisation, aucun livre ne sort des battements d’un cœur. Une littérature existe dans une société et en reçoit l’empreinte ») : civilisation vaut culture ; participe vaut prendre part, contribuer ; l’empreinte vaut la marque, le cachet.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q3",
             "type": "fill_words",
@@ -128,7 +128,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q5",
             "type": "mcq",
-            "prompt": "Le thème du sujet 1 est :",
+            "prompt": "Sujet de dissertation : « Toute littérature participe d’une civilisation, aucun livre ne sort des battements d’un cœur. Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois). Expliquez et discutez. Quel est le thème de ce sujet ?",
             "options": [
               "La biographie de Roger Caillois",
               "La lecture chez les jeunes",
@@ -145,11 +145,11 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Une problématique sans la consigne",
           "stepTheme": "Une problématique sans la consigne",
           "stepBadge": "Une problématique sans la consigne",
-          "paragraphText": "Piège : formuler la problématique à partir de la seule citation, en oubliant le verbe de la consigne.\nUne bonne problématique tient compte à la fois de la thèse de l’auteur et de l’orientation du verbe : pour le sujet 1, « la société est-elle la seule source d’inspiration du livre ? » vient du « discutez ».",
+          "paragraphText": "Piège : formuler la problématique à partir de la seule citation, en oubliant le verbe de la consigne.\nUne bonne problématique tient compte à la fois de la thèse de l’auteur et de l’orientation du verbe : pour le sujet de Caillois, « la société est-elle la seule source d’inspiration du livre ? » vient du « discutez ».",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q6",
             "type": "mcq",
-            "prompt": "La problématique du sujet 1 retenue par la leçon est :",
+            "prompt": "Sujet : « Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois). Expliquez et discutez. Quelle problématique tient compte à la fois de la thèse et du verbe « discutez » ?",
             "options": [
               "Qui est Roger Caillois ?",
               "Quel rapport y a-t-il entre la production littéraire et la société ? La société est-elle la seule source d’inspiration du livre ?",
@@ -217,7 +217,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
             "De la question de cours sans opinion"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le sujet 1 cite intégralement le point de vue de Roger Caillois avant la consigne « expliquez et discutez »."
+          "explanation": "Le sujet cite intégralement le point de vue de Roger Caillois avant la consigne « expliquez et discutez »."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q3",
@@ -245,7 +245,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q5",
           "type": "mcq",
-          "prompt": "Le thème du sujet 1 est :",
+          "prompt": "Sujet de dissertation : « Toute littérature participe d’une civilisation, aucun livre ne sort des battements d’un cœur. Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois). Expliquez et discutez. Quel est le thème de ce sujet ?",
           "options": [
             "La biographie de Roger Caillois",
             "La lecture chez les jeunes",
@@ -258,7 +258,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q6",
           "type": "mcq",
-          "prompt": "La problématique du sujet 1 retenue par la leçon est :",
+          "prompt": "Sujet : « Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois). Expliquez et discutez. Quelle problématique tient compte à la fois de la thèse et du verbe « discutez » ?",
           "options": [
             "Qui est Roger Caillois ?",
             "Quel rapport y a-t-il entre la production littéraire et la société ? La société est-elle la seule source d’inspiration du livre ?",
@@ -299,12 +299,12 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
       "order": 2,
       "title": "Rechercher les idées",
       "summary": "Trouver des idées précises et pertinentes, dans les domaines de l’auteur, de l’œuvre et du lecteur, et les illustrer d’exemples.",
-      "conceptExplanation": "Pour traiter un sujet de dissertation littéraire, il faut baser son argumentation sur des idées recherchées dans différents domaines de la littérature — l’auteur, l’œuvre, le lecteur — en fonction du thème général du sujet. Ces idées, pour avoir de la valeur, doivent être précises, pertinentes et surtout en relation étroite avec le sujet et sa problématique. D’anciens sujets de dissertation peuvent même servir d’idées. Elles doivent être illustrées par des exemples précis pour être plus valables et plus convaincantes.\nPour le sujet 1, la recherche répond à deux questions. Première partie, en quoi la littérature est-elle le reflet de la société ? Sur le plan idéologique et politique : la littérature dénonce les régimes dictatoriaux (Les soleils des indépendances d’Ahmadou Kourouma ; Les voix dans le vent de Bernard B. Dadié) et les rivalités politiques et la démagogie des hommes politiques (On se chamaille pour un siège de Hyacinthe Kacou ; Tribaliques d’Henri Lopes). Sur le plan culturel : elle dénonce certaines coutumes jugées rétrogrades (Rebelle de Fatou Keïta ; Le respect des morts d’Amadou Koné), elle dénonce l’acculturation du Noir (L’appel des arènes d’Aminata Sow Fall ; L’aventure ambiguë de Cheikh Hamidou Kane), et elle valorise certaines cultures méconnues (« Prières aux masques » dans Chants d’ombre de Léopold Sédar Senghor ; Le monde s’effondre de Chinua Achebe).\nDeuxième partie, quels sont les autres aspects de la littérature ? La littérature est l’expression des sentiments personnels (Les contemplations de Victor Hugo ; Les méditations poétiques d’Alphonse de Lamartine ; Climbié de Bernard Dadié). Elle exprime le beau, l’esthétique (Calligrammes de Guillaume Apollinaire ; Le capitaine Fracasse de Théophile Gautier). Elle évoque la fiction et favorise l’évasion (La planète des singes de Pierre Boulle ; Vingt mille lieues sous les mers de Jules Verne).",
+      "conceptExplanation": "Pour traiter un sujet de dissertation littéraire, il faut baser son argumentation sur des idées recherchées dans différents domaines de la littérature — l’auteur, l’œuvre, le lecteur — en fonction du thème général du sujet. Ces idées, pour avoir de la valeur, doivent être précises, pertinentes et surtout en relation étroite avec le sujet et sa problématique. D’anciens sujets de dissertation peuvent même servir d’idées. Elles doivent être illustrées par des exemples précis pour être plus valables et plus convaincantes.\nPour le sujet de Caillois (« Une littérature existe dans une société et en reçoit l’empreinte »), la recherche répond à deux questions. Première partie, en quoi la littérature est-elle le reflet de la société ? Sur le plan idéologique et politique : la littérature dénonce les régimes dictatoriaux (Les soleils des indépendances d’Ahmadou Kourouma ; Les voix dans le vent de Bernard B. Dadié) et les rivalités politiques et la démagogie des hommes politiques (On se chamaille pour un siège de Hyacinthe Kacou ; Tribaliques d’Henri Lopes). Sur le plan culturel : elle dénonce certaines coutumes jugées rétrogrades (Rebelle de Fatou Keïta ; Le respect des morts d’Amadou Koné), elle dénonce l’acculturation du Noir (L’appel des arènes d’Aminata Sow Fall ; L’aventure ambiguë de Cheikh Hamidou Kane), et elle valorise certaines cultures méconnues (« Prières aux masques » dans Chants d’ombre de Léopold Sédar Senghor ; Le monde s’effondre de Chinua Achebe).\nDeuxième partie, quels sont les autres aspects de la littérature ? La littérature est l’expression des sentiments personnels (Les contemplations de Victor Hugo ; Les méditations poétiques d’Alphonse de Lamartine ; Climbié de Bernard Dadié). Elle exprime le beau, l’esthétique (Calligrammes de Guillaume Apollinaire ; Le capitaine Fracasse de Théophile Gautier). Elle évoque la fiction et favorise l’évasion (La planète des singes de Pierre Boulle ; Vingt mille lieues sous les mers de Jules Verne).",
       "keyRule": "Une idée ne vaut que précise, pertinente, liée au sujet et à sa problématique — et toujours illustrée par un exemple précis.",
       "formulas": [],
       "workedExample": {
         "title": "Rechercher les idées du sujet 2 (évaluation traitée)",
-        "statement": "À partir du travail fait sur le sujet 1, recherche les idées du sujet 2 de Robert Rolland : la lecture permet-elle seulement de se découvrir et de se contrôler ?",
+        "statement": "À partir du travail fait sur le sujet de Roger Caillois, recherche les idées du sujet 2 de Robert Rolland : la lecture permet-elle seulement de se découvrir et de se contrôler ?",
         "methodSteps": [
           "Première partie, découverte de soi : le livre est un miroir qui renvoie au lecteur son image ; il s’identifie aux personnages, qui traduisent ses rêves et ses ambitions (Eugène de Rastignac dans Le père Goriot de Balzac ; Phèdre de Racine), et à leurs sentiments (Fama dans Les soleils des indépendances ; Chaka de Senghor).",
           "Première partie, correction de soi : la lecture permet de découvrir ses propres travers et de les rectifier, par une prise de conscience (L’Avare de Molière ; « La cigale et la fourmi » de La Fontaine).",
@@ -361,11 +361,11 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Dénoncer les régimes dictatoriaux",
           "stepTheme": "Dénoncer les régimes dictatoriaux",
           "stepBadge": "Dénoncer les régimes dictatoriaux",
-          "paragraphText": "Exemple d’idée du sujet 1 : sur le plan idéologique et politique, la littérature dénonce les régimes dictatoriaux.\nLa recherche l’illustre par Les soleils des indépendances d’Ahmadou Kourouma et Les voix dans le vent de Bernard B. Dadié.",
+          "paragraphText": "Exemple d’idée pour le sujet de Caillois (« Une littérature existe dans une société et en reçoit l’empreinte ») : sur le plan idéologique et politique, la littérature dénonce les régimes dictatoriaux.\nLa recherche l’illustre par Les soleils des indépendances d’Ahmadou Kourouma et Les voix dans le vent de Bernard B. Dadié.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q3",
             "type": "mcq",
-            "prompt": "Dans la recherche du sujet 1, Les soleils des indépendances et Les voix dans le vent illustrent :",
+            "prompt": "Pour expliquer l’opinion de Roger Caillois « Une littérature existe dans une société et en reçoit l’empreinte », on cite Les soleils des indépendances d’Ahmadou Kourouma et Les voix dans le vent de Bernard B. Dadié. Ces deux œuvres illustrent :",
             "options": [
               "L’expression des sentiments personnels",
               "La fiction et l’évasion",
@@ -386,7 +386,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q4",
             "type": "mcq",
-            "prompt": "« Prières aux masques » de Senghor illustre, dans la recherche du sujet 1 :",
+            "prompt": "Pour expliquer l’opinion de Roger Caillois « Une littérature existe dans une société et en reçoit l’empreinte », on cite « Prières aux masques » de Senghor (Chants d’ombre). Ce poème illustre :",
             "options": [
               "La dénonciation de l’acculturation du Noir",
               "La valorisation de certaines cultures méconnues",
@@ -498,7 +498,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q3",
           "type": "mcq",
-          "prompt": "Dans la recherche du sujet 1, Les soleils des indépendances et Les voix dans le vent illustrent :",
+          "prompt": "Pour expliquer l’opinion de Roger Caillois « Une littérature existe dans une société et en reçoit l’empreinte », on cite Les soleils des indépendances d’Ahmadou Kourouma et Les voix dans le vent de Bernard B. Dadié. Ces deux œuvres illustrent :",
           "options": [
             "L’expression des sentiments personnels",
             "La fiction et l’évasion",
@@ -511,7 +511,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q4",
           "type": "mcq",
-          "prompt": "« Prières aux masques » de Senghor illustre, dans la recherche du sujet 1 :",
+          "prompt": "Pour expliquer l’opinion de Roger Caillois « Une littérature existe dans une société et en reçoit l’empreinte », on cite « Prières aux masques » de Senghor (Chants d’ombre). Ce poème illustre :",
           "options": [
             "La dénonciation de l’acculturation du Noir",
             "La valorisation de certaines cultures méconnues",
@@ -575,7 +575,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
       "order": 3,
       "title": "Élaborer le plan du développement",
       "summary": "Classer les idées en un plan détaillé adapté à la problématique : parties, arguments et exemples précisés.",
-      "conceptExplanation": "Le plan doit être adapté à la problématique du sujet, à laquelle, dans son cheminement, il permet de trouver une réponse. Il faut élaborer un plan détaillé qui classe les idées directrices, les arguments et les exemples à utiliser. Au niveau des exemples, il ne s’agit pas de citer seulement les œuvres littéraires et leurs auteurs, mais de relever également l’élément du texte qui illustre les propos. Les grandes parties obéissent à un ordre de présentation qui va du plus évident au moins évident, du moins important au plus important ; l’organisation du plan dépend donc de ce qui est jugé plus important par son auteur et peut varier d’un individu à un autre.\nLe sujet 1 fait appel à un plan dialectique ou antithétique : première partie (la thèse), la littérature est le reflet de la société ; deuxième partie (l’antithèse), la littérature a d’autres aspects. Dans le plan détaillé, chaque exemple est précisé par son élément illustratif : Les soleils des indépendances fustige la dictature née dans la république des Ébènes et celle du Nikinaï aux lendemains des indépendances ; Les voix dans le vent met à nu l’abus de pouvoir de Nahoubou ; dans Tribaliques, la nouvelle « Monsieur le Député » expose la démagogie et le tribalisme ; dans Rebelle, la fuite de Malimouna dans la nuit de noces dénonce le mariage forcé ; dans L’aventure ambiguë, Samba Diallo est déchiré entre les valeurs africaines et occidentales ; « Demain dès l’aube », dans Les contemplations, évoque la douleur de Victor Hugo après la perte de sa fille ; dans Calligrammes, la disposition typographique des poèmes suggère le thème évoqué.",
+      "conceptExplanation": "Le plan doit être adapté à la problématique du sujet, à laquelle, dans son cheminement, il permet de trouver une réponse. Il faut élaborer un plan détaillé qui classe les idées directrices, les arguments et les exemples à utiliser. Au niveau des exemples, il ne s’agit pas de citer seulement les œuvres littéraires et leurs auteurs, mais de relever également l’élément du texte qui illustre les propos. Les grandes parties obéissent à un ordre de présentation qui va du plus évident au moins évident, du moins important au plus important ; l’organisation du plan dépend donc de ce qui est jugé plus important par son auteur et peut varier d’un individu à un autre.\nLe sujet de Caillois (« Une littérature existe dans une société et en reçoit l’empreinte ») fait appel à un plan dialectique ou antithétique : première partie (la thèse), la littérature est le reflet de la société ; deuxième partie (l’antithèse), la littérature a d’autres aspects. Dans le plan détaillé, chaque exemple est précisé par son élément illustratif : Les soleils des indépendances fustige la dictature née dans la république des Ébènes et celle du Nikinaï aux lendemains des indépendances ; Les voix dans le vent met à nu l’abus de pouvoir de Nahoubou ; dans Tribaliques, la nouvelle « Monsieur le Député » expose la démagogie et le tribalisme ; dans Rebelle, la fuite de Malimouna dans la nuit de noces dénonce le mariage forcé ; dans L’aventure ambiguë, Samba Diallo est déchiré entre les valeurs africaines et occidentales ; « Demain dès l’aube », dans Les contemplations, évoque la douleur de Victor Hugo après la perte de sa fille ; dans Calligrammes, la disposition typographique des poèmes suggère le thème évoqué.",
       "keyRule": "Plan détaillé = idées directrices, arguments, exemples précisés par l’élément du texte qui illustre — le tout ordonné vers la réponse à la problématique.",
       "formulas": [],
       "workedExample": {
@@ -656,14 +656,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "definition",
-          "stepTitle": "Le plan dialectique du sujet 1",
-          "stepTheme": "Le plan dialectique du sujet 1",
-          "stepBadge": "Le plan dialectique du sujet 1",
-          "paragraphText": "• Plan dialectique ou antithétique : un plan en deux temps opposés et complémentaires.\nPour le sujet 1 : première partie, la thèse — la littérature est le reflet de la société ; deuxième partie, l’antithèse — la littérature a d’autres aspects.",
+          "stepTitle": "Le plan dialectique du sujet de Caillois",
+          "stepTheme": "Le plan dialectique du sujet de Caillois",
+          "stepBadge": "Le plan dialectique du sujet de Caillois",
+          "paragraphText": "• Plan dialectique ou antithétique : un plan en deux temps opposés et complémentaires.\nPour le sujet de Caillois (« Une littérature existe dans une société et en reçoit l’empreinte ») : première partie, la thèse — la littérature est le reflet de la société ; deuxième partie, l’antithèse — la littérature a d’autres aspects.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_q4",
             "type": "mcq",
-            "prompt": "Dans le plan dialectique du sujet 1, la deuxième partie soutient que :",
+            "prompt": "Sujet : « Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois). Expliquez et discutez. Le plan dialectique montre d’abord que la littérature est le reflet de la société. La deuxième partie soutient que :",
             "options": [
               "La littérature est uniquement le reflet de la société",
               "La littérature n’a aucun rapport avec la société",
@@ -788,7 +788,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_q4",
           "type": "mcq",
-          "prompt": "Dans le plan dialectique du sujet 1, la deuxième partie soutient que :",
+          "prompt": "Sujet : « Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois). Expliquez et discutez. Le plan dialectique montre d’abord que la littérature est le reflet de la société. La deuxième partie soutient que :",
           "options": [
             "La littérature est uniquement le reflet de la société",
             "La littérature n’a aucun rapport avec la société",
@@ -852,7 +852,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
       "order": 4,
       "title": "Rédiger une partie du développement",
       "summary": "Construire des paragraphes argumentatifs complets : idée directrice, arguments reliés par des connecteurs, exemples insérés.",
-      "conceptExplanation": "La dissertation littéraire s’élabore en trois grandes articulations : une introduction, un développement et une conclusion. Le développement comporte deux parties constituées par les deux axes du plan. Le développement est une succession de paragraphes argumentatifs. Un paragraphe argumentatif est une sous-partie du développement, constituée d’une idée et signalée par la mise en page. Chaque paragraphe argumentatif doit comporter : une phrase présentant l’idée directrice pour laquelle le paragraphe est construit — si l’on passe à une autre idée directrice, il faut changer de paragraphe ; les arguments qui développent l’idée directrice, reliés par des connecteurs logiques (d’abord, aussi, ensuite, en outre, par ailleurs, enfin) — les arguments justifient l’idée directrice et lui donnent sa validité, et certains peuvent être développés et expliqués ; des exemples qui illustrent l’argument et lui confèrent une dimension plus concrète, moins théorique.\nLe paragraphe peut être construit selon trois modes de raisonnement : le raisonnement déductif (idée directrice, puis arguments, puis exemples) ; le raisonnement inductif (exemples, puis arguments, puis idée directrice) ; le raisonnement par analogie ou par confrontation, qui met en parallèle par comparaison ou par opposition. Pour insérer les exemples, la leçon donne des formules : « Ainsi… », « C’est ainsi que… », « L’exemple de… montre bien cela », « Qu’il suffise de rappeler… », « Ce fait est illustré par… », « Prenons le cas de… », « On peut songer à… ».\nLa première partie rédigée du sujet 1 enchaîne ainsi les paragraphes : la littérature dénonce les régimes dictatoriaux (Les soleils des indépendances fustige la dictature du parti unique ; Les voix dans le vent fait la satire du dictateur Nahoubou) ; elle dénonce aussi les rivalités politiques et la démagogie (On se chamaille pour un siège, combat pour le poste de député ; Tribaliques et ses fausses promesses) ; elle dénonce certaines pratiques culturelles (Rebelle met à nu l’excision et le mariage forcé) ; elle fait la satire de l’acculturation du Noir (L’appel des arènes critique l’attitude des intellectuels sénégalais envers la lutte) ; enfin, elle valorise certaines cultures (« Prière aux masques » chante les bienfaits du masque dans la société africaine). Une phrase de transition clôt la partie : bien que la littérature soit le reflet de la société, elle regorge d’autres aspects.",
+      "conceptExplanation": "La dissertation littéraire s’élabore en trois grandes articulations : une introduction, un développement et une conclusion. Le développement comporte deux parties constituées par les deux axes du plan. Le développement est une succession de paragraphes argumentatifs. Un paragraphe argumentatif est une sous-partie du développement, constituée d’une idée et signalée par la mise en page. Chaque paragraphe argumentatif doit comporter : une phrase présentant l’idée directrice pour laquelle le paragraphe est construit — si l’on passe à une autre idée directrice, il faut changer de paragraphe ; les arguments qui développent l’idée directrice, reliés par des connecteurs logiques (d’abord, aussi, ensuite, en outre, par ailleurs, enfin) — les arguments justifient l’idée directrice et lui donnent sa validité, et certains peuvent être développés et expliqués ; des exemples qui illustrent l’argument et lui confèrent une dimension plus concrète, moins théorique.\nLe paragraphe peut être construit selon trois modes de raisonnement : le raisonnement déductif (idée directrice, puis arguments, puis exemples) ; le raisonnement inductif (exemples, puis arguments, puis idée directrice) ; le raisonnement par analogie ou par confrontation, qui met en parallèle par comparaison ou par opposition. Pour insérer les exemples, la leçon donne des formules : « Ainsi… », « C’est ainsi que… », « L’exemple de… montre bien cela », « Qu’il suffise de rappeler… », « Ce fait est illustré par… », « Prenons le cas de… », « On peut songer à… ».\nLa première partie rédigée sur le sujet de Caillois enchaîne ainsi les paragraphes : la littérature dénonce les régimes dictatoriaux (Les soleils des indépendances fustige la dictature du parti unique ; Les voix dans le vent fait la satire du dictateur Nahoubou) ; elle dénonce aussi les rivalités politiques et la démagogie (On se chamaille pour un siège, combat pour le poste de député ; Tribaliques et ses fausses promesses) ; elle dénonce certaines pratiques culturelles (Rebelle met à nu l’excision et le mariage forcé) ; elle fait la satire de l’acculturation du Noir (L’appel des arènes critique l’attitude des intellectuels sénégalais envers la lutte) ; enfin, elle valorise certaines cultures (« Prière aux masques » chante les bienfaits du masque dans la société africaine). Une phrase de transition clôt la partie : bien que la littérature soit le reflet de la société, elle regorge d’autres aspects.",
       "keyRule": "Paragraphe argumentatif = idée directrice annoncée, arguments enchaînés par des connecteurs, exemples insérés par les formules de la leçon.",
       "formulas": [],
       "workedExample": {
@@ -893,7 +893,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Relier les arguments par des connecteurs",
           "stepTheme": "Relier les arguments par des connecteurs",
           "stepBadge": "Relier les arguments par des connecteurs",
-          "paragraphText": "Méthode : les arguments sont reliés à l’idée directrice et entre eux par des connecteurs logiques.\nLa leçon cite : d’abord, aussi, ensuite, en outre, par ailleurs, enfin. C’est ainsi que la partie rédigée du sujet 1 progresse d’un paragraphe à l’autre.",
+          "paragraphText": "Méthode : les arguments sont reliés à l’idée directrice et entre eux par des connecteurs logiques.\nLa leçon cite : d’abord, aussi, ensuite, en outre, par ailleurs, enfin. C’est ainsi que la partie rédigée sur le sujet de Caillois progresse d’un paragraphe à l’autre.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q2",
             "type": "mcq",
@@ -952,14 +952,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Dénoncer la dictature, rédaction du sujet 1",
-          "stepTheme": "Dénoncer la dictature, rédaction du sujet 1",
-          "stepBadge": "Dénoncer la dictature, rédaction du sujet 1",
+          "stepTitle": "Dénoncer la dictature, rédaction sur le sujet de Caillois",
+          "stepTheme": "Dénoncer la dictature, rédaction sur le sujet de Caillois",
+          "stepBadge": "Dénoncer la dictature, rédaction sur le sujet de Caillois",
           "paragraphText": "Exemple de paragraphe rédigé : la littérature dénonce les régimes dictatoriaux, car les gouvernants usent souvent de violences et de pratiques antidémocratiques.\nLa rédaction cite alors Les soleils des indépendances, où Kourouma fustige la dictature du parti unique, et Les voix dans le vent, satire du dictateur Nahoubou.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q5",
             "type": "mcq",
-            "prompt": "Dans la partie rédigée du sujet 1, Nahoubou est le dictateur satirisé dans :",
+            "prompt": "Dans une dissertation qui montre que la littérature dénonce les régimes dictatoriaux, on cite l’œuvre où Bernard B. Dadié fait la satire du dictateur Nahoubou. Quelle est cette œuvre ?",
             "options": [
               "Rebelle de Fatou Keïta",
               "Tribaliques d’Henri Lopes",
@@ -1076,7 +1076,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q5",
           "type": "mcq",
-          "prompt": "Dans la partie rédigée du sujet 1, Nahoubou est le dictateur satirisé dans :",
+          "prompt": "Dans une dissertation qui montre que la littérature dénonce les régimes dictatoriaux, on cite l’œuvre où Bernard B. Dadié fait la satire du dictateur Nahoubou. Quelle est cette œuvre ?",
           "options": [
             "Rebelle de Fatou Keïta",
             "Tribaliques d’Henri Lopes",
@@ -1191,11 +1191,11 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Annoncer le plan sans conclure d’avance",
           "stepTheme": "Annoncer le plan sans conclure d’avance",
           "stepBadge": "Annoncer le plan sans conclure d’avance",
-          "paragraphText": "Propriété : l’annonce du plan met en évidence la problématique et indique les orientations des grandes parties du développement.\nElle ne doit pas anticiper sur l’aboutissement de l’argumentation : dans l’introduction du sujet 1, les deux parties sont annoncées sous forme de questions.",
+          "paragraphText": "Propriété : l’annonce du plan met en évidence la problématique et indique les orientations des grandes parties du développement.\nElle ne doit pas anticiper sur l’aboutissement de l’argumentation : dans l’introduction sur le sujet de Caillois, les deux parties sont annoncées sous forme de questions.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q3",
             "type": "mcq",
-            "prompt": "L’annonce du plan de l’introduction du sujet 1 prend la forme :",
+            "prompt": "Sujet : « Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois). Expliquez et discutez. Dans l’introduction, l’annonce du plan prend la forme :",
             "options": [
               "D’un bilan définitif",
               "De deux questions : en quoi l’œuvre est-elle le reflet de la société ? Quels en sont les autres aspects ?",
@@ -1212,7 +1212,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Le bilan de la conclusion",
           "stepTheme": "Le bilan de la conclusion",
           "stepBadge": "Le bilan de la conclusion",
-          "paragraphText": "• Bilan des analyses : résumé de la démonstration, qui rappelle les conclusions partielles des grandes parties sans les reprendre à l’identique.\nPour le sujet 1 : la littérature reflète la société, mais elle est aussi sentiments personnels, esthétique et fiction — un caractère multidimensionnel qui est son essence.",
+          "paragraphText": "• Bilan des analyses : résumé de la démonstration, qui rappelle les conclusions partielles des grandes parties sans les reprendre à l’identique.\nPour le sujet de Caillois : la littérature reflète la société, mais elle est aussi sentiments personnels, esthétique et fiction — un caractère multidimensionnel qui est son essence.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q4",
             "type": "true_false",
@@ -1248,14 +1248,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L’ouverture de la conclusion du sujet 1",
-          "stepTheme": "L’ouverture de la conclusion du sujet 1",
-          "stepBadge": "L’ouverture de la conclusion du sujet 1",
-          "paragraphText": "Exemple : la conclusion du sujet 1 se ferme par une ouverture sous forme de question.\nAprès le bilan et la position (la littérature est multidimensionnelle), elle demande : pour mieux saisir le rôle de la littérature, ne serait-il pas judicieux de s’interroger sur l’attente du lecteur ?",
+          "stepTitle": "L’ouverture de la conclusion du sujet de Caillois",
+          "stepTheme": "L’ouverture de la conclusion du sujet de Caillois",
+          "stepBadge": "L’ouverture de la conclusion du sujet de Caillois",
+          "paragraphText": "Exemple : la conclusion sur le sujet de Caillois se ferme par une ouverture sous forme de question.\nAprès le bilan et la position (la littérature est multidimensionnelle), elle demande : pour mieux saisir le rôle de la littérature, ne serait-il pas judicieux de s’interroger sur l’attente du lecteur ?",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q6",
             "type": "mcq",
-            "prompt": "L’ouverture de la conclusion du sujet 1 interroge :",
+            "prompt": "Une dissertation conclut que la littérature reflète la société, mais qu’elle est aussi sentiments personnels, esthétique et fiction. Pour finir, son ouverture élargit la réflexion en interrogeant :",
             "options": [
               "L’attente du lecteur",
               "La vie de Victor Hugo",
@@ -1328,7 +1328,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q3",
           "type": "mcq",
-          "prompt": "L’annonce du plan de l’introduction du sujet 1 prend la forme :",
+          "prompt": "Sujet : « Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois). Expliquez et discutez. Dans l’introduction, l’annonce du plan prend la forme :",
           "options": [
             "D’un bilan définitif",
             "De deux questions : en quoi l’œuvre est-elle le reflet de la société ? Quels en sont les autres aspects ?",
@@ -1364,7 +1364,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q6",
           "type": "mcq",
-          "prompt": "L’ouverture de la conclusion du sujet 1 interroge :",
+          "prompt": "Une dissertation conclut que la littérature reflète la société, mais qu’elle est aussi sentiments personnels, esthétique et fiction. Pour finir, son ouverture élargit la réflexion en interrogeant :",
           "options": [
             "L’attente du lecteur",
             "La vie de Victor Hugo",
