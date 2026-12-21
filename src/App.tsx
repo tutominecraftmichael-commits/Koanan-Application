@@ -88,6 +88,17 @@ import {
 import type { AvatarConfig } from './lib/avatar/avatarCatalog';
 import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
+import {
+  computeWidgetSnapshot,
+  hoursSinceLastWidgetActivity,
+  readWidgetEnabled,
+  readWidgetLayoutPreference,
+  recordWidgetLessonActivity,
+  saveWidgetSnapshot,
+  shouldShowPostLessonWidgetPrompt,
+  WidgetPermissionModal,
+  WidgetSettingsPanel,
+} from './components/konan-widgets';
 import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
 import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
@@ -252,7 +263,9 @@ export function App() {
   const [isAcademicGoalModalOpen, setIsAcademicGoalModalOpen] = useState(false);
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
-  const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy'>(null);
+  const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy' | 'widgets'>(null);
+  const [widgetPromptOpen, setWidgetPromptOpen] = useState(false);
+  const pendingWidgetInviteRef = useRef(false);
   // « La Positivité » (étape 3) : après un check-in difficile, « Inviter mes parents » ouvre le Profil sur la carte
   useEffect(() => {
     const open = () => {
@@ -956,6 +969,66 @@ export function App() {
   const candleUidRef = useRef('local_student');
   candleUidRef.current = state.userAccount?.googleId || 'local_student';
   const candle = useCandle(state.userAccount?.googleId || 'local_student');
+
+  // Contrat JSON partagé des widgets KONAN & KONÉ : mis à jour à l'ouverture et après chaque progression
+  const widgetResumeLesson = useMemo(() => {
+    const firstSubject = state.subjects?.[0]?.name || 'Droit pénal des affaires';
+    return {
+      title: firstSubject,
+      subtitle: 'Ch. 2 • 5 min suffisent',
+      progressPercent: candle.litToday ? 65 : 34,
+      deepLink: '/?source=widget&action=resume',
+    };
+  }, [state.subjects, candle.litToday]);
+
+  const widgetDailyGoalPercent = candle.litToday ? Math.min(100, Math.max(50, candle.level * 34)) : 0;
+  const widgetLessonsRemaining = candle.litToday ? Math.max(0, 2 - candle.subjectsToday) : 2;
+
+  useEffect(() => {
+    const snap = computeWidgetSnapshot({
+      streakDays: candle.streak,
+      dailyGoalPercent: widgetDailyGoalPercent,
+      lessonsRemainingToday: widgetLessonsRemaining,
+      hoursSinceLastSession: hoursSinceLastWidgetActivity(),
+      resumeLesson: widgetResumeLesson,
+      enabled: readWidgetEnabled(),
+      layoutPreference: readWidgetLayoutPreference(),
+    });
+    saveWidgetSnapshot(snap);
+  }, [candle.streak, widgetDailyGoalPercent, widgetLessonsRemaining, widgetResumeLesson]);
+
+  // Invitation discrète après une première leçon validée (jamais pendant la leçon)
+  useEffect(() => {
+    if (activeView !== 'tutor' && pendingWidgetInviteRef.current) {
+      pendingWidgetInviteRef.current = false;
+      if (shouldShowPostLessonWidgetPrompt()) {
+        const timer = window.setTimeout(() => setWidgetPromptOpen(true), 600);
+        return () => window.clearTimeout(timer);
+      }
+    }
+  }, [activeView]);
+
+  const handleRequestWidgetNotifications = useCallback(async (): Promise<{ ok: boolean; note?: string }> => {
+    if (typeof window === 'undefined' || !('Notification' in window)) {
+      return { ok: false, note: 'Les notifications ne sont pas supportées sur ce navigateur.' };
+    }
+    const uid = state.userAccount?.googleId;
+    if (uid && !state.isDemoMode) {
+      const { isWebPushSupported, subscribeToWebPush } = await import('./services/webPushService');
+      if (isWebPushSupported()) {
+        const sub = await subscribeToWebPush(uid, state.userAccount?.email || '', { planTier: effectivePlanTier });
+        if (sub.success) return { ok: true, note: 'Rappels KONAN activés sur cet appareil.' };
+        return { ok: false, note: sub.error || 'Autorise les notifications dans les réglages de ton navigateur.' };
+      }
+    }
+    if (Notification.permission === 'granted') {
+      return { ok: true, note: 'Rappels déjà actifs sur cet appareil.' };
+    }
+    const perm = await Notification.requestPermission();
+    return perm === 'granted'
+      ? { ok: true, note: 'Rappels activés sur cet appareil.' }
+      : { ok: false, note: 'Rappels non autorisés : tu pourras les activer plus tard dans Profil → Widgets & Rappels.' };
+  }, [state.userAccount?.googleId, state.userAccount?.email, state.isDemoMode, effectivePlanTier]);
   const leagueBusy = useRef(false);
   const leagueGrade = tryResolveGradeLevel(studentGradeRaw);
   // Ligue : Seconde à Terminale, plus LMD et BTS (au chronomètre)
@@ -3517,6 +3590,8 @@ export function App() {
                 || (id === 'physique_chimie' || id === 'histoire_geo' ? `${id}:${stats.subCategory}` : id);
               const uid = state.userAccount?.googleId || 'local_student';
               const { after } = recordCandleActivity(uid, key);
+              recordWidgetLessonActivity();
+              if (shouldShowPostLessonWidgetPrompt()) pendingWidgetInviteRef.current = true;
               const firstTimeToday = markPointDoneToday(uid, pointId);
               recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
               if (stats.total > 0) {
@@ -3793,8 +3868,26 @@ export function App() {
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
             <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
+          widgetPanel={(
+            <WidgetSettingsPanel
+              streakDays={candle.streak}
+              dailyGoalPercent={widgetDailyGoalPercent}
+              lessonsRemainingToday={widgetLessonsRemaining}
+              resumeLesson={widgetResumeLesson}
+              onRequestNotifications={handleRequestWidgetNotifications}
+              onWidgetAction={() => { setProfileScreen(null); setActiveView('matieres'); }}
+            />
+          )}
         />
       )}
+
+      {/* Invitation discrète aux widgets KONAN & KONÉ (après une première leçon validée) */}
+      <WidgetPermissionModal
+        isOpen={widgetPromptOpen}
+        onClose={() => setWidgetPromptOpen(false)}
+        streakDays={candle.streak}
+        onRequestNotifications={handleRequestWidgetNotifications}
+      />
 
       {/* « La Positivité » (étape 3) : encouragements des parents (bandeau 4 s, cloche) */}
       {state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId && (
