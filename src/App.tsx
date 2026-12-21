@@ -58,7 +58,7 @@ import { KonanVoiceTestPanel } from './features/notifications/KonanReminderBanne
 import { NotificationActivationCard } from './features/notifications/NotificationActivationCard';
 import { syncPushPlan, cancelSessionAlerts, markSessionStarted } from './services/pushQueueService';
 import { isEtudiantLevel } from '../api/_konanVoice.js';
-import { autoRegisterWebPush, detachDeviceFromAccount } from './services/webPushService';
+import { autoRegisterWebPush, detachDeviceFromAccount, isWebPushSupported, subscribeToWebPush } from './services/webPushService';
 
 // Layout
 import { Navbar, type OwnerNotificationItem, type PaymentNotice } from './components/layout/Navbar';
@@ -1013,13 +1013,10 @@ export function App() {
       return { ok: false, note: 'Les notifications ne sont pas supportées sur ce navigateur.' };
     }
     const uid = state.userAccount?.googleId;
-    if (uid && !state.isDemoMode) {
-      const { isWebPushSupported, subscribeToWebPush } = await import('./services/webPushService');
-      if (isWebPushSupported()) {
-        const sub = await subscribeToWebPush(uid, state.userAccount?.email || '', { planTier: effectivePlanTier });
-        if (sub.success) return { ok: true, note: 'Rappels KONAN activés sur cet appareil.' };
-        return { ok: false, note: sub.error || 'Autorise les notifications dans les réglages de ton navigateur.' };
-      }
+    if (uid && !state.isDemoMode && isWebPushSupported()) {
+      const sub = await subscribeToWebPush(uid, state.userAccount?.email || '', { planTier: effectivePlanTier });
+      if (sub.success) return { ok: true, note: 'Rappels KONAN activés sur cet appareil.' };
+      return { ok: false, note: sub.error || 'Autorise les notifications dans les réglages de ton navigateur.' };
     }
     if (Notification.permission === 'granted') {
       return { ok: true, note: 'Rappels déjà actifs sur cet appareil.' };
@@ -1243,11 +1240,11 @@ export function App() {
     // Déclenche dès que la session Firebase est restaurée (corrige les délais réseau au démarrage)
     const unsubAuth = auth
       ? auth.onAuthStateChanged((user) => {
-          if (user && alive) {
-            refreshSocial();
-            reloadAvatar();
-          }
-        })
+        if (user && alive) {
+          refreshSocial();
+          reloadAvatar();
+        }
+      })
       : null;
     const first = setTimeout(() => {
       refreshSocial();
@@ -1365,7 +1362,7 @@ export function App() {
   useEffect(() => {
     if (!plusAccess || !subscriptionAccount) { setStudyGoal(''); return; }
     let alive = true;
-    fetchStudyGoal().then((r) => { if (alive && r.success) setStudyGoal(r.goal); }).catch(() => {});
+    fetchStudyGoal().then((r) => { if (alive && r.success) setStudyGoal(r.goal); }).catch(() => { });
     return () => { alive = false; };
   }, [plusAccess, subscriptionAccount]);
   const paidModeRef = useRef({ paidMode, serverTier });
@@ -2312,11 +2309,11 @@ export function App() {
     );
     const sanitizedSessions = cleanPayload.hadPollution
       ? generateOptimizedStudyPlan(
-          cleanPayload.subjects,
-          cleanPayload.classSlots,
-          payload.preferences,
-          payload.planTier || state.planTier || state.userAccount?.planTier || 'free'
-        )
+        cleanPayload.subjects,
+        cleanPayload.classSlots,
+        payload.preferences,
+        payload.planTier || state.planTier || state.userAccount?.planTier || 'free'
+      )
       : cleanPayload.studySessions;
 
     // Mettre aussi à jour pendingAuth si la modale de confidentialité est ouverte lors d'une première inscription
@@ -3136,9 +3133,8 @@ export function App() {
   };
 
   return (
-    <div className={`min-h-screen bg-[#F9FAFB] dark:bg-[#0A0F1C] text-[#0F172A] dark:text-slate-100 flex flex-col selection:bg-sky-300 selection:text-slate-950 w-full max-w-full overflow-x-hidden transition-colors duration-300 ${
-      activeView !== 'landing' && activeView !== 'admin' && activeView !== 'auth' ? 'k-app-bg' : ''
-    }`}>
+    <div className={`min-h-screen bg-[#F9FAFB] dark:bg-[#0A0F1C] text-[#0F172A] dark:text-slate-100 flex flex-col selection:bg-sky-300 selection:text-slate-950 w-full max-w-full overflow-x-hidden transition-colors duration-300 ${activeView !== 'landing' && activeView !== 'admin' && activeView !== 'auth' ? 'k-app-bg' : ''
+      }`}>
 
       {/* Hidden file input for JSON configuration backup imports */}
       <input
@@ -3218,527 +3214,527 @@ export function App() {
         : 'k-view max-w-7xl px-3 sm:px-6 lg:px-8 py-4 sm:py-8 pb-28 lg:pb-8'
         }`}>
         <ViewErrorBoundary resetKey={activeView}>
-        <Suspense fallback={<ViewLoader />}>
+          <Suspense fallback={<ViewLoader />}>
 
-        {/* Real-time Administrator Console */}
-        {activeView === 'admin' && canOpenAdmin && (
-          <AdminDashboard
-            onSwitchToStudentView={() => setActiveView('dashboard')}
-            onExitAdmin={() => {
-              clearAdminSession();
-              setActiveView('landing');
-            }}
-          />
-        )}
-
-        {/* Accueil anti-burnout : emploi du temps, 5 questions, verdict, négociation, classe, semaine, inscription */}
-        {activeView === 'landing' && (authPending || sessionRouting) && <ViewLoader />}
-        {activeView === 'landing' && !authPending && !sessionRouting && (
-          <BurnoutOnboarding
-            onOpenLogin={() => setActiveView('auth')}
-            onLoginSuccess={(user) => { handleLoginSuccess(user); }}
-            onComplete={(payload) => { handleApplyExtractedSchedule(payload); }}
-          />
-        )}
-
-        {/* Dedicated Google Auth Page */}
-        {activeView === 'auth' && (
-          <AuthPage
-            onLoginSuccess={handleLoginSuccess}
-            onEnterDemoMode={handleEnterDemoMode}
-            onBackToLanding={() => setActiveView('landing')}
-            onOpenAdmin={canOpenAdmin ? () => setActiveView('admin') : undefined}
-            currentProfile={state.userAccount}
-          />
-        )}
-
-        {/* Timetable Upload & AI Analysis Engine: STRICTLY PROTECTED */}
-        {activeView === 'upload-schedule' && (
-          (state.userAccount?.isLoggedIn && !state.isDemoMode) ? (
-            <PdfUploadView
-              studentName={effectiveStudentName}
-              planTier={effectivePlanTier}
-              pdfImportsCount={state.pdfImportsCount || state.userAccount?.pdfImportsCount || 0}
-              userEmail={state.userAccount?.email}
-              userId={state.userAccount?.googleId}
-              initialAcademicLevel={state.userAccount?.academicLevel || state.academicLevel}
-              initialGradeLevel={(state.userAccount?.gradeLevel || state.preferences?.gradeLevel) as any}
-              onApplyExtractedSchedule={handleApplyExtractedSchedule}
-              onCancel={() => setActiveView(returnToEdtRef.current ? 'schedule' : 'dashboard')}
-              onViewPricing={handleViewPricing}
-              onUpgradeToPro={() => handleSelectPlan('pro')}
-            />
-          ) : state.isDemoMode ? (
-            <div className="text-center py-16 space-y-4 glass-panel max-w-md mx-auto p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-2xl">
-              <div className="w-14 h-14 rounded-2xl bg-sky-400/20 text-sky-700 flex items-center justify-center mx-auto shadow-lg shadow-sky-400/10 dark:text-sky-300">
-                <GraduationCap className="w-7 h-7" />
-              </div>
-              <div className="space-y-1.5">
-                <h3 className="text-lg font-bold text-white">Mode Démo : Emploi du Temps Prédéfini</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
-                  En mode démo, l'emploi du temps est <strong>déjà prédéfini à l'avance</strong> et l'importation est désactivée. Pour importer votre propre emploi du temps (<strong className="text-sky-300">jusqu'à 3 imports gratuits</strong>), connectez-vous avec votre compte Google.
-                </p>
-              </div>
-              <div className="flex flex-col gap-2.5 pt-3">
-                <button
-                  onClick={() => setActiveView('auth')}
-                  className="w-full py-3 rounded-xl bg-gradient-to-r from-blue-600 to-sky-400 hover:from-blue-500 hover:to-sky-400 text-white font-bold text-xs transition-colors cursor-pointer shadow-md shadow-blue-600/20"
-                >
-                  Se connecter avec Google (3 imports gratuits)
-                </button>
-                <button
-                  onClick={() => setActiveView('schedule')}
-                  className="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs transition-colors cursor-pointer"
-                >
-                  Consulter mon emploi du temps démo prédéfini
-                </button>
-              </div>
-            </div>
-          ) : (
-            <div className="text-center py-16 space-y-4">
-              <p className="text-lg text-white font-bold">Connexion requise pour importer votre emploi du temps.</p>
-              <button
-                onClick={() => setActiveView('auth')}
-                className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs cursor-pointer"
-              >
-                Se connecter avec Google
-              </button>
-            </div>
-          )
-        )}
-
-        {/* KONAN V2 : Accueil = chapitre en cours + chemin des mini-leçons + KONAN */}
-        {activeView === 'dashboard' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
-          <HomeV2
-            userId={state.userAccount?.googleId || 'local_student'}
-            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-            studentName={effectiveStudentName}
-            onLaunchLesson={handleLaunchMapLesson}
-            onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
-            onToast={(m) => showToast(m, 4000)}
-            subjects={state.subjects}
-            classSlots={state.classSlots}
-            onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
-            onOpenHomework={openHomeworkPage}
-            classLabel={effectiveClassLabel}
-            onOpenSchedule={() => setActiveView('schedule')}
-            rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
-            planTier={effectivePlanTier}
-            league={leagueBoard?.eligible ? (() => {
-              const me = leagueBoard.rows.find((r) => r.me);
-              return { divisionName: leagueBoard.divisionName, rank: me?.rank ?? null, size: leagueBoard.rows.length };
-            })() : null}
-            onOpenLeague={() => setActiveView('league')}
-            onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
-          />
-        )}
-
-        {/* KONAN V2 : Matières (cartes, maîtrise en %, chapitres et mini-leçons) */}
-        {activeView === 'matieres' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
-          <MatieresV2
-            userId={state.userAccount?.googleId || 'local_student'}
-            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-            classLabel={effectiveClassLabel}
-            xpBySubject={state.gamification?.xpBySubject}
-            openKey={matiereOpenKey}
-            onOpenKeyConsumed={() => setMatiereOpenKey(null)}
-            onLaunchLesson={handleLaunchMapLesson}
-            onUnlockPassed={(info) => {
-              updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification);
-            }}
-            onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
-            onHomeworkMock={handleLaunchHomeworkMock}
-            subjects={state.subjects}
-            classSlots={state.classSlots}
-            onToast={(m) => showToast(m, 4000)}
-          />
-        )}
-
-        {/* Communauté d'entraide (étape 2, 2026-12-15) : questions de cours partagées et check-ins */}
-        {activeView === 'community' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
-          <CommunityView
-            userId={state.userAccount?.googleId || 'local_student'}
-            isLoggedIn={Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
-            classLabel={effectiveClassLabel}
-          />
-        )}
-
-        {/* Ancien tableau de bord (séances du jour, devoirs, Plus…), rangé dans « … » */}
-        {(activeView === 'overview' || (activeView === 'dashboard' && !(state.userAccount?.isLoggedIn || state.isDemoMode))) && (
-          (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <>
-            {state.userAccount?.isLoggedIn && !state.isDemoMode && (
-              <div className="mb-4">
-                <NotificationActivationCard
-                  uid={state.userAccount?.googleId}
-                  email={state.userAccount?.email}
-                  planTier={effectivePlanTier}
-                  onActivated={syncAlertsNow}
-                />
-              </div>
+            {/* Real-time Administrator Console */}
+            {activeView === 'admin' && canOpenAdmin && (
+              <AdminDashboard
+                onSwitchToStudentView={() => setActiveView('dashboard')}
+                onExitAdmin={() => {
+                  clearAdminSession();
+                  setActiveView('landing');
+                }}
+              />
             )}
-            <DashboardOverview
-              studentName={effectiveStudentName}
-              photo={leagueAvatarSrc || undefined}
-              academicLevel={effectiveClassLabel}
-              subjects={state.subjects}
-              classSlots={state.classSlots}
-              studySessions={state.studySessions}
-              preferences={state.preferences}
-              isDemoMode={state.isDemoMode}
-              planTier={effectivePlanTier}
-              onNavigate={handleNavigate}
-              onViewPricing={handleViewPricing}
-              onUpgradeToPro={() => handleSelectPlan('pro')}
-              onStartFocusSession={handleStartFocusSession}
-              onOpenPresetModal={() => {
-                if (state.isDemoMode) setIsPresetModalOpen(true);
-              }}
-              cycleCompletedDate={state.cycleCompletedDate}
-              onStartNewCycleEarly={handleStartNewCycleEarly}
-              konanId={state.userAccount?.konanId || state.konanId || 'KN-849201'}
-              invitedIds={state.userAccount?.invitedIds || state.invitedIds || []}
-              invitedEmails={state.userAccount?.invitedEmails || state.invitedEmails || []}
-              academicGoal={state.userAccount?.academicGoal || 'target_16'}
-              onOpenGroupModal={() => setIsPlusGroupModalOpen(true)}
-              onOpenGoalModal={() => setIsAcademicGoalModalOpen(true)}
-              isGroupGuest={state.isGroupGuest || state.userAccount?.isGroupGuest}
-              invitedBy={state.invitedBy || state.userAccount?.invitedBy}
-              userUid={state.userAccount?.googleId}
-              onOpenPhotoCorrection={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
-              onOpenGoalPlan={plusAccess ? () => setActiveView('plan-objectif') : undefined}
-              goalPlanLabel={studyGoalInfo(studyGoal)?.short}
-              // Tuile de la maquette : ligue (rang + division, élèves admis dans la ligue)
-              leagueSummary={gamificationEnabled && gradeIsInLeague
-                ? { rank: leagueBoard?.rows.find((r) => r.me)?.rank ?? null, divisionName: leagueBoard?.divisionName || 'Bronze' }
-                : null}
-            />
-            </>
-          ) : (
-            <div className="text-center py-16 space-y-4">
-              <p className="text-lg text-white font-bold">Veuillez vous connecter pour accéder à votre tableau de bord.</p>
-              <button
-                onClick={() => setActiveView('auth')}
-                className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
-              >
-                Se connecter avec Google
-              </button>
-            </div>
-          )
-        )}
 
-        {/* Schedule: STRICTLY PROTECTED */}
-        {activeView === 'schedule' && (
-          (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <TimetableV2
-              userId={state.userAccount?.googleId || 'local_student'}
-              grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-              subjects={state.subjects}
-              classSlots={state.classSlots}
-              isDemoMode={state.isDemoMode}
-              onUploadSchedule={() => { returnToEdtRef.current = true; handleNavigate('upload-schedule'); }}
-              // Une quête de l'EDT ouvre l'accueil sur sa matière (chapitre en cours + mini-leçons)
-              onOpenSubject={(key) => { rememberLastSubject(key); setActiveView('dashboard'); }}
-              onSaveTimetable={handleSaveTimetable}
-              onOpenHomework={openHomeworkPage}
-              onToast={(m) => showToast(m, 5000)}
-              canExplain={effectivePlanTier === 'pro' || effectivePlanTier === 'plus'}
-              rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
-            />
-          ) : (
-            <div className="text-center py-16 space-y-4">
-              <p className="text-lg text-white font-bold">Connexion requise pour consulter votre emploi du temps.</p>
-              <button
-                onClick={() => setActiveView('auth')}
-                className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
-              >
-                Se connecter avec Google
-              </button>
-            </div>
-          )
-        )}
+            {/* Accueil anti-burnout : emploi du temps, 5 questions, verdict, négociation, classe, semaine, inscription */}
+            {activeView === 'landing' && (authPending || sessionRouting) && <ViewLoader />}
+            {activeView === 'landing' && !authPending && !sessionRouting && (
+              <BurnoutOnboarding
+                onOpenLogin={() => setActiveView('auth')}
+                onLoginSuccess={(user) => { handleLoginSuccess(user); }}
+                onComplete={(payload) => { handleApplyExtractedSchedule(payload); }}
+              />
+            )}
 
-        {/* Subjects: STRICTLY PROTECTED */}
-        {activeView === 'subjects' && (
-          (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <SubjectManager
-              subjects={state.subjects}
-              isDemoMode={state.isDemoMode}
-              gradeLevel={studentGradeRaw}
-              country={studentCountry}
-              planTier={effectivePlanTier}
-              onUpdateSubjects={handleUpdateSubjects}
-              onTriggerPlanner={() => setActiveView('planner')}
-              onViewPricing={handleViewPricing}
-              onUpgradeToPro={() => handleSelectPlan('pro')}
-              onOpenPresetModal={() => {
-                if (state.isDemoMode) setIsPresetModalOpen(true);
-              }}
-            />
-          ) : (
-            <div className="text-center py-16 space-y-4">
-              <p className="text-lg text-white font-bold">Connexion requise pour gérer vos matières.</p>
-              <button
-                onClick={() => setActiveView('auth')}
-                className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
-              >
-                Se connecter avec Google
-              </button>
-            </div>
-          )
-        )}
+            {/* Dedicated Google Auth Page */}
+            {activeView === 'auth' && (
+              <AuthPage
+                onLoginSuccess={handleLoginSuccess}
+                onEnterDemoMode={handleEnterDemoMode}
+                onBackToLanding={() => setActiveView('landing')}
+                onOpenAdmin={canOpenAdmin ? () => setActiveView('admin') : undefined}
+                currentProfile={state.userAccount}
+              />
+            )}
 
-        {/* Planner: STRICTLY PROTECTED */}
-        {activeView === 'planner' && (
-          (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <PlannerView
-              subjects={state.subjects}
-              classSlots={state.classSlots}
-              studySessions={state.studySessions}
-              preferences={state.preferences}
-              planTier={effectivePlanTier}
-              onRegeneratePlan={handleRegeneratePlan}
-              onStartFocusSession={handleStartFocusSession}
-              onAddCustomSession={handleAddCustomSession}
-              onUpdatePreferences={handleUpdatePreferences}
-              onViewPricing={handleViewPricing}
-              onUpgradeToPro={() => handleSelectPlan('pro')}
-              cycleCompletedDate={state.cycleCompletedDate}
-              onStartNewCycleEarly={handleStartNewCycleEarly}
-              studentName={state.studentName || state.userAccount?.name || 'Étudiant'}
-            />
-          ) : (
-            <div className="text-center py-16 space-y-4">
-              <p className="text-lg text-white font-bold">Connexion requise pour accéder à votre planning personnalisé.</p>
-              <button
-                onClick={() => setActiveView('auth')}
-                className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
-              >
-                Se connecter avec Google
-              </button>
-            </div>
-          )
-        )}
+            {/* Timetable Upload & AI Analysis Engine: STRICTLY PROTECTED */}
+            {activeView === 'upload-schedule' && (
+              (state.userAccount?.isLoggedIn && !state.isDemoMode) ? (
+                <PdfUploadView
+                  studentName={effectiveStudentName}
+                  planTier={effectivePlanTier}
+                  pdfImportsCount={state.pdfImportsCount || state.userAccount?.pdfImportsCount || 0}
+                  userEmail={state.userAccount?.email}
+                  userId={state.userAccount?.googleId}
+                  initialAcademicLevel={state.userAccount?.academicLevel || state.academicLevel}
+                  initialGradeLevel={(state.userAccount?.gradeLevel || state.preferences?.gradeLevel) as any}
+                  onApplyExtractedSchedule={handleApplyExtractedSchedule}
+                  onCancel={() => setActiveView(returnToEdtRef.current ? 'schedule' : 'dashboard')}
+                  onViewPricing={handleViewPricing}
+                  onUpgradeToPro={() => handleSelectPlan('pro')}
+                />
+              ) : state.isDemoMode ? (
+                <div className="text-center py-16 space-y-4 glass-panel max-w-md mx-auto p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-2xl">
+                  <div className="w-14 h-14 rounded-2xl bg-sky-400/20 text-sky-700 flex items-center justify-center mx-auto shadow-lg shadow-sky-400/10 dark:text-sky-300">
+                    <GraduationCap className="w-7 h-7" />
+                  </div>
+                  <div className="space-y-1.5">
+                    <h3 className="text-lg font-bold text-white">Mode Démo : Emploi du Temps Prédéfini</h3>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      En mode démo, l'emploi du temps est <strong>déjà prédéfini à l'avance</strong> et l'importation est désactivée. Pour importer votre propre emploi du temps (<strong className="text-sky-300">jusqu'à 3 imports gratuits</strong>), connectez-vous avec votre compte Google.
+                    </p>
+                  </div>
+                  <div className="flex flex-col gap-2.5 pt-3">
+                    <button
+                      onClick={() => setActiveView('auth')}
+                      className="w-full py-3 rounded-xl bg-gradient-to-r from-blue-600 to-sky-400 hover:from-blue-500 hover:to-sky-400 text-white font-bold text-xs transition-colors cursor-pointer shadow-md shadow-blue-600/20"
+                    >
+                      Se connecter avec Google (3 imports gratuits)
+                    </button>
+                    <button
+                      onClick={() => setActiveView('schedule')}
+                      className="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs transition-colors cursor-pointer"
+                    >
+                      Consulter mon emploi du temps démo prédéfini
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <div className="text-center py-16 space-y-4">
+                  <p className="text-lg text-white font-bold">Connexion requise pour importer votre emploi du temps.</p>
+                  <button
+                    onClick={() => setActiveView('auth')}
+                    className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs cursor-pointer"
+                  >
+                    Se connecter avec Google
+                  </button>
+                </div>
+              )
+            )}
 
-        {/* Focus Mode Chronometer: STRICTLY INTEGRATED */}
-        {activeView === 'focus' && (
-          (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <FocusMode
-              session={focusSession}
-              subjects={state.subjects}
-              pacingMethod={focusSession?.pacingMethod || state.preferences?.pacing}
-              onCompleteSession={handleCompleteFocusSession}
-              onExit={() => {
-                setFocusSession(null);
-                setActiveView('dashboard');
-              }}
-              backLabel="Retour au tableau de bord"
-              // XP affichés à la fin du chronomètre (LMD et BTS gagnent ainsi leurs XP de ligue)
-              xpReward={gamificationEnabled && focusSession ? lessonXp(focusSession.durationMinutes) : undefined}
-            />
-          ) : (
-            <div className="text-center py-16 space-y-4">
-              <p className="text-lg text-white font-bold">Connexion requise pour accéder au chronomètre Focus.</p>
-              <button
-                onClick={() => setActiveView('auth')}
-                className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
-              >
-                Se connecter avec Google
-              </button>
-            </div>
-          )
-        )}
+            {/* KONAN V2 : Accueil = chapitre en cours + chemin des mini-leçons + KONAN */}
+            {activeView === 'dashboard' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
+              <HomeV2
+                userId={state.userAccount?.googleId || 'local_student'}
+                grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+                studentName={effectiveStudentName}
+                onLaunchLesson={handleLaunchMapLesson}
+                onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
+                onToast={(m) => showToast(m, 4000)}
+                subjects={state.subjects}
+                classSlots={state.classSlots}
+                onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
+                onOpenHomework={openHomeworkPage}
+                classLabel={effectiveClassLabel}
+                onOpenSchedule={() => setActiveView('schedule')}
+                rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
+                planTier={effectivePlanTier}
+                league={leagueBoard?.eligible ? (() => {
+                  const me = leagueBoard.rows.find((r) => r.me);
+                  return { divisionName: leagueBoard.divisionName, rank: me?.rank ?? null, size: leagueBoard.rows.length };
+                })() : null}
+                onOpenLeague={() => setActiveView('league')}
+                onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
+              />
+            )}
 
-        {/* Tuteur Interactif Duolingo (Maths, Physique-Chimie, SVT - Programme Officiel CI) */}
-        {activeView === 'tutor' && activeTutorSession && (
-          <InteractiveTutorView
-            userId={state.userAccount?.googleId || 'local_student'}
-            subjectTitle={activeTutorSession.subjectTitle}
-            gradeLevel={activeTutorSession.gradeLevel}
-            stemSubjectId={activeTutorSession.stemSubjectId}
-            studySessionId={activeTutorSession.studySessionId}
-            durationMinutes={activeTutorSession.durationMinutes}
-            pacingMethod={activeTutorSession.pacingMethod}
-            focusPointId={activeTutorSession.focusPointId}
-            focusSubCategory={activeTutorSession.focusSubCategory}
-            onExit={() => {
-              const back = activeTutorSession.returnView || 'dashboard';
-              if (back === 'matieres' && activeTutorSession.subjectKey) setMatiereOpenKey(activeTutorSession.subjectKey);
-              setActiveTutorSession(null);
-              setActiveView(back);
-            }}
-            onSessionCompleted={(sessionId, stats) => {
-              if (activeTutorSession.focusPointId) {
-                // Mini-leçon de la carte : retour là où l'élève était (accueil ou carte de la matière)
-                const back = activeTutorSession.returnView || 'dashboard';
-                if (back === 'matieres' && activeTutorSession.subjectKey) setMatiereOpenKey(activeTutorSession.subjectKey);
-                setActiveTutorSession(null);
-                setActiveView(back);
-                return;
-              }
-              handleCompleteTutorSession(sessionId, undefined, stats?.mistakes);
-            }}
-            // KONAN Pro : « Explique à KONAN » (Feynman) après chaque mini-leçon ; il faut un compte connecté (serveur)
-            canExplain={(effectivePlanTier === 'pro' || effectivePlanTier === 'plus') && Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
-            // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
-            onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
-            onMiniLessonCompleted={(pointId, stats) => {
-              // Bougie bleue : une matière de plus aujourd'hui (Physique et Chimie comptent séparément),
-              // puis XP de la mini-leçon × la bougie, recomptés par le serveur de la ligue
-              const id = activeTutorSession.stemSubjectId;
-              const key = activeTutorSession.subjectKey
-                || (id === 'physique_chimie' || id === 'histoire_geo' ? `${id}:${stats.subCategory}` : id);
-              const uid = state.userAccount?.googleId || 'local_student';
-              const { after } = recordCandleActivity(uid, key);
-              recordWidgetLessonActivity();
-              if (shouldShowPostLessonWidgetPrompt()) pendingWidgetInviteRef.current = true;
-              const firstTimeToday = markPointDoneToday(uid, pointId);
-              recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
-              if (stats.total > 0) {
-                // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
-                if (stats.total >= 2) addQuestLesson(uid, key);
-                updateGamification((prev) => awardMiniLesson(prev.gamification, {
-                  subjectKey: key,
-                  pointId,
-                  total: stats.total,
-                  firstTry: stats.firstTry,
-                  seconds: stats.seconds,
-                  inSession: !activeTutorSession.focusPointId,
-                  multiplier: Math.max(1, after),
-                  firstTimeToday,
-                }).gamification);
-              }
-            }}
-          />
-        )}
+            {/* KONAN V2 : Matières (cartes, maîtrise en %, chapitres et mini-leçons) */}
+            {activeView === 'matieres' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
+              <MatieresV2
+                userId={state.userAccount?.googleId || 'local_student'}
+                grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+                classLabel={effectiveClassLabel}
+                xpBySubject={state.gamification?.xpBySubject}
+                openKey={matiereOpenKey}
+                onOpenKeyConsumed={() => setMatiereOpenKey(null)}
+                onLaunchLesson={handleLaunchMapLesson}
+                onUnlockPassed={(info) => {
+                  updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification);
+                }}
+                onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
+                onHomeworkMock={handleLaunchHomeworkMock}
+                subjects={state.subjects}
+                classSlots={state.classSlots}
+                onToast={(m) => showToast(m, 4000)}
+              />
+            )}
 
-        {/* Préparation au devoir : série de 30 questions ou sujet complet de 2 h */}
-        {activeView === 'exam' && activeExamSession && (
-          activeExamSession.mode === 'qcm30' ? (
-            <ExamQcmView
-              userId={state.userAccount?.googleId || 'local_student'}
-              session={activeExamSession.session}
-              subjectName={activeExamSession.subjectName}
-              stemSubjectId={activeExamSession.stemSubjectId}
-              gradeLevel={activeExamSession.gradeLevel}
-              onExit={() => {
-                if (finishHomeworkMock(activeExamSession, false)) return;
-                setActiveExamSession(null);
-                setActiveView('dashboard');
-              }}
-              onComplete={(sessionId, durationSec, mistakes) => {
-                if (finishHomeworkMock(activeExamSession, true)) return;
-                setActiveExamSession(null);
-                handleCompleteTutorSession(sessionId, durationSec, mistakes);
-              }}
-              onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
-            />
-          ) : (
-            <ExamSujetView
-              userId={state.userAccount?.googleId || 'local_student'}
-              session={activeExamSession.session}
-              subjectName={activeExamSession.subjectName}
-              stemSubjectId={activeExamSession.stemSubjectId}
-              gradeLevel={activeExamSession.gradeLevel}
-              kind={activeExamSession.kind}
-              studentName={effectiveStudentName}
-              // La pastille du chrono rouvre ce sujet depuis n'importe quelle page
-              resumePayload={activeExamSession}
-              onExit={() => {
-                if (finishHomeworkMock(activeExamSession, false)) return;
-                setActiveExamSession(null);
-                setActiveView('dashboard');
-              }}
-              onComplete={(sessionId: string, opts?: { noXp?: boolean }) => {
-                if (finishHomeworkMock(activeExamSession, true)) return;
-                setActiveExamSession(null);
-                handleCompleteTutorSession(sessionId, undefined, undefined, opts?.noXp);
-              }}
-              // « Je ne comprends pas mon erreur » : KONAN explique la question ratée du devoir
-              onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
-            />
-          )
-        )}
+            {/* Communauté d'entraide (étape 2, 2026-12-15) : questions de cours partagées et check-ins */}
+            {activeView === 'community' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
+              <CommunityView
+                userId={state.userAccount?.googleId || 'local_student'}
+                isLoggedIn={Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
+                classLabel={effectiveClassLabel}
+              />
+            )}
 
-        {/* KONAN Plus : planning réglé sur l'objectif */}
-        {activeView === 'plan-objectif' && plusAccess && (
-          <GoalPlanView
-            goal={studyGoal}
-            subjects={state.subjects || []}
-            dailyMinutes={state.preferences?.targetDailyStudyMinutes || 120}
-            onChangeGoal={() => setIsAcademicGoalModalOpen(true)}
-            onApply={handleApplyGoalPlan}
-            onExit={() => setActiveView('dashboard')}
-          />
-        )}
+            {/* Ancien tableau de bord (séances du jour, devoirs, Plus…), rangé dans « … » */}
+            {(activeView === 'overview' || (activeView === 'dashboard' && !(state.userAccount?.isLoggedIn || state.isDemoMode))) && (
+              (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
+                <>
+                  {state.userAccount?.isLoggedIn && !state.isDemoMode && (
+                    <div className="mb-4">
+                      <NotificationActivationCard
+                        uid={state.userAccount?.googleId}
+                        email={state.userAccount?.email}
+                        planTier={effectivePlanTier}
+                        onActivated={syncAlertsNow}
+                      />
+                    </div>
+                  )}
+                  <DashboardOverview
+                    studentName={effectiveStudentName}
+                    photo={leagueAvatarSrc || undefined}
+                    academicLevel={effectiveClassLabel}
+                    subjects={state.subjects}
+                    classSlots={state.classSlots}
+                    studySessions={state.studySessions}
+                    preferences={state.preferences}
+                    isDemoMode={state.isDemoMode}
+                    planTier={effectivePlanTier}
+                    onNavigate={handleNavigate}
+                    onViewPricing={handleViewPricing}
+                    onUpgradeToPro={() => handleSelectPlan('pro')}
+                    onStartFocusSession={handleStartFocusSession}
+                    onOpenPresetModal={() => {
+                      if (state.isDemoMode) setIsPresetModalOpen(true);
+                    }}
+                    cycleCompletedDate={state.cycleCompletedDate}
+                    onStartNewCycleEarly={handleStartNewCycleEarly}
+                    konanId={state.userAccount?.konanId || state.konanId || 'KN-849201'}
+                    invitedIds={state.userAccount?.invitedIds || state.invitedIds || []}
+                    invitedEmails={state.userAccount?.invitedEmails || state.invitedEmails || []}
+                    academicGoal={state.userAccount?.academicGoal || 'target_16'}
+                    onOpenGroupModal={() => setIsPlusGroupModalOpen(true)}
+                    onOpenGoalModal={() => setIsAcademicGoalModalOpen(true)}
+                    isGroupGuest={state.isGroupGuest || state.userAccount?.isGroupGuest}
+                    invitedBy={state.invitedBy || state.userAccount?.invitedBy}
+                    userUid={state.userAccount?.googleId}
+                    onOpenPhotoCorrection={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
+                    onOpenGoalPlan={plusAccess ? () => setActiveView('plan-objectif') : undefined}
+                    goalPlanLabel={studyGoalInfo(studyGoal)?.short}
+                    // Tuile de la maquette : ligue (rang + division, élèves admis dans la ligue)
+                    leagueSummary={gamificationEnabled && gradeIsInLeague
+                      ? { rank: leagueBoard?.rows.find((r) => r.me)?.rank ?? null, divisionName: leagueBoard?.divisionName || 'Bronze' }
+                      : null}
+                  />
+                </>
+              ) : (
+                <div className="text-center py-16 space-y-4">
+                  <p className="text-lg text-white font-bold">Veuillez vous connecter pour accéder à votre tableau de bord.</p>
+                  <button
+                    onClick={() => setActiveView('auth')}
+                    className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
+                  >
+                    Se connecter avec Google
+                  </button>
+                </div>
+              )
+            )}
 
-        {/* KONAN Plus : corriger un devoir du professeur en photo (énoncé + copie) */}
-        {activeView === 'devoir-photo' && plusAccess && subscriptionAccount && (
-          <HomeworkPhotoView
-            userId={subscriptionAccount}
-            classe={effectiveClassLabel || ''}
-            country={studentCountry || undefined}
-            subjects={(state.subjects || []).map((s) => s.name)}
-            onExit={() => setActiveView('dashboard')}
-            onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
-          />
-        )}
+            {/* Schedule: STRICTLY PROTECTED */}
+            {activeView === 'schedule' && (
+              (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
+                <TimetableV2
+                  userId={state.userAccount?.googleId || 'local_student'}
+                  grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+                  subjects={state.subjects}
+                  classSlots={state.classSlots}
+                  isDemoMode={state.isDemoMode}
+                  onUploadSchedule={() => { returnToEdtRef.current = true; handleNavigate('upload-schedule'); }}
+                  // Une quête de l'EDT ouvre l'accueil sur sa matière (chapitre en cours + mini-leçons)
+                  onOpenSubject={(key) => { rememberLastSubject(key); setActiveView('dashboard'); }}
+                  onSaveTimetable={handleSaveTimetable}
+                  onOpenHomework={openHomeworkPage}
+                  onToast={(m) => showToast(m, 5000)}
+                  canExplain={effectivePlanTier === 'pro' || effectivePlanTier === 'plus'}
+                  rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
+                />
+              ) : (
+                <div className="text-center py-16 space-y-4">
+                  <p className="text-lg text-white font-bold">Connexion requise pour consulter votre emploi du temps.</p>
+                  <button
+                    onClick={() => setActiveView('auth')}
+                    className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
+                  >
+                    Se connecter avec Google
+                  </button>
+                </div>
+              )
+            )}
 
-        {/* Ligue (onglet trophée) */}
-        {activeView === 'league' && gamificationEnabled && (
-          <LeaguePage
-            board={leagueBoard}
-            hasCourses={gradeIsInLeague}
-            offline={leagueOffline}
-            errorText={leagueError}
-            resultSeen={leagueResultSeen}
-            onDismissResult={(id) => {
-              setLeagueResultSeen(id);
-              try { localStorage.setItem('konan_league_result_seen', id); } catch { /* sans effet */ }
-            }}
-            onRefresh={handleRefreshLeagueAndQuests}
-            onOpenPlayer={setPlayerCardId}
-          />
-        )}
+            {/* Subjects: STRICTLY PROTECTED */}
+            {activeView === 'subjects' && (
+              (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
+                <SubjectManager
+                  subjects={state.subjects}
+                  isDemoMode={state.isDemoMode}
+                  gradeLevel={studentGradeRaw}
+                  country={studentCountry}
+                  planTier={effectivePlanTier}
+                  onUpdateSubjects={handleUpdateSubjects}
+                  onTriggerPlanner={() => setActiveView('planner')}
+                  onViewPricing={handleViewPricing}
+                  onUpgradeToPro={() => handleSelectPlan('pro')}
+                  onOpenPresetModal={() => {
+                    if (state.isDemoMode) setIsPresetModalOpen(true);
+                  }}
+                />
+              ) : (
+                <div className="text-center py-16 space-y-4">
+                  <p className="text-lg text-white font-bold">Connexion requise pour gérer vos matières.</p>
+                  <button
+                    onClick={() => setActiveView('auth')}
+                    className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
+                  >
+                    Se connecter avec Google
+                  </button>
+                </div>
+              )
+            )}
 
-        {/* Analytics: STRICTLY PROTECTED */}
-        {activeView === 'analytics' && (
-          (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <StatsPageV2
-              userId={state.userAccount?.googleId || 'local_student'}
-              grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-              xpBySubject={state.gamification?.xpBySubject}
-              subjects={state.subjects}
-              classSlots={state.classSlots}
-            />
-          ) : (
-            <div className="text-center py-16 space-y-4">
-              <p className="text-lg text-white font-bold">Connexion requise pour consulter vos analytics de progression.</p>
-              <button
-                onClick={() => setActiveView('auth')}
-                className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
-              >
-                Se connecter avec Google
-              </button>
-            </div>
-          )
-        )}
+            {/* Planner: STRICTLY PROTECTED */}
+            {activeView === 'planner' && (
+              (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
+                <PlannerView
+                  subjects={state.subjects}
+                  classSlots={state.classSlots}
+                  studySessions={state.studySessions}
+                  preferences={state.preferences}
+                  planTier={effectivePlanTier}
+                  onRegeneratePlan={handleRegeneratePlan}
+                  onStartFocusSession={handleStartFocusSession}
+                  onAddCustomSession={handleAddCustomSession}
+                  onUpdatePreferences={handleUpdatePreferences}
+                  onViewPricing={handleViewPricing}
+                  onUpgradeToPro={() => handleSelectPlan('pro')}
+                  cycleCompletedDate={state.cycleCompletedDate}
+                  onStartNewCycleEarly={handleStartNewCycleEarly}
+                  studentName={state.studentName || state.userAccount?.name || 'Étudiant'}
+                />
+              ) : (
+                <div className="text-center py-16 space-y-4">
+                  <p className="text-lg text-white font-bold">Connexion requise pour accéder à votre planning personnalisé.</p>
+                  <button
+                    onClick={() => setActiveView('auth')}
+                    className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
+                  >
+                    Se connecter avec Google
+                  </button>
+                </div>
+              )
+            )}
 
-        {/* Pro Onboarding Wizard: Dedicated Page */}
-        {activeView === 'pro-wizard' && (
-          <ProWizardView
-            state={state}
-            onUpdateState={(nextState) => {
-              if (nextState.userAccount?.googleId && !nextState.isDemoMode) {
-                saveUserState(nextState.userAccount.googleId, nextState);
-              }
-              setState(nextState);
-            }}
-            onNavigate={handleNavigate}
-            showToast={showToast}
-          />
-        )}
-        </Suspense>
+            {/* Focus Mode Chronometer: STRICTLY INTEGRATED */}
+            {activeView === 'focus' && (
+              (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
+                <FocusMode
+                  session={focusSession}
+                  subjects={state.subjects}
+                  pacingMethod={focusSession?.pacingMethod || state.preferences?.pacing}
+                  onCompleteSession={handleCompleteFocusSession}
+                  onExit={() => {
+                    setFocusSession(null);
+                    setActiveView('dashboard');
+                  }}
+                  backLabel="Retour au tableau de bord"
+                  // XP affichés à la fin du chronomètre (LMD et BTS gagnent ainsi leurs XP de ligue)
+                  xpReward={gamificationEnabled && focusSession ? lessonXp(focusSession.durationMinutes) : undefined}
+                />
+              ) : (
+                <div className="text-center py-16 space-y-4">
+                  <p className="text-lg text-white font-bold">Connexion requise pour accéder au chronomètre Focus.</p>
+                  <button
+                    onClick={() => setActiveView('auth')}
+                    className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
+                  >
+                    Se connecter avec Google
+                  </button>
+                </div>
+              )
+            )}
+
+            {/* Tuteur Interactif Duolingo (Maths, Physique-Chimie, SVT - Programme Officiel CI) */}
+            {activeView === 'tutor' && activeTutorSession && (
+              <InteractiveTutorView
+                userId={state.userAccount?.googleId || 'local_student'}
+                subjectTitle={activeTutorSession.subjectTitle}
+                gradeLevel={activeTutorSession.gradeLevel}
+                stemSubjectId={activeTutorSession.stemSubjectId}
+                studySessionId={activeTutorSession.studySessionId}
+                durationMinutes={activeTutorSession.durationMinutes}
+                pacingMethod={activeTutorSession.pacingMethod}
+                focusPointId={activeTutorSession.focusPointId}
+                focusSubCategory={activeTutorSession.focusSubCategory}
+                onExit={() => {
+                  const back = activeTutorSession.returnView || 'dashboard';
+                  if (back === 'matieres' && activeTutorSession.subjectKey) setMatiereOpenKey(activeTutorSession.subjectKey);
+                  setActiveTutorSession(null);
+                  setActiveView(back);
+                }}
+                onSessionCompleted={(sessionId, stats) => {
+                  if (activeTutorSession.focusPointId) {
+                    // Mini-leçon de la carte : retour là où l'élève était (accueil ou carte de la matière)
+                    const back = activeTutorSession.returnView || 'dashboard';
+                    if (back === 'matieres' && activeTutorSession.subjectKey) setMatiereOpenKey(activeTutorSession.subjectKey);
+                    setActiveTutorSession(null);
+                    setActiveView(back);
+                    return;
+                  }
+                  handleCompleteTutorSession(sessionId, undefined, stats?.mistakes);
+                }}
+                // KONAN Pro : « Explique à KONAN » (Feynman) après chaque mini-leçon ; il faut un compte connecté (serveur)
+                canExplain={(effectivePlanTier === 'pro' || effectivePlanTier === 'plus') && Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
+                // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
+                onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
+                onMiniLessonCompleted={(pointId, stats) => {
+                  // Bougie bleue : une matière de plus aujourd'hui (Physique et Chimie comptent séparément),
+                  // puis XP de la mini-leçon × la bougie, recomptés par le serveur de la ligue
+                  const id = activeTutorSession.stemSubjectId;
+                  const key = activeTutorSession.subjectKey
+                    || (id === 'physique_chimie' || id === 'histoire_geo' ? `${id}:${stats.subCategory}` : id);
+                  const uid = state.userAccount?.googleId || 'local_student';
+                  const { after } = recordCandleActivity(uid, key);
+                  recordWidgetLessonActivity();
+                  if (shouldShowPostLessonWidgetPrompt()) pendingWidgetInviteRef.current = true;
+                  const firstTimeToday = markPointDoneToday(uid, pointId);
+                  recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
+                  if (stats.total > 0) {
+                    // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
+                    if (stats.total >= 2) addQuestLesson(uid, key);
+                    updateGamification((prev) => awardMiniLesson(prev.gamification, {
+                      subjectKey: key,
+                      pointId,
+                      total: stats.total,
+                      firstTry: stats.firstTry,
+                      seconds: stats.seconds,
+                      inSession: !activeTutorSession.focusPointId,
+                      multiplier: Math.max(1, after),
+                      firstTimeToday,
+                    }).gamification);
+                  }
+                }}
+              />
+            )}
+
+            {/* Préparation au devoir : série de 30 questions ou sujet complet de 2 h */}
+            {activeView === 'exam' && activeExamSession && (
+              activeExamSession.mode === 'qcm30' ? (
+                <ExamQcmView
+                  userId={state.userAccount?.googleId || 'local_student'}
+                  session={activeExamSession.session}
+                  subjectName={activeExamSession.subjectName}
+                  stemSubjectId={activeExamSession.stemSubjectId}
+                  gradeLevel={activeExamSession.gradeLevel}
+                  onExit={() => {
+                    if (finishHomeworkMock(activeExamSession, false)) return;
+                    setActiveExamSession(null);
+                    setActiveView('dashboard');
+                  }}
+                  onComplete={(sessionId, durationSec, mistakes) => {
+                    if (finishHomeworkMock(activeExamSession, true)) return;
+                    setActiveExamSession(null);
+                    handleCompleteTutorSession(sessionId, durationSec, mistakes);
+                  }}
+                  onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
+                />
+              ) : (
+                <ExamSujetView
+                  userId={state.userAccount?.googleId || 'local_student'}
+                  session={activeExamSession.session}
+                  subjectName={activeExamSession.subjectName}
+                  stemSubjectId={activeExamSession.stemSubjectId}
+                  gradeLevel={activeExamSession.gradeLevel}
+                  kind={activeExamSession.kind}
+                  studentName={effectiveStudentName}
+                  // La pastille du chrono rouvre ce sujet depuis n'importe quelle page
+                  resumePayload={activeExamSession}
+                  onExit={() => {
+                    if (finishHomeworkMock(activeExamSession, false)) return;
+                    setActiveExamSession(null);
+                    setActiveView('dashboard');
+                  }}
+                  onComplete={(sessionId: string, opts?: { noXp?: boolean }) => {
+                    if (finishHomeworkMock(activeExamSession, true)) return;
+                    setActiveExamSession(null);
+                    handleCompleteTutorSession(sessionId, undefined, undefined, opts?.noXp);
+                  }}
+                  // « Je ne comprends pas mon erreur » : KONAN explique la question ratée du devoir
+                  onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
+                />
+              )
+            )}
+
+            {/* KONAN Plus : planning réglé sur l'objectif */}
+            {activeView === 'plan-objectif' && plusAccess && (
+              <GoalPlanView
+                goal={studyGoal}
+                subjects={state.subjects || []}
+                dailyMinutes={state.preferences?.targetDailyStudyMinutes || 120}
+                onChangeGoal={() => setIsAcademicGoalModalOpen(true)}
+                onApply={handleApplyGoalPlan}
+                onExit={() => setActiveView('dashboard')}
+              />
+            )}
+
+            {/* KONAN Plus : corriger un devoir du professeur en photo (énoncé + copie) */}
+            {activeView === 'devoir-photo' && plusAccess && subscriptionAccount && (
+              <HomeworkPhotoView
+                userId={subscriptionAccount}
+                classe={effectiveClassLabel || ''}
+                country={studentCountry || undefined}
+                subjects={(state.subjects || []).map((s) => s.name)}
+                onExit={() => setActiveView('dashboard')}
+                onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
+              />
+            )}
+
+            {/* Ligue (onglet trophée) */}
+            {activeView === 'league' && gamificationEnabled && (
+              <LeaguePage
+                board={leagueBoard}
+                hasCourses={gradeIsInLeague}
+                offline={leagueOffline}
+                errorText={leagueError}
+                resultSeen={leagueResultSeen}
+                onDismissResult={(id) => {
+                  setLeagueResultSeen(id);
+                  try { localStorage.setItem('konan_league_result_seen', id); } catch { /* sans effet */ }
+                }}
+                onRefresh={handleRefreshLeagueAndQuests}
+                onOpenPlayer={setPlayerCardId}
+              />
+            )}
+
+            {/* Analytics: STRICTLY PROTECTED */}
+            {activeView === 'analytics' && (
+              (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
+                <StatsPageV2
+                  userId={state.userAccount?.googleId || 'local_student'}
+                  grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+                  xpBySubject={state.gamification?.xpBySubject}
+                  subjects={state.subjects}
+                  classSlots={state.classSlots}
+                />
+              ) : (
+                <div className="text-center py-16 space-y-4">
+                  <p className="text-lg text-white font-bold">Connexion requise pour consulter vos analytics de progression.</p>
+                  <button
+                    onClick={() => setActiveView('auth')}
+                    className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
+                  >
+                    Se connecter avec Google
+                  </button>
+                </div>
+              )
+            )}
+
+            {/* Pro Onboarding Wizard: Dedicated Page */}
+            {activeView === 'pro-wizard' && (
+              <ProWizardView
+                state={state}
+                onUpdateState={(nextState) => {
+                  if (nextState.userAccount?.googleId && !nextState.isDemoMode) {
+                    saveUserState(nextState.userAccount.googleId, nextState);
+                  }
+                  setState(nextState);
+                }}
+                onNavigate={handleNavigate}
+                showToast={showToast}
+              />
+            )}
+          </Suspense>
         </ViewErrorBoundary>
       </main>
 
