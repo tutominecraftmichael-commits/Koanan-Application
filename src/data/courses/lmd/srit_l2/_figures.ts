@@ -707,6 +707,118 @@ export function septSegments(
   return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
 }
 
+/** Un nœud d'organigramme : libellé (\n pour couper), couleur, subordonnés. */
+export interface NoeudOrga {
+  label: string;
+  color?: Couleur;
+  enfants?: NoeudOrga[];
+}
+
+function boiteOrga(cx: number, cy: number, w: number, h: number, label: string, c: Couleur, size: number): string {
+  const lignes = label.split('\n');
+  let s = `<rect x="${n2(cx - w / 2)}" y="${n2(cy - h / 2)}" width="${n2(w)}" height="${n2(h)}" rx="6" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="1.6"/>`;
+  const y0 = cy - ((lignes.length - 1) * (size + 2)) / 2 + size * 0.36;
+  lignes.forEach((l, i) => (s += texte(cx, y0 + i * (size + 2), l, '#1E293B', size, { bold: i === 0 })));
+  return s;
+}
+
+/**
+ * Organigramme en arbre : chaque niveau sur une ligne, liaisons hiérarchiques à angle droit.
+ * `staff` ajoute des boîtes de conseil (état-major) reliées en pointillés à la ligne qui descend de la racine.
+ */
+export function organigramme(title: string, caption: string, racine: NoeudOrga, opts: { staff?: { label: string; color?: Couleur }[] } = {}): PointVisualSchema {
+  const W = 440;
+  const feuilles = (n: NoeudOrga): number => (n.enfants?.length ? n.enfants.reduce((t, e) => t + feuilles(e), 0) : 1);
+  const prof = (n: NoeudOrga): number => 1 + Math.max(0, ...(n.enfants ?? []).map(prof));
+  const L = feuilles(racine);
+  const P = prof(racine);
+  const slot = (W - 16) / L;
+  const maxLignes = (n: NoeudOrga): number => Math.max(n.label.split('\n').length, ...(n.enfants ?? []).map(maxLignes));
+  /** Taille du texte d'une boîte : la plus grande (11 au plus) qui tient dans sa largeur. */
+  const taille = (label: string, w: number) => {
+    const plusLongue = Math.max(...label.split('\n').map((l) => l.length));
+    return Math.max(8.5, Math.min(11, (w - 8) / (plusLongue * 0.6)));
+  };
+  const hB = 14 + maxLignes(racine) * 13;
+  const staff = opts.staff ?? [];
+  const gap0 = staff.length ? hB + 44 : 30;
+  const gap = 30;
+  const yNiv = (k: number) => 14 + hB / 2 + (k === 0 ? 0 : gap0 + hB + (k - 1) * (gap + hB));
+  const H = yNiv(P - 1) + hB / 2 + 12;
+  const out = [svgOpen(W, H)];
+  const traits: string[] = [];
+  const boites: string[] = [];
+  const poser = (n: NoeudOrga, k: number, debut: number): number => {
+    const nf = feuilles(n);
+    const cx = 8 + (debut + nf / 2) * slot;
+    const cy = yNiv(k);
+    const w = k === 0 ? Math.min(170, W - 40) : Math.min(k === 1 ? 150 : 120, nf * slot - 6);
+    boites.push(boiteOrga(cx, cy, w, hB, n.label, n.color ?? (k === 0 ? 'blue' : k === 1 ? 'violet' : 'green'), taille(n.label, w)));
+    if (n.enfants?.length) {
+      let d = debut;
+      const xs = n.enfants.map((e) => {
+        const x = poser(e, k + 1, d);
+        d += feuilles(e);
+        return x;
+      });
+      const yMid = yNiv(k + 1) - hB / 2 - gap / 2;
+      traits.push(`<line x1="${n2(cx)}" y1="${n2(cy + hB / 2)}" x2="${n2(cx)}" y2="${n2(yMid)}" stroke="#334155" stroke-width="1.4"/>`);
+      if (xs.length > 1) traits.push(`<line x1="${n2(xs[0])}" y1="${n2(yMid)}" x2="${n2(xs[xs.length - 1])}" y2="${n2(yMid)}" stroke="#334155" stroke-width="1.4"/>`);
+      xs.forEach((x) => traits.push(`<line x1="${n2(x)}" y1="${n2(yMid)}" x2="${n2(x)}" y2="${n2(yNiv(k + 1) - hB / 2)}" stroke="#334155" stroke-width="1.4"/>`));
+    }
+    return cx;
+  };
+  poser(racine, 0, 0);
+  if (staff.length) {
+    const yS = yNiv(0) + hB / 2 + 6 + hB / 2;
+    const cx = W / 2;
+    staff.forEach((st, i) => {
+      const droite = i % 2 === 0;
+      const xS = droite ? cx + 100 : cx - 100;
+      traits.push(`<line x1="${n2(cx)}" y1="${n2(yS)}" x2="${n2(xS)}" y2="${n2(yS)}" stroke="#64748B" stroke-width="1.4" stroke-dasharray="5 4"/>`);
+      boites.push(boiteOrga(xS, yS, 140, hB, st.label, st.color ?? 'orange', taille(st.label, 140)));
+    });
+  }
+  out.push(...traits, ...boites, '</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/**
+ * Structure matricielle : la direction en haut, les fonctions en colonnes (autorité fonctionnelle, bleu),
+ * les chefs de projet en lignes (autorité de projet, orange) ; chaque croisement = une équipe à deux chefs.
+ */
+export function matricielle(title: string, caption: string, s: { direction: string; fonctions: string[]; projets: string[] }): PointVisualSchema {
+  const W = 440;
+  const nF = s.fonctions.length;
+  const nP = s.projets.length;
+  const xG = 100;
+  const pasF = (W - xG - 16) / nF;
+  const yF = 92;
+  const yP0 = 150;
+  const pasP = 46;
+  const H = yP0 + (nP - 1) * pasP + 50;
+  const out = [svgOpen(W, H)];
+  out.push(`<line x1="${W / 2}" y1="44" x2="${W / 2}" y2="62" stroke="#334155" stroke-width="1.4"/>`);
+  out.push(`<line x1="40" y1="62" x2="${n2(xG + (nF - 0.5) * pasF)}" y2="62" stroke="#334155" stroke-width="1.4"/>`);
+  out.push(`<line x1="40" y1="62" x2="40" y2="${n2(yP0 + (nP - 1) * pasP)}" stroke="#334155" stroke-width="1.4"/>`);
+  s.fonctions.forEach((_, j) => {
+    const x = xG + (j + 0.5) * pasF;
+    out.push(`<line x1="${n2(x)}" y1="62" x2="${n2(x)}" y2="${yF - 15}" stroke="#334155" stroke-width="1.4"/>`);
+    out.push(`<line x1="${n2(x)}" y1="${yF + 15}" x2="${n2(x)}" y2="${n2(yP0 + (nP - 1) * pasP + 14)}" stroke="${INK.blue}" stroke-width="2"/>`);
+  });
+  s.projets.forEach((_, i) => {
+    const y = yP0 + i * pasP;
+    out.push(`<line x1="80" y1="${y}" x2="${W - 12}" y2="${y}" stroke="${INK.orange}" stroke-width="2"/>`);
+    s.fonctions.forEach((__, j) => out.push(`<circle cx="${n2(xG + (j + 0.5) * pasF)}" cy="${y}" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6"/>`));
+  });
+  out.push(boiteOrga(W / 2, 28, 170, 30, s.direction, 'slate', 11));
+  s.fonctions.forEach((f, j) => out.push(boiteOrga(xG + (j + 0.5) * pasF, yF, Math.min(86, pasF - 6), 30, f, 'blue', 10)));
+  s.projets.forEach((p, i) => out.push(boiteOrga(46, yP0 + i * pasP, 80, 30, p, 'orange', 10)));
+  out.push(texte(W / 2, H - 12, '○ = une équipe qui obéit à un chef fonctionnel ET à un chef de projet', '#334155', 10.5));
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
 /** Une relation en extension (ses lignes), affichée en tableau. Pas de « _ » dans les cellules (indice mathématique). */
 export const relation = (title: string, caption: string, headers: string[], rows: (string | number)[][]): PointVisualSchema => ({
   type: 'custom_svg',
