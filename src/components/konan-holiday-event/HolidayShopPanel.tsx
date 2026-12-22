@@ -13,6 +13,7 @@ import { CoinIcon, HeartIcon } from './HolidayDecor';
 import { formatClock, holidayErrorText, remainingMs, type HolidayApi } from './eventState';
 
 const CONSUMABLES: HolidayShopItemId[] = ['heart_1', 'heart_full', 'second_chance', 'quest_boost'];
+const ALL_COSMETIC_IDS: ProfileCosmeticId[] = [...ALL_FRAMES, ...ALL_TITLES, ...ALL_BACKGROUNDS];
 
 const ItemIcon: React.FC<{ id: HolidayShopItemId }> = ({ id }) => {
   if (id === 'heart_1') return <HeartIcon full size={28} />;
@@ -30,7 +31,12 @@ export const HolidayShopPanel: React.FC<{
   view: HolidayView; api: HolidayApi; now: number; studentName: string; photoSrc?: string; onToast?: (m: string) => void;
   /** Après l'événement : seulement les cadres, titres et fonds gagnés, à porter ou retirer. */
   framesOnly?: boolean;
-}> = ({ view, api, now, studentName, photoSrc, onToast, framesOnly = false }) => {
+  /**
+   * « Ma galerie » (Paramètres, fondateur 2026-12-22 : « il va retrouver tout ce qu'il a ») : toutes les
+   * récompenses de profil, celles qu'il a d'abord (à porter ou retirer), puis celles à débloquer.
+   */
+  gallery?: boolean;
+}> = ({ view, api, now, studentName, photoSrc, onToast, framesOnly = false, gallery = false }) => {
   const [busy, setBusy] = useState<string | null>(null);
   const [preview, setPreview] = useState<{ id: ProfileCosmeticId; slot: CosmeticSlot } | null>(null);
   const boost = remainingMs(view.boostMs, api.receivedAt, now);
@@ -76,6 +82,14 @@ export const HolidayShopPanel: React.FC<{
         </button>
       );
     }
+    // Événement terminé : ce qui n'a pas été gagné ne s'achète plus
+    if (!view.active) {
+      return (
+        <span className={`flex w-full items-center justify-center gap-1 rounded-xl bg-slate-200 font-black text-slate-500 dark:bg-white/10 dark:text-slate-400 ${size}`}>
+          <Lock className="h-3.5 w-3.5" /> Plus disponible
+        </span>
+      );
+    }
     if (isPath || typeof price !== 'number') {
       return (
         <span className={`flex w-full items-center justify-center gap-1 rounded-xl bg-slate-200 font-black text-slate-500 dark:bg-white/10 dark:text-slate-400 ${size}`}>
@@ -102,7 +116,7 @@ export const HolidayShopPanel: React.FC<{
     const name = nameOf(id, slot);
     return (
       <div key={id} className={`flex flex-col items-center rounded-2xl border-2 p-3 text-center ${equipped ? 'border-blue-500 bg-blue-50 dark:bg-blue-500/10' : 'border-slate-100 bg-slate-50/70 dark:border-white/5 dark:bg-white/[0.03]'}`}>
-        <button type="button" onClick={() => setPreview({ id, slot })} aria-label={`Voir l'aperçu : ${name}`} className="relative flex h-[92px] w-full items-center justify-center rounded-xl cursor-pointer">
+        <button type="button" onClick={() => setPreview({ id, slot })} aria-label={`Voir l'aperçu : ${name}`} className={`relative flex h-[92px] w-full items-center justify-center rounded-xl cursor-pointer ${gallery && !view.frames.owned.includes(id) ? 'opacity-60' : ''}`}>
           {slot === 'equipped' && (
             <AvatarFrameWrapper frameId={id as ProfileFrameId} size={64} still>
               <ProfilePhoto name={studentName} src={photoSrc} size={64} />
@@ -154,7 +168,9 @@ export const HolidayShopPanel: React.FC<{
     );
   })();
   const section = (title: string, ids: ProfileCosmeticId[], slot: CosmeticSlot) => {
-    const shown = ids.filter((id) => !framesOnly || view.frames.owned.includes(id));
+    const owns = (id: ProfileCosmeticId) => view.frames.owned.includes(id);
+    // Galerie : ce qu'il a d'abord, puis ce qui reste à débloquer
+    const shown = gallery ? [...ids.filter(owns), ...ids.filter((id) => !owns(id))] : ids.filter((id) => !framesOnly || owns(id));
     if (!shown.length) return null;
     return (
       <>
@@ -166,17 +182,17 @@ export const HolidayShopPanel: React.FC<{
 
   return (
     <section id="holiday-shop" className="rounded-3xl border border-slate-200 bg-white/90 p-4 shadow-sm dark:border-white/10 dark:bg-white/[0.05]">
-      <div className="flex items-center justify-between gap-2">
+      {!gallery && <div className="flex items-center justify-between gap-2">
         <h3 className="m-0 text-[17px] font-black text-slate-900 dark:text-white">{framesOnly ? 'Mon look de profil' : 'Boutique des Fêtes'}</h3>
         {boost > 0 && (
           <span className="flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-1 text-xs font-black tabular-nums text-amber-800 dark:bg-amber-400/15 dark:text-amber-200">
             <Zap className="h-3.5 w-3.5" /> ×2 · {formatClock(boost)}
           </span>
         )}
-      </div>
-      {!framesOnly && <p className="m-0 mt-0.5 text-[13px] text-slate-600 dark:text-slate-300">Tout se paie en Pièces KONAN.</p>}
+      </div>}
+      {!framesOnly && !gallery && <p className="m-0 mt-0.5 text-[13px] text-slate-600 dark:text-slate-300">Tout se paie en Pièces KONAN.</p>}
 
-      {!framesOnly && <div className="mt-3 grid grid-cols-2 gap-2.5">
+      {!framesOnly && !gallery && <div className="mt-3 grid grid-cols-2 gap-2.5">
         {CONSUMABLES.map((id) => {
           const price = view.prices[id];
           const full = (id === 'heart_1' || id === 'heart_full') && view.hearts >= view.maxHearts;
@@ -196,11 +212,18 @@ export const HolidayShopPanel: React.FC<{
         })}
       </div>}
 
-      <p className="m-0 mt-5 text-[12.5px] text-slate-600 dark:text-slate-300">
-        Cadres, titres et fonds de profil : gardés à vie, même après l’événement, et vus par les autres élèves.
-        Les {view.lanternsForFrame} lanternes offrent le cadre et le titre « exclusifs ». Ton fond se voit aussi sur ta ligne de la ligue.
-        Touche une image pour voir l’aperçu.
-      </p>
+      {gallery ? (
+        <p className="m-0 text-[12.5px] text-slate-600 dark:text-slate-300">
+          Tu as {ALL_COSMETIC_IDS.filter((id) => view.frames.owned.includes(id)).length} sur {ALL_COSMETIC_IDS.length} récompenses, gardées à vie.
+          Touche « Équiper » pour la porter, ou une image pour voir l’aperçu. Ton cadre, ton titre et ton fond se voient dans la ligue.
+        </p>
+      ) : (
+        <p className="m-0 mt-5 text-[12.5px] text-slate-600 dark:text-slate-300">
+          Cadres, titres et fonds de profil : gardés à vie, même après l’événement, et vus par les autres élèves.
+          Les {view.lanternsForFrame} lanternes offrent le cadre et le titre « exclusifs ». Ton fond se voit aussi sur ta ligne de la ligue.
+          Touche une image pour voir l’aperçu.
+        </p>
+      )}
       {section('Cadres de profil', ALL_FRAMES, 'equipped')}
       {section('Titres', ALL_TITLES, 'title')}
       {section('Fonds de profil', ALL_BACKGROUNDS, 'background')}

@@ -91,6 +91,7 @@ import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage'
 import { useHolidayEvent } from './components/konan-holiday-event/eventState';
 import { holidayTheme as holidayThemeOf } from './components/konan-holiday-event/eventDateTheme';
 const HolidayEventOverlay = lazyView(() => import('./components/konan-holiday-event/HolidayEventOverlay').then((m) => m.HolidayEventOverlay));
+const GalleryPage = lazyView(() => import('./components/konan-holiday-event/GalleryPage').then((m) => m.GalleryPage));
 const HolidayAmbientMusic = lazyView(() => import('./components/konan-holiday-event/HolidayAmbientMusic').then((m) => m.HolidayAmbientMusic));
 import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
@@ -259,6 +260,7 @@ export function App() {
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
   const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy'>(null);
   const [holidayOpen, setHolidayOpen] = useState(false);
+  const [galleryOpen, setGalleryOpen] = useState(false);
   // « La Positivité » (étape 3) : après un check-in difficile, « Inviter mes parents » ouvre le Profil sur la carte
   useEffect(() => {
     const open = () => {
@@ -714,6 +716,15 @@ export function App() {
   // concentration). Demandé à l'ouverture de la séance (juste après le toucher « Prêt » ou « Commencer »),
   // quitté dès que l'élève revient ailleurs. iPhone : refusé par Apple, la séance reste en plein écran d'appli.
   const inSessionView = activeView === 'focus' || activeView === 'tutor' || activeView === 'exam';
+  // Pas de musique de fond pendant les cours (fondateur 2026-12-22 : « il faut que l'utilisateur se concentre ») :
+  // leçon, révisions, devoir, sujet d'examen, correction de devoir en photo. Elle reprend à la sortie.
+  const studyQuiet = inSessionView || activeView === 'devoir-photo';
+  useEffect(() => {
+    if (!studyQuiet) return;
+    let done = false;
+    void import('./lib/sound/raceSounds').then((m) => { if (!done) m.claimHolidayMusic('study', 'none', { priority: 3 }); });
+    return () => { done = true; void import('./lib/sound/raceSounds').then((m) => m.releaseHolidayMusic('study')); };
+  }, [studyQuiet]);
   const [isFullscreenNow, setIsFullscreenNow] = useState<boolean>(() => isInFullscreen());
   useEffect(() => {
     const onChange = () => setIsFullscreenNow(isInFullscreen());
@@ -3896,6 +3907,13 @@ export function App() {
         </Suspense>
       )}
 
+      {/* « Ma galerie » (Paramètres) : cadres, titres et fonds de profil */}
+      {galleryOpen && (
+        <Suspense fallback={null}>
+          <GalleryPage api={holiday} studentName={effectiveStudentName} photoSrc={leagueAvatarSrc} onClose={() => setGalleryOpen(false)} onToast={(m) => showToast(m, 3000)} />
+        </Suspense>
+      )}
+
       {/* « La Positivité » (étape 3) : encouragements des parents (bandeau 4 s, cloche) */}
       {state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId && (
         <ParentRuntime uid={state.userAccount.googleId} />
@@ -3963,6 +3981,7 @@ export function App() {
         planTier={effectivePlanTier}
         isDemoMode={state.isDemoMode}
         onLogout={() => { setProfileScreen(null); handleLogout(); }}
+        onOpenGallery={state.userAccount?.isLoggedIn && !state.isDemoMode ? () => { setIsSettingsOpen(false); setGalleryOpen(true); } : undefined}
         onDeleteAccount={!state.isDemoMode && state.userAccount?.isLoggedIn && state.userAccount?.googleId && state.userAccount.googleId !== 'guest'
           ? async (password?: string) => {
             await handleDeleteAccount(password);

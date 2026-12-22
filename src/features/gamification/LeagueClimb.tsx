@@ -10,6 +10,9 @@ import { ArrowUp } from 'lucide-react';
 import type { LeagueBoard, LeagueRow } from '../../services/leagueApi';
 import { DIVISION_STYLES } from '../../services/leagueApi';
 import { LeagueAvatar } from '../../components/konan-holiday-event/LeagueAvatar';
+import { isTitleId } from '../../components/konan-holiday-event/eventConfig';
+import { ProfileTitleBadge } from '../../components/konan-holiday-event/ProfileCosmetics';
+import { FitText } from './FitText';
 import { DivisionBadge } from './LeagueView';
 import { raceSfx } from '../../lib/sound/raceSounds';
 
@@ -158,8 +161,12 @@ export const LeagueClimb: React.FC<{ data: LeagueClimbData; onClose: () => void 
                 <span className={`flex w-8 shrink-0 justify-center text-[15px] font-semibold tabular-nums ${row.me ? 'text-blue-700 dark:text-blue-300' : 'text-slate-500 dark:text-slate-400'}`}>{r.rank}</span>
                 <LeagueAvatar name={r.name} src={r.avatar} frame={r.frame} size={40} />
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate text-[15px] font-medium text-slate-900 dark:text-slate-100">{r.name}{row.me ? ' (moi)' : ''}</span>
-                  {r.classLabel && <span className="block truncate text-[12px] text-slate-500 dark:text-slate-400">{r.classLabel}</span>}
+                  {/* Nom entier, plus petit s'il le faut (jamais « … ») ; titre porté à côté */}
+                  <span className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+                    <FitText text={`${r.name}${row.me ? ' (moi)' : ''}`} max={15} className="font-medium text-slate-900 dark:text-slate-100" />
+                    {isTitleId(r.title) && <ProfileTitleBadge titleId={r.title} small />}
+                  </span>
+                  {r.classLabel && <span className="block text-[12px] leading-tight text-slate-500 dark:text-slate-400">{r.classLabel}</span>}
                 </span>
                 {row.me && moved && <ArrowUp className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />}
                 <span className={`shrink-0 text-[14px] font-semibold tabular-nums ${row.me ? 'text-blue-600 dark:text-blue-300' : 'text-slate-600 dark:text-slate-400'}`}>

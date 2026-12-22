@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useState } from 'react';
+import { HolidayIntro } from './HolidayIntro';
 import { Play, X } from 'lucide-react';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
@@ -105,10 +106,23 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
   // son coupé sont gérés par raceSounds.
   useEffect(() => {
     if (!isOpen) return;
-    claimHolidayMusic('event', 'song', { priority: 2, level: 1.6 });
+    // Fondateur 2026-12-22 : « c'est trop élevé, ça doit être un peu plus bas » → environ moitié moins fort
+    claimHolidayMusic('event', 'song', { priority: 2, level: 0.8 });
     return () => releaseHolidayMusic('event');
   }, [isOpen]);
-  useEffect(() => { setHolidayMusicLevel('event', inGame ? 0.7 : 1.6); }, [inGame]);
+  useEffect(() => { setHolidayMusicLevel('event', inGame ? 0.4 : 0.8); }, [inGame]);
+
+  // Première entrée sur ce téléphone : « KONAN présente… Les Fêtes KONAN », puis le rideau de guirlandes
+  const introKey = `konan_holiday_intro_v1:${userId}`;
+  const [intro, setIntro] = useState(false);
+  useLayoutEffect(() => {
+    if (!isOpen) { setIntro(false); return; }
+    try { setIntro(!localStorage.getItem(introKey)); } catch { setIntro(false); }
+  }, [isOpen, introKey]);
+  const endIntro = useCallback(() => {
+    try { localStorage.setItem(introKey, '1'); } catch { /* stockage indisponible : l'intro reviendra */ }
+    setIntro(false);
+  }, [introKey]);
 
   useEffect(() => {
     if (!isOpen) { setInGame(false); return; }
@@ -140,6 +154,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
 
   if (!isOpen) return null;
   const view = api.view;
+  const introNode = intro ? <HolidayIntro onDone={endIntro} /> : null;
   const theme = holidayTheme(view?.phase || 'winter_holiday');
   const nextHeart = view ? remainingMs(view.nextHeartMs, api.receivedAt, now) : 0;
 
@@ -151,6 +166,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
   return (
     <div className="fixed inset-0 z-[92] overflow-y-auto overscroll-contain" role="dialog" aria-modal="true" aria-label="Événement Fêtes KONAN">
       <style>{HOLIDAY_CSS}</style>
+      {introNode}
       <div className="pointer-events-none fixed inset-0" style={{ background: theme.bgLight }} />
       <div className="pointer-events-none fixed inset-0 hidden dark:block" style={{ background: theme.bgDark }} />
       <div className="pointer-events-none fixed inset-0"><HolidayParticles kind={theme.particles} /></div>
