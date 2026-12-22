@@ -12,6 +12,7 @@ import { categoryOfSubject, formatKonanCoins, QUEST_LABELS, QUESTIONS_PER_GAME, 
 import { BigHeart, FestiveKonan, HeartsRow, Lantern, StarProgress } from './HolidayDecor';
 import { formatClock, holidayErrorText, markSeenToday, readSeenToday, remainingMs, type HolidayApi } from './eventState';
 import { calendarSeenPointIds } from './eventClassPosition';
+import { loadHolidayBank } from '../../data/holidayBank';
 
 /** Écart entre deux envois au serveur (il refuse les réponses à moins de 0,8 s d'intervalle). */
 const SEND_GAP_MS = 900;
@@ -40,6 +41,8 @@ interface PoolItem {
   subjectTitle: string;
   chapterTitle: string;
   exercise: InteractiveExercise;
+  /** Question de la banque des Fêtes (plus difficile, écrite pour l'Événement) : passe avant celles des leçons. */
+  fromBank?: boolean;
 }
 
 function shuffle<T>(arr: T[]): T[] {
@@ -66,11 +69,30 @@ async function loadPool(userId: string, grade: CurriculumGradeLevel | null): Pro
   const added = new Set<string>();
   const cards = buildAllSubjectCards(userId, grade);
   for (const id of calendarSeenPointIds(userId, cards, grade)) seenPoints.add(id);
+  const bank = await loadHolidayBank(grade);
   for (const card of cards) {
     for (const track of card.tracks) for (const ch of track.chapters) for (const p of ch.points) {
       if (p.status === 'done' || p.status === 'open') seenPoints.add(p.id);
     }
     for (const ch of getCurriculumChapters(card.subjectId, grade)) {
+      // Banque des Fêtes : seulement si le chapitre est vu presque en entier (2/3 des mini-leçons au moins),
+      // car ses questions mélangent plusieurs notions du chapitre.
+      const bankItems = bank.get(ch.id);
+      if (bankItems?.length && ch.points.length) {
+        const seenCount = ch.points.filter((pt) => seenPoints.has(pt.id)).length;
+        if (seenCount * 3 >= ch.points.length * 2) {
+          for (const q of bankItems) {
+            if (added.has(q.id)) continue;
+            added.add(q.id);
+            // QCM : propositions dans un ordre tiré au sort à chaque partie (la bonne réponse n'a pas de place fixe)
+            const order = q.type === 'mcq' ? shuffle(q.options.map((_, i) => i)) : q.options.map((_, i) => i);
+            pool.push({
+              id: q.id, subjectId: card.subjectId, subjectTitle: card.title, chapterTitle: ch.title, fromBank: true,
+              exercise: { id: q.id, type: q.type, prompt: q.prompt, options: order.map((i) => q.options[i]), correctAnswerIndex: order.indexOf(q.correctAnswerIndex), explanation: q.explanation },
+            });
+          }
+        }
+      }
       for (const pt of ch.points) {
         if (!seenPoints.has(pt.id)) continue;
         for (const ex of pt.exercises || []) {
@@ -92,12 +114,15 @@ async function loadPool(userId: string, grade: CurriculumGradeLevel | null): Pro
  * 10 questions au hasard, ÉQUILIBRÉES entre les matières (fondateur 2026-12-22 : « aléatoire, sur toutes les
  * matières ») : chaque tour prend une question dans chaque matière, dans un ordre tiré au sort, pour qu'une
  * matière aux nombreux chapitres (Français, HG) ne prenne pas toute la partie. D'abord les questions pas
- * encore vues aujourd'hui, puis les autres.
+ * encore vues aujourd'hui, puis les autres. Dans chaque matière, les questions de la banque des Fêtes (plus
+ * difficiles) passent avant celles des leçons — sans jamais casser l'équilibre entre matières.
  */
 function pickGame(pool: PoolItem[], seen: Set<string>): PoolItem[] {
   const take = (items: PoolItem[], n: number): PoolItem[] => {
     const bySubject = new Map<string, PoolItem[]>();
-    for (const q of shuffle(items)) {
+    // On tire par la fin de chaque liste : les questions de la banque sont mises en dernier.
+    const mixed = shuffle(items);
+    for (const q of [...mixed.filter((x) => !x.fromBank), ...mixed.filter((x) => x.fromBank)]) {
       const list = bySubject.get(q.subjectId);
       if (list) list.push(q); else bySubject.set(q.subjectId, [q]);
     }
