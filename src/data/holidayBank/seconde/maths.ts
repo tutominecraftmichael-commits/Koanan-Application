@@ -1,0 +1,107 @@
+import { bankQ as q, VF } from '../make';
+import type { HolidayBankItem } from '../types';
+
+const r = String.raw;
+const A_CALC = 'seconde_a_maths_ch1_calcul_numerique';
+const VEC = 'seconde_c_maths_geometrie_l01_vecteurs_points';
+const SYM = 'seconde_c_maths_geometrie_ch2_symetries_translations';
+const FCT = 'seconde_c_maths_numerique_ch1_fonctions_generalites';
+
+const items: HolidayBankItem[] = [
+  // ── 2nde A : calculs numériques ──
+  q('2deA_calc_01', A_CALC, r`Combien vaut $\frac{2}{3} + \frac{5}{4}$ ?`,
+    [r`$\frac{7}{7}$`, r`$\frac{23}{12}$`, r`$\frac{7}{12}$`, r`$\frac{10}{12}$`], 1,
+    r`Dénominateur commun $12$ : $\frac{8}{12} + \frac{15}{12} = \frac{23}{12}$. On n'additionne jamais les dénominateurs entre eux.`),
+  q('2deA_calc_02', A_CALC, r`Combien vaut $\frac{2}{3} \div \frac{4}{9}$ ?`,
+    [r`$\frac{8}{27}$`, r`$\frac{3}{2}$`, r`$\frac{2}{3}$`, r`$\frac{6}{12}$`], 1,
+    r`Diviser, c'est multiplier par l'inverse : $\frac{2}{3} \times \frac{9}{4} = \frac{18}{12} = \frac{3}{2}$.`),
+  q('2deA_calc_03', A_CALC, r`Combien vaut $-3^2 + (-2)^3$ ?`,
+    [r`$1$`, r`$17$`, r`$-17$`, r`$-1$`], 2,
+    r`$-3^2 = -(3 \times 3) = -9$ (le carré ne porte que sur $3$) et $(-2)^3 = -8$. Total : $-9 - 8 = -17$.`),
+  q('2deA_calc_04', A_CALC, r`Combien vaut $\frac{2^3 \times 2^{-5}}{2^{-4}}$ ?`,
+    [r`$4$`, r`$\frac{1}{4}$`, r`$2^{-6}$`, r`$64$`], 0,
+    r`$2^{3 + (-5)} = 2^{-2}$, puis $\frac{2^{-2}}{2^{-4}} = 2^{-2 - (-4)} = 2^2 = 4$.`),
+  q('2deA_calc_05', A_CALC, r`Combien vaut $\sqrt{50} - \sqrt{18}$ ?`,
+    [r`$\sqrt{32}$`, r`$2\sqrt{2}$`, r`$8$`, r`$4\sqrt{2}$`], 1,
+    r`$\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$ et $\sqrt{18} = \sqrt{9 \times 2} = 3\sqrt{2}$. Donc $5\sqrt{2} - 3\sqrt{2} = 2\sqrt{2}$. Attention : $\sqrt{50} - \sqrt{18} \neq \sqrt{32}$.`),
+  q('2deA_calc_06', A_CALC, r`Un article coûte $10\,000$ F. Son prix augmente de $20$ %, puis baisse de $20$ %. Quel est son prix final ?`,
+    [r`$10\,000$ F`, r`$9\,600$ F`, r`$10\,400$ F`, r`$8\,000$ F`], 1,
+    r`On multiplie les coefficients : $10\,000 \times 1{,}20 \times 0{,}80 = 10\,000 \times 0{,}96 = 9\,600$ F. Hausse puis baisse du même pourcentage ne ramène pas au prix de départ.`),
+  q('2deA_calc_07', A_CALC, r`Après une hausse de $25$ %, un prix vaut $5\,000$ F. Quel était le prix avant la hausse ?`,
+    [r`$3\,750$ F`, r`$4\,000$ F`, r`$6\,250$ F`, r`$4\,750$ F`], 1,
+    r`Prix initial $\times 1{,}25 = 5\,000$, donc prix initial $= \frac{5\,000}{1{,}25} = 4\,000$ F. Enlever $25$ % de $5\,000$ (soit $3\,750$) est faux.`),
+  q('2deA_calc_08', A_CALC, r`Quel est l'arrondi d'ordre $2$ (au centième) de $0{,}6666$ ?`,
+    [r`$0{,}66$`, r`$0{,}67$`, r`$0{,}7$`, r`$0{,}666$`], 1,
+    r`On regarde le 3e chiffre après la virgule : $6 \geq 5$, donc on arrondit par excès : $0{,}67$. ($0{,}66$ serait une simple troncature.)`),
+
+  // ── 2nde C : vecteurs et points ──
+  q('2de_vec_01', VEC, r`Pour trois points $A$, $B$, $C$, combien vaut $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CA}$ ?`,
+    [r`$2\overrightarrow{AC}$`, r`$\vec{0}$`, r`$\overrightarrow{AC}$`, r`$\overrightarrow{CA}$`], 1,
+    r`Chasles : $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$, puis $\overrightarrow{AC} + \overrightarrow{CA} = \overrightarrow{AA} = \vec{0}$.`),
+  q('2de_vec_02', VEC, r`Les vecteurs $\vec{u}(2 ; -3)$ et $\vec{v}(-4 ; 6)$ sont-ils colinéaires ?`,
+    [r`Oui, car $\det(\vec{u}, \vec{v}) = 0$`, r`Non, car $\det(\vec{u}, \vec{v}) = 24$`, r`Non, car ils sont de sens contraires`, r`On ne peut pas savoir`], 0,
+    r`$\det(\vec{u}, \vec{v}) = 2 \times 6 - (-3) \times (-4) = 12 - 12 = 0$ : ils sont colinéaires (en fait $\vec{v} = -2\vec{u}$). Des vecteurs de sens contraires peuvent être colinéaires.`),
+  q('2de_vec_03', VEC, r`Dans un repère orthonormé, $A(1 ; 2)$ et $B(4 ; 6)$. Combien vaut la distance $AB$ ?`,
+    [r`$7$`, r`$5$`, r`$25$`, r`$\sqrt{7}$`], 1,
+    r`$\overrightarrow{AB}(3 ; 4)$, donc $AB = \sqrt{3^2 + 4^2} = \sqrt{25} = 5$.`),
+  q('2de_vec_04', VEC, r`Quel vecteur unitaire a la même direction et le même sens que $\vec{u}(3 ; 4)$ (repère orthonormé) ?`,
+    [r`$(1 ; 1)$`, r`$\left(\frac{3}{5} ; \frac{4}{5}\right)$`, r`$\left(\frac{3}{7} ; \frac{4}{7}\right)$`, r`$(-3 ; -4)$`], 1,
+    r`$\|\vec{u}\| = \sqrt{9 + 16} = 5$. On divise par la norme : $\frac{\vec{u}}{5} = \left(\frac{3}{5} ; \frac{4}{5}\right)$, de norme $1$.`),
+  q('2de_vec_05', VEC, r`$G$ est le centre de gravité du triangle $ABC$ et $A'$ le milieu de $[BC]$. Quelle égalité est vraie ?`,
+    [r`$\overrightarrow{AG} = \frac{1}{3}\overrightarrow{AA'}$`, r`$\overrightarrow{AG} = \frac{2}{3}\overrightarrow{AA'}$`, r`$\overrightarrow{AG} = \frac{1}{2}\overrightarrow{AA'}$`, r`$\overrightarrow{AG} = \overrightarrow{AA'}$`], 1,
+    r`Le centre de gravité est sur la médiane $[AA']$, aux deux tiers en partant du sommet : $\overrightarrow{AG} = \frac{2}{3}\overrightarrow{AA'}$.`),
+  q('2de_vec_06', VEC, r`Sur un axe, $x_A = -2$ et $x_B = 5$. Combien vaut la mesure algébrique $\overline{BA}$ ?`,
+    [r`$7$`, r`$-7$`, r`$3$`, r`$-3$`], 1,
+    r`$\overline{BA} = x_A - x_B = -2 - 5 = -7$ (alors que $\overline{AB} = 7$).`),
+  q('2de_vec_07', VEC, r`Pour quelle valeur de $m$ les vecteurs $\vec{u}(m ; 2)$ et $\vec{v}(3 ; 6)$ sont-ils colinéaires ?`,
+    [r`$m = 1$`, r`$m = 9$`, r`$m = 4$`, r`$m = -1$`], 0,
+    r`$\det(\vec{u}, \vec{v}) = 6m - 2 \times 3 = 6m - 6 = 0$, donc $m = 1$.`),
+  q('2de_vec_08', VEC, r`Vrai ou faux : si $\overrightarrow{AB} = \overrightarrow{CD}$, alors le quadrilatère $ABCD$ est un parallélogramme.`,
+    VF, 1,
+    r`Faux : $\overrightarrow{AB} = \overrightarrow{CD}$ donne le parallélogramme $ABDC$. Pour $ABCD$, il faut $\overrightarrow{AB} = \overrightarrow{DC}$.`),
+
+  // ── 2nde C : symétries et translations ──
+  q('2de_sym_01', SYM, r`Combien de points invariants a une translation de vecteur $\vec{u} \neq \vec{0}$ ?`,
+    [r`Aucun`, r`Un seul`, r`Tous les points d'une droite`, r`Tous les points du plan`], 0,
+    r`$\overrightarrow{MM'} = \vec{u} \neq \vec{0}$ : chaque point bouge. Seule la translation de vecteur nul laisse tous les points en place.`),
+  q('2de_sym_02', SYM, r`$M'$ et $N'$ sont les images de $M$ et $N$ par la symétrie centrale de centre $I$. Quelle égalité est vraie ?`,
+    [r`$\overrightarrow{M'N'} = \overrightarrow{MN}$`, r`$\overrightarrow{M'N'} = -\overrightarrow{MN}$`, r`$\overrightarrow{M'N'} = 2\overrightarrow{MN}$`, r`$\overrightarrow{M'N'} = \overrightarrow{IN}$`], 1,
+    r`Propriété caractéristique de la symétrie centrale : $\overrightarrow{M'N'} = -\overrightarrow{MN}$. Pour une translation, on aurait $\overrightarrow{M'N'} = \overrightarrow{MN}$.`),
+  q('2de_sym_03', SYM, r`Quels sont les points invariants par la symétrie orthogonale d'axe $(D)$ ?`,
+    [r`Aucun point`, r`Un seul point`, r`Tous les points de l'axe $(D)$`, r`Tous les points du plan`], 2,
+    r`Un point de $(D)$ est sa propre image : l'ensemble des points invariants est exactement l'axe $(D)$.`),
+  q('2de_sym_04', SYM, r`$C'$ est l'image de $C$ par la translation de vecteur $\overrightarrow{AB}$, et $C$ n'est pas sur $(AB)$. Quelle est la nature du quadrilatère $ABC'C$ ?`,
+    [r`Un trapèze quelconque`, r`Un parallélogramme`, r`Un losange forcément`, r`Un triangle`], 1,
+    r`$\overrightarrow{CC'} = \overrightarrow{AB}$, donc $ABC'C$ est un parallélogramme (attention à l'ordre des sommets).`),
+  q('2de_sym_05', SYM, r`Vrai ou faux : une translation, une symétrie centrale et une symétrie orthogonale conservent les distances, les angles et les aires.`,
+    VF, 0,
+    r`Vrai : ce sont des isométries. Elles transforment une figure en une figure superposable.`),
+
+  // ── 2nde C : généralités sur les fonctions ──
+  q('2de_fct_01', FCT, r`Quel est l'ensemble de définition de $f(x) = \frac{x + 1}{x^2 - 4}$ ?`,
+    [r`$\mathbb{R}$`, r`$\mathbb{R} \setminus \{4\}$`, r`$\mathbb{R} \setminus \{-2 ; 2\}$`, r`$\mathbb{R} \setminus \{-1\}$`], 2,
+    r`Le dénominateur ne doit pas s'annuler : $x^2 - 4 = 0$ pour $x = -2$ ou $x = 2$. Ce sont les valeurs interdites.`),
+  q('2de_fct_02', FCT, r`Quel est l'ensemble de définition de $f(x) = \sqrt{3 - x}$ ?`,
+    [r`$[3 ; +\infty[$`, r`$]-\infty ; 3]$`, r`$]-\infty ; 3[$`, r`$\mathbb{R}$`], 1,
+    r`Il faut $3 - x \geq 0$, soit $x \leq 3$ : $D_f = ]-\infty ; 3]$ ($3$ inclus, car $\sqrt{0} = 0$).`),
+  q('2de_fct_03', FCT, r`Quel est l'ensemble de définition de $f(x) = \frac{1}{\sqrt{x - 1}}$ ?`,
+    [r`$[1 ; +\infty[$`, r`$]1 ; +\infty[$`, r`$\mathbb{R} \setminus \{1\}$`, r`$]-\infty ; 1[$`], 1,
+    r`Sous la racine : $x - 1 \geq 0$ ; au dénominateur : $\sqrt{x - 1} \neq 0$. Donc $x - 1 > 0$, soit $x > 1$.`),
+  q('2de_fct_04', FCT, r`Quels sont les antécédents de $5$ par la fonction $f(x) = x^2 + 1$ ?`,
+    [r`$26$`, r`$2$ seulement`, r`$-2$ et $2$`, r`$\sqrt{6}$`], 2,
+    r`On résout $x^2 + 1 = 5$, soit $x^2 = 4$ : $x = -2$ ou $x = 2$. ($26$ est l'image de $5$, pas un antécédent.)`),
+  q('2de_fct_05', FCT, r`On pose $f(x) = -x^2 + 3x$. Combien vaut $f(-2)$ ?`,
+    [r`$-10$`, r`$10$`, r`$-2$`, r`$2$`], 0,
+    r`$-(-2)^2 + 3 \times (-2) = -4 - 6 = -10$. Le carré se calcule avant le signe moins : $-(-2)^2 = -4$.`),
+  q('2de_fct_06', FCT, r`Une courbe coupe une droite verticale en deux points. Que peut-on en conclure ?`,
+    [r`C'est la courbe d'une fonction croissante`, r`Ce n'est pas la courbe représentative d'une fonction`, r`La fonction a deux images pour chaque $x$, c'est permis`, r`La fonction est paire`], 1,
+    r`Une fonction associe au plus UNE image à chaque $x$ : toute droite verticale coupe sa courbe au plus une fois.`),
+  q('2de_fct_07', FCT, r`Vrai ou faux : les fonctions $f(x) = \frac{x^2 - 1}{x - 1}$ et $g(x) = x + 1$ sont égales.`,
+    VF, 1,
+    r`Faux : elles ont la même expression sur $\mathbb{R} \setminus \{1\}$, mais $f$ n'est pas définie en $1$ alors que $g$ l'est. Deux fonctions égales doivent avoir le même ensemble de définition.`),
+  q('2de_fct_08', FCT, r`Quel est le sens de variation de $f(x) = -3x + 1$ sur $\mathbb{R}$ ?`,
+    [r`Croissante`, r`Décroissante`, r`Constante`, r`Croissante puis décroissante`], 1,
+    r`Si $a < b$, alors $-3a > -3b$ et $f(a) > f(b)$ : l'ordre est inversé, $f$ est décroissante (coefficient $-3 < 0$).`),
+];
+
+export default items;

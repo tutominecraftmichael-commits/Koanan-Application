@@ -7,6 +7,7 @@ export type { HolidayBankItem } from './types';
 const LOADERS: Record<string, () => Promise<{ default: HolidayBankItem[] }>> = {
   terminale: () => import('./terminale'),
   premiere: () => import('./premiere'),
+  seconde: () => import('./seconde'),
 };
 
 export function holidayBankLevel(grade: string): string | null {
