@@ -188,4 +188,23 @@ test('notification des vies : une par jour, jamais la nuit (reportée à 7 h)', 
   assert.deepEqual(holidayHeartsPlan({ heartsFullAt: night - 60000 }, 'Africa/Abidjan', night), { action: 'defer', at: Date.UTC(2026, 11, 23, 7, 0) });
 });
 
+test('vœux des Fêtes : 25/12 et 01/01 seulement, de 9 h à 21 h, jamais la nuit chez l’élève', () => {
+  const { holidayGreetingNow, greetingHourOk } = cronTest;
+  assert.equal(holidayGreetingNow(Date.UTC(2026, 11, 24, 12)), null);
+  assert.equal(holidayGreetingNow(Date.UTC(2026, 11, 25, 8, 59)), null);
+  const xmas = holidayGreetingNow(Date.UTC(2026, 11, 25, 9, 0));
+  assert.equal(xmas.day, '2026-12-25');
+  assert.match(xmas.title, /Noël/);
+  assert.match(xmas.body, /150 Pièces KONAN/);
+  assert.equal(holidayGreetingNow(Date.UTC(2026, 11, 25, 21, 0)), null);
+  const ny = holidayGreetingNow(Date.UTC(2027, 0, 1, 10));
+  assert.equal(ny.day, '2027-01-01');
+  assert.match(ny.title, /2027/);
+  assert.equal(holidayGreetingNow(Date.UTC(2027, 0, 2, 10)), null);
+  assert.equal(greetingHourOk('Africa/Abidjan', Date.UTC(2026, 11, 25, 9)), true);
+  assert.equal(greetingHourOk('Europe/Paris', Date.UTC(2026, 11, 25, 9)), true); // 10 h
+  assert.equal(greetingHourOk('America/Montreal', Date.UTC(2026, 11, 25, 9)), false); // 4 h du matin
+  assert.equal(greetingHourOk(undefined, Date.UTC(2026, 11, 25, 9)), true);
+});
+
 console.log(`\n${ok} tests réussis.`);
