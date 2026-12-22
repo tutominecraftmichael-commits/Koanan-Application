@@ -145,8 +145,8 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
 
       {/* Fêtes : flocons qui tombent dans le ciel */}
       {snow && <SnowFall count={18} />}
-      {/* La peluche KONÉ, posée sur l'horizon, qui suit le doigt des yeux ; pendant les Fêtes, en Père Noël qui fait coucou */}
-      <div className="absolute -bottom-1 right-0">{snow ? <SantaKone size={128} /> : <LookingPlush size={128} />}</div>
+      {/* La peluche KONÉ, posée sur l'horizon, immobile (cligne seulement des yeux) ; pendant les Fêtes, en Père Noël */}
+      <div className="absolute -bottom-1 right-0">{snow ? <SantaKone size={128} /> : <LookingPlush size={128} still />}</div>
     </section>
     </div>
   );

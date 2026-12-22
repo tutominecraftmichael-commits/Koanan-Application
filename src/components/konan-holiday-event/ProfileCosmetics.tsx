@@ -20,15 +20,19 @@ const TITLE_STYLES: Record<ProfileTitleId, { colors: string; text: string; edge:
   title_star: { colors: '#5B21B6, #4F46E5, #DB2777, #7C3AED, #5B21B6', text: '#FEF08A', edge: '#3B0764', glow: 'rgba(139,92,246,.8)', star: '#FDE68A', Icon: Star },
 };
 
+// Animations légères pour les téléphones modestes (fondateur 2026-12-21 : « ça bug un peu ») : seulement des
+// transform et opacity (pas de box-shadow ni de background-position animés, qui redessinent à chaque image).
 const TITLE_CSS = `
-@keyframes khe-tt-flow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
-@keyframes khe-tt-glow { 0%,100% { box-shadow: 0 0 4px 0 var(--tt-glow), 0 1px 2px rgba(0,0,0,.25); } 50% { box-shadow: 0 0 14px 3px var(--tt-glow), 0 1px 2px rgba(0,0,0,.25); } }
+@keyframes khe-tt-flow { 0% { transform: translateX(0); } 100% { transform: translateX(-66.66%); } }
+@keyframes khe-tt-glow { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
 @keyframes khe-tt-icon { 0%,100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.22) rotate(12deg); } }
 @keyframes khe-tt-star { 0%,100% { transform: scale(0); opacity: 0; } 45%,55% { transform: scale(1); opacity: 1; } }
-.khe-tt { background-size: 300% 300%; animation: khe-tt-flow 5s ease-in-out infinite, khe-tt-glow 2.4s ease-in-out infinite; }
+.khe-tt-flow { animation: khe-tt-flow 5s ease-in-out infinite alternate; }
+.khe-tt-glow { animation: khe-tt-glow 2.4s ease-in-out infinite; }
 .khe-tt-icon { animation: khe-tt-icon 1.8s ease-in-out infinite; }
 .khe-tt-star { animation: khe-tt-star 2.4s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .khe-tt, .khe-tt-icon { animation: none; } .khe-tt-star { display: none; } }
+.khe-tt-still .khe-tt-flow, .khe-tt-still .khe-tt-glow, .khe-tt-still .khe-tt-icon, .khe-tt-still .khe-tt-star { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .khe-tt-flow, .khe-tt-glow, .khe-tt-icon { animation: none; } .khe-tt-star { display: none; } }
 `;
 
 /** Petite étoile à 4 branches. */
@@ -39,27 +43,34 @@ const Twinkle: React.FC<{ color: string; edge: string; size: number; style: Reac
   </svg>
 );
 
-export const ProfileTitleBadge: React.FC<{ titleId: ProfileTitleId | null | undefined; small?: boolean; className?: string }> = ({ titleId, small = false, className = '' }) => {
+/**
+ * Badge du titre. Taille discrète (fondateur 2026-12-21 : « les titres sont trop gros »).
+ * `still` : figé (cartes de la boutique : beaucoup d'aperçus à la fois ralentissaient les téléphones).
+ */
+export const ProfileTitleBadge: React.FC<{ titleId: ProfileTitleId | null | undefined; small?: boolean; still?: boolean; className?: string }> = ({ titleId, small = false, still = false, className = '' }) => {
   if (!titleId || !TITLE_STYLES[titleId]) return null;
   const st = TITLE_STYLES[titleId];
   const Icon = st.Icon;
-  const s = small ? 7 : 9;
+  const s = small ? 5 : 6.5;
   return (
     // keep-dark : couleurs fixes déjà contrastées, le filet de sécurité du mode jour (index.css) n'y touche pas
-    <span className={`keep-dark relative inline-flex ${className}`}>
+    <span className={`keep-dark relative inline-flex ${still ? 'khe-tt-still' : ''} ${className}`}>
       <style>{TITLE_CSS}</style>
+      {/* Lueur de la couleur du titre, qui respire (opacité seulement) */}
+      <span aria-hidden="true" className="khe-tt-glow pointer-events-none absolute inset-0 rounded-full" style={{ boxShadow: `0 0 ${small ? 6 : 8}px 1px ${st.glow}` }} />
       <span
-        className={`khe-tt inline-flex items-center gap-1 rounded-full font-extrabold tracking-[0.01em] ${small ? 'px-2 py-0.5 text-[11px]' : 'px-3 py-1 text-[13px]'}`}
+        className={`relative inline-flex items-center overflow-hidden rounded-full font-extrabold leading-tight ${small ? 'gap-0.5 px-1.5 py-px text-[9.5px]' : 'gap-1 px-2 py-[2px] text-[11px]'}`}
         style={{
-          backgroundImage: `linear-gradient(110deg, ${st.colors})`,
           color: st.text,
           border: `1px solid ${st.edge}`,
-          textShadow: st.text === '#451A03' ? '0 1px 0 rgba(255,255,255,.35)' : `0 0 6px ${st.glow}`,
-          ['--tt-glow' as string]: st.glow,
+          boxShadow: '0 1px 2px rgba(0,0,0,.25)',
+          textShadow: st.text === '#451A03' ? '0 1px 0 rgba(255,255,255,.35)' : `0 0 5px ${st.glow}`,
         }}
       >
-        <Icon className={`khe-tt-icon ${small ? 'h-3 w-3' : 'h-3.5 w-3.5'}`} strokeWidth={2.6} aria-hidden="true" />
-        {TITLE_LABELS[titleId]}
+        {/* Les couleurs glissent : un dégradé trois fois plus large qui se déplace (transform) */}
+        <span aria-hidden="true" className="khe-tt-flow pointer-events-none absolute inset-y-0 left-0 w-[300%]" style={{ backgroundImage: `linear-gradient(110deg, ${st.colors})` }} />
+        <Icon className={`khe-tt-icon relative ${small ? 'h-2.5 w-2.5' : 'h-3 w-3'}`} strokeWidth={2.6} aria-hidden="true" />
+        <span className="relative">{TITLE_LABELS[titleId]}</span>
       </span>
       <Twinkle color={st.star} edge={st.edge} size={s} style={{ top: -s * 0.45, left: s * 0.6, animationDelay: '0s' }} />
       <Twinkle color={st.star} edge={st.edge} size={s} style={{ top: -s * 0.3, right: s * 0.2, animationDelay: '-0.8s' }} />
@@ -72,11 +83,12 @@ const BACKDROP_CSS = `
 @keyframes khe-bd-snow { from { transform: translateY(-12px); } to { transform: translateY(212px); } }
 @keyframes khe-bd-tw { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
 @keyframes khe-bd-burst { 0%, 6% { transform: scale(.1); opacity: 0; } 14% { opacity: 1; } 55% { transform: scale(1); opacity: .95; } 80%, 100% { transform: scale(1.15); opacity: 0; } }
+.khe-bd-still .khe-bd-anim { animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) { .khe-bd-anim { animation: none !important; } }
 `;
 
-/** Fond dessiné, qui remplit son conteneur (position absolue). */
-export const ProfileBackdrop: React.FC<{ id: ProfileBackgroundId | null | undefined; className?: string }> = ({ id, className = '' }) => {
+/** Fond dessiné, qui remplit son conteneur (position absolue). `still` : figé (cartes de la boutique). */
+export const ProfileBackdrop: React.FC<{ id: ProfileBackgroundId | null | undefined; still?: boolean; className?: string }> = ({ id, still = false, className = '' }) => {
   const flakes = useMemo(() => Array.from({ length: 26 }, (_, i) => ({
     key: i, x: (i * 37) % 400, r: 1.2 + (i % 3) * 0.7, dur: 6 + (i % 5) * 1.4, delay: -((i * 1.7) % 9),
   })), []);
@@ -91,7 +103,7 @@ export const ProfileBackdrop: React.FC<{ id: ProfileBackgroundId | null | undefi
   ], []);
   if (!id) return null;
   return (
-    <div aria-hidden="true" className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`} title={BACKGROUND_LABELS[id]}>
+    <div aria-hidden="true" className={`pointer-events-none absolute inset-0 overflow-hidden ${still ? 'khe-bd-still' : ''} ${className}`} title={BACKGROUND_LABELS[id]}>
       <style>{BACKDROP_CSS}</style>
       <svg className="absolute inset-0 h-full w-full" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
         {id === 'bg_nuit' && (
