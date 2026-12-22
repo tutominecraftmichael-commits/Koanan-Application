@@ -22,11 +22,11 @@ const { getCurriculumChapters, loadAllCurriculum } = await import('../src/lib/cu
 await loadAllCurriculum();
 const { missingVisualRef } = await import('../src/lib/curriculum/visualReference');
 const { missingTextRef } = await import('../src/lib/curriculum/textReference');
-const { ENTD_L1_SUBJECT_IDS, ENTD_L2_SUBJECT_IDS, SRIT_L1_SUBJECT_IDS } = await import('../src/lib/curriculum/lmdTracks');
+const { ENTD_L1_SUBJECT_IDS, ENTD_L2_SUBJECT_IDS, SRIT_L1_SUBJECT_IDS, SRIT_L2_SUBJECT_IDS } = await import('../src/lib/curriculum/lmdTracks');
 
-const GRADES = ['6eme', '5eme', '4eme', '3eme', 'seconde_a', 'seconde_c', 'premiere_a1', 'premiere_a2', 'premiere_c', 'premiere_d', 'terminale_a1', 'terminale_a2', 'terminale_c', 'terminale_d', 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1'];
+const GRADES = ['6eme', '5eme', '4eme', '3eme', 'seconde_a', 'seconde_c', 'premiere_a1', 'premiere_a2', 'premiere_c', 'premiere_d', 'terminale_a1', 'terminale_a2', 'terminale_c', 'terminale_d', 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1', 'lmd_srit_l2'];
 const SUBJECTS = ['maths', 'physique_chimie', 'svt', 'francais', 'histoire_geo', 'philosophie', 'anglais'];
-const SUBJECTS_OF = (grade: string): readonly string[] => (grade === 'lmd_entd_l1' ? ENTD_L1_SUBJECT_IDS : grade === 'lmd_entd_l2' ? ENTD_L2_SUBJECT_IDS : grade === 'lmd_srit_l1' ? SRIT_L1_SUBJECT_IDS : SUBJECTS);
+const SUBJECTS_OF = (grade: string): readonly string[] => (grade === 'lmd_entd_l1' ? ENTD_L1_SUBJECT_IDS : grade === 'lmd_entd_l2' ? ENTD_L2_SUBJECT_IDS : grade === 'lmd_srit_l1' ? SRIT_L1_SUBJECT_IDS : grade === 'lmd_srit_l2' ? SRIT_L2_SUBJECT_IDS : SUBJECTS);
 const VISUAL_KEYS = /"(visualSchema|tableData|flowchart|scene|figure|graph|image|svg|chart)"\s*:/;
 
 const problems: string[] = [];

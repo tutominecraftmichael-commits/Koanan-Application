@@ -19,13 +19,27 @@ export const MAX_COUNTED_PER_DAY = 150;
 export const RETRY_WINDOW_MS = 5 * 60 * 1000;
 export const LANTERNS_FOR_FRAME = 7;
 
+/**
+ * Quêtes du jour. Fondateur 2026-12-22 : « il faut que les quêtes soient difficiles… dans l'intervalle normal
+ * difficile » → objectifs relevés (5 → 8 en maths, 4 → 6 en PC, 10 → 20 toutes matières, 5 → 10 à Noël et au
+ * Nouvel An). Les identifiants ne changent pas (progrès du jour gardés). Les questions restent mélangées entre
+ * TOUTES les matières (la matière d'une quête ne sort pas plus que les autres).
+ */
 export const QUESTS = [
-  { id: 'maths_5', cat: 'maths', target: 5, coins: 70 },
-  { id: 'pc_4', cat: 'pc', target: 4, coins: 70 },
-  { id: 'any_10', cat: 'any', target: 10, coins: 120, lantern: true },
-  { id: 'xmas_5', cat: 'any', target: 5, coins: 150, onlyOn: CHRISTMAS_DAY },
-  { id: 'ny_5', cat: 'any', target: 5, coins: 150, onlyOn: NEW_YEAR_DAY },
+  { id: 'maths_5', cat: 'maths', target: 8, coins: 70 },
+  { id: 'pc_4', cat: 'pc', target: 6, coins: 70 },
+  { id: 'any_10', cat: 'any', target: 20, coins: 120, lantern: true },
+  { id: 'xmas_5', cat: 'any', target: 10, coins: 150, onlyOn: CHRISTMAS_DAY },
+  { id: 'ny_5', cat: 'any', target: 10, coins: 150, onlyOn: NEW_YEAR_DAY },
 ];
+
+/**
+ * Pièces bonus (fondateur 2026-12-22) : une fois TOUTES les quêtes du jour terminées, chaque bonne réponse
+ * rapporte 1 pièce (10/10 dans une partie = 10 pièces, 9/10 = 9…). Plafond par jour pour garder la valeur de la
+ * boutique (le cadre à 2 000 pièces).
+ */
+export const BONUS_COIN_PER_CORRECT = 1;
+export const BONUS_MAX_PER_DAY = 100;
 
 export const LOGIN_REWARDS = [30, 50, 75, 100, 140, 190, 250];
 
@@ -109,10 +123,12 @@ export function normalizeState(raw, day, nowMs) {
     loginDay: typeof r.loginDay === 'string' ? r.loginDay : null,
     lanterns: arr(r.lanterns),
     pathClaimed: r.pathClaimed === true,
+    bonusToday: Math.max(0, Math.floor(num(r.bonusToday))),
+    catsToday: arr(r.catsToday).filter((c) => c === 'maths' || c === 'pc' || c === 'other'),
   };
   if (s.day !== day) {
     // Nouveau jour : 5/5 vies, quêtes du jour remises à neuf (lanternes, cadeaux et achats gardés)
-    s = { ...s, day, hearts: MAX_HEARTS, heartAt: null, progress: {}, claimed: [], counted: 0, pendingRetryAt: null, pendingRetryCat: null };
+    s = { ...s, day, hearts: MAX_HEARTS, heartAt: null, progress: {}, claimed: [], counted: 0, pendingRetryAt: null, pendingRetryCat: null, bonusToday: 0, catsToday: [] };
   }
   if (s.hearts < MAX_HEARTS) {
     const start = s.heartAt ?? nowMs;
@@ -144,6 +160,19 @@ export function heartsFullAtOf(s, nowMs = Date.now()) {
 }
 
 const matches = (quest, cat) => quest.cat === 'any' || quest.cat === cat;
+
+/**
+ * Toutes les quêtes du jour ont atteint leur objectif (récompense réclamée ou non). Une quête Maths ou PC compte
+ * comme faite si l'élève n'a reçu AUCUNE question de cette matière aujourd'hui alors que les quêtes « toutes
+ * matières » sont finies (classe ou filière sans cette matière : elle ne lui est même pas montrée).
+ */
+export function allQuestsDone(s) {
+  const quests = questsOfDay(s.day);
+  const done = (q) => num(s.progress[q.id]) >= q.target;
+  const anyDone = quests.filter((q) => q.cat === 'any').every(done);
+  const cats = arr(s.catsToday);
+  return quests.every((q) => done(q) || (q.cat !== 'any' && anyDone && !cats.includes(q.cat)));
+}
 
 /**
  * Applique une réponse. `cat` : 'maths' | 'pc' | 'other'. `retry` : réponse donnée avec une 2e chance.
@@ -182,9 +211,17 @@ export function applyAnswer(s0, { correct, cat, retry }, nowMs) {
   if (s.hearts <= 0) return { error: 'NO_HEARTS' };
   s.pendingRetryAt = null;
   s.pendingRetryCat = null;
+  // Matières reçues aujourd'hui (pour savoir si une quête Maths / PC concerne vraiment cet élève)
+  if (!s.catsToday.includes(category)) s.catsToday = [...s.catsToday, category];
   if (correct) {
+    // Pièce bonus seulement si les quêtes étaient DÉJÀ toutes finies avant cette réponse
+    let bonusCoins = 0;
+    if (allQuestsDone(s) && s.bonusToday < BONUS_MAX_PER_DAY) {
+      bonusCoins = Math.min(BONUS_COIN_PER_CORRECT, BONUS_MAX_PER_DAY - s.bonusToday);
+      s.bonusToday += bonusCoins;
+    }
     advance();
-    return { state: s, outcome: { correct: true, retry: false, heartLost: false, canRetry: false, progressed } };
+    return { state: s, outcome: { correct: true, retry: false, heartLost: false, canRetry: false, progressed, bonusCoins } };
   }
   // Erreur : −1 vie dans tous les cas, les quêtes ne reculent jamais
   s.hearts -= 1;
@@ -256,6 +293,7 @@ export function publicView(s, { day, gold, frames, nowMs, preview }) {
     boostMs: Math.max(0, s.boostUntil - nowMs),
     quests,
     login: { count: s.loginCount, claimedToday: s.loginDay === day, nextIndex: s.loginCount % LOGIN_REWARDS.length, rewards: LOGIN_REWARDS },
+    bonus: { active: allQuestsDone(s), today: s.bonusToday, max: BONUS_MAX_PER_DAY, perCorrect: BONUS_COIN_PER_CORRECT, cats: s.catsToday },
     lanterns: s.lanterns, lanternsForFrame: LANTERNS_FOR_FRAME, pathClaimed: s.pathClaimed || frames.owned.includes('frame_christmas'),
     frames,
     prices: Object.fromEntries(Object.entries(SHOP).map(([k, v]) => [k, v.price])),

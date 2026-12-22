@@ -23,6 +23,14 @@ export const LMD_L2_RULES = [
   ...LMD_COMMON_RULES.slice(1),
 ];
 
+/** Licence 2 SRIT (systèmes, réseaux, télécoms) : niveau L2, contextes techniques. */
+export const LMD_SRIT_L2_RULES = [
+  LMD_L2_RULES[0],
+  LMD_COMMON_RULES[1],
+  'Contextes concrets ancrés dans les réseaux, les télécommunications, l’électronique, l’informatique embarquée et les systèmes d’information d’entreprises et d’opérateurs en Côte d’Ivoire.',
+  ...LMD_COMMON_RULES.slice(3),
+];
+
 export const LMD_ENTD_L1_TEMPLATES = {
   // =========================================================================
   // LOT 1 — MATHÉMATIQUES, INFORMATIQUE & RÉSEAUX
@@ -581,6 +589,7 @@ export const LMD_ENTD_L1_TEMPLATES = {
     ],
     notesClasse: {
       lmd_entd_l1: 'ENTD L1 : entreprise système, finalités, classification PME/statuts juridiques, structures organisationnelles, grandes fonctions, financement et transformation digitale.',
+      lmd_srit_l2: 'SRIT L2 : présentation de l’entreprise (définitions, finalités, approche systémique), culture, identité et projet d’entreprise, classification des entreprises, environnement de l’entreprise, structures organisationnelles, changement et transformation numérique.',
     },
     exemples: [],
   },
@@ -816,6 +825,7 @@ export const LMD_ENTD_L1_TEMPLATES = {
     ],
     notesClasse: {
       lmd_entd_l1: 'ENTD L1 : vocabulaire en contexte, connecteurs logiques, résumé/contraction avec comptage strict ±10 %, dissertation d’ordre général, prise de notes et compte rendu professionnel.',
+      lmd_srit_l2: 'SRIT L2 : contraction de texte et synthèse de documents (comptage des mots, reformulation, plan), communication orale et écrite professionnelle, curriculum vitae et lettre de motivation (l’exercice 3 peut être, au choix, la rédaction d’une lettre de motivation répondant à une offre d’emploi décrite dans l’énoncé).',
     },
     exemples: [],
   },
@@ -883,6 +893,7 @@ export const LMD_ENTD_L1_TEMPLATES = {
     notesClasse: {
       lmd_entd_l1: 'ENTD L1 : connaissance de soi, penseurs (Socrate, James, Jung, Maslow, Goleman), SMART, Eisenhower, Pareto, Pomodoro, stress, Growth Mindset, écoute active, CNV OSBD, assertivité et personal branding.',
       lmd_srit_l1: 'SRIT L1 : connaissance de soi, penseurs (Socrate, James, Jung, Maslow, Goleman), SMART, Eisenhower, Pareto, Pomodoro, stress, Growth Mindset, écoute active, CNV OSBD, assertivité et personal branding.',
+      lmd_srit_l2: 'SRIT L2 : confiance en soi et estime de soi, intelligence émotionnelle, fixation et atteinte des objectifs, leadership, résilience et gestion de l’échec.',
     },
     exemples: [],
   },
@@ -1651,6 +1662,212 @@ export const LMD_ENTD_L1_TEMPLATES = {
     ],
     notesClasse: {
       lmd_entd_l2: 'ENTD L2 : fonction RH (objectifs, missions, acteurs, rôles du DRH), recrutement et intégration, GPEC, système de rémunération, formation, évaluation et gestion des carrières, GRH digitale (SIRH, e-recrutement, digital learning, données et IA, protection des données).',
+    },
+    exemples: [],
+  },
+
+  // =========================================================================
+  // SRIT 2 (LICENCE 2) — 2026-12-22
+  // (OGE, TEF et Développement personnel : modèles de L1 ci-dessus, avec leur note lmd_srit_l2)
+  // =========================================================================
+  lmd_bases_donnees: {
+    matiere: 'Modélisation des bases de données',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve de Modélisation des bases de données (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_SRIT_L2_RULES,
+      'Pas de LaTeX pour le SQL : les requêtes sont écrites en texte, mots-clés en majuscules (SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY, JOIN). Les opérateurs d’algèbre relationnelle (σ, π, ⋈, ∪, ∩, −, ÷) peuvent être écrits en LaTeX ($...$). Les schémas relationnels sont donnés en texte : RELATION(clé soulignée écrite #cle, attribut, ...).',
+      'Le diagramme entité-association ne peut pas être dessiné : décris-le entièrement en texte (entités, attributs, identifiants, associations et cardinalités min,max de chaque côté).',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 4,
+        nature: 'Questions de cours',
+        consignes: '4 questions courtes (1 pt chacune) : fichier et base de données, rôle et fonctions d’un SGBD, niveaux d’abstraction (externe, conceptuel, interne), indépendance des données, entité/association/cardinalité, clé primaire et clé étrangère, contraintes d’intégrité.',
+      },
+      {
+        numero: 2,
+        points: 6,
+        nature: 'Modélisation conceptuelle (modèle entité-association)',
+        consignes: 'À partir d’un cahier des charges décrit en texte (gestion d’un parc informatique, d’abonnés d’un opérateur, d’une bibliothèque ou d’une école) : identifier les entités et leurs identifiants, les associations et leurs cardinalités, présenter le modèle conceptuel en texte et justifier chaque cardinalité.',
+      },
+      {
+        numero: 3,
+        points: 4,
+        nature: 'Passage au modèle relationnel',
+        consignes: 'Traduire un modèle entité-association donné en texte en schéma relationnel (règles de passage des associations 1,N et N,N, clés primaires et étrangères), puis vérifier la normalisation (1FN, 2FN, 3FN) à partir de dépendances fonctionnelles données.',
+      },
+      {
+        numero: 4,
+        points: 6,
+        nature: 'Algèbre relationnelle et SQL',
+        consignes: 'Sur un schéma relationnel de 3 ou 4 relations donné (avec quelques lignes d’exemple si utile) : exprimer 2 requêtes en algèbre relationnelle (sélection, projection, jointure, différence ou division) puis écrire 4 requêtes SQL (création de table avec contraintes, jointure, regroupement avec GROUP BY / HAVING, sous-requête), avec le résultat attendu.',
+      },
+    ],
+    notesClasse: {
+      lmd_srit_l2: 'SRIT L2 (2INF3300) : généralités (fichiers, BD, SGBD, niveaux ANSI/SPARC), modèle entité-association (entités, associations, cardinalités, identifiants), modèle relationnel (relations, clés, dépendances fonctionnelles, formes normales, passage E/A → relationnel), algèbre relationnelle, langage SQL (LDD, LMD, requêtes, jointures, regroupements, sous-requêtes).',
+    },
+    exemples: [],
+  },
+
+  lmd_filtrage_analogique: {
+    matiere: 'Électronique analogique et filtrage',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve d’Électronique analogique et filtrage (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_SRIT_L2_RULES,
+      'Toutes les expressions en LaTeX ($...$) : fonctions de transfert $\\underline{H}(j\\omega)$, gain en décibels $G_{dB} = 20\\log|\\underline{H}|$, phase $\\varphi$, pulsation de coupure $\\omega_c$. Toutes les valeurs des composants (R, C, L, gain de l’AOP) sont données dans l’énoncé.',
+      'Le schéma du montage ne peut pas être dessiné : décris-le entièrement en texte (quels composants, en série ou en parallèle, entrée, sortie, masse, entrées + et − de l’AOP).',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 4,
+        nature: 'Questions de cours — quadripôles et notions de filtrage',
+        consignes: '4 questions courtes (1 pt chacune) : matrices d’un quadripôle (impédances, admittances, hybrides), impédances d’entrée et de sortie, fonction de transfert, décibel, bande passante à −3 dB, types de filtres (passe-bas, passe-haut, passe-bande, coupe-bande), ordre d’un filtre et pente en dB/décade.',
+      },
+      {
+        numero: 2,
+        points: 6,
+        nature: 'Filtre passif du premier ordre',
+        consignes: 'Circuit RC ou RL décrit en texte : établir la fonction de transfert sous forme canonique, nature du filtre, pulsation et fréquence de coupure, gain et phase aux limites, tracé asymptotique de Bode décrit en texte (pentes et points remarquables), puis application numérique.',
+      },
+      {
+        numero: 3,
+        points: 5,
+        nature: 'Filtre passif du deuxième ordre',
+        consignes: 'Circuit RLC décrit en texte : fonction de transfert sous forme canonique (pulsation propre $\\omega_0$, facteur de qualité $Q$ ou coefficient d’amortissement $m$), nature du filtre, comportement asymptotique, résonance éventuelle, bande passante et application numérique.',
+      },
+      {
+        numero: 4,
+        points: 5,
+        nature: 'Amplificateur opérationnel et filtre actif',
+        consignes: 'Montage à AOP idéal décrit en texte (inverseur, non inverseur, intégrateur, dérivateur ou filtre actif du 1er ou 2e ordre, par exemple de Sallen-Key) : hypothèses de l’AOP idéal, fonction de transfert, gain dans la bande passante, fréquence de coupure, intérêt d’un filtre actif par rapport à un filtre passif.',
+      },
+    ],
+    notesClasse: {
+      lmd_srit_l2: 'SRIT L2 (2PHY3301) : rappels sur les quadripôles, fondamentaux du filtrage (fonction de transfert, décibel, diagrammes de Bode, bande passante à −3 dB), filtres passifs du 1er et du 2e ordre, amplificateur opérationnel idéal et ses montages, filtres actifs.',
+    },
+    exemples: [],
+  },
+
+  lmd_analyse_3: {
+    matiere: 'Analyse 3',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve d’Analyse 3 (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_SRIT_L2_RULES,
+      'Toutes les expressions mathématiques en LaTeX ($...$). Exiger des justifications rigoureuses : critère utilisé nommé (comparaison, équivalence, Riemann, d’Alembert, Cauchy, séries alternées, convergence normale, rayon de convergence) et hypothèses vérifiées.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 4,
+        nature: 'Intégrales généralisées',
+        consignes: 'Nature de 2 intégrales impropres (borne infinie ou fonction non bornée) par comparaison, équivalence ou critère de Riemann, puis calcul exact de l’une d’elles quand elle converge.',
+      },
+      {
+        numero: 2,
+        points: 5,
+        nature: 'Séries numériques',
+        consignes: 'Nature de 3 séries numériques (termes positifs par comparaison, équivalents, d’Alembert ou Cauchy ; série alternée par le critère spécial), avec calcul de la somme d’une série télescopique ou géométrique.',
+      },
+      {
+        numero: 3,
+        points: 5,
+        nature: 'Suites et séries de fonctions',
+        consignes: 'Étude d’une suite de fonctions $(f_n)$ : convergence simple, limite, convergence uniforme sur un intervalle (calcul de $\\sup|f_n - f|$) ; ou série de fonctions : convergence normale et conséquences (continuité, intégration ou dérivation terme à terme).',
+      },
+      {
+        numero: 4,
+        points: 6,
+        nature: 'Séries entières',
+        consignes: 'Rayon de convergence d’une série entière (d’Alembert ou Cauchy), étude aux bornes, calcul de la somme à partir des développements usuels (dérivation ou intégration terme à terme), puis développement en série entière d’une fonction donnée.',
+      },
+    ],
+    notesClasse: {
+      lmd_srit_l2: 'SRIT L2 : intégrales généralisées (critères de comparaison, Riemann, absolue convergence), séries numériques (termes positifs, d’Alembert, Cauchy, séries alternées), suites de fonctions (convergence simple et uniforme), séries de fonctions (convergence normale), séries entières (rayon, somme, développements usuels).',
+    },
+    exemples: [],
+  },
+
+  lmd_thermodynamique: {
+    matiere: 'Thermodynamique',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve de Thermodynamique (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_SRIT_L2_RULES,
+      'Toutes les expressions en LaTeX ($...$). Fournir toutes les données numériques (R = 8,314 J/(mol·K), capacités thermiques, coefficient $\\gamma$, températures en kelvins) et exiger les unités dans chaque résultat. Convention de signe : énergie reçue par le système comptée positivement.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 4,
+        nature: 'Questions de cours',
+        consignes: '4 questions courtes (1 pt chacune) : système, variables et fonctions d’état, gaz parfait et gaz réel (équation de van der Waals), transformations (isotherme, isobare, isochore, adiabatique), énoncés du premier et du deuxième principe, entropie.',
+      },
+      {
+        numero: 2,
+        points: 6,
+        nature: 'Premier principe — transformations d’un gaz parfait',
+        consignes: 'Un gaz parfait subit une suite de transformations décrite en texte (états donnés par P, V, T) : calculer les états manquants, le travail $W$, la chaleur $Q$ et la variation d’énergie interne $\\Delta U$ et d’enthalpie $\\Delta H$ pour chaque étape, puis vérifier le bilan sur le cycle.',
+      },
+      {
+        numero: 3,
+        points: 5,
+        nature: 'Deuxième principe et entropie',
+        consignes: 'Calcul d’une variation d’entropie (gaz parfait, mélange de deux corps à températures différentes, changement d’état), entropie créée et réversibilité ; ou cycle de Carnot : rendement $\\eta = 1 - T_f/T_c$ et comparaison avec un cycle réel.',
+      },
+      {
+        numero: 4,
+        points: 5,
+        nature: 'Machines thermiques ou transferts thermiques',
+        consignes: 'Moteur, réfrigérateur ou pompe à chaleur ditherme : bilan énergétique, rendement ou coefficient de performance ; OU transfert thermique par conduction (loi de Fourier, résistance thermique d’un mur ou d’une paroi composée), convection (loi de Newton) ou rayonnement (loi de Stefan-Boltzmann), avec application numérique.',
+      },
+    ],
+    notesClasse: {
+      lmd_srit_l2: 'SRIT L2 : système et variables d’état, gaz parfaits et réels, travail et chaleur, premier principe (énergie interne, enthalpie, capacités thermiques), deuxième principe (entropie, cycle de Carnot), machines thermiques, transferts thermiques (conduction, convection, rayonnement).',
+    },
+    exemples: [],
+  },
+
+  lmd_microcontroleur: {
+    matiere: 'Microcontrôleur',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve de Microcontrôleur (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_SRIT_L2_RULES,
+      'Le microcontrôleur étudié est le PIC 16F84A (horloge précisée dans l’énoncé, par exemple quartz de 4 MHz). Le code assembleur ou C est écrit en texte, une instruction par ligne, avec commentaires ; valeurs hexadécimales notées 0x.. ou H’..’. Le montage (LED, boutons, afficheur) est entièrement décrit en texte (broche RA.. ou RB.. de chaque élément).',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 4,
+        nature: 'Questions de cours — architecture du PIC',
+        consignes: '4 questions courtes (1 pt chacune) : microprocesseur et microcontrôleur, architecture Harvard et RISC, mémoires du PIC 16F84A (programme, RAM, EEPROM), cycle instruction, ports A et B, registres TRISA/TRISB, STATUS et choix de banque.',
+      },
+      {
+        numero: 2,
+        points: 5,
+        nature: 'Registres et configuration',
+        consignes: 'Donner la valeur binaire et hexadécimale à écrire dans les registres (TRISB, OPTION_REG, INTCON) pour une configuration décrite en texte (broches en entrée/sortie, prédiviseur du Timer0, interruptions autorisées), en justifiant chaque bit.',
+      },
+      {
+        numero: 3,
+        points: 6,
+        nature: 'Programmation (assembleur ou C)',
+        consignes: 'Écrire un programme complet commenté pour une application simple décrite en texte (clignotement d’une LED avec temporisation, lecture d’un bouton, chenillard sur le port B) ; calculer la durée d’une boucle de temporisation à partir du nombre de cycles d’instruction.',
+      },
+      {
+        numero: 4,
+        points: 5,
+        nature: 'Timer0, interruptions et périphériques',
+        consignes: 'Calcul de la période de débordement du Timer0 (horloge, prédiviseur, valeur de départ de TMR0), routine d’interruption (sauvegarde du contexte, test et remise à zéro du drapeau T0IF ou INTF), ou commande d’un afficheur 7 segments, d’un afficheur LCD ou d’un clavier matriciel.',
+      },
+    ],
+    notesClasse: {
+      lmd_srit_l2: 'SRIT L2 : généralités sur les microcontrôleurs, PIC 16F84A (architecture, mémoires, ports, registres spéciaux, interruptions, Timer0, EEPROM), programmation en assembleur et en C, accessoires (LED, afficheurs 7 segments et LCD, clavier).',
     },
     exemples: [],
   },

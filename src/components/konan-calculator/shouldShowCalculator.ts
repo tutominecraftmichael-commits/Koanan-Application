@@ -61,13 +61,17 @@ const ALWAYS_CALC_SUBJECTS = new Set([
   'lmd_electronique_fondamentale',
   'lmd_electronique_numerique',
   'lmd_mecanique_point',
+  'lmd_filtrage_analogique',
+  'lmd_analyse_3',
+  'lmd_thermodynamique',
+  'lmd_microcontroleur',
 ]);
 
 const TEXTUAL_NAME_RE = /\b(droit\s+p[ée]nal|droit\s+num[ée]rique|introduction\s+au\s+droit|philosophie|fran[çc]ais|anglais|litt[ée]rature|[ée]criture\s+cr[ée]ative)\b/i;
-const STEM_NAME_RE = /\b(math[ée]matiques|maths|physique|chimie|alg[èe]bre|analyse\s+convexe|analyse\s+2|statistiques?|probabilit[ée]s?|[ée]lectrostatique|[ée]lectrocin[ée]tique|optique\s+g[ée]om[ée]trique|m[ée]canique)\b/i;
+const STEM_NAME_RE = /\b(math[ée]matiques|maths|physique|chimie|alg[èe]bre|analyse\s+convexe|analyse\s+[23]|thermodynamique|filtrage|statistiques?|probabilit[ée]s?|[ée]lectrostatique|[ée]lectrocin[ée]tique|optique\s+g[ée]om[ée]trique|m[ée]canique)\b/i;
 
 /** Indices forts de calcul dans l'énoncé ou les propositions. */
-const CALC_VERB_OR_CONCEPT_RE = /\b(calcul(?:er|ez|e)|d[ée]termin(?:er|ez|e)\s+la\s+valeur|r[ée]soudre|combien\s+(?:vaut|fait|co[ûu]te|reste|obtient)|quelle\s+est\s+(?:la\s+valeur|la\s+similarit[ée]|la\s+moyenne|la\s+probabilit[ée]|la\s+variance|la\s+d[ée]riv[ée]e|la\s+limite|la\s+norme|la\s+distance|la\s+part|la\s+marge|la\s+rentabilit[ée])|quel\s+est\s+(?:le\s+montant|le\s+taux|le\s+taux\s+de|le\s+co[ûu]t|le\s+r[ée]sultat|le\s+score|le\s+chiffre\s+d['’]affaires|le\s+b[ée]n[ée]fice|le\s+CTR|le\s+CPC|le\s+CPA|le\s+CPM|le\s+ROI|le\s+ROAS|le\s+solde)|pourcentage|probabilit[ée]|moyenne|[ée]cart[-\s]type|fraction|produit\s+scalaire|similarit[ée]\s+cosinus|[ée]quation|cos\s*\(|sin\s*\(|tan\s*\(|ln\s*\(|log\s*\()\b/i;
+const CALC_VERB_OR_CONCEPT_RE = /\b(calcul(?:er|ez|e)|d[ée]termin(?:er|ez|e)\s+la\s+valeur|r[ée]soudre|combien|quantit[ée]|pression|concentration|amplitude|densit[ée]|d[ée]bit|IMC|quelle\s+est\s+(?:la\s+valeur|la\s+similarit[ée]|la\s+moyenne|la\s+probabilit[ée]|la\s+variance|la\s+d[ée]riv[ée]e|la\s+limite|la\s+norme|la\s+distance|la\s+part|la\s+marge|la\s+rentabilit[ée])|quel\s+est\s+(?:le\s+montant|le\s+taux|le\s+taux\s+de|le\s+co[ûu]t|le\s+r[ée]sultat|le\s+score|le\s+chiffre\s+d['’]affaires|le\s+b[ée]n[ée]fice|le\s+CTR|le\s+CPC|le\s+CPA|le\s+CPM|le\s+ROI|le\s+ROAS|le\s+solde)|pourcentage|probabilit[ée]|moyenne|[ée]cart[-\s]type|fraction|produit\s+scalaire|similarit[ée]\s+cosinus|[ée]quation|cos\s*\(|sin\s*\(|tan\s*\(|ln\s*\(|log\s*\()\b/i;
 
 const LATEX_OR_MATH_FORMULA_RE = /(\$[^$\n]*[0-9+\-×÷*/=^\\][^$\n]*\$|\\(?:frac|dfrac|sqrt|cos|sin|tan|ln|log|sum|int)\b|[0-9]+\s*[×÷]\s*[0-9(]|√\s*[0-9(]|\b[0-9]+(?:,[0-9]+)?\s*%)/;
 
@@ -88,10 +92,14 @@ export function shouldShowCalculator(ctx: CalculatorQuestionContext | null | und
     return false;
   }
 
-  // 2. En Histoire-Géo : jamais en Histoire pure (dates telles que 1960, 1944 ne sont pas des calculs)
+  // 2. En Histoire-Géo : jamais en Histoire pure (dates telles que 1960, 1944 ne sont pas des calculs).
+  //    Fondateur 2026-12-22 (« la calculatrice n'apparaît pas quand il s'agit de faire des calculs ») : aussi
+  //    quand la question pose une question sur au moins deux nombres (amplitude thermique, heure GMT, balance
+  //    commerciale, part de forêt disparue…).
   if (subjectKey === 'histoire_geo') {
     const prompt = String(ctx.prompt || '');
-    return CALC_VERB_OR_CONCEPT_RE.test(prompt) && /\d/.test(prompt);
+    if (CALC_VERB_OR_CONCEPT_RE.test(prompt) && /\d/.test(prompt)) return true;
+    return countDataNumbers(prompt) >= 2 && QUESTION_RE.test(prompt);
   }
 
   // 3. Matières scientifiques de calcul pur
@@ -118,13 +126,32 @@ export function shouldShowCalculator(ctx: CalculatorQuestionContext | null | und
     return true;
   }
 
-  // Si au moins 3 options sur 4 sont purement numériques (ex: ['0,4', '0,8', '1', '4'] ou montants/taux)
+  // Si au moins 3 options sur 4 sont numériques (ex: ['0,4', '0,8', '1', '4'], « 45 câbles », « IMC ≈ 22 (…) »)
   // ET que l'énoncé contient des données chiffrées (hors années isolées 19xx/20xx)
-  const numericOptionsCount = options.filter((o) => NUMERIC_OPTION_RE.test(String(o || ''))).length;
-  const promptWithoutYears = prompt.replace(/\b(1[789]\d{2}|20\d{2})\b/g, ' ');
-  if (options.length >= 3 && numericOptionsCount >= Math.ceil(options.length * 0.75) && /\d/.test(promptWithoutYears)) {
+  const numericOptionsCount = options.filter((o) => NUMERIC_OPTION_RE.test(String(o || '')) || LEADING_NUMBER_OPTION_RE.test(String(o || ''))).length;
+  if (options.length >= 3 && numericOptionsCount >= Math.ceil(options.length * 0.75) && countDataNumbers(prompt) >= 1) {
+    return true;
+  }
+
+  // Données chiffrées dans l'énoncé (au moins deux nombres, hors années) : SVT (IMC, pression osmotique, quantité
+  // d'ADN…), réseaux (débits, câbles), comptabilité, banque… (fondateur 2026-12-22)
+  if (countDataNumbers(prompt) >= 2) {
     return true;
   }
 
   return false;
+}
+
+/** Question posée (et non simple affirmation à juger). */
+const QUESTION_RE = /(\?|\b(?:quel(?:le)?s?|combien|calcul\w*)\b)/i;
+
+/** Proposition qui commence par un nombre : « 45 câbles », « 14,6 unités… », « IMC ≈ 22 (corpulence normale) ». */
+const LEADING_NUMBER_OPTION_RE = /^\s*(?:[A-Za-zÀ-ÿ]{1,6}\s*[≈=]\s*)?\$?\s*(?:environ\s+|d['’]environ\s+|de\s+)?[−\-+]?\s*\d/i;
+
+/** Nombres de l'énoncé, sans les années (1500-2099) ni le code (`…`). */
+function countDataNumbers(prompt: string): number {
+  const clean = prompt
+    .replace(/`[^`]*`/g, ' ')
+    .replace(/\b(1[5-9]\d{2}|20\d{2})\b/g, ' ');
+  return (clean.match(/\d+(?:[.,]\d+)?/g) || []).length;
 }

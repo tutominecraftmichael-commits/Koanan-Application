@@ -31,11 +31,11 @@ export function formatKonanCoins(amount: number): string {
 
 /** Quêtes du jour : libellés (les objectifs et récompenses viennent du serveur). */
 export const QUEST_LABELS: Record<string, string> = {
-  maths_5: 'Réussis 5 questions de Mathématiques',
-  pc_4: 'Réussis 4 questions de Physique-Chimie',
-  any_10: 'Réussis 10 questions, toutes matières',
-  xmas_5: 'Quête de Noël : réussis 5 questions',
-  ny_5: 'Quête du Nouvel An : réussis 5 questions',
+  maths_5: 'Réussis 8 questions de Mathématiques',
+  pc_4: 'Réussis 6 questions de Physique-Chimie',
+  any_10: 'Réussis 20 questions, toutes matières',
+  xmas_5: 'Quête de Noël : réussis 10 questions',
+  ny_5: 'Quête du Nouvel An : réussis 10 questions',
 };
 
 export const SHOP_LABELS: Record<HolidayShopItemId, { title: string; description: string }> = {
@@ -80,10 +80,10 @@ export const isFrameId = (v: unknown): v is ProfileFrameId => typeof v === 'stri
 /** Matières qui comptent pour la quête Maths ou Physique-Chimie (liste exacte, pas de devinette sur le nom). */
 const MATHS_SUBJECTS = new Set<string>([
   'maths', 'lmd_algebre', 'lmd_analyse', 'lmd_logique_math', 'lmd_stat_descriptive',
-  'lmd_structures_algebriques', 'lmd_geometrie_diff', 'lmd_analyse_convexe',
+  'lmd_structures_algebriques', 'lmd_geometrie_diff', 'lmd_analyse_convexe', 'lmd_analyse_3',
 ]);
 const PC_SUBJECTS = new Set<string>([
-  'physique_chimie', 'lmd_optique_geometrique', 'lmd_electrostatique', 'lmd_electrocinetique', 'lmd_mecanique_point',
+  'physique_chimie', 'lmd_optique_geometrique', 'lmd_electrostatique', 'lmd_electrocinetique', 'lmd_mecanique_point', 'lmd_thermodynamique', 'lmd_filtrage_analogique',
 ]);
 
 export function categoryOfSubject(subjectId: StemSubjectId | string): HolidayCategory {
@@ -124,6 +124,8 @@ export interface HolidayView {
   /** Récompenses de profil possédées (cadres, titres, fonds) et portées dans chaque emplacement. */
   frames: { owned: ProfileCosmeticId[]; equipped: ProfileFrameId | null; title?: ProfileTitleId | null; background?: ProfileBackgroundId | null };
   prices: Record<HolidayShopItemId, number>;
+  /** Pièces bonus : 1 par bonne réponse une fois toutes les quêtes du jour finies (plafond par jour). */
+  bonus?: { active: boolean; today: number; max: number; perCorrect: number; cats?: string[] };
 }
 
 export const HOLIDAY_ERRORS: Record<string, string> = {

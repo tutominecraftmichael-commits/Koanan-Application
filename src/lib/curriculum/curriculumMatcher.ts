@@ -87,6 +87,12 @@ function parseGradeStrict(clean: string): CurriculumGradeLevel | null {
     return 'lmd_entd_l1';
   }
   if (
+    /\blmd srit l2\b|\bsrit\s*(?:l\s*)?2(?:[ab])?\b/.test(clean)
+    || ((/\bsrit\b/.test(clean) || clean.includes('systemes et reseaux informatiques')) && /\b(?:l\s*2|licence\s*2)\b/.test(clean))
+  ) {
+    return 'lmd_srit_l2';
+  }
+  if (
     /\blmd srit l1\b|\bsrit\s*(?:l\s*)?1(?:[ab])?\b/.test(clean)
     || ((/\bsrit\b/.test(clean) || clean.includes('systemes et reseaux informatiques')) && /\b(?:l\s*1|licence\s*1)\b/.test(clean))
   ) {
@@ -105,6 +111,7 @@ const GRADE_LABELS: Partial<Record<CurriculumGradeLevel, string>> = {
   lmd_entd_l1: 'ENTD — Licence 1 (L1)',
   lmd_entd_l2: 'ENTD — Licence 2 (L2)',
   lmd_srit_l1: 'SRIT — Licence 1 (L1)',
+  lmd_srit_l2: 'SRIT — Licence 2 (L2)',
   superieur_bts: 'BTS', superieur_lmd: 'Université (LMD)',
 };
 
@@ -131,7 +138,7 @@ const EXACT_GRADE_IDS: CurriculumGradeLevel[] = [
   'seconde_c', 'seconde_a',
   'premiere_c', 'premiere_d', 'premiere_a1', 'premiere_a2', 'premiere_a',
   'terminale_c', 'terminale_d', 'terminale_a1', 'terminale_a2', 'terminale_a',
-  'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1',
+  'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1', 'lmd_srit_l2',
   'superieur_bts', 'superieur_lmd'
 ];
 
@@ -206,6 +213,12 @@ function resolveGradeLevelInternal(rawLevel: string | undefined, strict: boolean
     || ((/\bentd\b/.test(clean) || clean.includes('economie numerique')) && /\b(?:l\s*1|licence\s*1)\b/.test(clean))
   ) {
     return 'lmd_entd_l1';
+  }
+  if (
+    /\blmd srit l2\b|\bsrit\s*(?:l\s*)?2(?:[ab])?\b/.test(clean)
+    || ((/\bsrit\b/.test(clean) || clean.includes('systemes et reseaux informatiques')) && /\b(?:l\s*2|licence\s*2)\b/.test(clean))
+  ) {
+    return 'lmd_srit_l2';
   }
   if (
     /\blmd srit l1\b|\bsrit\s*(?:l\s*)?1(?:[ab])?\b/.test(clean)

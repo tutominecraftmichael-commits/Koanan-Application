@@ -8,24 +8,30 @@ import { buildAllSubjectCards } from '../../lib/curriculum/mastery';
 import { getReviewMap } from '../../lib/curriculum/reviewMemory';
 import type { CurriculumGradeLevel, InteractiveExercise, StemSubjectId } from '../../lib/curriculum/types';
 import { raceSfx, unlockRaceAudio } from '../../lib/sound/raceSounds';
-import { categoryOfSubject, QUEST_LABELS, QUESTIONS_PER_GAME, type HolidayCategory, type HolidayView } from './eventConfig';
+import { categoryOfSubject, formatKonanCoins, QUEST_LABELS, QUESTIONS_PER_GAME, type HolidayCategory, type HolidayView } from './eventConfig';
 import { BigHeart, FestiveKonan, HeartsRow, Lantern, StarProgress } from './HolidayDecor';
 import { formatClock, holidayErrorText, markSeenToday, readSeenToday, remainingMs, type HolidayApi } from './eventState';
 import { calendarSeenPointIds } from './eventClassPosition';
+import { loadHolidayBank } from '../../data/holidayBank';
 
 /** Écart entre deux envois au serveur (il refuse les réponses à moins de 0,8 s d'intervalle). */
 const SEND_GAP_MS = 900;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-interface Pending { hearts: number; chances: number; prog: Record<string, number> }
-const NO_PENDING: Pending = { hearts: 0, chances: 0, prog: {} };
+interface Pending { hearts: number; chances: number; prog: Record<string, number>; bonus?: number }
+const NO_PENDING: Pending = { hearts: 0, chances: 0, prog: {}, bonus: 0 };
 function addPending(a: Pending, b: Pending, sign = 1): Pending {
   const prog = { ...a.prog };
   for (const [k, v] of Object.entries(b.prog)) {
     prog[k] = (prog[k] || 0) + sign * v;
     if (prog[k] <= 0) delete prog[k];
   }
-  return { hearts: Math.max(0, a.hearts + sign * b.hearts), chances: Math.max(0, a.chances + sign * b.chances), prog };
+  return {
+    hearts: Math.max(0, a.hearts + sign * b.hearts),
+    chances: Math.max(0, a.chances + sign * b.chances),
+    prog,
+    bonus: Math.max(0, (a.bonus || 0) + sign * (b.bonus || 0)),
+  };
 }
 const subtractPending = (a: Pending, b: Pending) => addPending(a, b, -1);
 
@@ -35,6 +41,8 @@ interface PoolItem {
   subjectTitle: string;
   chapterTitle: string;
   exercise: InteractiveExercise;
+  /** Question de la banque des Fêtes (plus difficile, écrite pour l'Événement) : passe avant celles des leçons. */
+  fromBank?: boolean;
 }
 
 function shuffle<T>(arr: T[]): T[] {
@@ -61,11 +69,30 @@ async function loadPool(userId: string, grade: CurriculumGradeLevel | null): Pro
   const added = new Set<string>();
   const cards = buildAllSubjectCards(userId, grade);
   for (const id of calendarSeenPointIds(userId, cards, grade)) seenPoints.add(id);
+  const bank = await loadHolidayBank(grade);
   for (const card of cards) {
     for (const track of card.tracks) for (const ch of track.chapters) for (const p of ch.points) {
       if (p.status === 'done' || p.status === 'open') seenPoints.add(p.id);
     }
     for (const ch of getCurriculumChapters(card.subjectId, grade)) {
+      // Banque des Fêtes : seulement si le chapitre est vu presque en entier (2/3 des mini-leçons au moins),
+      // car ses questions mélangent plusieurs notions du chapitre.
+      const bankItems = bank.get(ch.id);
+      if (bankItems?.length && ch.points.length) {
+        const seenCount = ch.points.filter((pt) => seenPoints.has(pt.id)).length;
+        if (seenCount * 3 >= ch.points.length * 2) {
+          for (const q of bankItems) {
+            if (added.has(q.id)) continue;
+            added.add(q.id);
+            // QCM : propositions dans un ordre tiré au sort à chaque partie (la bonne réponse n'a pas de place fixe)
+            const order = q.type === 'mcq' ? shuffle(q.options.map((_, i) => i)) : q.options.map((_, i) => i);
+            pool.push({
+              id: q.id, subjectId: card.subjectId, subjectTitle: card.title, chapterTitle: ch.title, fromBank: true,
+              exercise: { id: q.id, type: q.type, prompt: q.prompt, options: order.map((i) => q.options[i]), correctAnswerIndex: order.indexOf(q.correctAnswerIndex), explanation: q.explanation },
+            });
+          }
+        }
+      }
       for (const pt of ch.points) {
         if (!seenPoints.has(pt.id)) continue;
         for (const ex of pt.exercises || []) {
@@ -87,12 +114,15 @@ async function loadPool(userId: string, grade: CurriculumGradeLevel | null): Pro
  * 10 questions au hasard, ÉQUILIBRÉES entre les matières (fondateur 2026-12-22 : « aléatoire, sur toutes les
  * matières ») : chaque tour prend une question dans chaque matière, dans un ordre tiré au sort, pour qu'une
  * matière aux nombreux chapitres (Français, HG) ne prenne pas toute la partie. D'abord les questions pas
- * encore vues aujourd'hui, puis les autres.
+ * encore vues aujourd'hui, puis les autres. Dans chaque matière, les questions de la banque des Fêtes (plus
+ * difficiles) passent avant celles des leçons — sans jamais casser l'équilibre entre matières.
  */
 function pickGame(pool: PoolItem[], seen: Set<string>): PoolItem[] {
   const take = (items: PoolItem[], n: number): PoolItem[] => {
     const bySubject = new Map<string, PoolItem[]>();
-    for (const q of shuffle(items)) {
+    // On tire par la fin de chaque liste : les questions de la banque sont mises en dernier.
+    const mixed = shuffle(items);
+    for (const q of [...mixed.filter((x) => !x.fromBank), ...mixed.filter((x) => x.fromBank)]) {
       const list = bySubject.get(q.subjectId);
       if (list) list.push(q); else bySubject.set(q.subjectId, [q]);
     }
@@ -136,8 +166,10 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
   const [picked, setPicked] = useState<number | null>(null);
   const [disabledOpts, setDisabledOpts] = useState<number[]>([]);
   const [retrying, setRetrying] = useState(false);
-  const [feedback, setFeedback] = useState<{ correct: boolean; canRetry: boolean; heartLost: boolean; progressed: string[]; retry?: boolean } | null>(null);
+  const [feedback, setFeedback] = useState<{ correct: boolean; canRetry: boolean; heartLost: boolean; progressed: string[]; retry?: boolean; bonus?: number } | null>(null);
   const [good, setGood] = useState(0);
+  // Pièces bonus gagnées pendant cette partie (quêtes du jour toutes finies)
+  const [gameBonus, setGameBonus] = useState(0);
   const [combo, setCombo] = useState(0);
   const [lanternsAtStart, setLanternsAtStart] = useState(view.lanterns.length);
   const [now, setNow] = useState(Date.now());
@@ -181,6 +213,15 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
   const chances = Math.max(0, view.chances - pend.chances);
   const questProgress = (id: string, base: number, target: number) => Math.min(target, base + (pend.prog[id] || 0));
   const outOfHearts = hearts <= 0;
+  // Même règle que le serveur (allQuestsDone) : une quête Maths / PC dont la matière n'est jamais sortie
+  // aujourd'hui ne bloque pas le bonus une fois les quêtes « toutes matières » finies
+  const sessionCats = useRef<Set<string>>(new Set());
+  const questsAllDone = (extraCat?: string) => {
+    const cats = new Set([...(view.bonus?.cats || []), ...sessionCats.current, ...(extraCat ? [extraCat] : [])]);
+    const done = (q: HolidayView['quests'][number]) => questProgress(q.id, q.progress, q.target) >= q.target;
+    const anyDone = view.quests.filter((q) => q.cat === 'any').every(done);
+    return view.quests.every((q) => done(q) || (q.cat !== 'any' && anyDone && !cats.has(q.cat)));
+  };
 
   /** Envoie la réponse au serveur en arrière-plan, dans l'ordre, en respectant l'écart minimal entre deux réponses. */
   const send = (correct: boolean, cat: HolidayCategory, retry: boolean, delta: Pending) => {
@@ -212,11 +253,18 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
     // Correction tout de suite, calculée avec les mêmes règles que le serveur
     const step = remainingMs(view.boostMs, api.receivedAt, Date.now()) > 0 ? 2 : 1;
     const open = view.quests.filter((q) => !q.claimed && (q.cat === 'any' || q.cat === cat) && questProgress(q.id, q.progress, q.target) < q.target);
-    const delta: Pending = { hearts: 0, chances: retrying ? 1 : 0, prog: {} };
+    const delta: Pending = { hearts: 0, chances: retrying ? 1 : 0, prog: {}, bonus: 0 };
     if (correct) for (const q of open) delta.prog[q.id] = step;
     if (!correct && !retrying) delta.hearts = 1;
+    // Pièce bonus (mêmes règles que le serveur) : toutes les quêtes du jour DÉJÀ finies, plafond du jour pas atteint
+    const allDone = questsAllDone(cat);
+    if (correct && !retrying && allDone && view.bonus && view.bonus.today + (pend.bonus || 0) < view.bonus.max) {
+      delta.bonus = view.bonus.perCorrect;
+      setGameBonus((n) => n + view.bonus!.perCorrect);
+    }
     const canRetry = !correct && !retrying && chances > 0 && open.length > 0;
     setPend((p) => addPending(p, delta));
+    if (!retrying) sessionCats.current.add(cat);
     send(correct, cat, retrying, delta);
 
     setPicked(opt);
@@ -232,7 +280,7 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
       const el = contentRef.current;
       if (el) { el.classList.remove('khe-shake-x'); void el.offsetWidth; el.classList.add('khe-shake-x'); }
     }
-    setFeedback({ correct, retry: retrying, canRetry, heartLost: delta.hearts > 0, progressed: open.filter(() => correct).map((q) => q.id) });
+    setFeedback({ correct, retry: retrying, canRetry, heartLost: delta.hearts > 0, progressed: open.filter(() => correct).map((q) => q.id), bonus: delta.bonus || 0 });
     setRetrying(false);
     setPhase('feedback');
   };
@@ -264,6 +312,7 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
     setGame(pickGame(pool, readSeenToday(userId, view.day)));
     setIndex(0);
     setGood(0);
+    setGameBonus(0);
     setCombo(0);
     setFeedback(null);
     setPicked(null);
@@ -337,6 +386,25 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
           {good} bonne{good > 1 ? 's' : ''} réponse{good > 1 ? 's' : ''} sur {played}
         </p>
         {syncNote && <p className="m-0 mt-1 text-xs font-bold text-slate-500 dark:text-slate-400">{syncNote}</p>}
+
+        {/* Pièces bonus : 1 par bonne réponse une fois toutes les quêtes du jour finies (fondateur 2026-12-22) */}
+        {gameBonus > 0 ? (
+          <div className="khe-pop mt-4 w-full max-w-sm rounded-2xl border border-amber-300 bg-amber-50 p-3 dark:border-amber-400/40 dark:bg-amber-400/10" style={{ animationDelay: '.5s' }}>
+            <p className="m-0 text-lg font-black text-amber-800 dark:text-amber-200">+{formatKonanCoins(gameBonus)} bonus</p>
+            <p className="m-0 mt-0.5 text-[12.5px] font-semibold text-amber-900/80 dark:text-amber-100/80">
+              1 pièce par bonne réponse, tes quêtes du jour sont finies.
+              {view.bonus && view.bonus.today + (pend.bonus || 0) >= view.bonus.max ? ` Bonus du jour au maximum (${view.bonus.max}).` : ''}
+            </p>
+          </div>
+        ) : view.bonus?.active && view.bonus.today >= view.bonus.max ? (
+          <p className="m-0 mt-3 max-w-sm text-[13px] font-semibold text-slate-600 dark:text-slate-300">
+            Tu as gagné tout le bonus du jour ({view.bonus.max} pièces). Reviens demain pour de nouvelles quêtes !
+          </p>
+        ) : !questsAllDone() ? (
+          <p className="m-0 mt-3 max-w-sm text-[13px] font-semibold text-slate-600 dark:text-slate-300">
+            Finis toutes tes quêtes du jour : ensuite, chaque bonne réponse te rapporte 1 pièce de plus.
+          </p>
+        ) : null}
 
         {newLantern && (
           <div className="khe-pop mt-4 flex w-full max-w-sm items-center gap-3 rounded-2xl border border-amber-300 bg-amber-50 p-3 text-left dark:border-amber-400/40 dark:bg-amber-400/10" style={{ animationDelay: '.7s' }}>
@@ -462,6 +530,11 @@ export const HolidayQuizSession: React.FC<HolidayQuizSessionProps> = ({ userId, 
             <p className={`m-0 text-xl font-black ${feedback!.correct ? 'text-emerald-800 dark:text-emerald-200' : 'text-rose-800 dark:text-rose-200'}`}>
               {feedback!.correct ? (combo >= 3 ? 'Incroyable !' : 'Bien joué !') : retryUsedWrong ? 'Toujours pas…' : 'Pas tout à fait…'}
             </p>
+            {(feedback!.bonus || 0) > 0 && (
+              <span className="khe-pop inline-flex shrink-0 items-center gap-1 rounded-full border-2 border-amber-300 bg-white px-3 py-1 text-[15px] font-black text-amber-700 dark:border-amber-400/40 dark:bg-amber-400/15 dark:text-amber-200" style={{ animationDelay: '.15s' }}>
+                +{feedback!.bonus} pièce{(feedback!.bonus || 0) > 1 ? 's' : ''}
+              </span>
+            )}
             {feedback!.heartLost && (
               <span className="khe-pop inline-flex shrink-0 items-center gap-1.5 rounded-full border-2 border-rose-300 bg-white px-3 py-1 text-[15px] font-black text-rose-600 dark:border-rose-400/40 dark:bg-rose-500/15 dark:text-rose-200" style={{ animationDelay: '.15s' }}>
                 <BigHeart full size={20} /> −1 vie

@@ -93,6 +93,21 @@ export const SRIT_L1_SUBJECT_IDS: StemSubjectId[] = [
   'lmd_dev_perso',
 ];
 
+/**
+ * SRIT 2 (Licence 2) — 2026-12-22 : 8 matières reçues. OGE, TEF et Développement personnel gardent l'identifiant
+ * de L1 (même matière) mais ont leurs propres leçons de L2 (gradeLevel 'lmd_srit_l2', paquets lmd_srit_l2_*).
+ */
+export const SRIT_L2_SUBJECT_IDS: StemSubjectId[] = [
+  'lmd_bases_donnees',
+  'lmd_filtrage_analogique',
+  'lmd_analyse_3',
+  'lmd_thermodynamique',
+  'lmd_microcontroleur',
+  'lmd_oge',
+  'lmd_tef',
+  'lmd_dev_perso',
+];
+
 export const LMD_TRACKS: LmdTrackDefinition[] = [
   {
     id: 'entd',
@@ -131,6 +146,14 @@ export const LMD_TRACKS: LmdTrackDefinition[] = [
         gradeLevel: 'lmd_srit_l1',
         hasCourses: true,
         subjectIds: SRIT_L1_SUBJECT_IDS,
+      },
+      {
+        level: 'l2',
+        shortLabel: 'L2',
+        fullLabel: 'Licence 2 (L2)',
+        gradeLevel: 'lmd_srit_l2',
+        hasCourses: true,
+        subjectIds: SRIT_L2_SUBJECT_IDS,
       },
     ],
   },

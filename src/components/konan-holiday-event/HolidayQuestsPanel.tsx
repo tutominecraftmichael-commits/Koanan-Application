@@ -72,6 +72,19 @@ export const HolidayQuestsPanel: React.FC<{ view: HolidayView; api: HolidayApi; 
           );
         })}
       </div>
+      {/* Pièces bonus (fondateur 2026-12-22) : 1 par bonne réponse une fois toutes les quêtes du jour finies */}
+      {view.bonus && (
+        <div className={`mt-3 flex items-center gap-2.5 rounded-2xl border-2 p-3 ${view.bonus.active ? 'border-amber-400 bg-amber-50 dark:bg-amber-400/10' : 'border-dashed border-slate-200 dark:border-white/10'}`}>
+          <CoinIcon size={22} />
+          <p className="m-0 text-[13px] font-bold leading-snug text-slate-700 dark:text-slate-200">
+            {view.bonus.active
+              ? view.bonus.today >= view.bonus.max
+                ? `Bonus du jour gagné en entier : ${view.bonus.max} pièces. Bravo !`
+                : `Quêtes finies : chaque bonne réponse te rapporte 1 pièce (${view.bonus.today}/${view.bonus.max} aujourd’hui).`
+              : 'Après toutes tes quêtes du jour : 1 pièce par bonne réponse, jusqu’à 100 par jour.'}
+          </p>
+        </div>
+      )}
     </section>
   );
 };

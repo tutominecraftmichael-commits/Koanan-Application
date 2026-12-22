@@ -17,8 +17,8 @@ import { isSubjectHidden } from './subjectVisibility';
 // Toute lecture des cours doit être précédée de `await loadCurriculumFor(classe, [matières])` ;
 // les scripts de contrôle appellent loadAllCurriculum().
 // ============================================================================
-export type CurriculumLevel = 'seconde' | 'premiere' | 'terminale' | 'lmd_entd_l1' | 'lmd_entd_l2' | 'lmd_srit_l1';
-const LEVELS: CurriculumLevel[] = ['seconde', 'premiere', 'terminale', 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1'];
+export type CurriculumLevel = 'seconde' | 'premiere' | 'terminale' | 'lmd_entd_l1' | 'lmd_entd_l2' | 'lmd_srit_l1' | 'lmd_srit_l2';
+const LEVELS: CurriculumLevel[] = ['seconde', 'premiere', 'terminale', 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1', 'lmd_srit_l2'];
 const SUBJECT_ORDER: StemSubjectId[] = [
   'maths', 'physique_chimie', 'svt', 'francais', 'histoire_geo', 'philosophie',
   'lmd_algorithmique', 'lmd_algebre', 'lmd_analyse', 'lmd_logique_math', 'lmd_stat_descriptive', 'lmd_reseaux',
@@ -30,6 +30,7 @@ const SUBJECT_ORDER: StemSubjectId[] = [
   'lmd_analyse_economique', 'lmd_intro_droit', 'lmd_anglais',
   'lmd_analyse_convexe', 'lmd_droit_penal_affaires', 'lmd_marketing_digital', 'lmd_referencement_web', 'lmd_finances_publiques', 'lmd_environnement_numerique',
   'lmd_management_grh',
+  'lmd_bases_donnees', 'lmd_filtrage_analogique', 'lmd_analyse_3', 'lmd_thermodynamique', 'lmd_microcontroleur',
 ];
 
 type LmdEntdPackKey =
@@ -50,7 +51,17 @@ type LmdEntd2PackKey =
   | 'lmd_entd_l2_finances_publiques'
   | 'lmd_entd_l2_environnement'
   | 'lmd_entd_l2_management_grh';
-type LmdPackKey = LmdEntdPackKey | LmdEntd2PackKey | LmdSritPackKey;
+/** SRIT 2 : un paquet par matière (OGE, TEF et Développement personnel de L2 ont leurs propres paquets). */
+type LmdSrit2PackKey =
+  | 'lmd_srit_l2_bases_donnees'
+  | 'lmd_srit_l2_filtrage'
+  | 'lmd_srit_l2_analyse_3'
+  | 'lmd_srit_l2_thermodynamique'
+  | 'lmd_srit_l2_microcontroleur'
+  | 'lmd_srit_l2_oge'
+  | 'lmd_srit_l2_tef'
+  | 'lmd_srit_l2_dev_perso';
+type LmdPackKey = LmdEntdPackKey | LmdEntd2PackKey | LmdSritPackKey | LmdSrit2PackKey;
 type LyceePackKey = `${'seconde' | 'premiere' | 'terminale'}_${'maths' | 'physique_chimie' | 'svt' | 'francais' | 'histoire_geo' | 'philosophie'}`;
 type PackKey = LyceePackKey | LmdPackKey;
 
@@ -111,6 +122,18 @@ const ENTD2_PACKS: LmdEntd2PackKey[] = [
   'lmd_entd_l2_referencement_web', 'lmd_entd_l2_finances_publiques', 'lmd_entd_l2_environnement',
   'lmd_entd_l2_management_grh',
 ];
+/** SRIT 2 : paquet de chaque matière POUR CETTE CLASSE (lmd_oge, lmd_tef, lmd_dev_perso ont d'autres leçons en L1). */
+const SRIT2_SUBJECT_PACK: Partial<Record<StemSubjectId, LmdSrit2PackKey>> = {
+  lmd_bases_donnees: 'lmd_srit_l2_bases_donnees',
+  lmd_filtrage_analogique: 'lmd_srit_l2_filtrage',
+  lmd_analyse_3: 'lmd_srit_l2_analyse_3',
+  lmd_thermodynamique: 'lmd_srit_l2_thermodynamique',
+  lmd_microcontroleur: 'lmd_srit_l2_microcontroleur',
+  lmd_oge: 'lmd_srit_l2_oge',
+  lmd_tef: 'lmd_srit_l2_tef',
+  lmd_dev_perso: 'lmd_srit_l2_dev_perso',
+};
+const SRIT2_PACKS = Object.values(SRIT2_SUBJECT_PACK) as LmdSrit2PackKey[];
 
 const ALL_PACK_ORDER: PackKey[] = [
   'seconde_maths', 'seconde_physique_chimie', 'seconde_svt', 'seconde_francais', 'seconde_histoire_geo',
@@ -119,6 +142,7 @@ const ALL_PACK_ORDER: PackKey[] = [
   'lmd_entd_l1_maths_info', 'lmd_entd_l1_eco_finance', 'lmd_entd_l1_gestion_droit', 'lmd_entd_l1_comm_bureau',
   ...ENTD2_PACKS,
   'lmd_srit_l1_maths_info', 'lmd_srit_l1_physique_elec', 'lmd_srit_l1_eco_droit_lang',
+  ...SRIT2_PACKS,
 ];
 
 /** Paquets existants (src/data/coursePacks/<niveau>_<matière|groupe>.ts). */
@@ -154,6 +178,14 @@ const PACK_LOADERS: Partial<Record<PackKey, () => Promise<{ CHAPTERS: Curriculum
   lmd_srit_l1_maths_info: () => import('../../data/coursePacks/lmd_srit_l1_maths_info'),
   lmd_srit_l1_physique_elec: () => import('../../data/coursePacks/lmd_srit_l1_physique_elec'),
   lmd_srit_l1_eco_droit_lang: () => import('../../data/coursePacks/lmd_srit_l1_eco_droit_lang'),
+  lmd_srit_l2_bases_donnees: () => import('../../data/coursePacks/lmd_srit_l2_bases_donnees'),
+  lmd_srit_l2_filtrage: () => import('../../data/coursePacks/lmd_srit_l2_filtrage'),
+  lmd_srit_l2_analyse_3: () => import('../../data/coursePacks/lmd_srit_l2_analyse_3'),
+  lmd_srit_l2_thermodynamique: () => import('../../data/coursePacks/lmd_srit_l2_thermodynamique'),
+  lmd_srit_l2_microcontroleur: () => import('../../data/coursePacks/lmd_srit_l2_microcontroleur'),
+  lmd_srit_l2_oge: () => import('../../data/coursePacks/lmd_srit_l2_oge'),
+  lmd_srit_l2_tef: () => import('../../data/coursePacks/lmd_srit_l2_tef'),
+  lmd_srit_l2_dev_perso: () => import('../../data/coursePacks/lmd_srit_l2_dev_perso'),
 };
 // Pays de l'élève (subjectVisibility) : hors Côte d'Ivoire, pas d'Histoire-Géographie du lycée.
 // Sans cours, la matière n'a ni leçons guidées, ni QCM, ni sujet de 2 h (« Cours en préparation »).
@@ -196,6 +228,10 @@ function packKeysFor(gradeLevel?: string | null, subjects?: readonly StemSubject
       .map((s) => LMD_SUBJECT_PACK[s])
       .filter((k): k is LmdPackKey => Boolean(k));
     return [...new Set(keys)];
+  }
+  if (level === 'lmd_srit_l2') {
+    if (!subjects?.length) return [...SRIT2_PACKS];
+    return [...new Set(subjects.map((s) => SRIT2_SUBJECT_PACK[s]).filter((k): k is LmdSrit2PackKey => Boolean(k)))];
   }
   return (subjects?.length ? subjects : SUBJECT_ORDER)
     .map((s) => `${level}_${s}` as PackKey)

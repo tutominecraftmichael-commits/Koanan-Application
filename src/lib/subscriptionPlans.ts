@@ -143,7 +143,7 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     available: true,
     features: [
       { title: 'Ton emploi du temps importé', detail: 'PDF, photo ou texte : 3 imports.' },
-      { title: 'Cours guidés du programme officiel', detail: 'Seconde à Terminale, Licence 1 (ENTD & SRIT) et Licence 2 ENTD : mini-leçons, QCM et rattrapage de tes erreurs.' },
+      { title: 'Cours guidés du programme officiel', detail: 'Seconde à Terminale, Licence 1 et Licence 2 (ENTD & SRIT) : mini-leçons, QCM et rattrapage de tes erreurs.' },
       { title: 'Quêtes du jour et bougie quotidienne', detail: 'Des objectifs de révision chaque jour avec rappels automatiques.' },
       { title: 'KONAN retient tes erreurs', detail: 'Il te les repose au bon moment, dans « Révisions ».' },
       { title: 'Ligue de la semaine', detail: 'Gagne des XP et affronte 30 élèves, de Bronze à Perle.' },
@@ -160,7 +160,7 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     available: true,
     recommended: true,
     features: [
-      { title: 'Préparation aux devoirs (Seconde, Première, Terminale, Licence 1 ENTD et SRIT, Licence 2 ENTD)', detail: 'Séries de 30 questions, sujets de 2 h au format officiel, copie corrigée sur 20.' },
+      { title: 'Préparation aux devoirs (Seconde, Première, Terminale, Licence 1 et Licence 2 ENTD et SRIT)', detail: 'Séries de 30 questions, sujets de 2 h au format officiel, copie corrigée sur 20.' },
       { title: 'Mode « Je ne comprends pas »', detail: 'KONE, le meilleur ami de KONAN, devient ton professeur particulier : il t’explique, te fait faire des exercices et vérifie que tu as compris. Toutes les matières, 30 messages par jour.' },
       { title: 'Méthode Feynman à l’oral', detail: 'Explique ta leçon à voix haute après tes mini-leçons, KONE te corrige : 3 vocaux par jour.' },
       { title: 'Imports d’emploi du temps illimités', detail: 'PDF, photo ou texte, sans limite d’imports.' },

@@ -86,7 +86,11 @@ export async function holidayAction(db, uid, action, body, { admin = false, nowM
       let r;
       if (action === 'holiday_answer') {
         r = applyAnswer(s, { correct: body?.correct === true, cat: String(body?.cat || ''), retry: body?.retry === true }, nowMs);
-        if (!r.error) extra = { outcome: r.outcome };
+        if (!r.error) {
+          extra = { outcome: r.outcome };
+          // Pièce bonus (quêtes du jour toutes finies) : ajoutée au solde
+          if (r.outcome.bonusCoins > 0) { goldDelta = r.outcome.bonusCoins; extra.coinsAwarded = r.outcome.bonusCoins; }
+        }
       } else if (action === 'holiday_claim_quest') {
         r = applyQuestClaim(s, String(body?.questId || ''));
         if (!r.error) { goldDelta = r.coins; extra = { coinsAwarded: r.coins }; }

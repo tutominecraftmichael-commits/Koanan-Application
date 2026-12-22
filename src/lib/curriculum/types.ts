@@ -27,6 +27,7 @@ export type CurriculumGradeLevel =
   | 'lmd_entd_l1'
   | 'lmd_entd_l2'
   | 'lmd_srit_l1'
+  | 'lmd_srit_l2'
   | 'superieur_lmd'
   | 'superieur_bts';
 
@@ -148,6 +149,13 @@ export const GRADE_LEVELS: GradeLevelMeta[] = [
     description: 'Systèmes et Réseaux Informatiques et Télécommunications — Licence 1 (21 matières)',
   },
   {
+    id: 'lmd_srit_l2',
+    label: 'SRIT — Licence 2 (L2)',
+    category: 'superieur',
+    badge: 'SRIT L2',
+    description: 'Systèmes et Réseaux Informatiques et Télécommunications — Licence 2',
+  },
+  {
     id: 'superieur_lmd',
     label: 'Licence Universitaire (LMD)',
     category: 'superieur',
@@ -219,7 +227,13 @@ export type LmdSubjectId =
   | 'lmd_referencement_web'
   | 'lmd_finances_publiques'
   | 'lmd_environnement_numerique'
-  | 'lmd_management_grh';
+  | 'lmd_management_grh'
+  // Lot 9 : SRIT 2 (Licence 2) — 2026-12-22 (OGE, TEF et Développement personnel : mêmes matières qu'en L1, leçons de L2)
+  | 'lmd_bases_donnees'
+  | 'lmd_filtrage_analogique'
+  | 'lmd_analyse_3'
+  | 'lmd_thermodynamique'
+  | 'lmd_microcontroleur';
 
 export type StemSubjectId = LyceeSubjectId | LmdSubjectId;
 
@@ -237,6 +251,12 @@ export const LMD_SUBJECT_IDS: LmdSubjectId[] = [
   // ENTD 2 en tête : « analyse convexe », « droit pénal des affaires », « marketing digital »
   // doivent passer avant « analyse », « droit », « marketing »
   // « management et GRH » (L2) avant « management » (Intro au Management, L1)
+  // SRIT 2 : « analyse 3 » avant « analyse », « électronique analogique et filtrage » avant les électroniques de L1
+  'lmd_analyse_3',
+  'lmd_bases_donnees',
+  'lmd_filtrage_analogique',
+  'lmd_thermodynamique',
+  'lmd_microcontroleur',
   'lmd_management_grh',
   'lmd_analyse_convexe',
   'lmd_droit_penal_affaires',
@@ -993,6 +1013,89 @@ export const STEM_SUBJECTS: Record<StemSubjectId, StemSubjectMeta> = {
       'ressources humaines',
       'grh',
       'mgrh',
+    ],
+  },
+  // ── SRIT 2 (Licence 2) ──
+  lmd_bases_donnees: {
+    id: 'lmd_bases_donnees',
+    name: 'Modélisation des bases de données',
+    color: '#0F766E',
+    iconName: 'Atom',
+    aliases: [
+      'modelisation des bases de donnees',
+      'modelisation de bases de donnees',
+      'modelisation base de donnees',
+      'modelisation bd',
+      'bases de donnees',
+      'base de donnees',
+      'bdd',
+      'mbd',
+      'sgbd',
+      'sql',
+      'merise',
+      '2inf3300',
+    ],
+  },
+  lmd_filtrage_analogique: {
+    id: 'lmd_filtrage_analogique',
+    name: 'Électronique analogique et filtrage',
+    color: '#7C3AED',
+    iconName: 'Atom',
+    aliases: [
+      'electronique analogique et filtrage',
+      'electronique analogique',
+      'filtrage analogique',
+      'filtrage',
+      'filtres',
+      'filtres analogiques',
+      'filtres actifs',
+      'filtres passifs',
+      'traitement analogique du signal',
+      '2phy3301',
+    ],
+  },
+  lmd_analyse_3: {
+    id: 'lmd_analyse_3',
+    name: 'Analyse 3',
+    color: '#1D4ED8',
+    iconName: 'Calculator',
+    aliases: [
+      'analyse 3',
+      'analyse iii',
+      'analyse3',
+      'series numeriques',
+      'series entieres',
+      'suites et series de fonctions',
+      'integrales generalisees',
+    ],
+  },
+  lmd_thermodynamique: {
+    id: 'lmd_thermodynamique',
+    name: 'Thermodynamique',
+    color: '#DC2626',
+    iconName: 'Atom',
+    aliases: [
+      'thermodynamique',
+      'thermo',
+      'thermodynamique generale',
+      'thermique',
+      'transferts thermiques',
+    ],
+  },
+  lmd_microcontroleur: {
+    id: 'lmd_microcontroleur',
+    name: 'Microcontrôleur',
+    color: '#0891B2',
+    iconName: 'Atom',
+    aliases: [
+      'microcontroleur',
+      'microcontroleurs',
+      'micro controleur',
+      'microcontroleur pic',
+      'pic 16f84',
+      'pic16f84',
+      'systemes embarques',
+      'informatique industrielle',
     ],
   },
 };

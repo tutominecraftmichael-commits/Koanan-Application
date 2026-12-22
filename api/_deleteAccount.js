@@ -79,6 +79,8 @@ async function removeFromLeague(db, FieldValue, uid) {
     await leagueCol(db, 'league_groups').doc(String(groupId)).update({ members: FieldValue.arrayRemove(uid) }).catch(() => {});
   }
   await playerRef.delete();
+  // Alerte « … vient de te dépasser » en attente
+  await leagueCol(db, 'league_alerts').doc(uid).delete().catch(() => {});
 }
 
 async function deleteWhere(db, query) {

@@ -6,6 +6,7 @@ import { CalculatorBootIntro } from './CalculatorBootIntro';
 import { CalculatorDisplay } from './CalculatorDisplay';
 import { CalculatorHistorySheet, type CalcHistoryItem } from './CalculatorHistorySheet';
 import { CalculatorKeypad, type CalcMode } from './CalculatorKeypad';
+import { EquationPanel } from './EquationPanel';
 import {
   backspaceDoc,
   cloneDoc,
@@ -583,47 +584,33 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
             <span className="w-3.5 h-3.5 rounded-full bg-[#F87171] group-hover:bg-[#EF4444] shadow-[0_0_10px_rgba(248,113,113,0.65)] ring-2 ring-[#EF4444]/30 block transition-transform group-active:scale-90" />
           </button>
 
-          {/* Sélecteur pilule Standard | f(x) avec indicateur bleu royal coulissant */}
+          {/* Sélecteur pilule Standard | f(x) | Équations (fondateur 2026-12-22 : résoudre les équations du cours) */}
           <div
             role="tablist"
             aria-label="Mode de la calculatrice"
-            className="relative grid grid-cols-2 p-1 rounded-full bg-[#131D36] border border-slate-700/80 min-w-[164px]"
+            className="flex min-w-0 p-1 gap-0.5 rounded-full bg-[#131D36] border border-slate-700/80"
           >
-            <span
-              aria-hidden="true"
-              style={{
-                transform: mode === 'scientific' ? 'translateX(100%)' : 'translateX(0%)',
-              }}
-              className="pointer-events-none absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded-full bg-[#2563EB] shadow-[0_0_12px_rgba(37,99,235,0.55)] transition-transform duration-200 ease-out"
-            />
-            <button
-              type="button"
-              role="tab"
-              aria-selected={mode === 'standard'}
-              onClick={() => {
-                calcSound.switchTab();
-                setMode('standard');
-              }}
-              className={`relative z-10 px-3 py-1 rounded-full text-[11.5px] font-extrabold tracking-tight transition-colors cursor-pointer ${
-                mode === 'standard' ? 'text-white' : 'text-slate-400 hover:text-slate-200'
-              }`}
-            >
-              Standard
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={mode === 'scientific'}
-              onClick={() => {
-                calcSound.switchTab();
-                setMode('scientific');
-              }}
-              className={`relative z-10 px-3 py-1 rounded-full text-[11.5px] font-extrabold tracking-tight transition-colors cursor-pointer ${
-                mode === 'scientific' ? 'text-white' : 'text-slate-400 hover:text-slate-200'
-              }`}
-            >
-              f(x)
-            </button>
+            {([
+              ['standard', 'Standard'],
+              ['scientific', 'f(x)'],
+              ['equations', 'Équations'],
+            ] as const).map(([id, label]) => (
+              <button
+                key={id}
+                type="button"
+                role="tab"
+                aria-selected={mode === id}
+                onClick={() => {
+                  calcSound.switchTab();
+                  setMode(id);
+                }}
+                className={`px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-[11.5px] font-extrabold tracking-tight whitespace-nowrap transition-colors cursor-pointer ${
+                  mode === id ? 'bg-[#2563EB] text-white shadow-[0_0_12px_rgba(37,99,235,0.55)]' : 'text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
           </div>
 
           {/* Haut-parleur blanc ON/OFF + Mascotte Koné sérieux (100 % IMMOBILE) */}
@@ -655,6 +642,10 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
           </div>
         </header>
 
+        {mode === 'equations' ? (
+          <EquationPanel questionPrompt={questionContext?.prompt} />
+        ) : (
+        <>
         {/* ===================================================================
             2. ÉCRAN D'AFFICHAGE MATHÉMATIQUE NATUREL
             =================================================================== */}
@@ -758,6 +749,8 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
           onClear={handleClear}
           onEquals={handleEquals}
         />
+        </>
+        )}
         </div>
 
         {/* Mini-panneau superposé d'historique */}
