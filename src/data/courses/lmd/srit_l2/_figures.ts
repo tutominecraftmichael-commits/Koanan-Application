@@ -205,6 +205,341 @@ export function tables(title: string, caption: string, s: { hauteur?: number; re
   return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
 }
 
+// ============================================================================
+// Électronique : schémas de circuits et diagrammes de Bode (calculés ici)
+// ============================================================================
+
+type Pt = [number, number];
+
+/** Éléments d'un schéma électrique. Les dipôles R, C, L se posent sur un segment horizontal ou vertical a → b. */
+export type ElemCircuit =
+  | { k: 'fil'; pts: Pt[] }
+  | { k: 'R' | 'C' | 'L'; a: Pt; b: Pt; label?: string; /** côté de l'étiquette : 1 = au-dessus / à droite, -1 = en dessous / à gauche */ cote?: 1 | -1 }
+  | { k: 'source'; x: number; y: number; label?: string }
+  | { k: 'masse'; x: number; y: number }
+  | { k: 'noeud'; x: number; y: number }
+  | { k: 'borne'; x: number; y: number }
+  | { k: 'aop'; x: number; y: number; /** entrée « + » en haut (comparateur, trigger non inverseur) */ plusEnHaut?: boolean }
+  | { k: 'tension'; x: number; y1: number; y2: number; label: string; /** étiquette à gauche (défaut) ou à droite */ droite?: boolean }
+  | { k: 'courant'; x: number; y: number; dir: 'd' | 'g' | 'h' | 'b'; label: string }
+  | { k: 'texte'; x: number; y: number; s: string; color?: Couleur; size?: number; bold?: boolean; anchor?: 'start' | 'middle' | 'end' }
+  | { k: 'boite'; x: number; y: number; w: number; h: number; label: string; sub?: string; color?: Couleur };
+
+const FIL = '#1E293B';
+const ETQ = '#4338CA';
+const VOLT = '#B45309';
+
+const ligne = (x1: number, y1: number, x2: number, y2: number, color = FIL, w = 2) =>
+  `<line x1="${n2(x1)}" y1="${n2(y1)}" x2="${n2(x2)}" y2="${n2(y2)}" stroke="${color}" stroke-width="${w}"/>`;
+
+function dipole(e: { k: 'R' | 'C' | 'L'; a: Pt; b: Pt; label?: string; cote?: 1 | -1 }): string {
+  const [ax, ay] = e.a;
+  const [bx, by] = e.b;
+  const horiz = Math.abs(by - ay) < Math.abs(bx - ax);
+  const s = horiz ? Math.sign(bx - ax) : Math.sign(by - ay);
+  const cx = (ax + bx) / 2;
+  const cy = (ay + by) / 2;
+  const demi = e.k === 'C' ? 4 : 18;
+  const out: string[] = [];
+  // fils de part et d'autre du composant
+  if (horiz) {
+    out.push(ligne(ax, ay, cx - s * demi, ay), ligne(cx + s * demi, ay, bx, by));
+  } else {
+    out.push(ligne(ax, ay, ax, cy - s * demi), ligne(bx, cy + s * demi, bx, by));
+  }
+  const c = e.cote ?? 1;
+  if (e.k === 'R') {
+    out.push(horiz
+      ? `<rect x="${n2(cx - 18)}" y="${n2(cy - 7)}" width="36" height="14" fill="#FFFFFF" stroke="${FIL}" stroke-width="2"/>`
+      : `<rect x="${n2(cx - 7)}" y="${n2(cy - 18)}" width="14" height="36" fill="#FFFFFF" stroke="${FIL}" stroke-width="2"/>`);
+  } else if (e.k === 'C') {
+    out.push(horiz
+      ? ligne(cx - 4, cy - 12, cx - 4, cy + 12, FIL, 2.6) + ligne(cx + 4, cy - 12, cx + 4, cy + 12, FIL, 2.6)
+      : ligne(cx - 12, cy - 4, cx + 12, cy - 4, FIL, 2.6) + ligne(cx - 12, cy + 4, cx + 12, cy + 4, FIL, 2.6));
+  } else {
+    // bobine : quatre arceaux
+    const arcs: string[] = [];
+    for (let i = 0; i < 4; i++) {
+      if (horiz) {
+        const x0 = cx - 18 + i * 9;
+        arcs.push(`M${n2(x0)},${n2(cy)} a4.5,4.5 0 0 1 9,0`);
+      } else {
+        const y0 = cy - 18 + i * 9;
+        arcs.push(`M${n2(cx)},${n2(y0)} a4.5,4.5 0 0 1 0,9`);
+      }
+    }
+    out.push(`<path d="${arcs.join(' ')}" fill="none" stroke="${FIL}" stroke-width="2"/>`);
+  }
+  if (e.label) {
+    out.push(horiz
+      ? texte(cx, c === 1 ? cy - 15 : cy + 24, e.label, ETQ, 11.5, { bold: true })
+      : texte(c === 1 ? cx + 16 : cx - 16, cy + 4, e.label, ETQ, 11.5, { bold: true, anchor: c === 1 ? 'start' : 'end' }));
+  }
+  return out.join('');
+}
+
+/** Schéma électrique dessiné par le code (fils, R, C, L, source, masse, AOP, tensions fléchées). */
+export function circuit(title: string, caption: string, s: { largeur?: number; hauteur?: number; elems: ElemCircuit[] }): PointVisualSchema {
+  const W = s.largeur ?? 440;
+  const H = s.hauteur ?? 200;
+  const out = [
+    `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" class="w-full max-w-md mx-auto" font-family="sans-serif">` +
+      `<defs><marker id="kvt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="${VOLT}"/></marker></defs>`,
+  ];
+  for (const e of s.elems) {
+    switch (e.k) {
+      case 'fil':
+        out.push(`<polyline points="${e.pts.map(([x, y]) => `${n2(x)},${n2(y)}`).join(' ')}" fill="none" stroke="${FIL}" stroke-width="2"/>`);
+        break;
+      case 'R':
+      case 'C':
+      case 'L':
+        out.push(dipole(e));
+        break;
+      case 'source':
+        out.push(`<circle cx="${n2(e.x)}" cy="${n2(e.y)}" r="14" fill="#FFFFFF" stroke="${FIL}" stroke-width="2"/>`);
+        out.push(`<path d="M${n2(e.x - 8)},${n2(e.y)} q4,-8 8,0 t8,0" fill="none" stroke="${FIL}" stroke-width="1.8"/>`);
+        if (e.label) out.push(texte(e.x - 20, e.y + 4, e.label, VOLT, 11.5, { bold: true, anchor: 'end' }));
+        break;
+      case 'masse':
+        out.push(ligne(e.x - 11, e.y, e.x + 11, e.y, FIL, 2.2), ligne(e.x - 7, e.y + 4, e.x + 7, e.y + 4, FIL, 2), ligne(e.x - 3, e.y + 8, e.x + 3, e.y + 8, FIL, 2));
+        break;
+      case 'noeud':
+        out.push(`<circle cx="${n2(e.x)}" cy="${n2(e.y)}" r="3" fill="${FIL}"/>`);
+        break;
+      case 'borne':
+        out.push(`<circle cx="${n2(e.x)}" cy="${n2(e.y)}" r="4" fill="#FFFFFF" stroke="${FIL}" stroke-width="2"/>`);
+        break;
+      case 'aop': {
+        const { x, y } = e;
+        out.push(`<polygon points="${n2(x)},${n2(y - 36)} ${n2(x)},${n2(y + 36)} ${n2(x + 62)},${n2(y)}" fill="#EEF2FF" stroke="${FIL}" stroke-width="2"/>`);
+        const haut = e.plusEnHaut ? '+' : '−';
+        const bas = e.plusEnHaut ? '−' : '+';
+        out.push(texte(x + 10, y - 12, haut, FIL, 15, { bold: true }), texte(x + 10, y + 23, bas, FIL, 15, { bold: true }));
+        break;
+      }
+      case 'tension': {
+        out.push(`<line x1="${n2(e.x)}" y1="${n2(e.y1)}" x2="${n2(e.x)}" y2="${n2(e.y2)}" stroke="${VOLT}" stroke-width="1.8" marker-end="url(#kvt)"/>`);
+        const ym = (e.y1 + e.y2) / 2 + 4;
+        out.push(texte(e.droite ? e.x + 7 : e.x - 7, ym, e.label, VOLT, 12, { bold: true, anchor: e.droite ? 'start' : 'end' }));
+        break;
+      }
+      case 'courant': {
+        const d = { d: [1, 0], g: [-1, 0], h: [0, -1], b: [0, 1] }[e.dir];
+        const [x1, y1, x2, y2] = [e.x - d[0] * 9, e.y - d[1] * 9, e.x + d[0] * 9, e.y + d[1] * 9];
+        out.push(`<line x1="${n2(x1)}" y1="${n2(y1)}" x2="${n2(x2)}" y2="${n2(y2)}" stroke="${VOLT}" stroke-width="2" marker-end="url(#kvt)"/>`);
+        out.push(d[0] ? texte(e.x, e.y - 8, e.label, VOLT, 11.5, { bold: true }) : texte(e.x + 9, e.y + 4, e.label, VOLT, 11.5, { bold: true, anchor: 'start' }));
+        break;
+      }
+      case 'texte':
+        out.push(texte(e.x, e.y, e.s, e.color ? INK[e.color] : FIL, e.size ?? 11, { bold: e.bold, anchor: e.anchor }));
+        break;
+      case 'boite': {
+        const c = e.color || 'violet';
+        out.push(`<rect x="${n2(e.x - e.w / 2)}" y="${n2(e.y - e.h / 2)}" width="${n2(e.w)}" height="${n2(e.h)}" rx="8" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="2"/>`);
+        out.push(texte(e.x, e.sub ? e.y - 2 : e.y + 4, e.label, INK[c], 12, { bold: true }));
+        if (e.sub) out.push(texte(e.x, e.y + 14, e.sub, '#334155', 10.5));
+        break;
+      }
+    }
+  }
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+// ---- Nombres complexes (pour calculer les diagrammes de Bode) ----
+export type Cx = [number, number];
+export const cx = (re: number, im = 0): Cx => [re, im];
+export const cAdd = (a: Cx, b: Cx): Cx => [a[0] + b[0], a[1] + b[1]];
+export const cMul = (a: Cx, b: Cx): Cx => [a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0]];
+export const cDiv = (a: Cx, b: Cx): Cx => {
+  const d = b[0] * b[0] + b[1] * b[1];
+  return [(a[0] * b[0] + a[1] * b[1]) / d, (a[1] * b[0] - a[0] * b[1]) / d];
+};
+
+/** Fonctions de transfert usuelles en variable réduite x = f / f0. */
+export const TRANSFERT = {
+  pb1: (x: number): Cx => cDiv(cx(1), cx(1, x)),
+  ph1: (x: number): Cx => cDiv(cx(0, x), cx(1, x)),
+  pb2: (m: number) => (x: number): Cx => cDiv(cx(1), cx(1 - x * x, 2 * m * x)),
+  ph2: (m: number) => (x: number): Cx => cDiv(cx(-x * x), cx(1 - x * x, 2 * m * x)),
+  bp2: (Q: number) => (x: number): Cx => cDiv(cx(1), cx(1, Q * (x - 1 / x))),
+};
+
+export interface BodeSpec {
+  /** H en variable réduite x = f / f0. */
+  H: (x: number) => Cx;
+  /** Décades affichées, en log10(x) : [-2, 2] par défaut. */
+  decades?: [number, number];
+  gain?: { min: number; max: number; pas: number };
+  /** Phase en degrés ; omise = pas de panneau de phase. */
+  phase?: { min: number; max: number; pas: number };
+  /** Asymptotes en (log10 x, valeur). */
+  asymGain?: Pt[][];
+  asymPhase?: Pt[][];
+  /** Lignes verticales pointillées (log10 x) avec étiquette. */
+  reperes?: { lx: number; label: string }[];
+  /** Points remarquables. */
+  points?: { lx: number; v: number; label: string; panneau?: 'gain' | 'phase'; dx?: number; dy?: number }[];
+  /** Étiquette sous chaque décade entière (par défaut f0/100, f0/10, f0, 10 f0, 100 f0). */
+  etiquette?: (d: number) => string;
+  /** Décalage de phase (−180 pour un montage inverseur, par exemple). */
+  decalagePhase?: number;
+  /** Nom de la fréquence de référence dans les étiquettes par défaut. */
+  f0?: string;
+  /** Autres courbes de gain superposées (comparaisons), avec leur légende. */
+  autres?: { H: (x: number) => Cx; color: Couleur; label: string }[];
+  /** Légende de la courbe principale (bleue). */
+  legende?: string;
+}
+
+/** Diagramme de Bode (gain en dB et, si demandé, phase en degrés) calculé à partir de H(x). */
+export function bode(title: string, caption: string, s: BodeSpec): PointVisualSchema {
+  const W = 440;
+  const [d0, d1] = s.decades ?? [-2, 2];
+  const g = s.gain ?? { min: -40, max: 5, pas: 10 };
+  const ml = 44;
+  const mr = 24;
+  const hG = 150;
+  const hP = s.phase ? 120 : 0;
+  const gap = s.phase ? 34 : 0;
+  const top = 12;
+  const H = top + hG + 26 + gap + hP + (s.phase ? 26 : 0);
+  const X = (lx: number) => ml + ((lx - d0) / (d1 - d0)) * (W - ml - mr);
+  const f0 = s.f0 ?? 'f₀';
+  const etq =
+    s.etiquette ??
+    ((d: number) => (d === 0 ? f0 : d < 0 ? `${f0}/${10 ** -d}` : `${10 ** d}${f0}`));
+  const out = [svgOpen(W, H)];
+
+  const panneau = (y0: number, h: number, min: number, max: number, pas: number, unite: string) => {
+    const Y = (v: number) => y0 + ((max - v) / (max - min)) * h;
+    out.push(`<rect x="${ml}" y="${y0}" width="${W - ml - mr}" height="${h}" fill="#FFFFFF" stroke="#CBD5E1"/>`);
+    for (let d = Math.ceil(d0); d <= d1; d++) {
+      for (let k = 2; k <= 9 && d < d1; k++) {
+        const lx = d + Math.log10(k);
+        if (lx < d1) out.push(ligne(X(lx), y0, X(lx), y0 + h, '#F1F5F9', 1));
+      }
+      out.push(ligne(X(d), y0, X(d), y0 + h, '#CBD5E1', 1));
+    }
+    const v0 = Math.ceil(min / pas) * pas;
+    for (let v = v0; v <= max + 1e-9; v += pas) {
+      out.push(ligne(ml, Y(v), W - mr, Y(v), v === 0 ? '#94A3B8' : '#E2E8F0', 1));
+      out.push(texte(ml - 4, Y(v) + 3.5, `${v}`, '#475569', 9.5, { anchor: 'end' }));
+    }
+    out.push(texte(ml - 4, y0 - 2, unite, '#475569', 9.5, { anchor: 'end', bold: true }));
+    for (let d = Math.ceil(d0); d <= d1; d++) out.push(texte(X(d), y0 + h + 13, etq(d), '#475569', 9.5));
+    return Y;
+  };
+
+  const echant = Array.from({ length: 241 }, (_, i) => d0 + ((d1 - d0) * i) / 240);
+  const clip = (y: number, y0: number, h: number) => Math.min(y0 + h, Math.max(y0, y));
+
+  // Gain
+  const yG0 = top;
+  const YG = panneau(yG0, hG, g.min, g.max, g.pas, 'dB');
+  for (const r of s.reperes || []) {
+    out.push(`<line x1="${n2(X(r.lx))}" y1="${yG0}" x2="${n2(X(r.lx))}" y2="${yG0 + hG}" stroke="#7C3AED" stroke-width="1.2" stroke-dasharray="4 3"/>`);
+  }
+  for (const a of s.asymGain || []) {
+    out.push(`<polyline points="${a.map(([lx, v]) => `${n2(X(lx))},${n2(clip(YG(v), yG0, hG))}`).join(' ')}" fill="none" stroke="#EA580C" stroke-width="1.6" stroke-dasharray="6 4"/>`);
+  }
+  const ptsG = echant.map((lx) => {
+    const [re, im] = s.H(10 ** lx);
+    return `${n2(X(lx))},${n2(clip(YG(20 * Math.log10(Math.hypot(re, im))), yG0, hG))}`;
+  });
+  out.push(`<polyline points="${ptsG.join(' ')}" fill="none" stroke="#2563EB" stroke-width="2.4"/>`);
+  (s.autres || []).forEach((c) => {
+    const pts = echant.map((lx) => {
+      const [re, im] = c.H(10 ** lx);
+      return `${n2(X(lx))},${n2(clip(YG(20 * Math.log10(Math.hypot(re, im))), yG0, hG))}`;
+    });
+    out.push(`<polyline points="${pts.join(' ')}" fill="none" stroke="${INK[c.color]}" stroke-width="2.2"/>`);
+  });
+  if (s.legende || s.autres?.length) {
+    const items = [{ label: s.legende || '', color: '#2563EB' }, ...(s.autres || []).map((c) => ({ label: c.label, color: INK[c.color] }))].filter((it) => it.label);
+    items.forEach((it, i) => {
+      const y = yG0 + 14 + i * 14;
+      out.push(ligne(W - mr - 100, y - 4, W - mr - 86, y - 4, it.color, 2.6));
+      out.push(texte(W - mr - 82, y, it.label, it.color, 10, { anchor: 'start', bold: true }));
+    });
+  }
+
+  // Phase
+  let YP: ((v: number) => number) | null = null;
+  const yP0 = top + hG + 26 + gap;
+  if (s.phase) {
+    YP = panneau(yP0, hP, s.phase.min, s.phase.max, s.phase.pas, '°');
+    for (const r of s.reperes || []) {
+      out.push(`<line x1="${n2(X(r.lx))}" y1="${yP0}" x2="${n2(X(r.lx))}" y2="${yP0 + hP}" stroke="#7C3AED" stroke-width="1.2" stroke-dasharray="4 3"/>`);
+    }
+    for (const a of s.asymPhase || []) {
+      out.push(`<polyline points="${a.map(([lx, v]) => `${n2(X(lx))},${n2(clip(YP!(v), yP0, hP))}`).join(' ')}" fill="none" stroke="#EA580C" stroke-width="1.6" stroke-dasharray="6 4"/>`);
+    }
+    let prev: number | null = null;
+    const ptsP = echant.map((lx) => {
+      const [re, im] = s.H(10 ** lx);
+      let ph = (Math.atan2(im, re) * 180) / Math.PI + (s.decalagePhase ?? 0);
+      if (prev !== null) {
+        while (ph - prev > 180) ph -= 360;
+        while (ph - prev < -180) ph += 360;
+      }
+      prev = ph;
+      return `${n2(X(lx))},${n2(clip(YP!(ph), yP0, hP))}`;
+    });
+    out.push(`<polyline points="${ptsP.join(' ')}" fill="none" stroke="#16A34A" stroke-width="2.4"/>`);
+  }
+  for (const r of s.reperes || []) out.push(texte(X(r.lx) + 4, yG0 + 12, r.label, '#7C3AED', 10, { anchor: 'start', bold: true }));
+  for (const p of s.points || []) {
+    const Yf = p.panneau === 'phase' && YP ? YP : YG;
+    const px = X(p.lx);
+    const py = Yf(p.v);
+    out.push(`<circle cx="${n2(px)}" cy="${n2(py)}" r="3.6" fill="#DC2626"/>`);
+    out.push(texte(px + (p.dx ?? 6), py + (p.dy ?? -6), p.label, '#DC2626', 10, { anchor: 'start', bold: true }));
+  }
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Les quatre familles de filtres : gain linéaire (0 à 1) en fonction de f (échelle log), courbe réelle et gabarit idéal. */
+export function familles(title: string, caption: string): PointVisualSchema {
+  const W = 440;
+  const H = 300;
+  const out = [svgOpen(W, H)];
+  const cases: { nom: string; H: (x: number) => Cx; ideal: Pt[]; color: string }[] = [
+    { nom: 'Passe-bas', H: TRANSFERT.pb2(0.707), ideal: [[-1.5, 1], [0, 1], [0, 0], [1.5, 0]], color: '#2563EB' },
+    { nom: 'Passe-haut', H: TRANSFERT.ph2(0.707), ideal: [[-1.5, 0], [0, 0], [0, 1], [1.5, 1]], color: '#7C3AED' },
+    { nom: 'Passe-bande', H: TRANSFERT.bp2(2), ideal: [[-1.5, 0], [-0.25, 0], [-0.25, 1], [0.25, 1], [0.25, 0], [1.5, 0]], color: '#16A34A' },
+    {
+      nom: 'Coupe-bande',
+      H: (x: number) => cDiv(cx(1 - x * x), cx(1 - x * x, x / 2)),
+      ideal: [[-1.5, 1], [-0.25, 1], [-0.25, 0], [0.25, 0], [0.25, 1], [1.5, 1]],
+      color: '#EA580C',
+    },
+  ];
+  cases.forEach((c, i) => {
+    const ox = i % 2 === 0 ? 30 : 245;
+    const oy = i < 2 ? 30 : 170;
+    const w = 180;
+    const h = 90;
+    const X = (lx: number) => ox + ((lx + 1.5) / 3) * w;
+    const Y = (v: number) => oy + h - v * h;
+    out.push(texte(ox + w / 2, oy - 10, c.nom, c.color, 12, { bold: true }));
+    out.push(ligne(ox, oy + h, ox + w + 6, oy + h, '#64748B', 1.4), ligne(ox, oy + h, ox, oy - 4, '#64748B', 1.4));
+    out.push(texte(ox - 4, oy + 4, 'G', '#64748B', 10, { anchor: 'end' }), texte(ox + w + 6, oy + h + 12, 'f', '#64748B', 10, { anchor: 'end' }));
+    out.push(`<polyline points="${c.ideal.map(([lx, v]) => `${n2(X(lx))},${n2(Y(v * 0.92))}`).join(' ')}" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="5 3"/>`);
+    const pts = Array.from({ length: 161 }, (_, k) => {
+      const lx = -1.5 + (3 * k) / 160;
+      const [re, im] = c.H(10 ** lx);
+      return `${n2(X(lx))},${n2(Y(Math.min(1.08, Math.hypot(re, im)) * 0.92))}`;
+    });
+    out.push(`<polyline points="${pts.join(' ')}" fill="none" stroke="${c.color}" stroke-width="2.4"/>`);
+  });
+  out.push(texte(W / 2, H - 6, 'pointillés : gabarit idéal ; trait plein : filtre réel', '#475569', 10));
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
 /** Une relation en extension (ses lignes), affichée en tableau. Pas de « _ » dans les cellules (indice mathématique). */
 export const relation = (title: string, caption: string, headers: string[], rows: (string | number)[][]): PointVisualSchema => ({
   type: 'custom_svg',
