@@ -34,6 +34,7 @@ export const EXAM_PREP_GRADES = [
   'lmd_entd_l1',
   'lmd_entd_l2',
   'lmd_srit_l1',
+  'lmd_srit_l2',
 ] as const;
 
 /**
@@ -127,7 +128,9 @@ export function examSubjectKeyOf(subject: Pick<Subject, 'examSubjectKey'> & { na
   const lmdEntd2 = matchSubjectToStemCurriculum(subject.name, 'lmd_entd_l2');
   if (lmdEntd2.isStemSubject && lmdEntd2.stemSubjectId) return lmdEntd2.stemSubjectId;
   const lmdSrit = matchSubjectToStemCurriculum(subject.name, 'lmd_srit_l1');
-  return lmdSrit.isStemSubject ? lmdSrit.stemSubjectId : undefined;
+  if (lmdSrit.isStemSubject && lmdSrit.stemSubjectId) return lmdSrit.stemSubjectId;
+  const lmdSrit2 = matchSubjectToStemCurriculum(subject.name, 'lmd_srit_l2');
+  return lmdSrit2.isStemSubject ? lmdSrit2.stemSubjectId : undefined;
 }
 
 export function examPrepModeFor(

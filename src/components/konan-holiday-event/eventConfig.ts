@@ -80,10 +80,10 @@ export const isFrameId = (v: unknown): v is ProfileFrameId => typeof v === 'stri
 /** Matières qui comptent pour la quête Maths ou Physique-Chimie (liste exacte, pas de devinette sur le nom). */
 const MATHS_SUBJECTS = new Set<string>([
   'maths', 'lmd_algebre', 'lmd_analyse', 'lmd_logique_math', 'lmd_stat_descriptive',
-  'lmd_structures_algebriques', 'lmd_geometrie_diff', 'lmd_analyse_convexe',
+  'lmd_structures_algebriques', 'lmd_geometrie_diff', 'lmd_analyse_convexe', 'lmd_analyse_3',
 ]);
 const PC_SUBJECTS = new Set<string>([
-  'physique_chimie', 'lmd_optique_geometrique', 'lmd_electrostatique', 'lmd_electrocinetique', 'lmd_mecanique_point',
+  'physique_chimie', 'lmd_optique_geometrique', 'lmd_electrostatique', 'lmd_electrocinetique', 'lmd_mecanique_point', 'lmd_thermodynamique', 'lmd_filtrage_analogique',
 ]);
 
 export function categoryOfSubject(subjectId: StemSubjectId | string): HolidayCategory {

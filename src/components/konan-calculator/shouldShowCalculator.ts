@@ -61,10 +61,14 @@ const ALWAYS_CALC_SUBJECTS = new Set([
   'lmd_electronique_fondamentale',
   'lmd_electronique_numerique',
   'lmd_mecanique_point',
+  'lmd_filtrage_analogique',
+  'lmd_analyse_3',
+  'lmd_thermodynamique',
+  'lmd_microcontroleur',
 ]);
 
 const TEXTUAL_NAME_RE = /\b(droit\s+p[ée]nal|droit\s+num[ée]rique|introduction\s+au\s+droit|philosophie|fran[çc]ais|anglais|litt[ée]rature|[ée]criture\s+cr[ée]ative)\b/i;
-const STEM_NAME_RE = /\b(math[ée]matiques|maths|physique|chimie|alg[èe]bre|analyse\s+convexe|analyse\s+2|statistiques?|probabilit[ée]s?|[ée]lectrostatique|[ée]lectrocin[ée]tique|optique\s+g[ée]om[ée]trique|m[ée]canique)\b/i;
+const STEM_NAME_RE = /\b(math[ée]matiques|maths|physique|chimie|alg[èe]bre|analyse\s+convexe|analyse\s+[23]|thermodynamique|filtrage|statistiques?|probabilit[ée]s?|[ée]lectrostatique|[ée]lectrocin[ée]tique|optique\s+g[ée]om[ée]trique|m[ée]canique)\b/i;
 
 /** Indices forts de calcul dans l'énoncé ou les propositions. */
 const CALC_VERB_OR_CONCEPT_RE = /\b(calcul(?:er|ez|e)|d[ée]termin(?:er|ez|e)\s+la\s+valeur|r[ée]soudre|combien|quantit[ée]|pression|concentration|amplitude|densit[ée]|d[ée]bit|IMC|quelle\s+est\s+(?:la\s+valeur|la\s+similarit[ée]|la\s+moyenne|la\s+probabilit[ée]|la\s+variance|la\s+d[ée]riv[ée]e|la\s+limite|la\s+norme|la\s+distance|la\s+part|la\s+marge|la\s+rentabilit[ée])|quel\s+est\s+(?:le\s+montant|le\s+taux|le\s+taux\s+de|le\s+co[ûu]t|le\s+r[ée]sultat|le\s+score|le\s+chiffre\s+d['’]affaires|le\s+b[ée]n[ée]fice|le\s+CTR|le\s+CPC|le\s+CPA|le\s+CPM|le\s+ROI|le\s+ROAS|le\s+solde)|pourcentage|probabilit[ée]|moyenne|[ée]cart[-\s]type|fraction|produit\s+scalaire|similarit[ée]\s+cosinus|[ée]quation|cos\s*\(|sin\s*\(|tan\s*\(|ln\s*\(|log\s*\()\b/i;
