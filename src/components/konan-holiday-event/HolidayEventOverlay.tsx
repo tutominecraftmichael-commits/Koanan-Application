@@ -67,7 +67,7 @@ const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: s
           ? 'Chemin terminé : le cadre Noël animé et le titre « Lumière des Fêtes » sont à toi pour toujours.'
           : todayLit
             ? 'Lanterne du jour allumée. Reviens demain pour la suivante !'
-            : 'Réussis le Défi du jour (10 bonnes réponses) pour allumer la lanterne d’aujourd’hui. Au bout : un cadre et un titre de profil exclusifs.'}
+            : 'Réussis le Défi du jour (20 bonnes réponses) pour allumer la lanterne d’aujourd’hui. Au bout : un cadre et un titre de profil exclusifs.'}
       </p>
 
       <div className="relative mt-4 flex items-end justify-between">

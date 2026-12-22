@@ -5,7 +5,7 @@
 import assert from 'node:assert/strict';
 import {
   applyAnswer, applyEquip, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim, COSMETICS, normalizeCosmetics, PATH_REWARDS, slotOf,
-  HEART_MS, heartsFullAtOf, LANTERNS_FOR_FRAME, LOGIN_REWARDS, MAX_HEARTS, MIN_ANSWER_GAP_MS, normalizeState, phaseOf, questsOfDay, SHOP,
+  HEART_MS, heartsFullAtOf, allQuestsDone, BONUS_MAX_PER_DAY, publicView, LANTERNS_FOR_FRAME, LOGIN_REWARDS, MAX_HEARTS, MIN_ANSWER_GAP_MS, normalizeState, phaseOf, questsOfDay, SHOP,
 } from '../api/_holidayRules.js';
 import { __test as cronTest } from '../api/cron-notifications.js';
 const { holidayHeartsPlan } = cronTest;
@@ -96,12 +96,53 @@ test('boost ×2 : double la progression des quêtes', () => {
 
 test('quête finie → réclamée une seule fois ; lanterne du jour allumée', () => {
   let s = normalizeState(null, '2026-12-22', T0);
-  for (let i = 0; i < 10; i++) s = answer(s, true, 'other', T0 + i * gap).state;
+  for (let i = 0; i < 19; i++) s = answer(s, true, 'other', T0 + i * gap).state;
+  assert.deepEqual(s.lanterns, [], '20 bonnes réponses pour la lanterne (fondateur 2026-12-22)');
+  s = answer(s, true, 'other', T0 + 19 * gap).state;
   assert.deepEqual(s.lanterns, ['2026-12-22']);
   const c = applyQuestClaim(s, 'any_10');
   assert.equal(c.coins, 120);
   assert.equal(applyQuestClaim(c.state, 'any_10').error, 'ALREADY_CLAIMED');
   assert.equal(applyQuestClaim(s, 'maths_5').error, 'NOT_DONE');
+});
+
+test('quêtes difficiles (8 maths, 6 PC, 20 toutes, 10 à Noël) puis 1 pièce bonus par bonne réponse, 100 par jour', () => {
+  assert.deepEqual(questsOfDay('2026-12-25').map((q) => [q.id, q.target]), [['maths_5', 8], ['pc_4', 6], ['any_10', 20], ['xmas_5', 10]]);
+  let s = normalizeState(null, '2026-12-22', T0);
+  let t = T0;
+  const step = (correct, cat) => { t += gap; const r = answer(s, correct, cat, t); s = r.state; return r.outcome; };
+  // Tant qu'une quête n'est pas finie : aucune pièce bonus
+  for (let i = 0; i < 8; i++) assert.equal(step(true, 'maths').bonusCoins, 0);
+  for (let i = 0; i < 6; i++) assert.equal(step(true, 'pc').bonusCoins, 0);
+  for (let i = 0; i < 5; i++) assert.equal(step(true, 'other').bonusCoins, 0);
+  assert.equal(allQuestsDone(s), false);
+  assert.equal(step(true, 'other').bonusCoins, 0, 'la réponse qui finit la dernière quête ne donne pas de bonus');
+  assert.equal(allQuestsDone(s), true);
+  // Ensuite : 1 pièce par bonne réponse, rien pour une erreur
+  assert.equal(step(true, 'other').bonusCoins, 1);
+  assert.equal(step(false, 'other').bonusCoins, undefined);
+  s = { ...s, hearts: MAX_HEARTS };
+  for (let i = 0; i < 120; i++) step(true, 'maths');
+  assert.equal(s.bonusToday, BONUS_MAX_PER_DAY);
+  assert.equal(step(true, 'maths').bonusCoins, 0);
+  assert.equal(publicView(s, { day: '2026-12-22', gold: 0, frames: normalizeCosmetics(null), nowMs: t, preview: false }).bonus.active, true);
+  // Lendemain : remis à zéro
+  const next = normalizeState(s, '2026-12-23', t + 60_000);
+  assert.equal(next.bonusToday, 0);
+  assert.equal(allQuestsDone(next), false);
+});
+
+test('bonus : une classe sans Physique-Chimie n’est pas bloquée par la quête PC', () => {
+  let s = normalizeState(null, '2026-12-22', T0);
+  let t = T0;
+  const step = (cat) => { t += gap; const r = answer(s, true, cat, t); s = r.state; return r.outcome; };
+  for (let i = 0; i < 8; i++) step('maths');
+  for (let i = 0; i < 12; i++) step('other');
+  assert.equal(allQuestsDone(s), true, 'aucune question de PC reçue : la quête PC ne compte pas');
+  assert.equal(step('other').bonusCoins, 1);
+  // Dès qu'une question de PC sort, la quête PC redevient nécessaire
+  assert.equal(step('pc').bonusCoins, 0);
+  assert.equal(allQuestsDone(s), false);
 });
 
 test('cadeaux J1 → J7 croissants, un par jour, jours manqués sans pénalité', () => {

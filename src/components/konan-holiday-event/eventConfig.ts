@@ -31,11 +31,11 @@ export function formatKonanCoins(amount: number): string {
 
 /** Quêtes du jour : libellés (les objectifs et récompenses viennent du serveur). */
 export const QUEST_LABELS: Record<string, string> = {
-  maths_5: 'Réussis 5 questions de Mathématiques',
-  pc_4: 'Réussis 4 questions de Physique-Chimie',
-  any_10: 'Réussis 10 questions, toutes matières',
-  xmas_5: 'Quête de Noël : réussis 5 questions',
-  ny_5: 'Quête du Nouvel An : réussis 5 questions',
+  maths_5: 'Réussis 8 questions de Mathématiques',
+  pc_4: 'Réussis 6 questions de Physique-Chimie',
+  any_10: 'Réussis 20 questions, toutes matières',
+  xmas_5: 'Quête de Noël : réussis 10 questions',
+  ny_5: 'Quête du Nouvel An : réussis 10 questions',
 };
 
 export const SHOP_LABELS: Record<HolidayShopItemId, { title: string; description: string }> = {
@@ -124,6 +124,8 @@ export interface HolidayView {
   /** Récompenses de profil possédées (cadres, titres, fonds) et portées dans chaque emplacement. */
   frames: { owned: ProfileCosmeticId[]; equipped: ProfileFrameId | null; title?: ProfileTitleId | null; background?: ProfileBackgroundId | null };
   prices: Record<HolidayShopItemId, number>;
+  /** Pièces bonus : 1 par bonne réponse une fois toutes les quêtes du jour finies (plafond par jour). */
+  bonus?: { active: boolean; today: number; max: number; perCorrect: number; cats?: string[] };
 }
 
 export const HOLIDAY_ERRORS: Record<string, string> = {

@@ -501,11 +501,11 @@ const GREETING_END_HOUR = 21;
 export const HOLIDAY_GREETINGS = {
   '2026-12-25': {
     title: 'Joyeux Noël de la part de KONAN !',
-    body: 'Ta quête de Noël t’attend dans l’Événement : 5 bonnes réponses = 150 Pièces KONAN. Aujourd’hui seulement !',
+    body: 'Ta quête de Noël t’attend dans l’Événement : 10 bonnes réponses = 150 Pièces KONAN. Aujourd’hui seulement !',
   },
   '2027-01-01': {
     title: 'Bonne année 2027 !',
-    body: 'KONAN te souhaite une belle année. Quête du Nouvel An : 5 bonnes réponses = 150 Pièces KONAN, aujourd’hui seulement.',
+    body: 'KONAN te souhaite une belle année. Quête du Nouvel An : 10 bonnes réponses = 150 Pièces KONAN, aujourd’hui seulement.',
   },
 };
 
