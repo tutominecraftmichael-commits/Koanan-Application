@@ -429,8 +429,66 @@ async function examReminders(db, nowMs) {
   return { sent, due: due.length };
 }
 
+/**
+ * Événement Fêtes : « Tes vies sont rechargées » (fondateur 2026-12-22). Le serveur de l'événement range
+ * l'heure des vies pleines dans holiday_event_2026/{uid}.heartsFullAt. Une seule par jour et par élève ;
+ * entre 22 h et 7 h (heure de son téléphone), elle attend 7 h. En retard de plus de 30 min : abandonnée.
+ */
+const HEARTS_STALE_MS = 30 * 60000;
+export function holidayHeartsPlan(doc, tz, nowMs) {
+  const fullAt = Number(doc?.heartsFullAt) || 0;
+  if (!fullAt || fullAt > nowMs) return { action: 'wait' };
+  if (nowMs - fullAt > HEARTS_STALE_MS) return { action: 'drop' };
+  const today = ymdIn(new Date(nowMs), tz);
+  if (doc?.heartsNotifiedDay === today) return { action: 'drop' };
+  const hour = hourIn(new Date(nowMs), tz);
+  if (hour >= 22 || hour < 7) {
+    // Nuit : reportée à 7 h (heure du téléphone), à la minute près
+    const minute = new Date(nowMs).getUTCMinutes(); // fuseaux à l'heure pleine (Afrique de l'Ouest, Europe)
+    const hoursLeft = (7 - hour + 24) % 24;
+    return { action: 'defer', at: nowMs + hoursLeft * 3600000 - minute * 60000 };
+  }
+  return { action: 'send', day: today };
+}
+
+async function holidayHeartReminders(db, nowMs) {
+  const { isEventDay, serverDay } = await import('./_holidayRules.js');
+  if (!isEventDay(serverDay(nowMs))) return { sent: 0 };
+  const snap = await db.collection('holiday_event_2026')
+    .where('heartsFullAt', '<=', nowMs)
+    .limit(200)
+    .get();
+  const docs = snap.docs.filter((d) => !d.id.includes('__')); // jamais l'état simulé de l'admin
+  if (!docs.length) return { sent: 0 };
+  const people = await loadUsers(db, docs.map((d) => d.id));
+  let sent = 0;
+  await Promise.all(docs.map(async (d) => {
+    const person = people.get(d.id) || {};
+    const plan = holidayHeartsPlan(d.data(), person.device?.timezone || DEFAULT_TIMEZONE, nowMs);
+    if (plan.action === 'wait') return;
+    if (plan.action === 'defer') { await d.ref.update({ heartsFullAt: plan.at }); return; }
+    // Marqué d'abord : un passage du cron qui se croise avec celui-ci n'envoie pas en double
+    await d.ref.update(plan.action === 'send' ? { heartsFullAt: null, heartsNotifiedDay: plan.day } : { heartsFullAt: null });
+    if (plan.action !== 'send') return;
+    const subs = subscriptionsOf(person.device);
+    if (!subs.length) return;
+    const payload = JSON.stringify({
+      title: 'Tes vies sont rechargées !',
+      body: '5 vies sur 5 : reviens finir tes quêtes des Fêtes et allumer ta lanterne du jour.',
+      icon: '/icons/konan-notif-192.png',
+      badge: '/icons/konan-badge-96.png',
+      tag: 'konan-fetes-vies',
+      data: { url: '/', kind: 'holiday_hearts' },
+    });
+    const result = await sendToDevices(subs, payload);
+    await removeDeadSubscriptions(db, d.id, result.dead);
+    sent += result.delivered > 0 ? 1 : 0;
+  }));
+  return { sent, due: docs.length };
+}
+
 /** Fonctions internes exposées pour les tests à blanc (aucun accès réseau). */
-export const __test = { checkEnvelope, subscriptionsOf, planTierOf, nextWeekEnvelope, dueExamReminder, dailyReminderProgress };
+export const __test = { checkEnvelope, subscriptionsOf, planTierOf, nextWeekEnvelope, dueExamReminder, dailyReminderProgress, holidayHeartsPlan };
 
 // ---------------------------------------------------------------------------
 // Route
@@ -623,6 +681,14 @@ export default async function handler(req, res) {
       if (exams.sent) stats.examReminders = exams;
     } catch (e) {
       stats.examError = String(e?.message || e).slice(0, 120);
+    }
+
+    // Événement Fêtes : « Tes vies sont rechargées » (une par jour au plus, jamais la nuit)
+    try {
+      const hearts = await holidayHeartReminders(db, nowMs);
+      if (hearts.due) stats.holidayHearts = hearts;
+    } catch (e) {
+      stats.holidayHeartsError = String(e?.message || e).slice(0, 120);
     }
 
     // Bilan de la semaine aux parents par e-mail (dimanche 18 h, parents qui ont accepté seulement)

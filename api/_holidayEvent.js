@@ -26,7 +26,7 @@ import { FieldValue } from 'firebase-admin/firestore';
 import { leagueCol } from './_leagueRules.js';
 import { INITIAL_GOLD } from './_quests.js';
 import {
-  applyAnswer, applyEquip, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim, isEventDay, normalizeCosmetics, normalizeState, publicView, serverDay, slotOf,
+  applyAnswer, applyEquip, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim, heartsFullAtOf, isEventDay, normalizeCosmetics, normalizeState, publicView, serverDay, slotOf,
 } from './_holidayRules.js';
 
 export * from './_holidayRules.js';
@@ -124,7 +124,15 @@ export async function holidayAction(db, uid, action, body, { admin = false, nowM
       }
     }
 
-    tx.set(stateRef, { ...s, updatedAt: nowMs });
+    // Notification « Tes vies sont rechargées » (cron) : heure des vies pleines ; la marque « déjà prévenu
+    // aujourd'hui » est gardée (une seule par jour). Jamais pour l'état simulé de l'admin.
+    const raw = sSnap.exists ? sSnap.data() : {};
+    tx.set(stateRef, {
+      ...s,
+      updatedAt: nowMs,
+      heartsFullAt: preview ? null : heartsFullAtOf(s, nowMs),
+      heartsNotifiedDay: typeof raw?.heartsNotifiedDay === 'string' ? raw.heartsNotifiedDay : null,
+    });
     return { ...extra, ...publicView(s, { day, gold: gold + goldDelta, frames, nowMs, preview }) };
   });
 }

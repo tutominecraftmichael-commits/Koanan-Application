@@ -128,6 +128,20 @@ export function normalizeState(raw, day, nowMs) {
   return s;
 }
 
+/**
+ * Heure (ms) où les vies seront revenues à 5/5, pour la notification « Tes vies sont rechargées »
+ * (fondateur 2026-12-22). null si elles sont déjà pleines, ou si la remise à 5/5 de minuit (heure du
+ * serveur) arrive avant : pas de notification à minuit.
+ */
+export function heartsFullAtOf(s, nowMs = Date.now()) {
+  if (!s || s.hearts >= MAX_HEARTS) return null;
+  const start = typeof s.heartAt === 'number' ? s.heartAt : nowMs;
+  const full = start + (MAX_HEARTS - s.hearts) * HEART_MS;
+  const [y, m, d] = String(s.day || serverDay(nowMs)).split('-').map(Number);
+  const midnight = Date.UTC(y, m - 1, d + 1);
+  return full < midnight ? full : null;
+}
+
 const matches = (quest, cat) => quest.cat === 'any' || quest.cat === cat;
 
 /**
