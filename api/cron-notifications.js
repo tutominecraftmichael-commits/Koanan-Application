@@ -487,8 +487,95 @@ async function holidayHeartReminders(db, nowMs) {
   return { sent, due: docs.length };
 }
 
+/**
+ * Événement Fêtes : vœux à TOUS les élèves inscrits aux notifications, le 25/12 et le 01/01
+ * (fondateur 2026-12-22). Une seule fois par compte, à partir de 9 h (heure d'Abidjan), par paquets
+ * de GREETING_BATCH à chaque passage du cron. Un marque-page (holiday_event_2026/__voeux) garde où on
+ * en est : pris dans une transaction, deux passages qui se croisent n'envoient jamais deux fois.
+ * Un téléphone réglé sur un fuseau où il fait nuit (avant 8 h, après 21 h) est sauté.
+ */
+const GREETING_BATCH = 150;
+const GREETING_START_HOUR = 9; // heure d'Abidjan (UTC)
+const GREETING_END_HOUR = 21;
+export const HOLIDAY_GREETINGS = {
+  '2026-12-25': {
+    title: 'Joyeux Noël de la part de KONAN !',
+    body: 'Ta quête de Noël t’attend dans l’Événement : 5 bonnes réponses = 150 Pièces KONAN. Aujourd’hui seulement !',
+  },
+  '2027-01-01': {
+    title: 'Bonne année 2027 !',
+    body: 'KONAN te souhaite une belle année. Quête du Nouvel An : 5 bonnes réponses = 150 Pièces KONAN, aujourd’hui seulement.',
+  },
+};
+
+/** Vœux à envoyer maintenant (jour de fête et bonne heure), ou null. */
+export function holidayGreetingNow(nowMs) {
+  const day = ymdIn(new Date(nowMs), DEFAULT_TIMEZONE);
+  const g = HOLIDAY_GREETINGS[day];
+  if (!g) return null;
+  const hour = hourIn(new Date(nowMs), DEFAULT_TIMEZONE);
+  if (hour < GREETING_START_HOUR || hour >= GREETING_END_HOUR) return null;
+  return { day, ...g };
+}
+
+/** Le téléphone de l'élève est-il à une heure raisonnable (8 h – 21 h) ? */
+export function greetingHourOk(tz, nowMs) {
+  const h = hourIn(new Date(nowMs), tz || DEFAULT_TIMEZONE);
+  return h >= 8 && h < 21;
+}
+
+function greetingPayload(g) {
+  return JSON.stringify({
+    title: g.title,
+    body: g.body,
+    icon: '/icons/konan-notif-192.png',
+    badge: '/icons/konan-badge-96.png',
+    tag: 'konan-fetes-voeux',
+    data: { url: '/', kind: 'holiday_greeting' },
+  });
+}
+
+async function holidayGreetings(db, nowMs) {
+  const g = holidayGreetingNow(nowMs);
+  if (!g) return null;
+  const cursorRef = db.collection('holiday_event_2026').doc('__voeux');
+  // Prend le paquet suivant et avance le marque-page AVANT d'envoyer (jamais deux fois le même compte)
+  const docs = await db.runTransaction(async (tx) => {
+    const cur = await tx.get(cursorRef);
+    const c = cur.exists && cur.data()?.day === g.day ? cur.data() : { day: g.day, lastId: '', done: false, sent: 0 };
+    if (c.done) return null;
+    let q = db.collection('push_queue').where('type', '==', 'device_sub').orderBy('__name__').limit(GREETING_BATCH);
+    if (c.lastId) q = q.startAfter(c.lastId);
+    const snap = await tx.get(q);
+    tx.set(cursorRef, {
+      day: g.day,
+      lastId: snap.docs.length ? snap.docs[snap.docs.length - 1].id : c.lastId,
+      done: snap.docs.length < GREETING_BATCH,
+      sent: Number(c.sent) || 0,
+      updatedAt: nowMs,
+    });
+    return snap.docs;
+  });
+  if (!docs) return null;
+  const payload = greetingPayload(g);
+  let sent = 0;
+  await mapWithLimit(docs, 10, async (d) => {
+    const device = d.data();
+    const userId = d.id.replace(/^device_/, '');
+    if (!userId || userId.includes('__')) return;
+    if (!greetingHourOk(device?.timezone, nowMs)) return;
+    const subs = subscriptionsOf(device);
+    if (!subs.length) return;
+    const result = await sendToDevices(subs, payload);
+    await removeDeadSubscriptions(db, userId, result.dead);
+    if (result.delivered > 0) sent += 1;
+  });
+  if (sent) await cursorRef.update({ sent: FieldValue.increment(sent) }).catch(() => {});
+  return { day: g.day, batch: docs.length, sent };
+}
+
 /** Fonctions internes exposées pour les tests à blanc (aucun accès réseau). */
-export const __test = { checkEnvelope, subscriptionsOf, planTierOf, nextWeekEnvelope, dueExamReminder, dailyReminderProgress, holidayHeartsPlan };
+export const __test = { checkEnvelope, subscriptionsOf, planTierOf, nextWeekEnvelope, dueExamReminder, dailyReminderProgress, holidayHeartsPlan, holidayGreetingNow, greetingHourOk, holidayGreetings };
 
 // ---------------------------------------------------------------------------
 // Route
@@ -571,6 +658,19 @@ export default async function handler(req, res) {
 
     // ----- Mode test : vraie notification à un élève (ou message seul avec &dry=1) -----
     const testEmail = String(params.get('test') || '').toLowerCase().trim();
+    if (testEmail && params.get('voeux')) {
+      // Vœux des Fêtes à CE seul élève (essai avant le jour J) : &voeux=noel ou &voeux=nouvel_an
+      const g = HOLIDAY_GREETINGS[params.get('voeux') === 'nouvel_an' ? '2027-01-01' : '2026-12-25'];
+      const userSnap = await db.collection('users').where('email', '==', testEmail).limit(1).get();
+      if (userSnap.empty) return res.status(200).json({ success: false, testMode: true, diagnostic: 'USER_NOT_FOUND' });
+      const userId = userSnap.docs[0].id;
+      const { device } = (await loadUsers(db, [userId])).get(userId);
+      const subs = subscriptionsOf(device);
+      if (!subs.length) return res.status(200).json({ success: false, testMode: true, diagnostic: 'NO_DEVICE', message: g });
+      const sent = await sendToDevices(subs, greetingPayload(g));
+      await removeDeadSubscriptions(db, userId, sent.dead);
+      return res.status(200).json({ success: sent.delivered > 0, testMode: true, message: g, devices: subs.length, delivered: sent.delivered, errors: sent.errors });
+    }
     if (testEmail) {
       const kind = ALERT_KINDS[params.get('situation')] ? params.get('situation') : 'avant';
       const userSnap = await db.collection('users').where('email', '==', testEmail).limit(1).get();
@@ -689,6 +789,14 @@ export default async function handler(req, res) {
       if (hearts.due) stats.holidayHearts = hearts;
     } catch (e) {
       stats.holidayHeartsError = String(e?.message || e).slice(0, 120);
+    }
+
+    // Événement Fêtes : vœux de Noël (25/12) et du Nouvel An (01/01), une fois par élève
+    try {
+      const voeux = await holidayGreetings(db, nowMs);
+      if (voeux) stats.holidayGreetings = voeux;
+    } catch (e) {
+      stats.holidayGreetingsError = String(e?.message || e).slice(0, 120);
     }
 
     // Bilan de la semaine aux parents par e-mail (dimanche 18 h, parents qui ont accepté seulement)
