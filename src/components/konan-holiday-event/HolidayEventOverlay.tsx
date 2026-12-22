@@ -1,5 +1,7 @@
 import React, { useCallback, useEffect, useLayoutEffect, useState } from 'react';
 import { HolidayIntro } from './HolidayIntro';
+import { HolidayProfSheet } from './HolidayProfSheet';
+import { readProfAnswers } from './eventClassPosition';
 import { Play, X } from 'lucide-react';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
@@ -100,6 +102,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
   const [inGame, setInGame] = useState(false);
   const [now, setNow] = useState(Date.now());
   const [cats, setCats] = useState<{ maths: boolean; pc: boolean }>({ maths: true, pc: true });
+  const [coursesReady, setCoursesReady] = useState(false);
 
   // La chanson des Fêtes « Les lumières de KONAN » tant que l'événement est ouvert (elle passe devant le
   // remix de l'accueil, qui reprend à la fermeture) ; plus douce pendant une partie. L'arrière-plan et le
@@ -140,9 +143,19 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
       if (!alive) return;
       const ids = buildAllSubjectCards(userId, grade).map((c) => categoryOfSubject(c.subjectId));
       setCats({ maths: ids.includes('maths'), pc: ids.includes('pc') });
+      setCoursesReady(true);
     }).catch(() => {});
     return () => { alive = false; };
   }, [isOpen, grade, userId]);
+
+  // « Jusqu'où ton prof est arrivé ? » : une fois avant la 1re partie ('play'), puis à la demande ('update')
+  const [profSheet, setProfSheet] = useState<null | 'play' | 'update'>(null);
+  const startGame = () => {
+    unlockRaceAudio();
+    if (grade && coursesReady && !readProfAnswers(userId).asked) { setProfSheet('play'); return; }
+    raceSfx.go();
+    setInGame(true);
+  };
 
   // Fermer avec le bouton retour du téléphone
   useEffect(() => {
@@ -167,6 +180,18 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
     <div className="fixed inset-0 z-[92] overflow-y-auto overscroll-contain" role="dialog" aria-modal="true" aria-label="Événement Fêtes KONAN">
       <style>{HOLIDAY_CSS}</style>
       {introNode}
+      {profSheet && grade && (
+        <HolidayProfSheet
+          userId={userId}
+          grade={grade}
+          onDone={() => {
+            const play = profSheet === 'play';
+            setProfSheet(null);
+            if (play) { raceSfx.go(); setInGame(true); } else onToast?.('C’est noté : tes questions suivent ton prof.');
+          }}
+          onClose={() => setProfSheet(null)}
+        />
+      )}
       <div className="pointer-events-none fixed inset-0" style={{ background: theme.bgLight }} />
       <div className="pointer-events-none fixed inset-0 hidden dark:block" style={{ background: theme.bgDark }} />
       <div className="pointer-events-none fixed inset-0"><HolidayParticles kind={theme.particles} /></div>
@@ -234,7 +259,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
                   {view.hearts > 0 ? (
                     <button
                       type="button"
-                      onClick={() => { unlockRaceAudio(); raceSfx.go(); setInGame(true); }}
+                      onClick={startGame}
                       className="mt-4 flex w-full items-center justify-center gap-2 rounded-2xl bg-white py-4 text-[16px] font-black uppercase tracking-wide text-blue-700 shadow-[0_4px_0_rgba(0,0,0,0.25)] active:translate-y-1 active:shadow-none cursor-pointer"
                     >
                       <Play className="h-5 w-5 fill-current" /> Jouer
@@ -245,6 +270,11 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
                       <p className="m-0 mt-0.5 text-xs text-white/80">Tes cours et la calculatrice restent ouverts. 5/5 demain.</p>
                       <button type="button" onClick={goShop} className="mt-2.5 w-full rounded-xl bg-amber-400 py-2.5 text-sm font-black uppercase text-slate-950 shadow-[0_3px_0_#B45309] cursor-pointer">Recharger</button>
                     </div>
+                  )}
+                  {grade && coursesReady && (
+                    <button type="button" onClick={() => setProfSheet('update')} className="mt-3 w-full text-center text-[13px] font-bold text-white/90 underline underline-offset-2 cursor-pointer">
+                      Ton prof a avancé ? Dis-nous où il en est
+                    </button>
                   )}
                 </section>
 
