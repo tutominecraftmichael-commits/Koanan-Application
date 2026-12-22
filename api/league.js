@@ -26,6 +26,7 @@ import {
 import { buyAvatarItem, getAvatarState, sanitizeAvatarConfig, saveAvatarConfig } from './_avatar.js';
 import { approvedAvatar, checkProfilePhoto, ensureAvatarChecked } from './_photoModeration.js';
 import { BACKGROUNDS, FRAMES, TITLES } from './_holidayRules.js';
+import { recordOvertakes } from './_leagueOvertake.js';
 import {
   DIVISIONS, GROUP_SIZE, PROMOTE_COUNT, DEMOTE_COUNT, applyXpEvents, candleOf, clampDivision, cleanAvatar, gradeInLeague,
   isParticipant, leagueCol, publicName, rankPlayers, weekEndMs, weekIdOf,
@@ -78,8 +79,11 @@ async function assignGroup(db, uid, weekId, division) {
   }
 }
 
-/** Classement du groupe de l'élève (photo, nom, classe, XP de la semaine). */
-async function buildBoard(db, player, nowMs) {
+/**
+ * Classement du groupe de l'élève (photo, nom, classe, XP de la semaine).
+ * `out.ranked` (facultatif) reçoit le classement avec les uid (pour les alertes « … vient de te dépasser »).
+ */
+async function buildBoard(db, player, nowMs, out = null) {
   const division = clampDivision(player.division);
   const base = {
     eligible: isParticipant(player),
@@ -125,7 +129,9 @@ async function buildBoard(db, player, nowMs) {
         background: BACKGROUNDS.includes(s.get('background')) ? s.get('background') : null,
       };
     });
-  base.rows = rankPlayers(players).map((p, i) => ({
+  const ranked = rankPlayers(players);
+  if (out) out.ranked = ranked.map((p) => ({ uid: p.uid, weekXp: p.weekXp, xpReachedAt: p.xpReachedAt }));
+  base.rows = ranked.map((p, i) => ({
     // Photo de profil vue par tous, une fois vérifiée (fondateur, 2026-12-15) ; sinon les initiales
     rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.avatar, avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
     online: p.uid === player.uid || p.online,
@@ -224,10 +230,18 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
       if (!isContention(e)) throw e;
     }
   }
+  const rankOut = {};
   const [board, gold] = await Promise.all([
-    buildBoard(db, player, nowMs),
+    buildBoard(db, player, nowMs, rankOut),
     ensureUserGold(db, uid).catch(() => 100),
   ]);
+  // « … vient de te dépasser ! » : alerte rangée pour chaque élève du groupe que ces XP font passer derrière
+  if (rankOut.ranked?.length && (Number(player.weekXp) || 0) > (result.prev?.weekId === weekId ? Number(result.prev.weekXp) || 0 : 0)) {
+    try {
+      const { FieldValue } = await import('firebase-admin/firestore');
+      await recordOvertakes(db, FieldValue, { prev: result.prev, next: { ...player, uid }, ranked: rankOut.ranked, nowMs });
+    } catch (e) { console.warn('[league/overtake]', e?.message || e); }
+  }
   return { accepted: result.accepted, rejected: result.rejected, board, gold };
 }
 

@@ -15,7 +15,8 @@
  *
  * Accès : secret CRON_SECRET, dans l'en-tête « X-Cron-Secret », « Authorization: Bearer … » ou « ?key=… ».
  * Outils (même secret) : ?diagnostic=1 (état de la configuration), ?test=<email>&situation=avant|retard|manquee|rattrapage|rappel
- * (envoie une vraie notification à cet élève), &dry=1 (écrit le message sans l'envoyer).
+ * (envoie une vraie notification à cet élève), &dry=1 (écrit le message sans l'envoyer),
+ * ?test=<email>&depasse=1 (exemple de « … vient de te dépasser ! » à cet élève).
  */
 
 import { loadLocalEnvIfPresent, secretsMatch, providedSecret } from './_env.js';
@@ -671,6 +672,20 @@ export default async function handler(req, res) {
       await removeDeadSubscriptions(db, userId, sent.dead);
       return res.status(200).json({ success: sent.delivered > 0, testMode: true, message: g, devices: subs.length, delivered: sent.delivered, errors: sent.errors });
     }
+    if (testEmail && params.get('depasse')) {
+      // « … vient de te dépasser ! » à CE seul élève (message d'exemple, aucune donnée de ligue modifiée)
+      const { overtakeMessage, overtakePayload } = await import('./_leagueOvertake.js');
+      const userSnap = await db.collection('users').where('email', '==', testEmail).limit(1).get();
+      if (userSnap.empty) return res.status(200).json({ success: false, testMode: true, diagnostic: 'USER_NOT_FOUND' });
+      const userId = userSnap.docs[0].id;
+      const { device } = (await loadUsers(db, [userId])).get(userId);
+      const msg = overtakeMessage({ me: { weekXp: 120 }, ahead: [{ displayName: 'Aïcha', weekXp: 127 }], rank: 6, division: 2, seed: Math.floor(nowMs / 60000) });
+      const subs = subscriptionsOf(device);
+      if (!subs.length) return res.status(200).json({ success: false, testMode: true, diagnostic: 'NO_DEVICE', message: msg });
+      const sent = await sendToDevices(subs, overtakePayload(msg));
+      await removeDeadSubscriptions(db, userId, sent.dead);
+      return res.status(200).json({ success: sent.delivered > 0, testMode: true, message: msg, devices: subs.length, delivered: sent.delivered, errors: sent.errors });
+    }
     if (testEmail) {
       const kind = ALERT_KINDS[params.get('situation')] ? params.get('situation') : 'avant';
       const userSnap = await db.collection('users').where('email', '==', testEmail).limit(1).get();
@@ -797,6 +812,15 @@ export default async function handler(req, res) {
       if (voeux) stats.holidayGreetings = voeux;
     } catch (e) {
       stats.holidayGreetingsError = String(e?.message || e).slice(0, 120);
+    }
+
+    // Ligue : « … vient de te dépasser ! » (2 par jour au plus, jamais la nuit, abandonnée si place reprise)
+    try {
+      const { runOvertakeAlerts } = await import('./_leagueOvertake.js');
+      const overtakes = await runOvertakeAlerts(db, nowMs, { loadUsers, subscriptionsOf, sendToDevices, removeDeadSubscriptions, mapWithLimit });
+      if (overtakes) stats.leagueOvertakes = overtakes;
+    } catch (e) {
+      stats.leagueOvertakesError = String(e?.message || e).slice(0, 120);
     }
 
     // Bilan de la semaine aux parents par e-mail (dimanche 18 h, parents qui ont accepté seulement)
