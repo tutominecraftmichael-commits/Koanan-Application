@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Delete } from 'lucide-react';
 import type { CalcBinaryOp, CalcFuncName } from './mathEngine';
 
-export type CalcMode = 'standard' | 'scientific';
+export type CalcMode = 'standard' | 'scientific' | 'equations';
 
 export interface CalculatorKeypadProps {
   mode: CalcMode;
@@ -44,7 +44,7 @@ const TONE_CLASSES: Record<KeyTone, string> = {
   accent: 'bg-[#38BDF8]/15 hover:bg-[#38BDF8]/25 text-[#38BDF8] border border-[#38BDF8]/35 shadow-[0_2px_0_#091526]',
 };
 
-const CalcKey: React.FC<{
+export const CalcKey: React.FC<{
   label: React.ReactNode;
   ariaLabel: string;
   tone?: KeyTone;
