@@ -1,6 +1,6 @@
 /**
  * Habillage de l'Événement Fêtes selon la phase donnée par le SERVEUR (date du serveur, jamais celle du
- * téléphone) : Congés (21–24, 26–30 déc., 2–4 janv.), Noël (25/12), Nouvel An (31/12 et 01/01).
+ * téléphone) : Congés (22–24, 26–30 déc., 2–5 janv.), Noël (25/12), Nouvel An (31/12 et 01/01).
  */
 import type { HolidayPhase } from './eventConfig';
 
@@ -60,7 +60,7 @@ export function holidayTheme(phase: HolidayPhase): HolidayTheme {
       ...BASE,
       phase,
       title: 'Les Fêtes KONAN',
-      badge: '21 déc. → 4 janv.',
+      badge: '22 déc. → 5 janv.',
       greeting: 'Mode Congés • Révise léger, garde le rythme.',
       buttonLabel: 'Événement Noël',
       particles: 'snow',

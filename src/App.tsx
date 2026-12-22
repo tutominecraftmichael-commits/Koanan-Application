@@ -1315,7 +1315,7 @@ export function App() {
   // Compte administrateur (autorisation « admin » posée par scripts/set-admin-claim.mjs, connexion Google) :
   // la console s'ouvre aussi EN LIGNE, pour confirmer les paiements depuis le téléphone
   const [isAdminAccount, setIsAdminAccount] = useState(false);
-  // Événement Fêtes (21 déc. 2026 → 4 janv. 2027) : tout est tenu par le serveur (date, vies, quêtes, Pièces KONAN,
+  // Événement Fêtes (22 déc. 2026 → 5 janv. 2027) : tout est tenu par le serveur (date, vies, quêtes, Pièces KONAN,
   // cadres gardés à vie) ; le solde renvoyé met à jour le compteur de pièces de l'appli
   const holiday = useHolidayEvent(Boolean(subscriptionAccount), isAdminAccount || import.meta.env.DEV, (gold) => setUserGold(gold));
   useEffect(() => {
@@ -3857,7 +3857,7 @@ export function App() {
         />
       )}
 
-      {/* Bouton latéral « Événement Noël » (21 déc. 2026 → 4 janv. 2027, date du serveur), masqué après le 4 janv. */}
+      {/* Bouton latéral « Événement Noël » (22 déc. 2026 → 5 janv. 2027, date du serveur), masqué après le 5 janv. */}
       {holiday.view?.active && (activeView === 'dashboard' || activeView === 'matieres') && !holidayOpen && !profileScreen && (() => {
         const v = holiday.view;
         const t = holidayThemeOf(v.phase);
