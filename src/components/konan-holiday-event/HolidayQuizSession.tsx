@@ -11,6 +11,7 @@ import { raceSfx, unlockRaceAudio } from '../../lib/sound/raceSounds';
 import { categoryOfSubject, QUEST_LABELS, QUESTIONS_PER_GAME, type HolidayCategory, type HolidayView } from './eventConfig';
 import { BigHeart, FestiveKonan, HeartsRow, Lantern, StarProgress } from './HolidayDecor';
 import { formatClock, holidayErrorText, markSeenToday, readSeenToday, remainingMs, type HolidayApi } from './eventState';
+import { calendarSeenPointIds } from './eventClassPosition';
 
 /** Écart entre deux envois au serveur (il refuse les réponses à moins de 0,8 s d'intervalle). */
 const SEND_GAP_MS = 900;
@@ -47,7 +48,8 @@ function shuffle<T>(arr: T[]): T[] {
 
 /**
  * Questions des leçons DÉJÀ VUES seulement : mini-leçons faites, leçons que le prof a déjà passées
- * (position donnée par l'élève) et leçons revues. Jamais la leçon suivante ni celles d'après.
+ * (position donnée par l'élève), leçons revues, et le début du programme que toutes les classes ont fini aux
+ * Fêtes (calendrier scolaire, voir eventClassPosition.ts). Jamais la leçon suivante ni celles d'après.
  * Seulement des QCM et Vrai/Faux complets, sans figure (une question ne parle jamais d'un schéma absent).
  */
 async function loadPool(userId: string, grade: CurriculumGradeLevel | null): Promise<PoolItem[]> {
@@ -57,7 +59,9 @@ async function loadPool(userId: string, grade: CurriculumGradeLevel | null): Pro
   for (const r of Object.values(getReviewMap(userId))) if (r?.pointId) seenPoints.add(r.pointId);
   const pool: PoolItem[] = [];
   const added = new Set<string>();
-  for (const card of buildAllSubjectCards(userId, grade)) {
+  const cards = buildAllSubjectCards(userId, grade);
+  for (const id of calendarSeenPointIds(userId, cards, grade)) seenPoints.add(id);
+  for (const card of cards) {
     for (const track of card.tracks) for (const ch of track.chapters) for (const p of ch.points) {
       if (p.status === 'done' || p.status === 'open') seenPoints.add(p.id);
     }
@@ -79,11 +83,32 @@ async function loadPool(userId: string, grade: CurriculumGradeLevel | null): Pro
   return pool;
 }
 
-/** 10 questions : d'abord celles pas encore vues aujourd'hui, en mélangeant les matières. */
+/**
+ * 10 questions au hasard, ÉQUILIBRÉES entre les matières (fondateur 2026-12-22 : « aléatoire, sur toutes les
+ * matières ») : chaque tour prend une question dans chaque matière, dans un ordre tiré au sort, pour qu'une
+ * matière aux nombreux chapitres (Français, HG) ne prenne pas toute la partie. D'abord les questions pas
+ * encore vues aujourd'hui, puis les autres.
+ */
 function pickGame(pool: PoolItem[], seen: Set<string>): PoolItem[] {
-  const fresh = shuffle(pool.filter((q) => !seen.has(q.id)));
-  const old = shuffle(pool.filter((q) => seen.has(q.id)));
-  return [...fresh, ...old].slice(0, QUESTIONS_PER_GAME);
+  const take = (items: PoolItem[], n: number): PoolItem[] => {
+    const bySubject = new Map<string, PoolItem[]>();
+    for (const q of shuffle(items)) {
+      const list = bySubject.get(q.subjectId);
+      if (list) list.push(q); else bySubject.set(q.subjectId, [q]);
+    }
+    const out: PoolItem[] = [];
+    while (out.length < n && bySubject.size) {
+      for (const subject of shuffle([...bySubject.keys()])) {
+        if (out.length >= n) break;
+        const list = bySubject.get(subject)!;
+        out.push(list.pop()!);
+        if (!list.length) bySubject.delete(subject);
+      }
+    }
+    return out;
+  };
+  const fresh = take(pool.filter((q) => !seen.has(q.id)), QUESTIONS_PER_GAME);
+  return [...fresh, ...take(pool.filter((q) => seen.has(q.id)), QUESTIONS_PER_GAME - fresh.length)];
 }
 
 const QUEST_SHORT: Record<string, string> = { maths_5: 'Maths', pc_4: 'Physique-Chimie', any_10: 'Défi du jour', xmas_5: 'Quête de Noël', ny_5: 'Quête du Nouvel An' };

@@ -1,4 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useState } from 'react';
+import { HolidayIntro } from './HolidayIntro';
+import { HolidayProfSheet } from './HolidayProfSheet';
+import { readProfAnswers } from './eventClassPosition';
 import { Play, X } from 'lucide-react';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
@@ -99,16 +102,30 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
   const [inGame, setInGame] = useState(false);
   const [now, setNow] = useState(Date.now());
   const [cats, setCats] = useState<{ maths: boolean; pc: boolean }>({ maths: true, pc: true });
+  const [coursesReady, setCoursesReady] = useState(false);
 
   // La chanson des Fêtes « Les lumières de KONAN » tant que l'événement est ouvert (elle passe devant le
   // remix de l'accueil, qui reprend à la fermeture) ; plus douce pendant une partie. L'arrière-plan et le
   // son coupé sont gérés par raceSounds.
   useEffect(() => {
     if (!isOpen) return;
-    claimHolidayMusic('event', 'song', { priority: 2, level: 1.6 });
+    // Fondateur 2026-12-22 : « c'est trop élevé, ça doit être un peu plus bas » → environ moitié moins fort
+    claimHolidayMusic('event', 'song', { priority: 2, level: 0.8 });
     return () => releaseHolidayMusic('event');
   }, [isOpen]);
-  useEffect(() => { setHolidayMusicLevel('event', inGame ? 0.7 : 1.6); }, [inGame]);
+  useEffect(() => { setHolidayMusicLevel('event', inGame ? 0.4 : 0.8); }, [inGame]);
+
+  // Première entrée sur ce téléphone : « KONAN présente… Les Fêtes KONAN », puis le rideau de guirlandes
+  const introKey = `konan_holiday_intro_v1:${userId}`;
+  const [intro, setIntro] = useState(false);
+  useLayoutEffect(() => {
+    if (!isOpen) { setIntro(false); return; }
+    try { setIntro(!localStorage.getItem(introKey)); } catch { setIntro(false); }
+  }, [isOpen, introKey]);
+  const endIntro = useCallback(() => {
+    try { localStorage.setItem(introKey, '1'); } catch { /* stockage indisponible : l'intro reviendra */ }
+    setIntro(false);
+  }, [introKey]);
 
   useEffect(() => {
     if (!isOpen) { setInGame(false); return; }
@@ -118,6 +135,27 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isOpen]);
 
+  // Sans Internet : l'Événement est tenu par le serveur (pièces, vies) → message clair au lieu d'un
+  // chargement sans fin, et rechargement tout seul quand la connexion revient.
+  const [online, setOnline] = useState(() => typeof navigator === 'undefined' || navigator.onLine !== false);
+  useEffect(() => {
+    if (!isOpen) return;
+    const up = () => { setOnline(true); void api.refresh(); };
+    const down = () => setOnline(false);
+    window.addEventListener('online', up);
+    window.addEventListener('offline', down);
+    return () => { window.removeEventListener('online', up); window.removeEventListener('offline', down); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isOpen]);
+  // Forfait épuisé, réseau coupé sans que le téléphone le sache : rien après 8 s = même message
+  const hasView = Boolean(api.view);
+  const [slow, setSlow] = useState(false);
+  useEffect(() => {
+    if (!isOpen || hasView) { setSlow(false); return; }
+    const t = window.setTimeout(() => setSlow(true), 8000);
+    return () => window.clearTimeout(t);
+  }, [isOpen, hasView, online]);
+
   // Quêtes Maths / Physique-Chimie montrées seulement si l'élève a ces matières
   useEffect(() => {
     if (!isOpen || !grade) return;
@@ -126,9 +164,19 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
       if (!alive) return;
       const ids = buildAllSubjectCards(userId, grade).map((c) => categoryOfSubject(c.subjectId));
       setCats({ maths: ids.includes('maths'), pc: ids.includes('pc') });
+      setCoursesReady(true);
     }).catch(() => {});
     return () => { alive = false; };
   }, [isOpen, grade, userId]);
+
+  // « Jusqu'où ton prof est arrivé ? » : une fois avant la 1re partie ('play'), puis à la demande ('update')
+  const [profSheet, setProfSheet] = useState<null | 'play' | 'update'>(null);
+  const startGame = () => {
+    unlockRaceAudio();
+    if (grade && coursesReady && !readProfAnswers(userId).asked) { setProfSheet('play'); return; }
+    raceSfx.go();
+    setInGame(true);
+  };
 
   // Fermer avec le bouton retour du téléphone
   useEffect(() => {
@@ -140,6 +188,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
 
   if (!isOpen) return null;
   const view = api.view;
+  const introNode = intro ? <HolidayIntro onDone={endIntro} /> : null;
   const theme = holidayTheme(view?.phase || 'winter_holiday');
   const nextHeart = view ? remainingMs(view.nextHeartMs, api.receivedAt, now) : 0;
 
@@ -151,6 +200,19 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
   return (
     <div className="fixed inset-0 z-[92] overflow-y-auto overscroll-contain" role="dialog" aria-modal="true" aria-label="Événement Fêtes KONAN">
       <style>{HOLIDAY_CSS}</style>
+      {introNode}
+      {profSheet && grade && (
+        <HolidayProfSheet
+          userId={userId}
+          grade={grade}
+          onDone={() => {
+            const play = profSheet === 'play';
+            setProfSheet(null);
+            if (play) { raceSfx.go(); setInGame(true); } else onToast?.('C’est noté : tes questions suivent ton prof.');
+          }}
+          onClose={() => setProfSheet(null)}
+        />
+      )}
       <div className="pointer-events-none fixed inset-0" style={{ background: theme.bgLight }} />
       <div className="pointer-events-none fixed inset-0 hidden dark:block" style={{ background: theme.bgDark }} />
       <div className="pointer-events-none fixed inset-0"><HolidayParticles kind={theme.particles} /></div>
@@ -164,7 +226,15 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
         {!view ? (
           <div className="flex min-h-[80vh] flex-col items-center justify-center gap-3">
             <FestiveKonan pose="wave" size={120} />
-            <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">Chargement de l’événement…</p>
+            {online && !slow ? (
+              <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">Chargement de l’événement…</p>
+            ) : (
+              <div className="max-w-xs text-center">
+                <p className="m-0 text-base font-black text-slate-900 dark:text-white">L’Événement a besoin d’Internet</p>
+                <p className="m-0 mt-1 text-sm text-slate-600 dark:text-slate-300">Tes pièces et tes vies sont gardées en ligne. Tes cours déjà ouverts, eux, marchent sans connexion. L’Événement s’ouvrira tout seul dès que tu seras connecté.</p>
+                <button type="button" onClick={() => { setSlow(false); void api.refresh(); }} className="mt-3 rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-black text-white shadow-[0_3px_0_#1E40AF] cursor-pointer">Réessayer</button>
+              </div>
+            )}
             <button type="button" onClick={onClose} className="mt-2 text-sm font-bold text-blue-600 underline dark:text-blue-300 cursor-pointer">Fermer</button>
           </div>
         ) : inGame && view.active ? (
@@ -202,7 +272,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
 
             {!view.active ? (
               <section className="mt-4 rounded-3xl border border-slate-200 bg-white/90 p-5 text-center shadow-sm dark:border-white/10 dark:bg-white/[0.05]">
-                <p className="m-0 text-base font-black text-slate-900 dark:text-white">L’événement Fêtes s’est terminé le 4 janvier 2027.</p>
+                <p className="m-0 text-base font-black text-slate-900 dark:text-white">L’événement Fêtes s’est terminé le 5 janvier 2027.</p>
                 <p className="m-0 mt-1 text-sm text-slate-600 dark:text-slate-300">Tes Pièces KONAN ({formatKonanCoins(view.gold)}) et tes cadres, titres et fonds restent à toi.</p>
                 {view.frames.owned.length > 0 && (
                   <div className="mt-4 text-left"><HolidayShopPanel view={view} api={api} now={now} studentName={studentName} photoSrc={photoSrc} onToast={onToast} framesOnly /></div>
@@ -218,7 +288,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
                   {view.hearts > 0 ? (
                     <button
                       type="button"
-                      onClick={() => { unlockRaceAudio(); raceSfx.go(); setInGame(true); }}
+                      onClick={startGame}
                       className="mt-4 flex w-full items-center justify-center gap-2 rounded-2xl bg-white py-4 text-[16px] font-black uppercase tracking-wide text-blue-700 shadow-[0_4px_0_rgba(0,0,0,0.25)] active:translate-y-1 active:shadow-none cursor-pointer"
                     >
                       <Play className="h-5 w-5 fill-current" /> Jouer
@@ -229,6 +299,11 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
                       <p className="m-0 mt-0.5 text-xs text-white/80">Tes cours et la calculatrice restent ouverts. 5/5 demain.</p>
                       <button type="button" onClick={goShop} className="mt-2.5 w-full rounded-xl bg-amber-400 py-2.5 text-sm font-black uppercase text-slate-950 shadow-[0_3px_0_#B45309] cursor-pointer">Recharger</button>
                     </div>
+                  )}
+                  {grade && coursesReady && (
+                    <button type="button" onClick={() => setProfSheet('update')} className="mt-3 w-full text-center text-[13px] font-bold text-white/90 underline underline-offset-2 cursor-pointer">
+                      Ton prof a avancé ? Dis-nous où il en est
+                    </button>
                   )}
                 </section>
 
@@ -242,7 +317,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
             {allowDatePreview && (
               <div className="mt-6 flex flex-wrap items-center gap-1.5 rounded-2xl border border-dashed border-slate-300 p-2.5 dark:border-white/15">
                 <span className="mr-1 text-[10px] font-black uppercase tracking-wider text-slate-500">Admin · date simulée</span>
-                {([[null, 'Réelle'], ['2026-12-22', '22/12'], ['2026-12-25', '25/12'], ['2026-12-31', '31/12'], ['2027-01-01', '01/01'], ['2027-01-05', '05/01']] as const).map(([d, label]) => (
+                {([[null, 'Réelle'], ['2026-12-22', '22/12'], ['2026-12-25', '25/12'], ['2026-12-31', '31/12'], ['2027-01-01', '01/01'], ['2027-01-06', '06/01']] as const).map(([d, label]) => (
                   <button
                     key={label}
                     type="button"

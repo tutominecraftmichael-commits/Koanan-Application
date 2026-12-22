@@ -4,7 +4,9 @@ import type { LeagueBoard } from '../../services/leagueApi';
 import { DIVISION_STYLES } from '../../services/leagueApi';
 import { LeagueRowBackdrop } from '../../components/konan-holiday-event/LeagueRowBackdrop';
 import { LeagueAvatar } from '../../components/konan-holiday-event/LeagueAvatar';
-import { isBackgroundId } from '../../components/konan-holiday-event/eventConfig';
+import { isBackgroundId, isTitleId } from '../../components/konan-holiday-event/eventConfig';
+import { ProfileTitleBadge } from '../../components/konan-holiday-event/ProfileCosmetics';
+import { FitText } from './FitText';
 
 /**
  * Ligue : carte du tableau de bord + écran du classement de la semaine (format Duolingo).
@@ -350,8 +352,12 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
                       )}
                     </span>
                     <span className="relative min-w-0 flex-1" style={bg ? { textShadow: '0 1px 3px rgba(0,0,0,.85)' } : undefined}>
-                      <span className={`block truncate text-[15px] font-medium ${bg ? 'text-white' : 'text-slate-900 dark:text-slate-100'}`}>{row.name}{row.me ? ' (moi)' : ''}</span>
-                      <span className={`block truncate text-[12px] ${bg ? 'text-slate-100' : 'text-slate-500 dark:text-slate-400'}`}>
+                      {/* Le nom ENTIER, jamais « … » (fondateur 2026-12-22) : plus petit s'il le faut ; le titre porté à côté */}
+                      <span className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+                        <FitText text={`${row.name}${row.me ? ' (moi)' : ''}`} max={15} className={`font-medium ${bg ? 'text-white' : 'text-slate-900 dark:text-slate-100'}`} />
+                        {isTitleId(row.title) && <ProfileTitleBadge titleId={row.title} small />}
+                      </span>
+                      <span className={`mt-0.5 block text-[12px] leading-snug ${bg ? 'text-slate-100' : 'text-slate-500 dark:text-slate-400'}`}>
                         {row.classLabel}{row.me && gapToNext ? `${row.classLabel ? ' · ' : ''}encore ${gapToNext} XP pour la ${ordinal(row.rank - 1)} place` : ''}
                       </span>
                     </span>

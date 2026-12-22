@@ -2,8 +2,9 @@
  * Événement Fêtes KONAN : règles PURES (sans base de données), partagées par le serveur (api/_holidayEvent.js)
  * et les tests (scripts/testHolidayEvent.mjs). Détail des règles : voir api/_holidayEvent.js.
  */
-export const HOLIDAY_START = '2026-12-21';
-export const HOLIDAY_END = '2027-01-04';
+// Fondateur 2026-12-22 : l'Événement commence le 22 décembre et se termine le 5 janvier (dernier jour inclus)
+export const HOLIDAY_START = '2026-12-22';
+export const HOLIDAY_END = '2027-01-05';
 export const CHRISTMAS_DAY = '2026-12-25';
 export const NEW_YEAR_EVE = '2026-12-31';
 export const NEW_YEAR_DAY = '2027-01-01';
@@ -126,6 +127,20 @@ export function normalizeState(raw, day, nowMs) {
     s = { ...s, heartAt: null };
   }
   return s;
+}
+
+/**
+ * Heure (ms) où les vies seront revenues à 5/5, pour la notification « Tes vies sont rechargées »
+ * (fondateur 2026-12-22). null si elles sont déjà pleines, ou si la remise à 5/5 de minuit (heure du
+ * serveur) arrive avant : pas de notification à minuit.
+ */
+export function heartsFullAtOf(s, nowMs = Date.now()) {
+  if (!s || s.hearts >= MAX_HEARTS) return null;
+  const start = typeof s.heartAt === 'number' ? s.heartAt : nowMs;
+  const full = start + (MAX_HEARTS - s.hearts) * HEART_MS;
+  const [y, m, d] = String(s.day || serverDay(nowMs)).split('-').map(Number);
+  const midnight = Date.UTC(y, m - 1, d + 1);
+  return full < midnight ? full : null;
 }
 
 const matches = (quest, cat) => quest.cat === 'any' || quest.cat === cat;

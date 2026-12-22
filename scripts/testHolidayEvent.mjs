@@ -5,8 +5,10 @@
 import assert from 'node:assert/strict';
 import {
   applyAnswer, applyEquip, applyLoginClaim, applyPathClaim, applyPurchase, applyQuestClaim, COSMETICS, normalizeCosmetics, PATH_REWARDS, slotOf,
-  HEART_MS, LANTERNS_FOR_FRAME, LOGIN_REWARDS, MAX_HEARTS, MIN_ANSWER_GAP_MS, normalizeState, phaseOf, questsOfDay, SHOP,
+  HEART_MS, heartsFullAtOf, LANTERNS_FOR_FRAME, LOGIN_REWARDS, MAX_HEARTS, MIN_ANSWER_GAP_MS, normalizeState, phaseOf, questsOfDay, SHOP,
 } from '../api/_holidayRules.js';
+import { __test as cronTest } from '../api/cron-notifications.js';
+const { holidayHeartsPlan } = cronTest;
 import { fallbackMessage, SITUATIONS } from '../api/_konanVoice.js';
 
 const T0 = Date.UTC(2026, 11, 22, 10, 0, 0);
@@ -20,14 +22,14 @@ const answer = (s, correct, cat, at, retry = false) => {
   return r;
 };
 
-test('phases des 4 dates clés (+ 2–4 janvier et fin)', () => {
-  assert.equal(phaseOf('2026-12-20'), 'post_event');
-  assert.equal(phaseOf('2026-12-21'), 'winter_holiday');
+test('phases des 4 dates clés (du 22/12 au 05/01 inclus, fondateur 2026-12-22)', () => {
+  assert.equal(phaseOf('2026-12-21'), 'post_event');
+  assert.equal(phaseOf('2026-12-22'), 'winter_holiday');
   assert.equal(phaseOf('2026-12-25'), 'christmas');
   assert.equal(phaseOf('2026-12-31'), 'new_year');
   assert.equal(phaseOf('2027-01-01'), 'new_year');
-  assert.equal(phaseOf('2027-01-04'), 'winter_holiday');
-  assert.equal(phaseOf('2027-01-05'), 'post_event');
+  assert.equal(phaseOf('2027-01-05'), 'winter_holiday');
+  assert.equal(phaseOf('2027-01-06'), 'post_event');
 });
 
 test('quêtes spéciales seulement le 25/12 et le 01/01', () => {
@@ -163,6 +165,27 @@ test('notifications de fête (25/12 et 01/01)', () => {
   assert.match(`${xmas.title} ${xmas.body}`, /No[eë]l/i);
   const ny = fallbackMessage({ ...base, feteDuJour: 'nouvel_an' }, 'a');
   assert.match(`${ny.title} ${ny.body}`, /2027/);
+});
+
+test('heure des vies pleines (notification) : jamais si pleines ou après minuit', () => {
+  let s = normalizeState(null, '2026-12-22', T0);
+  assert.equal(heartsFullAtOf(s, T0), null);
+  s = answer(s, false, 'maths', T0 + gap).state; // 4/5 à 10 h
+  assert.equal(heartsFullAtOf(s, T0 + gap), T0 + gap + HEART_MS);
+  s = answer(s, false, 'maths', T0 + 2 * gap).state; // 3/5 : la recharge part de la 1re erreur
+  assert.equal(heartsFullAtOf(s, T0 + 2 * gap), T0 + gap + 2 * HEART_MS);
+  const late = normalizeState({ day: '2026-12-22', hearts: 0, heartAt: Date.UTC(2026, 11, 22, 22, 30) }, '2026-12-22', Date.UTC(2026, 11, 22, 22, 30));
+  assert.equal(heartsFullAtOf(late, Date.UTC(2026, 11, 22, 22, 30)), null); // minuit remet 5/5 avant
+});
+
+test('notification des vies : une par jour, jamais la nuit (reportée à 7 h)', () => {
+  const at = Date.UTC(2026, 11, 22, 15, 0);
+  assert.equal(holidayHeartsPlan({ heartsFullAt: at + 60000 }, 'Africa/Abidjan', at).action, 'wait');
+  assert.deepEqual(holidayHeartsPlan({ heartsFullAt: at - 60000 }, 'Africa/Abidjan', at), { action: 'send', day: '2026-12-22' });
+  assert.equal(holidayHeartsPlan({ heartsFullAt: at - 60000, heartsNotifiedDay: '2026-12-22' }, 'Africa/Abidjan', at).action, 'drop');
+  assert.equal(holidayHeartsPlan({ heartsFullAt: at - 45 * 60000 }, 'Africa/Abidjan', at).action, 'drop');
+  const night = Date.UTC(2026, 11, 22, 23, 10);
+  assert.deepEqual(holidayHeartsPlan({ heartsFullAt: night - 60000 }, 'Africa/Abidjan', night), { action: 'defer', at: Date.UTC(2026, 11, 23, 7, 0) });
 });
 
 console.log(`\n${ok} tests réussis.`);

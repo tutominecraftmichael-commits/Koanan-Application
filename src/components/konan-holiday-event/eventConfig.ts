@@ -1,12 +1,13 @@
 /**
- * Événement Fêtes KONAN (21 déc. 2026 → 4 janv. 2027) — textes et types côté appli.
+ * Événement Fêtes KONAN (22 déc. 2026 → 5 janv. 2027 inclus) — textes et types côté appli.
  * Les règles (vies, quêtes, prix, dates) sont tenues par le serveur : api/_holidayEvent.js.
  * Devise unique : « Pièce KONAN » / « Pièces KONAN ». Aucun bouclier de bougie.
  */
 import type { StemSubjectId } from '../../lib/curriculum/types';
 
-export const HOLIDAY_START_YMD = '2026-12-21';
-export const HOLIDAY_END_YMD = '2027-01-04';
+// Mêmes dates que le serveur (api/_holidayRules.js HOLIDAY_START / HOLIDAY_END)
+export const HOLIDAY_START_YMD = '2026-12-22';
+export const HOLIDAY_END_YMD = '2027-01-05';
 
 export type HolidayPhase = 'winter_holiday' | 'christmas' | 'new_year' | 'post_event';
 export type ProfileFrameId = 'frame_christmas' | 'frame_occult' | 'frame_newyear';

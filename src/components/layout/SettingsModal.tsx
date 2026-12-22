@@ -13,7 +13,7 @@ import {
   GraduationCap,
   Save
 } from 'lucide-react';
-import { Zap, Sun, Moon, Crown, Target, Gem, Clock3, Music, Volume2 } from 'lucide-react';
+import { Zap, Sun, Moon, Crown, Target, Gem, Clock3, Music, Volume2, Images, ChevronRight } from 'lucide-react';
 import { isMusicOn, isSfxOn, setMusicOn, setSfxOn } from '../../lib/soundSettings';
 import { studyGoalInfo } from '../../lib/studyGoals';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
@@ -115,6 +115,8 @@ interface SettingsModalProps {
   nameChangedAt?: string;
   /** Total de tous les XP gagnés depuis le début (le classement de la ligue, lui, repart de 0 chaque semaine) */
   totalXp?: number;
+  /** « Ma galerie » : cadres, titres et fonds de profil (fondateur 2026-12-22) */
+  onOpenGallery?: () => void;
 }
 
 export const SettingsModal: React.FC<SettingsModalProps> = ({
@@ -148,6 +150,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   nameChangedAt,
   totalXp,
   country,
+  onOpenGallery,
 }) => {
   const [lang] = useLanguage();
   const lockedUntil = nextNameChangeAt(nameChangedAt);
@@ -650,6 +653,24 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
               {themePreference === 'auto' ? 'Mode nuit de 19 h à 5 h, mode jour le reste du temps.' : 'Mode imposé : il ne change plus avec l’heure.'}
             </p>
           </div>
+
+          {/* SECTION 1.8: MA GALERIE (fondateur 2026-12-22 : un coin spécial où il retrouve tout ce qu'il a) */}
+          {onOpenGallery && (
+            <button
+              type="button"
+              onClick={() => { soundFX.playCheckmarkPop(); onOpenGallery(); }}
+              className="flex w-full items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-3.5 text-left transition-colors hover:bg-slate-100 dark:border-slate-800/80 dark:bg-slate-950/60 dark:hover:bg-slate-900 cursor-pointer"
+            >
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-blue-700 dark:bg-blue-500/15 dark:text-blue-300">
+                <Images className="h-5 w-5" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-[14px] font-bold text-slate-900 dark:text-white">Ma galerie</span>
+                <span className="block text-[12px] text-slate-500 dark:text-slate-400">Tes cadres, titres et fonds de profil</span>
+              </span>
+              <ChevronRight className="h-5 w-5 shrink-0 text-slate-400" />
+            </button>
+          )}
 
           {/* SECTION 1.9: SONS ET MUSIQUE (fondateur, 2026-12-21 : réglés ici, plus de bouton son sur les écrans) */}
           <div className="space-y-3">

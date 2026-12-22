@@ -385,7 +385,7 @@ export default async function handler(req, res) {
     }
   }
 
-  // Événement Fêtes (21 déc. 2026 → 4 janv. 2027) : vies, quêtes, cadeaux, boutique et cadres tenus par le serveur
+  // Événement Fêtes (22 déc. 2026 → 5 janv. 2027 inclus) : vies, quêtes, cadeaux, boutique et cadres tenus par le serveur
   const HOLIDAY_ACTIONS = ['holiday_state', 'holiday_answer', 'holiday_claim_quest', 'holiday_claim_login', 'holiday_buy', 'holiday_claim_path', 'holiday_equip'];
   if (HOLIDAY_ACTIONS.includes(body?.action)) {
     try {
