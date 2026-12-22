@@ -101,7 +101,7 @@ export const HolidayIntro: React.FC<{ onDone: () => void }> = ({ onDone }) => {
             Les Fêtes KONAN
           </h1>
           <p className="khi-fade m-0 mt-3 max-w-xs text-[14px] text-sky-100" style={{ animationDelay: '1.6s' }}>
-            Du 21 décembre au 4 janvier : quêtes, lanternes et récompenses de Noël.
+            Du 22 décembre au 5 janvier : quêtes, lanternes et récompenses de Noël.
           </p>
           <button
             type="button"

@@ -1,6 +1,6 @@
 /**
  * Fêtes (fondateur, 2026-12-21) : le remix de Noël KONAN joue PARTOUT dans l'appli pendant la saison
- * des Fêtes (21/12 → 04/01). Seul l'Événement a sa propre chanson (elle passe devant, puis le remix reprend).
+ * des Fêtes (22/12 → 05/01). Seul l'Événement a sa propre chanson (elle passe devant, puis le remix reprend).
  * Aucun bouton sur les écrans : la musique se coupe dans les Paramètres (« Sons et musique »).
  * Le navigateur n'autorise le son qu'après un geste : si l'élève a déjà touché l'appli, la musique part
  * tout de suite, sinon au premier toucher. Silence pendant KONÉ et la Course aux Questions (raceSounds).

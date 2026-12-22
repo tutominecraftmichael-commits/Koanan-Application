@@ -22,14 +22,14 @@ const answer = (s, correct, cat, at, retry = false) => {
   return r;
 };
 
-test('phases des 4 dates clés (+ 2–4 janvier et fin)', () => {
-  assert.equal(phaseOf('2026-12-20'), 'post_event');
-  assert.equal(phaseOf('2026-12-21'), 'winter_holiday');
+test('phases des 4 dates clés (du 22/12 au 05/01 inclus, fondateur 2026-12-22)', () => {
+  assert.equal(phaseOf('2026-12-21'), 'post_event');
+  assert.equal(phaseOf('2026-12-22'), 'winter_holiday');
   assert.equal(phaseOf('2026-12-25'), 'christmas');
   assert.equal(phaseOf('2026-12-31'), 'new_year');
   assert.equal(phaseOf('2027-01-01'), 'new_year');
-  assert.equal(phaseOf('2027-01-04'), 'winter_holiday');
-  assert.equal(phaseOf('2027-01-05'), 'post_event');
+  assert.equal(phaseOf('2027-01-05'), 'winter_holiday');
+  assert.equal(phaseOf('2027-01-06'), 'post_event');
 });
 
 test('quêtes spéciales seulement le 25/12 et le 01/01', () => {

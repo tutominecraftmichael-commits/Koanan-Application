@@ -1,5 +1,5 @@
 /**
- * Événement Fêtes KONAN (21 déc. 2026 → 4 janv. 2027), tenu par le SERVEUR (refonte 2026-12-21).
+ * Événement Fêtes KONAN (22 déc. 2026 → 5 janv. 2027 inclus), tenu par le SERVEUR (refonte 2026-12-21).
  *
  * La version précédente gardait tout dans le téléphone : les pièces gagnées disparaissaient à la synchro
  * de la ligue, les achats étaient « remboursés », la date venait de l'horloge du téléphone et les cadres

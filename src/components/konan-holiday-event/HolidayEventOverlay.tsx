@@ -135,6 +135,27 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isOpen]);
 
+  // Sans Internet : l'Événement est tenu par le serveur (pièces, vies) → message clair au lieu d'un
+  // chargement sans fin, et rechargement tout seul quand la connexion revient.
+  const [online, setOnline] = useState(() => typeof navigator === 'undefined' || navigator.onLine !== false);
+  useEffect(() => {
+    if (!isOpen) return;
+    const up = () => { setOnline(true); void api.refresh(); };
+    const down = () => setOnline(false);
+    window.addEventListener('online', up);
+    window.addEventListener('offline', down);
+    return () => { window.removeEventListener('online', up); window.removeEventListener('offline', down); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isOpen]);
+  // Forfait épuisé, réseau coupé sans que le téléphone le sache : rien après 8 s = même message
+  const hasView = Boolean(api.view);
+  const [slow, setSlow] = useState(false);
+  useEffect(() => {
+    if (!isOpen || hasView) { setSlow(false); return; }
+    const t = window.setTimeout(() => setSlow(true), 8000);
+    return () => window.clearTimeout(t);
+  }, [isOpen, hasView, online]);
+
   // Quêtes Maths / Physique-Chimie montrées seulement si l'élève a ces matières
   useEffect(() => {
     if (!isOpen || !grade) return;
@@ -205,7 +226,15 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
         {!view ? (
           <div className="flex min-h-[80vh] flex-col items-center justify-center gap-3">
             <FestiveKonan pose="wave" size={120} />
-            <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">Chargement de l’événement…</p>
+            {online && !slow ? (
+              <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">Chargement de l’événement…</p>
+            ) : (
+              <div className="max-w-xs text-center">
+                <p className="m-0 text-base font-black text-slate-900 dark:text-white">L’Événement a besoin d’Internet</p>
+                <p className="m-0 mt-1 text-sm text-slate-600 dark:text-slate-300">Tes pièces et tes vies sont gardées en ligne. Tes cours déjà ouverts, eux, marchent sans connexion. L’Événement s’ouvrira tout seul dès que tu seras connecté.</p>
+                <button type="button" onClick={() => { setSlow(false); void api.refresh(); }} className="mt-3 rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-black text-white shadow-[0_3px_0_#1E40AF] cursor-pointer">Réessayer</button>
+              </div>
+            )}
             <button type="button" onClick={onClose} className="mt-2 text-sm font-bold text-blue-600 underline dark:text-blue-300 cursor-pointer">Fermer</button>
           </div>
         ) : inGame && view.active ? (
@@ -243,7 +272,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
 
             {!view.active ? (
               <section className="mt-4 rounded-3xl border border-slate-200 bg-white/90 p-5 text-center shadow-sm dark:border-white/10 dark:bg-white/[0.05]">
-                <p className="m-0 text-base font-black text-slate-900 dark:text-white">L’événement Fêtes s’est terminé le 4 janvier 2027.</p>
+                <p className="m-0 text-base font-black text-slate-900 dark:text-white">L’événement Fêtes s’est terminé le 5 janvier 2027.</p>
                 <p className="m-0 mt-1 text-sm text-slate-600 dark:text-slate-300">Tes Pièces KONAN ({formatKonanCoins(view.gold)}) et tes cadres, titres et fonds restent à toi.</p>
                 {view.frames.owned.length > 0 && (
                   <div className="mt-4 text-left"><HolidayShopPanel view={view} api={api} now={now} studentName={studentName} photoSrc={photoSrc} onToast={onToast} framesOnly /></div>
@@ -288,7 +317,7 @@ export const HolidayEventOverlay: React.FC<HolidayEventOverlayProps> = ({
             {allowDatePreview && (
               <div className="mt-6 flex flex-wrap items-center gap-1.5 rounded-2xl border border-dashed border-slate-300 p-2.5 dark:border-white/15">
                 <span className="mr-1 text-[10px] font-black uppercase tracking-wider text-slate-500">Admin · date simulée</span>
-                {([[null, 'Réelle'], ['2026-12-22', '22/12'], ['2026-12-25', '25/12'], ['2026-12-31', '31/12'], ['2027-01-01', '01/01'], ['2027-01-05', '05/01']] as const).map(([d, label]) => (
+                {([[null, 'Réelle'], ['2026-12-22', '22/12'], ['2026-12-25', '25/12'], ['2026-12-31', '31/12'], ['2027-01-01', '01/01'], ['2027-01-06', '06/01']] as const).map(([d, label]) => (
                   <button
                     key={label}
                     type="button"

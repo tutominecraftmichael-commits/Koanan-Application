@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { HOLIDAY_END_YMD, HOLIDAY_START_YMD } from './eventConfig';
 
 /** Mode jour affiché en ce moment (classe « light » sur <html>), suivi en direct. */
 export function useLightMode(): boolean {
@@ -21,8 +22,9 @@ export function useLightMode(): boolean {
  * Les animations (k-snow-*) sont dans index.css.
  */
 
-const SEASON_START = '2026-12-21';
-const SEASON_END = '2027-01-04';
+// Mêmes dates que l'Événement (eventConfig.ts) : neige, KONÉ Père Noël et remix du 22/12 au 05/01 inclus
+const SEASON_START = HOLIDAY_START_YMD;
+const SEASON_END = HOLIDAY_END_YMD;
 
 export function isSnowSeason(now = new Date()): boolean {
   if (import.meta.env.DEV) {

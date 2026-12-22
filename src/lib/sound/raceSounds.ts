@@ -247,10 +247,20 @@ const SONG_URL = '/audio/konan-fetes.mp3';
 let songOk: boolean | null = null;
 let songCheck: Promise<boolean> | null = null;
 let songEl: HTMLAudioElement | null = null;
+let songSrc = SONG_URL;
+/**
+ * Charge la chanson EN ENTIER, une seule fois (1,1 Mo) : le Service Worker en garde la copie, donc elle
+ * joue aussi hors ligne (2026-12-22). Avant, une simple vérification « HEAD » + lecture en flux : ni l'une
+ * ni l'autre ne se gardent, et hors ligne l'appli croyait la chanson absente (elle jouait le remix).
+ */
 function checkSong(): Promise<boolean> {
   if (!songCheck) {
-    songCheck = fetch(SONG_URL, { method: 'HEAD' })
-      .then((r) => r.ok && (r.headers.get('content-type') || '').startsWith('audio'))
+    songCheck = fetch(SONG_URL)
+      .then(async (r) => {
+        if (!r.ok || !(r.headers.get('content-type') || '').startsWith('audio')) return false;
+        songSrc = URL.createObjectURL(await r.blob());
+        return true;
+      })
       .catch(() => false)
       .then((ok) => { songOk = ok; return ok; });
   }
@@ -259,7 +269,7 @@ function checkSong(): Promise<boolean> {
 function playSong(): void {
   const c = ctx; if (!c || !hol) return;
   if (!songEl) {
-    songEl = new Audio(SONG_URL);
+    songEl = new Audio(songSrc);
     songEl.loop = true;
     songEl.preload = 'auto';
     songEl.addEventListener('error', () => { songOk = false; if (playing === 'song') { playing = null; applyHolidayMusic(); } });

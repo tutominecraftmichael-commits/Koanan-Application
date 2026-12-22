@@ -2,8 +2,9 @@
  * Événement Fêtes KONAN : règles PURES (sans base de données), partagées par le serveur (api/_holidayEvent.js)
  * et les tests (scripts/testHolidayEvent.mjs). Détail des règles : voir api/_holidayEvent.js.
  */
-export const HOLIDAY_START = '2026-12-21';
-export const HOLIDAY_END = '2027-01-04';
+// Fondateur 2026-12-22 : l'Événement commence le 22 décembre et se termine le 5 janvier (dernier jour inclus)
+export const HOLIDAY_START = '2026-12-22';
+export const HOLIDAY_END = '2027-01-05';
 export const CHRISTMAS_DAY = '2026-12-25';
 export const NEW_YEAR_EVE = '2026-12-31';
 export const NEW_YEAR_DAY = '2027-01-01';
