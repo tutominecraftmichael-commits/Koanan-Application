@@ -98,10 +98,21 @@ function parseSubtitle(text: string): { words: Word[]; cues: Cue[] } {
  * Particules bleues : une seule gerbe, à l'entrée du mot, puis plus rien (fondateur, 2026-12-23 : pas
  * d'étincelles qui restent, pas de soulignement ; le mot reste juste en gras).
  */
-const BURST = Array.from({ length: 12 }, (_, i) => {
-  const a = (i / 12) * Math.PI * 2 + (i % 2 ? 0.3 : 0);
-  const r = 26 + (i % 3) * 10;
-  return { dx: Math.cos(a) * r, dy: Math.sin(a) * r * 0.75, size: 4 + (i % 3), delay: (i % 4) * 35 };
+/*
+ * Les particules partent du TOUR du mot (pas de son centre, où le texte les cacherait) : elles sont bien
+ * visibles dès la première image, s'écartent, puis s'éteignent (fondateur : « plus visible, mais pas trop »).
+ */
+const BURST = Array.from({ length: 16 }, (_, i) => {
+  const a = (i / 16) * Math.PI * 2 + (i % 2 ? 0.2 : 0);
+  const travel = 16 + (i % 3) * 8;
+  return {
+    left: 50 + Math.cos(a) * 52,
+    top: 50 + Math.sin(a) * 62,
+    dx: Math.cos(a) * travel,
+    dy: Math.sin(a) * travel * 0.8,
+    size: 6 + (i % 3) * 1.5,
+    delay: (i % 4) * 25,
+  };
 });
 
 function KeyWord({ text, shown }: { text: string; shown: boolean }) {
@@ -110,15 +121,23 @@ function KeyWord({ text, shown }: { text: string; shown: boolean }) {
       {text}
       {shown && (
         <span aria-hidden className="pointer-events-none absolute inset-0">
-          <span className="absolute left-1/2 top-1/2">
-            {BURST.map((b, i) => (
-              <i
-                key={i}
-                className="sub-spark absolute block rounded-full bg-sky-400"
-                style={{ width: b.size, height: b.size, marginLeft: -b.size / 2, marginTop: -b.size / 2, ['--dx' as string]: `${b.dx}px`, ['--dy' as string]: `${b.dy}px`, animationDelay: `${b.delay}ms` }}
-              />
-            ))}
-          </span>
+          {BURST.map((b, i) => (
+            <i
+              key={i}
+              className="sub-spark absolute block rounded-full bg-sky-300"
+              style={{
+                left: `${b.left}%`,
+                top: `${b.top}%`,
+                width: b.size,
+                height: b.size,
+                marginLeft: -b.size / 2,
+                marginTop: -b.size / 2,
+                ['--dx' as string]: `${b.dx}px`,
+                ['--dy' as string]: `${b.dy}px`,
+                animationDelay: `${b.delay}ms`,
+              }}
+            />
+          ))}
         </span>
       )}
     </span>
@@ -177,8 +196,8 @@ export function Subtitles({ text, getProgress, playKey }: Props) {
         .sub-word-in{animation:sub-word .28s ease-out both}
         @keyframes sub-word{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
         span.sub-word-in{display:inline-block}
-        .sub-spark{animation:sub-spark .9s cubic-bezier(.15,.7,.3,1) both}
-        @keyframes sub-spark{0%{opacity:0;transform:translate(0,0) scale(.4)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.2)}}
+        .sub-spark{animation:sub-spark 1.1s cubic-bezier(.2,.7,.3,1) both;box-shadow:0 0 8px 2px rgba(56,189,248,.75)}
+        @keyframes sub-spark{0%{opacity:1;transform:translate(0,0) scale(1.15)}55%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.35)}}
       `}</style>
     </p>
   );
