@@ -28,8 +28,8 @@ import { checkStudentName, nextNameChangeAt } from '../../../api/_nameRules.js';
 import { LMD_PROGRAMS } from '../../lib/curriculum/lmdTracks';
 import { COUNTRIES, OUTSIDE_PROGRAM_TEXT, PROGRAM_COUNTRY, followsIvorianProgram, normalizeCountry } from '../../lib/country';
 
+/** Seulement les classes qui ont des cours (pas de 3ème ni de BTS pour l'instant). */
 const PREDEFINED_LYCEE_CLASSES = [
-  '3ème',
   'Seconde A',
   'Seconde C',
   'Première A1',
@@ -40,7 +40,6 @@ const PREDEFINED_LYCEE_CLASSES = [
   'Terminale A2',
   'Terminale C',
   'Terminale D',
-  'BTS / Prépa',
 ];
 
 /** Ligne d'interrupteur des réglages « Sons et musique ». */
@@ -392,10 +391,10 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                       </div>
                     </div>
 
-                    {/* Classes Collège, Lycée & BTS */}
+                    {/* Classes du lycée */}
                     <div className="space-y-1.5">
                       <span className="text-[10px] font-black uppercase tracking-wider text-slate-500 dark:text-slate-400 block">
-                        Collège, Lycée &amp; BTS :
+                        Lycée :
                       </span>
                       <div className="flex flex-wrap gap-1.5">
                         {PREDEFINED_LYCEE_CLASSES.map((f) => (
