@@ -33,7 +33,8 @@ export interface OhmState {
   slope?: 0 | 1 | 2;
   formula?: boolean;
   bands?: boolean;
-  overlay?: 'colors' | 'recap';
+  /** Cartes plein écran : comparaison du tuyau d'eau (2 temps), code des couleurs, à retenir. */
+  overlay?: 'water' | 'water-narrow' | 'colors' | 'recap';
 }
 
 const R = 100; // Ω
@@ -314,6 +315,54 @@ const Graph: React.FC<GraphProps> = ({ neg, points, line, proportional, slope, f
 };
 
 /* ------------------------------------------------------------------ Cartes plein écran */
+
+/** Le circuit comme un tuyau d'eau : la pompe pousse (tension), l'eau passe (intensité), le passage étroit freine (résistance). */
+const WaterCard: React.FC<{ narrow: boolean }> = ({ narrow }) => {
+  // Boucle de tuyau (sens des aiguilles d'une montre, départ en haut de la pompe)
+  const loop = 'M70 80 L70 70 Q70 40 100 40 L300 40 Q330 40 330 70 L330 140 Q330 170 300 170 L100 170 Q70 170 70 140 L70 130';
+  const rows = [
+    { c: BLUE, a: 'La pompe pousse l’eau', b: 'la tension U' },
+    { c: GREEN, a: 'L’eau qui passe chaque seconde', b: 'l’intensité I' },
+    ...(narrow ? [{ c: ORANGE, a: 'Le passage étroit freine', b: 'la résistance R' }] : []),
+  ];
+  return (
+    <g className="el-fade">
+      <rect x={14} y={10} width={372} height={280} rx={18} fill="#F0F7FF" />
+      {/* tuyau */}
+      <path d={loop} fill="none" stroke="#64748B" strokeWidth={16} strokeLinecap="round" />
+      <path d={loop} fill="none" stroke="#7DD3FC" strokeWidth={11} strokeLinecap="round" />
+      <path d={loop} fill="none" stroke="#FFFFFF" strokeWidth={4} strokeLinecap="round" strokeDasharray="0.1 13" className="el-flow" opacity={0.95} />
+      {/* passage étroit (parois épaissies) */}
+      <g>
+        <rect x={226} y={31} width={60} height={6.5} rx={3} fill="#64748B" />
+        <rect x={226} y={42.5} width={60} height={6.5} rx={3} fill="#64748B" />
+        {narrow && <rect x={220} y={24} width={72} height={32} rx={10} fill="none" stroke={ORANGE} strokeWidth={2.5} className="el-pulse" />}
+      </g>
+      {/* pompe */}
+      <circle cx={70} cy={105} r={26} fill="#FFFFFF" stroke={BLUE} strokeWidth={3.5} />
+      <g className="el-spin" style={{ transformOrigin: '70px 105px' }}>
+        {[0, 120, 240].map((a) => (
+          <path key={a} d="M70 105 Q78 92 70 84 Q64 95 70 105 Z" fill={BLUE} transform={`rotate(${a} 70 105)`} />
+        ))}
+      </g>
+      <circle cx={70} cy={105} r={3.5} fill="#0F172A" />
+      <text x={110} y={110} fontSize={12} fontWeight={800} fill={BLUE}>Pompe</text>
+      {/* sens de l'eau : vers la droite en haut, vers la gauche en bas */}
+      <path d="M210 60 l-10 -6 v12 z" fill={GREEN} />
+      <path d="M190 150 l10 -6 v12 z" fill={GREEN} />
+      {narrow && <text x={256} y={74} fontSize={11.5} fontWeight={800} fill={ORANGE} textAnchor="middle">Passage étroit</text>}
+      {/* légende */}
+      {rows.map((r, i) => (
+        <g key={r.b} className="el-fade">
+          <circle cx={42} cy={204 + i * 27} r={6} fill={r.c} />
+          <text x={56} y={208.5 + i * 27} fontSize={12} fontWeight={600} fill="#334155">
+            {r.a} <tspan fill="#94A3B8">→</tspan> <tspan fontWeight={900} fill={r.c}>{r.b}</tspan>
+          </text>
+        </g>
+      ))}
+    </g>
+  );
+};
 
 const COLORS = [
   { n: 0, name: 'noir', c: '#111111', w: 'Ne' },
@@ -600,6 +649,7 @@ export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, o
           )}
 
           {state.overlay && <rect width={400} height={300} fill="#020617" opacity={0.55} className="el-fade" />}
+          {(state.overlay === 'water' || state.overlay === 'water-narrow') && <WaterCard narrow={state.overlay === 'water-narrow'} />}
           {state.overlay === 'colors' && <ColorsCard />}
           {state.overlay === 'recap' && <RecapCard />}
         </svg>
@@ -650,6 +700,10 @@ export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, o
         @keyframes el-pop{from{transform:scale(0)}to{transform:scale(1)}}
         .el-draw{stroke-dashoffset:0;animation:el-draw 1.3s ease-out both}
         @keyframes el-draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+        .el-flow{animation:el-flow .7s linear infinite}
+        @keyframes el-flow{to{stroke-dashoffset:-13}}
+        .el-spin{animation:el-spin 1.6s linear infinite}
+        @keyframes el-spin{to{transform:rotate(360deg)}}
       `}</style>
     </div>
   );

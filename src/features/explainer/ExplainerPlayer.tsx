@@ -1,16 +1,18 @@
 /**
- * Lecteur d'explication animée : enchaîne les scènes comme une vidéo (sous-titres + voix), s'arrête quand
- * l'élève doit manipuler, et laisse revenir en arrière. Pas d'icône son à l'écran (règle : les sons se règlent
- * dans Paramètres) : la voix est un réglage passé en propriété.
+ * Lecteur d'explication animée : enchaîne les scènes comme une vidéo (sous-titres + voix de KONAN enregistrée),
+ * s'arrête quand l'élève doit manipuler ou répondre à une question, et laisse revenir en arrière.
+ * Pas d'icône son à l'écran (règle : les sons se règlent dans Paramètres) : la voix est un réglage en propriété.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import type { ExplainerDef } from './types';
-import { prepareVoice, speak, stopVoice, toSpoken } from './voice';
+import { audioPath, playLine, sceneLines, stopAudio } from './audio';
+import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { KonanMascot } from '../../components/common/KonanMascot';
 
 interface Props<S> {
   def: ExplainerDef<S>;
+  /** Voix de KONAN (réglage Paramètres → Sons). Sans voix : sous-titres et temps de lecture. */
   voice?: boolean;
   /** Aperçu : ouvre directement cette scène, figée. */
   stillScene?: number;
@@ -44,9 +46,9 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
   const [playing, setPlaying] = useState(!still);
   const [ended, setEnded] = useState(false);
   const [interactionDone, setInteractionDone] = useState(false);
-  const voiceRef = useRef<SpeechSynthesisVoice | null>(null);
+  const [quizAnswered, setQuizAnswered] = useState(false);
   const timers = useRef<number[]>([]);
-  const stopSpeech = useRef<() => void>(() => {});
+  const stopLine = useRef<() => void>(() => {});
 
   const scene = def.scenes[index];
   const last = index === def.scenes.length - 1;
@@ -54,8 +56,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
   const clearAll = useCallback(() => {
     timers.current.forEach((t) => clearTimeout(t));
     timers.current = [];
-    stopSpeech.current();
-    stopSpeech.current = () => {};
+    stopLine.current();
+    stopLine.current = () => {};
   }, []);
 
   const goTo = useCallback(
@@ -63,6 +65,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
       clearAll();
       setEnded(false);
       setInteractionDone(false);
+      setQuizAnswered(false);
       setIndex(Math.max(0, Math.min(def.scenes.length - 1, i)));
     },
     [clearAll, def.scenes.length],
@@ -70,13 +73,14 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
 
   const advance = useCallback(() => {
     if (last) {
+      clearAll();
       setEnded(true);
       setPlaying(false);
     } else goTo(index + 1);
-  }, [goTo, index, last]);
+  }, [clearAll, goTo, index, last]);
 
-  // Déroulé d'une scène : lecture (voix ou temps de lecture), action de l'élève si la scène en demande une,
-  // puis passage à la suivante. Les refs évitent de relire le sous-titre quand l'élève termine son action.
+  // Déroulé d'une scène : phrase dite (ou temps de lecture), action de l'élève si la scène en demande une,
+  // puis passage à la suivante. Les questions, elles, attendent « Continuer ».
   const spokenRef = useRef(false);
   const sceneStartRef = useRef(0);
   const interactionRef = useRef(false);
@@ -89,41 +93,52 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
   const scheduledRef = useRef(false);
   const tryAdvance = useCallback(() => {
     const sc = sceneRef.current;
-    if (!spokenRef.current || scheduledRef.current) return;
+    if (!spokenRef.current || scheduledRef.current || sc.quiz) return;
     if (sc.interactive && !interactionRef.current) return;
     scheduledRef.current = true;
     const minMs = Math.max(sc.minMs ?? 0, 2200);
-    const wait = Math.max(0, minMs - (Date.now() - sceneStartRef.current)) + (sc.interactive ? 1100 : 650);
+    const wait = Math.max(0, minMs - (Date.now() - sceneStartRef.current)) + (sc.interactive ? 1100 : 600);
     timers.current.push(window.setTimeout(() => advanceRef.current(), wait));
   }, []);
 
+  const say = useCallback(
+    (key: 'main' | 'explain', onEnd: () => void) => {
+      const sc = sceneRef.current;
+      const lines = sceneLines(sc);
+      const line = key === 'main' ? lines.main : lines.explain;
+      if (!line) return onEnd();
+      stopLine.current();
+      if (!voice) {
+        const t = window.setTimeout(onEnd, readingMs(line.text));
+        timers.current.push(t);
+        stopLine.current = () => clearTimeout(t);
+        return;
+      }
+      stopLine.current = playLine(audioPath(def.id, line), readingMs(line.text), onEnd);
+    },
+    [def.id, voice],
+  );
+
   useEffect(() => {
     if (!started || !playing || still || ended) return;
-    const sc = sceneRef.current;
     spokenRef.current = false;
     scheduledRef.current = false;
     sceneStartRef.current = Date.now();
-    const onSpoken = () => {
+    say('main', () => {
       spokenRef.current = true;
       tryAdvance();
-    };
-    if (voice && voiceRef.current) {
-      stopSpeech.current = speak(sc.say ?? toSpoken(sc.text), voiceRef.current, onSpoken);
-    } else {
-      timers.current.push(window.setTimeout(onSpoken, readingMs(sc.text)));
-    }
+    });
     return clearAll;
-  }, [started, playing, still, ended, index, voice, tryAdvance, clearAll]);
+  }, [started, playing, still, ended, index, say, tryAdvance, clearAll]);
 
   useEffect(() => {
     interactionRef.current = interactionDone;
     if (interactionDone && playing) tryAdvance();
   }, [interactionDone, playing, tryAdvance]);
 
-  useEffect(() => () => stopVoice(), []);
+  useEffect(() => () => stopAudio(), []);
 
-  const start = async () => {
-    if (voice) voiceRef.current = await prepareVoice();
+  const start = () => {
     setStarted(true);
     setPlaying(true);
   };
@@ -141,7 +156,14 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
     goTo(0);
   };
 
+  const onQuizAnswered = () => {
+    setQuizAnswered(true);
+    // KONAN dit l'explication de la correction.
+    say('explain', () => {});
+  };
+
   const Stage = def.Stage;
+  const quiz = scene.quiz;
 
   return (
     <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-[#0e1626]">
@@ -189,7 +211,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
               </button>
               {onDone && (
                 <button type="button" onClick={onDone} className="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-bold hover:bg-blue-500">
-                  Passer aux questions
+                  Continuer la leçon
                 </button>
               )}
             </div>
@@ -197,18 +219,30 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
         )}
       </div>
 
-      {/* Sous-titre */}
-      <div className="flex min-h-[92px] items-start gap-3 px-4 pt-3">
-        <div className="shrink-0 pt-0.5">
-          <KonanMascot pose={scene.interactive ? 'notes' : 'idle'} size={42} still />
+      {/* Sous-titre ou question */}
+      <div className="px-4 pt-3">
+        {quiz && (
+          <p className="mb-1.5 text-[11px] font-extrabold uppercase tracking-wide text-blue-700 dark:text-sky-300">
+            {quiz.kind === 'match' ? 'Relie' : 'Petite question'}
+          </p>
+        )}
+        <div className="flex min-h-[80px] items-start gap-3">
+          <div className="shrink-0 pt-0.5">
+            <KonanMascot pose={quiz ? (quizAnswered ? 'done' : 'notes') : scene.interactive ? 'notes' : 'idle'} size={42} still />
+          </div>
+          <p key={index} className={`explainer-sub leading-relaxed text-slate-800 dark:text-slate-100 ${quiz ? 'text-[16px] font-bold' : 'text-[15px]'}`}>
+            <Rich text={scene.text} />
+          </p>
         </div>
-        <p key={index} className="explainer-sub text-[15px] leading-relaxed text-slate-800 dark:text-slate-100">
-          <Rich text={scene.text} />
-        </p>
+        {quiz && started && (
+          <div className="pb-1 pt-1">
+            <ExplainerQuizCard key={index} quiz={quiz} onAnswered={onQuizAnswered} onContinue={advance} />
+          </div>
+        )}
       </div>
 
       {/* Commandes */}
-      <div className="px-4 pb-4 pt-2">
+      <div className="px-4 pb-4 pt-3">
         <div className="mb-3 flex gap-1">
           {def.scenes.map((s, i) => (
             <button
@@ -216,7 +250,9 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
               type="button"
               aria-label={`Scène ${i + 1}`}
               onClick={() => started && goTo(i)}
-              className={`h-1.5 flex-1 rounded-full transition-colors ${i < index ? 'bg-blue-600' : i === index ? 'bg-blue-400' : 'bg-slate-200 dark:bg-slate-700'}`}
+              className={`h-1.5 flex-1 rounded-full transition-colors ${
+                s.quiz ? (i < index ? 'bg-amber-500' : i === index ? 'bg-amber-400' : 'bg-amber-200 dark:bg-amber-500/30') : i < index ? 'bg-blue-600' : i === index ? 'bg-blue-400' : 'bg-slate-200 dark:bg-slate-700'
+              }`}
             />
           ))}
         </div>
@@ -227,7 +263,13 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
           <button type="button" onClick={started ? togglePlay : start} disabled={ended} aria-label={playing ? 'Pause' : 'Lecture'} className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-600 text-white shadow-md disabled:opacity-40">
             {started && playing ? <Pause className="h-5 w-5" fill="currentColor" /> : <Play className="ml-0.5 h-5 w-5" fill="currentColor" />}
           </button>
-          <button type="button" onClick={() => (last ? advance() : goTo(index + 1))} disabled={!started || ended} aria-label="Scène suivante" className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 text-slate-700 disabled:opacity-30 dark:border-slate-700 dark:text-slate-200">
+          <button
+            type="button"
+            onClick={() => (last ? advance() : goTo(index + 1))}
+            disabled={!started || ended || (!!quiz && !quizAnswered)}
+            aria-label="Scène suivante"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 text-slate-700 disabled:opacity-30 dark:border-slate-700 dark:text-slate-200"
+          >
             <ChevronRight className="h-5 w-5" />
           </button>
         </div>
