@@ -819,6 +819,39 @@ export function matricielle(title: string, caption: string, s: { direction: stri
   return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
 }
 
+/** Une zone d'une page : position dans la feuille (largeur 300), lignes de texte (la première en gras). */
+export interface ZoneMaquette {
+  x: number;
+  y: number;
+  w: number;
+  lignes: string[];
+  color?: Couleur;
+  align?: 'start' | 'middle' | 'end';
+}
+
+/** Maquette d'une page (lettre, CV, note) : une feuille blanche et ses zones colorées, à leur place. */
+export function maquette(title: string, caption: string, s: { hauteur?: number; zones: ZoneMaquette[] }): PointVisualSchema {
+  const W = 440;
+  const wF = 300;
+  const x0 = (W - wF) / 2;
+  const hF = s.hauteur ?? 400;
+  const H = hF + 20;
+  const out = [svgOpen(W, H)];
+  out.push(`<rect x="${x0}" y="10" width="${wF}" height="${hF}" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>`);
+  for (const z of s.zones) {
+    const c = z.color ?? 'slate';
+    const h = 10 + z.lignes.length * 13;
+    const x = x0 + z.x;
+    const y = 10 + z.y;
+    out.push(`<rect x="${n2(x)}" y="${n2(y)}" width="${n2(z.w)}" height="${h}" rx="4" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="1.2"/>`);
+    const a = z.align ?? 'start';
+    const tx = a === 'start' ? x + 6 : a === 'end' ? x + z.w - 6 : x + z.w / 2;
+    z.lignes.forEach((l, i) => out.push(texte(tx, y + 15 + i * 13, l, i === 0 ? INK[c] : '#334155', 9.5, { bold: i === 0, anchor: a })));
+  }
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
 /** Une relation en extension (ses lignes), affichée en tableau. Pas de « _ » dans les cellules (indice mathématique). */
 export const relation = (title: string, caption: string, headers: string[], rows: (string | number)[][]): PointVisualSchema => ({
   type: 'custom_svg',
