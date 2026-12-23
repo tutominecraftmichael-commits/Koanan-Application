@@ -4,6 +4,7 @@
  * L'élève tourne lui-même le bouton du générateur et note ses mesures.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { StageProps } from '../types';
 import { Cable, ElectricDefs, Generator, Multimeter, Plug, ResistorBoard } from '../parts/Electric';
 import { BANDS_100, BOARD, GENERATOR, MULTIMETER, cablePath, type Pt } from '../parts/electricGeometry';
@@ -438,7 +439,7 @@ const RecapCard: React.FC = () => (
 
 const DEFAULT_USER = [6, 8, 10];
 
-export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, onInteractiveDone, still, sceneIndex }) => {
+export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, onInteractiveDone, still, sceneIndex, fill, controlsHost }) => {
   const [userVolts, setUserVolts] = useState(2);
   const [userPoints, setUserPoints] = useState<number[]>([]);
   const doneSent = useRef(false);
@@ -557,10 +558,63 @@ export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, o
         };
   const k = 400 / v.cw;
 
+  /* --- commandes de la manipulation */
+  const controls = interactive && (
+    <div
+      className={
+        fill
+          ? 'rounded-2xl border border-white/15 bg-slate-950/60 p-3.5 text-white shadow-lg backdrop-blur-md'
+          : 'mt-3 rounded-2xl border border-blue-200 bg-blue-50/70 p-3.5 dark:border-blue-500/30 dark:bg-blue-500/10'
+      }
+    >
+      <div className="mb-1.5 flex items-baseline justify-between">
+        <span className={`text-sm font-bold ${fill ? 'text-white' : 'text-slate-800 dark:text-slate-100'}`}>Bouton du générateur</span>
+        <span className={`text-lg font-extrabold tabular-nums ${fill ? 'text-sky-300' : 'text-blue-700 dark:text-sky-300'}`}>{userVolts.toFixed(1).replace('.', ',')} V</span>
+      </div>
+      <input
+        type="range"
+        min={0}
+        max={12}
+        step={1}
+        value={userVolts}
+        onChange={(e) => setUserVolts(Number(e.target.value))}
+        className={`w-full ${fill ? 'accent-sky-400' : 'accent-blue-600'}`}
+        aria-label="Tension du générateur"
+      />
+      <button
+        type="button"
+        onClick={notePoint}
+        disabled={userVolts <= 0 || taken.includes(userVolts)}
+        className={
+          fill
+            ? 'mt-2 w-full rounded-xl bg-blue-600 py-2.5 text-sm font-bold text-white shadow-sm transition active:scale-[0.98] disabled:bg-white/10 disabled:text-white/55'
+            : 'mt-2 w-full rounded-xl bg-blue-600 py-2.5 text-sm font-bold text-white shadow-sm transition active:scale-[0.98] disabled:bg-slate-300 disabled:text-slate-500 dark:disabled:bg-slate-700 dark:disabled:text-slate-400'
+        }
+      >
+        {userVolts <= 0 ? 'Monte la tension' : taken.includes(userVolts) ? 'Tourne le bouton vers une autre valeur' : 'Noter la mesure'}
+      </button>
+      <div className="mt-2.5 flex flex-wrap gap-1.5">
+        {userPoints.map((u) => (
+          <span
+            key={u}
+            className={`rounded-lg px-2 py-1 text-xs font-bold tabular-nums shadow-sm ${fill ? 'bg-white/10 text-white' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-200'}`}
+          >
+            U = {u.toFixed(2).replace('.', ',')} V · I = {mA(u).toFixed(1).replace('.', ',')} mA
+          </span>
+        ))}
+        <span className={`ml-auto self-center text-xs font-bold ${fill ? 'text-white/70' : 'text-slate-500 dark:text-slate-400'}`}>{Math.min(3, userPoints.length)} / 3 mesures</span>
+      </div>
+    </div>
+  );
+
   return (
-    <div>
-      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#0E2240]">
-        <svg ref={svgRef} viewBox="0 0 400 300" className="absolute inset-0 h-full w-full select-none" role="img" aria-label="Montage : générateur, conducteur ohmique, ampèremètre et voltmètre">
+    <div className={fill ? 'absolute inset-0' : undefined}>
+      <div className={fill ? 'absolute inset-0' : 'relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#0E2240]'}>
+        <svg
+          ref={svgRef}
+          viewBox="0 0 400 300"
+          className={`absolute inset-0 h-full w-full select-none ${fill ? 'overflow-visible' : ''}`}
+          role="img" aria-label="Montage : générateur, conducteur ohmique, ampèremètre et voltmètre">
           <ElectricDefs />
           <defs>
             <pattern id="el-grid" width="20" height="20" patternUnits="userSpaceOnUse">
@@ -572,8 +626,8 @@ export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, o
             </radialGradient>
           </defs>
           <g transform={`scale(${k}) translate(${-v.cx} ${-v.cy})`}>
-            <rect x={-300} y={-300} width={1100} height={1000} fill="#10284A" />
-            <rect x={-300} y={-300} width={1100} height={1000} fill="url(#el-grid)" />
+            <rect x={-3000} y={-3000} width={6400} height={6300} fill="#10284A" />
+            <rect x={-3000} y={-3000} width={6400} height={6300} fill="url(#el-grid)" />
 
             {/* lueurs de mise en valeur des branchements */}
             {glow === 'series' &&
@@ -629,7 +683,7 @@ export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, o
             {labels.includes('ammeter') && <Callout x={240} y={84} to={{ x: 296, y: 84 }} text="Ampèremètre" zoom={k} />}
             {labels.includes('voltmeter') && <Callout x={52} y={146} to={{ x: 52, y: 161 }} text="Voltmètre" zoom={k} />}
           </g>
-          <rect width={400} height={300} fill="url(#el-vignette)" pointerEvents="none" />
+          {!fill && <rect width={400} height={300} fill="url(#el-vignette)" pointerEvents="none" />}
 
           {/* graphique (petit en haut, puis plein écran) */}
           {g > 0.01 && (
@@ -648,48 +702,14 @@ export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, o
             </g>
           )}
 
-          {state.overlay && <rect width={400} height={300} fill="#020617" opacity={0.55} className="el-fade" />}
+          {state.overlay && <rect x={-3000} y={-3000} width={6400} height={6300} fill="#020617" opacity={0.55} className="el-fade" />}
           {(state.overlay === 'water' || state.overlay === 'water-narrow') && <WaterCard narrow={state.overlay === 'water-narrow'} />}
           {state.overlay === 'colors' && <ColorsCard />}
           {state.overlay === 'recap' && <RecapCard />}
         </svg>
       </div>
 
-      {/* commandes de la manipulation */}
-      {interactive && (
-        <div className="mt-3 rounded-2xl border border-blue-200 bg-blue-50/70 p-3.5 dark:border-blue-500/30 dark:bg-blue-500/10">
-          <div className="mb-1.5 flex items-baseline justify-between">
-            <span className="text-sm font-bold text-slate-800 dark:text-slate-100">Bouton du générateur</span>
-            <span className="text-lg font-extrabold tabular-nums text-blue-700 dark:text-sky-300">{userVolts.toFixed(1).replace('.', ',')} V</span>
-          </div>
-          <input
-            type="range"
-            min={0}
-            max={12}
-            step={1}
-            value={userVolts}
-            onChange={(e) => setUserVolts(Number(e.target.value))}
-            className="w-full accent-blue-600"
-            aria-label="Tension du générateur"
-          />
-          <button
-            type="button"
-            onClick={notePoint}
-            disabled={userVolts <= 0 || taken.includes(userVolts)}
-            className="mt-2 w-full rounded-xl bg-blue-600 py-2.5 text-sm font-bold text-white shadow-sm transition active:scale-[0.98] disabled:bg-slate-300 disabled:text-slate-500 dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
-          >
-            {userVolts <= 0 ? 'Monte la tension' : taken.includes(userVolts) ? 'Tourne le bouton vers une autre valeur' : 'Noter la mesure'}
-          </button>
-          <div className="mt-2.5 flex flex-wrap gap-1.5">
-            {userPoints.map((u) => (
-              <span key={u} className="rounded-lg bg-white px-2 py-1 text-xs font-bold tabular-nums text-slate-700 shadow-sm dark:bg-slate-800 dark:text-slate-200">
-                U = {u.toFixed(2).replace('.', ',')} V · I = {mA(u).toFixed(1).replace('.', ',')} mA
-              </span>
-            ))}
-            <span className="ml-auto self-center text-xs font-bold text-slate-500 dark:text-slate-400">{Math.min(3, userPoints.length)} / 3 mesures</span>
-          </div>
-        </div>
-      )}
+      {fill ? controlsHost && controls && createPortal(controls, controlsHost) : controls}
 
       <style>{`
         .el-pulse{animation:el-pulse 1.4s ease-in-out infinite}

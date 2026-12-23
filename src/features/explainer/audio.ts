@@ -1,5 +1,5 @@
 /**
- * Voix des explications animées : la voix de KONAN (Gemini « Puck », la même que KONÉ), enregistrée UNE fois à
+ * Voix des explications animées : la voix du grand frère (Gemini « Achird », vitesse normale), enregistrée UNE fois à
  * l'avance par scripts/generateExplainerAudio.ts → public/explainer-audio/<leçon>/<clé>-<empreinte>.m4a.
  * Le nom du fichier contient une empreinte du texte dit : si on change la phrase, l'ancien fichier n'est plus
  * utilisé et le script en fabrique un nouveau. Sans fichier (pas encore généré, hors ligne) : sous-titres seuls.
@@ -49,47 +49,89 @@ export function allLines<S>(def: ExplainerDef<S>): SpokenLine[] {
   return out;
 }
 
-/** Lecteur unique : une phrase à la fois. onEnd est appelé à la fin, ou après le temps de lecture si le fichier manque. */
+/** Une phrase en cours : on peut l'arrêter et savoir où en est la voix (0 → 1), pour les sous-titres. */
+export interface LineHandle {
+  stop: () => void;
+  progress: () => number;
+}
+
+/** Petits silences au début et à la fin des fichiers de voix (s). */
+const LEAD_S = 0.15;
+const TAIL_S = 0.35;
+
+/**
+ * Lecteur unique : une phrase à la fois. onEnd est appelé à la fin, ou après le temps de lecture si le fichier
+ * manque (src null : pas de voix voulue). progress() suit la voix, ou le temps de lecture sans voix.
+ */
 let el: HTMLAudioElement | null = null;
 
-export function playLine(src: string, fallbackMs: number, onEnd: () => void): () => void {
-  if (typeof window === 'undefined') {
-    onEnd();
-    return () => {};
-  }
-  if (!el) el = new Audio();
-  const audio = el;
+export function playLine(src: string | null, fallbackMs: number, onEnd: () => void): LineHandle {
   let done = false;
   let fallback = 0;
+  let timerStart = 0;
+  let mode: 'wait' | 'audio' | 'timer' = 'wait';
+  const startTimer = () => {
+    mode = 'timer';
+    timerStart = performance.now();
+    clearTimeout(fallback);
+    fallback = window.setTimeout(finish, fallbackMs);
+  };
   const finish = () => {
     if (done) return;
     done = true;
     clearTimeout(fallback);
-    audio.onended = null;
-    audio.onerror = null;
+    if (audio) {
+      audio.onended = null;
+      audio.onerror = null;
+      audio.onplaying = null;
+    }
     onEnd();
   };
-  audio.onended = finish;
-  audio.onerror = () => {
-    // Pas de voix pour cette phrase : on laisse le temps de lire le sous-titre.
-    audio.onerror = null;
-    clearTimeout(fallback);
-    fallback = window.setTimeout(finish, fallbackMs);
-  };
-  audio.src = src;
-  audio.currentTime = 0;
-  audio.play().catch(() => {
-    if (!done) {
-      clearTimeout(fallback);
-      fallback = window.setTimeout(finish, fallbackMs);
+  if (typeof window === 'undefined') {
+    onEnd();
+    return { stop: () => {}, progress: () => 1 };
+  }
+  let audio: HTMLAudioElement | null = null;
+  if (!src) startTimer();
+  else {
+    if (!el) el = new Audio();
+    audio = el;
+    audio.onended = finish;
+    audio.onplaying = () => {
+      if (mode === 'wait') mode = 'audio';
+    };
+    audio.onerror = () => {
+      // Pas de voix pour cette phrase : on laisse le temps de lire le sous-titre.
+      if (audio) audio.onerror = null;
+      if (!done) startTimer();
+    };
+    audio.src = src;
+    audio.currentTime = 0;
+    audio.play().catch(() => {
+      if (!done && mode !== 'timer') startTimer();
+    });
+  }
+  const progress = () => {
+    if (done) return 1;
+    if (mode === 'timer') return Math.min(1, (performance.now() - timerStart) / fallbackMs);
+    if (mode === 'audio' && audio && Number.isFinite(audio.duration) && audio.duration > 0) {
+      const span = Math.max(0.3, audio.duration - LEAD_S - TAIL_S);
+      return Math.max(0, Math.min(1, (audio.currentTime - LEAD_S) / span));
     }
-  });
-  return () => {
-    done = true;
-    clearTimeout(fallback);
-    audio.onended = null;
-    audio.onerror = null;
-    audio.pause();
+    return 0;
+  };
+  return {
+    stop: () => {
+      done = true;
+      clearTimeout(fallback);
+      if (audio) {
+        audio.onended = null;
+        audio.onerror = null;
+        audio.onplaying = null;
+        audio.pause();
+      }
+    },
+    progress,
   };
 }
 

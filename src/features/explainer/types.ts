@@ -42,6 +42,12 @@ export interface StageProps<S> {
   onInteractiveDone: () => void;
   /** Aperçu figé : pas de transition (captures d'écran). */
   still?: boolean;
+  /**
+   * Plein écran : le dessin remplit tout l'écran (le décor déborde du cadre 400 × 300, sans bord ni coins), et
+   * les commandes de manipulation vont dans controlsHost, placé par le lecteur.
+   */
+  fill?: boolean;
+  controlsHost?: HTMLElement | null;
 }
 
 export interface ExplainerDef<S> {
