@@ -1,24 +1,25 @@
 /**
  * L'explication animée d'une mini-leçon, ouverte par la leçon (chargée à la demande, voir registry.ts).
  * Elle démarre seule, en plein écran : l'appui sur « Commencer la leçon » autorise le plein écran et le son.
- * À la fin, on passe aux questions de la leçon (pas de croix pour sauter l'explication, fondateur 2026-12-23).
+ * L'explication EST la mini-leçon (fondateur, 2026-12-23 : ses questions sont posées pendant l'animation, on
+ * n'en repose pas après) : à la fin, la leçon reçoit le score et valide la mini-leçon. Pas de croix pour sauter.
  */
 import { useEffect, useState } from 'react';
-import { ExplainerPlayer } from './ExplainerPlayer';
+import { ExplainerPlayer, type ExplainerResult } from './ExplainerPlayer';
 import { loadExplainer } from './registry';
 import type { ExplainerDef } from './types';
 
-export default function LessonExplainer({ pointId, onFinish }: { pointId: string; onFinish: (completed: boolean) => void }) {
+export default function LessonExplainer({ pointId, onFinish }: { pointId: string; onFinish: (result: ExplainerResult | null) => void }) {
   const [def, setDef] = useState<ExplainerDef<unknown> | null>(null);
 
   useEffect(() => {
     let alive = true;
     const p = loadExplainer(pointId);
     if (!p) {
-      onFinish(false);
+      onFinish(null);
       return;
     }
-    p.then((d) => alive && setDef(d)).catch(() => alive && onFinish(false));
+    p.then((d) => alive && setDef(d)).catch(() => alive && onFinish(null));
     return () => {
       alive = false;
     };
@@ -33,5 +34,5 @@ export default function LessonExplainer({ pointId, onFinish }: { pointId: string
       </div>
     );
   }
-  return <ExplainerPlayer def={def} autoStart onDone={() => onFinish(true)} />;
+  return <ExplainerPlayer def={def} autoStart onDone={onFinish} />;
 }
