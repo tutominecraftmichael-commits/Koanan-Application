@@ -11,7 +11,7 @@
  * - la voix parle seulement pendant le cours, jamais pendant les questions.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { RotateCcw, X } from 'lucide-react';
+import { Maximize2, Minimize2, RotateCcw } from 'lucide-react';
 import type { ExplainerDef } from './types';
 import { audioPath, loadTimings, playLine, sceneLine, stopAudio, type LineHandle, type VoiceTimings } from './audio';
 import { ExplainerQuizCard } from './ExplainerQuizCard';
@@ -29,9 +29,9 @@ interface Props<S> {
   /** Démarre sans attendre l'appui (dans la leçon, l'élève a déjà touché l'écran pour entrer). */
   autoStart?: boolean;
   onDone?: () => void;
-  /** Croix en haut à droite (quitter l'explication). Sans elle, pas de croix. */
-  onClose?: () => void;
 }
+// Pas de croix (fondateur, 2026-12-23) : elle faisait sauter l'explication et ramenait à l'ancien écran de la
+// leçon. En haut à droite, un seul bouton : sortir du plein écran (ou y revenir). L'explication continue.
 
 const readingMs = (text: string) => Math.max(2200, 700 + text.replace(/\*\*/g, '').length * 55);
 /** « Revenir » rejoue la partie en cours si elle a commencé depuis plus longtemps que ça, sinon la précédente. */
@@ -115,7 +115,16 @@ function leaveFullscreen() {
   }
 }
 
-export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone, onClose }: Props<S>) {
+const fullscreenSupported = () => {
+  const doc = document as FsDocument & { webkitFullscreenEnabled?: boolean };
+  return !!(doc.fullscreenEnabled || doc.webkitFullscreenEnabled);
+};
+const isFullscreenNow = () => {
+  const doc = document as FsDocument;
+  return !!(doc.fullscreenElement || doc.webkitFullscreenElement);
+};
+
+export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone }: Props<S>) {
   const still = stillScene !== undefined;
   const [started, setStarted] = useState(still || !!autoStart);
   /**
@@ -299,10 +308,22 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
     setStarted(true);
   };
 
-  const close = () => {
-    clearAll();
-    quitFullscreen();
-    onClose?.();
+  /** Plein écran ou non (l'élève peut en sortir avec le bouton, avec Échap, ou par le système). */
+  const [fullscreen, setFullscreen] = useState(isFullscreenNow);
+  useEffect(() => {
+    const sync = () => setFullscreen(isFullscreenNow());
+    document.addEventListener('fullscreenchange', sync);
+    document.addEventListener('webkitfullscreenchange', sync);
+    return () => {
+      document.removeEventListener('fullscreenchange', sync);
+      document.removeEventListener('webkitfullscreenchange', sync);
+    };
+  }, []);
+  const toggleFullscreen = () => {
+    if (isFullscreenNow()) {
+      ownFullscreen.current = false;
+      leaveFullscreen();
+    } else goFullscreen();
   };
 
   const canContinue = started && spoken && !quiz && (!scene.interactive || interactionDone);
@@ -342,16 +363,16 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
         </div>
       </div>
 
-      {/* En haut : revenir en arrière, quitter */}
+      {/* En haut : revenir en arrière ; sortir du plein écran (ou y revenir) */}
       {started && (
         <div className="absolute inset-x-0 top-0 z-40 flex items-center justify-between px-3 pt-[calc(env(safe-area-inset-top)_+_12px)]">
           <RoundButton label="Revenir en arrière" onClick={goBack}>
             <RotateCcw className="h-[18px] w-[18px]" strokeWidth={2.6} />
             <span>Revenir</span>
           </RoundButton>
-          {onClose && (
-            <RoundButton label="Quitter l'explication" onClick={close}>
-              <X className="h-5 w-5" strokeWidth={2.6} />
+          {!still && fullscreenSupported() && (
+            <RoundButton label={fullscreen ? 'Quitter le plein écran' : 'Plein écran'} onClick={toggleFullscreen}>
+              {fullscreen ? <Minimize2 className="h-5 w-5" strokeWidth={2.6} /> : <Maximize2 className="h-5 w-5" strokeWidth={2.6} />}
             </RoundButton>
           )}
         </div>

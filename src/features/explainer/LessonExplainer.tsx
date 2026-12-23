@@ -1,7 +1,7 @@
 /**
  * L'explication animée d'une mini-leçon, ouverte par la leçon (chargée à la demande, voir registry.ts).
  * Elle démarre seule, en plein écran : l'appui sur « Commencer la leçon » autorise le plein écran et le son.
- * Fin ou croix : on passe aux questions de la leçon.
+ * À la fin, on passe aux questions de la leçon (pas de croix pour sauter l'explication, fondateur 2026-12-23).
  */
 import { useEffect, useState } from 'react';
 import { ExplainerPlayer } from './ExplainerPlayer';
@@ -33,5 +33,5 @@ export default function LessonExplainer({ pointId, onFinish }: { pointId: string
       </div>
     );
   }
-  return <ExplainerPlayer def={def} autoStart onDone={() => onFinish(true)} onClose={() => onFinish(false)} />;
+  return <ExplainerPlayer def={def} autoStart onDone={() => onFinish(true)} />;
 }
