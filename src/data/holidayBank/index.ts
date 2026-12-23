@@ -8,6 +8,7 @@ const LOADERS: Record<string, () => Promise<{ default: HolidayBankItem[] }>> = {
   terminale: () => import('./terminale'),
   premiere: () => import('./premiere'),
   seconde: () => import('./seconde'),
+  lmd_srit_l2: () => import('./lmd_srit_l2'),
 };
 
 export function holidayBankLevel(grade: string): string | null {

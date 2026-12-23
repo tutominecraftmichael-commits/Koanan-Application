@@ -10,7 +10,7 @@ import { registerHooks } from 'node:module';
 registerHooks({ load(url, c, next) { return url.endsWith('.css') ? { format: 'module', source: '', shortCircuit: true } : next(url, c); } });
 (globalThis as any).localStorage ??= { getItem: () => null, setItem() {}, removeItem() {} };
 
-const { getCurriculumChapters, loadAllCurriculum } = await import('../src/lib/curriculum/curriculumRegistry');
+const { getCurriculumChapters, getAuthoredChaptersRaw, loadAllCurriculum } = await import('../src/lib/curriculum/curriculumRegistry');
 await loadAllCurriculum();
 const { cleanFormulasAndIndices, sanitizeFormulaForKatex, latexCommandsToUnicode } = await import('../src/components/common/MathRenderer');
 const { loadWholeHolidayBank } = await import('../src/data/holidayBank');
@@ -23,6 +23,8 @@ const ABSENT_RE = /(ci-dessous|ci-dessus|ci-contre|la figure|le schéma|le graph
 
 const chapterSubject = new Map<string, string>();
 for (const g of GRADES) for (const s of SUBJECTS) for (const ch of getCurriculumChapters(s as any, g as any)) chapterSubject.set(ch.id, s);
+// Université (LMD) : chaque filière a ses propres matières, on les prend telles qu'écrites.
+for (const ch of getAuthoredChaptersRaw()) if (String(ch.gradeLevel).startsWith('lmd_')) chapterSubject.set(ch.id, ch.subjectId);
 
 const problems: string[] = [];
 const katexOk = (latex: string) => {
