@@ -57,6 +57,10 @@ import { isLyceeGrade } from '../../lib/curriculum/types';
 import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
 import { getOralStoryForPoint, hasHeardStory, markStoryHeard } from './storyBuilder';
+import { hasExplainer, hasSeenExplainer, markExplainerSeen } from '../explainer/registry';
+
+// Explication animée (2026-12-23) : son code (dessins, voix, scénario) n'est chargé qu'à l'ouverture.
+const LessonExplainer = React.lazy(() => import('../explainer/LessonExplainer'));
 import { afterShine } from '../../lib/shineClick';
 import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
@@ -118,6 +122,7 @@ type LessonPhase =
   | 'warmup' // Révision du jour : questions dues (révision espacée), de mémoire, avant la leçon
   | 'intro' // Écran d'introduction animé de la mini-leçon (Présentation, Enjeu Bac/BEPC, Objectifs)
   | 'story' // Histoire-Géo (toutes classes) : récit oral d'abord, puis questions seules sans paragraphes
+  | 'explainer' // Explication animée plein écran (voix, dessins, manipulations, questions), au premier passage
   | 'learning' // Défilement continu : Cours progressif + Test de compréhension immédiat
   | 'catchup' // Boucle de rattrapage (Rappel du cours ciblé + Question manquée) pour atteindre 100%
   | 'devoir' // « Exercice type devoir » sur papier puis correction pas à pas (2026-12-13), après les étapes
@@ -646,6 +651,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           return;
         }
       }
+      if (!isReviewItem && bm.exerciseIndex === 0 && hasExplainer(point.id) && !hasSeenExplainer(userId, point.id)) {
+        setExerciseIndex(0);
+        setPhase('explainer');
+        return;
+      }
       if (isHistoireGeo && !isReviewItem && bm.exerciseIndex === 0 && !hasHeardStory(userId, point.id)) {
         setExerciseIndex(0);
         setPhase('story');
@@ -656,6 +666,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       return;
     }
     setExerciseIndex(fallbackIndex);
+    // Première fois sur une mini-leçon qui a son explication animée : on la regarde d'abord.
+    if (point && !isReviewItem && fallbackIndex === 0 && hasExplainer(point.id) && !hasSeenExplainer(userId, point.id)) {
+      setPhase('explainer');
+      return;
+    }
     if (isHistoireGeo && point && !isReviewItem && !hasHeardStory(userId, point.id)) {
       setPhase('story');
       return;
@@ -1123,7 +1138,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // =========================================================================
   // POMODORO : chrono de VRAI travail, fin de séance, pause
   // =========================================================================
-  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'story' || phase === 'learning' || phase === 'catchup' || phase === 'point_celebration' || phase === 'chapter_transition' || phase === 'feynman';
+  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'story' || phase === 'explainer' || phase === 'learning' || phase === 'catchup' || phase === 'point_celebration' || phase === 'chapter_transition' || phase === 'feynman';
   const { isIdle: coachIdle } = coach;
   useEffect(() => {
     if (!workLimitSec || !timedPhase || !timerStarted || overtime || shortBreakEndsAt !== null) return;
@@ -2103,7 +2118,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Fondateur 2026-12-14 : plus aucun nom de méthode (« Rappel actif »…), des phrases simples */}
             {currentItem.isReview
               ? 'Tu as déjà vu cette leçon. Cette fois, essaie de répondre sans la fiche : elle s’affiche si tu te trompes.'
-              : activeItemIndex === 0
+              : hasExplainer(currentPoint.id) && !hasSeenExplainer(userId, currentPoint.id)
+                ? 'Salut ! Pour cette leçon, je te fais d’abord une explication animée, avec ma voix et des questions au fil de l’histoire. Mets le son ! Ensuite, tu t’entraînes.'
+                : activeItemIndex === 0
                 ? 'Salut ! Je t’explique cette leçon étape par étape : tu lis la fiche, puis tu réponds à ma question. Tes erreurs reviennent à la fin.'
                 : 'Leçon suivante ! Même méthode : une fiche, puis une question.'}
           </p>
@@ -2172,6 +2189,22 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // l'élève croyait devoir faire 8 leçons en 25 min.
   const sessionLessonTotal = Math.max(1, sessionPayload?.itemsToReview.length || 1);
   const sessionLessonNumber = Math.min(activeItemIndex + 1, sessionLessonTotal);
+
+  if (phase === 'explainer') {
+    // Plein écran par-dessus la leçon ; à la fin (ou à la croix), les étapes de la leçon commencent.
+    return (
+      <React.Suspense fallback={<div className="keep-dark fixed inset-0 z-[80] bg-[#050B1A]" />}>
+        <LessonExplainer
+          key={`explainer-${currentPoint.id}`}
+          pointId={currentPoint.id}
+          onFinish={(completed) => {
+            if (completed) markExplainerSeen(userId, currentPoint.id);
+            setPhase('learning');
+          }}
+        />
+      </React.Suspense>
+    );
+  }
 
   if (phase === 'story') {
     const storySpec = getOralStoryForPoint(currentPoint, currentItem.chapterTitle);

@@ -1,0 +1,8 @@
+/** Toutes les explications animées (le script de voix les parcourt ; les mini-leçons les retrouvent par id). */
+import type { ExplainerDef } from '../types';
+import { ohmLawExplainer } from './ohmLaw';
+import { diodesExplainer } from './diodes';
+import { relativeMotionExplainer } from './relativeMotion';
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export const EXPLAINERS: ExplainerDef<any>[] = [ohmLawExplainer, diodesExplainer, relativeMotionExplainer];
