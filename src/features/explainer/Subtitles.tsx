@@ -1,7 +1,7 @@
 /**
  * Sous-titres des explications animées (fondateur, 2026-12-23) : comme dans une vidéo, la phrase s'écrit au fur et
  * à mesure que la voix parle, par petits morceaux (pas de bloc de texte). Les mots importants (**mot**) sont en
- * couleur, soulignés, et de petites particules bleues jaillissent quand ils arrivent : « ça, c'est nouveau ».
+ * gras et en couleur, et de petites particules bleues jaillissent à leur entrée (puis disparaissent) : « ça, c'est nouveau ».
  *
  * Synchronisation : on connaît où en est la voix (0 → 1). Chaque mot reçoit un poids (sa longueur dite, plus une
  * pause après une virgule ou un point) ; un mot apparaît quand la voix atteint sa place.
@@ -94,22 +94,19 @@ function parseSubtitle(text: string): { words: Word[]; cues: Cue[] } {
   return { words, cues };
 }
 
-/** Particules bleues : une gerbe quand le mot arrive, puis quelques étincelles qui restent autour. */
+/**
+ * Particules bleues : une seule gerbe, à l'entrée du mot, puis plus rien (fondateur, 2026-12-23 : pas
+ * d'étincelles qui restent, pas de soulignement ; le mot reste juste en gras).
+ */
 const BURST = Array.from({ length: 12 }, (_, i) => {
   const a = (i / 12) * Math.PI * 2 + (i % 2 ? 0.3 : 0);
   const r = 26 + (i % 3) * 10;
   return { dx: Math.cos(a) * r, dy: Math.sin(a) * r * 0.75, size: 4 + (i % 3), delay: (i % 4) * 35 };
 });
-const TWINKLES = [
-  { left: '-6px', top: '-5px', delay: '0s' },
-  { left: '100%', top: '-8px', delay: '.5s' },
-  { left: '92%', top: '100%', delay: '1s' },
-  { left: '-9px', top: '80%', delay: '1.3s' },
-];
 
 function KeyWord({ text, shown }: { text: string; shown: boolean }) {
   return (
-    <span className={`relative inline-block font-extrabold text-sky-300 underline decoration-sky-400 decoration-2 underline-offset-[5px] ${shown ? 'sub-word-in' : 'opacity-0'}`}>
+    <span className={`relative inline-block font-extrabold text-sky-300 ${shown ? 'sub-word-in' : 'opacity-0'}`}>
       {text}
       {shown && (
         <span aria-hidden className="pointer-events-none absolute inset-0">
@@ -122,9 +119,6 @@ function KeyWord({ text, shown }: { text: string; shown: boolean }) {
               />
             ))}
           </span>
-          {TWINKLES.map((t, i) => (
-            <i key={i} className="sub-twinkle absolute block h-[5px] w-[5px] rounded-full bg-sky-300" style={{ left: t.left, top: t.top, animationDelay: t.delay }} />
-          ))}
         </span>
       )}
     </span>
@@ -185,8 +179,6 @@ export function Subtitles({ text, getProgress, playKey }: Props) {
         span.sub-word-in{display:inline-block}
         .sub-spark{animation:sub-spark .9s cubic-bezier(.15,.7,.3,1) both}
         @keyframes sub-spark{0%{opacity:0;transform:translate(0,0) scale(.4)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.2)}}
-        .sub-twinkle{animation:sub-twinkle 1.6s ease-in-out infinite;box-shadow:0 0 6px 1px rgba(56,189,248,.8)}
-        @keyframes sub-twinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
       `}</style>
     </p>
   );
