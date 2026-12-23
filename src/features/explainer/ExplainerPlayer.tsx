@@ -82,16 +82,27 @@ function RoundButton({ label, onClick, children }: { label: string; onClick: () 
 type FsElement = HTMLElement & { webkitRequestFullscreen?: () => void };
 type FsDocument = Document & { webkitFullscreenElement?: Element; webkitExitFullscreen?: () => void };
 
-function enterFullscreen(node: HTMLElement | null) {
+/**
+ * Passe en plein écran. Rend false si l'écran y était déjà (la séance est souvent déjà en plein écran : on ne
+ * doit alors pas en sortir à la fin de l'explication) ou si le navigateur ne sait pas faire.
+ */
+function enterFullscreen(node: HTMLElement | null): boolean {
   const el = node as FsElement | null;
   const doc = document as FsDocument;
-  if (!el || doc.fullscreenElement || doc.webkitFullscreenElement) return;
+  if (!el || doc.fullscreenElement || doc.webkitFullscreenElement) return false;
   try {
-    if (el.requestFullscreen) el.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
-    else el.webkitRequestFullscreen?.();
+    if (el.requestFullscreen) {
+      el.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
+      return true;
+    }
+    if (el.webkitRequestFullscreen) {
+      el.webkitRequestFullscreen();
+      return true;
+    }
   } catch {
     /* navigateur sans plein écran (iPhone) : le lecteur couvre déjà toute la page */
   }
+  return false;
 }
 
 function leaveFullscreen() {
@@ -165,18 +176,29 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
     return clearAll;
   }, [started, still, index, pos, playId, def, voice, clearAll]);
 
+  /** Le plein écran a été demandé par le lecteur (sinon, on n'en sort pas : c'est celui de la séance). */
+  const ownFullscreen = useRef(false);
+  const goFullscreen = useCallback(() => {
+    if (enterFullscreen(rootRef.current)) ownFullscreen.current = true;
+  }, []);
+  const quitFullscreen = useCallback(() => {
+    if (!ownFullscreen.current) return;
+    ownFullscreen.current = false;
+    leaveFullscreen();
+  }, []);
+
   useEffect(
     () => () => {
       stopAudio();
-      leaveFullscreen();
+      quitFullscreen();
     },
-    [],
+    [quitFullscreen],
   );
 
   // Dans la leçon, l'appui qui ouvre l'explication autorise le plein écran.
   useEffect(() => {
-    if (autoStart && !still) enterFullscreen(rootRef.current);
-  }, [autoStart, still]);
+    if (autoStart && !still) goFullscreen();
+  }, [autoStart, still, goFullscreen]);
 
   const getProgress = useCallback(() => (still ? 1 : (line.current?.progress() ?? 0)), [still]);
   const getTime = useCallback(() => (still ? null : (line.current?.audioTime() ?? null)), [still]);
@@ -215,12 +237,12 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
     }
     if (next >= ord.length) {
       clearAll();
-      leaveFullscreen();
+      quitFullscreen();
       onDone?.();
       return;
     }
     jumpTo(next, ord === order ? undefined : ord);
-  }, [clearAll, def, jumpTo, onDone, order, pos]);
+  }, [clearAll, def, jumpTo, onDone, order, pos, quitFullscreen]);
 
   /** Réponse à une question : une erreur (hors « relier » et hors rattrapage) la remet en rattrapage. */
   const onAnswered = (correct: boolean) => {
@@ -273,13 +295,13 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   };
 
   const start = () => {
-    enterFullscreen(rootRef.current);
+    goFullscreen();
     setStarted(true);
   };
 
   const close = () => {
     clearAll();
-    leaveFullscreen();
+    quitFullscreen();
     onClose?.();
   };
 

@@ -5,7 +5,7 @@
  * « Puisque tu as vu ça… », « Donc… », « De tout ce qu'on a vu, voici ce qu'on peut conclure… »), et des questions
  * au fil de l'histoire.
  * Fil : le tuyau d'eau pour sentir l'idée → le montage → l'expérience (l'élève mesure) → les points → on DÉDUIT
- * la loi → on la vérifie autrement (anneaux) → astuce → à retenir → relier.
+ * la loi → on la vérifie autrement (anneaux) → astuce → plusieurs résistors (série, dérivation) → à retenir → relier.
  * Les phrases « say » sont celles que dit la voix (nombres et symboles écrits comme on les prononce).
  */
 import type { ExplainerDef } from '../types';
@@ -216,8 +216,8 @@ export const ohmLawExplainer: ExplainerDef<OhmState> = {
     },
     {
       id: 'anneaux-resultat',
-      text: 'Donc 1, 0, et un zéro de plus : **100 Ω**. Exactement ce qu’on a trouvé avec le graphique ! Le dernier anneau, **doré**, dit que la valeur est juste à 5 % près.',
-      say: 'Donc un, zéro, et un zéro de plus : cent ohms. Exactement ce qu’on a trouvé avec le graphique ! Le dernier anneau, doré, dit que la valeur est juste à cinq pour cent près.',
+      text: 'Donc 1, 0, et un zéro de plus : **100 Ω**. Exactement ce qu’on a trouvé avec le graphique ! Le dernier anneau, **doré**, dit que la valeur est juste à 5 % près. Argenté, ce serait 10 %.',
+      say: 'Donc un, zéro, et un zéro de plus : cent ohms. Exactement ce qu’on a trouvé avec le graphique ! Le dernier anneau, doré, dit que la valeur est juste à cinq pour cent près. Argenté, ce serait dix pour cent.',
       state: { ...base, camera: 'bands', volts: 4, swapped: true, bands: true },
     },
     {
@@ -243,6 +243,69 @@ export const ohmLawExplainer: ExplainerDef<OhmState> = {
           'Le **troisième anneau** dit combien de zéros ajouter : marron = 1, donc un zéro. 22 suivi d’un zéro : **220 Ω**.',
           'Le piège : 221 Ω, c’est lire le troisième anneau comme un chiffre. Non : le troisième anneau, c’est le **nombre de zéros**.',
           'Pour l’ordre des couleurs : « Ne Manger Rien Ou Jeûner, Voilà Bien Votre Grande Bonté ».',
+        ],
+      },
+    },
+    {
+      id: 'serie',
+      text: 'Encore une chose. Souvent, il y a plusieurs résistors. Premier montage : **en série**, à la file, sur un seul chemin. Le courant est freiné deux fois.',
+      state: { ...base, volts: 4, swapped: true, overlay: 'series' },
+      minMs: 5000,
+    },
+    {
+      id: 'serie-calc',
+      text: 'Donc les résistances s’additionnent : 40 Ω plus 60 Ω, ça fait 100 Ω. En série, on trouve toujours **plus que la plus grande**.',
+      say: 'Donc les résistances s’additionnent : quarante ohms plus soixante ohms, ça fait cent ohms. En série, on trouve toujours plus que la plus grande.',
+      state: { ...base, volts: 4, swapped: true, overlay: 'series-calc' },
+      minMs: 4500,
+    },
+    {
+      id: 'q-assoc-serie',
+      text: 'Un résistor de 220 Ω et un de 330 Ω, branchés en série. Ensemble, ils valent combien ?',
+      say: 'Un résistor de deux cent vingt ohms et un de trois cent trente ohms, branchés en série. Ensemble, ils valent combien ?',
+      state: { ...base, volts: 4, swapped: true, overlay: 'series' },
+      quiz: {
+        kind: 'mcq',
+        options: ['110 Ω', '132 Ω', '550 Ω', '72 600 Ω'],
+        answer: 2,
+        explain: 'En série, on additionne : 220 plus 330, ça fait 550 ohms.',
+        details: [
+          'En série, les résistors sont **à la file** : le courant traverse le premier, puis le second. Il est freiné deux fois, donc les freins s’ajoutent.',
+          'La résistance équivalente, c’est la somme : Rₑ = R₁ + R₂ = 220 + 330 = **550 Ω**.',
+          'Vérifie : 550 Ω, c’est bien **plus que la plus grande** (330 Ω). En série, c’est toujours le cas.',
+          'Les pièges : 110 Ω, c’est une soustraction. 72 600, c’est une multiplication. Et 132 Ω, c’est la formule de la dérivation, pas celle de la série.',
+          'Avec plus de deux résistors en série, on additionne tout : Rₑ = R₁ + R₂ + R₃ + …',
+        ],
+      },
+    },
+    {
+      id: 'derivation',
+      text: 'Deuxième montage : **en dérivation**, côte à côte, chacun sur sa branche. Le courant a deux chemins, donc il passe plus facilement.',
+      state: { ...base, volts: 4, swapped: true, overlay: 'parallel' },
+      minMs: 5000,
+    },
+    {
+      id: 'derivation-calc',
+      text: 'Donc la résistance baisse. Pour deux résistors : R1 fois R2, divisé par R1 plus R2. 40 fois 60, 2 400, divisé par 100 : **24 Ω**. En dérivation, c’est toujours **moins que la plus petite**.',
+      say: 'Donc la résistance baisse. Pour deux résistors : R un fois R deux, divisé par R un plus R deux. Quarante fois soixante, deux mille quatre cents, divisé par cent : vingt-quatre ohms. En dérivation, c’est toujours moins que la plus petite.',
+      state: { ...base, volts: 4, swapped: true, overlay: 'parallel-calc' },
+      minMs: 6000,
+    },
+    {
+      id: 'q-assoc-derivation',
+      text: 'Vrai ou faux : deux résistors de 100 Ω branchés en dérivation, ensemble, ça fait 200 Ω.',
+      say: 'Vrai ou faux : deux résistors de cent ohms branchés en dérivation, ensemble, ça fait deux cents ohms.',
+      state: { ...base, volts: 4, swapped: true, overlay: 'parallel' },
+      quiz: {
+        kind: 'true_false',
+        answer: false,
+        explain: 'C’est faux : 200 Ω, ce serait en série. En dérivation, 100 fois 100, divisé par 100 plus 100, ça fait 50 ohms.',
+        details: [
+          'En dérivation, le courant a **deux chemins**. Il passe plus facilement, donc la résistance équivalente **baisse** : elle est toujours **moins que la plus petite**. 200 Ω est impossible.',
+          'Le calcul pour deux résistors : Rₑ = (R₁ × R₂) ÷ (R₁ + R₂) = (100 × 100) ÷ (100 + 100) = 10 000 ÷ 200 = **50 Ω**.',
+          'Astuce : deux résistors **identiques** en dérivation, ça fait la moitié d’un seul : la moitié de 100 Ω, c’est 50 Ω.',
+          'La règle générale, pour autant de résistors qu’on veut : 1 / Rₑ = 1 / R₁ + 1 / R₂ + … Ici : 1/100 + 1/100 = 2/100, donc Rₑ = 100 / 2 = 50 Ω.',
+          'Le piège : additionner les résistances, c’est seulement **en série**.',
         ],
       },
     },

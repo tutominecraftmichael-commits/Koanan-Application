@@ -34,8 +34,11 @@ export interface OhmState {
   slope?: 0 | 1 | 2;
   formula?: boolean;
   bands?: boolean;
-  /** Cartes plein écran : comparaison du tuyau d'eau (2 temps), code des couleurs, à retenir. */
-  overlay?: 'water' | 'water-narrow' | 'colors' | 'recap';
+  /**
+   * Cartes plein écran : comparaison du tuyau d'eau (2 temps), code des couleurs, à retenir, associations de
+   * résistors (en série puis en dérivation ; « -calc » ajoute le calcul de la résistance équivalente).
+   */
+  overlay?: 'water' | 'water-narrow' | 'colors' | 'recap' | AssocStep;
 }
 
 const R = 100; // Ω
@@ -435,6 +438,133 @@ const RecapCard: React.FC = () => (
   </g>
 );
 
+export type AssocStep = 'series' | 'series-calc' | 'parallel' | 'parallel-calc';
+const isAssoc = (o: OhmState['overlay']): o is AssocStep => !!o && /^(series|parallel)/.test(o);
+
+/** R avec un indice (R₁, R₂, Rₑ) : indice plus petit et abaissé. */
+const Rsub: React.FC<{ i: string; c?: string }> = ({ i, c = ORANGE }) => (
+  <>
+    <tspan fill={c} fontStyle="italic" fontFamily="Georgia, 'Times New Roman', serif">R</tspan>
+    <tspan fill={c} fontSize="68%" baselineShift="sub">{i}</tspan>
+  </>
+);
+
+/** Un résistor dessiné comme sur les schémas (rectangle), avec son nom au-dessus et sa valeur dedans. */
+const SchemaResistor: React.FC<{ x: number; y: number; i: string; ohms: number; nameLeft?: boolean }> = ({ x, y, i, ohms, nameLeft }) => (
+  <g>
+    <rect x={x - 27} y={y - 10} width={54} height={20} rx={3} fill="#FFF7ED" stroke={ORANGE} strokeWidth={2.5} />
+    <text x={x} y={y + 4} fontSize={10.5} fontWeight={800} fill="#9A3412" textAnchor="middle">{ohms} Ω</text>
+    {nameLeft ? (
+      <text x={x - 50} y={y - 8} fontSize={11.5} fontWeight={800} textAnchor="middle"><Rsub i={i} /></text>
+    ) : (
+      <text x={x} y={y - 19} fontSize={12} fontWeight={800} textAnchor="middle"><Rsub i={i} /></text>
+    )}
+  </g>
+);
+
+const Wire: React.FC<{ d: string }> = ({ d }) => (
+  <>
+    <path d={d} fill="none" stroke="#334155" strokeWidth={3} strokeLinejoin="round" />
+    <path d={d} fill="none" stroke={GREEN} strokeWidth={3.6} strokeLinecap="round" strokeDasharray="0.1 13" className="el-flow" />
+  </>
+);
+
+/** Tuyau(x) d'eau : tous les bords d'abord, puis l'eau, puis les gouttes (pas de raccord visible aux embranchements). */
+const Pipes: React.FC<{ paths: string[] }> = ({ paths }) => (
+  <>
+    {paths.map((d) => <path key={`o${d}`} d={d} fill="none" stroke="#64748B" strokeWidth={12} strokeLinecap="round" strokeLinejoin="round" />)}
+    {paths.map((d) => <path key={`i${d}`} d={d} fill="none" stroke="#7DD3FC" strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />)}
+    {paths.map((d) => (
+      <path key={`f${d}`} d={d} fill="none" stroke="#FFFFFF" strokeWidth={3} strokeLinecap="round" strokeDasharray="0.1 11" className="el-flow" opacity={0.95} />
+    ))}
+  </>
+);
+
+/** Passage étroit sur un tuyau horizontal (parois épaissies), centré en (x, y). */
+const Narrow: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+  <g fill="#64748B">
+    <rect x={x - 16} y={y - 7.5} width={32} height={4.5} rx={2} />
+    <rect x={x - 16} y={y + 3} width={32} height={4.5} rx={2} />
+  </g>
+);
+
+const Node: React.FC<{ x: number; y: number; label?: string }> = ({ x, y, label }) => (
+  <g>
+    <circle cx={x} cy={y} r={4.5} fill="#0F172A" />
+    {label && <text x={x} y={y - 10} fontSize={12} fontWeight={900} fill="#0F172A" textAnchor="middle">{label}</text>}
+  </g>
+);
+
+/** Associations de résistors : en série (à la file) ou en dérivation (côte à côte), circuit + tuyau d'eau + calcul. */
+const AssocCard: React.FC<{ step: AssocStep }> = ({ step }) => {
+  const parallel = step.startsWith('parallel');
+  const calc = step.endsWith('calc');
+  return (
+    <g className="el-fade" key={parallel ? 'p' : 's'}>
+      <rect x={14} y={10} width={372} height={280} rx={18} fill="#FFFFFF" />
+      <text x={200} y={34} fontSize={15} fontWeight={900} fill="#0F172A" textAnchor="middle">
+        {parallel ? 'En dérivation : côte à côte' : 'En série : à la file'}
+      </text>
+      <text x={200} y={51} fontSize={10.5} fontWeight={600} fill="#475569" textAnchor="middle">
+        {parallel ? 'Deux chemins : le courant passe plus facilement' : 'Un seul chemin : le courant est freiné deux fois'}
+      </text>
+      {parallel ? (
+        <>
+          <Wire d="M48 104 L100 104" />
+          <Wire d="M100 104 L100 80 L300 80 L300 104" />
+          <Wire d="M100 104 L100 128 L300 128 L300 104" />
+          <Wire d="M300 104 L352 104" />
+          <SchemaResistor x={200} y={80} i="1" ohms={40} nameLeft />
+          <SchemaResistor x={200} y={128} i="2" ohms={60} nameLeft />
+          <Node x={100} y={104} />
+          <Node x={300} y={104} />
+          <Pipes paths={['M48 170 L110 170 Q120 170 126 160 L274 160 Q280 170 290 170 L352 170', 'M110 170 Q120 170 126 181 L274 181 Q280 170 290 170']} />
+          <Narrow x={200} y={160} />
+          <Narrow x={200} y={181} />
+        </>
+      ) : (
+        <>
+          <Wire d="M48 104 L352 104" />
+          <SchemaResistor x={133} y={104} i="1" ohms={40} />
+          <SchemaResistor x={267} y={104} i="2" ohms={60} />
+          <Pipes paths={['M48 168 L352 168']} />
+          <Narrow x={133} y={168} />
+          <Narrow x={267} y={168} />
+        </>
+      )}
+      <Node x={48} y={104} label="A" />
+      <Node x={352} y={104} label="B" />
+      <path d="M190 104 m-6 -5 l9 5 l-9 5 z" fill={GREEN} opacity={parallel ? 0 : 1} />
+      {calc && (
+        <g className="el-fade">
+          <rect x={44} y={200} width={312} height={80} rx={14} fill="#EFF6FF" stroke={BLUE} strokeWidth={1.4} />
+          {parallel ? (
+            <>
+              <text x={200} y={226} fontSize={15} fontWeight={800} fill="#0F172A" textAnchor="middle">
+                <Rsub i="e" c={BLUE} /> = (<Rsub i="1" /> × <Rsub i="2" />) ÷ (<Rsub i="1" /> + <Rsub i="2" />)
+              </text>
+              <text x={200} y={249} fontSize={14} fontWeight={800} fill="#0F172A" textAnchor="middle">
+                = 2 400 ÷ 100 = <tspan fill={BLUE}>24 Ω</tspan>
+              </text>
+              <text x={200} y={269} fontSize={10.5} fontWeight={700} fill="#475569" textAnchor="middle">Toujours moins que la plus petite (40 Ω)</text>
+            </>
+          ) : (
+            <>
+              <text x={200} y={226} fontSize={16} fontWeight={800} fill="#0F172A" textAnchor="middle">
+                <Rsub i="e" c={BLUE} /> = <Rsub i="1" /> + <Rsub i="2" />
+              </text>
+              <text x={200} y={249} fontSize={14} fontWeight={800} fill="#0F172A" textAnchor="middle">
+                = 40 + 60 = <tspan fill={BLUE}>100 Ω</tspan>
+              </text>
+              <text x={200} y={269} fontSize={10.5} fontWeight={700} fill="#475569" textAnchor="middle">Toujours plus que la plus grande (60 Ω)</text>
+            </>
+          )}
+        </g>
+      )}
+    </g>
+  );
+};
+
 /* ------------------------------------------------------------------ Scène */
 
 const DEFAULT_USER = [6, 8, 10];
@@ -706,6 +836,7 @@ export const OhmBench: React.FC<StageProps<OhmState>> = ({ state, interactive, o
           {(state.overlay === 'water' || state.overlay === 'water-narrow') && <WaterCard narrow={state.overlay === 'water-narrow'} />}
           {state.overlay === 'colors' && <ColorsCard />}
           {state.overlay === 'recap' && <RecapCard />}
+          {isAssoc(state.overlay) && <AssocCard step={state.overlay} />}
         </svg>
       </div>
 

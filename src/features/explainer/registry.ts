@@ -1,0 +1,48 @@
+/**
+ * Quelles mini-leçons ont une explication animée (clé = id de la mini-leçon dans le cours). Le code de chaque
+ * explication (dessins, scénario) n'est chargé qu'au moment de l'ouvrir : l'appli ne grossit pas.
+ * Une explication se voit UNE fois par mini-leçon (au premier passage) ; ensuite la leçon passe aux questions.
+ */
+import type { ExplainerDef } from './types';
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type Loader = () => Promise<ExplainerDef<any>>;
+
+const LOADERS: Record<string, Loader> = {
+  seconde_c_physique_ch9_p1_conducteur_ohmique_loi_ohm_associations: () => import('./lessons/ohmLaw').then((m) => m.ohmLawExplainer),
+  seconde_c_physique_ch9_p2_dipoles_non_lineaires_diodes_lampe: () => import('./lessons/diodes').then((m) => m.diodesExplainer),
+};
+
+export function hasExplainer(pointId: string | undefined): boolean {
+  return !!pointId && pointId in LOADERS;
+}
+
+export function loadExplainer(pointId: string): Promise<ExplainerDef<unknown>> | null {
+  const load = LOADERS[pointId];
+  return load ? load() : null;
+}
+
+const SEEN_PREFIX = 'konan_seen_explainers_v1_';
+
+function readSeen(userId: string): Set<string> {
+  try {
+    const arr = JSON.parse(localStorage.getItem(`${SEEN_PREFIX}${userId}`) || '[]');
+    return new Set(Array.isArray(arr) ? arr.filter((x) => typeof x === 'string') : []);
+  } catch {
+    return new Set();
+  }
+}
+
+export function hasSeenExplainer(userId: string, pointId: string): boolean {
+  return readSeen(userId).has(pointId);
+}
+
+export function markExplainerSeen(userId: string, pointId: string): void {
+  try {
+    const set = readSeen(userId);
+    set.add(pointId);
+    localStorage.setItem(`${SEEN_PREFIX}${userId}`, JSON.stringify([...set]));
+  } catch {
+    /* stockage plein ou indisponible : sans gravité */
+  }
+}
