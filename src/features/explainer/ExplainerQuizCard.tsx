@@ -1,6 +1,6 @@
 /**
  * Question posée au fil de l'explication animée : QCM, vrai/faux, texte à trous (banque d'étiquettes) ou « relier ».
- * Réponse → correction tout de suite (bonne réponse en vert, explication courte), puis « Continuer ».
+ * Réponse → correction tout de suite (bonne réponse en vert, explication courte) ; le lecteur affiche ensuite « Continuer ».
  */
 import React, { useMemo, useState } from 'react';
 import { Check, X } from 'lucide-react';
@@ -10,7 +10,6 @@ interface Props {
   quiz: ExplainerQuiz;
   /** Appelé dès que l'élève a répondu (ou fini de relier). */
   onAnswered: (correct: boolean) => void;
-  onContinue: () => void;
 }
 
 const optBase =
@@ -28,7 +27,7 @@ function stableShuffle<T>(items: T[], seed: string): T[] {
   return arr.sort((a, b) => a.k - b.k).map((x) => x.v);
 }
 
-function Feedback({ correct, explain, onContinue }: { correct: boolean; explain: string; onContinue: () => void }) {
+function Feedback({ correct, explain }: { correct: boolean; explain: string }) {
   return (
     <div className={`explainer-sub mt-3 rounded-2xl p-3.5 ${correct ? 'bg-emerald-50 dark:bg-emerald-500/10' : 'bg-amber-50 dark:bg-amber-500/10'}`}>
       <p className={`mb-1 flex items-center gap-1.5 text-sm font-extrabold ${correct ? 'text-emerald-700 dark:text-emerald-300' : 'text-amber-700 dark:text-amber-300'}`}>
@@ -36,14 +35,11 @@ function Feedback({ correct, explain, onContinue }: { correct: boolean; explain:
         {correct ? 'Bien vu !' : 'Pas tout à fait…'}
       </p>
       <p className="text-[14.5px] leading-relaxed text-slate-800 dark:text-slate-100">{explain}</p>
-      <button type="button" onClick={onContinue} className="mt-3 w-full rounded-xl bg-blue-600 py-2.5 text-sm font-bold text-white shadow-sm active:scale-[0.98]">
-        Continuer
-      </button>
     </div>
   );
 }
 
-export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, onContinue }) => {
+export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered }) => {
   const [picked, setPicked] = useState<number | null>(null);
   const answered = picked !== null;
 
@@ -69,7 +65,7 @@ export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, onContinu
             );
           })}
         </div>
-        {answered && <Feedback correct={correct} explain={quiz.explain} onContinue={onContinue} />}
+        {answered && <Feedback correct={correct} explain={quiz.explain} />}
       </div>
     );
   }
@@ -100,16 +96,16 @@ export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, onContinu
             );
           })}
         </div>
-        {answered && <Feedback correct={correct} explain={quiz.explain} onContinue={onContinue} />}
+        {answered && <Feedback correct={correct} explain={quiz.explain} />}
       </div>
     );
   }
 
-  return <MatchQuiz quiz={quiz} onAnswered={onAnswered} onContinue={onContinue} />;
+  return <MatchQuiz quiz={quiz} onAnswered={onAnswered} />;
 };
 
 /** Relier : toucher un élément à gauche puis son partenaire à droite. */
-function MatchQuiz({ quiz, onAnswered, onContinue }: { quiz: Extract<ExplainerQuiz, { kind: 'match' }> } & Omit<Props, 'quiz'>) {
+function MatchQuiz({ quiz, onAnswered }: { quiz: Extract<ExplainerQuiz, { kind: 'match' }> } & Omit<Props, 'quiz'>) {
   const right = useMemo(() => stableShuffle(quiz.pairs.map((p, i) => ({ text: p[1], i })), quiz.pairs.map((p) => p[0]).join('|')), [quiz]);
   const [sel, setSel] = useState<number | null>(null);
   const [linked, setLinked] = useState<number[]>([]);
@@ -163,7 +159,7 @@ function MatchQuiz({ quiz, onAnswered, onContinue }: { quiz: Extract<ExplainerQu
         </div>
       </div>
       {!done && <p className="mt-2 text-center text-xs font-semibold text-slate-500 dark:text-slate-400">Touche un élément à gauche, puis son partenaire à droite.</p>}
-      {done && <Feedback correct={mistakes === 0} explain={quiz.explain} onContinue={onContinue} />}
+      {done && <Feedback correct={mistakes === 0} explain={quiz.explain} />}
     </div>
   );
 }

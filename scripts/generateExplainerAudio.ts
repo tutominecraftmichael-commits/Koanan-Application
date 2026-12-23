@@ -10,8 +10,8 @@
  *
  * Choix du 2026-12-23 (fondateur : « grand frère, lentement ») : 5 voix masculines comparées sur la même phrase.
  * Puck (KONÉ) et Umbriel parlent vite (3,5 mots/s) ; Achird ≈ 2,9 mots/s et bien articulée. Une consigne de jeu
- * (« lis lentement… ») est LUE À VOIX HAUTE par toutes les voix : on n'en met pas. On ralentit le son de 15 %
- * (WSOLA, même hauteur) → ≈ 2,5 mots/s. Réglables : EXPLAINER_VOICE, EXPLAINER_SLOW.
+ * (« lis lentement… ») est LUE À VOIX HAUTE par toutes les voix : on n'en met pas. Vitesse : NORMALE (après écoute,
+ * le fondateur a refusé le son ralenti de 15 %). Réglables : EXPLAINER_VOICE, EXPLAINER_SLOW (1 = normal).
  *
  *   npx tsx scripts/generateExplainerAudio.ts --dry            → liste ce qui manque, sans rien fabriquer
  *   npx tsx scripts/generateExplainerAudio.ts [--lesson <id>]  → fabrique ce qui manque
@@ -30,7 +30,7 @@ const args = process.argv.slice(2);
 const dry = args.includes('--dry');
 const only = args.includes('--lesson') ? args[args.indexOf('--lesson') + 1] : null;
 const VOICE = process.env.EXPLAINER_VOICE || 'Achird';
-const SLOW = Number(process.env.EXPLAINER_SLOW || 1.15);
+const SLOW = Number(process.env.EXPLAINER_SLOW || 1);
 
 function apiKey(): string {
   if (process.env.GEMINI_API_KEY) return process.env.GEMINI_API_KEY.trim();
