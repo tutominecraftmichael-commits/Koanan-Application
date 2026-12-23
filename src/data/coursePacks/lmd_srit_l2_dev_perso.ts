@@ -4,5 +4,8 @@
  * Les chapitres sont ajoutés ici au fur et à mesure (vide = « Cours en préparation »).
  */
 import type { CurriculumChapter } from '../../lib/curriculum/types';
+import { DP_CH1, DP_CH2 } from '../courses/lmd/srit_l2/dev_perso_a';
+import { DP_CH3, DP_CH4 } from '../courses/lmd/srit_l2/dev_perso_b';
+import { DP_CH5 } from '../courses/lmd/srit_l2/dev_perso_c';
 
-export const CHAPTERS: CurriculumChapter[] = [];
+export const CHAPTERS: CurriculumChapter[] = [DP_CH1, DP_CH2, DP_CH3, DP_CH4, DP_CH5];

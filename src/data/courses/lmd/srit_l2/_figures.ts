@@ -223,7 +223,9 @@ export type ElemCircuit =
   | { k: 'tension'; x: number; y1: number; y2: number; label: string; /** étiquette à gauche (défaut) ou à droite */ droite?: boolean }
   | { k: 'courant'; x: number; y: number; dir: 'd' | 'g' | 'h' | 'b'; label: string }
   | { k: 'texte'; x: number; y: number; s: string; color?: Couleur; size?: number; bold?: boolean; anchor?: 'start' | 'middle' | 'end' }
-  | { k: 'boite'; x: number; y: number; w: number; h: number; label: string; sub?: string; color?: Couleur };
+  | { k: 'boite'; x: number; y: number; w: number; h: number; label: string; sub?: string; color?: Couleur }
+  /** Flèche (bus, liaison) ; `double` : flèche dans les deux sens ; `epais` : épaisseur du trait (bus). */
+  | { k: 'fleche'; a: Pt; b: Pt; label?: string; double?: boolean; color?: Couleur; epais?: number; /** côté de l'étiquette : 1 = au-dessus / à droite, -1 = en dessous / à gauche */ cote?: 1 | -1 };
 
 const FIL = '#1E293B';
 const ETQ = '#4338CA';
@@ -284,7 +286,11 @@ export function circuit(title: string, caption: string, s: { largeur?: number; h
   const H = s.hauteur ?? 200;
   const out = [
     `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" class="w-full max-w-md mx-auto" font-family="sans-serif">` +
-      `<defs><marker id="kvt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="${VOLT}"/></marker></defs>`,
+      `<defs><marker id="kvt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="${VOLT}"/></marker>` +
+      Object.entries({ ...INK, fond: '#334155' })
+        .map(([nom, hex]) => `<marker id="kfl-${nom}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="${hex}"/></marker>`)
+        .join('') +
+      '</defs>',
   ];
   for (const e of s.elems) {
     switch (e.k) {
@@ -339,6 +345,25 @@ export function circuit(title: string, caption: string, s: { largeur?: number; h
         out.push(`<rect x="${n2(e.x - e.w / 2)}" y="${n2(e.y - e.h / 2)}" width="${n2(e.w)}" height="${n2(e.h)}" rx="8" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="2"/>`);
         out.push(texte(e.x, e.sub ? e.y - 2 : e.y + 4, e.label, INK[c], 12, { bold: true }));
         if (e.sub) out.push(texte(e.x, e.y + 14, e.sub, '#334155', 10.5));
+        break;
+      }
+      case 'fleche': {
+        const col = e.color ? INK[e.color] : '#334155';
+        const mk = `url(#kfl-${e.color ?? 'fond'})`;
+        const [ax, ay] = e.a;
+        const [bx, by] = e.b;
+        out.push(
+          `<line x1="${n2(ax)}" y1="${n2(ay)}" x2="${n2(bx)}" y2="${n2(by)}" stroke="${col}" stroke-width="${e.epais ?? 2}" marker-end="${mk}"${e.double ? ` marker-start="${mk}"` : ''}/>`,
+        );
+        if (e.label) {
+          const horiz = Math.abs(by - ay) < Math.abs(bx - ax);
+          const c = e.cote ?? 1;
+          const mx = (ax + bx) / 2;
+          const my = (ay + by) / 2;
+          out.push(horiz
+            ? texte(mx, c === 1 ? my - 8 - (e.epais ?? 2) / 2 : my + 15 + (e.epais ?? 2) / 2, e.label, col, 10.5, { bold: true })
+            : texte(c === 1 ? mx + 8 + (e.epais ?? 2) / 2 : mx - 8 - (e.epais ?? 2) / 2, my + 4, e.label, col, 10.5, { bold: true, anchor: c === 1 ? 'start' : 'end' }));
+        }
         break;
       }
     }
@@ -536,6 +561,293 @@ export function familles(title: string, caption: string): PointVisualSchema {
     out.push(`<polyline points="${pts.join(' ')}" fill="none" stroke="${c.color}" stroke-width="2.4"/>`);
   });
   out.push(texte(W / 2, H - 6, 'pointillés : gabarit idéal ; trait plein : filtre réel', '#475569', 10));
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+// ============================================================================
+// Microcontrôleur : registre de 8 bits, boîtier DIP, afficheur 7 segments
+// ============================================================================
+
+/** Texte avec barre au-dessus (signal actif à 0) si le nom commence par « ! ». */
+function nomBit(x: number, y: number, nom: string, color: string, size: number): string {
+  const barre = nom.startsWith('!');
+  const t = barre ? nom.slice(1) : nom;
+  let s = texte(x, y, t, color, size, { bold: true });
+  if (barre) {
+    const w = larg(t, size) / 2;
+    s += ligne(x - w, y - size + 1, x + w, y - size + 1, color, 1.3);
+  }
+  return s;
+}
+
+/**
+ * Registre de 8 bits : numéros b7 → b0 au-dessus, nom de chaque bit dans sa case (« ! » devant = barre, actif à 0),
+ * valeurs facultatives sous les cases et remarques (lignes séparées par \n) en dessous.
+ */
+export function registre(
+  title: string,
+  caption: string,
+  s: { nom: string; bits: string[]; couleurs?: Couleur[]; valeurs?: string[]; notes?: string },
+): PointVisualSchema {
+  const W = 440;
+  const wC = 52;
+  const x0 = (W - 8 * wC) / 2;
+  const notes = s.notes ? s.notes.split('\n') : [];
+  const yCase = 46;
+  const yVal = yCase + 44 + 16;
+  const H = (s.valeurs ? yVal + 8 : yCase + 52) + notes.length * 15 + (notes.length ? 6 : 0);
+  const out = [svgOpen(W, H)];
+  out.push(texte(W / 2, 17, s.nom, '#1E293B', 13, { bold: true }));
+  s.bits.forEach((b, i) => {
+    const c: Couleur = s.couleurs?.[i] ?? 'blue';
+    const x = x0 + i * wC;
+    out.push(texte(x + wC / 2, yCase - 6, `b${7 - i}`, '#64748B', 10));
+    out.push(`<rect x="${n2(x)}" y="${yCase}" width="${wC}" height="36" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="1.6"/>`);
+    out.push(nomBit(x + wC / 2, yCase + 23, b, INK[c], b.replace('!', '').length > 5 ? 9.5 : 11));
+    if (s.valeurs) out.push(texte(x + wC / 2, yVal, s.valeurs[i], '#B45309', 13, { bold: true }));
+  });
+  let y = (s.valeurs ? yVal + 8 : yCase + 52) + 10;
+  for (const n of notes) {
+    out.push(texte(W / 2, y, n, '#334155', 10.5));
+    y += 15;
+  }
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/**
+ * Boîtier DIP vu de dessus : broches 1 → n à gauche (de haut en bas), puis n + 1 → 2n à droite (de bas en haut).
+ * `droite` est donnée de haut en bas (broche 2n d'abord). `couleur(nom)` choisit la couleur de chaque broche.
+ */
+export function boitierDip(
+  title: string,
+  caption: string,
+  s: { nom: string; gauche: string[]; droite: string[]; couleur?: (nom: string) => Couleur },
+): PointVisualSchema {
+  const W = 440;
+  const n = s.gauche.length;
+  const pas = 24;
+  const H = n * pas + 40;
+  const cx = W / 2;
+  const wB = 150;
+  const y0 = 22;
+  const out = [svgOpen(W, H)];
+  out.push(`<rect x="${n2(cx - wB / 2)}" y="${y0}" width="${wB}" height="${n * pas + 4}" rx="6" fill="#334155" stroke="#1E293B" stroke-width="2"/>`);
+  out.push(`<path d="M${n2(cx - 10)},${y0} a10,10 0 0 0 20,0" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.5"/>`);
+  out.push(texte(cx, y0 + (n * pas) / 2 + 6, s.nom, '#F8FAFC', 11.5, { bold: true }));
+  const coul = (t: string): Couleur => (s.couleur ? s.couleur(t) : 'slate');
+  s.gauche.forEach((t, i) => {
+    const y = y0 + 14 + i * pas;
+    const c = coul(t);
+    out.push(`<rect x="${n2(cx - wB / 2 - 14)}" y="${n2(y - 5)}" width="14" height="10" fill="#CBD5E1" stroke="#64748B"/>`);
+    out.push(texte(cx - wB / 2 + 10, y + 4, String(i + 1), '#F8FAFC', 10, { anchor: 'start' }));
+    out.push(nomBit(cx - wB / 2 - 20 - larg(t.replace('!', ''), 11.5) / 2, y + 4, t, INK[c], 11.5));
+  });
+  s.droite.forEach((t, i) => {
+    const y = y0 + 14 + i * pas;
+    const c = coul(t);
+    out.push(`<rect x="${n2(cx + wB / 2)}" y="${n2(y - 5)}" width="14" height="10" fill="#CBD5E1" stroke="#64748B"/>`);
+    out.push(texte(cx + wB / 2 - 10, y + 4, String(2 * n - i), '#F8FAFC', 10, { anchor: 'end' }));
+    out.push(nomBit(cx + wB / 2 + 20 + larg(t.replace('!', ''), 11.5) / 2, y + 4, t, INK[c], 11.5));
+  });
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/**
+ * Afficheurs 7 segments : pour chaque chiffre, les segments allumés (lettres « abcdefg », « p » pour le point),
+ * une étiquette dessous ; `lettres` écrit le nom des segments sur le premier afficheur.
+ */
+export function septSegments(
+  title: string,
+  caption: string,
+  chiffres: { segs: string; label?: string }[],
+  opts: { lettres?: boolean } = {},
+): PointVisualSchema {
+  const W = 440;
+  const H = 170;
+  const w = 44;
+  const h = 84;
+  const ep = 8;
+  const gap = 5;
+  const k = chiffres.length;
+  const pasX = Math.min(100, (W - 20) / k);
+  const out = [svgOpen(W, H)];
+  chiffres.forEach((ch, i) => {
+    const ox = W / 2 - (k * pasX) / 2 + i * pasX + (pasX - w) / 2 - 4;
+    const oy = 22;
+    out.push(`<rect x="${n2(ox - 14)}" y="${oy - 14}" width="${w + 36}" height="${h + 28}" rx="6" fill="#1E293B"/>`);
+    const seg: Record<string, [number, number, number, number]> = {
+      a: [ox, oy, ox + w, oy],
+      b: [ox + w, oy, ox + w, oy + h / 2],
+      c: [ox + w, oy + h / 2, ox + w, oy + h],
+      d: [ox, oy + h, ox + w, oy + h],
+      e: [ox, oy + h / 2, ox, oy + h],
+      f: [ox, oy, ox, oy + h / 2],
+      g: [ox, oy + h / 2, ox + w, oy + h / 2],
+    };
+    for (const [nom, [x1, y1, x2, y2]] of Object.entries(seg)) {
+      const on = ch.segs.includes(nom);
+      const horiz = y1 === y2;
+      const [a1, b1, a2, b2] = horiz ? [x1 + gap, y1, x2 - gap, y2] : [x1, y1 + gap, x2, y2 - gap];
+      out.push(`<line x1="${n2(a1)}" y1="${n2(b1)}" x2="${n2(a2)}" y2="${n2(b2)}" stroke="${on ? '#F87171' : '#475569'}" stroke-width="${ep}" stroke-linecap="round"/>`);
+      if (opts.lettres && i === 0) {
+        const lx = horiz ? (x1 + x2) / 2 : x1 + (x1 === ox ? 11 : -11);
+        const ly = horiz ? y1 + (nom === 'd' ? -7 : 15) : (y1 + y2) / 2 + 4;
+        out.push(texte(lx, ly, nom, '#FDE68A', 11, { bold: true }));
+      }
+    }
+    const pOn = ch.segs.includes('p');
+    out.push(`<circle cx="${n2(ox + w + 12)}" cy="${n2(oy + h)}" r="4.5" fill="${pOn ? '#F87171' : '#475569'}"/>`);
+    if (opts.lettres && i === 0) out.push(texte(ox + w + 12, oy + h - 9, 'dp', '#FDE68A', 9, { bold: true }));
+    if (ch.label) out.push(texte(ox + w / 2 + 4, oy + h + 36, ch.label, '#1E293B', 11.5, { bold: true }));
+  });
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Un nœud d'organigramme : libellé (\n pour couper), couleur, subordonnés. */
+export interface NoeudOrga {
+  label: string;
+  color?: Couleur;
+  enfants?: NoeudOrga[];
+}
+
+function boiteOrga(cx: number, cy: number, w: number, h: number, label: string, c: Couleur, size: number): string {
+  const lignes = label.split('\n');
+  let s = `<rect x="${n2(cx - w / 2)}" y="${n2(cy - h / 2)}" width="${n2(w)}" height="${n2(h)}" rx="6" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="1.6"/>`;
+  const y0 = cy - ((lignes.length - 1) * (size + 2)) / 2 + size * 0.36;
+  lignes.forEach((l, i) => (s += texte(cx, y0 + i * (size + 2), l, '#1E293B', size, { bold: i === 0 })));
+  return s;
+}
+
+/**
+ * Organigramme en arbre : chaque niveau sur une ligne, liaisons hiérarchiques à angle droit.
+ * `staff` ajoute des boîtes de conseil (état-major) reliées en pointillés à la ligne qui descend de la racine.
+ */
+export function organigramme(title: string, caption: string, racine: NoeudOrga, opts: { staff?: { label: string; color?: Couleur }[] } = {}): PointVisualSchema {
+  const W = 440;
+  const feuilles = (n: NoeudOrga): number => (n.enfants?.length ? n.enfants.reduce((t, e) => t + feuilles(e), 0) : 1);
+  const prof = (n: NoeudOrga): number => 1 + Math.max(0, ...(n.enfants ?? []).map(prof));
+  const L = feuilles(racine);
+  const P = prof(racine);
+  const slot = (W - 16) / L;
+  const maxLignes = (n: NoeudOrga): number => Math.max(n.label.split('\n').length, ...(n.enfants ?? []).map(maxLignes));
+  /** Taille du texte d'une boîte : la plus grande (11 au plus) qui tient dans sa largeur. */
+  const taille = (label: string, w: number) => {
+    const plusLongue = Math.max(...label.split('\n').map((l) => l.length));
+    return Math.max(8.5, Math.min(11, (w - 8) / (plusLongue * 0.6)));
+  };
+  const hB = 14 + maxLignes(racine) * 13;
+  const staff = opts.staff ?? [];
+  const gap0 = staff.length ? hB + 44 : 30;
+  const gap = 30;
+  const yNiv = (k: number) => 14 + hB / 2 + (k === 0 ? 0 : gap0 + hB + (k - 1) * (gap + hB));
+  const H = yNiv(P - 1) + hB / 2 + 12;
+  const out = [svgOpen(W, H)];
+  const traits: string[] = [];
+  const boites: string[] = [];
+  const poser = (n: NoeudOrga, k: number, debut: number): number => {
+    const nf = feuilles(n);
+    const cx = 8 + (debut + nf / 2) * slot;
+    const cy = yNiv(k);
+    const w = k === 0 ? Math.min(170, W - 40) : Math.min(k === 1 ? 150 : 120, nf * slot - 6);
+    boites.push(boiteOrga(cx, cy, w, hB, n.label, n.color ?? (k === 0 ? 'blue' : k === 1 ? 'violet' : 'green'), taille(n.label, w)));
+    if (n.enfants?.length) {
+      let d = debut;
+      const xs = n.enfants.map((e) => {
+        const x = poser(e, k + 1, d);
+        d += feuilles(e);
+        return x;
+      });
+      const yMid = yNiv(k + 1) - hB / 2 - gap / 2;
+      traits.push(`<line x1="${n2(cx)}" y1="${n2(cy + hB / 2)}" x2="${n2(cx)}" y2="${n2(yMid)}" stroke="#334155" stroke-width="1.4"/>`);
+      if (xs.length > 1) traits.push(`<line x1="${n2(xs[0])}" y1="${n2(yMid)}" x2="${n2(xs[xs.length - 1])}" y2="${n2(yMid)}" stroke="#334155" stroke-width="1.4"/>`);
+      xs.forEach((x) => traits.push(`<line x1="${n2(x)}" y1="${n2(yMid)}" x2="${n2(x)}" y2="${n2(yNiv(k + 1) - hB / 2)}" stroke="#334155" stroke-width="1.4"/>`));
+    }
+    return cx;
+  };
+  poser(racine, 0, 0);
+  if (staff.length) {
+    const yS = yNiv(0) + hB / 2 + 6 + hB / 2;
+    const cx = W / 2;
+    staff.forEach((st, i) => {
+      const droite = i % 2 === 0;
+      const xS = droite ? cx + 100 : cx - 100;
+      traits.push(`<line x1="${n2(cx)}" y1="${n2(yS)}" x2="${n2(xS)}" y2="${n2(yS)}" stroke="#64748B" stroke-width="1.4" stroke-dasharray="5 4"/>`);
+      boites.push(boiteOrga(xS, yS, 140, hB, st.label, st.color ?? 'orange', taille(st.label, 140)));
+    });
+  }
+  out.push(...traits, ...boites, '</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/**
+ * Structure matricielle : la direction en haut, les fonctions en colonnes (autorité fonctionnelle, bleu),
+ * les chefs de projet en lignes (autorité de projet, orange) ; chaque croisement = une équipe à deux chefs.
+ */
+export function matricielle(title: string, caption: string, s: { direction: string; fonctions: string[]; projets: string[] }): PointVisualSchema {
+  const W = 440;
+  const nF = s.fonctions.length;
+  const nP = s.projets.length;
+  const xG = 100;
+  const pasF = (W - xG - 16) / nF;
+  const yF = 92;
+  const yP0 = 150;
+  const pasP = 46;
+  const H = yP0 + (nP - 1) * pasP + 50;
+  const out = [svgOpen(W, H)];
+  out.push(`<line x1="${W / 2}" y1="44" x2="${W / 2}" y2="62" stroke="#334155" stroke-width="1.4"/>`);
+  out.push(`<line x1="40" y1="62" x2="${n2(xG + (nF - 0.5) * pasF)}" y2="62" stroke="#334155" stroke-width="1.4"/>`);
+  out.push(`<line x1="40" y1="62" x2="40" y2="${n2(yP0 + (nP - 1) * pasP)}" stroke="#334155" stroke-width="1.4"/>`);
+  s.fonctions.forEach((_, j) => {
+    const x = xG + (j + 0.5) * pasF;
+    out.push(`<line x1="${n2(x)}" y1="62" x2="${n2(x)}" y2="${yF - 15}" stroke="#334155" stroke-width="1.4"/>`);
+    out.push(`<line x1="${n2(x)}" y1="${yF + 15}" x2="${n2(x)}" y2="${n2(yP0 + (nP - 1) * pasP + 14)}" stroke="${INK.blue}" stroke-width="2"/>`);
+  });
+  s.projets.forEach((_, i) => {
+    const y = yP0 + i * pasP;
+    out.push(`<line x1="80" y1="${y}" x2="${W - 12}" y2="${y}" stroke="${INK.orange}" stroke-width="2"/>`);
+    s.fonctions.forEach((__, j) => out.push(`<circle cx="${n2(xG + (j + 0.5) * pasF)}" cy="${y}" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6"/>`));
+  });
+  out.push(boiteOrga(W / 2, 28, 170, 30, s.direction, 'slate', 11));
+  s.fonctions.forEach((f, j) => out.push(boiteOrga(xG + (j + 0.5) * pasF, yF, Math.min(86, pasF - 6), 30, f, 'blue', 10)));
+  s.projets.forEach((p, i) => out.push(boiteOrga(46, yP0 + i * pasP, 80, 30, p, 'orange', 10)));
+  out.push(texte(W / 2, H - 12, '○ = une équipe qui obéit à un chef fonctionnel ET à un chef de projet', '#334155', 10.5));
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Une zone d'une page : position dans la feuille (largeur 300), lignes de texte (la première en gras). */
+export interface ZoneMaquette {
+  x: number;
+  y: number;
+  w: number;
+  lignes: string[];
+  color?: Couleur;
+  align?: 'start' | 'middle' | 'end';
+}
+
+/** Maquette d'une page (lettre, CV, note) : une feuille blanche et ses zones colorées, à leur place. */
+export function maquette(title: string, caption: string, s: { hauteur?: number; zones: ZoneMaquette[] }): PointVisualSchema {
+  const W = 440;
+  const wF = 300;
+  const x0 = (W - wF) / 2;
+  const hF = s.hauteur ?? 400;
+  const H = hF + 20;
+  const out = [svgOpen(W, H)];
+  out.push(`<rect x="${x0}" y="10" width="${wF}" height="${hF}" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>`);
+  for (const z of s.zones) {
+    const c = z.color ?? 'slate';
+    const h = 10 + z.lignes.length * 13;
+    const x = x0 + z.x;
+    const y = 10 + z.y;
+    out.push(`<rect x="${n2(x)}" y="${n2(y)}" width="${n2(z.w)}" height="${h}" rx="4" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="1.2"/>`);
+    const a = z.align ?? 'start';
+    const tx = a === 'start' ? x + 6 : a === 'end' ? x + z.w - 6 : x + z.w / 2;
+    z.lignes.forEach((l, i) => out.push(texte(tx, y + 15 + i * 13, l, i === 0 ? INK[c] : '#334155', 9.5, { bold: i === 0, anchor: a })));
+  }
   out.push('</svg>');
   return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
 }
