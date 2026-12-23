@@ -53,6 +53,32 @@ export function allLines<S>(def: ExplainerDef<S>): SpokenLine[] {
 export interface LineHandle {
   stop: () => void;
   progress: () => number;
+  /** Seconde où en est la voix dans son fichier (null : pas de voix qui joue). */
+  audioTime: () => number | null;
+}
+
+/**
+ * Moments des mots dans un fichier de voix (scripts/explainerTimings.py, à côté du .m4a) :
+ * d = durée (s), w = [début, fin, mot entendu].
+ */
+export interface VoiceTimings {
+  d: number;
+  w: [number, number, string][];
+}
+
+const timingsCache = new Map<string, Promise<VoiceTimings | null>>();
+
+export function loadTimings(audioSrc: string): Promise<VoiceTimings | null> {
+  const src = audioSrc.replace(/\.m4a$/, '.json');
+  let p = timingsCache.get(src);
+  if (!p) {
+    p = fetch(src)
+      .then((r) => (r.ok ? (r.json() as Promise<VoiceTimings>) : null))
+      .then((j) => (j && Array.isArray(j.w) && j.w.length ? j : null))
+      .catch(() => null);
+    timingsCache.set(src, p);
+  }
+  return p;
 }
 
 /** Petits silences au début et à la fin des fichiers de voix (s). */
@@ -89,7 +115,7 @@ export function playLine(src: string | null, fallbackMs: number, onEnd: () => vo
   };
   if (typeof window === 'undefined') {
     onEnd();
-    return { stop: () => {}, progress: () => 1 };
+    return { stop: () => {}, progress: () => 1, audioTime: () => null };
   }
   let audio: HTMLAudioElement | null = null;
   if (!src) startTimer();
@@ -132,6 +158,7 @@ export function playLine(src: string | null, fallbackMs: number, onEnd: () => vo
       }
     },
     progress,
+    audioTime: () => (!done && mode === 'audio' && audio ? audio.currentTime : null),
   };
 }
 

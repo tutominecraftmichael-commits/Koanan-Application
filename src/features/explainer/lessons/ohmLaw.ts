@@ -71,6 +71,13 @@ export const ohmLawExplainer: ExplainerDef<OhmState> = {
         options: ['En dérivation, entre A et B', 'En série, sur le chemin du courant', 'N’importe comment, ça ne change rien'],
         answer: 1,
         explain: 'L’ampèremètre compte le courant qui passe dedans. Donc il doit être sur le chemin du courant : en série.',
+        details: [
+          'Imagine un agent qui compte les voitures sur une route. Pour toutes les compter, il se met **sur la route**, pas à côté. L’ampèremètre, c’est pareil avec le courant.',
+          'Sur notre table, le courant sort du générateur, passe dans l’ampèremètre, puis dans le résistor, puis revient : ils sont tous **à la file**, sur un seul chemin. Ça, c’est brancher **en série**.',
+          'Le voltmètre, lui, compare deux points, A et B. Il se branche sur les côtés, comme un pont : **en dérivation**.',
+          'Le piège : un ampèremètre branché en dérivation ne mesure plus le courant du résistor, et il peut même griller son fusible.',
+          'À retenir : **ampèremètre en série, voltmètre en dérivation**.',
+        ],
       },
     },
     {
@@ -121,6 +128,12 @@ export const ohmLawExplainer: ExplainerDef<OhmState> = {
         options: ['16 mA', '40 mA', '80 mA', '800 mA'],
         answer: 2,
         explain: '8 volts, c’est 4 fois 2 volts. Donc 4 fois plus de courant : 4 fois 20 milliampères, ça fait 80 milliampères.',
+        details: [
+          'Regarde nos mesures : 2 V donnent 20 mA, 4 V donnent 40 mA. Chaque fois que la tension double, l’intensité double aussi : elles sont **proportionnelles**.',
+          'Pour 8 V : 8, c’est 4 fois 2. Donc l’intensité est 4 fois plus grande : 4 × 20 mA = **80 mA**.',
+          'Autre façon, avec un seul calcul : chaque volt donne 10 mA (20 mA pour 2 V). Donc 8 V donnent 8 × 10 = 80 mA.',
+          'Le piège : 16 mA, c’est 8 × 2 (on a multiplié par la tension au lieu de suivre la proportion). Et 800 mA, c’est dix fois trop. Vérifie toujours avec un point que tu connais : 2 V → 20 mA.',
+        ],
       },
     },
     {
@@ -146,6 +159,12 @@ export const ohmLawExplainer: ExplainerDef<OhmState> = {
         bank: ['2,5', '0,25', '25', '0,025'],
         answer: 1,
         explain: 'Des milliampères aux ampères, on divise par 1 000 : 250 divisé par 1 000, ça fait 0,25 ampère.',
+        details: [
+          '« Milli », ça veut dire « un millième ». Donc 1 A = 1 000 mA, comme 1 m = 1 000 mm.',
+          'Pour passer des mA aux A, on divise par 1 000 : on recule la virgule de **3 rangs** vers la gauche. 250 → 25,0 → 2,50 → 0,250. Donc 250 mA = **0,25 A**.',
+          'Vérifie : 0,25 A, c’est un quart d’ampère. Et un quart de 1 000 mA, c’est bien 250 mA.',
+          'Pourquoi c’est important : dans U = R × I, I doit être en **ampères**. Avec 250 au lieu de 0,25, ton résultat serait 1 000 fois trop grand.',
+        ],
       },
     },
     {
@@ -181,6 +200,11 @@ export const ohmLawExplainer: ExplainerDef<OhmState> = {
         kind: 'true_false',
         answer: false,
         explain: 'C’est faux : les nouveaux points restent sur la même droite. Donc la loi d’Ohm marche dans les deux sens.',
+        details: [
+          'Quand on a inversé les fils, les deux appareils ont affiché des valeurs **négatives** : −2 V et −20 mA, −4 V et −40 mA… Le signe « moins » dit juste que le courant va dans l’autre sens.',
+          'Ces nouveaux points tombent sur la **même droite**, de l’autre côté de l’origine. Et U ÷ I donne toujours 100 Ω : −4 ÷ (−0,04) = 100.',
+          'Donc la loi U = R × I marche dans les deux sens. On dit que le conducteur ohmique est **symétrique** : retourné, il se comporte pareil.',
+        ],
       },
     },
     {
@@ -213,6 +237,13 @@ export const ohmLawExplainer: ExplainerDef<OhmState> = {
         options: ['22 Ω', '220 Ω', '221 Ω', '2 200 Ω'],
         answer: 1,
         explain: 'Rouge, c’est 2, et encore rouge, 2 : ça fait 22. Et le marron dit d’ajouter un zéro : 220 ohms.',
+        details: [
+          'Chaque couleur est un chiffre : noir 0, marron 1, rouge 2, orange 3, jaune 4, vert 5, bleu 6, violet 7, gris 8, blanc 9.',
+          'Les **deux premiers anneaux** donnent les deux chiffres : rouge = 2, rouge = 2. On écrit 22.',
+          'Le **troisième anneau** dit combien de zéros ajouter : marron = 1, donc un zéro. 22 suivi d’un zéro : **220 Ω**.',
+          'Le piège : 221 Ω, c’est lire le troisième anneau comme un chiffre. Non : le troisième anneau, c’est le **nombre de zéros**.',
+          'Pour l’ordre des couleurs : « Ne Manger Rien Ou Jeûner, Voilà Bien Votre Grande Bonté ».',
+        ],
       },
     },
     {
@@ -235,6 +266,12 @@ export const ohmLawExplainer: ExplainerDef<OhmState> = {
           ['Conductance G', 'siemens (S)'],
         ],
         explain: 'La tension en volts, la résistance en ohms, l’intensité en ampères et la conductance en siemens. Tu as tout ce qu’il faut pour les exercices !',
+        details: [
+          '**Tension U → volt (V)** : c’est la « poussée » donnée par le générateur.',
+          '**Résistance R → ohm (Ω)** : c’est le « frein » du composant, le passage étroit du tuyau.',
+          '**Intensité I → ampère (A)** : c’est la quantité de courant qui passe. Souvent en milliampères (mA) : pense à convertir.',
+          '**Conductance G → siemens (S)** : G = 1 ÷ R, c’est l’inverse de la résistance. Plus le frein R est grand, plus G est petit.',
+        ],
       },
     },
   ],

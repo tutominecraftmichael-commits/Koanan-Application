@@ -3,10 +3,12 @@
  * à mesure que la voix parle, par petits morceaux (pas de bloc de texte). Les mots importants (**mot**) sont en
  * gras et en couleur, et de petites particules bleues jaillissent à leur entrée (puis disparaissent) : « ça, c'est nouveau ».
  *
- * Synchronisation : on connaît où en est la voix (0 → 1). Chaque mot reçoit un poids (sa longueur dite, plus une
- * pause après une virgule ou un point) ; un mot apparaît quand la voix atteint sa place.
+ * Synchronisation : chaque fichier de voix a ses « moments des mots » (scripts/explainerTimings.py) : un mot écrit
+ * apparaît quand la voix le dit (un peu avant, pour ne jamais être en retard). Sans ces moments : estimation par le
+ * poids des mots (longueur dite, pause après une virgule ou un point).
  */
 import React, { useEffect, useMemo, useState } from 'react';
+import type { VoiceTimings } from './audio';
 
 interface Word {
   text: string;
@@ -144,25 +146,103 @@ function KeyWord({ text, shown }: { text: string; shown: boolean }) {
   );
 }
 
+/** Mot ramené à l'essentiel pour comparer l'écrit et l'entendu (« Intensité. » = « intensité »). */
+function normWord(s: string): string {
+  return s
+    .toLowerCase()
+    .replace(/[’`]/g, "'")
+    .replace(/[^\p{L}\p{N}']/gu, '');
+}
+
+/**
+ * Moment (s) où chaque mot écrit est dit. Les mots écrits et les mots entendus (reconnaissance vocale) sont
+ * appariés quand ils sont identiques (plus longue suite commune) ; un mot sans partenaire (« douze » écrit 12, mot
+ * coupé autrement) prend un moment entre ses voisins appariés, selon sa place dans la phrase.
+ */
+function wordTimes(words: Word[], timings: VoiceTimings): number[] {
+  // La reconnaissance coupe « d'eau » en « d » + « 'eau » : on recolle (le moment est celui du début).
+  const heard: [number, number, string][] = [];
+  for (const h of timings.w) {
+    const prev = heard[heard.length - 1];
+    if (prev && /^['’]/.test(h[2])) {
+      prev[1] = h[1];
+      prev[2] += h[2];
+    } else heard.push([h[0], h[1], h[2]]);
+  }
+  const a = words.map((w) => normWord(w.text));
+  const b = heard.map((h) => normWord(h[2]));
+  const n = a.length;
+  const m = b.length;
+  // Plus longue suite commune
+  const L: number[][] = Array.from({ length: n + 1 }, () => new Array<number>(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--)
+    for (let j = m - 1; j >= 0; j--) L[i][j] = a[i] && a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const T: (number | null)[] = new Array(n).fill(null);
+  for (let i = 0, j = 0; i < n && j < m; ) {
+    if (a[i] && a[i] === b[j]) {
+      T[i] = heard[j][0];
+      i++;
+      j++;
+    } else if (L[i + 1][j] >= L[i][j + 1]) i++;
+    else j++;
+  }
+  // Les autres : entre les voisins appariés (bouts : début et fin de la voix)
+  const startT = heard[0][0];
+  const endT = heard[m - 1][1];
+  const out: number[] = new Array(n);
+  let prevI = -1;
+  let prevT = startT;
+  let prevAt = 0;
+  for (let i = 0; i < n; i++) {
+    if (T[i] !== null) {
+      out[i] = T[i]!;
+      prevI = i;
+      prevT = T[i]!;
+      prevAt = words[i].at;
+      continue;
+    }
+    let k = i + 1;
+    while (k < n && T[k] === null) k++;
+    const nextT = k < n ? T[k]! : endT;
+    const nextAt = k < n ? words[k].at : 1;
+    const span = Math.max(1e-6, nextAt - (prevI < 0 ? 0 : prevAt));
+    const f = (words[i].at - (prevI < 0 ? 0 : prevAt)) / span;
+    out[i] = prevT + (nextT - prevT) * Math.max(0, Math.min(1, f));
+  }
+  for (let i = 1; i < n; i++) out[i] = Math.max(out[i], out[i - 1]);
+  return out;
+}
+
+/** Le mot s'affiche un tout petit peu AVANT d'être dit (son apparition dure 0,28 s) : jamais en retard. */
+const SHOW_EARLY_S = 0.15;
+
 interface Props {
   text: string;
-  /** Où en est la voix (0 → 1). */
+  /** Où en est la voix (0 → 1) : sert quand on n'a pas les moments des mots. */
   getProgress: () => number;
+  /** Seconde où en est la voix (null : pas de voix qui joue). */
+  getTime: () => number | null;
+  /** Moments des mots de cette phrase (null : pas encore chargés, ou absents). */
+  timings: VoiceTimings | null;
   /** Change à chaque lecture (scène suivante, ou la même rejouée). */
   playKey: string;
 }
 
-export function Subtitles({ text, getProgress, playKey }: Props) {
+export function Subtitles({ text, getProgress, getTime, timings, playKey }: Props) {
   const { words, cues } = useMemo(() => parseSubtitle(text), [text]);
+  const times = useMemo(() => (timings ? wordTimes(words, timings) : null), [words, timings]);
   const [shown, setShown] = useState(0);
 
   useEffect(() => {
     let last = -1;
     const tick = () => {
       const p = getProgress();
+      const t = getTime();
       let n = 0;
-      while (n < words.length && words[n].at <= p + 0.005) n++;
+      if (times && t !== null) while (n < words.length && times[n] <= t + SHOW_EARLY_S) n++;
+      else while (n < words.length && words[n].at <= p + 0.02) n++;
       if (p >= 1) n = words.length;
+      n = Math.max(n, last);
       if (n !== last) {
         last = n;
         setShown(n);
@@ -171,7 +251,7 @@ export function Subtitles({ text, getProgress, playKey }: Props) {
     };
     const timer = window.setInterval(tick, 40);
     return () => clearInterval(timer);
-  }, [words, getProgress, playKey]);
+  }, [words, times, getProgress, getTime, playKey]);
 
   // Le morceau affiché : celui du dernier mot dit (le premier tant que rien n'est dit).
   let ci = 0;

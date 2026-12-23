@@ -13,7 +13,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { RotateCcw, X } from 'lucide-react';
 import type { ExplainerDef } from './types';
-import { audioPath, playLine, sceneLine, stopAudio, type LineHandle } from './audio';
+import { audioPath, loadTimings, playLine, sceneLine, stopAudio, type LineHandle, type VoiceTimings } from './audio';
 import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { Subtitles } from './Subtitles';
 import { KonanMascot } from '../../components/common/KonanMascot';
@@ -107,7 +107,12 @@ function leaveFullscreen() {
 export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone, onClose }: Props<S>) {
   const still = stillScene !== undefined;
   const [started, setStarted] = useState(still || !!autoStart);
-  const [index, setIndex] = useState(stillScene ?? startAt ?? 0);
+  /**
+   * Ordre de passage des parties : d'abord le scénario ; les questions ratées y sont remises (rattrapage) avant le
+   * « relier » final. pos = place dans cet ordre.
+   */
+  const [order, setOrder] = useState<number[]>(() => def.scenes.map((_, i) => i));
+  const [pos, setPos] = useState(stillScene ?? startAt ?? 0);
   /** Change à chaque lecture d'une partie (même rejouée) : relance la voix et les sous-titres. */
   const [playId, setPlayId] = useState(0);
   const [spoken, setSpoken] = useState(still);
@@ -115,16 +120,22 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const [quizAnswered, setQuizAnswered] = useState(false);
   const [sheetLeaving, setSheetLeaving] = useState(false);
   const [controlsHost, setControlsHost] = useState<HTMLDivElement | null>(null);
+  /** Moments des mots de la phrase en cours (pour des sous-titres pile avec la voix). */
+  const [timings, setTimings] = useState<{ src: string; data: VoiceTimings | null } | null>(null);
   const rootRef = useRef<HTMLDivElement>(null);
   const timers = useRef<number[]>([]);
   const line = useRef<LineHandle | null>(null);
   const playStartedAt = useRef(0);
   /** Manipulations déjà faites : si l'élève revient dessus, il n'a pas à les refaire. */
   const interactionsDone = useRef(new Set<number>());
+  /** Questions ratées, à reposer en rattrapage. */
+  const missed = useRef<number[]>([]);
 
+  const index = order[pos] ?? 0;
   const scene = def.scenes[index];
-  const last = index === def.scenes.length - 1;
   const quiz = scene.quiz;
+  /** Cette question a déjà été posée plus tôt : c'est un rattrapage. */
+  const isRetry = order.indexOf(index) < pos;
 
   const clearAll = useCallback(() => {
     timers.current.forEach((t) => clearTimeout(t));
@@ -145,12 +156,14 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
       return clearAll;
     }
     const startedAt = Date.now();
-    line.current = playLine(voice ? audioPath(def.id, spokenLine) : null, readingMs(spokenLine.text), () => {
+    const src = voice ? audioPath(def.id, spokenLine) : null;
+    if (src) loadTimings(src).then((data) => setTimings({ src, data }));
+    line.current = playLine(src, readingMs(spokenLine.text), () => {
       const wait = Math.max(0, Math.max(sc.minMs ?? 0, 1800) - (Date.now() - startedAt));
       timers.current.push(window.setTimeout(() => setSpoken(true), wait));
     });
     return clearAll;
-  }, [started, still, index, playId, def, voice, clearAll]);
+  }, [started, still, index, pos, playId, def, voice, clearAll]);
 
   useEffect(
     () => () => {
@@ -166,47 +179,89 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   }, [autoStart, still]);
 
   const getProgress = useCallback(() => (still ? 1 : (line.current?.progress() ?? 0)), [still]);
+  const getTime = useCallback(() => (still ? null : (line.current?.audioTime() ?? null)), [still]);
+  const spokenNow = !scene.quiz ? sceneLine(scene) : null;
+  const currentSrc = voice && spokenNow ? audioPath(def.id, spokenNow) : null;
+  const lineTimings = timings && timings.src === currentSrc ? timings.data : null;
 
+  /** Va à la place targetPos de l'ordre (éventuellement un nouvel ordre, avec des parties ajoutées). */
   const jumpTo = useCallback(
-    (target: number) => {
+    (targetPos: number, newOrder?: number[]) => {
+      const ord = newOrder ?? order;
       clearAll();
       setSpoken(false);
-      setInteractionDone(interactionsDone.current.has(target));
+      setInteractionDone(interactionsDone.current.has(ord[targetPos]));
       setQuizAnswered(false);
       setSheetLeaving(false);
-      setIndex(target);
+      if (newOrder) setOrder(newOrder);
+      setPos(targetPos);
       setPlayId((p) => p + 1);
     },
-    [clearAll],
+    [clearAll, order],
   );
 
   const goNext = useCallback(() => {
-    if (last) {
+    let ord = order;
+    const next = pos + 1;
+    // Rattrapage : les questions ratées reviennent juste avant le « relier » final (ou à la fin s'il n'y en a pas).
+    if (missed.current.length) {
+      const finalIdx = def.scenes.length - 1;
+      const finalIsMatch = def.scenes[finalIdx].quiz?.kind === 'match';
+      const beforeFinal = next < ord.length && finalIsMatch && ord[next] === finalIdx && ord.indexOf(finalIdx) === next;
+      if (next >= ord.length || beforeFinal) {
+        ord = [...ord.slice(0, next), ...missed.current, ...ord.slice(next)];
+        missed.current = [];
+      }
+    }
+    if (next >= ord.length) {
       clearAll();
       leaveFullscreen();
       onDone?.();
       return;
     }
-    jumpTo(index + 1);
-  }, [clearAll, index, jumpTo, last, onDone]);
+    jumpTo(next, ord === order ? undefined : ord);
+  }, [clearAll, def, jumpTo, onDone, order, pos]);
 
-  /** Revenir : rejoue la partie en cours, ou la partie d'explication d'avant (on ne repose pas les questions). */
+  /** Réponse à une question : une erreur (hors « relier » et hors rattrapage) la remet en rattrapage. */
+  const onAnswered = (correct: boolean) => {
+    setQuizAnswered(true);
+    if (!correct && quiz && quiz.kind !== 'match' && !isRetry && !missed.current.includes(index)) missed.current.push(index);
+  };
+
+  /** La partie d'explication juste avant la scène i (null s'il n'y en a pas). */
+  const teachingBefore = (i: number): number | null => {
+    for (let k = i - 1; k >= 0; k--) if (!def.scenes[k].quiz) return k;
+    return null;
+  };
+
+  /**
+   * Revenir : rejoue la partie en cours, ou la partie d'explication d'avant (on ne repose pas les questions).
+   * Pendant un rattrapage : rejoue l'explication qui allait avec cette question, puis la question revient.
+   */
   const goBack = () => {
+    const leaveSheet = (fn: () => void) => {
+      if (!quiz) return fn();
+      setSheetLeaving(true);
+      timers.current.push(window.setTimeout(fn, 320));
+    };
+    if (isRetry) {
+      const s = teachingBefore(index);
+      if (s === null) return;
+      leaveSheet(() => jumpTo(pos, [...order.slice(0, pos), s, ...order.slice(pos)]));
+      return;
+    }
     const elapsed = Date.now() - playStartedAt.current;
-    let target = index;
+    let target = pos;
     if (quiz || elapsed < RESTART_AFTER_MS) {
-      for (let i = index - 1; i >= 0; i--) {
-        if (!def.scenes[i].quiz) {
-          target = i;
+      for (let p = pos - 1; p >= 0; p--) {
+        if (!def.scenes[order[p]].quiz) {
+          target = p;
           break;
         }
       }
     }
-    if (target === index && quiz) return;
-    if (quiz) {
-      setSheetLeaving(true);
-      timers.current.push(window.setTimeout(() => jumpTo(target), 320));
-    } else jumpTo(target);
+    if (target === pos && quiz) return;
+    leaveSheet(() => jumpTo(target));
   };
 
   const onContinue = () => {
@@ -258,7 +313,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
           <div ref={setControlsHost} className="mx-auto mb-3 w-full max-w-md empty:hidden landscape:fixed landscape:right-4 landscape:top-1/2 landscape:mb-0 landscape:w-[310px] landscape:-translate-y-1/2" />
           <div className="mx-auto flex w-full max-w-3xl flex-col gap-3 landscape:flex-row landscape:items-end landscape:gap-5">
             <div className="flex min-h-[84px] flex-1 items-end justify-center landscape:min-h-[60px]">
-              {started && spokenText && <Subtitles text={spokenText} getProgress={getProgress} playKey={`${index}-${playId}`} />}
+              {started && spokenText && <Subtitles text={spokenText} getProgress={getProgress} getTime={getTime} timings={lineTimings} playKey={`${index}-${playId}`} />}
             </div>
             <div className="h-[60px] shrink-0 landscape:w-60">{canContinue && <BigYellowButton label="Continuer" onClick={onContinue} />}</div>
           </div>
@@ -297,12 +352,12 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
         <div className="absolute inset-0 z-30 flex flex-col justify-end">
           <div className={`absolute inset-0 bg-slate-950/45 ${sheetLeaving ? 'explainer-fade-out' : 'explainer-fade-in'}`} />
           <div
-            key={`${index}-${playId}`}
+            key={`${pos}-${playId}`}
             className={`relative mx-auto max-h-[80%] w-full max-w-xl overflow-y-auto rounded-t-[28px] bg-white px-4 pb-[calc(env(safe-area-inset-bottom)_+_20px)] pt-4 text-slate-900 shadow-[0_-12px_40px_rgba(2,6,23,0.35)] dark:bg-[#111a2e] dark:text-white ${sheetLeaving ? 'explainer-sheet-out' : 'explainer-sheet-in'}`}
           >
             <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-slate-200 dark:bg-slate-700" />
             <p className="mb-1.5 text-[11px] font-extrabold uppercase tracking-wide text-amber-600 dark:text-amber-400">
-              {quiz.kind === 'match' ? 'Relie' : 'Petite question'}
+              {isRetry ? 'Rattrapage · on reprend celle-là' : quiz.kind === 'match' ? 'Relie' : 'Petite question'}
             </p>
             <div className="mb-3 flex items-start gap-3">
               <div className="shrink-0">
@@ -312,7 +367,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
                 <Rich text={scene.text} />
               </p>
             </div>
-            <ExplainerQuizCard key={`${index}-${playId}`} quiz={quiz} onAnswered={() => setQuizAnswered(true)} />
+            <ExplainerQuizCard key={`${pos}-${playId}`} quiz={quiz} onAnswered={onAnswered} reshuffle={isRetry} />
             {quizAnswered && (
               <div className="mt-4">
                 <BigYellowButton label="Continuer" onClick={onContinue} />
@@ -333,6 +388,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
         .explainer-fade-out{animation:explainer-fade-out .32s ease-in both}
         @keyframes explainer-fade-out{from{opacity:1}to{opacity:0}}
         @keyframes explainer-fade{from{opacity:0}to{opacity:1}}
+        .explainer-sub{animation:explainer-sub-in .4s ease-out both}
+        @keyframes explainer-sub-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
       `}</style>
     </div>
   );

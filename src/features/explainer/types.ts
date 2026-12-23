@@ -9,13 +9,20 @@
  */
 import type { ComponentType } from 'react';
 
-export type ExplainerQuiz =
+export type ExplainerQuiz = (
   | { kind: 'mcq'; options: string[]; answer: number; explain: string }
   | { kind: 'true_false'; answer: boolean; explain: string }
   /** Phrase avec « ___ » à compléter avec une étiquette de la banque. */
   | { kind: 'fill'; sentence: string; bank: string[]; answer: number; explain: string }
   /** Relier chaque élément de gauche à celui de droite (même index). */
-  | { kind: 'match'; pairs: [string, string][]; explain: string };
+  | { kind: 'match'; pairs: [string, string][]; explain: string }
+) & {
+  /**
+   * Explication détaillée, montrée après une erreur derrière « Voir plus de détails » (fondateur, 2026-12-23) :
+   * quelques paragraphes courts, pas à pas, avec le piège à éviter. **mot** = mis en valeur.
+   */
+  details?: string[];
+};
 
 export interface ExplainerScene<S> {
   id: string;

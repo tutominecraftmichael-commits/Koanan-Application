@@ -7,6 +7,8 @@
  * Coût : voix Gemini ≈ 0,00025 $ par seconde de parole (≈ 0,05 $ pour une explication de 3 à 4 minutes).
  * La clé GEMINI_API_KEY est lue dans .env.local (jamais affichée).
  * Compression : Python + paquet « av » (EXPLAINER_PYTHON = chemin de ce Python, sinon « python »).
+ * Ensuite, scripts/explainerTimings.py (faster-whisper, local, gratuit) note le moment de chaque mot dit, pour que les
+ * sous-titres suivent exactement la voix.
  *
  * Choix du 2026-12-23 (fondateur : « grand frère, lentement ») : 5 voix masculines comparées sur la même phrase.
  * Puck (KONÉ) et Umbriel parlent vite (3,5 mots/s) ; Achird ≈ 2,9 mots/s et bien articulée. Une consigne de jeu
@@ -56,6 +58,7 @@ async function main() {
       const rel = audioPath(def.id, line);
       const file = join(ROOT, 'public', rel);
       expected.add(rel.split('/').pop()!);
+      expected.add(rel.split('/').pop()!.replace(/\.m4a$/, '.json'));
       if (existsSync(file)) continue;
       missing++;
       if (dry) {
@@ -77,9 +80,17 @@ async function main() {
     }
     // Anciennes phrases qui ne servent plus
     for (const f of readdirSync(dir)) {
-      if (f.endsWith('.m4a') && !expected.has(f)) {
+      if ((f.endsWith('.m4a') || f.endsWith('.json')) && !expected.has(f)) {
         if (dry) console.log(`[à supprimer] ${def.id} / ${f}`);
         else rmSync(join(dir, f));
+      }
+    }
+    // Moments des mots (sous-titres synchronisés), calculés sur l'ordinateur : gratuit.
+    if (!dry) {
+      try {
+        execFileSync(python, ['-I', '-W', 'ignore', join(ROOT, 'scripts', 'explainerTimings.py'), dir], { stdio: 'inherit' });
+      } catch {
+        console.warn(`[attention] moments des mots non calculés pour ${def.id} (faster-whisper manquant ?) : sous-titres au temps estimé.`);
       }
     }
   }
