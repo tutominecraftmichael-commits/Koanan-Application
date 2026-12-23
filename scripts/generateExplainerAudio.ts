@@ -15,11 +15,14 @@
  *
  *   npx tsx scripts/generateExplainerAudio.ts --dry            → liste ce qui manque, sans rien fabriquer
  *   npx tsx scripts/generateExplainerAudio.ts [--lesson <id>]  → fabrique ce qui manque
+ *   npx tsx scripts/generateExplainerAudio.ts --export <dossier> → prépare <dossier>/konan-voix-a-faire.zip pour
+ *     Google Colab (carte graphique gratuite, carnet scripts/colab/konan_voix.ipynb) ; le konan-voix-faites.zip
+ *     rendu se dézippe à la racine du projet (public/explainer-audio/...). Rien n'est fabriqué ni supprimé ici.
  */
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, relative, sep } from 'node:path';
 import { EXPLAINERS } from '../src/features/explainer/lessons/index';
 import { allLines, audioPath } from '../src/features/explainer/audio';
 // @ts-expect-error module JS du serveur
@@ -29,6 +32,7 @@ const ROOT = join(import.meta.dirname, '..');
 const args = process.argv.slice(2);
 const dry = args.includes('--dry');
 const only = args.includes('--lesson') ? args[args.indexOf('--lesson') + 1] : null;
+const exportDir = args.includes('--export') ? args[args.indexOf('--export') + 1] : null;
 const ENGINE = (process.env.EXPLAINER_ENGINE || 'free') as 'free' | 'gemini';
 const VOICE = process.env.EXPLAINER_VOICE || 'Achird';
 const SLOW = Number(process.env.EXPLAINER_SLOW || 1);
@@ -78,6 +82,25 @@ async function main() {
       jobs.push({ lesson: def.id, key: line.key, text: line.text, wav: join(tmp, `${def.id}__${line.key}.wav`), file });
       if (dry) console.log(`[à faire] ${def.id} / ${line.key} : ${line.text}`);
     }
+  }
+
+  if (exportDir) {
+    // Paquet pour Colab : les phrases, la voix du grand frère et les deux programmes, tout à la racine du zip (un zip
+    // fait par Windows écrit les dossiers avec « \ », que Colab lirait comme un nom de fichier).
+    const pack = join(tmp, 'colab-paquet');
+    rmSync(pack, { recursive: true, force: true });
+    mkdirSync(pack, { recursive: true });
+    const travaux = jobs.map((j) => ({ text: j.text, out: relative(ROOT, j.file).split(sep).join('/') }));
+    writeFileSync(join(pack, 'travaux.json'), JSON.stringify(travaux, null, 1), 'utf8');
+    copyFileSync(join(ROOT, 'scripts', 'voices', 'grand-frere.wav'), join(pack, 'grand-frere.wav'));
+    for (const f of ['fabrique.py', 'moments.py']) copyFileSync(join(ROOT, 'scripts', 'colab', f), join(pack, f));
+    mkdirSync(exportDir, { recursive: true });
+    const zip = join(exportDir, 'konan-voix-a-faire.zip');
+    rmSync(zip, { force: true });
+    execFileSync('powershell', ['-NoProfile', '-Command', `Compress-Archive -Path '${join(pack, '*')}' -DestinationPath '${zip}'`], { stdio: 'inherit' });
+    copyFileSync(join(ROOT, 'scripts', 'colab', 'konan_voix.ipynb'), join(exportDir, 'konan_voix.ipynb'));
+    console.log(`${jobs.length} phrase(s) dans ${zip} (+ konan_voix.ipynb).`);
+    return;
   }
 
   if (!dry && jobs.length) {
