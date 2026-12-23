@@ -111,7 +111,7 @@ const FORMAT_CONFIG: Record<ScheduleFormatType, { label: string; short: string; 
     placeholder: `JOUR: LUNDI\n- 08:00 - 10:00 : CM Électronique Analogique (Amphi 1)\n- 10:15 - 12:15 : TD Mathématiques Appliquées (Salle 302)\n- 14:00 - 17:00 : TP Informatique Industrielle (Labo Info 3)\n\nJOUR: MARDI\n- 08:00 - 10:00 : CM Physique des Matériaux (Amphi 2)\n- 10:15 - 12:15 : TD Systèmes Logiques (Salle 105)`
   },
   scolaire: {
-    label: 'Scolaire (Lycée / Collège)',
+    label: 'Scolaire (Lycée)',
     short: 'Lycée / Scolaire',
     mobile: 'Lycée',
     fileName: 'Emploi_du_Temps_Lycee.txt',
@@ -878,7 +878,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                 </h3>
                 <p className="text-[11px] text-slate-400 mt-0.5">
                   {selectedFormat === 'scolaire'
-                    ? 'Sélectionnez votre classe exacte. Les cours et devoirs sont strictement isolés (ex: les cours de 3ème sont réservés à la 3ème et jamais mélangés).'
+                    ? 'Sélectionnez votre classe exacte. Les cours et devoirs sont strictement isolés (ex: les cours de Terminale D sont réservés à la Terminale D et jamais mélangés).'
                     : 'Précisez votre niveau et établissement pour structurer votre planning d’étude.'}
                 </p>
               </div>
@@ -889,49 +889,10 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
               </span>
             </div>
 
-            {/* SYSTÈME SCOLAIRE : SÉLECTION STRICTE DE LA CLASSE (Collège 3ème, Lycée Scientifique, Lycée Littéraire) */}
+            {/* SYSTÈME SCOLAIRE : SÉLECTION STRICTE DE LA CLASSE (Lycée Scientifique, Lycée Littéraire ; pas de collège : aucun cours) */}
             {selectedFormat === 'scolaire' && (
               <div className="space-y-4">
-                {/* 1. Collège - Classe d'examen 3ème */}
-                <div>
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5 mb-2">
-                    <GraduationCap className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-                    <span>Collège — Classe d'Examen BEPC</span>
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        soundFX.playCheckmarkPop();
-                        setSelectedGradeLevel('3eme');
-                      }}
-                      className={`p-3 rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between gap-3 ${
-                        selectedGradeLevel === '3eme'
-                          ? 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-500 text-slate-900 dark:text-white shadow-sm ring-1 ring-emerald-500/50'
-                          : 'bg-white dark:bg-slate-800/40 border-slate-200 dark:border-slate-700/60 text-slate-700 dark:text-slate-300 hover:border-emerald-500/40 hover:bg-slate-50 dark:hover:bg-slate-800/70'
-                      }`}
-                    >
-                      <div className="min-w-0 flex-1">
-                        <div className="flex items-center gap-2">
-                          <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">
-                            3ème
-                          </span>
-                          <span className="text-xs font-bold text-slate-900 dark:text-white">Classe de 3ème</span>
-                        </div>
-                        <p className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">
-                          Programme officiel BEPC — Maths, Physique-Chimie, SVT (14 chapitres)
-                        </p>
-                      </div>
-                      <div className={`w-4 h-4 rounded-full border flex items-center justify-center shrink-0 ${
-                        selectedGradeLevel === '3eme' ? 'border-emerald-500 bg-emerald-500 text-slate-950' : 'border-slate-300 dark:border-slate-600'
-                      }`}>
-                        {selectedGradeLevel === '3eme' && <Check className="w-3 h-3 stroke-[3]" />}
-                      </div>
-                    </button>
-                  </div>
-                </div>
-
-                {/* 2. Lycée - Séries Scientifiques */}
+                {/* 1. Lycée - Séries Scientifiques */}
                 <div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400 flex items-center gap-1.5 mb-2">
                     <Sparkles className="w-3.5 h-3.5 text-sky-700 dark:text-sky-400" />
@@ -980,7 +941,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                   </div>
                 </div>
 
-                {/* 3. Lycée - Séries Littéraires */}
+                {/* 2. Lycée - Séries Littéraires */}
                 <div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 flex items-center gap-1.5 mb-2">
                     <BookOpen className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
