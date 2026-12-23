@@ -1,7 +1,8 @@
 /**
  * Quelles mini-leçons ont une explication animée (clé = id de la mini-leçon dans le cours). Le code de chaque
  * explication (dessins, scénario) n'est chargé qu'au moment de l'ouvrir : l'appli ne grossit pas.
- * Une explication se voit UNE fois par mini-leçon (au premier passage) ; ensuite la leçon passe aux questions.
+ * L'explication EST la mini-leçon (fondateur, 2026-12-23) : à la fin, la mini-leçon est validée ; les révisions,
+ * elles, restent des questions.
  */
 import type { ExplainerDef } from './types';
 
@@ -10,6 +11,7 @@ type Loader = () => Promise<ExplainerDef<any>>;
 
 const LOADERS: Record<string, Loader> = {
   seconde_c_physique_ch1_p1_relativite_du_mouvement: () => import('./lessons/relativeMotion').then((m) => m.relativeMotionExplainer),
+  seconde_c_physique_ch1_p2_trois_referentiels_classiques: () => import('./lessons/referenceFrames').then((m) => m.referenceFramesExplainer),
   seconde_c_physique_ch9_p1_conducteur_ohmique_loi_ohm_associations: () => import('./lessons/ohmLaw').then((m) => m.ohmLawExplainer),
   seconde_c_physique_ch9_p2_dipoles_non_lineaires_diodes_lampe: () => import('./lessons/diodes').then((m) => m.diodesExplainer),
 };
