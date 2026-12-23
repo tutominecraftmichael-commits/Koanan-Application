@@ -2,6 +2,7 @@
 import type { ExplainerDef } from '../types';
 import { ohmLawExplainer } from './ohmLaw';
 import { diodesExplainer } from './diodes';
+import { relativeMotionExplainer } from './relativeMotion';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export const EXPLAINERS: ExplainerDef<any>[] = [ohmLawExplainer, diodesExplainer];
+export const EXPLAINERS: ExplainerDef<any>[] = [ohmLawExplainer, diodesExplainer, relativeMotionExplainer];
