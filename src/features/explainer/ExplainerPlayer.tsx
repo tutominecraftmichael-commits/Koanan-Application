@@ -6,7 +6,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import type { ExplainerDef } from './types';
-import { audioPath, playLine, sceneLines, stopAudio } from './audio';
+import { audioPath, playLine, sceneLine, stopAudio } from './audio';
 import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { KonanMascot } from '../../components/common/KonanMascot';
 
@@ -102,10 +102,9 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
   }, []);
 
   const say = useCallback(
-    (key: 'main' | 'explain', onEnd: () => void) => {
-      const sc = sceneRef.current;
-      const lines = sceneLines(sc);
-      const line = key === 'main' ? lines.main : lines.explain;
+    (onEnd: () => void) => {
+      const line = sceneLine(sceneRef.current);
+      // Question : pas de voix (l'élève lit et répond à son rythme).
       if (!line) return onEnd();
       stopLine.current();
       if (!voice) {
@@ -124,7 +123,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
     spokenRef.current = false;
     scheduledRef.current = false;
     sceneStartRef.current = Date.now();
-    say('main', () => {
+    say(() => {
       spokenRef.current = true;
       tryAdvance();
     });
@@ -156,11 +155,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, autoStart, o
     goTo(0);
   };
 
-  const onQuizAnswered = () => {
-    setQuizAnswered(true);
-    // KONAN dit l'explication de la correction.
-    say('explain', () => {});
-  };
+  const onQuizAnswered = () => setQuizAnswered(true);
 
   const Stage = def.Stage;
   const quiz = scene.quiz;

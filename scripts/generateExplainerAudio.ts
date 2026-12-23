@@ -1,5 +1,5 @@
 /**
- * Fabrique la voix des explications animées : la voix de KONAN (Gemini TTS « Puck », comme KONÉ), UNE fois par
+ * Fabrique la voix des explications animées : un grand frère posé (Gemini TTS « Achird », voix « amicale »), UNE fois par
  * phrase, rangée dans public/explainer-audio/<leçon>/<clé>-<empreinte>.m4a (voir src/features/explainer/audio.ts).
  * Une phrase déjà fabriquée n'est jamais refaite ; une phrase modifiée change d'empreinte et est refaite ; les
  * anciens fichiers qui ne servent plus sont supprimés.
@@ -7,6 +7,11 @@
  * Coût : voix Gemini ≈ 0,00025 $ par seconde de parole (≈ 0,05 $ pour une explication de 3 à 4 minutes).
  * La clé GEMINI_API_KEY est lue dans .env.local (jamais affichée).
  * Compression : Python + paquet « av » (EXPLAINER_PYTHON = chemin de ce Python, sinon « python »).
+ *
+ * Choix du 2026-12-23 (fondateur : « grand frère, lentement ») : 5 voix masculines comparées sur la même phrase.
+ * Puck (KONÉ) et Umbriel parlent vite (3,5 mots/s) ; Achird ≈ 2,9 mots/s et bien articulée. Une consigne de jeu
+ * (« lis lentement… ») est LUE À VOIX HAUTE par toutes les voix : on n'en met pas. On ralentit le son de 15 %
+ * (WSOLA, même hauteur) → ≈ 2,5 mots/s. Réglables : EXPLAINER_VOICE, EXPLAINER_SLOW.
  *
  *   npx tsx scripts/generateExplainerAudio.ts --dry            → liste ce qui manque, sans rien fabriquer
  *   npx tsx scripts/generateExplainerAudio.ts [--lesson <id>]  → fabrique ce qui manque
@@ -18,12 +23,14 @@ import { join } from 'node:path';
 import { EXPLAINERS } from '../src/features/explainer/lessons/index';
 import { allLines, audioPath } from '../src/features/explainer/audio';
 // @ts-expect-error module JS du serveur
-import { synthesizeSpeech } from '../api/_tutorVoice.js';
+import { readPcm, synthesizeSpeech, timeStretch, wavFromPcm } from '../api/_tutorVoice.js';
 
 const ROOT = join(import.meta.dirname, '..');
 const args = process.argv.slice(2);
 const dry = args.includes('--dry');
 const only = args.includes('--lesson') ? args[args.indexOf('--lesson') + 1] : null;
+const VOICE = process.env.EXPLAINER_VOICE || 'Achird';
+const SLOW = Number(process.env.EXPLAINER_SLOW || 1.15);
 
 function apiKey(): string {
   if (process.env.GEMINI_API_KEY) return process.env.GEMINI_API_KEY.trim();
@@ -56,9 +63,12 @@ async function main() {
         continue;
       }
       const key = apiKey();
-      const res = await synthesizeSpeech(key, line.text, { totalMs: 90_000 });
+      const res = await synthesizeSpeech(key, line.text, { voice: VOICE, totalMs: 90_000 });
+      const { pcm, rate } = readPcm(Buffer.from(res.base64, 'base64'), 'audio/wav');
+      const slowed = SLOW > 1.01 ? timeStretch(pcm, rate, SLOW) : pcm;
       const wav = join(tmp, `${line.key}.wav`);
-      writeFileSync(wav, Buffer.from(res.base64, 'base64'));
+      writeFileSync(wav, wavFromPcm(slowed, rate));
+      res.seconds = Math.round(slowed.length / rate);
       execFileSync(python, ['-I', join(ROOT, 'scripts', 'encodeExplainerAudio.py'), wav, file], { stdio: 'inherit' });
       unlinkSync(wav);
       made++;

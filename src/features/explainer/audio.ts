@@ -26,11 +26,13 @@ export interface SpokenLine {
   text: string;
 }
 
-/** Ce que dit la voix pendant une scène : la phrase, puis (questions) l'explication après la réponse. */
-export function sceneLines<S>(scene: ExplainerScene<S>): { main: SpokenLine; explain?: SpokenLine } {
-  const main = { key: scene.id, text: scene.say ?? plainSpoken(scene.text) };
-  if (!scene.quiz) return { main };
-  return { main, explain: { key: `${scene.id}-explication`, text: plainSpoken(scene.quiz.explain) } };
+/**
+ * Ce que dit la voix pendant une scène. La voix parle SEULEMENT quand on fait cours : pendant une question
+ * (énoncé, correction, relier), elle se tait (fondateur, 2026-12-23).
+ */
+export function sceneLine<S>(scene: ExplainerScene<S>): SpokenLine | null {
+  if (scene.quiz) return null;
+  return { key: scene.id, text: scene.say ?? plainSpoken(scene.text) };
 }
 
 export function audioPath(lessonId: string, line: SpokenLine): string {
@@ -41,9 +43,8 @@ export function audioPath(lessonId: string, line: SpokenLine): string {
 export function allLines<S>(def: ExplainerDef<S>): SpokenLine[] {
   const out: SpokenLine[] = [];
   for (const sc of def.scenes) {
-    const { main, explain } = sceneLines(sc);
-    out.push(main);
-    if (explain) out.push(explain);
+    const line = sceneLine(sc);
+    if (line) out.push(line);
   }
   return out;
 }
