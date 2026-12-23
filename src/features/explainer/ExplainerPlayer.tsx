@@ -28,7 +28,13 @@ interface Props<S> {
   startAt?: number;
   /** Démarre sans attendre l'appui (dans la leçon, l'élève a déjà touché l'écran pour entrer). */
   autoStart?: boolean;
-  onDone?: () => void;
+  /** Fin de l'explication, avec le score : questions réussies du premier coup sur le nombre de questions. */
+  onDone?: (result: ExplainerResult) => void;
+}
+
+export interface ExplainerResult {
+  firstTry: number;
+  total: number;
 }
 // Pas de croix (fondateur, 2026-12-23) : elle faisait sauter l'explication et ramenait à l'ancien écran de la
 // leçon. En haut à droite, un seul bouton : sortir du plein écran (ou y revenir). L'explication continue.
@@ -150,6 +156,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const interactionsDone = useRef(new Set<number>());
   /** Questions ratées, à reposer en rattrapage. */
   const missed = useRef<number[]>([]);
+  /** Premier essai de chaque question (scène → juste ou non) : c'est le score de la mini-leçon. */
+  const firstTries = useRef(new Map<number, boolean>());
 
   const index = order[pos] ?? 0;
   const scene = def.scenes[index];
@@ -247,7 +255,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
     if (next >= ord.length) {
       clearAll();
       quitFullscreen();
-      onDone?.();
+      const results = [...firstTries.current.values()];
+      onDone?.({ firstTry: results.filter(Boolean).length, total: results.length });
       return;
     }
     jumpTo(next, ord === order ? undefined : ord);
@@ -256,6 +265,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   /** Réponse à une question : une erreur (hors « relier » et hors rattrapage) la remet en rattrapage. */
   const onAnswered = (correct: boolean) => {
     setQuizAnswered(true);
+    // Le score ne retient que le premier essai (ni le rattrapage, ni une question rejouée avec « Revenir »).
+    if (!firstTries.current.has(index)) firstTries.current.set(index, correct);
     if (!correct && quiz && quiz.kind !== 'match' && !isRetry && !missed.current.includes(index)) missed.current.push(index);
   };
 

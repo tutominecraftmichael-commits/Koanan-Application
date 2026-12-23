@@ -57,7 +57,7 @@ import { isLyceeGrade } from '../../lib/curriculum/types';
 import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
 import { getOralStoryForPoint, hasHeardStory, markStoryHeard } from './storyBuilder';
-import { hasExplainer, hasSeenExplainer, markExplainerSeen } from '../explainer/registry';
+import { hasExplainer, markExplainerSeen } from '../explainer/registry';
 
 // Explication animée (2026-12-23) : son code (dessins, voix, scénario) n'est chargé qu'à l'ouverture.
 const LessonExplainer = React.lazy(() => import('../explainer/LessonExplainer'));
@@ -472,6 +472,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   mistakeCountRef.current = mistakeCount;
   // Score réel de chaque mini-leçon : bonnes réponses du premier coup sur le nombre d'étapes
   const [pointScores, setPointScores] = useState<Record<string, { firstTry: number; total: number }>>({});
+  /** Score de l'explication animée (quand elle tient lieu de mini-leçon) : questions réussies du premier coup. */
+  const explainerScoreRef = useRef<{ pointId: string; firstTry: number; total: number } | null>(null);
 
   // Compteurs déjà enregistrés (la progression est sauvegardée après CHAQUE mini-leçon validée)
   const recordedCountsRef = useRef<{ answered: number; correct: number }>({ answered: 0, correct: 0 });
@@ -651,7 +653,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           return;
         }
       }
-      if (!isReviewItem && bm.exerciseIndex === 0 && hasExplainer(point.id) && !hasSeenExplainer(userId, point.id)) {
+      if (!isReviewItem && bm.exerciseIndex === 0 && hasExplainer(point.id)) {
         setExerciseIndex(0);
         setPhase('explainer');
         return;
@@ -666,8 +668,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       return;
     }
     setExerciseIndex(fallbackIndex);
-    // Première fois sur une mini-leçon qui a son explication animée : on la regarde d'abord.
-    if (point && !isReviewItem && fallbackIndex === 0 && hasExplainer(point.id) && !hasSeenExplainer(userId, point.id)) {
+    // Mini-leçon qui a son explication animée : c'est elle, la leçon (les révisions, elles, restent des questions).
+    if (point && !isReviewItem && fallbackIndex === 0 && hasExplainer(point.id)) {
       setPhase('explainer');
       return;
     }
@@ -993,9 +995,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       recordedPointIdsRef.current.add(currentItem.point.id);
       // Score réel de la mini-leçon : étapes réussies du premier coup (les ratées restent comptées comme ratées,
       // même après le rattrapage)
-      const total = pointExercises.length;
+      // Explication animée : son score remplace celui des étapes (elle était la mini-leçon).
+      const ex = explainerScoreRef.current?.pointId === currentItem.point.id ? explainerScoreRef.current : null;
+      const total = ex ? ex.total : pointExercises.length;
       let scorePercent: number | undefined;
-      const firstTry = Math.max(0, total - new Set(missedIndices).size);
+      const firstTry = ex ? ex.firstTry : Math.max(0, total - new Set(missedIndices).size);
       if (total > 0) {
         scorePercent = (100 * firstTry) / total;
         setPointScores(prev => ({ ...prev, [currentItem.point.id]: { firstTry, total } }));
@@ -1006,11 +1010,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         gradeLevel,
         activeSubCategory,
         [currentItem],
-        totalExercisesAnswered - recordedCountsRef.current.answered,
-        totalFirstTryCorrect - recordedCountsRef.current.correct,
+        ex ? ex.total : totalExercisesAnswered - recordedCountsRef.current.answered,
+        ex ? ex.firstTry : totalFirstTryCorrect - recordedCountsRef.current.correct,
         scorePercent
       );
-      recordedCountsRef.current = { answered: totalExercisesAnswered, correct: totalFirstTryCorrect };
+      // (les compteurs de la séance reçoivent aussi le score de l'explication, en même temps : on les suit ici)
+      recordedCountsRef.current = ex
+        ? { answered: recordedCountsRef.current.answered + ex.total, correct: recordedCountsRef.current.correct + ex.firstTry }
+        : { answered: totalExercisesAnswered, correct: totalFirstTryCorrect };
       onMiniLessonCompleted?.(currentItem.point.id, {
         firstTry,
         total,
@@ -2049,7 +2056,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       currentPoint.keyRule
         ? `Retenir le réflexe d'examen : ${currentPoint.keyRule}`
         : `Éviter les erreurs classiques et pièges fréquents signalés aux examens`,
-      `Réussir les ${numQuestions} étapes progressives pour valider cette leçon avec un score de ${numQuestions}/${numQuestions}`
+      hasExplainer(currentPoint.id) && !currentItem.isReview
+        ? 'Suivre l’explication animée jusqu’au bout et répondre aux questions posées pendant l’histoire'
+        : `Réussir les ${numQuestions} étapes progressives pour valider cette leçon avec un score de ${numQuestions}/${numQuestions}`
     ];
 
     return (
@@ -2118,8 +2127,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Fondateur 2026-12-14 : plus aucun nom de méthode (« Rappel actif »…), des phrases simples */}
             {currentItem.isReview
               ? 'Tu as déjà vu cette leçon. Cette fois, essaie de répondre sans la fiche : elle s’affiche si tu te trompes.'
-              : hasExplainer(currentPoint.id) && !hasSeenExplainer(userId, currentPoint.id)
-                ? 'Salut ! Pour cette leçon, je te fais d’abord une explication animée, avec ma voix et des questions au fil de l’histoire. Mets le son ! Ensuite, tu t’entraînes.'
+              : hasExplainer(currentPoint.id)
+                ? 'Salut ! Pour cette leçon, je te fais une explication animée, avec ma voix, et je te pose des questions au fil de l’histoire. Mets le son !'
                 : activeItemIndex === 0
                 ? 'Salut ! Je t’explique cette leçon étape par étape : tu lis la fiche, puis tu réponds à ma question. Tes erreurs reviennent à la fin.'
                 : 'Leçon suivante ! Même méthode : une fiche, puis une question.'}
@@ -2197,9 +2206,22 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <LessonExplainer
           key={`explainer-${currentPoint.id}`}
           pointId={currentPoint.id}
-          onFinish={(completed) => {
-            if (completed) markExplainerSeen(userId, currentPoint.id);
-            setPhase('learning');
+          onFinish={(result) => {
+            if (!result) {
+              // Explication introuvable (réseau) : la leçon classique prend le relais
+              setPhase('learning');
+              return;
+            }
+            // Fondateur 2026-12-23 : l'explication EST la mini-leçon (ses questions ont été posées pendant
+            // l'animation). On ne remontre ni fiche, ni questions, ni « Exercice type devoir » : validation directe.
+            markExplainerSeen(userId, currentPoint.id);
+            explainerScoreRef.current = { pointId: currentPoint.id, firstTry: result.firstTry, total: result.total };
+            const misses = result.total - result.firstTry;
+            setTotalExercisesAnswered((n) => n + result.total);
+            setTotalFirstTryCorrect((n) => n + result.firstTry);
+            if (misses > 0) setMistakeCount((n) => n + misses);
+            devoirDoneRef.current.add(currentPoint.id);
+            finishMiniLesson();
           }}
         />
       </React.Suspense>
