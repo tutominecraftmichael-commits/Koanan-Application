@@ -1,19 +1,17 @@
 /**
- * Fabrique la voix des explications animées : un grand frère posé (Gemini TTS « Achird », voix « amicale »), UNE fois par
- * phrase, rangée dans public/explainer-audio/<leçon>/<clé>-<empreinte>.m4a (voir src/features/explainer/audio.ts).
- * Une phrase déjà fabriquée n'est jamais refaite ; une phrase modifiée change d'empreinte et est refaite ; les
- * anciens fichiers qui ne servent plus sont supprimés.
+ * Fabrique la voix des explications animées, UNE fois par phrase, rangée dans
+ * public/explainer-audio/<leçon>/<clé>-<empreinte>.m4a (voir src/features/explainer/audio.ts).
+ * Une phrase déjà fabriquée n'est jamais refaite ; une phrase modifiée (ou une nouvelle version de voix) change
+ * d'empreinte et est refaite ; les anciens fichiers qui ne servent plus sont supprimés À LA FIN.
  *
- * Coût : voix Gemini ≈ 0,00025 $ par seconde de parole (≈ 0,05 $ pour une explication de 3 à 4 minutes).
- * La clé GEMINI_API_KEY est lue dans .env.local (jamais affichée).
- * Compression : Python + paquet « av » (EXPLAINER_PYTHON = chemin de ce Python, sinon « python »).
- * Ensuite, scripts/explainerTimings.py (faster-whisper, local, gratuit) note le moment de chaque mot dit, pour que les
- * sous-titres suivent exactement la voix.
- *
- * Choix du 2026-12-23 (fondateur : « grand frère, lentement ») : 5 voix masculines comparées sur la même phrase.
- * Puck (KONÉ) et Umbriel parlent vite (3,5 mots/s) ; Achird ≈ 2,9 mots/s et bien articulée. Une consigne de jeu
- * (« lis lentement… ») est LUE À VOIX HAUTE par toutes les voix : on n'en met pas. Vitesse : NORMALE (après écoute,
- * le fondateur a refusé le son ralenti de 15 %). Réglables : EXPLAINER_VOICE, EXPLAINER_SLOW (1 = normal).
+ * VOIX (fondateur, 2026-12-23 : « on va utiliser la version gratuite ») :
+ * - par défaut « free » : Chatterbox, sur l'ordinateur, 0 $ (scripts/ttsFreeVoice.py), qui imite le grand frère
+ *   (scripts/voices/grand-frere.wav, extrait de la voix Gemini « Achird » choisie par le fondateur).
+ *   Python à part : EXPLAINER_TTS_PYTHON (torch + chatterbox-tts + soundfile). Lent sans carte graphique.
+ * - « gemini » (EXPLAINER_ENGINE=gemini) : Gemini TTS « Achird », PAYANT (≈ 0,00025 $ par seconde) : seulement
+ *   avec l'accord du fondateur. Clé GEMINI_API_KEY lue dans .env.local (jamais affichée).
+ * Ensuite : compression AAC 32 kb/s (scripts/encodeExplainerAudio.py) et moments des mots pour les sous-titres
+ * (scripts/explainerTimings.py, faster-whisper, local) : Python EXPLAINER_PYTHON (paquets av + faster-whisper).
  *
  *   npx tsx scripts/generateExplainerAudio.ts --dry            → liste ce qui manque, sans rien fabriquer
  *   npx tsx scripts/generateExplainerAudio.ts [--lesson <id>]  → fabrique ce qui manque
@@ -31,8 +29,11 @@ const ROOT = join(import.meta.dirname, '..');
 const args = process.argv.slice(2);
 const dry = args.includes('--dry');
 const only = args.includes('--lesson') ? args[args.indexOf('--lesson') + 1] : null;
+const ENGINE = (process.env.EXPLAINER_ENGINE || 'free') as 'free' | 'gemini';
 const VOICE = process.env.EXPLAINER_VOICE || 'Achird';
 const SLOW = Number(process.env.EXPLAINER_SLOW || 1);
+const python = process.env.EXPLAINER_PYTHON || 'python';
+const ttsPython = process.env.EXPLAINER_TTS_PYTHON || python;
 
 function apiKey(): string {
   if (process.env.GEMINI_API_KEY) return process.env.GEMINI_API_KEY.trim();
@@ -42,46 +43,71 @@ function apiKey(): string {
   return m[1].trim();
 }
 
+interface Job {
+  lesson: string;
+  key: string;
+  text: string;
+  wav: string;
+  file: string;
+}
+
+const encode = (wav: string, file: string) => {
+  execFileSync(python, ['-I', join(ROOT, 'scripts', 'encodeExplainerAudio.py'), wav, file], { stdio: 'inherit' });
+  unlinkSync(wav);
+};
+
 async function main() {
-  const python = process.env.EXPLAINER_PYTHON || 'python';
   const tmp = join(tmpdir(), 'konan-explainer-audio');
   mkdirSync(tmp, { recursive: true });
-  let made = 0;
-  let missing = 0;
-  let seconds = 0;
+  const jobs: Job[] = [];
+  const expectedByDir = new Map<string, Set<string>>();
+
   for (const def of EXPLAINERS) {
     if (only && def.id !== only) continue;
     const dir = join(ROOT, 'public', 'explainer-audio', def.id);
     mkdirSync(dir, { recursive: true });
     const expected = new Set<string>();
+    expectedByDir.set(dir, expected);
     for (const line of allLines(def)) {
       const rel = audioPath(def.id, line);
       const file = join(ROOT, 'public', rel);
-      expected.add(rel.split('/').pop()!);
-      expected.add(rel.split('/').pop()!.replace(/\.m4a$/, '.json'));
+      const name = rel.split('/').pop()!;
+      expected.add(name);
+      expected.add(name.replace(/\.m4a$/, '.json'));
       if (existsSync(file)) continue;
-      missing++;
-      if (dry) {
-        console.log(`[à faire] ${def.id} / ${line.key} : ${line.text}`);
-        continue;
-      }
-      const key = apiKey();
-      const res = await synthesizeSpeech(key, line.text, { voice: VOICE, totalMs: 90_000 });
-      const { pcm, rate } = readPcm(Buffer.from(res.base64, 'base64'), 'audio/wav');
-      const slowed = SLOW > 1.01 ? timeStretch(pcm, rate, SLOW) : pcm;
-      const wav = join(tmp, `${line.key}.wav`);
-      writeFileSync(wav, wavFromPcm(slowed, rate));
-      res.seconds = Math.round(slowed.length / rate);
-      execFileSync(python, ['-I', join(ROOT, 'scripts', 'encodeExplainerAudio.py'), wav, file], { stdio: 'inherit' });
-      unlinkSync(wav);
-      made++;
-      seconds += res.seconds;
-      console.log(`[ok] ${def.id} / ${line.key} (${res.seconds} s)`);
+      jobs.push({ lesson: def.id, key: line.key, text: line.text, wav: join(tmp, `${def.id}__${line.key}.wav`), file });
+      if (dry) console.log(`[à faire] ${def.id} / ${line.key} : ${line.text}`);
     }
-    // Anciennes phrases qui ne servent plus
+  }
+
+  if (!dry && jobs.length) {
+    if (ENGINE === 'free') {
+      // Toutes les phrases d'un coup : le modèle n'est chargé qu'une fois.
+      const list = join(tmp, 'travaux.json');
+      writeFileSync(list, JSON.stringify(jobs.map((j) => ({ text: j.text, wav: j.wav }))), 'utf8');
+      execFileSync(ttsPython, ['-W', 'ignore', join(ROOT, 'scripts', 'ttsFreeVoice.py'), list], { stdio: 'inherit' });
+      for (const j of jobs) encode(j.wav, j.file);
+      console.log(`${jobs.length} phrase(s) fabriquée(s) avec la voix gratuite (0 $).`);
+    } else {
+      let seconds = 0;
+      for (const j of jobs) {
+        const res = await synthesizeSpeech(apiKey(), j.text, { voice: VOICE, totalMs: 90_000 });
+        const { pcm, rate } = readPcm(Buffer.from(res.base64, 'base64'), 'audio/wav');
+        const slowed = SLOW > 1.01 ? timeStretch(pcm, rate, SLOW) : pcm;
+        writeFileSync(j.wav, wavFromPcm(slowed, rate));
+        seconds += slowed.length / rate;
+        encode(j.wav, j.file);
+        console.log(`[ok] ${j.lesson} / ${j.key}`);
+      }
+      console.log(`${jobs.length} phrase(s) fabriquée(s), ${Math.round(seconds)} s de voix Gemini (≈ ${(seconds * 0.00025).toFixed(3)} $).`);
+    }
+  }
+
+  for (const [dir, expected] of expectedByDir) {
+    // Anciennes phrases qui ne servent plus (après la fabrication : rien n'est perdu si elle échoue)
     for (const f of readdirSync(dir)) {
       if ((f.endsWith('.m4a') || f.endsWith('.json')) && !expected.has(f)) {
-        if (dry) console.log(`[à supprimer] ${def.id} / ${f}`);
+        if (dry) console.log(`[à supprimer] ${f}`);
         else rmSync(join(dir, f));
       }
     }
@@ -90,11 +116,11 @@ async function main() {
       try {
         execFileSync(python, ['-I', '-W', 'ignore', join(ROOT, 'scripts', 'explainerTimings.py'), dir], { stdio: 'inherit' });
       } catch {
-        console.warn(`[attention] moments des mots non calculés pour ${def.id} (faster-whisper manquant ?) : sous-titres au temps estimé.`);
+        console.warn(`[attention] moments des mots non calculés dans ${dir} (faster-whisper manquant ?) : sous-titres au temps estimé.`);
       }
     }
   }
-  console.log(dry ? `${missing} phrase(s) à fabriquer.` : `${made} phrase(s) fabriquée(s), ${seconds} s de voix (≈ ${(seconds * 0.00025).toFixed(3)} $).`);
+  if (dry) console.log(`${jobs.length} phrase(s) à fabriquer.`);
 }
 
 main().catch((e) => {

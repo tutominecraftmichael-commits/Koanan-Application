@@ -1,5 +1,5 @@
 /**
- * Voix des explications animées : la voix du grand frère (Gemini « Achird », vitesse normale), enregistrée UNE fois à
+ * Voix des explications animées : la voix du grand frère (voix gratuite Chatterbox qui imite « Achird »), enregistrée UNE fois à
  * l'avance par scripts/generateExplainerAudio.ts → public/explainer-audio/<leçon>/<clé>-<empreinte>.m4a.
  * Le nom du fichier contient une empreinte du texte dit : si on change la phrase, l'ancien fichier n'est plus
  * utilisé et le script en fabrique un nouveau. Sans fichier (pas encore généré, hors ligne) : sous-titres seuls.
@@ -35,8 +35,14 @@ export function sceneLine<S>(scene: ExplainerScene<S>): SpokenLine | null {
   return { key: scene.id, text: scene.say ?? plainSpoken(scene.text) };
 }
 
+/**
+ * Version de la voix, comptée dans l'empreinte : changer de voix refait toutes les phrases.
+ * « cb1 » = voix gratuite Chatterbox qui imite le grand frère (fondateur, 2026-12-23).
+ */
+export const VOICE_VERSION = 'cb1';
+
 export function audioPath(lessonId: string, line: SpokenLine): string {
-  return `/explainer-audio/${lessonId}/${line.key}-${textHash(line.text)}.m4a`;
+  return `/explainer-audio/${lessonId}/${line.key}-${textHash(`${VOICE_VERSION}|${line.text}`)}.m4a`;
 }
 
 /** Toutes les phrases d'une leçon (pour le script de génération). */
