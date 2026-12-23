@@ -1,6 +1,7 @@
 /**
  * Étape 5a de l'accueil anti-burnout : la classe (et le pays, discret).
- * Seconde, Première A/C/D, Terminale A/C/D, Université (licence ENTD / SRIT, autre licence, BTS ou prépa).
+ * Seconde, Première A/C/D, Terminale A/C/D, Université (seulement les filières qui ont des cours : ENTD et SRIT L1/L2 ;
+ * pas d'« autre licence » ni de BTS : celui dont la filière manque ne s'inscrit pas pour l'instant).
  * La classe lue sur l'emploi du temps est proposée d'office.
  */
 import React, { useState } from 'react';
@@ -20,11 +21,11 @@ const UNIVERSITE: Array<{ id: CurriculumGradeLevel; label: string; hint: string 
   { id: 'lmd_entd_l2', label: 'Licence 2 ENTD', hint: 'Économie numérique' },
   { id: 'lmd_srit_l1', label: 'Licence 1 SRIT', hint: 'Réseaux et télécoms' },
   { id: 'lmd_srit_l2', label: 'Licence 2 SRIT', hint: 'Réseaux et télécoms' },
-  { id: 'superieur_lmd', label: 'Autre licence', hint: 'Université ou grande école' },
-  { id: 'superieur_bts', label: 'BTS ou prépa', hint: 'Brevet de technicien supérieur, classes prépa' },
 ];
 
 const isUniversity = (g: CurriculumGradeLevel | null) => Boolean(g && UNIVERSITE.some((u) => u.id === g));
+/** Seules les classes affichées peuvent être proposées d'office (l'emploi du temps peut lire « BTS » ou « licence » sans filière). */
+const isOffered = (g: CurriculumGradeLevel | null) => Boolean(g && (isUniversity(g) || LYCEE.some((row) => row.options.some((o) => o.id === g))));
 
 export const ClassStep: React.FC<{
   initialGrade: CurriculumGradeLevel | null;
@@ -32,7 +33,7 @@ export const ClassStep: React.FC<{
   onBack: () => void;
   onDone: (grade: CurriculumGradeLevel, country: string) => void;
 }> = ({ initialGrade, initialCountry, onBack, onDone }) => {
-  const [grade, setGrade] = useState<CurriculumGradeLevel | null>(initialGrade);
+  const [grade, setGrade] = useState<CurriculumGradeLevel | null>(isOffered(initialGrade) ? initialGrade : null);
   const [uni, setUni] = useState(isUniversity(initialGrade));
   const [country, setCountry] = useState(initialCountry);
 
