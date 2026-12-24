@@ -88,7 +88,7 @@ const Card: React.FC<{ card: NonNullable<ConvertState['card']> }> = ({ card }) =
 const DIAL_MAX = 140;
 const dialAngle = (v: number) => ((225 - (Math.min(v, DIAL_MAX) / DIAL_MAX) * 270) * Math.PI) / 180;
 
-const Dial: React.FC<{ cx: number; cy: number; r: number; kmh: number }> = ({ cx, cy, r, kmh }) => {
+export const Dial: React.FC<{ cx: number; cy: number; r: number; kmh: number }> = ({ cx, cy, r, kmh }) => {
   const pt = (v: number, rr: number) => [cx + rr * Math.cos(dialAngle(v)), cy - rr * Math.sin(dialAngle(v))] as const;
   const [x0, y0] = pt(0, r - 6);
   const [x1, y1] = pt(Math.max(kmh, 0.01), r - 6);

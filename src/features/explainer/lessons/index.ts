@@ -9,6 +9,7 @@ import { timeAndPathExplainer } from './timeAndPath';
 import { averageSpeedExplainer } from './averageSpeed';
 import { speedUnitsExplainer } from './speedUnits';
 import { chronophotographyExplainer } from './chronophotography';
+import { instantSpeedExplainer } from './instantSpeed';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -21,4 +22,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   averageSpeedExplainer,
   speedUnitsExplainer,
   chronophotographyExplainer,
+  instantSpeedExplainer,
 ];
