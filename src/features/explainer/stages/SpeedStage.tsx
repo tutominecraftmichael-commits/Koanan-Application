@@ -11,6 +11,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { StageProps } from '../types';
 import { Runner } from './TrackStage';
+import { fmt, textW } from './measure';
 
 export interface SpeedState {
   mode: 'duel' | 'taxi' | 'triangle' | 'lab';
@@ -56,32 +57,9 @@ const LAB_PX = 1.5;
 const LAB_FEET = 205;
 const LAB_RATE = 4;
 
-const fmt = (v: number, d = 1) => {
-  const r = Math.round(v * 10 ** d) / 10 ** d;
-  return (Number.isInteger(r) ? String(r) : r.toFixed(d)).replace('.', ',');
-};
-
-/* ------------------------------------------------------------------ Mesure du texte */
-
-let measureCtx: CanvasRenderingContext2D | null | undefined;
-let measureFont = '';
-const textW = (t: string, fs: number) => {
-  if (measureCtx === undefined) {
-    try {
-      measureCtx = document.createElement('canvas').getContext('2d');
-      measureFont = getComputedStyle(document.documentElement).fontFamily || 'sans-serif';
-    } catch {
-      measureCtx = null;
-    }
-  }
-  if (!measureCtx) return t.length * fs * 0.58;
-  measureCtx.font = `900 ${fs}px ${measureFont}`;
-  return measureCtx.measureText(t).width;
-};
-
 /* ------------------------------------------------------------------ Formules (fractions) */
 
-type Part = { t: string; c?: string } | { vm: true; c?: string } | { frac: [string, string]; c?: string; cn?: string; cd?: string };
+export type Part = { t: string; c?: string } | { vm: true; c?: string } | { frac: [string, string]; c?: string; cn?: string; cd?: string };
 
 const partW = (p: Part, fs: number) => {
   if ('vm' in p) return textW('V', fs) + textW('m', fs * 0.62) + 1;
@@ -99,7 +77,7 @@ const fracText = (s: string, fs: number) =>
     s
   );
 
-const Formula: React.FC<{ parts: Part[]; x: number; y: number; fs?: number }> = ({ parts, x, y, fs = 16 }) => {
+export const Formula: React.FC<{ parts: Part[]; x: number; y: number; fs?: number }> = ({ parts, x, y, fs = 16 }) => {
   const widths = parts.map((p) => partW(p, fs));
   const total = widths.reduce((s, w) => s + w, 0);
   const starts = widths.map((_, k) => x - total / 2 + widths.slice(0, k).reduce((s, w) => s + w, 0));
@@ -178,7 +156,7 @@ const Card: React.FC<{ card: NonNullable<SpeedState['card']>; y?: number }> = ({
 
 /* ------------------------------------------------------------------ Dessins */
 
-const Tag: React.FC<{ x: number; y: number; text: string; color: string; fs?: number }> = ({ x, y, text, color, fs = 10.5 }) => {
+export const Tag: React.FC<{ x: number; y: number; text: string; color: string; fs?: number }> = ({ x, y, text, color, fs = 10.5 }) => {
   const w = textW(text, fs) + 14;
   return (
     <g className="sp2-pop">
@@ -190,7 +168,7 @@ const Tag: React.FC<{ x: number; y: number; text: string; color: string; fs?: nu
   );
 };
 
-const Sky: React.FC<{ id: string }> = ({ id }) => (
+export const Sky: React.FC<{ id: string }> = ({ id }) => (
   <g>
     <defs>
       <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
@@ -216,7 +194,7 @@ const Lane: React.FC<{ feet: number; finishX: number; name: string; color: strin
 );
 
 /** Taxi vu de côté ; x = son pare-chocs avant (à droite). ghost = voiture fantôme, transparente. */
-const Car: React.FC<{ x: number; bottom: number; ghost?: boolean }> = ({ x, bottom, ghost }) => {
+export const Car: React.FC<{ x: number; bottom: number; ghost?: boolean }> = ({ x, bottom, ghost }) => {
   const y = bottom - 30;
   const body = ghost ? 'rgba(196,181,253,0.45)' : '#FACC15';
   const stroke = ghost ? '#EDE9FE' : '#A16207';

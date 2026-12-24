@@ -7,6 +7,7 @@ import { referenceFramesExplainer } from './referenceFrames';
 import { positionVectorExplainer } from './positionVector';
 import { timeAndPathExplainer } from './timeAndPath';
 import { averageSpeedExplainer } from './averageSpeed';
+import { speedUnitsExplainer } from './speedUnits';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -17,4 +18,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   positionVectorExplainer,
   timeAndPathExplainer,
   averageSpeedExplainer,
+  speedUnitsExplainer,
 ];
