@@ -21,6 +21,7 @@ const LOADERS: Record<string, Loader> = {
   seconde_c_physique_ch1_p9_vecteur_vitesse_caracteristiques: () => import('./lessons/velocityVector').then((m) => m.velocityVectorExplainer),
   seconde_c_physique_ch1_p10_mouvement_rectiligne_uniforme: () => import('./lessons/uniformMotion').then((m) => m.uniformMotionExplainer),
   seconde_c_physique_ch1_p11_mouvements_rectilignes_varies: () => import('./lessons/variedMotion').then((m) => m.variedMotionExplainer),
+  seconde_c_physique_ch1_p12_mouvement_circulaire_uniforme: () => import('./lessons/circularMotion').then((m) => m.circularMotionExplainer),
   seconde_c_physique_ch9_p1_conducteur_ohmique_loi_ohm_associations: () => import('./lessons/ohmLaw').then((m) => m.ohmLawExplainer),
   seconde_c_physique_ch9_p2_dipoles_non_lineaires_diodes_lampe: () => import('./lessons/diodes').then((m) => m.diodesExplainer),
 };

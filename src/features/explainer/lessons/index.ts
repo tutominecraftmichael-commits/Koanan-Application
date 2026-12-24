@@ -13,6 +13,7 @@ import { instantSpeedExplainer } from './instantSpeed';
 import { velocityVectorExplainer } from './velocityVector';
 import { uniformMotionExplainer } from './uniformMotion';
 import { variedMotionExplainer } from './variedMotion';
+import { circularMotionExplainer } from './circularMotion';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -29,4 +30,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   velocityVectorExplainer,
   uniformMotionExplainer,
   variedMotionExplainer,
+  circularMotionExplainer,
 ];
