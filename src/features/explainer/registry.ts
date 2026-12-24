@@ -24,6 +24,7 @@ const LOADERS: Record<string, Loader> = {
   seconde_c_physique_ch1_p12_mouvement_circulaire_uniforme: () => import('./lessons/circularMotion').then((m) => m.circularMotionExplainer),
   seconde_c_physique_ch2_p1_effets_force_ressort: () => import('./lessons/forceSpring').then((m) => m.forceSpringExplainer),
   seconde_c_physique_ch2_p2_actions_reparties_archimede_actions_reciproques: () => import('./lessons/buoyancy').then((m) => m.buoyancyExplainer),
+  seconde_c_physique_ch3_p1_equilibre_deux_forces_types: () => import('./lessons/twoForces').then((m) => m.twoForcesExplainer),
   seconde_c_physique_ch9_p1_conducteur_ohmique_loi_ohm_associations: () => import('./lessons/ohmLaw').then((m) => m.ohmLawExplainer),
   seconde_c_physique_ch9_p2_dipoles_non_lineaires_diodes_lampe: () => import('./lessons/diodes').then((m) => m.diodesExplainer),
 };
