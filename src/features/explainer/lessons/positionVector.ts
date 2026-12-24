@@ -39,13 +39,14 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'axes',
       text: 'Depuis O, on trace deux axes **perpendiculaires** : l’axe des x vers la droite, l’axe des y vers le haut.',
+      say: 'Depuis o, on trace deux axes perpendiculaires : l’axe des x vers la droite, l’axe des i grec vers le haut.',
       state: { ball: [3, 4], origin: true, axes: true },
       minMs: 5000,
     },
     {
       id: 'unites',
       text: 'Sur chaque axe, une petite flèche de **1 mètre** : **i** sur l’axe des x, **j** sur l’axe des y. Même longueur, perpendiculaires : le repère (O, i, j) est **orthonormé**.',
-      say: 'Sur chaque axe, une petite flèche de un mètre : i sur l’axe des x, j sur l’axe des y. Même longueur, perpendiculaires : le repère O, i, j est orthonormé.',
+      say: 'Sur chaque axe, une petite flèche de un mètre : i sur l’axe des x, ji sur l’axe des i grec. Même longueur, perpendiculaires : le repère o, i, ji, est orthonormé.',
       state: { ...repere },
       minMs: 6000,
     },
@@ -58,7 +59,7 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'coordonnees',
       text: 'Ces deux nombres, ce sont les **coordonnées** du ballon : x = 3 m et y = 4 m. On écrit **M(3 ; 4)**. Le ballon, c’est notre mobile **M**.',
-      say: 'Ces deux nombres, ce sont les coordonnées du ballon : x égale trois mètres et y égale quatre mètres. On écrit M, trois, quatre. Le ballon, c’est notre mobile M.',
+      say: 'Ces deux nombres, ce sont les coordonnées du ballon : x égale trois mètres et i grec égale quatre mètres. On écrit aime, trois, quatre. Le ballon, c’est notre mobile aime.',
       state: { ...repere, coords: true },
       minMs: 6000,
     },
@@ -81,21 +82,21 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'vecteur',
       text: 'Maintenant, trace une flèche qui **part de O** et **arrive sur le ballon**. Cette flèche, c’est le **vecteur-position** du ballon : on le note OM.',
-      say: 'Maintenant, trace une flèche qui part de O et arrive sur le ballon. Cette flèche, c’est le vecteur-position du ballon : on le note vecteur O M.',
+      say: 'Maintenant, trace une flèche qui part de o et arrive sur le ballon. Cette flèche, c’est le vecteur-position du ballon : on le note vecteur o aime.',
       state: { ...repere, vector: true },
       minMs: 6000,
     },
     {
       id: 'decompose',
       text: 'Cette flèche, on la construit avec nos petites flèches : 3 fois **i**, puis 4 fois **j**. Donc OM = 3 i + 4 j.',
-      say: 'Cette flèche, on la construit avec nos petites flèches : trois fois i, puis quatre fois j. Donc vecteur O M égale trois i plus quatre j.',
+      say: 'Cette flèche, on la construit avec nos petites flèches : trois fois i, puis quatre fois ji. Donc vecteur o aime égale trois fois i, plus quatre fois ji.',
       state: { ...repere, vector: true, decompose: true, card: 'om34' },
       minMs: 6000,
     },
     {
       id: 'formule-om',
       text: 'En général, pour un mobile M(x ; y) : **OM = x i + y j**. Les nombres devant i et j, ce sont tout simplement les coordonnées.',
-      say: 'En général, pour un mobile M de coordonnées x et y : vecteur O M égale x i plus y j. Les nombres devant i et j, ce sont tout simplement les coordonnées.',
+      say: 'En général, pour un mobile aime de coordonnées x et i grec : vecteur o aime égale x fois i, plus i grec fois ji. Les nombres devant i et devant ji, ce sont tout simplement les coordonnées.',
       state: { ...repere, vector: true, card: 'om' },
       minMs: 6000,
     },
@@ -119,7 +120,7 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'distance',
       text: 'Dernière question de Yao : le ballon est à **quelle distance** du mât ? C’est la longueur de la flèche OM. On l’appelle la **norme** de OM.',
-      say: 'Dernière question de Yao : le ballon est à quelle distance du mât ? C’est la longueur de la flèche O M. On l’appelle la norme du vecteur O M.',
+      say: 'Dernière question de Yao : le ballon est à quelle distance du mât ? C’est la longueur de la flèche o aime. On l’appelle la norme du vecteur o aime.',
       state: { ...repere, vector: true, focus: 'ball' },
       minMs: 6000,
     },
@@ -140,20 +141,21 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'formule-norme',
       text: 'En général : **‖OM‖ = √(x² + y²)**, en mètres. C’est la distance entre le mobile et l’origine O.',
-      say: 'En général : la norme de O M égale racine de x carré plus y carré, en mètres. C’est la distance entre le mobile et l’origine O.',
+      say: 'En général : la norme de o aime égale racine de x carré plus i grec carré, en mètres. C’est la distance entre le mobile et l’origine o.',
       state: { ...repere, vector: true, card: 'norm' },
       minMs: 6000,
     },
     {
       id: 'roule',
       text: 'Et si le ballon roule ? M bouge, donc x et y changent à chaque instant t : on note **x(t)** et **y(t)**. La flèche OM suit le ballon.',
-      say: 'Et si le ballon roule ? M bouge, donc x et y changent à chaque instant t : on note x de t et y de t. La flèche O M suit le ballon.',
+      say: 'Et si le ballon roule ? Le point aime bouge, donc x et i grec changent à chaque instant t : on note x de t et i grec de t. La flèche o aime suit le ballon.',
       state: { ...repere, roll: true, card: 'roll' },
       minMs: 7000,
     },
     {
       id: 'a-toi',
       text: 'À toi ! Déplace le ballon avec les curseurs, et regarde ses coordonnées, sa flèche OM et sa distance changer.',
+      say: 'À toi ! Déplace le ballon avec les curseurs, et regarde ses coordonnées, sa flèche o aime et sa distance changer.',
       state: { ...repere, card: 'live' },
       interactive: true,
     },
@@ -177,21 +179,21 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'axe-seul',
       text: 'Si le ballon reste sur l’axe des x, y = 0. Alors **OM = x i** tout court. Ici, x = 5 m : OM = 5 i, et le ballon est à 5 m de O.',
-      say: 'Si le ballon reste sur l’axe des x, y égale zéro. Alors vecteur O M égale x i tout court. Ici, x égale cinq mètres : O M égale cinq i, et le ballon est à cinq mètres de O.',
+      say: 'Si le ballon reste sur l’axe des x, i grec égale zéro. Alors vecteur o aime égale x fois i, tout court. Ici, x égale cinq mètres : o aime égale cinq fois i, et le ballon est à cinq mètres du mât.',
       state: { ...repere, ball: [5, 0], vector: true, coords: true },
       minMs: 6500,
     },
     {
       id: 'negatif',
       text: 'Et s’il roule de l’autre côté du mât ? x devient **négatif** : M(−3 ; 0), OM = −3 i. Mais une distance, c’est toujours **positif** : le ballon est à 3 m de O.',
-      say: 'Et s’il roule de l’autre côté du mât ? x devient négatif : M, moins trois, zéro. O M égale moins trois i. Mais une distance, c’est toujours positif : le ballon est à trois mètres de O.',
+      say: 'Et s’il roule de l’autre côté du mât ? x devient négatif : le point aime, moins trois, zéro. o aime égale moins trois fois i. Mais une distance, c’est toujours positif : le ballon est à trois mètres du mât.',
       state: { ...repere, ball: [-3, 0], vector: true, coords: true },
       minMs: 7000,
     },
     {
       id: 'q-negatif',
       text: 'Vrai ou faux : si OM = −4 i, alors le mobile est à −4 m de l’origine O.',
-      say: 'Vrai ou faux : si vecteur O M égale moins quatre i, alors le mobile est à moins quatre mètres de l’origine O.',
+      say: 'Vrai ou faux : si vecteur o aime égale moins quatre fois i, alors le mobile est à moins quatre mètres de l’origine o.',
       state: { ...repere, ball: [-4, 0], vector: true },
       quiz: {
         kind: 'true_false',
@@ -207,7 +209,7 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'deplacement',
       text: 'Dernier truc. Le ballon roule de **M₁(1 ; 1)** à **M₂(5 ; 4)**. La flèche de M₁ à M₂, c’est son **déplacement**.',
-      say: 'Dernier truc. Le ballon roule de M un, de coordonnées un et un, à M deux, de coordonnées cinq et quatre. La flèche de M un à M deux, c’est son déplacement.',
+      say: 'Dernier truc. Le ballon roule de aime un, de coordonnées un et un, à aime deux, de coordonnées cinq et quatre. La flèche de aime un à aime deux, c’est son déplacement.',
       state: { ...repere, displacement: true },
       minMs: 6000,
     },
@@ -221,7 +223,7 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'q-deplacement',
       text: 'Un mobile passe de M₁(2 ; 1) à M₂(8 ; 9), en mètres. Quelles sont les coordonnées du vecteur déplacement M₁M₂ ?',
-      say: 'Un mobile passe de M un, de coordonnées deux et un, à M deux, de coordonnées huit et neuf, en mètres. Quelles sont les coordonnées du vecteur déplacement M un M deux ?',
+      say: 'Un mobile passe de aime un, de coordonnées deux et un, à aime deux, de coordonnées huit et neuf, en mètres. Quelles sont les coordonnées du vecteur déplacement aime un, aime deux ?',
       state: { ...repere, ball: null },
       quiz: {
         kind: 'mcq',
@@ -238,7 +240,7 @@ export const positionVectorExplainer: ExplainerDef<CourtyardState> = {
     {
       id: 'retenir',
       text: 'Retenons. Un repère (O, i, j). Une position M(x ; y). Le vecteur-position **OM = x i + y j**. Et la distance à O : **√(x² + y²)**.',
-      say: 'Retenons. Un repère O, i, j. Une position M de coordonnées x et y. Le vecteur-position O M égale x i plus y j. Et la distance à O : racine de x carré plus y carré.',
+      say: 'Retenons. Un repère o, i, ji. Une position aime, de coordonnées x et i grec. Le vecteur-position o aime égale x fois i, plus i grec fois ji. Et la distance à o : racine de x carré plus i grec carré.',
       state: { ...repere, overlay: 'recap' },
       minMs: 8000,
     },
