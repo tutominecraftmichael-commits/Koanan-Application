@@ -89,12 +89,12 @@ const Tag: React.FC<{ x: number; y: number; text: string; color: string; fs?: nu
 };
 
 /** Coureuse vue de côté ; phase = cycle des jambes (0 = immobile). */
-const Runner: React.FC<{ x: number; phase: number; running: boolean }> = ({ x, phase, running }) => {
+export const Runner: React.FC<{ x: number; phase: number; running: boolean; feetY?: number; shirt?: string; bun?: boolean }> = ({ x, phase, running, feetY = TRACK_Y, shirt = ORANGE, bun = true }) => {
   const a = running ? Math.sin(phase) * 38 : 0;
   const b = running ? Math.sin(phase + Math.PI) * 38 : 0;
   const lean = running ? 10 : 0;
   const bob = running ? Math.abs(Math.sin(phase)) * -2 : 0;
-  const hipY = TRACK_Y - 26 + bob;
+  const hipY = feetY - 26 + bob;
   const limb = (ang: number, len: number, w: number, color: string, ox: number, oy: number, knee = 0) => (
     <g transform={`translate(${ox} ${oy}) rotate(${ang})`}>
       <rect x={-w / 2} y={0} width={w} height={len / 2 + 1} rx={w / 2} fill={color} />
@@ -105,17 +105,17 @@ const Runner: React.FC<{ x: number; phase: number; running: boolean }> = ({ x, p
   );
   return (
     <g transform={`translate(${x} 0)`}>
-      <ellipse cx={0} cy={TRACK_Y + 1} rx={12} ry={2.5} fill="#000" opacity={0.2} />
+      <ellipse cx={0} cy={feetY + 1} rx={12} ry={2.5} fill="#000" opacity={0.2} />
       {/* jambe arrière, bras arrière */}
       {limb(b, 26, 5, '#5C3A1E', 0, hipY, running ? Math.max(0, -b) * 0.9 + 10 : 0)}
       {limb(-b * 0.9, 18, 4, '#6B4226', 2 + lean * 0.4, hipY - 18, -40)}
       {/* corps */}
       <g transform={`rotate(${lean} 0 ${hipY})`}>
-        <rect x={-6} y={hipY - 22} width={12} height={24} rx={5} fill={ORANGE} />
+        <rect x={-6} y={hipY - 22} width={12} height={24} rx={5} fill={shirt} />
         <rect x={-6.5} y={hipY - 2} width={13} height={8} rx={3} fill="#1E3A8A" />
         <circle cx={1} cy={hipY - 30} r={7} fill="#6B4226" />
         <path d={`M-6 ${hipY - 32} Q1 ${hipY - 41} 8 ${hipY - 32} Q2 ${hipY - 36} -6 ${hipY - 32} Z`} fill="#111827" />
-        <circle cx={-6} cy={hipY - 35} r={3.4} fill="#111827" />
+        {bun && <circle cx={-6} cy={hipY - 35} r={3.4} fill="#111827" />}
         <circle cx={4} cy={hipY - 30.5} r={1} fill="#111827" />
       </g>
       {/* jambe avant, bras avant */}

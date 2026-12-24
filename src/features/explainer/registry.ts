@@ -14,6 +14,7 @@ const LOADERS: Record<string, Loader> = {
   seconde_c_physique_ch1_p2_trois_referentiels_classiques: () => import('./lessons/referenceFrames').then((m) => m.referenceFramesExplainer),
   seconde_c_physique_ch1_p3_vecteur_position_espace: () => import('./lessons/positionVector').then((m) => m.positionVectorExplainer),
   seconde_c_physique_ch1_p4_trajectoire_et_temps: () => import('./lessons/timeAndPath').then((m) => m.timeAndPathExplainer),
+  seconde_c_physique_ch1_p5_vitesse_moyenne: () => import('./lessons/averageSpeed').then((m) => m.averageSpeedExplainer),
   seconde_c_physique_ch9_p1_conducteur_ohmique_loi_ohm_associations: () => import('./lessons/ohmLaw').then((m) => m.ohmLawExplainer),
   seconde_c_physique_ch9_p2_dipoles_non_lineaires_diodes_lampe: () => import('./lessons/diodes').then((m) => m.diodesExplainer),
 };
