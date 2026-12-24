@@ -15,6 +15,7 @@ import { uniformMotionExplainer } from './uniformMotion';
 import { variedMotionExplainer } from './variedMotion';
 import { circularMotionExplainer } from './circularMotion';
 import { forceSpringExplainer } from './forceSpring';
+import { buoyancyExplainer } from './buoyancy';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -33,4 +34,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   variedMotionExplainer,
   circularMotionExplainer,
   forceSpringExplainer,
+  buoyancyExplainer,
 ];
