@@ -181,7 +181,8 @@ self.addEventListener('fetch', (event) => {
     event.respondWith((async () => {
       try {
         const res = await fetch(request, { cache: 'no-cache' });
-        if (cacheable(res, true)) {
+        // Les pages publiques des cours (/cours/…, pour Google) ne sont PAS l'appli : jamais gardées comme coquille
+        if (cacheable(res, true) && !url.pathname.startsWith('/cours')) {
           const copy = res.clone();
           caches.open(SHELL_CACHE).then((c) => c.put('/index.html', copy)).catch(() => {});
         }

@@ -6,6 +6,14 @@ import { relativeMotionExplainer } from './relativeMotion';
 import { referenceFramesExplainer } from './referenceFrames';
 import { positionVectorExplainer } from './positionVector';
 import { timeAndPathExplainer } from './timeAndPath';
+import { averageSpeedExplainer } from './averageSpeed';
+import { speedUnitsExplainer } from './speedUnits';
+import { chronophotographyExplainer } from './chronophotography';
+import { instantSpeedExplainer } from './instantSpeed';
+import { velocityVectorExplainer } from './velocityVector';
+import { uniformMotionExplainer } from './uniformMotion';
+import { variedMotionExplainer } from './variedMotion';
+import { circularMotionExplainer } from './circularMotion';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -15,4 +23,12 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   referenceFramesExplainer,
   positionVectorExplainer,
   timeAndPathExplainer,
+  averageSpeedExplainer,
+  speedUnitsExplainer,
+  chronophotographyExplainer,
+  instantSpeedExplainer,
+  velocityVectorExplainer,
+  uniformMotionExplainer,
+  variedMotionExplainer,
+  circularMotionExplainer,
 ];

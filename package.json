@@ -8,7 +8,8 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/buildSeoPages.mjs",
+    "build:seo": "node scripts/buildSeoPages.mjs",
     "lint": "oxlint",
     "check:cours": "npx --yes tsx scripts/checkCourses.ts && npx --yes tsx scripts/checkDisplay.ts && npx --yes tsx scripts/checkScenes.ts && npx --yes tsx scripts/checkDoublons.ts && npx --yes tsx scripts/checkVisuels.ts && npx --yes tsx scripts/checkFuites.ts && npx --yes tsx scripts/checkDevoirs.ts && npx --yes tsx scripts/checkHolidayBank.ts",
     "preview": "vite preview",
