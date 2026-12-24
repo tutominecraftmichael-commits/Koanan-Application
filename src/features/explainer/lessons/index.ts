@@ -4,6 +4,7 @@ import { ohmLawExplainer } from './ohmLaw';
 import { diodesExplainer } from './diodes';
 import { relativeMotionExplainer } from './relativeMotion';
 import { referenceFramesExplainer } from './referenceFrames';
+import { positionVectorExplainer } from './positionVector';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export const EXPLAINERS: ExplainerDef<any>[] = [ohmLawExplainer, diodesExplainer, relativeMotionExplainer, referenceFramesExplainer];
+export const EXPLAINERS: ExplainerDef<any>[] = [ohmLawExplainer, diodesExplainer, relativeMotionExplainer, referenceFramesExplainer, positionVectorExplainer];
