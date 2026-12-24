@@ -19,6 +19,7 @@ const LOADERS: Record<string, Loader> = {
   seconde_c_physique_ch1_p7_chronophotographie: () => import('./lessons/chronophotography').then((m) => m.chronophotographyExplainer),
   seconde_c_physique_ch1_p8_vitesse_instantanee: () => import('./lessons/instantSpeed').then((m) => m.instantSpeedExplainer),
   seconde_c_physique_ch1_p9_vecteur_vitesse_caracteristiques: () => import('./lessons/velocityVector').then((m) => m.velocityVectorExplainer),
+  seconde_c_physique_ch1_p10_mouvement_rectiligne_uniforme: () => import('./lessons/uniformMotion').then((m) => m.uniformMotionExplainer),
   seconde_c_physique_ch9_p1_conducteur_ohmique_loi_ohm_associations: () => import('./lessons/ohmLaw').then((m) => m.ohmLawExplainer),
   seconde_c_physique_ch9_p2_dipoles_non_lineaires_diodes_lampe: () => import('./lessons/diodes').then((m) => m.diodesExplainer),
 };

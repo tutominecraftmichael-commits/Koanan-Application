@@ -11,6 +11,7 @@ import { speedUnitsExplainer } from './speedUnits';
 import { chronophotographyExplainer } from './chronophotography';
 import { instantSpeedExplainer } from './instantSpeed';
 import { velocityVectorExplainer } from './velocityVector';
+import { uniformMotionExplainer } from './uniformMotion';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -25,4 +26,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   chronophotographyExplainer,
   instantSpeedExplainer,
   velocityVectorExplainer,
+  uniformMotionExplainer,
 ];
