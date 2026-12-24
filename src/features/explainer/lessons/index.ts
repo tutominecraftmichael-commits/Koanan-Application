@@ -3,6 +3,16 @@ import type { ExplainerDef } from '../types';
 import { ohmLawExplainer } from './ohmLaw';
 import { diodesExplainer } from './diodes';
 import { relativeMotionExplainer } from './relativeMotion';
+import { referenceFramesExplainer } from './referenceFrames';
+import { positionVectorExplainer } from './positionVector';
+import { timeAndPathExplainer } from './timeAndPath';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export const EXPLAINERS: ExplainerDef<any>[] = [ohmLawExplainer, diodesExplainer, relativeMotionExplainer];
+export const EXPLAINERS: ExplainerDef<any>[] = [
+  ohmLawExplainer,
+  diodesExplainer,
+  relativeMotionExplainer,
+  referenceFramesExplainer,
+  positionVectorExplainer,
+  timeAndPathExplainer,
+];
