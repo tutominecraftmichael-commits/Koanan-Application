@@ -18,6 +18,7 @@
  */
 import { loadLocalEnvIfPresent } from './_env.js';
 import { verifyFirebaseIdToken } from './_firebaseToken.js';
+import { cleanPourDemain } from './_tomorrowAlert.js';
 
 const KINDS = new Set(['avant', 'retard', 'manquee', 'rattrapage', 'rappel']);
 const SITUATIONS = new Set(['5_MIN_AVANT', 'RETARD_15_MIN', 'SEANCE_MANQUEE', 'RAPPEL_JOUR']);
@@ -101,8 +102,11 @@ export function cleanEnvelope(data, uid, nowMs = Date.now()) {
     ? { matiere: str(d.matiere, 40), type: d.type, dansJours: Number(d.dansJours) }
     : null;
   const vague = data.kind === 'rappel' && ['matin', 'soir', 'urgence'].includes(data.vague) ? data.vague : null;
+  // « Pour demain » (2026-12-25) : la quête du soir, matière par matière
+  const pourDemain = data.kind === 'rappel' && data.pourDemain ? cleanPourDemain(data.pourDemain) : null;
   return {
     ...(devoir ? { devoir } : {}),
+    ...(pourDemain ? { pourDemain } : {}),
     // Étudiant (LMD, BTS) : rappel « bougie + quête » seulement (voir isEtudiantUser dans _konanVoice.js)
     ...(data.kind === 'rappel' && data.etudiant === true ? { etudiant: true } : {}),
     ...(vague ? { vague } : {}),

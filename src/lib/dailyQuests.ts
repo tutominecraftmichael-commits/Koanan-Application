@@ -21,7 +21,7 @@ import { localYmd } from './curriculum/reviewMemory';
 import { getMinutesBySubject } from './studyChrono';
 import { GOLD_EVENT, QUEST_EVENT, questLessons, tomorrowPlanMode } from './questTime';
 import { buildRevisionPlan, pruneHomeworkOutsideTimetable, questHomework, type HomeworkKind } from './homework';
-import { buildTomorrowPlan, classLoad, isHeavyDay, type TomorrowInput } from './tomorrowPlan';
+import { buildTomorrowPlan, classLoad, isHeavyDay, tomorrowAlertTime, type TomorrowInput } from './tomorrowPlan';
 
 export { addQuestLesson, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT, setTomorrowPlanMode, tomorrowPlanMode } from './questTime';
 
@@ -390,6 +390,46 @@ export function getDailyQuests(
   }
   if (day.quests.length) writeJson(DAY_KEY(uid), day);
   return day;
+}
+
+/** Une ligne de la notification « Pour demain » : matière, nombre de mini-leçons, devoir éventuel. */
+export interface TomorrowAlertItem {
+  key: string;
+  matiere: string;
+  n: number;
+  devoir?: HomeworkKind;
+}
+/** Notification « Pour demain » d'un soir : heure d'envoi, « demain » ou « lundi », et quoi faire. */
+export interface TomorrowAlertDay {
+  ymd: string;
+  time: string;
+  pour: 'demain' | 'lundi';
+  items: TomorrowAlertItem[];
+}
+
+/**
+ * Notifications « Pour demain » des `days` prochains soirs (étape 2, fondateur 2026-12-25) : une seule par jour,
+ * 1 h après la fin du dernier cours (18 h sans cours), avec exactement la quête de ce soir-là.
+ */
+export function tomorrowAlertDays(uid: string, cards: SubjectCardModel[], timetable: QuestTimetable, days = 14, now: Date = new Date()): TomorrowAlertDay[] {
+  const out: TomorrowAlertDay[] = [];
+  if (!tomorrowPlanMode()) return out;
+  for (let d = 0; d < days; d++) {
+    const ymd = localYmd(new Date(now.getFullYear(), now.getMonth(), now.getDate() + d));
+    const quests = !cards.length ? [] : d === 0 ? getDailyQuests(uid, cards, timetable, ymd)?.quests || [] : predictEveningQuests(uid, cards, timetable, ymd);
+    out.push({
+      ymd,
+      time: tomorrowAlertTime(timetable.classSlots, ymd),
+      pour: targetClassDay(ymd) === 0 && weekdayOf(ymd) !== 6 ? 'lundi' : 'demain',
+      items: quests.slice(0, 6).map((q) => ({
+        key: q.subjectKey,
+        matiere: q.title,
+        n: q.target,
+        ...(q.reason === 'devoir' && q.homework ? { devoir: q.homework.kind } : {}),
+      })),
+    });
+  }
+  return out;
 }
 
 /** Données du calcul « Pour demain » pour la soirée `ymd`. */

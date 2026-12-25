@@ -28,7 +28,8 @@ export const HEAVY_CLASS_MINUTES = 7 * 60;
 
 export interface TomorrowInput {
   today: string;
-  cards: Pick<SubjectCardModel, 'key' | 'title' | 'color' | 'glyph' | 'percent'>[];
+  /** subjectId : deux cartes d'une même matière du tableau (Physique et Chimie, Histoire et Géographie). */
+  cards: (Pick<SubjectCardModel, 'key' | 'title' | 'color' | 'glyph' | 'percent'> & { subjectId?: string })[];
   /** Jours de cours par carte (0 = lundi ; vide = pas d'emploi du temps). */
   classDays: Record<string, number[]>;
   /** La journée d'aujourd'hui est-elle chargée ? (voir isHeavyDay) */
@@ -80,6 +81,21 @@ export function classLoad(slots: Pick<ClassSlot, 'dayOfWeek' | 'startTime' | 'en
     lastEnd = lastEnd === null ? b : Math.max(lastEnd, b);
   }
   return { lastEnd, minutes };
+}
+
+/** Heure par défaut de la notification « Pour demain » (fondateur, 2026-12-25) : sans cours ce jour-là. */
+export const DEFAULT_ALERT_TIME = '18:00';
+/** La notification part environ 1 h après la fin du dernier cours, jamais avant 13 h ni après 20 h 30. */
+export const ALERT_AFTER_CLASS_MINUTES = 60;
+const ALERT_EARLIEST = 13 * 60;
+const ALERT_LATEST = 20 * 60 + 30;
+
+/** Heure (HH:MM) de la notification « Pour demain » du jour `ymd`. */
+export function tomorrowAlertTime(slots: Pick<ClassSlot, 'dayOfWeek' | 'startTime' | 'endTime'>[], ymd: string): string {
+  const { lastEnd } = classLoad(slots, ymd);
+  if (lastEnd === null) return DEFAULT_ALERT_TIME;
+  const at = Math.max(ALERT_EARLIEST, Math.min(ALERT_LATEST, lastEnd + ALERT_AFTER_CLASS_MINUTES));
+  return `${String(Math.floor(at / 60)).padStart(2, '0')}:${String(at % 60).padStart(2, '0')}`;
 }
 
 /** Journée chargée : cours finis à 17 h ou plus tard, 7 h de cours ou plus, ou jour noté « chargé » à l'accueil. */
@@ -174,7 +190,11 @@ export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
     const tomorrow = cards
       .filter((c) => classDays[c.key]?.includes(day) && !taken(c.key))
       .sort((a, b) => weightOf(b.key) - weightOf(a.key) || tie(a.key) - tie(b.key));
-    for (const card of tomorrow) items.push({ card, reason: 'cours', target: courseTarget(weightOf(card.key), heavy), weight: weightOf(card.key) });
+    // Un seul cours au tableau pour deux cartes (Physique-Chimie, Histoire-Géographie) : 1 mini-leçon chacune
+    const shared = (c: (typeof tomorrow)[number]) => Boolean(c.subjectId) && tomorrow.some((o) => o !== c && o.subjectId === c.subjectId);
+    for (const card of tomorrow) {
+      items.push({ card, reason: 'cours', target: shared(card) ? 1 : courseTarget(weightOf(card.key), heavy), weight: weightOf(card.key) });
+    }
   }
 
   // 3. Sans emploi du temps : les 2 matières les moins travaillées ces 14 jours (la plus importante à égalité) ;
@@ -192,7 +212,9 @@ export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
   // 4. Soirée très légère (une seule petite matière) : une mini-leçon de plus dans la plus importante
   const sum = items.reduce((a, i) => a + i.target, 0);
   if (!heavy && sum > 0 && sum <= 2) {
-    const top = [...items].filter((i) => i.reason !== 'devoir').sort((a, b) => b.weight - a.weight)[0];
+    // Jamais dans Physique ou Chimie seule quand les deux viennent du même cours : elles restent à 1 chacune
+    const sharedId = (i: Item) => Boolean(i.card.subjectId) && items.some((o) => o !== i && o.card.subjectId === i.card.subjectId);
+    const top = [...items].filter((i) => i.reason !== 'devoir' && !sharedId(i)).sort((a, b) => b.weight - a.weight)[0];
     if (top && top.target < MAX_PER_SUBJECT) top.target++;
   }
 

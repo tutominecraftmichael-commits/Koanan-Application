@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { CalendarPlus, ChevronRight, MessageCircleQuestion, Play, Trophy } from 'lucide-react';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
@@ -7,7 +7,7 @@ import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
 import { readLastSubject, readLastVolet, rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { DailyQuestsCard } from './DailyQuests';
-import type { QuestProgress } from '../../lib/dailyQuests';
+import { savedDailyQuests, type QuestProgress } from '../../lib/dailyQuests';
 import { buildRevisionPlan, daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel, type HomeworkItem } from '../../lib/homework';
 import type { BurnoutPlan, ClassSlot, Subject } from '../../types';
 import { RhythmCard } from './RhythmCard';
@@ -53,6 +53,9 @@ interface Props {
   rhythmPlan?: BurnoutPlan;
   /** Offre de l'élève : prénom doré (Pro) ou multicolore (Plus) dans l'en-tête */
   planTier?: 'free' | 'pro' | 'plus';
+  /** Notification « Pour demain » touchée : matière dont la mini-leçon s'ouvre tout de suite */
+  openQuestKey?: string | null;
+  onQuestKeyConsumed?: () => void;
 }
 
 /** Matière affichée à l'accueil : la dernière travaillée, sinon la première qui a une leçon à faire. */
@@ -102,7 +105,7 @@ function useNextHomework(userId: string): HomeworkItem | null {
 
 export const HomeV2: React.FC<Props> = ({
   userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, subjects, classSlots, onImportSchedule,
-  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, planTier,
+  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, planTier, openQuestKey, onQuestKeyConsumed,
 }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [key] = useState<string | null>(() => readLastSubject());
@@ -124,6 +127,29 @@ export const HomeV2: React.FC<Props> = ({
     try { return buildRevisionPlan(userId, homeworkCard, homework).readiness; } catch { return null; }
   }, [userId, homework, homeworkCard]);
 
+  // « Pour demain » : une ligne ouvre la page du devoir, ou directement la mini-leçon à revoir
+  const openQuest = (q: Pick<QuestProgress, 'subjectKey' | 'homework'>) => {
+    if (q.homework) { onOpenHomework?.(q.subjectKey, q.homework.id); return; }
+    const target = cards?.find((c) => c.key === q.subjectKey);
+    if (!target) return;
+    const review = reviewTarget(target);
+    if (!review) { onOpenSubject(target.key); return; } // prof pas encore indiqué : la matière le demande
+    rememberLastSubject(target.key);
+    onLaunchLesson({ card: target, volet: review.volet, pointId: review.pointId });
+  };
+  // Arrivée par la notification « Pour demain » : la mini-leçon (ou le devoir) s'ouvre dès que les cours sont prêts
+  const openQuestRef = useRef(openQuest);
+  useEffect(() => { openQuestRef.current = openQuest; });
+  useEffect(() => {
+    if (!openQuestKey || !cards) return;
+    onQuestKeyConsumed?.();
+    const quest = savedDailyQuests(userId)?.quests.find((q) => q.subjectKey === openQuestKey);
+    // Devoir de cette matière dans les 7 jours (même si la quête du jour n'est pas encore calculée) : sa page
+    const hw = quest?.homework
+      || listHomework(userId, openQuestKey).find((h) => daysUntil(h.date) >= 1 && daysUntil(h.date) <= 7);
+    openQuestRef.current(hw ? { subjectKey: openQuestKey, homework: { id: hw.id, kind: hw.kind, date: hw.date } } : { subjectKey: openQuestKey });
+  }, [openQuestKey, cards, userId, onQuestKeyConsumed]);
+
   if (!grade) {
     return <Notice title="Indique ta classe" text="KONAN a besoin de ta classe exacte (ex : Tle D, 1re A1) pour t'ouvrir tes cours. Change-la depuis ton profil." />;
   }
@@ -134,16 +160,6 @@ export const HomeV2: React.FC<Props> = ({
   const launch = (pointId: string) => {
     rememberLastSubject(card.key);
     onLaunchLesson({ card, volet: track.volet, pointId });
-  };
-  // « Pour demain » : une ligne ouvre la page du devoir, ou directement la mini-leçon à revoir
-  const openQuest = (q: QuestProgress) => {
-    if (q.homework) { onOpenHomework?.(q.subjectKey, q.homework.id); return; }
-    const target = cards.find((c) => c.key === q.subjectKey);
-    if (!target) return;
-    const review = reviewTarget(target);
-    if (!review) { onOpenSubject(target.key); return; } // prof pas encore indiqué : la matière le demande
-    rememberLastSubject(target.key);
-    onLaunchLesson({ card: target, volet: review.volet, pointId: review.pointId });
   };
   const subjectLine = `${card.title}${card.tracks.length > 1 && track.positioned ? ` · ${track.name}` : ''}`;
   const started = Boolean(chapter?.points.some((p) => p.status === 'done'));

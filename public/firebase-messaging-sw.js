@@ -11,7 +11,7 @@
 // est gardé au moment où il est chargé. Un cours ouvert une fois reste donc disponible sans Internet.
 // Les fichiers /assets/ ne changent jamais de contenu : ils sont gardés d'une version à l'autre.
 
-const SW_VERSION = 'v-2026-12-25-01';
+const SW_VERSION = 'v-2026-12-25-02';
 const SHELL_CACHE = 'konan-shell-v1';   // page d'accueil, icônes, petits fichiers fixes (rafraîchis à chaque version)
 const ASSETS_CACHE = 'konan-assets-v1'; // morceaux de l'application et cours (nom unique par contenu)
 // Voix des explications animées (2026-12-25) : nom unique par texte dit, donc jamais périmées ;
@@ -179,14 +179,19 @@ self.addEventListener('message', (event) => {
   if (event.data && event.data.type === 'KONAN_SW_VERSION') event.source?.postMessage({ type: 'KONAN_SW_VERSION', version: SW_VERSION });
 });
 
-// Clic sur la notification : ouvre KONAN (ou remet l'onglet au premier plan)
+// Clic sur la notification : ouvre KONAN (ou remet l'onglet au premier plan). « Pour demain » (2026-12-25) :
+// l'adresse /?pourdemain=<matière> ouvre directement la mini-leçon ; appli déjà ouverte : on lui transmet
+// l'adresse (KONAN_OPEN_URL) au lieu de seulement la remettre au premier plan.
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
   const targetUrl = event.notification.data?.url || '/';
   event.waitUntil(
     self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clientList) => {
       for (const client of clientList) {
-        if (client.url.startsWith(self.location.origin) && 'focus' in client) return client.focus();
+        if (client.url.startsWith(self.location.origin) && 'focus' in client) {
+          if (targetUrl !== '/') client.postMessage({ type: 'KONAN_OPEN_URL', url: targetUrl });
+          return client.focus();
+        }
       }
       return self.clients.openWindow ? self.clients.openWindow(targetUrl) : undefined;
     })

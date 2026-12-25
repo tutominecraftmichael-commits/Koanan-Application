@@ -188,6 +188,30 @@ import { requestEvening } from './lib/eveningProgramme';
 const EveningPracticeHost = lazyView(() => import('./features/v2/EveningPractice').then(m => m.EveningPracticeHost));
 import type { SubjectCardModel } from './lib/curriculum/mastery';
 
+/** Matière de « ?pourdemain=<clé> » dans une adresse (notification « Pour demain »), ou null. */
+function pourDemainParamOf(url: string): string | null {
+  try {
+    const key = new URL(url, window.location.origin).searchParams.get('pourdemain');
+    return key && /^[A-Za-z0-9_:-]{1,60}$/.test(key) ? key : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Lit « ?pourdemain= » à l'ouverture de l'appli puis l'enlève de l'adresse (un rechargement ne rouvre pas la leçon). */
+function takePourDemainParam(): string | null {
+  if (typeof window === 'undefined') return null;
+  const key = pourDemainParamOf(window.location.href);
+  if (key) {
+    try {
+      const u = new URL(window.location.href);
+      u.searchParams.delete('pourdemain');
+      window.history.replaceState(window.history.state, '', `${u.pathname}${u.search}${u.hash}`);
+    } catch { /* adresse laissée telle quelle */ }
+  }
+  return key;
+}
+
 export function App() {
   const [state, setState] = useState<AppState>(() => loadAppState());
 
@@ -209,6 +233,20 @@ export function App() {
   // (il se ferme tout seul si aucune quête n'a bougé)
   const [questRecapOpen, setQuestRecapOpen] = useState(false);
   const closeQuestRecap = useCallback(() => setQuestRecapOpen(false), []);
+  // « Pour demain » (2026-12-25) : notification touchée → /?pourdemain=<matière> : l'accueil ouvre la mini-leçon.
+  // Appli déjà ouverte : le Service Worker transmet l'adresse (KONAN_OPEN_URL).
+  const [pourDemainKey, setPourDemainKey] = useState<string | null>(() => takePourDemainParam());
+  useEffect(() => {
+    const sw = typeof navigator !== 'undefined' ? navigator.serviceWorker : undefined;
+    if (!sw) return;
+    const onMessage = (e: MessageEvent) => {
+      if (e.data?.type !== 'KONAN_OPEN_URL') return;
+      const key = pourDemainParamOf(String(e.data.url || ''));
+      if (key) setPourDemainKey(key);
+    };
+    sw.addEventListener('message', onMessage);
+    return () => sw.removeEventListener('message', onMessage);
+  }, []);
   const prevViewRef = useRef<ActiveAppView>(activeView);
   useEffect(() => {
     const prev = prevViewRef.current;
@@ -893,7 +931,12 @@ export function App() {
         // Identifiant Firebase réel (les règles Firestore l'exigent pour écrire dans push_queue)
         const authUid = auth?.currentUser?.uid || (uid.includes('@') ? '' : uid);
         if (!authUid) return;
-        syncPushPlan(authUid, planInput).catch(() => { });
+        // « Pour demain » (interrupteur allumé) : une notification par soir avec la quête exacte
+        void import('./services/tomorrowAlerts')
+          .then(({ withTomorrowPlan }) => withTomorrowPlan(planInput, state.userAccount?.googleId || 'local_student', canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null))
+          .catch(() => planInput)
+          .then((input) => syncPushPlan(authUid, input))
+          .catch(() => { });
       };
       const register = () => {
         autoRegisterWebPush(effectivePlan, uid, email, syncAlerts).catch(() => { });
@@ -905,11 +948,14 @@ export function App() {
       document.addEventListener('visibilitychange', onVisible);
       // Devoir noté ou modifié : le rappel du soir (J-3 à J-1) en parle
       window.addEventListener('konan-homework-changed', register);
+      // Quêtes recalculées ou interrupteur « Pour demain » changé : les notifications suivent
+      window.addEventListener('konan-quests-changed', register);
       return () => {
         clearTimeout(timer);
         clearInterval(retry);
         document.removeEventListener('visibilitychange', onVisible);
         window.removeEventListener('konan-homework-changed', register);
+        window.removeEventListener('konan-quests-changed', register);
       };
     }
   }, [
@@ -1330,6 +1376,12 @@ export function App() {
   // « Pour demain » (2026-12-25) : essai sur le compte administrateur (et sur l'ordinateur de développement)
   // avant de l'allumer pour tout le monde
   useEffect(() => { setTomorrowPlanMode(isAdminAccount || import.meta.env.DEV); }, [isAdminAccount]);
+  // Notification « Pour demain » touchée : on va sur l'accueil, qui ouvre la mini-leçon (jamais en pleine leçon)
+  useEffect(() => {
+    if (!pourDemainKey || !state.userAccount?.isLoggedIn) return;
+    if (activeView === 'dashboard' || activeView === 'tutor' || activeView === 'landing') return;
+    setActiveView('dashboard');
+  }, [pourDemainKey, state.userAccount?.isLoggedIn, activeView, setActiveView]);
   const canOpenAdmin = isLocalAdminEnvironment() || isAdminAccount;
   // KONAN Plus seulement (choix du fondateur, 2026-11-24) : l'administrateur l'a en « Mode Plus », pas en « Mode Pro »
   const plusAccess = effectivePlanTier === 'plus';
@@ -1422,15 +1474,20 @@ export function App() {
   const syncAlertsNow = useCallback(() => {
     const authUid = auth?.currentUser?.uid;
     if (!authUid || state.isDemoMode) return;
-    syncPushPlan(authUid, {
+    const planInput = {
       studySessions: state.studySessions,
       subjects: state.subjects,
       classSlots: state.classSlots,
       preferences: state.preferences,
       cycleCompletedDate: state.cycleCompletedDate,
       etudiant: isEtudiantLevel(studentGradeRaw),
-    }).catch(() => { });
-  }, [state.isDemoMode, state.studySessions, state.subjects, state.classSlots, state.preferences, state.cycleCompletedDate, studentGradeRaw]);
+    };
+    void import('./services/tomorrowAlerts')
+      .then(({ withTomorrowPlan }) => withTomorrowPlan(planInput, state.userAccount?.googleId || 'local_student', canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null))
+      .catch(() => planInput)
+      .then((input) => syncPushPlan(authUid, input))
+      .catch(() => { });
+  }, [state.isDemoMode, state.studySessions, state.subjects, state.classSlots, state.preferences, state.cycleCompletedDate, studentGradeRaw, state.userAccount?.googleId]);
 
   // Gestion d'authentification mobile et synchronisation au démarrage
   useEffect(() => {
@@ -3311,6 +3368,8 @@ export function App() {
                 })() : null}
                 onOpenLeague={() => setActiveView('league')}
                 onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
+                openQuestKey={pourDemainKey}
+                onQuestKeyConsumed={() => setPourDemainKey(null)}
               />
             )}
 
