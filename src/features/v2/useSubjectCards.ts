@@ -77,6 +77,15 @@ async function computeCards(userId: string, grade: CurriculumGradeLevel): Promis
   }
 }
 
+/**
+ * Cartes des matières hors d'un écran (notifications « Pour demain ») : celles déjà calculées si possible,
+ * sinon un calcul complet (le même que l'accueil).
+ */
+export async function loadSubjectCards(userId: string, grade: CurriculumGradeLevel): Promise<SubjectCardModel[]> {
+  const key = `${userId}|${grade}`;
+  return memo.get(key) || readStored(key) || computeCards(userId, grade);
+}
+
 /** Progression du compte (autre téléphone) : une seule fois par session, sans bloquer l'affichage. */
 function pullOnce(userId: string): Promise<void> {
   let p = pulled.get(userId);

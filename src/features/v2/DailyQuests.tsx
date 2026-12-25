@@ -15,6 +15,7 @@ import {
   questProgress,
   readQuestsSeen,
   targetClassDay,
+  tomorrowPlanMode,
   tonightWorkMinutes,
   type QuestProgress,
 } from '../../lib/dailyQuests';
@@ -242,8 +243,19 @@ const RevisionRow: React.FC<{ userId: string; grade: CurriculumGradeLevel | null
   );
 };
 
-/** Carte « Programme du jour » de l'accueil. */
-export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () => void; /** Ligne d'un devoir : ouvre la page du devoir */ onOpenHomework?: (subjectKey: string, homeworkId: string) => void }> = (props) => {
+/** « Pour demain », ou « Pour lundi » le vendredi et le samedi. */
+function tomorrowTitle(today: string = localYmd()): string {
+  return targetClassDay(today) === 0 && new Date().getDay() !== 0 ? 'Pour lundi' : 'Pour demain';
+}
+
+/** Carte « Programme du jour » de l'accueil (« Pour demain » quand l'interrupteur est allumé). */
+export const DailyQuestsCard: React.FC<TimetableProps & {
+  onImportSchedule?: () => void;
+  /** Ligne d'un devoir : ouvre la page du devoir */
+  onOpenHomework?: (subjectKey: string, homeworkId: string) => void;
+  /** « Pour demain » : toucher une ligne ouvre directement la mini-leçon à revoir (ou la page du devoir) */
+  onOpenQuest?: (quest: QuestProgress) => void;
+}> = (props) => {
   const quests = useQuestProgress(props);
   if (!quests || !quests.length) return null;
   const { onOpenHomework } = props;
@@ -254,15 +266,30 @@ export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () 
   const goal = tonightWorkMinutes(props.userId, props.rhythmPlan);
   const minutes = goal ? getStudyMinutes(props.userId).today : 0;
   const phase = eveningPhase(quests, goal, minutes);
+  const tomorrow = tomorrowPlanMode();
+  const started = quests.some((q) => q.done > 0);
   return (
-    <section className="k-card px-5 pt-4 pb-3" aria-label="Programme du jour">
-      <div className="flex items-baseline justify-between">
-        <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">Programme du jour</h2>
-        <span className="text-[12.5px] font-semibold tabular-nums text-slate-600 dark:text-slate-400">{done} / {quests.length} fait{done > 1 ? 's' : ''}</span>
-      </div>
+    <section className="k-card px-5 pt-4 pb-3" aria-label={tomorrow ? tomorrowTitle() : 'Programme du jour'}>
+      {tomorrow ? (
+        <>
+          <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">{tomorrowTitle()}</h2>
+          <p className="mt-0.5 text-[13px] leading-snug text-slate-600 dark:text-slate-400">Revois ce que tu as fait en classe.</p>
+        </>
+      ) : (
+        <div className="flex items-baseline justify-between">
+          <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">Programme du jour</h2>
+          <span className="text-[12.5px] font-semibold tabular-nums text-slate-600 dark:text-slate-400">{done} / {quests.length} fait{done > 1 ? 's' : ''}</span>
+        </div>
+      )}
       <ul className="divide-y divide-slate-100 dark:divide-slate-800">
-        {quests.map((q) => <QuestRow key={q.id} quest={q} onOpen={q.homework ? openHomework : undefined} />)}
+        {quests.map((q) => <QuestRow key={q.id} quest={q} onOpen={tomorrow ? props.onOpenQuest : q.homework ? openHomework : undefined} showReason={tomorrow && Boolean(props.onOpenQuest)} />)}
       </ul>
+      {/* Une mini-leçon suffit : la journée est réussie (bougie allumée), le reste est en mode libre */}
+      {tomorrow && started && (
+        <p className="border-t border-slate-100 py-2.5 text-[13px] font-semibold text-emerald-700 dark:border-slate-800 dark:text-emerald-400">
+          {done === quests.length ? `Prêt ${tomorrowTitle().toLowerCase()}. Tu peux t’arrêter là, ou avancer où tu veux.` : 'Journée réussie : ta bougie est allumée.'}
+        </p>
+      )}
       {phase !== 'practice' && <RevisionRow userId={props.userId} grade={props.grade} refreshKey={quests} />}
       {goal && <EveningTime minutes={minutes} goal={goal} phase={phase} />}
       {noTimetable && props.onImportSchedule && (
@@ -301,6 +328,7 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
   const done = quests ? quests.filter((q) => q.completed).length : 0;
   const allNew = quests ? done === quests.length && quests.some((q) => (seen[q.id] || 0) < q.target) : false;
   const newDone = quests ? quests.some((q) => q.completed && (seen[q.id] || 0) < q.target) : false;
+  const tomorrow = tomorrowPlanMode();
 
   if (!quests || !advanced) return null;
 
@@ -311,11 +339,13 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
   };
 
   return (
-    <div className="fixed inset-0 z-[110] flex flex-col bg-white dark:bg-slate-950" role="dialog" aria-modal="true" aria-label="Programme du jour">
+    <div className="fixed inset-0 z-[110] flex flex-col bg-white dark:bg-slate-950" role="dialog" aria-modal="true" aria-label={tomorrow ? tomorrowTitle() : 'Programme du jour'}>
       <div className="mx-auto flex w-full max-w-xl flex-1 flex-col overflow-y-auto px-5 pt-[max(2rem,env(safe-area-inset-top))]">
-        <h1 className="text-[24px] font-bold tracking-tight text-slate-900 dark:text-white">Programme du jour</h1>
+        <h1 className="text-[24px] font-bold tracking-tight text-slate-900 dark:text-white">{tomorrow ? tomorrowTitle() : 'Programme du jour'}</h1>
         <p className="mt-1 text-[14px] text-slate-600 dark:text-slate-400">
-          {allNew ? 'Programme du jour terminé. Tu as fait ce qu’il fallait pour aujourd’hui.' : newDone ? 'Une ligne de ton programme est terminée.' : 'Ton programme avance.'}
+          {tomorrow
+            ? allNew ? `Prêt ${tomorrowTitle().toLowerCase()}. Bravo, tu as fait ce qu’il fallait.` : newDone ? `Une matière est prête ${tomorrowTitle().toLowerCase()}.` : 'Journée réussie : ta bougie est allumée.'
+            : allNew ? 'Programme du jour terminé. Tu as fait ce qu’il fallait pour aujourd’hui.' : newDone ? 'Une ligne de ton programme est terminée.' : 'Ton programme avance.'}
         </p>
         <ul className="mt-5 divide-y divide-slate-100 rounded-xl border border-slate-200 px-4 dark:divide-slate-800 dark:border-slate-800">
           {quests.map((q) => <QuestRow key={q.id} quest={q} from={seen[q.id] || 0} animate />)}

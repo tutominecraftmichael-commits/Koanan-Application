@@ -13,7 +13,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Maximize2, Minimize2, RotateCcw } from 'lucide-react';
 import type { ExplainerDef } from './types';
-import { audioPath, loadTimings, playLine, sceneLine, stopAudio, type LineHandle, type VoiceTimings } from './audio';
+import { audioPath, loadTimings, playLine, preloadVoices, sceneLine, stopAudio, type LineHandle, type VoiceTimings } from './audio';
 import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { Subtitles } from './Subtitles';
 import { KonanMascot } from '../../components/common/KonanMascot';
@@ -171,6 +171,11 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
     line.current?.stop();
     line.current = null;
   }, []);
+
+  // Dès l'ouverture : toutes les voix de la leçon sont téléchargées (pas de coupure, et gardées pour le hors ligne).
+  useEffect(() => {
+    if (voice && !still) preloadVoices(def);
+  }, [def, voice, still]);
 
   // Une partie : la voix dit la phrase (ou temps de lecture), en laissant à l'animation le temps de se jouer.
   useEffect(() => {

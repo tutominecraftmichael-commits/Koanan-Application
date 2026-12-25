@@ -174,19 +174,43 @@ const MatieresV2 = lazyView(loadMatieresV2);
 const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
-import { addQuestLesson, GOLD_EVENT } from './lib/questTime';
+import { addQuestLesson, GOLD_EVENT, setTomorrowPlanMode } from './lib/questTime';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 // Petit module (pas le sujet entier) : la pastille du chrono d'une épreuve en cours, visible partout
 import { RunningExamPill } from './features/exam/runningExam';
-import { daysUntil, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
+import { consumeFreeMock, daysUntil, freeMockAvailable, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
 import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
 import { setWorkRhythm } from './lib/studyChrono';
 import { requestEvening } from './lib/eveningProgramme';
 // Entraînement du soir (leçons du programme finies avant la fin du temps) et refus d'une nouvelle leçon
 const EveningPracticeHost = lazyView(() => import('./features/v2/EveningPractice').then(m => m.EveningPracticeHost));
 import type { SubjectCardModel } from './lib/curriculum/mastery';
+
+/** Matière de « ?pourdemain=<clé> » dans une adresse (notification « Pour demain »), ou null. */
+function pourDemainParamOf(url: string): string | null {
+  try {
+    const key = new URL(url, window.location.origin).searchParams.get('pourdemain');
+    return key && /^[A-Za-z0-9_:-]{1,60}$/.test(key) ? key : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Lit « ?pourdemain= » à l'ouverture de l'appli puis l'enlève de l'adresse (un rechargement ne rouvre pas la leçon). */
+function takePourDemainParam(): string | null {
+  if (typeof window === 'undefined') return null;
+  const key = pourDemainParamOf(window.location.href);
+  if (key) {
+    try {
+      const u = new URL(window.location.href);
+      u.searchParams.delete('pourdemain');
+      window.history.replaceState(window.history.state, '', `${u.pathname}${u.search}${u.hash}`);
+    } catch { /* adresse laissée telle quelle */ }
+  }
+  return key;
+}
 
 export function App() {
   const [state, setState] = useState<AppState>(() => loadAppState());
@@ -209,6 +233,20 @@ export function App() {
   // (il se ferme tout seul si aucune quête n'a bougé)
   const [questRecapOpen, setQuestRecapOpen] = useState(false);
   const closeQuestRecap = useCallback(() => setQuestRecapOpen(false), []);
+  // « Pour demain » (2026-12-25) : notification touchée → /?pourdemain=<matière> : l'accueil ouvre la mini-leçon.
+  // Appli déjà ouverte : le Service Worker transmet l'adresse (KONAN_OPEN_URL).
+  const [pourDemainKey, setPourDemainKey] = useState<string | null>(() => takePourDemainParam());
+  useEffect(() => {
+    const sw = typeof navigator !== 'undefined' ? navigator.serviceWorker : undefined;
+    if (!sw) return;
+    const onMessage = (e: MessageEvent) => {
+      if (e.data?.type !== 'KONAN_OPEN_URL') return;
+      const key = pourDemainParamOf(String(e.data.url || ''));
+      if (key) setPourDemainKey(key);
+    };
+    sw.addEventListener('message', onMessage);
+    return () => sw.removeEventListener('message', onMessage);
+  }, []);
   const prevViewRef = useRef<ActiveAppView>(activeView);
   useEffect(() => {
     const prev = prevViewRef.current;
@@ -245,6 +283,8 @@ export function App() {
     homework?: { subjectKey: string; id: string };
     /** Type du devoir (EDT) : interro 1 h, devoir 2 h, examen 4 h. */
     kind?: 'devoir' | 'interro' | 'examen';
+    /** Devoir blanc offert du mois (élève en Gratuit) : compté quand il est terminé. */
+    freeMock?: boolean;
   } | null>(null);
   const [isPresetModalOpen, setIsPresetModalOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
@@ -893,7 +933,12 @@ export function App() {
         // Identifiant Firebase réel (les règles Firestore l'exigent pour écrire dans push_queue)
         const authUid = auth?.currentUser?.uid || (uid.includes('@') ? '' : uid);
         if (!authUid) return;
-        syncPushPlan(authUid, planInput).catch(() => { });
+        // « Pour demain » (interrupteur allumé) : une notification par soir avec la quête exacte
+        void import('./services/tomorrowAlerts')
+          .then(({ withTomorrowPlan }) => withTomorrowPlan(planInput, state.userAccount?.googleId || 'local_student', canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null))
+          .catch(() => planInput)
+          .then((input) => syncPushPlan(authUid, input))
+          .catch(() => { });
       };
       const register = () => {
         autoRegisterWebPush(effectivePlan, uid, email, syncAlerts).catch(() => { });
@@ -905,11 +950,14 @@ export function App() {
       document.addEventListener('visibilitychange', onVisible);
       // Devoir noté ou modifié : le rappel du soir (J-3 à J-1) en parle
       window.addEventListener('konan-homework-changed', register);
+      // Quêtes recalculées ou interrupteur « Pour demain » changé : les notifications suivent
+      window.addEventListener('konan-quests-changed', register);
       return () => {
         clearTimeout(timer);
         clearInterval(retry);
         document.removeEventListener('visibilitychange', onVisible);
         window.removeEventListener('konan-homework-changed', register);
+        window.removeEventListener('konan-quests-changed', register);
       };
     }
   }, [
@@ -1327,6 +1375,15 @@ export function App() {
     }).catch(() => { if (alive) setIsAdminAccount(false); });
     return () => { alive = false; };
   }, [subscriptionAccount]);
+  // « Pour demain » (2026-12-25) : essai sur le compte administrateur (et sur l'ordinateur de développement)
+  // avant de l'allumer pour tout le monde
+  useEffect(() => { setTomorrowPlanMode(isAdminAccount || import.meta.env.DEV); }, [isAdminAccount]);
+  // Notification « Pour demain » touchée : on va sur l'accueil, qui ouvre la mini-leçon (jamais en pleine leçon)
+  useEffect(() => {
+    if (!pourDemainKey || !state.userAccount?.isLoggedIn) return;
+    if (activeView === 'dashboard' || activeView === 'tutor' || activeView === 'landing') return;
+    setActiveView('dashboard');
+  }, [pourDemainKey, state.userAccount?.isLoggedIn, activeView, setActiveView]);
   const canOpenAdmin = isLocalAdminEnvironment() || isAdminAccount;
   // KONAN Plus seulement (choix du fondateur, 2026-11-24) : l'administrateur l'a en « Mode Plus », pas en « Mode Pro »
   const plusAccess = effectivePlanTier === 'plus';
@@ -1419,15 +1476,20 @@ export function App() {
   const syncAlertsNow = useCallback(() => {
     const authUid = auth?.currentUser?.uid;
     if (!authUid || state.isDemoMode) return;
-    syncPushPlan(authUid, {
+    const planInput = {
       studySessions: state.studySessions,
       subjects: state.subjects,
       classSlots: state.classSlots,
       preferences: state.preferences,
       cycleCompletedDate: state.cycleCompletedDate,
       etudiant: isEtudiantLevel(studentGradeRaw),
-    }).catch(() => { });
-  }, [state.isDemoMode, state.studySessions, state.subjects, state.classSlots, state.preferences, state.cycleCompletedDate, studentGradeRaw]);
+    };
+    void import('./services/tomorrowAlerts')
+      .then(({ withTomorrowPlan }) => withTomorrowPlan(planInput, state.userAccount?.googleId || 'local_student', canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null))
+      .catch(() => planInput)
+      .then((input) => syncPushPlan(authUid, input))
+      .catch(() => { });
+  }, [state.isDemoMode, state.studySessions, state.subjects, state.classSlots, state.preferences, state.cycleCompletedDate, studentGradeRaw, state.userAccount?.googleId]);
 
   // Gestion d'authentification mobile et synchronisation au démarrage
   useEffect(() => {
@@ -2873,20 +2935,33 @@ export function App() {
    * l'ancienne préparation). Mêmes règles d'accès : préparation = KONAN Pro/Plus ; en Terminale, les séries
    * de 30 questions (0 coût IA) sont gratuites.
    */
+  /**
+   * Accès au devoir blanc : 'open' (Pro/Plus, ou série de 30 questions en Terminale), 'gift' (le devoir blanc
+   * offert du mois, élève en Gratuit), 'pro' (réservé à KONAN Pro).
+   */
+  const mockAccessFor = (mode: MockMode, grade: CurriculumGradeLevel | null): 'open' | 'gift' | 'pro' => {
+    if (effectivePlanTier === 'pro' || effectivePlanTier === 'plus') return 'open';
+    if (mode !== 'qcm30') return 'pro';
+    if (grade && isTerminaleExamGrade(grade)) return 'open';
+    return freeMockAvailable(state.userAccount?.googleId || 'local_student') ? 'gift' : 'pro';
+  };
+
   const handleLaunchHomeworkMock = ({ card, hw, mode }: { card: SubjectCardModel; hw: HomeworkItem; mode: MockMode }) => {
     const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
     if (!grade) {
       showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil.', 6000);
       return;
     }
-    const isPaidPlan = effectivePlanTier === 'pro' || effectivePlanTier === 'plus';
-    if (!isPaidPlan && !(isTerminaleExamGrade(grade) && mode === 'qcm30')) {
+    const access = mockAccessFor(mode, grade);
+    if (access === 'pro') {
       showToast(mode === 'sujet2h'
         ? 'Le sujet complet, chronométré et corrigé par KONAN, fait partie de KONAN Pro.'
-        : 'Le devoir blanc fait partie de KONAN Pro.', 5500);
+        : 'Tu as déjà fait ton devoir blanc offert ce mois-ci. Les suivants sont dans KONAN Pro.', 5500);
       setIsPlansOpen(true);
       return;
     }
+    const freeMock = access === 'gift';
+    if (freeMock) showToast('Ton devoir blanc offert du mois. Les suivants sont dans KONAN Pro.', 4500);
     const today = localYmdOf(new Date());
     const label = homeworkTitle(hw.kind, card.title);
     const session = {
@@ -2915,6 +2990,7 @@ export function App() {
       gradeLevel: grade,
       homework: { subjectKey: card.key, id: hw.id },
       kind: hw.kind,
+      freeMock,
     });
     setActiveView('exam');
     soundFX.playCheckmarkPop();
@@ -2925,6 +3001,7 @@ export function App() {
     if (!exam.homework) return false;
     if (completed) {
       markMockDone(state.userAccount?.googleId || 'local_student', exam.homework.id, exam.mode);
+      if (exam.freeMock) consumeFreeMock(state.userAccount?.googleId || 'local_student');
       showToast(exam.mode === 'qcm30' ? 'Devoir blanc terminé. Revois tes erreurs : KONAN te les reposera.' : 'Devoir blanc corrigé. Bravo pour l’effort !', 5000);
     }
     setActiveExamSession(null);
@@ -3308,6 +3385,8 @@ export function App() {
                 })() : null}
                 onOpenLeague={() => setActiveView('league')}
                 onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
+                openQuestKey={pourDemainKey}
+                onQuestKeyConsumed={() => setPourDemainKey(null)}
               />
             )}
 
@@ -3326,6 +3405,10 @@ export function App() {
                 }}
                 onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
                 onHomeworkMock={handleLaunchHomeworkMock}
+                mockBadge={(mode) => {
+                  const access = mockAccessFor(mode, canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)));
+                  return access === 'gift' ? 'Offert ce mois-ci' : access === 'pro' ? 'Pro' : null;
+                }}
                 subjects={state.subjects}
                 classSlots={state.classSlots}
                 onToast={(m) => showToast(m, 4000)}

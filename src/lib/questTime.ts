@@ -38,6 +38,22 @@ export function addQuestLesson(uid: string, subjectKey: string, today: string = 
   }
 }
 
+/**
+ * Interrupteur « Pour demain » (fondateur, 2026-12-25 ; calcul dans tomorrowPlan.ts) : d'abord le compte
+ * administrateur pour l'essai, puis tout le monde. Allumé : quête = cours de demain (1 à 3 mini-leçons par
+ * matière), plus de minutes du soir ni de leçon bloquée (mode libre : l'élève peut prendre de l'avance).
+ * Ici (fichier léger chargé avec l'appli) pour que l'appli l'allume sans charger le calcul des quêtes.
+ */
+let tomorrowMode = false;
+export function setTomorrowPlanMode(on: boolean): void {
+  if (tomorrowMode === on) return;
+  tomorrowMode = on;
+  try { window.dispatchEvent(new Event(QUEST_EVENT)); } catch { /* pas de fenêtre */ }
+}
+export function tomorrowPlanMode(): boolean {
+  return tomorrowMode;
+}
+
 /** Mini-leçons terminées aujourd'hui dans une matière. */
 export function questLessons(uid: string, subjectKey: string, today: string = localYmd()): number {
   const saved = readCounts(uid);

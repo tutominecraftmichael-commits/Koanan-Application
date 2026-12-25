@@ -276,6 +276,28 @@ export function questHomework(uid: string, today = localYmd()): HomeworkItem[] {
   });
 }
 
+/**
+ * Dimanche, à l'accueil : « Des devoirs ou des interros cette semaine ? » (fondateur, 2026-12-25 : KONAN ne
+ * peut pas préparer un devoir qu'il ne connaît pas). Une seule fois, et seulement si aucun devoir n'est noté
+ * dans les 7 jours.
+ */
+const WEEK_ASK_KEY = (uid: string) => `konan_v2_homework_week_ask_${uid}`;
+
+export function shouldAskWeekHomework(uid: string, today = localYmd()): boolean {
+  const [y, m, d] = today.split('-').map(Number);
+  if (new Date(y, (m || 1) - 1, d || 1).getDay() !== 0) return false;
+  if (listHomework(uid).some((h) => { const n = daysUntil(h.date, today); return n >= 1 && n <= HOMEWORK_QUEST_DAYS; })) return false;
+  try { return localStorage.getItem(WEEK_ASK_KEY(uid)) !== today; } catch { return false; }
+}
+
+/** Réponse donnée (« Non, rien » ou devoir noté) : la question ne revient que dimanche prochain. */
+export function answerWeekHomework(uid: string, today = localYmd()): void {
+  try {
+    localStorage.setItem(WEEK_ASK_KEY(uid), today);
+    window.dispatchEvent(new CustomEvent(HOMEWORK_EVENT));
+  } catch { /* stockage indisponible : sans effet */ }
+}
+
 /** Devoir à rappeler par notification ce jour-là (J-3, J-2, J-1), ou null. */
 export function homeworkToRemind(uid: string, ymd: string): { item: HomeworkItem; daysLeft: number } | null {
   for (const h of listHomework(uid)) {
@@ -323,6 +345,24 @@ export function markMockDone(uid: string, hwId: string, mode: MockMode, ymd = lo
   } catch {
     // stockage indisponible : sans effet
   }
+}
+
+/**
+ * Un devoir blanc offert par mois (fondateur, 2026-12-25 : « goûter » à Pro la veille d'un devoir) : la série de
+ * 30 questions (banque de questions, 0 appel à l'IA), pour les élèves en Gratuit. Le sujet complet (IA, correction
+ * en photo) reste dans KONAN Pro. Compté quand le devoir blanc est TERMINÉ : une sortie par erreur ne le perd pas.
+ */
+const FREE_MOCK_KEY = (uid: string) => `konan_v2_free_mock_${uid}`;
+
+export function freeMockAvailable(uid: string, ymd = localYmd()): boolean {
+  try { return localStorage.getItem(FREE_MOCK_KEY(uid)) !== ymd.slice(0, 7); } catch { return true; }
+}
+
+export function consumeFreeMock(uid: string, ymd = localYmd()): void {
+  try {
+    localStorage.setItem(FREE_MOCK_KEY(uid), ymd.slice(0, 7));
+    window.dispatchEvent(new CustomEvent(HOMEWORK_EVENT));
+  } catch { /* stockage indisponible : sans effet */ }
 }
 
 /** Identifiant de « séance » d'un devoir blanc : la reprise marche dans la journée, un nouveau sujet le lendemain. */

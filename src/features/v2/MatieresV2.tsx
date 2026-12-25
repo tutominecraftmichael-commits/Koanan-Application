@@ -46,6 +46,8 @@ interface Props {
   onHomeworkPhoto?: () => void;
   /** Devoir blanc : série de 30 questions ou sujet complet de 2 h. */
   onHomeworkMock?: (args: { card: SubjectCardModel; hw: HomeworkItem; mode: MockMode }) => void;
+  /** Petit mot sur le bouton du devoir blanc (« Offert ce mois-ci », « Pro »), ou null. */
+  mockBadge?: (mode: MockMode) => string | null;
   onToast?: (message: string) => void;
   /** XP gagnés par matière (statistiques). */
   xpBySubject?: Record<string, number>;
@@ -55,7 +57,7 @@ interface Props {
 }
 
 /** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
-export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onHomeworkMock, onToast, xpBySubject, subjects, classSlots }) => {
+export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onHomeworkMock, mockBadge, onToast, xpBySubject, subjects, classSlots }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   // Matières de l'emploi du temps (null : pas d'emploi du temps → toutes)
   const timetableKeys = useMemo(() => {
@@ -143,6 +145,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
           }}
           onUnlock={(volet, chapter, onPassed) => startUnlock(homeworkCard, volet, chapter, onPassed)}
           onMock={onHomeworkMock ? (hw, mode) => onHomeworkMock({ card: homeworkCard, hw, mode }) : undefined}
+          mockBadge={mockBadge}
           onPhoto={onHomeworkPhoto}
           onToast={onToast}
         />

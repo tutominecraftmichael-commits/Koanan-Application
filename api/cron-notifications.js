@@ -33,6 +33,7 @@ import { generateKonanMessage, mapWithLimit } from './_konanAI.js';
 import { activeGoalOf, savedGoalOf } from './_studyGoal.js';
 import { rolloverLeague } from './_leagueRollover.js';
 import { leagueCol, candleOf } from './_leagueRules.js';
+import { firstNameOf, nextWeekPourDemain, tomorrowMessage, tomorrowPayload } from './_tomorrowAlert.js';
 
 // Clé PUBLIQUE utilisée par l'application pour abonner les téléphones (src/services/webPushService.ts).
 // Le serveur doit signer avec la clé privée qui lui correspond, sinon les services push refusent l'envoi.
@@ -212,10 +213,12 @@ export function nextWeekEnvelope(id, env, deviceData, nowMs) {
   if (!String(id).endsWith(suffix)) return null;
   const date = addDaysYmd(env.date, 7);
   // Le devoir annoncé ne vaut que pour SA semaine : la copie de la semaine suivante est un rappel simple
-  const { devoir: _devoir, ...rest } = env;
+  const { devoir: _devoir, pourDemain, ...rest } = env;
+  // « Pour demain » : mêmes cours la semaine suivante, mais sans les devoirs (passés)
+  const nextPour = pourDemain ? nextWeekPourDemain(pourDemain) : null;
   return {
     id: `${String(id).slice(0, -suffix.length)}_${date.replace(/-/g, '')}_${env.kind}`,
-    data: { ...rest, date, sendAt: Number(env.sendAt) + 7 * DAY_MS, gen: gen + 1 },
+    data: { ...rest, ...(nextPour ? { pourDemain: nextPour } : {}), date, sendAt: Number(env.sendAt) + 7 * DAY_MS, gen: gen + 1 },
   };
 }
 
@@ -686,6 +689,26 @@ export default async function handler(req, res) {
       await removeDeadSubscriptions(db, userId, sent.dead);
       return res.status(200).json({ success: sent.delivered > 0, testMode: true, message: msg, devices: subs.length, delivered: sent.delivered, errors: sent.errors });
     }
+    if (testEmail && params.get('pourdemain')) {
+      // « Pour demain » à CE seul élève : sa prochaine notification déposée par l'appli, envoyée tout de suite
+      // (&dry=1 : texte seulement). L'enveloppe reste dans la file : elle partira aussi à son heure.
+      const userSnap = await db.collection('users').where('email', '==', testEmail).limit(1).get();
+      if (userSnap.empty) return res.status(200).json({ success: false, testMode: true, diagnostic: 'USER_NOT_FOUND' });
+      const userId = userSnap.docs[0].id;
+      const { user, device } = (await loadUsers(db, [userId])).get(userId);
+      const queue = await db.collection('push_queue').where('userId', '==', userId).get();
+      const next = queue.docs.map((d) => d.data()).filter((e) => e?.pourDemain).sort((a, b) => Number(a.sendAt) - Number(b.sendAt))[0];
+      if (!next) return res.status(200).json({ success: false, testMode: true, diagnostic: 'NO_POUR_DEMAIN', instruction: "Ouvre KONAN avec le compte administrateur : l'appli dépose les notifications « Pour demain »." });
+      const message = tomorrowMessage(next.pourDemain, { prenom: firstNameOf(user), seed: `${next.date}|${userId}`, recent: recentOf(device) });
+      const payload = tomorrowPayload(message, next);
+      const subs = subscriptionsOf(device);
+      const prevue = new Date(Number(next.sendAt)).toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
+      if (params.get('dry')) return res.status(200).json({ success: true, testMode: true, dry: true, prevue, message, url: JSON.parse(payload).data.url, devices: subs.length });
+      if (!subs.length) return res.status(200).json({ success: false, testMode: true, diagnostic: 'NO_DEVICE', message });
+      const sent = await sendToDevices(subs, payload);
+      await removeDeadSubscriptions(db, userId, sent.dead);
+      return res.status(200).json({ success: sent.delivered > 0, testMode: true, prevue, message, devices: subs.length, delivered: sent.delivered, errors: sent.errors });
+    }
     if (testEmail) {
       const kind = ALERT_KINDS[params.get('situation')] ? params.get('situation') : 'avant';
       const userSnap = await db.collection('users').where('email', '==', testEmail).limit(1).get();
@@ -743,6 +766,23 @@ export default async function handler(req, res) {
       const check = checkEnvelope(env, person.user);
       if (!check.ok) return skip(check.reason);
       let alertToSend = check.alert;
+      // « Pour demain » (2026-12-25) : une par soir, pas envoyée si la bougie est déjà allumée (journée réussie) ;
+      // texte exact (matières, nombres), le clic ouvre la première mini-leçon
+      if (env.kind === 'rappel' && env.pourDemain) {
+        const candle = candleOf(playerByUid.get(env.userId) || {}, nowMs);
+        if (candle.litToday) return skip('pour demain : bougie déjà allumée');
+        const already = sentByUser.get(env.userId) || [];
+        const recent = [...already.flatMap((m) => [m.body, m.title]), ...recentOf(person.device)];
+        const message = tomorrowMessage(env.pourDemain, { prenom: firstNameOf(person.user), seed: `${env.date}|${env.userId}`, recent });
+        stats.pourDemain = (stats.pourDemain || 0) + 1;
+        const sent = await sendToDevices(subs, tomorrowPayload(message, alertToSend));
+        if (sent.delivered > 0) sentByUser.set(env.userId, [...already, message]);
+        stats.sent += 1;
+        stats.delivered += sent.delivered;
+        if (sent.errors.length && stats.errors.length < 10) stats.errors.push(...sent.errors);
+        await removeDeadSubscriptions(db, env.userId, sent.dead);
+        return;
+      }
       if (env.kind === 'rappel') {
         const tz = person.device?.timezone || DEFAULT_TIMEZONE;
         const progressState = dailyReminderProgress(playerByUid.get(env.userId), nowMs, alertToSend, tz);

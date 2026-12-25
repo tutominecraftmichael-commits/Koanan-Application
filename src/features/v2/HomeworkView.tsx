@@ -39,6 +39,8 @@ interface Props {
   onUnlock: (volet: StemSubCategory, chapter: ChapterNode, onPassed: () => void) => void;
   /** Devoir blanc : série de 30 questions ou sujet complet de 2 h. */
   onMock?: (hw: HomeworkItem, mode: MockMode) => void;
+  /** Petit mot sur le bouton du devoir blanc (« Offert ce mois-ci », « Pro »), ou null. */
+  mockBadge?: (mode: MockMode) => string | null;
   /** KONAN Plus : corriger la copie du devoir en photo. */
   onPhoto?: () => void;
   onToast?: (message: string) => void;
@@ -47,7 +49,7 @@ interface Props {
 type Screen = { kind: 'list' } | { kind: 'edit'; id?: string } | { kind: 'detail'; id: string };
 
 /** « Mes devoirs » d'une matière : à part de la carte des chapitres (spéc. V2). */
-export const HomeworkView: React.FC<Props> = ({ userId, grade: _grade, card, initialId, onBack, onLaunch, onUnlock, onMock, onPhoto, onToast }) => {
+export const HomeworkView: React.FC<Props> = ({ userId, grade: _grade, card, initialId, onBack, onLaunch, onUnlock, onMock, mockBadge, onPhoto, onToast }) => {
   const [items, setItems] = useState<HomeworkItem[]>(() => listHomework(userId, card.key));
   const [screen, setScreen] = useState<Screen>(() => (initialId && items.some((h) => h.id === initialId) ? { kind: 'detail', id: initialId } : { kind: 'list' }));
 
@@ -87,6 +89,7 @@ export const HomeworkView: React.FC<Props> = ({ userId, grade: _grade, card, ini
         onLaunch={(volet, pointId) => onLaunch(volet, pointId, current.id)}
         onUnlock={onUnlock}
         onMock={onMock ? (mode) => onMock(current, mode) : undefined}
+        mockBadge={mockBadge}
         onPhoto={onPhoto}
       />
     );
@@ -165,8 +168,9 @@ const HomeworkDetail: React.FC<{
   onLaunch: (volet: StemSubCategory, pointId: string) => void;
   onUnlock: Props['onUnlock'];
   onMock?: (mode: MockMode) => void;
+  mockBadge?: Props['mockBadge'];
   onPhoto?: () => void;
-}> = ({ userId, card, hw, onBack, onEdit, onLaunch, onUnlock, onMock, onPhoto }) => {
+}> = ({ userId, card, hw, onBack, onEdit, onLaunch, onUnlock, onMock, mockBadge, onPhoto }) => {
   // La quête du jour de ce devoir (s'il y en a une) fixe le nombre de leçons du jour : même chiffre partout
   const quest = useMemo(() => {
     const day = savedDailyQuests(userId);
@@ -304,6 +308,7 @@ const HomeworkDetail: React.FC<{
               color={ACCENT}
               suggested={suggested === 'qcm30'}
               done={doneMocks.includes('qcm30')}
+              badge={mockBadge?.('qcm30')}
               onClick={() => { click(); onMock('qcm30'); }}
             />
             {canSujet && (
@@ -315,6 +320,7 @@ const HomeworkDetail: React.FC<{
                 color={ACCENT}
                 suggested={suggested === 'sujet2h'}
                 done={doneMocks.includes('sujet2h')}
+                badge={mockBadge?.('sujet2h')}
                 onClick={() => { click(); onMock('sujet2h'); }}
               />
             )}
@@ -368,17 +374,19 @@ export const HomeworkEditor: React.FC<{
   initial?: HomeworkItem;
   /** Date proposée (jour touché dans l'EDT). */
   initialDate?: string;
+  /** Chapitres déjà cochés (accueil : le chapitre où en est le prof). */
+  initialChapters?: string[];
   /** Texte du bouton retour. */
   cancelLabel?: string;
   onCancel: () => void;
   onSave: (draft: { kind: HomeworkKind; date: string; chapterIds: string[] }) => void;
   onDelete?: () => void;
   onUnlock?: Props['onUnlock'];
-}> = ({ card, initial, initialDate, cancelLabel, onCancel, onSave, onDelete, onUnlock }) => {
+}> = ({ card, initial, initialDate, initialChapters, cancelLabel, onCancel, onSave, onDelete, onUnlock }) => {
   const today = localYmd();
   const [kind, setKind] = useState<HomeworkKind>(initial?.kind || 'devoir');
   const [date, setDate] = useState(initial?.date || (initialDate && initialDate >= today ? initialDate : ''));
-  const [selected, setSelected] = useState<string[]>(initial?.chapterIds || []);
+  const [selected, setSelected] = useState<string[]>(initial?.chapterIds || initialChapters || []);
   const [lockedAsk, setLockedAsk] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const canSave = /^\d{4}-\d{2}-\d{2}$/.test(date) && date >= today && selected.length > 0;
@@ -524,7 +532,7 @@ export const HomeworkEditor: React.FC<{
 
 // ---------- Petits éléments ----------
 
-const MockButton: React.FC<{ icon: React.ReactNode; title: string; hint: string; color: string; suggested: boolean; done: boolean; onClick: () => void }> = ({ icon, title, hint, color, suggested, done, onClick }) => (
+const MockButton: React.FC<{ icon: React.ReactNode; title: string; hint: string; color: string; suggested: boolean; done: boolean; badge?: string | null; onClick: () => void }> = ({ icon, title, hint, color, suggested, done, badge, onClick }) => (
   <button
     type="button"
     onClick={onClick}
@@ -540,6 +548,13 @@ const MockButton: React.FC<{ icon: React.ReactNode; title: string; hint: string;
     </span>
     <span className="font-display text-[16px] font-black text-slate-900 dark:text-white">{title}</span>
     <span className="text-[12px] font-semibold text-slate-500 dark:text-slate-400">{hint}</span>
+    {badge && (
+      badge === 'Pro' ? (
+        <span className="mt-0.5 inline-flex items-center gap-1 rounded-full bg-slate-200/80 px-2 py-0.5 text-[10.5px] font-black text-slate-600 dark:bg-white/10 dark:text-slate-300"><Lock className="h-3 w-3" />KONAN Pro</span>
+      ) : (
+        <span className="mt-0.5 rounded-full bg-emerald-100 px-2 py-0.5 text-[10.5px] font-black text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">{badge}</span>
+      )
+    )}
   </button>
 );
 

@@ -88,7 +88,8 @@ export async function forcePwaCacheClearAndReload(): Promise<void> {
       // et les cours déjà enregistrés (konan-assets-…) : leur nom change dès que leur contenu change, ils ne
       // sont donc jamais périmés, et l'élève garde ses cours hors ligne après une mise à jour.
       const cacheKeys = await caches.keys();
-      await Promise.all(cacheKeys.filter((key) => !key.startsWith('konan-assets-')).map((key) => caches.delete(key)));
+      // Les voix des explications animées (konan-voices-…) sont gardées aussi (nom unique par phrase dite).
+      await Promise.all(cacheKeys.filter((key) => !key.startsWith('konan-assets-') && !key.startsWith('konan-voices-')).map((key) => caches.delete(key)));
     }
   } catch (err) {
     console.warn('[KONAN PWA] Erreur purge caches :', err);

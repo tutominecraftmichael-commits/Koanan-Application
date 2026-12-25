@@ -26,6 +26,10 @@ import {
 } from '../../api/_konanVoice.js';
 import { usualStudyTime } from './studyHabit';
 import { homeworkToRemind } from '../lib/homework';
+import type { TomorrowAlertDay } from '../lib/dailyQuests';
+
+/** Identifiant de « séance » de la notification « Pour demain » (une par soir). */
+export const TOMORROW_ALERT_ID = 'pour-demain';
 
 export interface PlannedAlert {
   /** Identifiant du document push_queue */
@@ -50,6 +54,8 @@ export interface PlannedAlert {
   etudiant?: boolean;
   /** Vague du rappel quotidien (« matin », « soir », « urgence »). */
   vague?: KonanReminderWave;
+  /** Notification « Pour demain » : exactement la quête du soir (le clic ouvre la première mini-leçon). */
+  pourDemain?: { pour: TomorrowAlertDay['pour']; items: TomorrowAlertDay['items'] };
 }
 
 export interface AlertPlanInput {
@@ -60,6 +66,11 @@ export interface AlertPlanInput {
   cycleCompletedDate?: string;
   /** Étudiant (LMD, BTS) : un seul rappel par jour, bougie et quête, sans alerte de séance. */
   etudiant?: boolean;
+  /**
+   * « Pour demain » allumé (fondateur, 2026-12-25) : UNE notification par soir, 1 h après la fin des cours
+   * (18 h sans cours), qui remplace toutes les autres alertes (séances, 3 vagues du mode libre).
+   */
+  pourDemain?: TomorrowAlertDay[];
 }
 
 const MINUTE = 60 * 1000;
@@ -159,6 +170,37 @@ export function planAlerts(
   const minSendAt = options.minSendAt ?? now.getTime();
   const subjects = input.subjects || [];
   const out: PlannedAlert[] = [];
+
+  // « Pour demain » : une seule notification par soir, rien d'autre
+  if (input.pourDemain) {
+    const last = getTodayDateString(addDays(now, days - 1));
+    for (const day of input.pourDemain) {
+      if (day.ymd > last) continue;
+      const sendAt = atLocal(day.ymd, day.time);
+      if (sendAt < minSendAt) continue;
+      out.push({
+        id: alertDocId(uid, TOMORROW_ALERT_ID, day.ymd, 'rappel'),
+        key: `${TOMORROW_ALERT_ID}_${day.ymd}_rappel`,
+        kind: 'rappel',
+        situation: ALERT_KINDS.rappel.situation,
+        sendAt,
+        sessionId: TOMORROW_ALERT_ID,
+        date: day.ymd,
+        subjectId: '',
+        subjectName: 'tes révisions',
+        startTime: day.time,
+        endTime: day.time,
+        durationMinutes: 10,
+        rattrapageA: null,
+        isRattrapage: false,
+        vague: 'soir',
+        pourDemain: { pour: day.pour, items: day.items },
+        ...(input.etudiant ? { etudiant: true } : {}),
+      });
+    }
+    return out.sort((a, b) => a.sendAt - b.sendAt);
+  }
+
   // Mode libre / Étudiants (LMD, BTS) : 3 vagues quotidiennes variées (« bougie + quête ») :
   //   1) 12h30 (matin/midi) — relance légère
   //   2) ~18h00 (soir, ou heure habituelle entre 16h et 19h30) — relance principale
@@ -335,6 +377,7 @@ function envelopeOf(uid: string, a: PlannedAlert) {
     ...(a.devoir ? { devoir: a.devoir } : {}),
     ...(a.etudiant ? { etudiant: true } : {}),
     ...(a.vague ? { vague: a.vague } : {}),
+    ...(a.pourDemain ? { pourDemain: a.pourDemain } : {}),
   };
 }
 
