@@ -8,6 +8,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { MatchPair } from '../../lib/curriculum/types';
 import { MathRenderer } from '../../components/common/MathRenderer';
 import { soundFX } from '../../lib/audioEffects';
+import { buzz } from './lessonFxHooks';
 
 /** Mélange reproductible (même question = même ordre, y compris au rattrapage). */
 function seededOrder(n: number, seed: string): number[] {
@@ -102,7 +103,7 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onC
       setWrong({ l: pickLeft, r: pickRight });
       onMistakeRef.current?.();
       try { soundFX.playWrong(); } catch { /* idem */ }
-      try { navigator.vibrate?.(60); } catch { /* idem */ }
+      buzz([80, 50, 80]);
     }
     setPickLeft(null);
     setPickRight(null);

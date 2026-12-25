@@ -13,8 +13,8 @@ import {
   GraduationCap,
   Save
 } from 'lucide-react';
-import { Zap, Sun, Moon, Crown, Target, Gem, Clock3, Music, Volume2, Images, ChevronRight } from 'lucide-react';
-import { isMusicOn, isSfxOn, setMusicOn, setSfxOn } from '../../lib/soundSettings';
+import { Zap, Sun, Moon, Crown, Target, Gem, Clock3, Music, Volume2, Images, ChevronRight, Vibrate } from 'lucide-react';
+import { canVibrate, isMusicOn, isSfxOn, isVibrateOn, setMusicOn, setSfxOn, setVibrateOn } from '../../lib/soundSettings';
 import { studyGoalInfo } from '../../lib/studyGoals';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { getDisplayAvatar } from '../../lib/avatar';
@@ -163,6 +163,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   const [saveSuccess, setSaveSuccess] = useState(false);
   const [musicOn, setMusicState] = useState(isMusicOn);
   const [sfxOn, setSfxState] = useState(isSfxOn);
+  const [vibrateOn, setVibrateState] = useState(isVibrateOn);
 
   const currentPlan = planTier || userAccount?.planTier || 'free';
 
@@ -696,6 +697,16 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 hint="Petits sons quand tu touches, bonnes et mauvaises réponses, calculatrice."
                 on={sfxOn}
                 onChange={(v) => { setSfxOn(v); setSfxState(v); if (v) soundFX.playCheckmarkPop(); }}
+              />
+              {/* Fondateur 2026-12-25 : allumer l'interrupteur fait vibrer tout de suite (pour vérifier que ça marche) */}
+              <SoundSwitch
+                icon={<Vibrate className="w-4 h-4" />}
+                label="Vibrations"
+                hint={canVibrate()
+                  ? 'Bonnes réponses, séries de 5, comptage des XP. Le téléphone ne vibre pas s’il est en mode silencieux.'
+                  : 'Ton téléphone ne permet pas à KONAN de vibrer (iPhone).'}
+                on={vibrateOn}
+                onChange={(v) => { setVibrateOn(v); setVibrateState(v); if (v) { try { navigator.vibrate?.([120, 80, 200]); } catch { /* pas de vibreur */ } } }}
               />
             </div>
           </div>

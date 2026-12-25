@@ -46,10 +46,12 @@ const FX_CSS = `
 .kfx-spark { animation: kfx-spark .6s ease-out both; }
 @keyframes kfx-rumble { 0%, 100% { transform: translate(0, 0) rotate(0); } 25% { transform: translate(-2px, 1px) rotate(-1.2deg); } 50% { transform: translate(2px, -1px) rotate(1.2deg); } 75% { transform: translate(-1px, -1px) rotate(-.6deg); } }
 @keyframes kfx-land { 0% { transform: scale(1); } 40% { transform: scale(1.16); } 100% { transform: scale(1); } }
-.kfx-rumble { animation: kfx-rumble .09s linear .45s 10, kfx-land .4s ease-out 1.35s both; }
+.kfx-rumble { animation: kfx-rumble .09s linear .3s 13, kfx-land .4s ease-out 1.5s both; }
+@keyframes kfx-ignite { 0% { opacity: 0; transform: scale(.3); } 25% { opacity: 1; } 100% { opacity: 0; transform: scale(1.7); } }
+.kfx-ignite { background: radial-gradient(circle, rgba(255,255,255,.95) 0%, rgba(125,211,252,.65) 38%, rgba(56,189,248,0) 70%); animation: kfx-ignite .7s ease-out both; }
 @media (prefers-reduced-motion: reduce) {
-  .kfx-after-hit, .kfx-volt, .kfx-sweep, .kfx-glow, .kfx-arc, .kfx-flash, .kfx-strike, .kfx-impact, .kfx-ray, .kfx-float, .kfx-shake, .kfx-spark, .kfx-rumble { animation: none; }
-  .kfx-sweep, .kfx-arc, .kfx-flash, .kfx-ray, .kfx-spark { display: none; }
+  .kfx-after-hit, .kfx-volt, .kfx-sweep, .kfx-glow, .kfx-arc, .kfx-flash, .kfx-strike, .kfx-impact, .kfx-ray, .kfx-float, .kfx-shake, .kfx-spark, .kfx-rumble, .kfx-ignite { animation: none; }
+  .kfx-sweep, .kfx-arc, .kfx-flash, .kfx-ray, .kfx-spark, .kfx-ignite { display: none; }
 }
 `;
 
@@ -224,22 +226,23 @@ export const XpCounter: React.FC<{ xp: number; mistakes: number; onDark?: boolea
 };
 
 /**
- * Nombre qui monte de 0 à `value` (XP gagnés à la fin de la mini-leçon). Le téléphone vibre par petits coups
- * pendant que le nombre monte, puis un coup plus long à l'arrivée (fondateur 2026-12-25).
- * La case qui l'entoure tremble en même temps : classe `kfx-rumble` (mêmes délai et durée).
+ * Nombre qui monte de 0 à `value` (fin de la mini-leçon : premier coup, XP, erreurs). Avec `vibrate`, le
+ * téléphone vibre par coups pendant que le nombre monte, puis un coup plus long à l'arrivée (fondateur
+ * 2026-12-25 : « pendant le comptage, ça doit vibrer »). La case qui l'entoure tremble en même temps :
+ * classe `kfx-rumble` (mêmes délai et durée).
  */
-export const CountUp: React.FC<{ value: number; delayMs?: number; durationMs?: number }> = ({ value, delayMs = 450, durationMs = 900 }) => {
+export const CountUp: React.FC<{ value: number; delayMs?: number; durationMs?: number; vibrate?: boolean }> = ({ value, delayMs = 300, durationMs = 1200, vibrate = false }) => {
   const [shown, setShown] = useState(0);
   useEffect(() => {
-    if (value <= 0) return;
-    const pulses = 10;
-    const gap = Math.max(20, Math.round(durationMs / pulses) - 18);
+    if (!vibrate || value <= 0) return;
+    // Coups de 45 ms (assez longs pour les petits moteurs de vibration), un toutes les 100 ms
+    const pulses = Math.max(4, Math.round(durationMs / 100));
     const pattern: number[] = [];
-    for (let i = 0; i < pulses; i++) pattern.push(18, gap);
-    pattern.push(170);
+    for (let i = 0; i < pulses; i++) pattern.push(45, 55);
+    pattern.push(260);
     const t = window.setTimeout(() => buzz(pattern), delayMs);
     return () => window.clearTimeout(t);
-  }, [value, delayMs, durationMs]);
+  }, [value, delayMs, durationMs, vibrate]);
   useEffect(() => {
     if (reducedMotion()) return;
     let raf = 0;
@@ -255,14 +258,27 @@ export const CountUp: React.FC<{ value: number; delayMs?: number; durationMs?: n
   return <>{reducedMotion() ? value : shown}</>;
 };
 
-/** Rayons qui partent de la bougie quand la mini-leçon est validée. */
-export const CelebrationBurst: React.FC = () => (
+/**
+ * Fin de la mini-leçon en deux temps (fondateur 2026-12-25) : d'abord la bougie s'allume, ENSUITE le bilan.
+ * `Reveal` montre son contenu après `afterMs` (tout de suite si le téléphone demande moins d'animations).
+ */
+export const Reveal: React.FC<{ afterMs: number; className?: string; children: React.ReactNode }> = ({ afterMs, className, children }) => {
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const t = window.setTimeout(() => setShown(true), reducedMotion() ? 0 : afterMs);
+    return () => window.clearTimeout(t);
+  }, [afterMs]);
+  return shown ? <div className={className}>{children}</div> : null;
+};
+
+/** Rayons qui partent de la bougie quand elle s'allume (`delayMs` : moment où elle s'allume). */
+export const CelebrationBurst: React.FC<{ delayMs?: number }> = ({ delayMs = 350 }) => (
   <span aria-hidden="true" className="pointer-events-none absolute left-1/2 top-[75px] z-0">
     {Array.from({ length: 14 }, (_, i) => (
       <span
         key={i}
         className={`kfx-ray absolute -ml-[2px] -mt-4 h-8 w-[5px] rounded-full ${i % 3 === 0 ? 'bg-cyan-400' : i % 3 === 1 ? 'bg-blue-500' : 'bg-sky-300'}`}
-        style={{ ['--r' as string]: `${i * (360 / 14)}deg`, ['--d' as string]: '-104px', animationDelay: `${0.35 + (i % 4) * 0.07}s`, animationDuration: '1.1s' }}
+        style={{ ['--r' as string]: `${i * (360 / 14)}deg`, ['--d' as string]: '-104px', animationDelay: `${delayMs / 1000 + (i % 4) * 0.07}s`, animationDuration: '1.1s' }}
       />
     ))}
   </span>
