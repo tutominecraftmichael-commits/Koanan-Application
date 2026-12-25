@@ -1,31 +1,35 @@
 /**
- * Animations de la mini-leçon (fondateur, 2026-12-25 : « comme Duolingo ») :
- * - chaque bonne réponse : petites étincelles autour de la coche (une animation, pas une récompense) ;
- * - la série de bonnes réponses d'affilée (« combo ») : ×2, ×3… ; à partir de 5, la barre passe en or,
- *   des éclairs l'entourent et « COMBO ×5 » éclate à l'écran (puis à 10, 15…) ;
- * - chaque erreur se voit : le compteur d'XP tremble en rouge et « −1 XP » s'envole.
- * Seulement transform et opacity (fluide sur les petits téléphones) ; rien ne bouge si le téléphone
- * demande moins d'animations.
+ * Animations de la mini-leçon (fondateur, 2026-12-25 : « comme Duolingo », puis « éclairs bleus, comme Super Saiyan ») :
+ * - chaque bonne réponse : un éclair bleu part de la réponse et monte frapper la barre, le téléphone vibre ;
+ * - 3 bonnes réponses d'affilée (« combo ») : la barre devient bleu électrique, des éclairs crépitent tout
+ *   autour d'elle et le téléphone tremble (puis à 6, 9…) ; une erreur remet la série à 0 ;
+ * - pas de badge « ×3 » ni de symbole d'éclair à côté : seulement la barre et les éclairs ;
+ * - chaque erreur se voit : le compteur d'XP tremble en rouge et « −1 XP » s'envole ;
+ * - à la fin : les XP montent de 0, la case tremble et le téléphone vibre pendant qu'ils montent.
+ * Seulement transform et opacity (fluide sur les petits téléphones) ; si le téléphone demande moins
+ * d'animations, rien ne bouge (les vibrations restent).
  */
 import React, { useEffect, useRef, useState } from 'react';
-import { Zap } from 'lucide-react';
+import { buzz, reducedMotion } from './lessonFxHooks';
 
-/** Série à partir de laquelle la barre « prend feu ». */
-export const COMBO_FIRE = 5;
+/** Série à partir de laquelle la barre passe en bleu électrique (fondateur : « trois combo »). */
+export const COMBO_FIRE = 3;
 
 const FX_CSS = `
-@keyframes kfx-bolt { 0%, 100% { opacity: 0; transform: scale(.6) rotate(var(--r, 0deg)); } 12%, 30% { opacity: 1; transform: scale(1.05) rotate(var(--r, 0deg)); } 20% { opacity: .35; } 45% { opacity: 0; } }
-.kfx-bolt { animation: kfx-bolt 1.6s ease-in-out infinite; }
 @keyframes kfx-flow { from { background-position: 0% 50%; } to { background-position: 200% 50%; } }
-.kfx-fire { background: linear-gradient(90deg, #F59E0B, #FACC15, #FB923C, #F59E0B); background-size: 200% 100%; animation: kfx-flow 1.4s linear infinite; }
-@keyframes kfx-glow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
-.kfx-glow { animation: kfx-glow 1.1s ease-in-out infinite; }
+.kfx-volt { background: linear-gradient(90deg, #1D4ED8, #3B82F6, #22D3EE, #E0F2FE, #22D3EE, #3B82F6, #1D4ED8); background-size: 200% 100%; animation: kfx-flow 1s linear infinite; }
+@keyframes kfx-sweep { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+.kfx-sweep { animation: kfx-sweep 1.1s linear infinite; }
+@keyframes kfx-glow { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+.kfx-glow { animation: kfx-glow .9s ease-in-out infinite; }
+@keyframes kfx-arc { 0%, 100% { opacity: 0; } 6% { opacity: 1; } 12% { opacity: .2; } 18% { opacity: 1; } 30% { opacity: .6; } 38% { opacity: 0; } }
+.kfx-arc { animation: kfx-arc .8s linear infinite; }
 @keyframes kfx-flash { 0% { opacity: .95; } 100% { opacity: 0; } }
 .kfx-flash { animation: kfx-flash .55s ease-out both; }
-@keyframes kfx-pill { 0% { transform: scale(.4); opacity: 0; } 60% { transform: scale(1.18); opacity: 1; } 100% { transform: scale(1); } }
-.kfx-pill { animation: kfx-pill .38s cubic-bezier(.34,1.56,.64,1) both; }
-@keyframes kfx-burst { 0% { opacity: 0; transform: translate3d(-50%, 10px, 0) scale(.5); } 18% { opacity: 1; transform: translate3d(-50%, 0, 0) scale(1.12); } 30% { transform: translate3d(-50%, 0, 0) scale(1); } 78% { opacity: 1; } 100% { opacity: 0; transform: translate3d(-50%, -14px, 0) scale(.96); } }
-.kfx-burst { animation: kfx-burst 1.5s ease-out both; }
+@keyframes kfx-strike { 0% { stroke-dashoffset: 1; opacity: 1; } 32% { stroke-dashoffset: 0; opacity: 1; } 48% { opacity: .3; } 58% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+.kfx-strike { stroke-dasharray: 1; animation: kfx-strike .62s ease-out both; }
+@keyframes kfx-impact { 0%, 28% { opacity: 0; transform: scale(.2); } 40% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+.kfx-impact { transform-box: fill-box; transform-origin: center; animation: kfx-impact .65s ease-out both; }
 @keyframes kfx-ray { 0% { opacity: 0; transform: rotate(var(--r)) translateY(0) scaleY(.3); } 25% { opacity: 1; } 100% { opacity: 0; transform: rotate(var(--r)) translateY(var(--d, -46px)) scaleY(1); } }
 .kfx-ray { animation: kfx-ray .8s ease-out both; }
 @keyframes kfx-float { 0% { opacity: 0; transform: translate3d(-50%, 4px, 0) scale(.7); } 15% { opacity: 1; transform: translate3d(-50%, 0, 0) scale(1.15); } 100% { opacity: 0; transform: translate3d(-50%, -30px, 0) scale(1); } }
@@ -34,45 +38,104 @@ const FX_CSS = `
 .kfx-shake { animation: kfx-shake .45s ease-in-out; }
 @keyframes kfx-spark { 0% { opacity: 1; transform: rotate(var(--r)) translateY(0) scale(1); } 100% { opacity: 0; transform: rotate(var(--r)) translateY(-26px) scale(.4); } }
 .kfx-spark { animation: kfx-spark .6s ease-out both; }
+@keyframes kfx-rumble { 0%, 100% { transform: translate(0, 0) rotate(0); } 25% { transform: translate(-2px, 1px) rotate(-1.2deg); } 50% { transform: translate(2px, -1px) rotate(1.2deg); } 75% { transform: translate(-1px, -1px) rotate(-.6deg); } }
+@keyframes kfx-land { 0% { transform: scale(1); } 40% { transform: scale(1.16); } 100% { transform: scale(1); } }
+.kfx-rumble { animation: kfx-rumble .09s linear .45s 10, kfx-land .4s ease-out 1.35s both; }
 @media (prefers-reduced-motion: reduce) {
-  .kfx-bolt, .kfx-fire, .kfx-glow, .kfx-flash, .kfx-pill, .kfx-burst, .kfx-ray, .kfx-float, .kfx-shake, .kfx-spark { animation: none; }
-  .kfx-bolt, .kfx-ray, .kfx-spark, .kfx-flash, .kfx-burst { display: none; }
+  .kfx-volt, .kfx-sweep, .kfx-glow, .kfx-arc, .kfx-flash, .kfx-strike, .kfx-impact, .kfx-ray, .kfx-float, .kfx-shake, .kfx-spark, .kfx-rumble { animation: none; }
+  .kfx-sweep, .kfx-arc, .kfx-flash, .kfx-ray, .kfx-spark { display: none; }
 }
 `;
 
 /** Les styles des animations, une seule fois dans la page de la leçon. */
 export const LessonFxStyles: React.FC = () => <style>{FX_CSS}</style>;
 
-const Bolt: React.FC<{ className?: string; style?: React.CSSProperties }> = ({ className = '', style }) => (
-  <svg viewBox="0 0 12 20" width="11" height="18" aria-hidden="true" className={`kfx-bolt pointer-events-none absolute ${className}`} style={style}>
-    <path d="M7.5 0 0 11.5h4.6L3.4 20 12 7.6H7.2L7.5 0Z" fill="#FACC15" stroke="#B45309" strokeWidth="1" strokeLinejoin="round" />
+// ---------------------------------------------------------------------------
+// Éclairs autour de la barre (dessinés une fois, au hasard mais toujours les mêmes)
+// ---------------------------------------------------------------------------
+
+const seeded = (seed: number) => () => {
+  seed = (seed + 0x6d2b79f5) | 0;
+  let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+};
+const rand = seeded(20261225);
+/** Ligne brisée horizontale (le long du bord de la barre). */
+const jagH = (x0: number, x1: number, y: number, amp: number) => {
+  const pts: string[] = [];
+  for (let x = x0; x <= x1 + 0.01; x += 4.5) pts.push(`${x.toFixed(1)},${(y + (rand() - 0.5) * 2 * amp).toFixed(1)}`);
+  return pts.join(' ');
+};
+/** Ligne brisée qui traverse la barre de haut en bas. */
+const jagV = (x: number) => {
+  const pts: string[] = [];
+  for (let y = 1; y <= 33; y += 4) pts.push(`${(x + (rand() - 0.5) * 5).toFixed(1)},${y}`);
+  return pts.join(' ');
+};
+// Repère : 100 de large, 34 de haut ; la barre occupe la bande 10 → 24
+const ARCS: { pts: string; delay: number; dur: number }[] = [
+  { pts: jagH(0, 36, 6, 3.5), delay: 0, dur: 0.8 },
+  { pts: jagH(28, 68, 5, 4), delay: 0.27, dur: 0.9 },
+  { pts: jagH(60, 100, 6.5, 3.5), delay: 0.55, dur: 0.75 },
+  { pts: jagH(4, 44, 28, 3.5), delay: 0.4, dur: 0.85 },
+  { pts: jagH(38, 80, 29, 4), delay: 0.1, dur: 0.8 },
+  { pts: jagH(70, 100, 28, 3.5), delay: 0.65, dur: 0.9 },
+  { pts: jagV(22), delay: 0.2, dur: 1.1 },
+  { pts: jagV(58), delay: 0.75, dur: 1.2 },
+  { pts: jagV(90), delay: 0.45, dur: 1 },
+];
+
+const ArcLayer: React.FC<{ width: number }> = ({ width }) => (
+  <svg
+    aria-hidden="true"
+    viewBox="0 0 100 34"
+    preserveAspectRatio="none"
+    className="pointer-events-none absolute -left-[6px] -top-[10px] h-[34px] overflow-visible"
+    style={{ width: `calc(${width}% + 12px)` }}
+  >
+    {ARCS.map((a, i) => (
+      <g key={i} className="kfx-arc" style={{ animationDelay: `${a.delay}s`, animationDuration: `${a.dur}s` }}>
+        <polyline points={a.pts} fill="none" stroke="#22D3EE" strokeOpacity=".6" strokeWidth="5.5" strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+        <polyline points={a.pts} fill="none" stroke="#2563EB" strokeWidth="2.6" strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+        <polyline points={a.pts} fill="none" stroke="#F0F9FF" strokeWidth="1.1" strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+      </g>
+    ))}
   </svg>
 );
 
-// Éclairs autour de la barre : position (en %), dessus ou dessous, inclinaison, décalage
-const BOLTS: { left: number; top: boolean; r: number; delay: number }[] = [
-  { left: 8, top: true, r: -18, delay: 0 },
-  { left: 30, top: false, r: 14, delay: 0.45 },
-  { left: 52, top: true, r: 10, delay: 0.9 },
-  { left: 74, top: false, r: -12, delay: 0.25 },
-  { left: 93, top: true, r: 20, delay: 0.7 },
-];
-
 /**
  * Barre d'avancement de la leçon : épaisse, arrondie, reflet clair, avance en douceur.
- * `combo` ≥ 5 : barre en or qui « coule », lueur, éclairs autour, éclair blanc au moment où elle s'allume.
+ * `combo` ≥ 3 : bleu électrique qui coule, lueur, éclairs qui crépitent autour, éclair blanc et secousse
+ * au moment où elle s'allume (puis à 6, 9…).
  */
 export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: 'blue' | 'orange'; combo?: number }> = ({ done, total, tone = 'blue', combo = 0 }) => {
   const pct = Math.min(100, Math.max(0, (done / Math.max(1, total)) * 100));
+  const shown = Math.max(pct, pct > 0 ? 6 : 0);
   const fire = combo >= COMBO_FIRE;
   const fill = tone === 'orange' ? '#F97316' : '#2563EB';
-  // Éclair blanc à chaque palier (5, 10, 15…)
+  // Éclair blanc et secousse à chaque palier (3, 6, 9…)
   const igniteKey = fire ? Math.floor(combo / COMBO_FIRE) : 0;
+  const wrapRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!igniteKey || reducedMotion()) return;
+    wrapRef.current?.animate?.(
+      [
+        { transform: 'translate(0, 0)' },
+        { transform: 'translate(-4px, 1px)' },
+        { transform: 'translate(4px, -1px)' },
+        { transform: 'translate(-3px, 0)' },
+        { transform: 'translate(2px, 1px)' },
+        { transform: 'translate(0, 0)' },
+      ],
+      { duration: 400, easing: 'linear' },
+    );
+  }, [igniteKey]);
   return (
-    <div className="relative flex-1">
-      {fire && <span aria-hidden="true" className="kfx-glow pointer-events-none absolute -inset-1 rounded-full bg-amber-300/45 blur-[6px] dark:bg-amber-400/30" />}
+    <div ref={wrapRef} data-kfx-bar="" data-kfx-pct={shown / 100} className="relative flex-1">
+      {fire && <span aria-hidden="true" className="kfx-glow pointer-events-none absolute -inset-1.5 rounded-full bg-cyan-400/45 blur-[7px] dark:bg-cyan-400/35" />}
       <div
-        className={`relative h-3.5 overflow-hidden rounded-full ${fire ? 'bg-amber-100 ring-2 ring-amber-400 dark:bg-amber-400/15 dark:ring-amber-300/70' : 'bg-slate-200 dark:bg-white/10'}`}
+        className={`relative h-3.5 overflow-hidden rounded-full ${fire ? 'bg-sky-100 ring-2 ring-cyan-400 dark:bg-cyan-400/15 dark:ring-cyan-300/80' : 'bg-slate-200 dark:bg-white/10'}`}
         role="progressbar"
         aria-valuemin={0}
         aria-valuemax={total}
@@ -80,64 +143,15 @@ export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: '
         aria-label={fire ? `Avancement de la leçon, série de ${combo} bonnes réponses` : 'Avancement de la leçon'}
       >
         <div
-          className={`absolute inset-y-0 left-0 rounded-full transition-[width] duration-500 ease-out ${fire ? 'kfx-fire' : ''}`}
-          style={{ width: `${Math.max(pct, pct > 0 ? 6 : 0)}%`, ...(fire ? {} : { background: fill }) }}
+          className={`absolute inset-y-0 left-0 overflow-hidden rounded-full transition-[width] duration-500 ease-out ${fire ? 'kfx-volt' : ''}`}
+          style={{ width: `${shown}%`, ...(fire ? {} : { background: fill }) }}
         >
           <span className="absolute left-2 right-2 top-[3px] h-[4px] rounded-full bg-white/35" />
+          {fire && <span aria-hidden="true" className="kfx-sweep absolute inset-0" style={{ background: 'linear-gradient(90deg, transparent 35%, rgba(255,255,255,0.9) 50%, transparent 65%)' }} />}
         </div>
-        {fire && <span key={igniteKey} aria-hidden="true" className="kfx-flash absolute inset-0 rounded-full bg-white" />}
+        {fire && <span key={igniteKey} aria-hidden="true" className="kfx-flash absolute inset-0 rounded-full bg-cyan-50" />}
       </div>
-      {fire && BOLTS.map((b, i) => (
-        <Bolt
-          key={i}
-          className={b.top ? '-top-[19px]' : '-bottom-[19px]'}
-          style={{ left: `calc(${b.left}% - 5px)`, animationDelay: `${b.delay}s`, ['--r' as string]: `${b.r}deg` }}
-        />
-      ))}
-    </div>
-  );
-};
-
-/** « ×3 » à côté de la leçon dès 2 bonnes réponses d'affilée ; en or avec éclair à partir de 5. */
-export const ComboPill: React.FC<{ combo: number }> = ({ combo }) => {
-  if (combo < 2) return null;
-  const fire = combo >= COMBO_FIRE;
-  return (
-    <span
-      key={combo}
-      className={`kfx-pill inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 font-display text-[13px] font-black tabular-nums ${
-        fire
-          ? 'bg-gradient-to-r from-amber-400 to-orange-500 text-white shadow-[0_2px_0_#B45309]'
-          : 'bg-blue-50 text-blue-700 ring-1 ring-blue-200 dark:bg-blue-400/15 dark:text-blue-200 dark:ring-blue-400/30'
-      }`}
-      aria-label={`${combo} bonnes réponses d'affilée`}
-    >
-      <Zap className={`h-3.5 w-3.5 ${fire ? 'fill-white' : 'fill-blue-500 text-blue-500 dark:fill-blue-300 dark:text-blue-300'}`} aria-hidden="true" />
-      ×{combo}
-    </span>
-  );
-};
-
-/** « COMBO ×5 » qui éclate sous l'en-tête, avec des rayons et des éclairs (à 5, 10, 15…). */
-export const ComboBurst: React.FC<{ combo: number }> = ({ combo }) => {
-  // L'animation finit invisible (opacité 0) : rien à retirer, elle repart au palier suivant
-  if (combo < COMBO_FIRE || combo % COMBO_FIRE !== 0) return null;
-  const shown = combo;
-  return (
-    <div key={shown} aria-live="polite" className="kfx-burst pointer-events-none fixed left-1/2 top-[max(5.5rem,calc(env(safe-area-inset-top)+4.5rem))] z-[70]">
-      <div className="relative flex w-max items-center gap-2 whitespace-nowrap rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-orange-500 px-5 py-2.5 shadow-[0_6px_0_#B45309,0_14px_30px_rgba(245,158,11,0.45)]">
-        {Array.from({ length: 10 }, (_, i) => (
-          <span
-            key={i}
-            aria-hidden="true"
-            className="kfx-ray absolute left-1/2 top-1/2 h-4 w-[3px] -ml-[1.5px] -mt-2 rounded-full bg-amber-300"
-            style={{ ['--r' as string]: `${i * 36}deg`, animationDelay: `${0.05 + (i % 3) * 0.06}s` }}
-          />
-        ))}
-        <Zap className="relative h-6 w-6 fill-white text-white" aria-hidden="true" />
-        <span className="relative font-display text-[22px] font-black tracking-wide text-white [text-shadow:0_2px_0_rgba(180,83,9,0.6)]">COMBO ×{shown}</span>
-        <Zap className="relative h-6 w-6 fill-white text-white" aria-hidden="true" />
-      </div>
+      {fire && <ArcLayer width={shown} />}
     </div>
   );
 };
@@ -185,11 +199,23 @@ export const XpCounter: React.FC<{ xp: number; mistakes: number }> = ({ xp, mist
   );
 };
 
-/** Nombre qui monte de 0 à `value` (XP gagnés à la fin de la mini-leçon). */
-const reducedMotion = () => typeof window === 'undefined' || Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
-
+/**
+ * Nombre qui monte de 0 à `value` (XP gagnés à la fin de la mini-leçon). Le téléphone vibre par petits coups
+ * pendant que le nombre monte, puis un coup plus long à l'arrivée (fondateur 2026-12-25).
+ * La case qui l'entoure tremble en même temps : classe `kfx-rumble` (mêmes délai et durée).
+ */
 export const CountUp: React.FC<{ value: number; delayMs?: number; durationMs?: number }> = ({ value, delayMs = 450, durationMs = 900 }) => {
   const [shown, setShown] = useState(0);
+  useEffect(() => {
+    if (value <= 0) return;
+    const pulses = 10;
+    const gap = Math.max(20, Math.round(durationMs / pulses) - 18);
+    const pattern: number[] = [];
+    for (let i = 0; i < pulses; i++) pattern.push(18, gap);
+    pattern.push(170);
+    const t = window.setTimeout(() => buzz(pattern), delayMs);
+    return () => window.clearTimeout(t);
+  }, [value, delayMs, durationMs]);
   useEffect(() => {
     if (reducedMotion()) return;
     let raf = 0;
@@ -205,26 +231,26 @@ export const CountUp: React.FC<{ value: number; delayMs?: number; durationMs?: n
   return <>{reducedMotion() ? value : shown}</>;
 };
 
-/** Rayons et étincelles qui partent de la bougie quand la mini-leçon est validée. */
+/** Rayons qui partent de la bougie quand la mini-leçon est validée. */
 export const CelebrationBurst: React.FC = () => (
   <span aria-hidden="true" className="pointer-events-none absolute left-1/2 top-[75px] z-0">
     {Array.from({ length: 14 }, (_, i) => (
       <span
         key={i}
-        className={`kfx-ray absolute -ml-[2px] -mt-4 h-8 w-[5px] rounded-full ${i % 3 === 0 ? 'bg-amber-400' : i % 3 === 1 ? 'bg-sky-400' : 'bg-emerald-400'}`}
+        className={`kfx-ray absolute -ml-[2px] -mt-4 h-8 w-[5px] rounded-full ${i % 3 === 0 ? 'bg-cyan-400' : i % 3 === 1 ? 'bg-blue-500' : 'bg-sky-300'}`}
         style={{ ['--r' as string]: `${i * (360 / 14)}deg`, ['--d' as string]: '-104px', animationDelay: `${0.35 + (i % 4) * 0.07}s`, animationDuration: '1.1s' }}
       />
     ))}
   </span>
 );
 
-/** Étincelles autour de la coche d'une bonne réponse (or quand la série est en feu). */
+/** Étincelles autour de la coche d'une bonne réponse (bleu électrique quand la série est lancée). */
 export const CorrectSparks: React.FC<{ fire?: boolean }> = ({ fire = false }) => (
   <span aria-hidden="true" className="pointer-events-none absolute inset-0">
     {Array.from({ length: 8 }, (_, i) => (
       <span
         key={i}
-        className={`kfx-spark absolute left-1/2 top-1/2 -ml-[3px] -mt-[3px] h-1.5 w-1.5 rounded-full ${fire ? 'bg-amber-400' : i % 2 ? 'bg-emerald-400' : 'bg-sky-400'}`}
+        className={`kfx-spark absolute left-1/2 top-1/2 -ml-[3px] -mt-[3px] h-1.5 w-1.5 rounded-full ${fire ? (i % 2 ? 'bg-cyan-300' : 'bg-blue-500') : i % 2 ? 'bg-emerald-400' : 'bg-sky-400'}`}
         style={{ ['--r' as string]: `${i * 45}deg`, animationDelay: '0.15s' }}
       />
     ))}
