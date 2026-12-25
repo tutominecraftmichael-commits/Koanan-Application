@@ -7,11 +7,14 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Check, ChevronDown, X } from 'lucide-react';
 import type { ExplainerQuiz } from './types';
+import { CorrectSparks } from '../tutor/lessonFx';
 
 interface Props {
   quiz: ExplainerQuiz;
-  /** Appelé dès que l'élève a répondu (ou fini de relier). */
-  onAnswered: (correct: boolean) => void;
+  /** Appelé dès que l'élève a répondu (ou fini de relier), avec le bouton touché (départ de l'éclair). */
+  onAnswered: (correct: boolean, origin?: HTMLElement | null) => void;
+  /** « Relier » : chaque liaison fausse (−1 XP tout de suite, la série retombe à 0). */
+  onMistake?: () => void;
   /** Rattrapage : les propositions sont remises dans un autre ordre. */
   reshuffle?: boolean;
 }
@@ -59,7 +62,14 @@ function Feedback({ correct, explain, answerText, details }: { correct: boolean;
   return (
     <div className={`explainer-sub mt-3 rounded-2xl p-3.5 ${correct ? 'bg-emerald-50 dark:bg-emerald-500/10' : 'bg-amber-50 dark:bg-amber-500/10'}`}>
       <p className={`mb-1 flex items-center gap-1.5 text-sm font-extrabold ${correct ? 'text-emerald-700 dark:text-emerald-300' : 'text-amber-700 dark:text-amber-300'}`}>
-        {correct ? <Check className="h-4 w-4" strokeWidth={3} /> : <X className="h-4 w-4" strokeWidth={3} />}
+        {correct ? (
+          <span className="relative">
+            <Check className="h-4 w-4" strokeWidth={3} />
+            <CorrectSparks />
+          </span>
+        ) : (
+          <X className="h-4 w-4" strokeWidth={3} />
+        )}
         {correct ? 'Bien vu !' : 'Pas tout à fait…'}
       </p>
       {!correct && answerText && (
@@ -102,14 +112,14 @@ function Feedback({ correct, explain, answerText, details }: { correct: boolean;
   );
 }
 
-export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, reshuffle }) => {
+export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, onMistake, reshuffle }) => {
   const [picked, setPicked] = useState<number | null>(null);
   const answered = picked !== null;
 
-  const choose = (i: number, correct: boolean) => {
+  const choose = (i: number, correct: boolean, origin?: HTMLElement) => {
     if (answered) return;
     setPicked(i);
-    onAnswered(correct);
+    onAnswered(correct, origin);
   };
 
   // Ordre d'affichage des propositions (mélangé au rattrapage) : indices dans la liste d'origine.
@@ -133,7 +143,7 @@ export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, reshuffle
           {shown.map((i) => {
             const cls = !answered ? optIdle : i === answer ? optGood : i === picked ? optBad : optDim;
             return (
-              <button key={i} type="button" disabled={answered} onClick={() => choose(i, i === answer)} className={`${optBase} ${cls} ${quiz.kind === 'true_false' ? 'text-center' : ''}`}>
+              <button key={i} type="button" disabled={answered} onClick={(e) => choose(i, i === answer, e.currentTarget)} className={`${optBase} ${cls} ${quiz.kind === 'true_false' ? 'text-center' : ''}`}>
                 {options[i]}
               </button>
             );
@@ -165,7 +175,7 @@ export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, reshuffle
             const w = quiz.bank[i];
             const cls = !answered ? optIdle : i === quiz.answer ? optGood : i === picked ? optBad : optDim;
             return (
-              <button key={i} type="button" disabled={answered} onClick={() => choose(i, i === quiz.answer)} className={`rounded-xl border-2 px-4 py-2 text-[15px] font-bold transition ${cls}`}>
+              <button key={i} type="button" disabled={answered} onClick={(e) => choose(i, i === quiz.answer, e.currentTarget)} className={`rounded-xl border-2 px-4 py-2 text-[15px] font-bold transition ${cls}`}>
                 {w}
               </button>
             );
@@ -183,11 +193,11 @@ export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, reshuffle
     );
   }
 
-  return <MatchQuiz quiz={quiz} onAnswered={onAnswered} />;
+  return <MatchQuiz quiz={quiz} onAnswered={onAnswered} onMistake={onMistake} />;
 };
 
 /** Relier : toucher un élément à gauche puis son partenaire à droite. */
-function MatchQuiz({ quiz, onAnswered }: { quiz: Extract<ExplainerQuiz, { kind: 'match' }>; onAnswered: Props['onAnswered'] }) {
+function MatchQuiz({ quiz, onAnswered, onMistake }: { quiz: Extract<ExplainerQuiz, { kind: 'match' }>; onAnswered: Props['onAnswered']; onMistake?: () => void }) {
   const right = useMemo(() => stableShuffle(quiz.pairs.map((p, i) => ({ text: p[1], i })), quiz.pairs.map((p) => p[0]).join('|')), [quiz]);
   const [sel, setSel] = useState<number | null>(null);
   const [linked, setLinked] = useState<number[]>([]);
@@ -195,15 +205,16 @@ function MatchQuiz({ quiz, onAnswered }: { quiz: Extract<ExplainerQuiz, { kind: 
   const [mistakes, setMistakes] = useState(0);
   const done = linked.length === quiz.pairs.length;
 
-  const pickRight = (i: number) => {
+  const pickRight = (i: number, origin: HTMLElement) => {
     if (sel === null || linked.includes(i)) return;
     if (i === sel) {
       const next = [...linked, i];
       setLinked(next);
       setSel(null);
-      if (next.length === quiz.pairs.length) onAnswered(mistakes === 0);
+      if (next.length === quiz.pairs.length) onAnswered(mistakes === 0, origin);
     } else {
       setMistakes((m) => m + 1);
+      onMistake?.();
       setWrong(i);
       setTimeout(() => setWrong(null), 600);
     }
@@ -232,7 +243,7 @@ function MatchQuiz({ quiz, onAnswered }: { quiz: Extract<ExplainerQuiz, { kind: 
               key={r.i}
               type="button"
               disabled={linked.includes(r.i)}
-              onClick={() => pickRight(r.i)}
+              onClick={(e) => pickRight(r.i, e.currentTarget)}
               className={`${tile} ${linked.includes(r.i) ? optGood : wrong === r.i ? optBad : optIdle}`}
             >
               {r.text}

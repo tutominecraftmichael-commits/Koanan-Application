@@ -910,15 +910,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       }
       const ignite = nextStreak >= COMBO_FIRE && nextStreak % COMBO_FIRE === 0;
       try {
-        // La note monte avec la série ; à 3, 6, 9… un carillon en plus (la barre passe en bleu électrique)
+        // La note monte avec la série ; à 5, 10, 15… un carillon en plus (la barre passe en bleu électrique)
         soundFX.playCorrectCombo(nextStreak);
         if (ignite) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 260);
       } catch {
         // Safe fail
       }
       if (clean) {
-        // L'éclair monte de la réponse à la barre ; le téléphone vibre (fort quand la série s'allume)
-        bolt.fire();
+        // 5, 10, 15… d'affilée : l'éclair monte de la réponse à la barre ; le téléphone vibre (fort à ce moment-là)
+        if (ignite) bolt.fire();
         buzz(ignite ? [70, 40, 70, 40, 160] : nextStreak >= COMBO_FIRE ? [35, 30, 45] : 25);
       }
     } else {
@@ -2256,6 +2256,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <LessonExplainer
           key={`explainer-${currentPoint.id}`}
           pointId={currentPoint.id}
+          xp={sessionXp}
           onFinish={(result) => {
             if (!result) {
               // Explication introuvable (réseau) : la leçon classique prend le relais
@@ -2266,10 +2267,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             // l'animation). On ne remontre ni fiche, ni questions, ni « Exercice type devoir » : validation directe.
             markExplainerSeen(userId, currentPoint.id);
             explainerScoreRef.current = { pointId: currentPoint.id, firstTry: result.firstTry, total: result.total };
-            const misses = result.total - result.firstTry;
+            // Toutes les erreurs de l'explication (rattrapage, chaque liaison fausse) : 1 XP chacune, comme dans la leçon
+            const misses = result.mistakes ?? result.total - result.firstTry;
             setTotalExercisesAnswered((n) => n + result.total);
             setTotalFirstTryCorrect((n) => n + result.firstTry);
             if (misses > 0) setMistakeCount((n) => n + misses);
+            if (result.bestStreak) setBestStreak((b) => Math.max(b, result.bestStreak ?? 0));
             devoirDoneRef.current.add(currentPoint.id);
             finishMiniLesson();
           }}

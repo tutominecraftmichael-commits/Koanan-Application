@@ -17,6 +17,9 @@ import { audioPath, loadTimings, playLine, preloadVoices, sceneLine, stopAudio, 
 import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { Subtitles } from './Subtitles';
 import { KonanMascot } from '../../components/common/KonanMascot';
+import { soundFX } from '../../lib/audioEffects';
+import { COMBO_FIRE, LessonFxStyles, LessonProgressBar, XpCounter } from '../tutor/lessonFx';
+import { buzz, useBoltStrike } from '../tutor/lessonFxHooks';
 
 interface Props<S> {
   def: ExplainerDef<S>;
@@ -30,11 +33,17 @@ interface Props<S> {
   autoStart?: boolean;
   /** Fin de l'explication, avec le score : questions réussies du premier coup sur le nombre de questions. */
   onDone?: (result: ExplainerResult) => void;
+  /** XP de la séance au début de l'explication (dans la leçon) : affichés en haut, −1 à chaque erreur. */
+  xp?: number;
 }
 
 export interface ExplainerResult {
   firstTry: number;
   total: number;
+  /** Toutes les erreurs (rattrapage compris, chaque liaison fausse de « Relier ») : 1 XP chacune. */
+  mistakes?: number;
+  /** Meilleure série de bonnes réponses d'affilée. */
+  bestStreak?: number;
 }
 // Pas de croix (fondateur, 2026-12-23) : elle faisait sauter l'explication et ramenait à l'ancien écran de la
 // leçon. En haut à droite, un seul bouton : sortir du plein écran (ou y revenir). L'explication continue.
@@ -130,7 +139,7 @@ const isFullscreenNow = () => {
   return !!(doc.fullscreenElement || doc.webkitFullscreenElement);
 };
 
-export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone }: Props<S>) {
+export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone, xp }: Props<S>) {
   const still = stillScene !== undefined;
   const [started, setStarted] = useState(still || !!autoStart);
   /**
@@ -158,6 +167,15 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const missed = useRef<number[]>([]);
   /** Premier essai de chaque question (scène → juste ou non) : c'est le score de la mini-leçon. */
   const firstTries = useRef(new Map<number, boolean>());
+  /**
+   * Mêmes animations que la mini-leçon (fondateur 2026-12-25) : éclair bleu de la réponse vers la barre,
+   * à 5, 10, 15… bonnes réponses d'affilée (la barre passe alors en bleu électrique), vibrations, « −1 XP » à chaque erreur.
+   */
+  const [streak, setStreak] = useState(0);
+  const [mistakes, setMistakes] = useState(0);
+  const mistakesRef = useRef(0);
+  const bestStreakRef = useRef(0);
+  const bolt = useBoltStrike();
 
   const index = order[pos] ?? 0;
   const scene = def.scenes[index];
@@ -261,18 +279,51 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
       clearAll();
       quitFullscreen();
       const results = [...firstTries.current.values()];
-      onDone?.({ firstTry: results.filter(Boolean).length, total: results.length });
+      onDone?.({ firstTry: results.filter(Boolean).length, total: results.length, mistakes: mistakesRef.current, bestStreak: bestStreakRef.current });
       return;
     }
     jumpTo(next, ord === order ? undefined : ord);
   }, [clearAll, def, jumpTo, onDone, order, pos, quitFullscreen]);
 
+  /** Une erreur : −1 XP qui s'envole, la série retombe, le téléphone vibre. */
+  const countMistake = () => {
+    mistakesRef.current += 1;
+    setMistakes(mistakesRef.current);
+    buzz([70, 40, 70]);
+    try { soundFX.playWrong(); } catch { /* idem */ }
+  };
+  const onMatchMistake = () => {
+    setStreak(0);
+    countMistake();
+  };
+
   /** Réponse à une question : une erreur (hors « relier » et hors rattrapage) la remet en rattrapage. */
-  const onAnswered = (correct: boolean) => {
+  const onAnswered = (correct: boolean, origin?: HTMLElement | null) => {
     setQuizAnswered(true);
     // Le score ne retient que le premier essai (ni le rattrapage, ni une question rejouée avec « Revenir »).
     if (!firstTries.current.has(index)) firstTries.current.set(index, correct);
     if (!correct && quiz && quiz.kind !== 'match' && !isRetry && !missed.current.includes(index)) missed.current.push(index);
+    if (correct) {
+      const next = streak + 1;
+      const ignite = next >= COMBO_FIRE && next % COMBO_FIRE === 0;
+      setStreak(next);
+      bestStreakRef.current = Math.max(bestStreakRef.current, next);
+      // L'éclair seulement à 5, 10, 15… d'affilée (fondateur 2026-12-25)
+      if (ignite) bolt.fire(origin);
+      buzz(ignite ? [70, 40, 70, 40, 160] : next >= COMBO_FIRE ? [35, 30, 45] : 25);
+      try {
+        soundFX.playCorrectCombo(next);
+        if (ignite) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 260);
+      } catch {
+        /* le son ne bloque jamais la question */
+      }
+    } else if (quiz?.kind === 'match') {
+      // « Relier » fini après des liaisons fausses : chacune a déjà retiré 1 XP (onMatchMistake)
+      setStreak(0);
+    } else {
+      setStreak(0);
+      countMistake();
+    }
   };
 
   /** La partie d'explication juste avant la scène i (null s'il n'y en a pas). */
@@ -386,6 +437,13 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
             <RotateCcw className="h-[18px] w-[18px]" strokeWidth={2.6} />
             <span>Revenir</span>
           </RoundButton>
+          {/* Barre de la mini-leçon : l'éclair de chaque bonne réponse vient la frapper ; XP de la séance */}
+          {!still && (
+            <div className="mx-3 flex min-w-0 flex-1 items-center gap-2">
+              <LessonProgressBar onDark done={pos + (quiz && quizAnswered ? 1 : 0)} total={order.length} combo={streak} />
+              {xp !== undefined && <XpCounter onDark xp={Math.max(0, xp - mistakes)} mistakes={mistakes} />}
+            </div>
+          )}
           {!still && fullscreenSupported() && (
             <RoundButton label={fullscreen ? 'Quitter le plein écran' : 'Plein écran'} onClick={toggleFullscreen}>
               {fullscreen ? <Minimize2 className="h-5 w-5" strokeWidth={2.6} /> : <Maximize2 className="h-5 w-5" strokeWidth={2.6} />}
@@ -426,7 +484,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
                 <Rich text={scene.text} />
               </p>
             </div>
-            <ExplainerQuizCard key={`${pos}-${playId}`} quiz={quiz} onAnswered={onAnswered} reshuffle={isRetry} />
+            <ExplainerQuizCard key={`${pos}-${playId}`} quiz={quiz} onAnswered={onAnswered} onMistake={onMatchMistake} reshuffle={isRetry} />
             {quizAnswered && (
               <div className="mt-4">
                 <BigYellowButton label="Continuer" onClick={onContinue} />
@@ -436,6 +494,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
         </div>
       )}
 
+      <LessonFxStyles />
+      {bolt.node}
       <style>{`
         .explainer-pop{animation:explainer-pop .35s cubic-bezier(.3,1.5,.5,1) both}
         @keyframes explainer-pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}

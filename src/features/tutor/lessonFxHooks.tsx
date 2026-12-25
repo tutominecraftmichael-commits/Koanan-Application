@@ -34,11 +34,12 @@ const toD = (pts: [number, number][]) => pts.map(([x, y], i) => `${i ? 'L' : 'M'
  * `fire()` à chaque bonne réponse : l'éclair bleu part de la réponse choisie (ou de la coche) et monte jusqu'au
  * bout de la barre. Si la barre est sortie de l'écran (élève descendu pour répondre), on remonte d'abord.
  */
-export function useBoltStrike(): { node: React.ReactNode; fire: () => void } {
+export function useBoltStrike(): { node: React.ReactNode; fire: (origin?: Element | null) => void } {
   const [strike, setStrike] = useState<Strike | null>(null);
   const timers = useRef<number[]>([]);
   useEffect(() => () => { timers.current.forEach((t) => window.clearTimeout(t)); }, []);
-  const fire = useCallback(() => {
+  /** `origin` : le bouton touché (explication animée) ; sinon la réponse cochée de la leçon, ou la coche. */
+  const fire = useCallback((origin?: Element | null) => {
     if (typeof document === 'undefined' || reducedMotion()) return;
     const go = () => {
       const bar = document.querySelector<HTMLElement>('[data-kfx-bar]');
@@ -48,7 +49,7 @@ export function useBoltStrike(): { node: React.ReactNode; fire: () => void } {
       const x1 = br.left + br.width * pct;
       const y1 = br.top + br.height / 2;
       const vh = window.innerHeight;
-      const src = document.querySelector('[role="radio"][aria-checked="true"]') || document.querySelector('[data-kfx-check]');
+      const src = (origin && origin.isConnected ? origin : null) || document.querySelector('[role="radio"][aria-checked="true"]') || document.querySelector('[data-kfx-check]');
       let x0 = window.innerWidth / 2;
       let y0 = vh - 140;
       if (src) {

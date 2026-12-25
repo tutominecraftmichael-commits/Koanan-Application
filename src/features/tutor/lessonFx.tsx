@@ -1,9 +1,10 @@
 /**
  * Animations de la mini-leçon (fondateur, 2026-12-25 : « comme Duolingo », puis « éclairs bleus, comme Super Saiyan ») :
- * - chaque bonne réponse : un éclair bleu part de la réponse et monte frapper la barre, le téléphone vibre ;
- * - 3 bonnes réponses d'affilée (« combo ») : la barre devient bleu électrique, des éclairs crépitent tout
- *   autour d'elle et le téléphone tremble (puis à 6, 9…) ; une erreur remet la série à 0 ;
- * - pas de badge « ×3 » ni de symbole d'éclair à côté : seulement la barre et les éclairs ;
+ * - chaque bonne réponse : étincelles autour de la coche, petit son, petite vibration ;
+ * - 5 bonnes réponses d'affilée (puis 10, 15…) : un éclair bleu part de la réponse et monte frapper la barre ;
+ *   à l'impact, la barre devient bleu électrique, des éclairs crépitent tout autour d'elle, elle tremble et le
+ *   téléphone vibre fort ; une erreur remet la série à 0 ;
+ * - pas de badge « ×5 » ni de symbole d'éclair à côté : seulement la barre et les éclairs ;
  * - chaque erreur se voit : le compteur d'XP tremble en rouge et « −1 XP » s'envole ;
  * - à la fin : les XP montent de 0, la case tremble et le téléphone vibre pendant qu'ils montent.
  * Seulement transform et opacity (fluide sur les petits téléphones) ; si le téléphone demande moins
@@ -12,8 +13,11 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { buzz, reducedMotion } from './lessonFxHooks';
 
-/** Série à partir de laquelle la barre passe en bleu électrique (fondateur : « trois combo »). */
-export const COMBO_FIRE = 3;
+/**
+ * Série à partir de laquelle la barre passe en bleu électrique. Fondateur 2026-12-25 (2e retour) : l'éclair ne
+ * vient PAS à chaque bonne réponse, seulement à 5, 10, 15… d'affilée ; il frappe la barre, qui change de couleur.
+ */
+export const COMBO_FIRE = 5;
 
 const FX_CSS = `
 @keyframes kfx-flow { from { background-position: 0% 50%; } to { background-position: 200% 50%; } }
@@ -25,7 +29,9 @@ const FX_CSS = `
 @keyframes kfx-arc { 0%, 100% { opacity: 0; } 6% { opacity: 1; } 12% { opacity: .2; } 18% { opacity: 1; } 30% { opacity: .6; } 38% { opacity: 0; } }
 .kfx-arc { animation: kfx-arc .8s linear infinite; }
 @keyframes kfx-flash { 0% { opacity: .95; } 100% { opacity: 0; } }
-.kfx-flash { animation: kfx-flash .55s ease-out both; }
+.kfx-flash { opacity: 0; animation: kfx-flash .55s ease-out .26s forwards; }
+@keyframes kfx-appear { from { opacity: 0; } to { opacity: 1; } }
+.kfx-after-hit { animation: kfx-appear .1s linear .26s both; }
 @keyframes kfx-strike { 0% { stroke-dashoffset: 1; opacity: 1; } 32% { stroke-dashoffset: 0; opacity: 1; } 48% { opacity: .3; } 58% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
 .kfx-strike { stroke-dasharray: 1; animation: kfx-strike .62s ease-out both; }
 @keyframes kfx-impact { 0%, 28% { opacity: 0; transform: scale(.2); } 40% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
@@ -42,7 +48,7 @@ const FX_CSS = `
 @keyframes kfx-land { 0% { transform: scale(1); } 40% { transform: scale(1.16); } 100% { transform: scale(1); } }
 .kfx-rumble { animation: kfx-rumble .09s linear .45s 10, kfx-land .4s ease-out 1.35s both; }
 @media (prefers-reduced-motion: reduce) {
-  .kfx-volt, .kfx-sweep, .kfx-glow, .kfx-arc, .kfx-flash, .kfx-strike, .kfx-impact, .kfx-ray, .kfx-float, .kfx-shake, .kfx-spark, .kfx-rumble { animation: none; }
+  .kfx-after-hit, .kfx-volt, .kfx-sweep, .kfx-glow, .kfx-arc, .kfx-flash, .kfx-strike, .kfx-impact, .kfx-ray, .kfx-float, .kfx-shake, .kfx-spark, .kfx-rumble { animation: none; }
   .kfx-sweep, .kfx-arc, .kfx-flash, .kfx-ray, .kfx-spark { display: none; }
 }
 `;
@@ -106,15 +112,15 @@ const ArcLayer: React.FC<{ width: number }> = ({ width }) => (
 
 /**
  * Barre d'avancement de la leçon : épaisse, arrondie, reflet clair, avance en douceur.
- * `combo` ≥ 3 : bleu électrique qui coule, lueur, éclairs qui crépitent autour, éclair blanc et secousse
- * au moment où elle s'allume (puis à 6, 9…).
+ * `combo` ≥ 5 : bleu électrique qui coule, lueur, éclairs qui crépitent autour, éclair blanc et secousse
+ * au moment où l'éclair la frappe (0,26 s après la réponse ; puis à 10, 15…).
  */
-export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: 'blue' | 'orange'; combo?: number }> = ({ done, total, tone = 'blue', combo = 0 }) => {
+export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: 'blue' | 'orange'; combo?: number; onDark?: boolean }> = ({ done, total, tone = 'blue', combo = 0, onDark = false }) => {
   const pct = Math.min(100, Math.max(0, (done / Math.max(1, total)) * 100));
   const shown = Math.max(pct, pct > 0 ? 6 : 0);
   const fire = combo >= COMBO_FIRE;
   const fill = tone === 'orange' ? '#F97316' : '#2563EB';
-  // Éclair blanc et secousse à chaque palier (3, 6, 9…)
+  // Éclair blanc et secousse à chaque palier (5, 10, 15…), à l'arrivée de l'éclair
   const igniteKey = fire ? Math.floor(combo / COMBO_FIRE) : 0;
   const wrapRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -128,14 +134,18 @@ export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: '
         { transform: 'translate(2px, 1px)' },
         { transform: 'translate(0, 0)' },
       ],
-      { duration: 400, easing: 'linear' },
+      { duration: 400, delay: 260, easing: 'linear' },
     );
   }, [igniteKey]);
   return (
     <div ref={wrapRef} data-kfx-bar="" data-kfx-pct={shown / 100} className="relative flex-1">
-      {fire && <span aria-hidden="true" className="kfx-glow pointer-events-none absolute -inset-1.5 rounded-full bg-cyan-400/45 blur-[7px] dark:bg-cyan-400/35" />}
+      {fire && (
+        <span aria-hidden="true" className="kfx-after-hit pointer-events-none absolute -inset-1.5">
+          <span className="kfx-glow absolute inset-0 rounded-full bg-cyan-400/45 blur-[7px] dark:bg-cyan-400/35" />
+        </span>
+      )}
       <div
-        className={`relative h-3.5 overflow-hidden rounded-full ${fire ? 'bg-sky-100 ring-2 ring-cyan-400 dark:bg-cyan-400/15 dark:ring-cyan-300/80' : 'bg-slate-200 dark:bg-white/10'}`}
+        className={`relative h-3.5 overflow-hidden rounded-full ${onDark ? 'bg-white/15' : 'bg-slate-200 dark:bg-white/10'}`}
         role="progressbar"
         aria-valuemin={0}
         aria-valuemax={total}
@@ -143,15 +153,27 @@ export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: '
         aria-label={fire ? `Avancement de la leçon, série de ${combo} bonnes réponses` : 'Avancement de la leçon'}
       >
         <div
-          className={`absolute inset-y-0 left-0 overflow-hidden rounded-full transition-[width] duration-500 ease-out ${fire ? 'kfx-volt' : ''}`}
-          style={{ width: `${shown}%`, ...(fire ? {} : { background: fill }) }}
+          className="absolute inset-y-0 left-0 overflow-hidden rounded-full transition-[width] duration-500 ease-out"
+          style={{ width: `${shown}%`, background: fill }}
         >
+          {/* Bleu électrique : apparaît quand l'éclair frappe la barre */}
+          {fire && (
+            <span aria-hidden="true" className="kfx-after-hit absolute inset-0">
+              <span className="kfx-volt absolute inset-0" />
+              <span className="kfx-sweep absolute inset-0" style={{ background: 'linear-gradient(90deg, transparent 35%, rgba(255,255,255,0.9) 50%, transparent 65%)' }} />
+            </span>
+          )}
           <span className="absolute left-2 right-2 top-[3px] h-[4px] rounded-full bg-white/35" />
-          {fire && <span aria-hidden="true" className="kfx-sweep absolute inset-0" style={{ background: 'linear-gradient(90deg, transparent 35%, rgba(255,255,255,0.9) 50%, transparent 65%)' }} />}
         </div>
         {fire && <span key={igniteKey} aria-hidden="true" className="kfx-flash absolute inset-0 rounded-full bg-cyan-50" />}
       </div>
-      {fire && <ArcLayer width={shown} />}
+      {fire && (
+        <span aria-hidden="true" className="kfx-after-hit">
+          {/* Contour bleu électrique, en même temps que le reste (à l'impact) */}
+          <span className={`pointer-events-none absolute inset-x-0 top-0 h-3.5 rounded-full ring-2 ${onDark ? 'ring-cyan-300/80' : 'ring-cyan-400 dark:ring-cyan-300/80'}`} />
+          <ArcLayer width={shown} />
+        </span>
+      )}
     </div>
   );
 };
@@ -160,7 +182,7 @@ export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: '
  * XP de la séance pendant la leçon : chaque erreur le fait trembler en rouge et fait s'envoler « −1 XP »
  * (fondateur : « on sent même pas qu'on a retranché »).
  */
-export const XpCounter: React.FC<{ xp: number; mistakes: number }> = ({ xp, mistakes }) => {
+export const XpCounter: React.FC<{ xp: number; mistakes: number; onDark?: boolean }> = ({ xp, mistakes, onDark = false }) => {
   const prev = useRef(mistakes);
   const [floats, setFloats] = useState<{ id: number; n: number }[]>([]);
   const [hit, setHit] = useState(0);
@@ -182,7 +204,9 @@ export const XpCounter: React.FC<{ xp: number; mistakes: number }> = ({ xp, mist
       <span
         key={hit}
         className={`${hit ? 'kfx-shake' : ''} inline-flex items-center gap-0.5 rounded-full px-2 py-0.5 font-display text-[13px] font-black tabular-nums transition-colors ${
-          red
+          onDark
+            ? red ? 'bg-red-500/25 text-red-100 ring-1 ring-red-400/50' : 'bg-slate-950/50 text-amber-300 ring-1 ring-amber-400/40'
+            : red
             ? 'bg-red-100 text-red-700 ring-1 ring-red-300 dark:bg-red-500/20 dark:text-red-200 dark:ring-red-400/40'
             : 'bg-amber-50 text-amber-700 ring-1 ring-amber-200 dark:bg-amber-400/10 dark:text-amber-300 dark:ring-amber-400/30'
         }`}
