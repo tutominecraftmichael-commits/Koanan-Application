@@ -29,29 +29,6 @@ export const KonanSays: React.FC<{ pose: KonanMascotPose; size?: number; childre
   </div>
 );
 
-/** Barre d'avancement de la leçon : épaisse, arrondie, reflet clair, avance en douceur. */
-export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: 'blue' | 'orange' }> = ({ done, total, tone = 'blue' }) => {
-  const pct = Math.min(100, Math.max(0, (done / Math.max(1, total)) * 100));
-  const fill = tone === 'orange' ? '#F97316' : '#2563EB';
-  return (
-    <div
-      className="relative h-3.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-white/10"
-      role="progressbar"
-      aria-valuemin={0}
-      aria-valuemax={total}
-      aria-valuenow={done}
-      aria-label="Avancement de la leçon"
-    >
-      <div
-        className="absolute inset-y-0 left-0 rounded-full transition-[width] duration-500 ease-out"
-        style={{ width: `${Math.max(pct, pct > 0 ? 6 : 0)}%`, background: fill }}
-      >
-        <span className="absolute left-2 right-2 top-[3px] h-[4px] rounded-full bg-white/35" />
-      </div>
-    </div>
-  );
-};
-
 /** Séance sortie du plein écran : petite icône pour y revenir (dans l'en-tête, jamais sur un bouton). */
 export const FullscreenReturnIcon: React.FC = () => {
   const [inFs, setInFs] = useState(() => isInFullscreen());

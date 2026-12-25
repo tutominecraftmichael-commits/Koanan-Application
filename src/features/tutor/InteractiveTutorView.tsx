@@ -79,7 +79,8 @@ import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../co
 import { MatchPairsExercise } from './MatchPairsExercise';
 import { AskCommunityButton } from '../community/AskCommunity';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
-import { FullscreenReturnIcon, KonanSays, LessonFlame, LessonProgressBar, LessonStreakLine } from './lessonUi';
+import { FullscreenReturnIcon, KonanSays, LessonFlame, LessonStreakLine } from './lessonUi';
+import { CelebrationBurst, COMBO_FIRE, ComboBurst, ComboPill, CorrectSparks, CountUp, LessonFxStyles, LessonProgressBar, XpCounter } from './lessonFx';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { KonanCalculatorDrawer } from '../../components/konan-calculator';
 
@@ -466,8 +467,16 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // Erreurs de la séance : TOUTES les réponses fausses (révision, leçon, rattrapage, rappel). Chacune retire 1 XP.
   // Avant, la fin de séance affichait 100 % même après des erreurs rattrapées.
   const [mistakeCount, setMistakeCount] = useState<number>(0);
-  // Bonnes réponses d’affilée (bandeau « 5 bonnes réponses d’affilée »)
+  // Bonnes réponses d’affilée (« combo » : ×2, ×3… ; à 5, la barre prend feu, voir lessonFx.tsx)
   const [correctStreak, setCorrectStreak] = useState<number>(0);
+  // Meilleure série de la mini-leçon (montrée à la fin)
+  const [bestStreak, setBestStreak] = useState<number>(0);
+  /**
+   * « Relier » terminé APRÈS des liaisons fausses (fondateur, 2026-12-25) : l'élève corrige sur place, la question
+   * n'est pas refaite en entier au rattrapage, mais elle ne compte pas « du premier coup » et chaque liaison
+   * fausse a retiré 1 XP.
+   */
+  const [flawedIndices, setFlawedIndices] = useState<number[]>([]);
   const mistakeCountRef = useRef<number>(0);
   mistakeCountRef.current = mistakeCount;
   // Score réel de chaque mini-leçon : bonnes réponses du premier coup sur le nombre d'étapes
@@ -599,7 +608,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         setIsAnswerChecked(false);
         setIsAnswerCorrect(false);
         setShowExplanation(false);
-        setMissedIndices([]);
+        setMissedIndices([]); setFlawedIndices([]); setBestStreak(0);
         setMasteredIndices([]);
         setCatchupQueue([]);
         setCurrentCatchupQueueIndex(0);
@@ -622,7 +631,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       setIsAnswerChecked(false);
       setIsAnswerCorrect(false);
       setShowExplanation(false);
-      setMissedIndices([]);
+      setMissedIndices([]); setFlawedIndices([]); setBestStreak(0);
       setMasteredIndices([]);
       setCatchupQueue([]);
       setCurrentCatchupQueueIndex(0);
@@ -827,22 +836,38 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     applyAnswerResult(Number(selectedOptionIndex) === Number(activeExercise.correctAnswerIndex), activeExercise.options?.[selectedOptionIndex]);
   };
 
-  // Exercice « Relier » terminé : réussi seulement sans aucune liaison fausse (comme un QCM réussi du premier coup)
+  /**
+   * Exercice « Relier » terminé. Fondateur, 2026-12-25 : une liaison fausse ne fait plus tout recommencer.
+   * L'élève se corrige sur place ; quand tout est relié, la question est faite (pas de rattrapage). Chaque
+   * liaison fausse a déjà retiré 1 XP au moment de l'erreur (handleMatchMistake) ; elle ne compte pas
+   * « du premier coup » dans le score.
+   */
+  const handleMatchMistake = () => {
+    setCorrectStreak(0);
+    setMistakeCount(prev => prev + 1);
+  };
   const handleMatchDone = (mistakes: number) => {
     if (!activeExercise || isAnswerChecked) return;
     setMatchMistakes(mistakes);
-    applyAnswerResult(mistakes === 0, mistakes > 0 ? `${mistakes} liaison(s) fausse(s)` : undefined);
+    applyAnswerResult(true, undefined, mistakes);
   };
 
-  const applyAnswerResult = (isCorrect: boolean, wrongPick?: string) => {
+  /** `matchMistakes` : « Relier » réussi après ce nombre de liaisons fausses (déjà comptées comme erreurs). */
+  const applyAnswerResult = (isCorrect: boolean, wrongPick?: string, matchMistakes = 0) => {
     if (!activeExercise) return;
-    const nextStreak = isCorrect && phase !== 'catchup' ? correctStreak + 1 : 0;
+    const clean = isCorrect && matchMistakes === 0;
+    // Combo : +1 à chaque bonne réponse sans faute ; une erreur le remet à 0
+    const nextStreak = clean ? correctStreak + 1 : isCorrect ? correctStreak : 0;
     setIsAnswerChecked(true);
     setIsAnswerCorrect(isCorrect);
     setCorrectStreak(nextStreak);
+    setBestStreak(prev => Math.max(prev, nextStreak));
     setTotalExercisesAnswered(prev => prev + 1);
-    coach.answered(isCorrect);
-    reportStudyAnswer(isCorrect);
+    coach.answered(clean);
+    reportStudyAnswer(clean);
+    if (matchMistakes > 0 && phase === 'learning' && !flawedIndices.includes(activeStepIndex)) {
+      setFlawedIndices(prev => [...prev, activeStepIndex]);
+    }
 
     // Révision espacée : KONAN retient le résultat pour faire revenir la question au bon moment
     // (premier essai seulement : une réussite après correction ne prouve pas qu'on sait)
@@ -850,13 +875,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       // Mémoire des erreurs : question, chapitre et réponse fausse choisie
       const details = {
         prompt: activeExercise.prompt,
-        wrongAnswer: isCorrect ? undefined : wrongPick,
+        wrongAnswer: clean ? undefined : matchMistakes > 0 ? `${matchMistakes} liaison(s) fausse(s)` : wrongPick,
         source: 'cours' as const,
       };
+      // « Relier » corrigé sur place : la question reviendra quand même en révision (pas sue du premier coup)
       if (phase === 'warmup' && warmupItem) {
-        recordReviewAnswer(userId, { subject: stemSubjectId, grade: gradeLevel, subCategory: activeSubCategory, chapterId: warmupItem.chapterId, pointId: warmupItem.point.id }, warmupItem.exercise.id, isCorrect, undefined, undefined, details);
+        recordReviewAnswer(userId, { subject: stemSubjectId, grade: gradeLevel, subCategory: activeSubCategory, chapterId: warmupItem.chapterId, pointId: warmupItem.point.id }, warmupItem.exercise.id, clean, undefined, undefined, details);
       } else if (phase === 'learning' && currentItem && currentPoint) {
-        recordReviewAnswer(userId, { subject: stemSubjectId, grade: gradeLevel, subCategory: activeSubCategory, chapterId: currentItem.chapterId, pointId: currentPoint.id }, activeExercise.id, isCorrect, undefined, undefined, details);
+        recordReviewAnswer(userId, { subject: stemSubjectId, grade: gradeLevel, subCategory: activeSubCategory, chapterId: currentItem.chapterId, pointId: currentPoint.id }, activeExercise.id, clean, undefined, undefined, details);
       }
     } catch {
       // la mémoire de révision ne doit jamais bloquer la leçon
@@ -864,11 +890,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
     if (isCorrect) {
       setMasteredIndices(prev => prev.includes(activeStepIndex) ? prev : [...prev, activeStepIndex]);
-      if (phase === 'learning') {
+      if (phase === 'learning' && clean) {
         setTotalFirstTryCorrect(prev => prev + 1);
       }
       try {
-        soundFX.playCorrect();
+        // La note monte avec la série ; à 5, 10, 15… un carillon en plus (la barre prend feu)
+        soundFX.playCorrectCombo(nextStreak);
+        if (nextStreak >= COMBO_FIRE && nextStreak % COMBO_FIRE === 0) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 260);
       } catch {
         // Safe fail
       }
@@ -999,7 +1027,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       const ex = explainerScoreRef.current?.pointId === currentItem.point.id ? explainerScoreRef.current : null;
       const total = ex ? ex.total : pointExercises.length;
       let scorePercent: number | undefined;
-      const firstTry = ex ? ex.firstTry : Math.max(0, total - new Set(missedIndices).size);
+      const firstTry = ex ? ex.firstTry : Math.max(0, total - new Set([...missedIndices, ...flawedIndices]).size);
       if (total > 0) {
         scorePercent = (100 * firstTry) / total;
         setPointScores(prev => ({ ...prev, [currentItem.point.id]: { firstTry, total } }));
@@ -1065,7 +1093,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       setIsAnswerChecked(false);
       setIsAnswerCorrect(false);
       setShowExplanation(false);
-      setMissedIndices([]);
+      setMissedIndices([]); setFlawedIndices([]); setBestStreak(0);
       setMasteredIndices([]);
       setCatchupQueue([]);
       setCurrentCatchupQueueIndex(0);
@@ -2270,16 +2298,21 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       {quitConfirm}
       {/* 1. EN-TÊTE SOBRE (maquette « KONAN sérieux ») : fermer, matière · chapitre, titre de la leçon, étape, barre fine */}
       {/* Design « aube » (lot 2, 2026-12-14) : fermer, grosse barre d'avancement, compteur ; puis le titre de la leçon */}
+      <LessonFxStyles />
+      <ComboBurst combo={correctStreak} />
       <header className="w-full pb-1">
-        <div className="flex items-center gap-3 w-full">
+        <div className="flex items-center gap-2.5 w-full">
           {quitButton}
-          <LessonProgressBar done={barDone} total={barTotal} tone={phase === 'catchup' ? 'orange' : 'blue'} />
+          <LessonProgressBar done={barDone} total={barTotal} tone={phase === 'catchup' ? 'orange' : 'blue'} combo={correctStreak} />
           <span className="shrink-0 font-display text-[14px] font-black tabular-nums text-slate-600 dark:text-slate-300" title={phase === 'warmup' ? 'Questions déjà vues' : 'Étapes de la leçon'}>
             {phase === 'warmup' ? `${Math.min(barDone + 1, barTotal)} / ${barTotal}` : `${activeStepIndex + 1} / ${totalSteps}`}
           </span>
+          {/* XP de la séance : chaque erreur le fait trembler et « −1 XP » s'envole */}
+          <XpCounter xp={sessionXp} mistakes={mistakeCount} />
           <FullscreenReturnIcon />
         </div>
-        <div className="mt-3 min-w-0">
+        <div className="mt-3 flex items-start gap-2">
+        <div className="min-w-0 flex-1">
           <p className="text-[12px] font-semibold text-slate-500 dark:text-slate-400 break-words">
             {phase === 'warmup'
               ? `${subjectTitle} · ${subCategoryLabel} · Révision du jour`
@@ -2288,6 +2321,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <p className="mt-0.5 font-display text-[17px] font-extrabold leading-snug text-slate-900 dark:text-white break-words">
             {phase === 'warmup' ? 'Questions déjà vues' : <>Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter} : <MathRenderer text={currentPoint.title} /></>}
           </p>
+        </div>
+        {/* Combo : ×2, ×3… (en or avec éclair à partir de 5) */}
+        <ComboPill combo={correctStreak} />
         </div>
         {/* Séance de plusieurs leçons, méthode en cours, chrono : une ligne discrète */}
         {(sessionLessonTotal > 1 || phase === 'catchup' || pomodoroPill) && (
@@ -2572,7 +2608,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 pairs={activeExercise.pairs!}
                 seed={activeExercise.id}
                 locked={isAnswerChecked}
-                onMistake={() => setCorrectStreak(0)}
+                onMistake={handleMatchMistake}
                 onComplete={handleMatchDone}
               />
             )}
@@ -2646,7 +2682,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
           {/* Correction en bas de l'écran : bordure verte si juste, orange sinon ; texte sobre, sans série ni emoji */}
           {isAnswerChecked && (() => {
-            const firstTry = isAnswerCorrect && phase !== 'catchup' && !missedIndices.includes(activeStepIndex);
+            const firstTry = isAnswerCorrect && phase !== 'catchup' && !missedIndices.includes(activeStepIndex) && matchMistakes === 0;
+            const fixedMatch = isAnswerCorrect && isMatchExercise && matchMistakes > 0;
             // Libellés honnêtes : « Terminer la leçon » seulement quand c'est vraiment la fin
             const lastStep = activeStepIndex === totalSteps - 1;
             const errorsPending = missedIndices.length > 0 || !isAnswerCorrect;
@@ -2669,17 +2706,30 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               >
                 <div className="max-w-2xl mx-auto px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] space-y-3">
                   <div className="flex items-center gap-2.5">
-                    <span className={`k-pop flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white ${isAnswerCorrect ? 'bg-emerald-600' : 'bg-orange-500'}`} aria-hidden="true">
-                      {isAnswerCorrect ? <Check className="w-5 h-5" strokeWidth={3} /> : <X className="w-5 h-5" strokeWidth={3} />}
+                    <span className="relative shrink-0">
+                      <span className={`k-pop flex h-9 w-9 items-center justify-center rounded-full text-white ${isAnswerCorrect ? (correctStreak >= COMBO_FIRE ? 'bg-amber-500' : 'bg-emerald-600') : 'bg-orange-500'}`} aria-hidden="true">
+                        {isAnswerCorrect ? <Check className="w-5 h-5" strokeWidth={3} /> : <X className="w-5 h-5" strokeWidth={3} />}
+                      </span>
+                      {/* Chaque bonne réponse : des étincelles (dorées quand la série est en feu) */}
+                      {isAnswerCorrect && !fixedMatch && <CorrectSparks fire={correctStreak >= COMBO_FIRE} />}
                     </span>
                     <p className={`font-display text-[20px] font-black ${isAnswerCorrect ? 'text-emerald-800 dark:text-emerald-300' : 'text-orange-800 dark:text-orange-300'}`}>
-                      {isAnswerCorrect ? (firstTry ? 'Bonne réponse, du premier coup.' : 'Bonne réponse.') : 'Réponse incorrecte.'}
+                      {fixedMatch ? 'Tout est relié.' : isAnswerCorrect ? (firstTry ? 'Bonne réponse, du premier coup.' : 'Bonne réponse.') : 'Réponse incorrecte.'}
                     </p>
+                    {isAnswerCorrect && correctStreak >= 2 && (
+                      <span className="ml-auto"><ComboPill combo={correctStreak} /></span>
+                    )}
+                    {/* L'erreur se paie tout de suite : 1 XP en moins (chaque liaison fausse aussi) */}
+                    {(!isAnswerCorrect || fixedMatch) && (
+                      <span className="k-pop ml-auto shrink-0 rounded-full bg-red-600 px-2.5 py-1 font-display text-[13px] font-black text-white shadow-[0_2px_0_#991B1B]">
+                        −{fixedMatch ? matchMistakes : 1} XP
+                      </span>
+                    )}
                   </div>
                   <div className={`text-[14px] leading-relaxed max-h-44 overflow-y-auto ${isAnswerCorrect ? 'text-emerald-950 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
-                    {!isAnswerCorrect && isMatchExercise && (
+                    {fixedMatch && (
                       <p className="font-semibold mb-1">
-                        {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier. Les bonnes paires sont tracées en vert.
+                        {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier : −{matchMistakes} XP. Tu t’es corrigé, la question est faite.
                       </p>
                     )}
                     {!isAnswerCorrect && !isMatchExercise && activeExercise.options && activeExercise.correctAnswerIndex !== undefined && (
@@ -2732,7 +2782,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             setIsAnswerChecked(false);
             setIsAnswerCorrect(false);
             setShowExplanation(false);
-            setMissedIndices([]);
+            setMissedIndices([]); setFlawedIndices([]); setBestStreak(0);
             setMasteredIndices([]);
             setCatchupQueue([]);
             setCurrentCatchupQueueIndex(0);
@@ -2755,15 +2805,20 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
       {phase === 'point_celebration' && currentItem && (() => {
         // Bilan net, sans confettis ; les chiffres restent honnêtes. KONAN (dessiné, 2026-12-14) félicite en une phrase.
-        const missedCount = new Set(missedIndices).size;
+        const missedCount = new Set([...missedIndices, ...flawedIndices]).size;
         const firstTry = pointExercises.length - missedCount;
         const remainingInChapter = currentItem.totalPointsInChapter - (currentItem.pointIndexInChapter + 1);
         const isLastOfSession = activeItemIndex >= items.length - 1;
         return (
           // Design « aube » (lot 2, 2026-12-14) : le moment « film » de la fin de leçon, la flamme bleue s'allume
           <div className="k-stagger space-y-5 pt-2">
+            <LessonFxStyles />
             <div className="space-y-3 text-center">
-              <LessonFlame uid={userId} />
+              {/* La récompense : la bougie s'allume dans une gerbe de rayons, puis les XP montent */}
+              <div className="relative">
+                <CelebrationBurst />
+                <div className="relative z-[1]"><LessonFlame uid={userId} /></div>
+              </div>
               <LessonStreakLine uid={userId} />
               <p className="flex items-center justify-center gap-1.5 text-[12px] font-black uppercase tracking-[0.09em] text-emerald-700 dark:text-emerald-300">
                 <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
@@ -2797,7 +2852,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 {/* XP de la séance (vrais chiffres : barème de la séance moins 1 XP par erreur, rattrapage compris) : ils comptent pour la ligue */}
                 <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 px-2 pb-2.5 pt-2 dark:border-amber-400/60 dark:bg-amber-400/10">
                   <dt className="text-[11.5px] font-black uppercase tracking-wide text-amber-700 dark:text-amber-300">XP</dt>
-                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">+{sessionXp}</dd>
+                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">+<CountUp value={sessionXp} /></dd>
                 </div>
                 <div className={`rounded-2xl border-2 px-2 pb-2.5 pt-2 ${missedCount ? 'border-orange-400 bg-orange-50 dark:border-orange-400/60 dark:bg-orange-400/10' : 'border-slate-300 bg-white/60 dark:border-white/15 dark:bg-white/5'}`}>
                   <dt className={`text-[11.5px] font-black uppercase tracking-wide ${missedCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-500 dark:text-slate-400'}`}>Erreur{missedCount > 1 ? 's' : ''}</dt>
@@ -2805,8 +2860,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 </div>
               </dl>
             )}
+            {bestStreak >= 3 && (
+              <p className="-mt-1 flex items-center justify-center gap-2 text-[13.5px] font-bold text-slate-700 dark:text-slate-200">
+                Meilleure série <ComboPill combo={bestStreak} />
+              </p>
+            )}
             {mistakeCount > 0 && (
-              <p className="-mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">{sessionBaseXp} XP moins 1 XP par erreur. Les questions ratées reviendront dans tes révisions.</p>
+              <p className="-mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">{sessionBaseXp} XP moins 1 XP par erreur ({mistakeCount} erreur{mistakeCount > 1 ? 's' : ''} : −{sessionBaseXp - sessionXp} XP). Les questions ratées reviendront dans tes révisions.</p>
             )}
 
             {/* KONAN Pro : méthode Feynman à la demande, après chaque leçon */}
