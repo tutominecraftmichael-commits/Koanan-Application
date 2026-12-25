@@ -169,7 +169,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const firstTries = useRef(new Map<number, boolean>());
   /**
    * Mêmes animations que la mini-leçon (fondateur 2026-12-25) : éclair bleu de la réponse vers la barre,
-   * barre bleu électrique à 3 bonnes réponses d'affilée, vibrations, « −1 XP » à chaque erreur.
+   * à 5, 10, 15… bonnes réponses d'affilée (la barre passe alors en bleu électrique), vibrations, « −1 XP » à chaque erreur.
    */
   const [streak, setStreak] = useState(0);
   const [mistakes, setMistakes] = useState(0);
@@ -308,7 +308,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
       const ignite = next >= COMBO_FIRE && next % COMBO_FIRE === 0;
       setStreak(next);
       bestStreakRef.current = Math.max(bestStreakRef.current, next);
-      bolt.fire(origin);
+      // L'éclair seulement à 5, 10, 15… d'affilée (fondateur 2026-12-25)
+      if (ignite) bolt.fire(origin);
       buzz(ignite ? [70, 40, 70, 40, 160] : next >= COMBO_FIRE ? [35, 30, 45] : 25);
       try {
         soundFX.playCorrectCombo(next);

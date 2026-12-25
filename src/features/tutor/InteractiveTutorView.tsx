@@ -910,15 +910,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       }
       const ignite = nextStreak >= COMBO_FIRE && nextStreak % COMBO_FIRE === 0;
       try {
-        // La note monte avec la série ; à 3, 6, 9… un carillon en plus (la barre passe en bleu électrique)
+        // La note monte avec la série ; à 5, 10, 15… un carillon en plus (la barre passe en bleu électrique)
         soundFX.playCorrectCombo(nextStreak);
         if (ignite) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 260);
       } catch {
         // Safe fail
       }
       if (clean) {
-        // L'éclair monte de la réponse à la barre ; le téléphone vibre (fort quand la série s'allume)
-        bolt.fire();
+        // 5, 10, 15… d'affilée : l'éclair monte de la réponse à la barre ; le téléphone vibre (fort à ce moment-là)
+        if (ignite) bolt.fire();
         buzz(ignite ? [70, 40, 70, 40, 160] : nextStreak >= COMBO_FIRE ? [35, 30, 45] : 25);
       }
     } else {
