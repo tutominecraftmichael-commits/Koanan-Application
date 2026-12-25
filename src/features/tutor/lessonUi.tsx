@@ -9,6 +9,7 @@ import { enterSessionFullscreen, isFullscreenSupported, isInFullscreen } from '.
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { CandleIcon } from '../v2/CandleIcon';
 import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
+import { buzz } from './lessonFxHooks';
 
 /**
  * KONAN parle (fondateur 2026-12-14 : « c'est lui qui explique les leçons ») : le personnage à gauche,
@@ -70,15 +71,29 @@ function useCandle(uid: string): CandleSnapshot {
  * Fin de mini-leçon, le moment « film » : la bougie bleue au centre, son halo qui s'allume puis respire,
  * et la série du jour. Seulement transform et opacity (fluide sur les petits téléphones).
  */
-export const LessonFlame: React.FC<{ uid: string }> = ({ uid }) => {
+/**
+ * `igniteAfterMs` (fondateur 2026-12-25 : « la bougie doit s'allumer d'abord ») : la bougie arrive éteinte,
+ * puis s'allume à ce moment-là avec un éclat de lumière, et le téléphone vibre.
+ */
+export const LessonFlame: React.FC<{ uid: string; igniteAfterMs?: number }> = ({ uid, igniteAfterMs }) => {
   const candle = useCandle(uid);
   const level = candle.level > 0 ? candle.level : 1;
+  const [lit, setLit] = useState(!igniteAfterMs);
+  useEffect(() => {
+    if (!igniteAfterMs) return;
+    const t = window.setTimeout(() => {
+      setLit(true);
+      buzz([70, 40, 160]);
+    }, igniteAfterMs);
+    return () => window.clearTimeout(t);
+  }, [igniteAfterMs]);
   return (
     <div className="relative mx-auto flex h-[150px] w-[150px] items-center justify-center" aria-hidden="true">
-      <span className="k-flame-halo absolute inset-0 rounded-full" />
-      <span className="k-flame-ring absolute inset-3 rounded-full border-2 border-sky-300/60 dark:border-sky-300/40" />
+      {lit && <span className="k-flame-halo absolute inset-0 rounded-full" />}
+      {lit && <span className="k-flame-ring absolute inset-3 rounded-full border-2 border-sky-300/60 dark:border-sky-300/40" />}
+      {lit && igniteAfterMs ? <span className="kfx-ignite pointer-events-none absolute inset-4 z-[2] rounded-full" /> : null}
       <span className="k-flame-pop relative">
-        <CandleIcon level={level} size={92} />
+        <CandleIcon level={lit ? level : 0} size={92} />
       </span>
     </div>
   );

@@ -32,6 +32,20 @@ export function setMusicOn(on: boolean): void {
   changed();
 }
 
+// Vibrations (fondateur 2026-12-25) : bonnes réponses, séries, comptage des XP. Activées par défaut.
+const VIBRATE_KEY = 'konan_vibrate_on';
+let vibrateOn = read(VIBRATE_KEY);
+export function isVibrateOn(): boolean { return vibrateOn; }
+/** Le navigateur sait faire vibrer (Android) ; l'iPhone ne le permet pas aux sites. */
+export function canVibrate(): boolean {
+  return typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function';
+}
+export function setVibrateOn(on: boolean): void {
+  vibrateOn = on;
+  try { localStorage.setItem(VIBRATE_KEY, on ? '1' : '0'); } catch { /* stockage indisponible */ }
+  changed();
+}
+
 export function setSfxOn(on: boolean): void {
   sfxOn = on;
   try { localStorage.setItem(SFX_KEY, on ? '1' : '0'); } catch { /* stockage indisponible */ }

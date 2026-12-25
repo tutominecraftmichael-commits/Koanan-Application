@@ -289,7 +289,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const countMistake = () => {
     mistakesRef.current += 1;
     setMistakes(mistakesRef.current);
-    buzz([70, 40, 70]);
+    buzz([80, 50, 80]);
     try { soundFX.playWrong(); } catch { /* idem */ }
   };
   const onMatchMistake = () => {
@@ -310,7 +310,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
       bestStreakRef.current = Math.max(bestStreakRef.current, next);
       // L'éclair seulement à 5, 10, 15… d'affilée (fondateur 2026-12-25)
       if (ignite) bolt.fire(origin);
-      buzz(ignite ? [70, 40, 70, 40, 160] : next >= COMBO_FIRE ? [35, 30, 45] : 25);
+      buzz(ignite ? [90, 50, 90, 50, 220] : next >= COMBO_FIRE ? [50, 40, 60] : 45);
       try {
         soundFX.playCorrectCombo(next);
         if (ignite) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 260);

@@ -80,7 +80,11 @@ import { MatchPairsExercise } from './MatchPairsExercise';
 import { AskCommunityButton } from '../community/AskCommunity';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
 import { FullscreenReturnIcon, KonanSays, LessonFlame, LessonStreakLine } from './lessonUi';
-import { CelebrationBurst, COMBO_FIRE, CorrectSparks, CountUp, LessonFxStyles, LessonProgressBar, XpCounter } from './lessonFx';
+import { CelebrationBurst, COMBO_FIRE, CorrectSparks, CountUp, LessonFxStyles, LessonProgressBar, Reveal, XpCounter } from './lessonFx';
+
+/** Fin de mini-leçon : la bougie s'allume à 0,7 s, le bilan apparaît à 1,6 s (puis ses chiffres montent). */
+const CANDLE_IGNITE_MS = 700;
+const RESULTS_AFTER_MS = 1600;
 import { buzz, useBoltStrike } from './lessonFxHooks';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { KonanCalculatorDrawer } from '../../components/konan-calculator';
@@ -919,11 +923,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       if (clean) {
         // 5, 10, 15… d'affilée : l'éclair monte de la réponse à la barre ; le téléphone vibre (fort à ce moment-là)
         if (ignite) bolt.fire();
-        buzz(ignite ? [70, 40, 70, 40, 160] : nextStreak >= COMBO_FIRE ? [35, 30, 45] : 25);
+        buzz(ignite ? [90, 50, 90, 50, 220] : nextStreak >= COMBO_FIRE ? [50, 40, 60] : 45);
       }
     } else {
       setMistakeCount(prev => prev + 1);
-      buzz([70, 40, 70]);
+      buzz([80, 50, 80]);
       // Petit son « raté » (doux, descendant) pour que l'élève sache tout de suite que ce n'est pas la bonne réponse
       try {
         soundFX.playWrong();
@@ -2831,15 +2835,19 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         const isLastOfSession = activeItemIndex >= items.length - 1;
         return (
           // Design « aube » (lot 2, 2026-12-14) : le moment « film » de la fin de leçon, la flamme bleue s'allume
+          // Fondateur 2026-12-25 : d'abord la bougie s'allume (éclat, rayons, vibration), ENSUITE le bilan apparaît
+          // et ses chiffres montent (premier coup, XP, erreurs), le téléphone vibrant pendant le comptage.
           <div className="k-stagger space-y-5 pt-2">
             <LessonFxStyles />
             <div className="space-y-3 text-center">
-              {/* La récompense : la bougie s'allume dans une gerbe de rayons, puis les XP montent */}
               <div className="relative">
-                <CelebrationBurst />
-                <div className="relative z-[1]"><LessonFlame uid={userId} /></div>
+                <CelebrationBurst delayMs={CANDLE_IGNITE_MS} />
+                <div className="relative z-[1]"><LessonFlame uid={userId} igniteAfterMs={CANDLE_IGNITE_MS} /></div>
               </div>
-              <LessonStreakLine uid={userId} />
+              <Reveal afterMs={CANDLE_IGNITE_MS + 50}><LessonStreakLine uid={userId} /></Reveal>
+            </div>
+            <Reveal afterMs={RESULTS_AFTER_MS} className="k-stagger space-y-5">
+            <div className="space-y-3 text-center">
               <p className="flex items-center justify-center gap-1.5 text-[12px] font-black uppercase tracking-[0.09em] text-emerald-700 dark:text-emerald-300">
                 <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                 Leçon terminée{items.length > 1 ? ` · ${activeItemIndex + 1} sur ${items.length} de la séance` : ''}
@@ -2865,19 +2873,19 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
             {pointExercises.length > 0 && (
               <dl className="grid grid-cols-3 gap-2.5 text-center">
-                <div className="rounded-2xl border-2 border-emerald-500 bg-emerald-50 px-2 pb-2.5 pt-2 dark:border-emerald-400/60 dark:bg-emerald-400/10">
+                {/* Les 3 chiffres montent de 0 ; les cases tremblent et le téléphone vibre pendant le comptage */}
+                <div className={`${firstTry > 0 ? 'kfx-rumble' : ''} rounded-2xl border-2 border-emerald-500 bg-emerald-50 px-2 pb-2.5 pt-2 dark:border-emerald-400/60 dark:bg-emerald-400/10`}>
                   <dt className="text-[11.5px] font-black uppercase tracking-wide text-emerald-700 dark:text-emerald-300">Premier coup</dt>
-                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">{firstTry}/{pointExercises.length}</dd>
+                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white"><CountUp value={firstTry} />/{pointExercises.length}</dd>
                 </div>
                 {/* XP de la séance (vrais chiffres : barème de la séance moins 1 XP par erreur, rattrapage compris) : ils comptent pour la ligue */}
-                {/* La case tremble et le téléphone vibre pendant que les XP montent (CountUp) */}
                 <div className={`${sessionXp > 0 ? 'kfx-rumble' : ''} rounded-2xl border-2 border-amber-400 bg-amber-50 px-2 pb-2.5 pt-2 dark:border-amber-400/60 dark:bg-amber-400/10`}>
                   <dt className="text-[11.5px] font-black uppercase tracking-wide text-amber-700 dark:text-amber-300">XP</dt>
-                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">+<CountUp value={sessionXp} /></dd>
+                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">+<CountUp value={sessionXp} vibrate /></dd>
                 </div>
-                <div className={`rounded-2xl border-2 px-2 pb-2.5 pt-2 ${missedCount ? 'border-orange-400 bg-orange-50 dark:border-orange-400/60 dark:bg-orange-400/10' : 'border-slate-300 bg-white/60 dark:border-white/15 dark:bg-white/5'}`}>
+                <div className={`${missedCount > 0 ? 'kfx-rumble' : ''} rounded-2xl border-2 px-2 pb-2.5 pt-2 ${missedCount ? 'border-orange-400 bg-orange-50 dark:border-orange-400/60 dark:bg-orange-400/10' : 'border-slate-300 bg-white/60 dark:border-white/15 dark:bg-white/5'}`}>
                   <dt className={`text-[11.5px] font-black uppercase tracking-wide ${missedCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-500 dark:text-slate-400'}`}>Erreur{missedCount > 1 ? 's' : ''}</dt>
-                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">{missedCount}</dd>
+                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white"><CountUp value={missedCount} /></dd>
                 </div>
               </dl>
             )}
@@ -2922,6 +2930,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 {(!isLastOfSession || (currentItem.isLastPointOfChapter && !currentItem.isReview)) && <ArrowRight className="w-4 h-4" aria-hidden="true" />}
               </button>
             </div>
+            </Reveal>
           </div>
         );
       })()}
