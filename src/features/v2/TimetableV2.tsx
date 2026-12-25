@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { createPortal } from 'react-dom';
+import { BottomSheet, Layer } from './BottomSheet';
 import { BookOpen, Camera, ChevronRight, ClipboardList, MapPin, Plus, User, X, Trash2 } from 'lucide-react';
 import type { BurnoutPlan, ClassSlot, DayOfWeek, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
@@ -419,24 +419,6 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
  * Fenêtres posées directement sur la page (portail) : sur téléphone, dans la page de l'EDT, elles pouvaient
  * rester invisibles (page blanche à la place du choix « Un cours / Un devoir », 2026-12-10).
  */
-const Layer: React.FC<{ children: React.ReactNode }> = ({ children }) => (typeof document === 'undefined' ? <>{children}</> : createPortal(children, document.body));
-
-/** Petite feuille qui monte du bas (choix « Un cours / Un devoir », matière du devoir). */
-const BottomSheet: React.FC<{ title: string; onClose: () => void; children: React.ReactNode }> = ({ title, onClose, children }) => (
-  <Layer>
-  <div className="fixed inset-0 z-[80] flex items-end justify-center sm:items-center" role="dialog" aria-modal="true" aria-label={title}>
-    <button type="button" aria-label="Fermer" onClick={onClose} className="absolute inset-0 bg-slate-900/50 cursor-default" />
-    <div className="relative max-h-[85vh] w-full max-w-md overflow-y-auto rounded-t-2xl bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-xl dark:bg-slate-900 sm:rounded-2xl">
-      <div className="mb-3 flex items-center justify-between">
-        <h2 className="text-[17px] font-bold text-slate-900 dark:text-white">{title}</h2>
-        <button type="button" onClick={onClose} aria-label="Fermer" className="flex h-10 w-10 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer"><X className="h-5 w-5" /></button>
-      </div>
-      {children}
-    </div>
-  </div>
-  </Layer>
-);
-
 const SheetChoice: React.FC<{ icon: React.ReactNode; title: string; text: string; onClick: () => void }> = ({ icon, title, text, onClick }) => (
   <button type="button" onClick={onClick} className="flex w-full items-center gap-3 rounded-lg border border-slate-200 p-3.5 text-left hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 cursor-pointer">
     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200" aria-hidden="true">{icon}</span>

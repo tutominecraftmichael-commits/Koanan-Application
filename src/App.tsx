@@ -180,7 +180,7 @@ import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib
 import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 // Petit module (pas le sujet entier) : la pastille du chrono d'une épreuve en cours, visible partout
 import { RunningExamPill } from './features/exam/runningExam';
-import { daysUntil, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
+import { consumeFreeMock, daysUntil, freeMockAvailable, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
 import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
 import { setWorkRhythm } from './lib/studyChrono';
 import { requestEvening } from './lib/eveningProgramme';
@@ -283,6 +283,8 @@ export function App() {
     homework?: { subjectKey: string; id: string };
     /** Type du devoir (EDT) : interro 1 h, devoir 2 h, examen 4 h. */
     kind?: 'devoir' | 'interro' | 'examen';
+    /** Devoir blanc offert du mois (élève en Gratuit) : compté quand il est terminé. */
+    freeMock?: boolean;
   } | null>(null);
   const [isPresetModalOpen, setIsPresetModalOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
@@ -2933,20 +2935,33 @@ export function App() {
    * l'ancienne préparation). Mêmes règles d'accès : préparation = KONAN Pro/Plus ; en Terminale, les séries
    * de 30 questions (0 coût IA) sont gratuites.
    */
+  /**
+   * Accès au devoir blanc : 'open' (Pro/Plus, ou série de 30 questions en Terminale), 'gift' (le devoir blanc
+   * offert du mois, élève en Gratuit), 'pro' (réservé à KONAN Pro).
+   */
+  const mockAccessFor = (mode: MockMode, grade: CurriculumGradeLevel | null): 'open' | 'gift' | 'pro' => {
+    if (effectivePlanTier === 'pro' || effectivePlanTier === 'plus') return 'open';
+    if (mode !== 'qcm30') return 'pro';
+    if (grade && isTerminaleExamGrade(grade)) return 'open';
+    return freeMockAvailable(state.userAccount?.googleId || 'local_student') ? 'gift' : 'pro';
+  };
+
   const handleLaunchHomeworkMock = ({ card, hw, mode }: { card: SubjectCardModel; hw: HomeworkItem; mode: MockMode }) => {
     const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
     if (!grade) {
       showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil.', 6000);
       return;
     }
-    const isPaidPlan = effectivePlanTier === 'pro' || effectivePlanTier === 'plus';
-    if (!isPaidPlan && !(isTerminaleExamGrade(grade) && mode === 'qcm30')) {
+    const access = mockAccessFor(mode, grade);
+    if (access === 'pro') {
       showToast(mode === 'sujet2h'
         ? 'Le sujet complet, chronométré et corrigé par KONAN, fait partie de KONAN Pro.'
-        : 'Le devoir blanc fait partie de KONAN Pro.', 5500);
+        : 'Tu as déjà fait ton devoir blanc offert ce mois-ci. Les suivants sont dans KONAN Pro.', 5500);
       setIsPlansOpen(true);
       return;
     }
+    const freeMock = access === 'gift';
+    if (freeMock) showToast('Ton devoir blanc offert du mois. Les suivants sont dans KONAN Pro.', 4500);
     const today = localYmdOf(new Date());
     const label = homeworkTitle(hw.kind, card.title);
     const session = {
@@ -2975,6 +2990,7 @@ export function App() {
       gradeLevel: grade,
       homework: { subjectKey: card.key, id: hw.id },
       kind: hw.kind,
+      freeMock,
     });
     setActiveView('exam');
     soundFX.playCheckmarkPop();
@@ -2985,6 +3001,7 @@ export function App() {
     if (!exam.homework) return false;
     if (completed) {
       markMockDone(state.userAccount?.googleId || 'local_student', exam.homework.id, exam.mode);
+      if (exam.freeMock) consumeFreeMock(state.userAccount?.googleId || 'local_student');
       showToast(exam.mode === 'qcm30' ? 'Devoir blanc terminé. Revois tes erreurs : KONAN te les reposera.' : 'Devoir blanc corrigé. Bravo pour l’effort !', 5000);
     }
     setActiveExamSession(null);
@@ -3388,6 +3405,10 @@ export function App() {
                 }}
                 onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
                 onHomeworkMock={handleLaunchHomeworkMock}
+                mockBadge={(mode) => {
+                  const access = mockAccessFor(mode, canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)));
+                  return access === 'gift' ? 'Offert ce mois-ci' : access === 'pro' ? 'Pro' : null;
+                }}
                 subjects={state.subjects}
                 classSlots={state.classSlots}
                 onToast={(m) => showToast(m, 4000)}

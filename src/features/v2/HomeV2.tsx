@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { CalendarPlus, ChevronRight, MessageCircleQuestion, Play, Trophy } from 'lucide-react';
+import { CalendarPlus, ChevronRight, MessageCircleQuestion, Play, Plus, Trophy } from 'lucide-react';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { MathRenderer } from '../../components/common/MathRenderer';
@@ -7,8 +7,9 @@ import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
 import { readLastSubject, readLastVolet, rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { DailyQuestsCard } from './DailyQuests';
-import { savedDailyQuests, type QuestProgress } from '../../lib/dailyQuests';
-import { buildRevisionPlan, daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel, type HomeworkItem } from '../../lib/homework';
+import { savedDailyQuests, tomorrowPlanMode, type QuestProgress } from '../../lib/dailyQuests';
+import { answerWeekHomework, buildRevisionPlan, daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, shouldAskWeekHomework, whenLabel, type HomeworkItem } from '../../lib/homework';
+import { QuickHomeworkFlow } from './QuickHomework';
 import type { BurnoutPlan, ClassSlot, Subject } from '../../types';
 import { RhythmCard } from './RhythmCard';
 import { HomeHero } from './HomeHero';
@@ -84,8 +85,8 @@ function reviewTarget(card: SubjectCardModel): { volet: SubjectCardModel['tracks
   return point ? { volet: track.volet, pointId: point.id } : null;
 }
 
-/** Prochain devoir (aujourd'hui ou plus tard), le plus proche d'abord. */
-function useNextHomework(userId: string): HomeworkItem | null {
+/** Prochain devoir (aujourd'hui ou plus tard), le plus proche d'abord ; `ask` : question du dimanche à poser. */
+function useNextHomework(userId: string): { next: HomeworkItem | null; ask: boolean } {
   const [tick, setTick] = useState(0);
   useEffect(() => {
     const refresh = () => setTick((n) => n + 1);
@@ -98,19 +99,23 @@ function useNextHomework(userId: string): HomeworkItem | null {
   }, []);
   return useMemo(() => {
     const upcoming = listHomework(userId).filter((h) => daysUntil(h.date) >= 0).sort((a, b) => a.date.localeCompare(b.date));
-    return upcoming[0] || null;
+    return { next: upcoming[0] || null, ask: tomorrowPlanMode() && shouldAskWeekHomework(userId) };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userId, tick]);
 }
 
 export const HomeV2: React.FC<Props> = ({
-  userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, subjects, classSlots, onImportSchedule,
+  userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, onToast, subjects, classSlots, onImportSchedule,
   onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, planTier, openQuestKey, onQuestKeyConsumed,
 }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [key] = useState<string | null>(() => readLastSubject());
   const [profOpen, setProfOpen] = useState(false);
-  const homework = useNextHomework(userId);
+  const { next: homework, ask: askWeek } = useNextHomework(userId);
+  // « Pour demain » : noter un devoir sans quitter l'accueil
+  const quickHomework = tomorrowPlanMode() && Boolean(subjects && classSlots);
+  const [noting, setNoting] = useState(false);
+  const noteHomework = quickHomework ? () => setNoting(true) : onOpenSchedule;
 
   const card = useMemo(() => (cards ? pickCard(cards, key) : undefined), [cards, key]);
   // Volet sur lequel l'élève travaille (s'il lui reste des leçons), sinon le moins avancé
@@ -229,12 +234,34 @@ export const HomeV2: React.FC<Props> = ({
       <section className="k-card p-5" aria-label="Prochain devoir">
         <div className="flex items-center justify-between gap-3">
           <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">Prochain devoir</h2>
-          {onOpenSchedule && (
-            <button type="button" onClick={onOpenSchedule} className="text-[13px] font-bold text-blue-600 hover:underline dark:text-blue-300 cursor-pointer">
-              Mes devoirs
-            </button>
-          )}
+          <span className="flex items-center gap-3">
+            {quickHomework && homework && (
+              <button type="button" onClick={() => setNoting(true)} className="inline-flex items-center gap-1 text-[13px] font-bold text-blue-600 hover:underline dark:text-blue-300 cursor-pointer">
+                <Plus className="h-4 w-4" aria-hidden="true" /> Noter
+              </button>
+            )}
+            {onOpenSchedule && (
+              <button type="button" onClick={onOpenSchedule} className="text-[13px] font-bold text-blue-600 hover:underline dark:text-blue-300 cursor-pointer">
+                Mes devoirs
+              </button>
+            )}
+          </span>
         </div>
+        {/* Dimanche : une seule question, pour que KONAN connaisse les devoirs de la semaine */}
+        {askWeek && (
+          <div className="mt-3 rounded-2xl border border-blue-200 bg-blue-50/70 p-3.5 dark:border-blue-400/25 dark:bg-blue-500/10">
+            <p className="text-[15px] font-bold leading-snug text-slate-900 dark:text-white">Des devoirs ou des interros cette semaine{'\u00a0'}?</p>
+            <p className="mt-0.5 text-[13px] leading-snug text-slate-600 dark:text-slate-400">Dis-le à KONAN : il les prépare en premier, le soir d’avant.</p>
+            <div className="mt-3 grid grid-cols-2 gap-2">
+              <button type="button" onClick={() => setNoting(true)} className="min-h-[44px] rounded-xl bg-blue-600 text-[14px] font-bold text-white shadow-[0_3px_0_#1D4ED8] active:translate-y-[2px] active:shadow-[0_1px_0_#1D4ED8] cursor-pointer">
+                Oui, j’en ai
+              </button>
+              <button type="button" onClick={() => answerWeekHomework(userId)} className="k-tile min-h-[44px] rounded-xl text-[14px] font-bold cursor-pointer">
+                Non, rien
+              </button>
+            </div>
+          </div>
+        )}
         {homework ? (
           <button
             type="button"
@@ -258,18 +285,20 @@ export const HomeV2: React.FC<Props> = ({
             </span>
             <ChevronRight className="h-5 w-5 shrink-0 text-slate-400" aria-hidden="true" />
           </button>
-        ) : (
+        ) : askWeek ? null : (
           <button
             type="button"
-            onClick={onOpenSchedule}
-            disabled={!onOpenSchedule}
+            onClick={noteHomework}
+            disabled={!noteHomework}
             className="mt-3 flex w-full items-center gap-3 rounded-2xl border border-dashed border-blue-200 bg-blue-50/70 px-3.5 py-3 text-left cursor-pointer disabled:cursor-default dark:border-blue-400/25 dark:bg-blue-500/10"
           >
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-blue-600 shadow-sm dark:bg-white/10 dark:text-blue-300">
               <CalendarPlus className="h-5 w-5" aria-hidden="true" />
             </span>
             <span className="text-[13.5px] leading-snug text-slate-700 dark:text-slate-300">
-              Un devoir ou une interro à venir ? Note-le dans l’EDT : KONAN prépare ton plan de révision.
+              {quickHomework
+                ? 'Un devoir ou une interro à venir ? Note-le ici : KONAN le prépare en premier.'
+                : 'Un devoir ou une interro à venir ? Note-le dans l’EDT : KONAN prépare ton plan de révision.'}
             </span>
           </button>
         )}
@@ -301,6 +330,18 @@ export const HomeV2: React.FC<Props> = ({
           )}
         </div>
       ) : null}
+
+      {noting && subjects && classSlots && (
+        <QuickHomeworkFlow
+          userId={userId}
+          grade={grade}
+          cards={cards}
+          subjects={subjects}
+          classSlots={classSlots}
+          onClose={() => setNoting(false)}
+          onSaved={(_hw, message) => { setNoting(false); onToast?.(message); }}
+        />
+      )}
 
       {profOpen && (
         <TeacherPositionSheet
