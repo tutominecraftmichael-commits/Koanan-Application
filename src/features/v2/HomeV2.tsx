@@ -7,6 +7,7 @@ import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
 import { readLastSubject, readLastVolet, rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { DailyQuestsCard } from './DailyQuests';
+import type { QuestProgress } from '../../lib/dailyQuests';
 import { buildRevisionPlan, daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel, type HomeworkItem } from '../../lib/homework';
 import type { BurnoutPlan, ClassSlot, Subject } from '../../types';
 import { RhythmCard } from './RhythmCard';
@@ -66,6 +67,20 @@ function pickPoint(points: PointNode[]): PointNode | undefined {
     || [...points].filter((p) => p.status !== 'locked').sort((a, b) => (a.score ?? 0) - (b.score ?? 0))[0];
 }
 
+/**
+ * « Pour demain » : la mini-leçon à REVOIR dans une matière (fondateur, 2026-12-25 : revoir la dernière leçon
+ * faite en classe). Volet travaillé en dernier (sinon le premier positionné), chapitre où en est le prof,
+ * puis la leçon à faire dans ce chapitre (la prochaine, sinon la plus faible). null : prof pas encore indiqué.
+ */
+function reviewTarget(card: SubjectCardModel): { volet: SubjectCardModel['tracks'][number]['volet']; pointId: string } | null {
+  const last = readLastVolet(card.key);
+  const track = card.tracks.find((t) => t.positioned && t.volet === last) || card.tracks.find((t) => t.positioned);
+  if (!track) return null;
+  const chapter = track.chapters.find((c) => c.status === 'current') || [...track.chapters].reverse().find((c) => c.status === 'open' || c.status === 'done');
+  const point = chapter ? pickPoint(chapter.points) : undefined;
+  return point ? { volet: track.volet, pointId: point.id } : null;
+}
+
 /** Prochain devoir (aujourd'hui ou plus tard), le plus proche d'abord. */
 function useNextHomework(userId: string): HomeworkItem | null {
   const [tick, setTick] = useState(0);
@@ -119,6 +134,16 @@ export const HomeV2: React.FC<Props> = ({
   const launch = (pointId: string) => {
     rememberLastSubject(card.key);
     onLaunchLesson({ card, volet: track.volet, pointId });
+  };
+  // « Pour demain » : une ligne ouvre la page du devoir, ou directement la mini-leçon à revoir
+  const openQuest = (q: QuestProgress) => {
+    if (q.homework) { onOpenHomework?.(q.subjectKey, q.homework.id); return; }
+    const target = cards.find((c) => c.key === q.subjectKey);
+    if (!target) return;
+    const review = reviewTarget(target);
+    if (!review) { onOpenSubject(target.key); return; } // prof pas encore indiqué : la matière le demande
+    rememberLastSubject(target.key);
+    onLaunchLesson({ card: target, volet: review.volet, pointId: review.pointId });
   };
   const subjectLine = `${card.title}${card.tracks.length > 1 && track.positioned ? ` · ${track.name}` : ''}`;
   const started = Boolean(chapter?.points.some((p) => p.status === 'done'));
@@ -236,7 +261,7 @@ export const HomeV2: React.FC<Props> = ({
 
       {/* Programme du jour */}
       {subjects && classSlots && (
-        <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} rhythmPlan={rhythmPlan} onImportSchedule={onImportSchedule} onOpenHomework={onOpenHomework} />
+        <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} rhythmPlan={rhythmPlan} onImportSchedule={onImportSchedule} onOpenHomework={onOpenHomework} onOpenQuest={openQuest} />
       )}
 
       {/* Ligue et KONÉ : deux tuiles */}

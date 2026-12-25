@@ -174,7 +174,7 @@ const MatieresV2 = lazyView(loadMatieresV2);
 const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
-import { addQuestLesson, GOLD_EVENT } from './lib/questTime';
+import { addQuestLesson, GOLD_EVENT, setTomorrowPlanMode } from './lib/questTime';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
@@ -1327,6 +1327,9 @@ export function App() {
     }).catch(() => { if (alive) setIsAdminAccount(false); });
     return () => { alive = false; };
   }, [subscriptionAccount]);
+  // « Pour demain » (2026-12-25) : essai sur le compte administrateur (et sur l'ordinateur de développement)
+  // avant de l'allumer pour tout le monde
+  useEffect(() => { setTomorrowPlanMode(isAdminAccount || import.meta.env.DEV); }, [isAdminAccount]);
   const canOpenAdmin = isLocalAdminEnvironment() || isAdminAccount;
   // KONAN Plus seulement (choix du fondateur, 2026-11-24) : l'administrateur l'a en « Mode Plus », pas en « Mode Pro »
   const plusAccess = effectivePlanTier === 'plus';

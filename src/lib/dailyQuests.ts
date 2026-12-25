@@ -19,10 +19,11 @@ import type { SubjectCardModel } from './curriculum/mastery';
 import { matchSubjectToStemCurriculum } from './curriculum/curriculumMatcher';
 import { localYmd } from './curriculum/reviewMemory';
 import { getMinutesBySubject } from './studyChrono';
-import { GOLD_EVENT, QUEST_EVENT, questLessons } from './questTime';
+import { GOLD_EVENT, QUEST_EVENT, questLessons, tomorrowPlanMode } from './questTime';
 import { buildRevisionPlan, pruneHomeworkOutsideTimetable, questHomework, type HomeworkKind } from './homework';
+import { buildTomorrowPlan, classLoad, isHeavyDay, type TomorrowInput } from './tomorrowPlan';
 
-export { addQuestLesson, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT } from './questTime';
+export { addQuestLesson, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT, setTomorrowPlanMode, tomorrowPlanMode } from './questTime';
 
 /**
  * 2026-12-10 (fondateur) : ce sont des RÉVISIONS, pas un truc rapide → 4 à 7 mini-leçons par matière.
@@ -250,8 +251,9 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
 // Quêtes figées pour la journée, et progression
 // ---------------------------------------------------------------------------
 // v3 (2026-12-10) : quêtes de révision 4 à 7 mini-leçons ; v4 (même jour) : seulement les matières de l'EDT
-const DAY_KEY = (uid: string) => `konan_quests_v4_${uid}`;
-const SEEN_KEY = (uid: string) => `konan_quests_seen_v2_${uid}`;
+// « Pour demain » : quêtes gardées à part (on peut éteindre l'interrupteur sans mélanger les deux calculs)
+const DAY_KEY = (uid: string) => (tomorrowPlanMode() ? `konan_quests_tomorrow_v1_${uid}` : `konan_quests_v4_${uid}`);
+const SEEN_KEY = (uid: string) => (tomorrowPlanMode() ? `konan_quests_tomorrow_seen_v1_${uid}` : `konan_quests_seen_v2_${uid}`);
 
 function readJson<T>(key: string): T | null {
   try {
@@ -297,6 +299,8 @@ function sessionInput(uid: string, rhythm: BurnoutPlan | null | undefined, ymd: 
  * se compte en minutes, pas seulement en mini-leçons.
  */
 export function tonightWorkMinutes(uid: string, rhythm: BurnoutPlan | null | undefined, ymd: string = localYmd()): number | null {
+  // « Pour demain » : pas de minutes à remplir ni de leçon bloquée (mode libre)
+  if (tomorrowPlanMode()) return null;
   const s = sessionInput(uid, rhythm, ymd);
   if (!s) return null;
   const total = Math.round(s.workMinutes + s.catchUpMinutes);
@@ -316,6 +320,10 @@ export function predictEveningQuests(uid: string, cards: SubjectCardModel[], tim
   if (!cards.length) return [];
   const classDays = classDaysByCard(cards, timetable.subjects, timetable.classSlots, timetable.grade);
   const now = localYmd();
+  if (tomorrowPlanMode()) {
+    const homework = homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, ymd);
+    return buildTomorrowPlan(tomorrowInput(uid, cards, timetable, ymd, classDays, homework, now)).quests;
+  }
   return buildDailyQuests({
     today: ymd,
     cards,
@@ -343,6 +351,7 @@ export function getDailyQuests(
     setTimeout(() => pruneHomeworkOutsideTimetable(uid, keep), 0);
   }
   const homework = homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, today);
+  if (tomorrowPlanMode()) return getTomorrowQuests(uid, cards, timetable, today, classDays, homework);
   const session = sessionInput(uid, timetable.rhythm, today);
   // Rythme modifié ou rattrapage ajouté : le programme du soir est recalculé
   const context = `${questContext(cards, classDays, timetable.grade)}|${rhythmContext(timetable.rhythm, session)}`;
@@ -377,6 +386,58 @@ export function getDailyQuests(
     day.quests = day.quests.map((q) => {
       const old = savedToday.quests.find((o) => o.subjectKey === q.subjectKey);
       return old && (chests[q.subjectKey] || questLessons(uid, q.subjectKey, today) > 0) ? { ...q, target: old.target } : q;
+    });
+  }
+  if (day.quests.length) writeJson(DAY_KEY(uid), day);
+  return day;
+}
+
+/** Données du calcul « Pour demain » pour la soirée `ymd`. */
+function tomorrowInput(
+  uid: string,
+  cards: SubjectCardModel[],
+  timetable: QuestTimetable,
+  ymd: string,
+  classDays: Record<string, number[]>,
+  homework: NonNullable<QuestInput['homework']>,
+  now: string,
+): TomorrowInput {
+  return {
+    today: ymd,
+    cards,
+    classDays,
+    heavy: isHeavyDay(classLoad(timetable.classSlots, ymd), timetable.rhythm?.heavyDays, ymd),
+    weights: weightsOf(cards, timetable.grade),
+    homework,
+    minutes14: getMinutesBySubject(uid, 14, now),
+    seed: uid,
+  };
+}
+
+/**
+ * Quête « Pour demain » du jour : calculée une fois, puis gardée. Recalculée si la classe, les matières,
+ * l'emploi du temps, la charge de la journée ou les devoirs changent ; une matière déjà commencée garde
+ * sa taille (la barre ne recule pas).
+ */
+function getTomorrowQuests(
+  uid: string,
+  cards: SubjectCardModel[],
+  timetable: QuestTimetable,
+  today: string,
+  classDays: Record<string, number[]>,
+  homework: NonNullable<QuestInput['homework']>,
+): QuestDay | null {
+  const input = tomorrowInput(uid, cards, timetable, today, classDays, homework, today);
+  const context = `${questContext(cards, classDays, timetable.grade)}|${input.heavy ? 'lourd' : 'leger'}|${homework.map((h) => `${h.id}@${h.date}`).join(',')}`;
+  const saved = readJson<QuestDay>(DAY_KEY(uid));
+  const savedToday = saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length ? saved : null;
+  if (savedToday && (savedToday.context === context || !cards.length)) return savedToday;
+  if (!cards.length) return null;
+  const day: QuestDay = { ...buildTomorrowPlan(input), context };
+  if (savedToday) {
+    day.quests = day.quests.map((q) => {
+      const old = savedToday.quests.find((o) => o.subjectKey === q.subjectKey);
+      return old && questLessons(uid, q.subjectKey, today) > 0 ? { ...q, target: old.target } : q;
     });
   }
   if (day.quests.length) writeJson(DAY_KEY(uid), day);
