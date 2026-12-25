@@ -11,11 +11,16 @@
 // est gardé au moment où il est chargé. Un cours ouvert une fois reste donc disponible sans Internet.
 // Les fichiers /assets/ ne changent jamais de contenu : ils sont gardés d'une version à l'autre.
 
-const SW_VERSION = 'v-2026-11-25-01';
+const SW_VERSION = 'v-2026-12-25-01';
 const SHELL_CACHE = 'konan-shell-v1';   // page d'accueil, icônes, petits fichiers fixes (rafraîchis à chaque version)
 const ASSETS_CACHE = 'konan-assets-v1'; // morceaux de l'application et cours (nom unique par contenu)
-const KEEP_CACHES = [SHELL_CACHE, ASSETS_CACHE];
+// Voix des explications animées (2026-12-25) : nom unique par texte dit, donc jamais périmées ;
+// gardées d'une version à l'autre (comme les cours), les moins récemment écoutées partent d'abord.
+const VOICES_CACHE = 'konan-voices-v1';
+const KEEP_CACHES = [SHELL_CACHE, ASSETS_CACHE, VOICES_CACHE];
 const MAX_ASSETS = 400; // au-delà, les plus anciens morceaux sont oubliés
+// Voix + minutages gardés au plus (≈ 600 phrases ≈ 20 mini-leçons ≈ 12 Mo) : place limitée sur les petits téléphones
+const MAX_VOICE_FILES = 1200;
 const SHELL_FILES = [
   '/', '/manifest.json', '/konan-splash.js', '/favicon.svg', '/favicon.png',
   '/icons/konan-icon-192.png', '/icons/konan-icon-512.png', '/icons/apple-touch-icon.png',
@@ -85,6 +90,34 @@ async function trimAssets() {
   for (let i = 0; i < keys.length - MAX_ASSETS; i++) await cache.delete(keys[i]);
 }
 
+/** Garde au plus MAX_VOICE_FILES voix (vérifié toutes les 25 voix gardées, et à chaque nouvelle version). */
+let voicePuts = 0;
+async function trimVoices(force = false) {
+  if (!force && ++voicePuts % 25 !== 0) return;
+  const cache = await caches.open(VOICES_CACHE);
+  const keys = await cache.keys();
+  for (let i = 0; i < keys.length - MAX_VOICE_FILES; i++) await cache.delete(keys[i]);
+}
+
+/**
+ * Une voix (ou son minutage) : la copie gardée d'abord, sinon le réseau, puis gardée.
+ * Seules les réponses ENTIÈRES (200) sont gardées : une réponse par morceaux (206) ne peut pas l'être.
+ */
+async function voiceResponse(event, request) {
+  const cache = await caches.open(VOICES_CACHE);
+  const cached = await cache.match(request, { ignoreVary: true });
+  if (cached) {
+    // Remise en fin de liste : une voix réécoutée est gardée plus longtemps
+    event.waitUntil(cache.put(request, cached.clone()).catch(() => {}));
+    return cached;
+  }
+  const res = await fetch(request);
+  if (res.status === 200 && cacheable(res)) {
+    event.waitUntil(cache.put(request, res.clone()).then(() => trimVoices()).catch(() => {}));
+  }
+  return res;
+}
+
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(precacheShell().catch(() => {}));
@@ -96,6 +129,7 @@ self.addEventListener('activate', (event) => {
     caches.keys()
       .then((names) => Promise.all(names.filter((name) => !KEEP_CACHES.includes(name)).map((name) => caches.delete(name))))
       .then(() => trimAssets())
+      .then(() => trimVoices(true))
       .catch(() => {})
       .then(() => self.clients.claim())
   );
@@ -197,6 +231,13 @@ self.addEventListener('fetch', (event) => {
         );
       }
     })());
+    return;
+  }
+
+  if (url.pathname.startsWith('/explainer-audio/')) {
+    // Lecture par morceaux (ancienne version de l'appli) : laissée au réseau
+    if (request.headers.has('range')) return;
+    event.respondWith(voiceResponse(event, request).catch(() => Response.error()));
     return;
   }
 

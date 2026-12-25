@@ -87,6 +87,67 @@ export function loadTimings(audioSrc: string): Promise<VoiceTimings | null> {
   return p;
 }
 
+/**
+ * Voix hors connexion (fondateur, 2026-12-25 : « est-ce que la voix marche sans connexion ? »).
+ * Avant : l'élément <audio> lisait l'adresse du fichier lui-même, PAR MORCEAUX (en-tête Range, réponse 206) ;
+ * une réponse par morceaux ne peut pas être gardée par le Service Worker → la voix n'était jamais disponible
+ * hors ligne. Maintenant chaque phrase est téléchargée EN ENTIER par fetch (réponse 200, gardée par le
+ * Service Worker dans « konan-voices-… », qui survit aux mises à jour), puis lue depuis une adresse locale (blob:).
+ * Toute la mini-leçon est téléchargée dès son ouverture : la voix ne coupe plus entre deux phrases sur un
+ * réseau lent, et la leçon écoutée une fois marche ensuite sans Internet.
+ */
+const voiceUrls = new Map<string, Promise<string | null>>();
+/** Leçon dont les voix sont en mémoire (les autres sont libérées). */
+let voiceLesson = '';
+
+/** « /explainer-audio/<leçon>/<fichier> » → <leçon>. */
+function lessonOfPath(src: string): string {
+  return src.split('/')[2] || '';
+}
+
+/** Adresse locale de la voix (null : pas de fichier, ou hors ligne sans copie gardée). */
+export function voiceUrl(src: string): Promise<string | null> {
+  let p = voiceUrls.get(src);
+  if (!p) {
+    p = fetch(src)
+      .then((r) => (r.ok && !(r.headers.get('content-type') || '').includes('text/html') ? r.blob() : null))
+      .then((b) => (b && b.size > 0 ? URL.createObjectURL(b) : null))
+      .catch(() => null);
+    voiceUrls.set(src, p);
+    // Échec (hors ligne, fichier pas encore fait) : on pourra réessayer plus tard.
+    p.then((url) => {
+      if (!url && voiceUrls.get(src) === p) voiceUrls.delete(src);
+    });
+  }
+  return p;
+}
+
+function releaseVoices(keepLesson: string) {
+  for (const [src, p] of voiceUrls) {
+    if (lessonOfPath(src) === keepLesson) continue;
+    voiceUrls.delete(src);
+    p.then((url) => url && URL.revokeObjectURL(url));
+  }
+}
+
+/** Télécharge toutes les voix (et leurs minutages) de la leçon, deux à la fois, dans l'ordre des scènes. */
+export function preloadVoices<S>(def: ExplainerDef<S>): void {
+  if (typeof window === 'undefined' || typeof fetch === 'undefined') return;
+  if (voiceLesson !== def.id) {
+    releaseVoices(def.id);
+    voiceLesson = def.id;
+  }
+  const srcs = allLines(def).map((l) => audioPath(def.id, l));
+  let i = 0;
+  const next = (): Promise<void> => {
+    if (i >= srcs.length || voiceLesson !== def.id) return Promise.resolve();
+    const src = srcs[i++];
+    return Promise.all([voiceUrl(src), loadTimings(src)]).then(next);
+  };
+  next();
+  next();
+}
+
 /** Petits silences au début et à la fin des fichiers de voix (s). */
 const LEAD_S = 0.15;
 const TAIL_S = 0.35;
@@ -137,10 +198,18 @@ export function playLine(src: string | null, fallbackMs: number, onEnd: () => vo
       if (audio) audio.onerror = null;
       if (!done) startTimer();
     };
-    audio.src = src;
-    audio.currentTime = 0;
-    audio.play().catch(() => {
-      if (!done && mode !== 'timer') startTimer();
+    const player = audio;
+    voiceUrl(src).then((url) => {
+      if (done) return;
+      if (!url) {
+        startTimer();
+        return;
+      }
+      player.src = url;
+      player.currentTime = 0;
+      player.play().catch(() => {
+        if (!done && mode !== 'timer') startTimer();
+      });
     });
   }
   const progress = () => {
