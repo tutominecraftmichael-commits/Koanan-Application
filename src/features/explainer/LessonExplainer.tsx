@@ -9,7 +9,7 @@ import { ExplainerPlayer, type ExplainerResult } from './ExplainerPlayer';
 import { loadExplainer } from './registry';
 import type { ExplainerDef } from './types';
 
-export default function LessonExplainer({ pointId, onFinish }: { pointId: string; onFinish: (result: ExplainerResult | null) => void }) {
+export default function LessonExplainer({ pointId, onFinish, xp }: { pointId: string; onFinish: (result: ExplainerResult | null) => void; xp?: number }) {
   const [def, setDef] = useState<ExplainerDef<unknown> | null>(null);
 
   useEffect(() => {
@@ -34,5 +34,5 @@ export default function LessonExplainer({ pointId, onFinish }: { pointId: string
       </div>
     );
   }
-  return <ExplainerPlayer def={def} autoStart onDone={onFinish} />;
+  return <ExplainerPlayer def={def} autoStart onDone={onFinish} xp={xp} />;
 }

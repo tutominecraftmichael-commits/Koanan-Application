@@ -109,7 +109,7 @@ const ArcLayer: React.FC<{ width: number }> = ({ width }) => (
  * `combo` ≥ 3 : bleu électrique qui coule, lueur, éclairs qui crépitent autour, éclair blanc et secousse
  * au moment où elle s'allume (puis à 6, 9…).
  */
-export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: 'blue' | 'orange'; combo?: number }> = ({ done, total, tone = 'blue', combo = 0 }) => {
+export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: 'blue' | 'orange'; combo?: number; onDark?: boolean }> = ({ done, total, tone = 'blue', combo = 0, onDark = false }) => {
   const pct = Math.min(100, Math.max(0, (done / Math.max(1, total)) * 100));
   const shown = Math.max(pct, pct > 0 ? 6 : 0);
   const fire = combo >= COMBO_FIRE;
@@ -135,7 +135,11 @@ export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: '
     <div ref={wrapRef} data-kfx-bar="" data-kfx-pct={shown / 100} className="relative flex-1">
       {fire && <span aria-hidden="true" className="kfx-glow pointer-events-none absolute -inset-1.5 rounded-full bg-cyan-400/45 blur-[7px] dark:bg-cyan-400/35" />}
       <div
-        className={`relative h-3.5 overflow-hidden rounded-full ${fire ? 'bg-sky-100 ring-2 ring-cyan-400 dark:bg-cyan-400/15 dark:ring-cyan-300/80' : 'bg-slate-200 dark:bg-white/10'}`}
+        className={`relative h-3.5 overflow-hidden rounded-full ${
+          onDark
+            ? fire ? 'bg-cyan-400/15 ring-2 ring-cyan-300/80' : 'bg-white/15'
+            : fire ? 'bg-sky-100 ring-2 ring-cyan-400 dark:bg-cyan-400/15 dark:ring-cyan-300/80' : 'bg-slate-200 dark:bg-white/10'
+        }`}
         role="progressbar"
         aria-valuemin={0}
         aria-valuemax={total}
@@ -160,7 +164,7 @@ export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: '
  * XP de la séance pendant la leçon : chaque erreur le fait trembler en rouge et fait s'envoler « −1 XP »
  * (fondateur : « on sent même pas qu'on a retranché »).
  */
-export const XpCounter: React.FC<{ xp: number; mistakes: number }> = ({ xp, mistakes }) => {
+export const XpCounter: React.FC<{ xp: number; mistakes: number; onDark?: boolean }> = ({ xp, mistakes, onDark = false }) => {
   const prev = useRef(mistakes);
   const [floats, setFloats] = useState<{ id: number; n: number }[]>([]);
   const [hit, setHit] = useState(0);
@@ -182,7 +186,9 @@ export const XpCounter: React.FC<{ xp: number; mistakes: number }> = ({ xp, mist
       <span
         key={hit}
         className={`${hit ? 'kfx-shake' : ''} inline-flex items-center gap-0.5 rounded-full px-2 py-0.5 font-display text-[13px] font-black tabular-nums transition-colors ${
-          red
+          onDark
+            ? red ? 'bg-red-500/25 text-red-100 ring-1 ring-red-400/50' : 'bg-slate-950/50 text-amber-300 ring-1 ring-amber-400/40'
+            : red
             ? 'bg-red-100 text-red-700 ring-1 ring-red-300 dark:bg-red-500/20 dark:text-red-200 dark:ring-red-400/40'
             : 'bg-amber-50 text-amber-700 ring-1 ring-amber-200 dark:bg-amber-400/10 dark:text-amber-300 dark:ring-amber-400/30'
         }`}

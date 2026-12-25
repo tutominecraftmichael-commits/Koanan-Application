@@ -2256,6 +2256,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <LessonExplainer
           key={`explainer-${currentPoint.id}`}
           pointId={currentPoint.id}
+          xp={sessionXp}
           onFinish={(result) => {
             if (!result) {
               // Explication introuvable (réseau) : la leçon classique prend le relais
@@ -2266,10 +2267,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             // l'animation). On ne remontre ni fiche, ni questions, ni « Exercice type devoir » : validation directe.
             markExplainerSeen(userId, currentPoint.id);
             explainerScoreRef.current = { pointId: currentPoint.id, firstTry: result.firstTry, total: result.total };
-            const misses = result.total - result.firstTry;
+            // Toutes les erreurs de l'explication (rattrapage, chaque liaison fausse) : 1 XP chacune, comme dans la leçon
+            const misses = result.mistakes ?? result.total - result.firstTry;
             setTotalExercisesAnswered((n) => n + result.total);
             setTotalFirstTryCorrect((n) => n + result.firstTry);
             if (misses > 0) setMistakeCount((n) => n + misses);
+            if (result.bestStreak) setBestStreak((b) => Math.max(b, result.bestStreak ?? 0));
             devoirDoneRef.current.add(currentPoint.id);
             finishMiniLesson();
           }}
