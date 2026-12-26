@@ -27,6 +27,10 @@ const LOADERS: Record<string, Loader> = {
   seconde_c_physique_ch3_p1_equilibre_deux_forces_types: () => import('./lessons/twoForces').then((m) => m.twoForcesExplainer),
   seconde_c_physique_ch9_p1_conducteur_ohmique_loi_ohm_associations: () => import('./lessons/ohmLaw').then((m) => m.ohmLawExplainer),
   seconde_c_physique_ch9_p2_dipoles_non_lineaires_diodes_lampe: () => import('./lessons/diodes').then((m) => m.diodesExplainer),
+  // Mini-leçons ciblées (fondateur, 2026-12-26 : seulement celles où il faut VOIR une expérience ou un phénomène).
+  terminale_c_physique_l04_champs_g_e_p03: () => import('./lessons/projectile').then((m) => m.projectileExplainer),
+  terminale_c_physique_l04_champs_g_e_p05: () => import('./lessons/chargedParticle').then((m) => m.chargedParticleExplainer),
+  terminale_c_physique_l05_oscillations_p03: () => import('./lessons/oscillator').then((m) => m.oscillatorExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
