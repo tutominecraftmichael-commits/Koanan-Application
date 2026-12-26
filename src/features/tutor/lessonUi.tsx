@@ -10,15 +10,29 @@ import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/
 import { CandleIcon } from '../v2/CandleIcon';
 import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
 import { buzz } from './lessonFxHooks';
+import type { MascotReaction } from '../../lib/mascotMotion';
+import { soundFX } from '../../lib/audioEffects';
+import { deLabel } from '../../lib/frenchText';
 
 /**
  * KONAN parle (fondateur 2026-12-14 : « c'est lui qui explique les leçons ») : le personnage à gauche,
  * sa phrase dans une bulle dont la pointe va vers lui. La pose change selon le moment (explique, réfléchit, bien joué…).
  */
-export const KonanSays: React.FC<{ pose: KonanMascotPose; size?: number; children: React.ReactNode; className?: string }> = ({ pose, size = 78, children, className = '' }) => (
-  <div className={`flex items-end gap-2 ${className}`}>
+export const KonanSays: React.FC<{
+  pose: KonanMascotPose; size?: number; children: React.ReactNode; className?: string;
+  /** Réaction de KONAN (saut, fête, mine penchée), rejouée à chaque changement de `reactKey`. */
+  react?: MascotReaction | null; reactKey?: number | string;
+  /** Petit mot d'encouragement au-dessus de KONAN (« Déjà la moitié ! »). */
+  cheer?: string | null;
+}> = ({ pose, size = 78, children, className = '', react = null, reactKey, cheer = null }) => (
+  <div className={`relative flex items-end gap-2 ${className}`}>
+    {cheer && (
+      <span key={cheer} className="k-pop absolute -top-3 left-0 z-[3] rounded-full bg-amber-400 px-2.5 py-1 font-display text-[12.5px] font-black text-amber-950 shadow-[0_3px_0_#D97706]">
+        {cheer}
+      </span>
+    )}
     <span className="shrink-0 -mb-1">
-      <KonanMascot pose={pose} size={size} />
+      <KonanMascot pose={pose} size={size} react={react} reactKey={reactKey} />
     </span>
     <div className="relative mb-3 min-w-0 flex-1 rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 shadow-[0_4px_14px_rgba(37,99,235,0.08)] dark:border-white/10 dark:bg-slate-900">
       <span
@@ -84,6 +98,8 @@ export const LessonFlame: React.FC<{ uid: string; igniteAfterMs?: number }> = ({
     const t = window.setTimeout(() => {
       setLit(true);
       buzz([70, 40, 160]);
+      // Petite fanfare quand la bougie s'allume (fondateur 2026-12-26 : « une vraie mini-fanfare à la fin »)
+      try { soundFX.playLessonFanfare(); } catch { /* le son ne bloque jamais la fin */ }
     }, igniteAfterMs);
     return () => window.clearTimeout(t);
   }, [igniteAfterMs]);
@@ -95,6 +111,40 @@ export const LessonFlame: React.FC<{ uid: string; igniteAfterMs?: number }> = ({
       <span className="k-flame-pop relative">
         <CandleIcon level={lit ? level : 0} size={92} />
       </span>
+    </div>
+  );
+};
+
+// Astuces vraies et courtes, montrées pendant le chargement d'une leçon
+const LOADING_TIPS = [
+  'Une mini-leçon par jour suffit pour garder ta bougie allumée.',
+  'Répondre de mémoire, sans regarder la fiche, aide à mieux retenir.',
+  '5 bonnes réponses d’affilée et ta barre devient électrique.',
+  'Tes erreurs reviennent à la fin : c’est ta deuxième chance.',
+  'Revoir une leçon quelques jours plus tard, c’est le secret pour ne pas oublier.',
+  'Chaque erreur coûte 1 XP : prends le temps de lire la question.',
+];
+
+/**
+ * Chargement d'une leçon (fondateur 2026-12-26 : avant, une phrase seule sur un écran vide,
+ * « Chargement du programme officiel de Assurance… »). KONAN réfléchit, trois points sautent, une astuce.
+ */
+export const LessonLoading: React.FC<{ label?: string }> = ({ label = '' }) => {
+  const [tip] = useState(() => LOADING_TIPS[Math.floor(Math.random() * LOADING_TIPS.length)]);
+  return (
+    <div className="mx-auto flex min-h-[70vh] max-w-sm flex-col items-center justify-center px-4 py-10 text-center" role="status" aria-live="polite">
+      <KonanMascot pose="notes" size={112} still />
+      <p className="mt-4 font-display text-[19px] font-black text-slate-900 dark:text-white">
+        Je prépare ta leçon{label ? ' ' : ''}{label && <span className="whitespace-nowrap">{deLabel(label)}</span>}
+      </p>
+      <span className="mt-3 flex items-center gap-1.5" aria-hidden="true">
+        {[0, 1, 2].map((i) => (
+          <span key={i} className="k-dot h-2.5 w-2.5 rounded-full bg-blue-500" style={{ animationDelay: `${i * 0.16}s` }} />
+        ))}
+      </span>
+      <p className="mt-5 rounded-2xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-[14px] font-semibold leading-snug text-amber-900 dark:border-amber-400/25 dark:bg-amber-400/10 dark:text-amber-100">
+        <span className="mr-1 font-black uppercase tracking-wide text-[11.5px] text-amber-700 dark:text-amber-300">Astuce</span> {tip}
+      </p>
     </div>
   );
 };

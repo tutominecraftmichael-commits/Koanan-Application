@@ -8,6 +8,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, Clock } from 'lucide-react';
 import { ChaptersInProgressNote } from '../../components/common/ChaptersInProgressNote';
 import { matchSubjectToStemCurriculum, tryResolveGradeLevel } from '../../lib/curriculum/curriculumMatcher';
+import { deLabel } from '../../lib/frenchText';
 import { semesterFromSubjectName } from '../../lib/exam/examPrepRules';
 
 export interface ExamChapterPickerProps {
@@ -99,7 +100,7 @@ export const ExamChapterPicker: React.FC<ExamChapterPickerProps> = ({ subjectNam
   };
 
   if (groups === null) {
-    return <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Je cherche les chapitres de {subjectName}…</p>;
+    return <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Je cherche les chapitres {deLabel(subjectName)}…</p>;
   }
 
   if (!groups.length) {

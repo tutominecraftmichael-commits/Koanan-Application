@@ -19,6 +19,7 @@ import { getDisplayAvatar } from '../../lib/avatar';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import { Badge } from '../ui/Badge';
 import { KonanCube } from '../common/KonanCube';
+import { useMascotCheer } from '../../lib/useMascotCheer';
 import { useLanguage, t } from '../../lib/i18n';
 import { formatNotificationTime } from '../../lib/utils';
 import { soundFX } from '../../lib/audioEffects';
@@ -373,6 +374,8 @@ export const Navbar: React.FC<NavbarProps> = ({
   leagueDivision = null,
 }) => {
   const [lang] = useLanguage();
+  // KONAN de l'en-tête : il fait la fête quand une leçon vient d'être validée (fondateur 2026-12-26)
+  const { ref: logoMascotRef } = useMascotCheer<HTMLDivElement>();
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
   const [showAdminModal, setShowAdminModal] = useState<boolean>(false);
   const [adminPasswordInput, setAdminPasswordInput] = useState<string>('');
@@ -630,7 +633,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     <KonanCube size={38} showStars={false} glow={true} />
                   </div>
                 ) : (
-                  <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full p-[1.5px] bg-gradient-to-tr from-sky-400 via-blue-500 to-sky-400 shadow-md shadow-sky-500/25 group-hover:scale-105 transition-transform duration-200 shrink-0 flex items-center justify-center overflow-hidden">
+                  <div ref={logoMascotRef} className="w-8 h-8 sm:w-10 sm:h-10 rounded-full p-[1.5px] bg-gradient-to-tr from-sky-400 via-blue-500 to-sky-400 shadow-md shadow-sky-500/25 group-hover:scale-105 transition-transform duration-200 shrink-0 flex items-center justify-center overflow-hidden">
                     <img
                       src="/konan-logo.png"
                       alt="Logo Officiel KONAN"

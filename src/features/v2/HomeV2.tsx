@@ -1,8 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { CalendarPlus, ChevronRight, MessageCircleQuestion, Play, Plus, Trophy } from 'lucide-react';
+import { CalendarPlus, ChevronRight, MessageCircleQuestion, Plus, Trophy } from 'lucide-react';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
-import type { PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
-import { MathRenderer } from '../../components/common/MathRenderer';
+import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
 import { readLastSubject, readLastVolet, rememberLastSubject, useSubjectCards } from './useSubjectCards';
@@ -13,7 +12,8 @@ import { QuickHomeworkFlow } from './QuickHomework';
 import type { BurnoutPlan, ClassSlot, Subject } from '../../types';
 import { RhythmCard } from './RhythmCard';
 import { HomeHero } from './HomeHero';
-import { SubjectTile } from './SubjectGlyph';
+import { pickPoint, resumeTargetOf } from './resumeTarget';
+import { ResumeCard } from './ResumeCard';
 import { IconTile } from '../onboarding/burnout/ui';
 import { DailyCheckIn } from '../checkin/DailyCheckIn';
 import { isSnowSeason, SnowCap } from '../../components/konan-holiday-event/HolidaySnow';
@@ -57,18 +57,6 @@ interface Props {
   /** Notification « Pour demain » touchée : matière dont la mini-leçon s'ouvre tout de suite */
   openQuestKey?: string | null;
   onQuestKeyConsumed?: () => void;
-}
-
-/** Matière affichée à l'accueil : la dernière travaillée, sinon la première qui a une leçon à faire. */
-function pickCard(cards: SubjectCardModel[], key: string | null): SubjectCardModel | undefined {
-  return cards.find((c) => c.key === key) || cards.find((c) => c.next) || cards[0];
-}
-
-/** Leçon à faire dans le chapitre : la prochaine nouvelle, sinon une ouverte, sinon la plus faible. */
-function pickPoint(points: PointNode[]): PointNode | undefined {
-  return points.find((p) => p.status === 'next')
-    || points.find((p) => p.status === 'open' && p.score === null)
-    || [...points].filter((p) => p.status !== 'locked').sort((a, b) => (a.score ?? 0) - (b.score ?? 0))[0];
 }
 
 /**
@@ -117,14 +105,10 @@ export const HomeV2: React.FC<Props> = ({
   const [noting, setNoting] = useState(false);
   const noteHomework = quickHomework ? () => setNoting(true) : onOpenSchedule;
 
-  const card = useMemo(() => (cards ? pickCard(cards, key) : undefined), [cards, key]);
-  // Volet sur lequel l'élève travaille (s'il lui reste des leçons), sinon le moins avancé
-  const lastVolet = card ? readLastVolet(card.key) : null;
-  const track = card
-    ? card.tracks.find((t) => t.volet === lastVolet && t.next) || card.tracks.find((t) => t.volet === card.next?.volet) || card.tracks.find((t) => !t.positioned) || card.tracks[0]
-    : undefined;
-  const chapter = track ? track.chapters.find((c) => c.status === 'current') || track.chapters.find((c) => c.status === 'open') || track.chapters[track.chapters.length - 1] : undefined;
-  const point = chapter ? pickPoint(chapter.points) : undefined;
+  // Leçon à reprendre : volet travaillé en dernier (s'il lui reste des leçons), sinon le moins avancé (resumeTarget.ts)
+  const target = useMemo(() => (cards ? resumeTargetOf(cards, key) : null), [cards, key]);
+  const card = target?.card;
+  const track = target?.track;
   const firstName = (studentName || '').trim().split(/\s+/)[0];
   const homeworkCard = homework && cards ? cards.find((c) => c.key === homework.subjectKey) : undefined;
   const readiness = useMemo(() => {
@@ -160,15 +144,12 @@ export const HomeV2: React.FC<Props> = ({
   }
   if (failed) return <Notice title="Connexion trop faible" text="Les cours n'ont pas pu être chargés. Vérifie ta connexion puis reviens ici." />;
   if (!cards) return <ListSkeleton />;
-  if (!card || !track) return <Notice title="Cours en préparation" text="Les cours guidés de ta classe arrivent bientôt sur KONAN." />;
+  if (!target || !card || !track) return <Notice title="Cours en préparation" text="Les cours guidés de ta classe arrivent bientôt sur KONAN." />;
 
   const launch = (pointId: string) => {
     rememberLastSubject(card.key);
     onLaunchLesson({ card, volet: track.volet, pointId });
   };
-  const subjectLine = `${card.title}${card.tracks.length > 1 && track.positioned ? ` · ${track.name}` : ''}`;
-  const started = Boolean(chapter?.points.some((p) => p.status === 'done'));
-
   return (
     <div className="k-stagger mx-auto w-full max-w-xl space-y-4">
       {/* Ciel de l'heure, bonjour, bougie du jour et peluche KONAN */}
@@ -177,58 +158,24 @@ export const HomeV2: React.FC<Props> = ({
       {/* Ton rythme : indice du jour, séances ratées, rattrapage */}
       {rhythmPlan && <RhythmCard userId={userId} plan={rhythmPlan} />}
 
-      {/* À travailler maintenant */}
-      <section className="k-card p-5" aria-label="À travailler maintenant">
-        <div className="flex items-center gap-3.5">
-          <SubjectTile glyph={card.glyph} color={card.color} size={54} />
-          <div className="min-w-0">
-            <p className="k-label">À travailler maintenant</p>
-            <p className="mt-0.5 line-clamp-2 font-display text-[19px] font-black leading-tight text-slate-900 dark:text-white">{subjectLine}</p>
-          </div>
-        </div>
-        {track.positioned && chapter ? (
-          <>
-            <p className="mt-4 text-[12.5px] font-bold text-slate-500 dark:text-slate-400">Chapitre {chapter.number}</p>
-            <h2 className="mt-0.5 font-display text-[21px] font-extrabold leading-snug text-slate-900 dark:text-white">
-              <MathRenderer text={chapter.title} />
-            </h2>
-            {point && (
-              <p className="mt-1.5 text-[14px] leading-snug text-slate-600 dark:text-slate-300">
-                Leçon {point.index + 1} sur {chapter.points.length} · <MathRenderer text={point.title} />
-              </p>
-            )}
-            <div className="mt-4 flex items-center gap-3">
-              <div className="k-bar flex-1" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={chapter.percent} aria-label="Maîtrise du chapitre">
-                {chapter.percent > 0 && <i style={{ width: `${chapter.percent}%`, background: card.color }} />}
-              </div>
-              <span className="shrink-0 font-display text-[15px] font-black tabular-nums" style={{ color: card.color }}>{chapter.percent} %</span>
-            </div>
-            {point ? (
-              <button type="button" onClick={() => launch(point.id)} className="k-btn relative mt-5">
-                {isSnowSeason() && <SnowCap height={17} overhang={6} bumps={8} className="inset-x-1" drips={[20, 56, 80]} />}
-                <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />
-                {started ? 'Continuer la leçon' : 'Commencer la leçon'}
-              </button>
-            ) : null}
-            <button
-              type="button"
-              onClick={() => onOpenSubject(card.key)}
-              className="mt-3 w-full py-1.5 text-[14px] font-bold text-blue-600 hover:underline dark:text-blue-300 cursor-pointer"
-            >
-              Voir toutes les leçons du chapitre
-            </button>
-          </>
-        ) : (
-          <>
-            <p className="mt-4 text-[14.5px] leading-relaxed text-slate-700 dark:text-slate-300">
-              Ton prof en est à quel chapitre ? Réponds une fois : KONAN ouvre les chapitres déjà vus en classe.
-            </p>
-            <button type="button" onClick={() => setProfOpen(true)} className="k-btn mt-5">
-              Répondre
-            </button>
-          </>
+      {/* À reprendre (fondateur 2026-12-26) : la carte partagée avec « Mes matières », un seul gros bouton */}
+      <ResumeCard
+        target={target}
+        label="À travailler maintenant"
+        ctaLabel={target.started ? 'Continuer la leçon' : 'C’est parti !'}
+        onLaunch={launch}
+        onAskProf={() => setProfOpen(true)}
+        buttonDecor={isSnowSeason() ? <SnowCap height={17} overhang={6} bumps={8} className="inset-x-1" drips={[20, 56, 80]} /> : null}
+        footer={(
+          <button
+            type="button"
+            onClick={() => onOpenSubject(card.key)}
+            className="mt-3 w-full py-1.5 text-[14px] font-bold text-blue-600 hover:underline dark:text-blue-300 cursor-pointer"
+          >
+            Voir toutes les leçons du chapitre
+          </button>
         )}
-      </section>
+      />
 
       {/* Prochain devoir */}
       <section className="k-card p-5" aria-label="Prochain devoir">

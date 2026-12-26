@@ -28,6 +28,7 @@ import { soundFX } from '../../lib/audioEffects';
 import { LITERARY_EXAM_SUBJECTS } from '../../lib/exam/examPrepRules';
 import { type ChartKind } from './SujetChart';
 import { ExamPaper, ExamTimerPill, SujetReady } from './ExamPaper';
+import { deLabel } from '../../lib/frenchText';
 import { writeRunningExam, type RunningExam } from './runningExam';
 
 export interface ExamSujetViewProps {
@@ -431,7 +432,7 @@ const ExamSujetViewInner: React.FC<ExamSujetViewProps> = ({ userId: _userId, ses
       <div className="max-w-md mx-auto py-14 px-4 text-center space-y-4">
         {busy ? (
           <>
-            <p className="text-base font-black text-slate-900 dark:text-white">Ton sujet de {subjectName}</p>
+            <p className="text-base font-black text-slate-900 dark:text-white">Ton sujet {deLabel(subjectName)}</p>
             <WaitingKonan
               steps={SUJET_STEPS}
               note={retrying ? 'Le premier essai n’a pas abouti : je recommence, ne quitte pas cette page.' : 'Environ 2 minutes (un peu plus pour un examen) : je rédige un sujet complet, puis je relis tout avant de te le donner.'}

@@ -614,6 +614,92 @@ class SoundFX {
       // Safe fail
     }
   }
+
+  /**
+   * Toucher une réponse (fondateur 2026-12-26) : un « pop » rond et discret, comme une touche qu'on enfonce.
+   */
+  public playTap() {
+    if (this.isMuted) return;
+    try {
+      const ctx = this.getContext();
+      if (!ctx) return;
+      this.safelyResume(ctx);
+      const out = this.outputChain(ctx, 3200, 0.9, 600);
+      const now = ctx.currentTime + 0.005;
+      const osc = ctx.createOscillator();
+      const g = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(620, now);
+      osc.frequency.exponentialRampToValueAtTime(340, now + 0.07);
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.linearRampToValueAtTime(0.2, now + 0.006);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + 0.09);
+      osc.connect(g);
+      g.connect(out);
+      osc.onended = () => { try { osc.disconnect(); g.disconnect(); } catch { /* déjà déconnecté */ } };
+      osc.start(now);
+      osc.stop(now + 0.11);
+    } catch {
+      // Safe fail
+    }
+  }
+
+  /**
+   * Fin de mini-leçon (fondateur 2026-12-26 : « une vraie mini-fanfare claire ») : quatre notes qui montent
+   * (do, mi, sol, do aigu) puis un accord brillant qui sonne, et un scintillement. Environ 1,4 s.
+   */
+  public playLessonFanfare() {
+    if (this.isMuted) return;
+    try {
+      const ctx = this.getContext();
+      if (!ctx) return;
+      this.safelyResume(ctx);
+      const out = this.outputChain(ctx, 8000, 0.85, 2400);
+      const now = ctx.currentTime + 0.01;
+      const run = [523.25, 659.25, 783.99, 1046.5];
+      run.forEach((f, i) => this.bellTone(ctx, out, { freq: f, start: now + i * 0.09, dur: 0.24, gain: 0.17, type: 'triangle', partials: [1, 0.3, 0.1] }));
+      const chordAt = now + run.length * 0.09 + 0.02;
+      [1046.5, 1318.51, 1567.98].forEach((f, i) => this.bellTone(ctx, out, { freq: f, start: chordAt + i * 0.012, dur: 1.05, gain: 0.13, partials: [1, 0.35, 0.12] }));
+      this.bellTone(ctx, out, { freq: 2093.0, start: chordAt + 0.12, dur: 0.5, gain: 0.05 });
+      this.bellTone(ctx, out, { freq: 2637.02, start: chordAt + 0.24, dur: 0.4, gain: 0.035 });
+    } catch {
+      // Safe fail
+    }
+  }
+
+  /**
+   * Téléphones (Android Chrome, appli installée, iPhone) : le son ne démarre qu'après un geste de l'élève.
+   * Au premier toucher, on réveille le moteur audio et on joue un silence d'une image (déblocage iOS) ;
+   * à chaque toucher suivant, on le relance s'il s'est endormi (appel, appli en arrière-plan).
+   * Avant (fondateur 2026-12-26 : « l'appli est muette »), le moteur pouvait rester endormi.
+   */
+  public installUnlock() {
+    if (typeof window === 'undefined' || this.unlockInstalled) return;
+    this.unlockInstalled = true;
+    const wake = () => {
+      if (this.isMuted) return;
+      const ctx = this.getContext();
+      if (!ctx) return;
+      if (ctx.state !== 'running') this.safelyResume(ctx);
+      if (!this.unlocked) {
+        this.unlocked = true;
+        try {
+          const buf = ctx.createBuffer(1, 1, 22050);
+          const src = ctx.createBufferSource();
+          src.buffer = buf;
+          src.connect(ctx.destination);
+          src.start(0);
+        } catch { /* déjà débloqué */ }
+      }
+    };
+    for (const ev of ['pointerdown', 'touchend', 'keydown']) {
+      window.addEventListener(ev, wake, { capture: true, passive: true });
+    }
+  }
+  private unlockInstalled = false;
+  private unlocked = false;
 }
 
 export const soundFX = new SoundFX();
+// Le moteur audio se réveille au premier toucher de l'élève (voir installUnlock)
+soundFX.installUnlock();

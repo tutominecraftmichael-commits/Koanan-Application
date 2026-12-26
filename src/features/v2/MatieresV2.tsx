@@ -5,7 +5,10 @@ import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curricu
 import { MathRenderer } from '../../components/common/MathRenderer';
 import { consumeLessonJustCompleted, justCompletedIds } from '../../lib/curriculum/lessonCelebration';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
-import { rememberLastSubject, useSubjectCards } from './useSubjectCards';
+import { readLastSubject, rememberLastSubject, useSubjectCards } from './useSubjectCards';
+import { resumeTargetOf } from './resumeTarget';
+import { ResumeCard } from './ResumeCard';
+import { cleanChapterTitle } from '../tutor/lessonCrumbs';
 import { UnlockTestView } from './UnlockTestView';
 import { HomeworkView } from './HomeworkView';
 import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, requestOpenHomework, takeOpenHomework, whenLabel, type HomeworkItem, type MockMode } from '../../lib/homework';
@@ -79,6 +82,8 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   const unlockDone = useRef(false);
   const afterUnlock = useRef<(() => void) | null>(null);
   const upcoming = useUpcomingHomework(userId);
+  // « À reprendre » (fondateur 2026-12-26) : la même leçon que l'accueil, lancée en un geste
+  const resume = useMemo(() => (cards ? resumeTargetOf(cards, readLastSubject()) : null), [cards]);
 
   // « Révisions » (2026-12-14, remplace « Mes erreurs ») : questions à revoir aujourd'hui ; la série s'ouvre
   // dans EveningPracticeHost (même série que le programme du jour), le compteur se met à jour à la fermeture
@@ -176,12 +181,25 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             {classLabel && <p className="mt-0.5 text-[13.5px] text-slate-600 dark:text-slate-400">Programme officiel · {classLabel}</p>}
           </header>
 
+          {resume && (
+            <div className="mb-4">
+              <ResumeCard
+                target={resume}
+                onLaunch={(pointId) => {
+                  rememberLastSubject(resume.card.key);
+                  onLaunchLesson({ card: resume.card, volet: resume.track.volet, pointId });
+                }}
+                onAskProf={() => setProfSheetKey(resume.card.key)}
+              />
+            </div>
+          )}
+
           <div className="mb-4 grid grid-cols-2 gap-3">
             {/* « Révisions » : tes erreurs + ce qu'il est temps de revoir (fondateur, 2026-12-14 ; avant « Mes erreurs ») */}
             <button
               type="button"
               onClick={openRevision}
-              className="k-card flex items-center gap-3 p-3.5 text-left cursor-pointer"
+              className="k-card k-press flex items-center gap-3 p-3.5 text-left cursor-pointer"
             >
               <IconTile tone="rose" icon={RotateCcw} size={42} />
               <span className="min-w-0">
@@ -194,7 +212,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             <button
               type="button"
               onClick={() => setStats('all')}
-              className="k-card flex items-center gap-3 p-3.5 text-left cursor-pointer"
+              className="k-card k-press flex items-center gap-3 p-3.5 text-left cursor-pointer"
             >
               <IconTile tone="blue" icon={BarChart3} size={42} />
               <span className="min-w-0">
@@ -206,7 +224,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
 
           <ul className="space-y-2.5">
             {cards.map((card) => (
-              <li key={card.key} className="k-card relative flex items-stretch">
+              <li key={card.key} className="k-card k-press relative flex items-stretch">
                 <button
                   type="button"
                   onClick={() => setSelectedKey(card.key)}
@@ -214,13 +232,14 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                 >
                   <SubjectTile glyph={card.glyph} color={card.color} size={50} />
                   <span className="min-w-0 flex-1">
-                    <span className="flex items-baseline justify-between gap-2">
-                      <span className="truncate font-display text-[17px] font-black text-slate-900 dark:text-white">{card.title}</span>
+                    {/* Nom complet de la matière, sur 2 lignes s'il le faut (fondateur 2026-12-26 : plus de « … ») */}
+                    <span className="flex items-start justify-between gap-2">
+                      <span className="min-w-0 line-clamp-2 break-words font-display text-[17px] font-black leading-tight text-slate-900 dark:text-white">{card.title}</span>
                       <span className="shrink-0 font-display text-[14px] font-black tabular-nums dark:brightness-150" style={{ color: card.color }}>{card.percent} %</span>
                     </span>
                     <span className="mt-0.5 block truncate text-[13px] text-slate-600 dark:text-slate-400">
                       {card.next
-                        ? <>Ch. {card.next.chapterNumber} · <MathRenderer text={card.next.chapterTitle} /></>
+                        ? <>Ch. {card.next.chapterNumber} · <MathRenderer text={cleanChapterTitle(card.next.chapterTitle, card.next.chapterNumber)} /></>
                         : card.started
                           ? card.positioned ? 'Programme parcouru · révise quand tu veux' : 'Un volet attend ta réponse'
                           : 'Ton prof en est à quel chapitre ? Réponds pour commencer'}
@@ -468,7 +487,7 @@ const SubjectMap: React.FC<{
                       Chapitre {c.number}{current ? ' · en cours' : ''}
                     </span>
                     <span className={`mt-0.5 block font-display text-[16px] font-extrabold leading-snug ${locked ? 'text-slate-500 dark:text-slate-500' : 'text-slate-900 dark:text-white'}`}>
-                      <MathRenderer text={c.title} />
+                      <MathRenderer text={cleanChapterTitle(c.title, c.number)} />
                     </span>
                     {!locked && (
                       <span className="mt-2 flex items-center gap-2.5">

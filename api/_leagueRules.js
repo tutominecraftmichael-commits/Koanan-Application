@@ -48,11 +48,12 @@ export const MAX_DAY_LESSON_XP = 600;
 // Mini-leçon de la carte : 4 à 12 XP selon le score réel (réussies du premier coup), × la bougie (1, 2 ou 3)
 export const MINI_LESSON_XP_MIN = 4;
 export const MINI_LESSON_XP_MAX = 12;
-const MIN_SECONDS_PER_STEP = 3;
+// Seuil anti-robot de la mini-leçon (avant 3 s : trop strict pour un élève qui connaît son cours)
+const MIN_SECONDS_PER_STEP = 1;
 // Test de déblocage d'un chapitre (KONAN V2, lot C)
 export const UNLOCK_MIN_QUESTIONS = 5;
 export const UNLOCK_MAX_QUESTIONS = 20;
-const MIN_SECONDS_PER_UNLOCK_QUESTION = 4;
+const MIN_SECONDS_PER_UNLOCK_QUESTION = 1.5;
 export const MAX_UNLOCKS_PER_DAY = 10;
 const DAY_MS = 24 * 60 * 60 * 1000;
 const WEEK_MS = 7 * DAY_MS;
@@ -248,7 +249,11 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       const seconds = Number(e.seconds);
       if (!/^[a-z0-9_:\-]{2,60}$/i.test(subjectKey) || !pointId) { reject('mini-leçon inconnue'); continue; }
       if (!Number.isFinite(total) || total < 2 || total > 40 || !Number.isFinite(firstTry) || firstTry < 0 || firstTry > total) { reject('score invalide'); continue; }
-      if (!Number.isFinite(seconds) || seconds < total * MIN_SECONDS_PER_STEP || seconds > 6 * 60 * 60) { reject('durée impossible'); continue; }
+      if (!Number.isFinite(seconds) || seconds < 0) { reject('durée invalide'); continue; }
+      // Fondateur 2026-12-26 : jamais de refus pour un élève rapide (« durée impossible » après un 6/6 décourageait).
+      // Moins d'1 s par étape (robot) : la mini-leçon compte (bougie), avec le minimum d'XP, sans rien dire.
+      // Leçon laissée ouverte longtemps (> 6 h) : elle compte normalement.
+      const tooFast = seconds < total * MIN_SECONDS_PER_STEP;
       // La bougie s'allume d'abord : le multiplicateur compte la matière de cette mini-leçon
       lightCandle(player, subjectKey, at);
       addSubjectLesson(subjectKey);
@@ -260,7 +265,9 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       // Même mini-leçon refaite le même jour : bougie seulement.
       const base = e.inSession || !firstTimeToday
         ? 0
-        : MINI_LESSON_XP_MIN + Math.round(((MINI_LESSON_XP_MAX - MINI_LESSON_XP_MIN) * firstTry) / total);
+        : tooFast
+          ? MINI_LESSON_XP_MIN
+          : MINI_LESSON_XP_MIN + Math.round(((MINI_LESSON_XP_MAX - MINI_LESSON_XP_MIN) * firstTry) / total);
       xp = Math.min(base * multiplier, dayRoom());
       player.dayXp = (Number(player.dayXp) || 0) + xp;
       lessonsCounted += 1;
@@ -274,7 +281,9 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       if (!/^[a-z0-9_:\-]{2,60}$/i.test(subjectKey) || !chapterId) { reject('chapitre inconnu'); continue; }
       if (!Number.isFinite(total) || total < UNLOCK_MIN_QUESTIONS || total > UNLOCK_MAX_QUESTIONS
         || !Number.isFinite(correct) || correct > total || correct * 5 < total * 4) { reject('test non réussi'); continue; }
-      if (!Number.isFinite(seconds) || seconds < total * MIN_SECONDS_PER_UNLOCK_QUESTION || seconds > 2 * 60 * 60) { reject('durée impossible'); continue; }
+      if (!Number.isFinite(seconds) || seconds < 0) { reject('durée invalide'); continue; }
+      // Trop rapide (robot) : le chapitre se débloque quand même, sans XP ; jamais de message (fondateur 2026-12-26)
+      const unlockTooFast = seconds < total * MIN_SECONDS_PER_UNLOCK_QUESTION;
       if (Number(e.amount) !== correct) { reject('XP du test incorrects'); continue; }
       const dayUnlocks = player.unlockDay === day ? Number(player.dayUnlocks) || 0 : 0;
       if (dayUnlocks >= MAX_UNLOCKS_PER_DAY) { reject('trop de tests dans la journée'); continue; }
@@ -283,7 +292,7 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       const tag = `${subjectKey}|${chapterId}`;
       const unlocks = Array.isArray(player.unlocks) ? player.unlocks.filter((u) => u !== tag) : [];
       player.unlocks = [...unlocks, tag].slice(-300);
-      xp = Math.min(correct, dayRoom());
+      xp = unlockTooFast ? 0 : Math.min(correct, dayRoom());
       player.dayXp = (Number(player.dayXp) || 0) + xp;
     } else if (e.kind === 'series') {
       const lvl = SERIES_LEVELS.find((l) => l.level === Number(e.level));

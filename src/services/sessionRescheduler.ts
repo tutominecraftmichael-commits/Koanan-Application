@@ -5,6 +5,7 @@ import type {
   DayOfWeek 
 } from '../types';
 import { parseTimeToMinutes, minutesToTimeString, isNonAcademicSubject, stripWeekAnnotations, normalizeSubjectKey } from '../lib/utils';
+import { deLabel } from '../lib/frenchText';
 import { withoutPausedExamPrep } from '../lib/featureFlags';
 
 export interface RescheduleResult {
@@ -466,7 +467,7 @@ export function evaluateDailyCatchup(
             notifRattrapageEnvoyee: false,
             rescheduledReason: isExamSession
               ? `🎯 Préparation ${subjectName} • Ratée à ${originalStart} ➔ Replacée à ${freeSlot.startTime}`
-              : `Séance de ${subjectName} • Ratée à ${originalStart} ➔ Replacée à ${freeSlot.startTime}`,
+              : `Séance ${deLabel(subjectName)} • Ratée à ${originalStart} ➔ Replacée à ${freeSlot.startTime}`,
           };
 
           updatedSessions[sessionIndex] = adaptedSession;

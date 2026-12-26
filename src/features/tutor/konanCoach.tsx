@@ -23,51 +23,51 @@ export interface CoachMessage {
   action?: string;
 }
 
-// Ton sobre (KONAN sérieux, 2026-12-12) : des consignes claires, sans mascotte qui boude ni qui saute
+// Fondateur 2026-12-26 : KONAN redevient chaleureux et joueur (fin de la règle « plus sérieux » du 12 décembre)
 const LINES: Record<CoachKind, { pose: KonanMascotPose; texts: string[]; action?: string }> = {
   idle: {
     pose: 'sad',
-    action: 'Reprendre',
+    action: 'Je suis là !',
     texts: [
-      'Tu n’as pas répondu depuis un moment. Le chrono est en pause.',
-      'Pas de réponse depuis quelques minutes : reprends quand tu es prêt.',
+      'Tu es toujours là ? Je garde ta place, le chrono est en pause.',
+      'Petite pause ? Ta leçon t’attend, on continue ensemble quand tu veux.',
     ],
   },
   idle_long: {
     pose: 'sad_watch',
-    action: 'Reprendre',
+    action: 'On reprend !',
     texts: [
-      'La leçon est en pause. Tu reprendras à cette question.',
-      'Leçon en pause depuis un moment. Ta place est gardée.',
+      'Leçon en pause. On reprend pile à cette question.',
+      'Je t’attends ici, ta place est gardée.',
     ],
   },
   random: {
     pose: 'whoa',
     texts: [
-      'Tu réponds très vite. Lis la question en entier avant de choisir.',
-      'Prends le temps de lire : une réponse réfléchie compte plus qu’une réponse rapide.',
+      'Doucement ! Lis la question jusqu’au bout, tu vas trouver.',
+      'Pas si vite : une réponse réfléchie, c’est moins d’erreurs et plus d’XP.',
     ],
   },
   struggle: {
     pose: 'encourage',
     texts: [
-      'Cette notion est difficile. Relis la fiche du cours avant la question suivante.',
-      'Plusieurs erreurs de suite : relis l’explication, puis réessaie calmement.',
+      'Cette notion est coriace. Relis l’explication : tu vas l’avoir !',
+      'Pas grave, tout le monde bloque parfois. Relis la fiche et réessaie.',
     ],
   },
   streak: {
     pose: 'jump',
-    texts: ['Bonne série de réponses.'],
+    texts: ['Quelle série !'],
   },
   back: {
     pose: 'wave',
     texts: [
-      'Tu reprends ta leçon là où tu l’avais laissée.',
+      'Te revoilà ! On reprend là où tu t’étais arrêté.',
     ],
   },
   here: {
     pose: 'jump',
-    texts: ['On reprend.'],
+    texts: ['C’est reparti !'],
   },
 };
 const pickLine = (kind: CoachKind, last: React.MutableRefObject<Record<string, number>>): CoachMessage => {
@@ -213,7 +213,7 @@ export const KonanCoachBubble: React.FC<{ message: CoachMessage | null; onDismis
         className="pointer-events-auto w-full max-w-md flex items-start gap-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 shadow-lg px-3 py-3"
         onClick={(e) => { if ((e.target as HTMLElement).closest('button')) return; onDismiss(); }}
       >
-        <span className="shrink-0 self-end -mb-1"><KonanMascot pose={message.pose} size={52} /></span>
+        <span className="shrink-0 self-end -mb-1"><KonanMascot pose={message.pose} size={52} react={message.kind === 'here' || message.kind === 'back' ? 'hop' : message.kind === 'struggle' ? 'nod' : null} reactKey={message.text} /></span>
         <div className="flex-1 min-w-0 space-y-2">
           <p className="text-[14px] font-medium text-slate-900 dark:text-white leading-snug">{message.text}</p>
           {message.action && (
