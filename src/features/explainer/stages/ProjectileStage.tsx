@@ -460,9 +460,9 @@ export const ProjectileStage: React.FC<StageProps<ProjectileState>> = ({ state, 
               <Label x={S_PT.x} y={OY - 30} text="symétrie" color="#475569" fs={8.5} />
               <VelArrow f={KICK} t={0} />
               <VelArrow f={KICK} t={KICK.T} />
-              <VecName x={OX + 44} y={OY - 40} name="v" idx="0" color={GREEN} fs={12} />
-              <rect x={P_PT.x + 22} y={OY + 6} width={26} height={24} rx={6} fill="#FFFFFF" opacity={0.92} />
-              <VecName x={P_PT.x + 34} y={OY + 25} name="v" idx="p" color={GREEN} fs={12} />
+              <VecName x={OX + 24} y={OY - 40} name="v" idx="0" color={GREEN} fs={12} />
+              <rect x={P_PT.x - 34} y={OY + 6} width={26} height={24} rx={6} fill="#FFFFFF" opacity={0.92} />
+              <VecName x={P_PT.x - 22} y={OY + 25} name="v" idx="p" color={GREEN} fs={12} />
               <Tag x={P_PT.x - 30} y={OY - 50} text="même valeur v₀" color={RED} fs={9.5} />
             </g>
           )}
