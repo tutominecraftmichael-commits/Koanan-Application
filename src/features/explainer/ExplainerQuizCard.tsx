@@ -11,7 +11,7 @@ import { CorrectSparks } from '../tutor/lessonFx';
 
 interface Props {
   quiz: ExplainerQuiz;
-  /** Appelé dès que l'élève a répondu (ou fini de relier), avec le bouton touché (départ de l'éclair). */
+  /** Appelé dès que l'élève a répondu (ou fini de relier), avec le bouton touché. */
   onAnswered: (correct: boolean, origin?: HTMLElement | null) => void;
   /** « Relier » : chaque liaison fausse (−1 XP tout de suite, la série retombe à 0). */
   onMistake?: () => void;

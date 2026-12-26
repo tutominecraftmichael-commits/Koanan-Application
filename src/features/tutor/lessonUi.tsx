@@ -119,7 +119,7 @@ export const LessonFlame: React.FC<{ uid: string; igniteAfterMs?: number }> = ({
 const LOADING_TIPS = [
   'Une mini-leçon par jour suffit pour garder ta bougie allumée.',
   'Répondre de mémoire, sans regarder la fiche, aide à mieux retenir.',
-  '5 bonnes réponses d’affilée et ta barre devient électrique.',
+  '3 bonnes réponses d’affilée : COMBO ! Ta barre devient dorée.',
   'Tes erreurs reviennent à la fin : c’est ta deuxième chance.',
   'Revoir une leçon quelques jours plus tard, c’est le secret pour ne pas oublier.',
   'Chaque erreur coûte 1 XP : prends le temps de lire la question.',

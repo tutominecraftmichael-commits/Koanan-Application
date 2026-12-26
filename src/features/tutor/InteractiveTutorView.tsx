@@ -21,6 +21,8 @@ import {
   Mic,
   HelpCircle,
   Gamepad2,
+  Target,
+  Timer,
   X
 } from 'lucide-react';
 import type { TutorContext } from '../../services/tutorApi';
@@ -84,17 +86,19 @@ import { chapterCrumb, cleanChapterTitle, subjectCrumb } from './lessonCrumbs';
 import { deLabel } from '../../lib/frenchText';
 import { isSfxOn } from '../../lib/soundSettings';
 import { cheerMascots } from '../../lib/mascotMotion';
-import { CelebrationBurst, COMBO_FIRE, CorrectSparks, CountUp, LessonFxStyles, LessonProgressBar, Reveal } from './lessonFx';
+import { CelebrationBurst, COMBO_MIN, CorrectSparks, CountUp, isComboCheer, LessonFxStyles, LessonProgressBar, Reveal } from './lessonFx';
 
 /** Fin de mini-leçon : la bougie s'allume à 0,7 s, le bilan apparaît à 1,6 s (puis ses chiffres montent). */
 // Phrases de la correction et de la deuxième chance (fondateur 2026-12-26 : « fun, motivant », jamais froid)
 const CORRECT_LINES = ['Bien joué !', 'Impeccable !', 'Exact !', 'Bravo !', 'Parfait !', 'Tu gères !'];
-const STREAK_LINES = ['Électrique !', 'Inarrêtable !', 'Quelle série !'];
+const STREAK_LINES = ['En feu !', 'Inarrêtable !', 'Quelle série !'];
 const WRONG_LINES = ['Presque !', 'Pas tout à fait !', 'Oups, presque !'];
 const SECOND_CHANCE_LINES = ['Pas grave, on la refait ensemble !', 'Allez, celle-là tu l’as !', 'Cette fois, c’est la bonne !'];
+/** Durée en « 1:35 » (carte « Vitesse » du bilan). */
+const formatMinSec = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, Math.round(s)) % 60).padStart(2, '0')}`;
 const CANDLE_IGNITE_MS = 700;
 const RESULTS_AFTER_MS = 1600;
-import { buzz, useBoltStrike } from './lessonFxHooks';
+import { buzz } from './lessonFxHooks';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { KonanCalculatorDrawer } from '../../components/konan-calculator';
 
@@ -491,8 +495,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    * fausse a retiré 1 XP.
    */
   const [flawedIndices, setFlawedIndices] = useState<number[]>([]);
-  // Éclair bleu qui part de la réponse juste et monte frapper la barre (lessonFx.tsx)
-  const bolt = useBoltStrike();
   // Sons coupés dans les Paramètres : on le dit UNE seule fois, en texte (jamais d'icône de son sur l'écran)
   const [sfxHint] = useState(() => {
     if (isSfxOn()) return false;
@@ -540,6 +542,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const [showQuitConfirm, setShowQuitConfirm] = useState<boolean>(false);
   // Début de la mini-leçon en cours (durée envoyée au serveur avec le score)
   const pointStartedAtRef = useRef<number>(Date.now());
+  // Durée de la mini-leçon qui vient d'être validée : carte « Vitesse » du bilan (fondateur 2026-12-26)
+  const [pointSeconds, setPointSeconds] = useState<number>(0);
 
   /**
    * Prépare la révision du jour : les questions dues dans ce volet (3 pour 25 min, 4 pour 45 min, 5 au-delà),
@@ -931,18 +935,18 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       if (phase === 'learning' && clean) {
         setTotalFirstTryCorrect(prev => prev + 1);
       }
-      const ignite = nextStreak >= COMBO_FIRE && nextStreak % COMBO_FIRE === 0;
+      // Combo (fondateur 2026-12-26) : badge « COMBO ×3 » et barre dorée à 3 d'affilée ; fête à 5, 10, 15
+      const comboStart = nextStreak === COMBO_MIN;
+      const cheer = isComboCheer(nextStreak);
       try {
-        // La note monte avec la série ; à 5, 10, 15… un carillon en plus (la barre passe en bleu électrique)
+        // La note monte avec la série ; carillon quand le combo démarre et à 5, 10, 15…
         soundFX.playCorrectCombo(nextStreak);
-        if (ignite) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 260);
+        if (comboStart || cheer) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 120);
       } catch {
         // Safe fail
       }
       if (clean) {
-        // 5, 10, 15… d'affilée : l'éclair monte de la réponse à la barre ; le téléphone vibre (fort à ce moment-là)
-        if (ignite) bolt.fire();
-        buzz(ignite ? [90, 50, 90, 50, 220] : nextStreak >= COMBO_FIRE ? [50, 40, 60] : 45);
+        buzz(cheer ? [90, 50, 90, 50, 220] : comboStart ? [60, 40, 90] : nextStreak >= COMBO_MIN ? [50, 40, 60] : 45);
       }
     } else {
       setMistakeCount(prev => prev + 1);
@@ -1090,10 +1094,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       recordedCountsRef.current = ex
         ? { answered: recordedCountsRef.current.answered + ex.total, correct: recordedCountsRef.current.correct + ex.firstTry }
         : { answered: totalExercisesAnswered, correct: totalFirstTryCorrect };
+      const seconds = Math.round((Date.now() - pointStartedAtRef.current) / 1000);
+      setPointSeconds(seconds);
       onMiniLessonCompleted?.(currentItem.point.id, {
         firstTry,
         total,
-        seconds: Math.round((Date.now() - pointStartedAtRef.current) / 1000),
+        seconds,
         subCategory: activeSubCategory,
       });
     }
@@ -2345,7 +2351,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       {/* 1. EN-TÊTE SOBRE (maquette « KONAN sérieux ») : fermer, matière · chapitre, titre de la leçon, étape, barre fine */}
       {/* Design « aube » (lot 2, 2026-12-14) : fermer, grosse barre d'avancement, compteur ; puis le titre de la leçon */}
       <LessonFxStyles />
-      {bolt.node}
       <header className="w-full pb-1">
         <div className="flex items-center gap-2.5 w-full">
           {quitButton}
@@ -2555,9 +2560,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Fondateur 2026-12-26 (« fais-les bouger ») : saut à chaque bonne réponse, fête avec étincelles à 5, 10, 15
                 d'affilée, petite mine penchée et bienveillante sur une erreur ; un mot à mi-parcours. Calme au repos. */}
             <KonanSays
-              pose={!isAnswerChecked ? 'notes' : isAnswerCorrect ? (correctStreak >= COMBO_FIRE && correctStreak % COMBO_FIRE === 0 ? 'jump' : 'done') : 'encourage'}
+              pose={!isAnswerChecked ? 'notes' : isAnswerCorrect ? (isComboCheer(correctStreak) ? 'jump' : 'done') : 'encourage'}
               size={76}
-              react={!isAnswerChecked ? null : isAnswerCorrect ? (correctStreak >= COMBO_FIRE && correctStreak % COMBO_FIRE === 0 ? 'cheer' : 'hop') : 'nod'}
+              react={!isAnswerChecked ? null : isAnswerCorrect ? (isComboCheer(correctStreak) ? 'cheer' : 'hop') : 'nod'}
               reactKey={totalExercisesAnswered}
               cheer={phase === 'learning' && !isAnswerChecked && totalSteps >= 4 && activeStepIndex === Math.floor(totalSteps / 2) ? 'Déjà la moitié, continue !' : null}
             >
@@ -2760,20 +2765,20 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 <div className="max-w-2xl mx-auto px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] space-y-3">
                   <div className="flex items-center gap-2.5">
                     <span className="relative shrink-0">
-                      <span data-kfx-check="" className={`k-pop flex h-9 w-9 items-center justify-center rounded-full text-white ${isAnswerCorrect ? (correctStreak >= COMBO_FIRE ? 'bg-blue-600' : 'bg-emerald-600') : 'bg-orange-500'}`} aria-hidden="true">
+                      <span data-kfx-check="" className={`k-pop flex h-9 w-9 items-center justify-center rounded-full text-white ${isAnswerCorrect ? (correctStreak >= COMBO_MIN ? 'bg-amber-500' : 'bg-emerald-600') : 'bg-orange-500'}`} aria-hidden="true">
                         {isAnswerCorrect ? <Check className="w-5 h-5" strokeWidth={3} /> : <X className="w-5 h-5" strokeWidth={3} />}
                       </span>
-                      {/* Chaque bonne réponse : des étincelles (bleu électrique quand la série est lancée) */}
-                      {isAnswerCorrect && !fixedMatch && <CorrectSparks fire={correctStreak >= COMBO_FIRE} />}
+                      {/* Chaque bonne réponse : des étincelles (dorées pendant un combo) */}
+                      {isAnswerCorrect && !fixedMatch && <CorrectSparks combo={correctStreak >= COMBO_MIN} />}
                     </span>
                     {/* Fondateur 2026-12-26 : des mots qui donnent envie (avant : « Bonne réponse. » / « Réponse incorrecte. ») */}
-                    <p className={`font-display text-[21px] font-black ${isAnswerCorrect ? (correctStreak >= COMBO_FIRE ? 'text-blue-700 dark:text-blue-300' : 'text-emerald-800 dark:text-emerald-300') : 'text-orange-800 dark:text-orange-300'}`}>
+                    <p className={`font-display text-[21px] font-black ${isAnswerCorrect ? (correctStreak >= COMBO_MIN ? 'text-amber-600 dark:text-amber-300' : 'text-emerald-800 dark:text-emerald-300') : 'text-orange-800 dark:text-orange-300'}`}>
                       {(() => {
                         const seed = totalExercisesAnswered + activeStepIndex;
                         if (fixedMatch) return 'Tout est relié !';
                         if (!isAnswerCorrect) return WRONG_LINES[seed % WRONG_LINES.length];
                         if (phase === 'catchup') return 'Bien rattrapé !';
-                        if (correctStreak >= COMBO_FIRE) return STREAK_LINES[seed % STREAK_LINES.length];
+                        if (correctStreak >= COMBO_MIN) return STREAK_LINES[seed % STREAK_LINES.length];
                         return CORRECT_LINES[seed % CORRECT_LINES.length];
                       })()}
                     </p>
@@ -2781,6 +2786,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     {(!isAnswerCorrect || fixedMatch) && (
                       <span className="k-pop ml-auto shrink-0 rounded-full bg-red-600 px-2.5 py-1 font-display text-[13px] font-black text-white shadow-[0_2px_0_#991B1B]">
                         −{fixedMatch ? matchMistakes : 1} XP
+                      </span>
+                    )}
+                    {/* Combo (fondateur 2026-12-26) : visible ici même quand la barre du haut est sortie de l'écran */}
+                    {isAnswerCorrect && !fixedMatch && correctStreak >= COMBO_MIN && (
+                      <span className="k-pop ml-auto shrink-0 whitespace-nowrap rounded-full bg-[#FF9600] px-2.5 py-1 font-display text-[13px] font-black tracking-wide text-white shadow-[0_2px_0_#C2570C]">
+                        COMBO ×{correctStreak}
                       </span>
                     )}
                   </div>
@@ -2865,6 +2876,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         // Bilan net, sans confettis ; les chiffres restent honnêtes. KONAN (dessiné, 2026-12-14) félicite en une phrase.
         const missedCount = new Set([...missedIndices, ...flawedIndices]).size;
         const firstTry = pointExercises.length - missedCount;
+        // Précision = le score enregistré de la mini-leçon (réussies du premier coup ; celui de l'explication animée
+        // quand elle tenait lieu de mini-leçon), le même que celui envoyé à la ligue
+        const recorded = currentPoint ? pointScores[currentPoint.id] : undefined;
+        const precision = recorded && recorded.total > 0
+          ? Math.round((100 * recorded.firstTry) / recorded.total)
+          : Math.round((100 * firstTry) / Math.max(1, pointExercises.length));
         const remainingInChapter = currentItem.totalPointsInChapter - (currentItem.pointIndexInChapter + 1);
         const isLastOfSession = activeItemIndex >= items.length - 1;
         return (
@@ -2907,25 +2924,34 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
             {pointExercises.length > 0 && (
               <dl className="grid grid-cols-3 gap-2.5 text-center">
-                {/* Les 3 chiffres montent de 0 ; les cases tremblent et le téléphone vibre pendant le comptage */}
-                <div className={`${firstTry > 0 ? 'kfx-rumble' : ''} rounded-2xl border-2 border-emerald-500 bg-emerald-50 px-2 pb-2.5 pt-2 dark:border-emerald-400/60 dark:bg-emerald-400/10`}>
-                  <dt className="text-[11.5px] font-black uppercase tracking-wide text-emerald-700 dark:text-emerald-300">Premier coup</dt>
-                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white"><CountUp value={firstTry} />/{pointExercises.length}</dd>
-                </div>
+                {/* Fondateur 2026-12-26 : XP gagnés · Précision · Vitesse. Les chiffres montent de 0 ; les cartes
+                    tremblent et le téléphone vibre pendant le comptage. */}
                 {/* XP de la séance (vrais chiffres : barème de la séance moins 1 XP par erreur, rattrapage compris) : ils comptent pour la ligue */}
-                <div className={`${sessionXp > 0 ? 'kfx-rumble' : ''} rounded-2xl border-2 border-amber-400 bg-amber-50 px-2 pb-2.5 pt-2 dark:border-amber-400/60 dark:bg-amber-400/10`}>
-                  <dt className="text-[11.5px] font-black uppercase tracking-wide text-amber-700 dark:text-amber-300">XP</dt>
-                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">+<CountUp value={sessionXp} vibrate /></dd>
+                <div className={`${sessionXp > 0 ? 'kfx-rumble' : ''} overflow-hidden rounded-2xl border-2 border-[#FF9600] bg-[#FFF4E0] shadow-[0_4px_0_#E07F00] dark:bg-[#FF9600]/15`}>
+                  <dt className="flex items-center justify-center gap-1 bg-[#FF9600] px-1 py-1 text-[11px] font-black uppercase tracking-wide text-white">
+                    <Zap className="h-3.5 w-3.5 fill-current" aria-hidden="true" /> XP gagnés
+                  </dt>
+                  <dd className="px-1 pb-2 pt-1.5 font-display text-[22px] font-black tabular-nums text-[#B35F00] dark:text-amber-200">+<CountUp value={sessionXp} vibrate /></dd>
                 </div>
-                <div className={`${missedCount > 0 ? 'kfx-rumble' : ''} rounded-2xl border-2 px-2 pb-2.5 pt-2 ${missedCount ? 'border-orange-400 bg-orange-50 dark:border-orange-400/60 dark:bg-orange-400/10' : 'border-slate-300 bg-white/60 dark:border-white/15 dark:bg-white/5'}`}>
-                  <dt className={`text-[11.5px] font-black uppercase tracking-wide ${missedCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-500 dark:text-slate-400'}`}>Erreur{missedCount > 1 ? 's' : ''}</dt>
-                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white"><CountUp value={missedCount} /></dd>
+                {/* Précision = questions réussies du premier coup (les ratées restent ratées après le rattrapage) */}
+                <div className={`${precision > 0 ? 'kfx-rumble' : ''} overflow-hidden rounded-2xl border-2 border-[#58CC02] bg-[#EEFBE3] shadow-[0_4px_0_#46A302] dark:bg-[#58CC02]/15`}>
+                  <dt className="flex items-center justify-center gap-1 bg-[#58CC02] px-1 py-1 text-[11px] font-black uppercase tracking-wide text-white">
+                    <Target className="h-3.5 w-3.5" aria-hidden="true" /> Précision
+                  </dt>
+                  <dd className="px-1 pb-2 pt-1.5 font-display text-[22px] font-black tabular-nums text-[#3C8A02] dark:text-lime-200"><CountUp value={precision} /> %</dd>
+                </div>
+                {/* Vitesse = temps passé sur la mini-leçon (fiches comprises), en minutes:secondes */}
+                <div className={`${pointSeconds > 0 ? 'kfx-rumble' : ''} overflow-hidden rounded-2xl border-2 border-[#1CB0F6] bg-[#E5F6FE] shadow-[0_4px_0_#1899D6] dark:bg-[#1CB0F6]/15`}>
+                  <dt className="flex items-center justify-center gap-1 bg-[#1CB0F6] px-1 py-1 text-[11px] font-black uppercase tracking-wide text-white">
+                    <Timer className="h-3.5 w-3.5" aria-hidden="true" /> Vitesse
+                  </dt>
+                  <dd className="px-1 pb-2 pt-1.5 font-display text-[22px] font-black tabular-nums text-[#0B7DB5] dark:text-sky-200"><CountUp value={pointSeconds} format={formatMinSec} /></dd>
                 </div>
               </dl>
             )}
-            {bestStreak >= 3 && (
+            {bestStreak >= COMBO_MIN && (
               <p className="-mt-1 text-center text-[13.5px] font-bold text-slate-700 dark:text-slate-200">
-                Meilleure série : {bestStreak} bonnes réponses d’affilée
+                Meilleur combo : <span className="font-black text-[#E07F00] dark:text-amber-300">×{bestStreak}</span> ({bestStreak} bonnes réponses d’affilée)
               </p>
             )}
             {mistakeCount > 0 && (
