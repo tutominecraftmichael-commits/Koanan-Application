@@ -5,7 +5,8 @@
  *   à l'impact, la barre devient bleu électrique, des éclairs crépitent tout autour d'elle, elle tremble et le
  *   téléphone vibre fort ; une erreur remet la série à 0 ;
  * - pas de badge « ×5 » ni de symbole d'éclair à côté : seulement la barre et les éclairs ;
- * - chaque erreur se voit : le compteur d'XP tremble en rouge et « −1 XP » s'envole ;
+ * - chaque erreur se voit : « −1 XP » en rouge dans la correction, vibration (plus de case XP en haut :
+ *   fondateur 2026-12-25) ;
  * - à la fin : les XP montent de 0, la case tremble et le téléphone vibre pendant qu'ils montent.
  * Seulement transform et opacity (fluide sur les petits téléphones) ; si le téléphone demande moins
  * d'animations, rien ne bouge (les vibrations restent).
@@ -177,51 +178,6 @@ export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: '
         </span>
       )}
     </div>
-  );
-};
-
-/**
- * XP de la séance pendant la leçon : chaque erreur le fait trembler en rouge et fait s'envoler « −1 XP »
- * (fondateur : « on sent même pas qu'on a retranché »).
- */
-export const XpCounter: React.FC<{ xp: number; mistakes: number; onDark?: boolean }> = ({ xp, mistakes, onDark = false }) => {
-  const prev = useRef(mistakes);
-  const [floats, setFloats] = useState<{ id: number; n: number }[]>([]);
-  const [hit, setHit] = useState(0);
-  const timers = useRef<number[]>([]);
-  useEffect(() => () => { timers.current.forEach((t) => window.clearTimeout(t)); }, []);
-  useEffect(() => {
-    const lost = mistakes - prev.current;
-    prev.current = mistakes;
-    if (lost <= 0) return;
-    const id = Date.now() + Math.random();
-    setFloats((f) => [...f, { id, n: lost }]);
-    setHit((h) => h + 1);
-    // Chaque « −1 XP » disparaît tout seul, même si une autre erreur arrive juste après
-    timers.current.push(window.setTimeout(() => setFloats((f) => f.filter((x) => x.id !== id)), 1150));
-  }, [mistakes]);
-  const red = floats.length > 0;
-  return (
-    <span className="relative shrink-0">
-      <span
-        key={hit}
-        className={`${hit ? 'kfx-shake' : ''} inline-flex items-center gap-0.5 rounded-full px-2 py-0.5 font-display text-[13px] font-black tabular-nums transition-colors ${
-          onDark
-            ? red ? 'bg-red-500/25 text-red-100 ring-1 ring-red-400/50' : 'bg-slate-950/50 text-amber-300 ring-1 ring-amber-400/40'
-            : red
-            ? 'bg-red-100 text-red-700 ring-1 ring-red-300 dark:bg-red-500/20 dark:text-red-200 dark:ring-red-400/40'
-            : 'bg-amber-50 text-amber-700 ring-1 ring-amber-200 dark:bg-amber-400/10 dark:text-amber-300 dark:ring-amber-400/30'
-        }`}
-        title="XP de la séance : chaque erreur retire 1 XP"
-      >
-        {xp}<span className="text-[10.5px]"> XP</span>
-      </span>
-      {floats.map((f) => (
-        <span key={f.id} aria-live="polite" className="kfx-float pointer-events-none absolute left-1/2 top-full z-[70] mt-0.5 whitespace-nowrap rounded-full bg-red-600 px-2 py-0.5 font-display text-[13px] font-black text-white shadow-[0_2px_0_#991B1B]">
-          −{f.n} XP
-        </span>
-      ))}
-    </span>
   );
 };
 
