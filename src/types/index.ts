@@ -303,6 +303,11 @@ export interface GamificationState {
   pendingEvents?: LeagueEvent[];
   /** KONAN V2 : XP gagnés par matière (clé de carte : « maths », « physique_chimie:chimie »…), pour les statistiques */
   xpBySubject?: Record<string, number>;
+  /**
+   * Statistiques en XP (fondateur, 2026-12-26, à la place du temps) : XP gagnés par matière ET par jour
+   * (« maths » → « 2026-12-26 » → 24), pour la courbe de la semaine et la figure « 7 jours ». 120 jours gardés.
+   */
+  xpDays?: Record<string, Record<string, number>>;
 }
 
 /** Gain d'XP envoyé au serveur de la ligue, qui le vérifie et le recompte. */

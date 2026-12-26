@@ -1,39 +1,39 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowLeft, ChevronRight } from 'lucide-react';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
-import { getMinutesBySubject, getSubjectMinutes } from '../../lib/studyChrono';
-import { localYmd } from '../../lib/curriculum/reviewMemory';
+import { subjectXpByDay, xpBySubjectLastDays, type XpDays } from '../../lib/gamification/gamification';
 import { useSubjectCards } from './useSubjectCards';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { ClassSlot, Subject } from '../../types';
 import { classDaysByCard } from '../../lib/dailyQuests';
 
-/** « 35 min », « 1 h », « 1 h 05 ». */
-export function formatMinutes(min: number): string {
-  const m = Math.max(0, Math.round(min));
-  if (m < 60) return `${m} min`;
-  const h = Math.floor(m / 60);
-  const r = m % 60;
-  return r ? `${h} h ${String(r).padStart(2, '0')}` : `${h} h`;
+/**
+ * Statistiques en XP (fondateur, 2026-12-26 : « en fonction des XP gagnés, pas du temps ») : la figure des
+ * matières, la courbe de la semaine et les totaux comptent les XP gagnés (mini-leçons, tests de déblocage).
+ * Les XP jour par jour existent depuis le 2026-12-26 ; « Depuis le début » reprend le total de chaque matière.
+ */
+
+/** « 0 XP », « 24 XP », « 1 250 XP ». */
+export function formatXp(xp: number): string {
+  return `${Math.max(0, Math.round(xp)).toLocaleString('fr-FR')} XP`;
 }
 
 const WEEK_SHORT = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'];
 const WEEK_LONG = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
 const LAST_WEEK_COLOR = '#94A3B8'; // gris : la semaine dernière sert de repère
 
-/** Graduation lisible : 15, 30, 60, 120… minutes. */
+/** Graduation lisible : 0, 10, 20, 30 XP… puis 50, 100, 200… */
 function niceMax(max: number): { top: number; step: number } {
-  const steps = [5, 10, 15, 30, 60, 120, 180, 240];
+  const steps = [5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
   for (const step of steps) if (max <= step * 3) return { top: step * 3, step };
-  const step = Math.ceil(max / 3 / 60) * 60;
+  const step = Math.ceil(max / 3 / 500) * 500;
   return { top: step * 3, step };
 }
 
-/** Minutes d'une matière, lundi → dimanche : semaine en cours (jusqu'à aujourd'hui) et semaine dernière. */
-export function weekComparison(userId: string, subjectKey: string, today: string = localYmd()): { thisWeek: number[]; lastWeek: number[]; todayIdx: number } {
-  const [y, m, d] = today.split('-').map(Number);
-  const todayIdx = (new Date(y, m - 1, d).getDay() + 6) % 7; // 0 = lundi
-  const days = getSubjectMinutes(userId, subjectKey, 7 + todayIdx + 1, today).map((p) => p.min);
+/** XP d'une matière, lundi → dimanche : semaine en cours (jusqu'à aujourd'hui) et semaine dernière. */
+export function weekComparison(xpDays: XpDays | undefined, subjectKey: string, today: Date = new Date()): { thisWeek: number[]; lastWeek: number[]; todayIdx: number } {
+  const todayIdx = (today.getDay() + 6) % 7; // 0 = lundi
+  const days = subjectXpByDay(xpDays, subjectKey, 7 + todayIdx + 1, today);
   return { lastWeek: days.slice(0, 7), thisWeek: days.slice(7), todayIdx };
 }
 
@@ -66,7 +66,7 @@ export const WeekCompareChart: React.FC<{ thisWeek: number[]; lastWeek: number[]
             <g key={t}>
               <line x1={PAD.l} x2={W - PAD.r} y1={y(t)} y2={y(t)} className="stroke-slate-200 dark:stroke-slate-800" strokeWidth={1} />
               <text x={PAD.l - 6} y={y(t) + 3.5} textAnchor="end" className="fill-slate-500 dark:fill-slate-400" fontSize={9.5} fontWeight={600}>
-                {t === 0 ? '0' : formatMinutes(t)}
+                {t === 0 ? '0' : formatXp(t)}
               </text>
             </g>
           ))}
@@ -96,8 +96,8 @@ export const WeekCompareChart: React.FC<{ thisWeek: number[]; lastWeek: number[]
           style={{ left: `${(Math.min(Math.max(x(shown), 80), W - 80) / W) * 100}%` }}
         >
           <span className="capitalize text-slate-500 dark:text-slate-400">{shown === todayIdx ? "aujourd'hui" : WEEK_LONG[shown]} · </span>
-          {shown <= todayIdx ? formatMinutes(thisWeek[shown]) : '—'}
-          <span className="font-semibold text-slate-500 dark:text-slate-400"> (sem. dern. {formatMinutes(lastWeek[shown])})</span>
+          {shown <= todayIdx ? formatXp(thisWeek[shown]) : '—'}
+          <span className="font-semibold text-slate-500 dark:text-slate-400"> (sem. dern. {formatXp(lastWeek[shown])})</span>
         </div>
       </div>
       {/* Tableau pour les lecteurs d'écran : masqué dans un bloc (un <caption> échappe au masquage posé sur le tableau) */}
@@ -106,7 +106,7 @@ export const WeekCompareChart: React.FC<{ thisWeek: number[]; lastWeek: number[]
           <thead><tr><th scope="col">Jour</th><th scope="col">Cette semaine</th><th scope="col">Semaine dernière</th></tr></thead>
           <tbody>
             {WEEK_LONG.map((d, i) => (
-              <tr key={d}><th scope="row">{d}</th><td>{i <= todayIdx ? formatMinutes(thisWeek[i]) : '—'}</td><td>{formatMinutes(lastWeek[i])}</td></tr>
+              <tr key={d}><th scope="row">{d}</th><td>{i <= todayIdx ? formatXp(thisWeek[i]) : '—'}</td><td>{formatXp(lastWeek[i])}</td></tr>
             ))}
           </tbody>
         </table>
@@ -124,18 +124,18 @@ const shortName = (s: string) => (s.length > 14 ? `${s.slice(0, 13)}…` : s);
 
 /**
  * Toutes les matières sur une figure à N côtés (6 matières = hexagone, 8 = octogone) :
- * chaque pointe est une matière, la forme remplie montre les heures passées.
+ * chaque pointe est une matière, la forme remplie montre les XP gagnés.
  */
-export const SubjectRadarChart: React.FC<{ items: { key: string; title: string; color: string; min: number }[]; onPick: (key: string) => void; label: string }> = ({ items, onPick, label }) => {
+export const SubjectRadarChart: React.FC<{ items: { key: string; title: string; color: string; xp: number }[]; onPick: (key: string) => void; label: string }> = ({ items, onPick, label }) => {
   const n = items.length;
-  // Bord de la figure : la valeur ronde juste au-dessus de la matière la plus travaillée (la forme remplit bien)
-  const max = Math.max(...items.map((i) => i.min), 1);
-  const top = [15, 30, 60, 90, 120, 180, 240, 300, 360, 480, 600].find((v) => v >= max) ?? Math.ceil(max / 120) * 120;
+  // Bord de la figure : la valeur ronde juste au-dessus de la matière la plus forte (la forme remplit bien)
+  const max = Math.max(...items.map((i) => i.xp), 1);
+  const top = [20, 50, 100, 150, 200, 300, 500, 750, 1000, 1500, 2000, 3000, 5000].find((v) => v >= max) ?? Math.ceil(max / 1000) * 1000;
   const angle = (i: number) => -Math.PI / 2 + (2 * Math.PI * i) / n;
   const pt = (i: number, r: number) => [CX + r * Math.cos(angle(i)), CY + r * Math.sin(angle(i))] as const;
   const ring = (f: number) => items.map((_, i) => pt(i, RADIUS * f).map((v) => v.toFixed(1)).join(',')).join(' ');
-  const data = items.map((it, i) => pt(i, RADIUS * Math.min(1, it.min / top)).map((v) => v.toFixed(1)).join(',')).join(' ');
-  const empty = items.every((i) => i.min === 0);
+  const data = items.map((it, i) => pt(i, RADIUS * Math.min(1, it.xp / top)).map((v) => v.toFixed(1)).join(',')).join(' ');
+  const empty = items.every((i) => i.xp === 0);
 
   return (
     <figure className="m-0">
@@ -148,14 +148,14 @@ export const SubjectRadarChart: React.FC<{ items: { key: string; title: string; 
           const [ex, ey] = pt(i, RADIUS);
           return <line key={`a${it.key}`} x1={CX} y1={CY} x2={ex} y2={ey} className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={1} />;
         })}
-        <text x={CX + 4} y={CY - RADIUS + 11} fontSize={8.5} fontWeight={600} className="fill-slate-400 dark:fill-slate-500">{formatMinutes(top)}</text>
-        {/* Les heures de l'élève : la forme remplie */}
+        <text x={CX + 4} y={CY - RADIUS + 11} fontSize={8.5} fontWeight={600} className="fill-slate-400 dark:fill-slate-500">{formatXp(top)}</text>
+        {/* Les XP de l'élève : la forme remplie */}
         {!empty && <polygon points={data} fill="#2563EB" fillOpacity={0.22} stroke="#2563EB" strokeWidth={2} strokeLinejoin="round" />}
         {items.map((it, i) => {
-          const [px, py] = pt(i, RADIUS * Math.min(1, it.min / top));
+          const [px, py] = pt(i, RADIUS * Math.min(1, it.xp / top));
           return <circle key={`d${it.key}`} cx={px} cy={py} r={4} fill={it.color} className="stroke-white dark:stroke-slate-900" strokeWidth={2} />;
         })}
-        {/* Nom et temps de chaque matière, à chaque pointe (touchable) */}
+        {/* Nom et XP de chaque matière, à chaque pointe (touchable) */}
         {items.map((it, i) => {
           const [lx, ly] = pt(i, RADIUS + 16);
           const cos = Math.cos(angle(i));
@@ -164,7 +164,7 @@ export const SubjectRadarChart: React.FC<{ items: { key: string; title: string; 
           return (
             <g key={`l${it.key}`} onClick={() => onPick(it.key)} className="cursor-pointer">
               <text x={lx} y={ly + dy - 2} textAnchor={anchor} fontSize={10.5} fontWeight={800} className="fill-slate-800 dark:fill-slate-100">{shortName(it.title)}</text>
-              <text x={lx} y={ly + dy + 10} textAnchor={anchor} fontSize={9.5} fontWeight={700} className="fill-slate-500 dark:fill-slate-400">{formatMinutes(it.min)}</text>
+              <text x={lx} y={ly + dy + 10} textAnchor={anchor} fontSize={9.5} fontWeight={700} className="fill-slate-500 dark:fill-slate-400">{formatXp(it.xp)}</text>
             </g>
           );
         })}
@@ -179,16 +179,16 @@ const BackButton: React.FC<{ label: string; onClick: () => void }> = ({ label, o
   </button>
 );
 
-/** Statistiques d'une matière : courbe de la semaine (Maths = Numérique + Géométrie) et XP gagnés au total. */
-export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel; xp: number; onBack: () => void; backLabel?: string }> = ({ userId, card, xp, onBack, backLabel = 'Matières' }) => {
-  const { thisWeek, lastWeek, todayIdx } = useMemo(() => weekComparison(userId, card.key), [userId, card.key]);
+/** Statistiques d'une matière : courbe des XP de la semaine (Maths = Numérique + Géométrie) et XP gagnés au total. */
+export const SubjectStatsView: React.FC<{ card: SubjectCardModel; xp: number; xpDays?: XpDays; onBack: () => void; backLabel?: string }> = ({ card, xp, xpDays, onBack, backLabel = 'Matières' }) => {
+  const { thisWeek, lastWeek, todayIdx } = useMemo(() => weekComparison(xpDays, card.key), [xpDays, card.key]);
   const total = thisWeek.reduce((a, v) => a + v, 0);
   // Comparaison juste : la semaine dernière jusqu'au même jour
   const lastSamePeriod = lastWeek.slice(0, todayIdx + 1).reduce((a, v) => a + v, 0);
   const diff = total - lastSamePeriod;
   const compare = !total && !lastSamePeriod
-    ? 'Fais une mini-leçon : ton temps s’affiche ici'
-    : diff > 0 ? `${formatMinutes(diff)} de plus que la semaine dernière` : diff < 0 ? `${formatMinutes(-diff)} de moins que la semaine dernière` : 'Autant que la semaine dernière';
+    ? 'Fais une mini-leçon : tes XP s’affichent ici'
+    : diff > 0 ? `${formatXp(diff)} de plus que la semaine dernière` : diff < 0 ? `${formatXp(-diff)} de moins que la semaine dernière` : 'Autant que la semaine dernière';
 
   return (
     <div>
@@ -205,21 +205,21 @@ export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel
       <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex items-start gap-3">
           <div className="min-w-0 flex-1">
-            <h2 className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Temps d’étude cette semaine</h2>
-            <p className="mt-1 text-[24px] font-bold leading-tight tabular-nums text-slate-900 dark:text-white">{formatMinutes(total)}</p>
+            <h2 className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">XP gagnés cette semaine</h2>
+            <p className="mt-1 text-[24px] font-bold leading-tight tabular-nums text-slate-900 dark:text-white">{formatXp(total)}</p>
             <p className={`text-[13px] font-medium ${diff > 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-600 dark:text-slate-400'}`}>{compare}</p>
           </div>
           {/* XP gagnés au total dans la matière, à côté de la courbe */}
           <div className="shrink-0 rounded-lg border border-slate-200 px-3 py-2 text-center dark:border-slate-800">
-            <p className="text-[12px] text-slate-600 dark:text-slate-400">XP gagnés</p>
-            <p className="text-[22px] font-bold leading-tight tabular-nums text-slate-900 dark:text-white">{xp}</p>
-            <p className="text-[11px] text-slate-600 dark:text-slate-400">au total</p>
+            <p className="text-[12px] text-slate-600 dark:text-slate-400">Depuis le début</p>
+            <p className="text-[22px] font-bold leading-tight tabular-nums text-slate-900 dark:text-white">{Math.max(xp, total).toLocaleString('fr-FR')}</p>
+            <p className="text-[11px] text-slate-600 dark:text-slate-400">XP</p>
           </div>
         </div>
         <div className="mt-3">
-          <WeekCompareChart thisWeek={thisWeek} lastWeek={lastWeek} todayIdx={todayIdx} color="#2563EB" label={`Temps d’étude en ${card.title} : cette semaine et la semaine dernière`} />
+          <WeekCompareChart thisWeek={thisWeek} lastWeek={lastWeek} todayIdx={todayIdx} color="#2563EB" label={`XP gagnés en ${card.title} : cette semaine et la semaine dernière`} />
         </div>
-        <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Seul le temps où tu travailles vraiment est compté.</p>
+        <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Chaque mini-leçon validée et chaque test de déblocage réussi ajoutent leurs XP ici.</p>
       </section>
     </div>
   );
@@ -227,25 +227,34 @@ export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel
 
 /** Statistiques de toutes les matières : figure à N côtés (une pointe par matière) + liste détaillée. */
 export const AllSubjectsStatsView: React.FC<{
-  userId: string;
   cards: SubjectCardModel[];
+  /** XP gagnés par matière depuis le début, et jour par jour (7 jours). */
+  xpBySubject?: Record<string, number>;
+  xpDays?: XpDays;
   /** Absent : page Statistiques du menu (pas de retour). */
   onBack?: () => void;
   onOpenSubject: (key: string) => void;
   /** Cartes déjà réduites aux matières de l'emploi du temps importé. */
   fromTimetable?: boolean;
-}> = ({ userId, cards, onBack, onOpenSubject, fromTimetable = false }) => {
+}> = ({ cards, xpBySubject, xpDays, onBack, onOpenSubject, fromTimetable = false }) => {
   const [period, setPeriod] = useState<7 | 0>(7);
-  const minutes = useMemo(() => getMinutesBySubject(userId, period), [userId, period]);
-  const all = cards.map((c) => ({ key: c.key, title: c.title, color: c.color, min: minutes[c.key] || 0 }));
+  const xpOf = useMemo(() => {
+    const week = xpBySubjectLastDays(xpDays, 7);
+    if (period) return week;
+    // Depuis le début : le total de la matière (jamais moins que ses 7 derniers jours)
+    const out: Record<string, number> = { ...week };
+    for (const [k, v] of Object.entries(xpBySubject || {})) out[k] = Math.max(v, out[k] || 0);
+    return out;
+  }, [xpBySubject, xpDays, period]);
+  const all = cards.map((c) => ({ key: c.key, title: c.title, color: c.color, xp: xpOf[c.key] || 0 }));
   // Fondateur, 2026-12-12 : sans emploi du temps, la figure prenait TOUTES les matières de la classe (26 en LMD,
-  // toutes filières) → illisible. Sans emploi du temps : seulement les matières travaillées.
-  // Dans tous les cas, au plus 10 pointes (les plus travaillées) ; le détail complet reste dans la liste.
-  const shown = fromTimetable ? all : all.filter((i) => i.min > 0);
-  const ranked = [...shown].sort((a, b) => b.min - a.min);
+  // toutes filières) → illisible. Sans emploi du temps : seulement les matières où l'élève a gagné des XP.
+  // Dans tous les cas, au plus 10 pointes (les plus fortes) ; le détail complet reste dans la liste.
+  const shown = fromTimetable ? all : all.filter((i) => i.xp > 0);
+  const ranked = [...shown].sort((a, b) => b.xp - a.xp);
   const radarKeys = new Set(ranked.slice(0, 10).map((r) => r.key));
   const items = shown.filter((i) => radarKeys.has(i.key));
-  const total = shown.reduce((a, r) => a + r.min, 0);
+  const total = shown.reduce((a, r) => a + r.xp, 0);
 
   return (
     <div>
@@ -253,7 +262,7 @@ export const AllSubjectsStatsView: React.FC<{
       <header className="mb-3 flex items-end justify-between gap-3 px-1">
         <div>
           <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">Mes statistiques</h1>
-          <p className="text-[13px] text-slate-600 dark:text-slate-400">Heures passées dans chaque matière</p>
+          <p className="text-[13px] text-slate-600 dark:text-slate-400">XP gagnés dans chaque matière</p>
         </div>
         <div role="tablist" aria-label="Période" className="flex shrink-0 rounded-lg border border-slate-200 bg-slate-100 p-1 dark:border-slate-800 dark:bg-slate-800/70">
           {([7, 0] as const).map((p) => (
@@ -273,15 +282,15 @@ export const AllSubjectsStatsView: React.FC<{
 
       <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
         <p className="text-[13.5px] text-slate-700 dark:text-slate-300">
-          Total : <span className="font-bold tabular-nums text-slate-900 dark:text-white">{formatMinutes(total)}</span>
+          Total : <span className="font-bold tabular-nums text-slate-900 dark:text-white">{formatXp(total)}</span>
         </p>
         {items.length >= 3 && (
           <div className="mt-1">
-            <SubjectRadarChart items={items} onPick={onOpenSubject} label={`Heures passées dans chaque matière (${period ? '7 derniers jours' : 'depuis le début'})`} />
+            <SubjectRadarChart items={items} onPick={onOpenSubject} label={`XP gagnés dans chaque matière (${period ? '7 derniers jours' : 'depuis le début'})`} />
           </div>
         )}
         {total === 0 && (
-          <p className="mt-1 text-center text-[12.5px] leading-snug text-slate-500 dark:text-slate-400">Fais une mini-leçon : la figure se remplit avec le temps passé dans chaque matière.</p>
+          <p className="mt-1 text-center text-[12.5px] leading-snug text-slate-500 dark:text-slate-400">Fais une mini-leçon : la figure se remplit avec les XP gagnés dans chaque matière.</p>
         )}
         {!fromTimetable && (
           <p className="mt-2 rounded-lg border border-blue-200 bg-blue-50 px-3 py-2 text-[13px] leading-snug text-slate-800 dark:border-blue-800/60 dark:bg-blue-950/30 dark:text-slate-200">
@@ -295,30 +304,31 @@ export const AllSubjectsStatsView: React.FC<{
               <button type="button" onClick={() => onOpenSubject(r.key)} className="group flex w-full items-center gap-2.5 px-1 py-2 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer">
                 <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: r.color }} aria-hidden="true" />
                 <span className="min-w-0 flex-1 truncate text-[14px] font-medium text-slate-800 dark:text-slate-100">{r.title}</span>
-                <span className="shrink-0 text-[13.5px] font-semibold tabular-nums text-slate-900 dark:text-slate-100">{formatMinutes(r.min)}</span>
+                <span className="shrink-0 text-[13.5px] font-semibold tabular-nums text-slate-900 dark:text-slate-100">{formatXp(r.xp)}</span>
                 <ChevronRight className="h-4 w-4 shrink-0 text-slate-300 group-hover:text-slate-500 dark:text-slate-600" aria-hidden="true" />
               </button>
             </li>
           ))}
         </ul>
-        {ranked.length > 0 && <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Touche une matière pour voir sa courbe et ses XP.</p>}
+        {ranked.length > 0 && <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Touche une matière pour voir sa courbe de la semaine.</p>}
       </section>
     </div>
   );
 };
 
 /**
- * Page « Statistiques » (menu Plus) : la figure de toutes les matières, puis la courbe et les XP
+ * Page « Statistiques » (menu Plus) : la figure des XP de toutes les matières, puis la courbe des XP
  * de la matière touchée. Remplace l'ancien tableau « Progression & Analytics d'Étude ».
  */
 export const StatsPageV2: React.FC<{
   userId: string;
   grade: CurriculumGradeLevel | null;
   xpBySubject?: Record<string, number>;
+  xpDays?: XpDays;
   /** Emploi du temps importé : la figure ne montre QUE ses matières (fondateur, 2026-12-12, LMD). */
   subjects?: Subject[];
   classSlots?: ClassSlot[];
-}> = ({ userId, grade, xpBySubject, subjects, classSlots }) => {
+}> = ({ userId, grade, xpBySubject, xpDays, subjects, classSlots }) => {
   const { cards: allCards, failed } = useSubjectCards(userId, grade);
   const { cards, fromTimetable } = useMemo(() => {
     if (!allCards || !subjects?.length || !classSlots?.length) return { cards: allCards, fromTimetable: false };
@@ -334,9 +344,9 @@ export const StatsPageV2: React.FC<{
   return (
     <div className="mx-auto w-full max-w-xl pb-28">
       {card ? (
-        <SubjectStatsView userId={userId} card={card} xp={xpBySubject?.[card.key] || 0} backLabel="Statistiques" onBack={() => setKey(null)} />
+        <SubjectStatsView card={card} xp={xpBySubject?.[card.key] || 0} xpDays={xpDays} backLabel="Statistiques" onBack={() => setKey(null)} />
       ) : (
-        <AllSubjectsStatsView userId={userId} cards={cards} fromTimetable={fromTimetable} onOpenSubject={setKey} />
+        <AllSubjectsStatsView cards={cards} xpBySubject={xpBySubject} xpDays={xpDays} fromTimetable={fromTimetable} onOpenSubject={setKey} />
       )}
     </div>
   );

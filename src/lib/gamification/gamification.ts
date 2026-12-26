@@ -47,6 +47,7 @@ export function gamificationOf(g?: Partial<GamificationState> | null): Gamificat
     seriesChain: g.seriesChain && Number.isFinite(g.seriesChain.count) ? g.seriesChain : undefined,
     pendingEvents: Array.isArray(g.pendingEvents) ? g.pendingEvents.filter((e) => e && e.id && Number.isFinite(e.at)) : [],
     xpBySubject: cleanXpBySubject(g.xpBySubject),
+    xpDays: cleanXpDays(g.xpDays),
   };
 }
 
@@ -64,6 +65,73 @@ function cleanXpBySubject(raw: unknown): Record<string, number> | undefined {
 export function addSubjectXp(map: Record<string, number> | undefined, subjectKey: string, gained: number): Record<string, number> | undefined {
   if (!subjectKey || !(gained > 0)) return map;
   return { ...(map || {}), [subjectKey]: (map?.[subjectKey] || 0) + Math.round(gained) };
+}
+
+/** XP par matière et par jour (statistiques en XP, 2026-12-26) : jours gardés. */
+export const XP_DAYS_KEEP = 120;
+const YMD_RE = /^\d{4}-\d{2}-\d{2}$/;
+export type XpDays = Record<string, Record<string, number>>;
+
+/** Ajoute des XP au jour `now` d'une matière ; retire les jours de plus de XP_DAYS_KEEP jours. */
+export function addDayXp(map: XpDays | undefined, subjectKey: string, gained: number, now: Date = new Date()): XpDays | undefined {
+  if (!subjectKey || !(gained > 0)) return map;
+  const day = ymdLocal(now);
+  const cut = ymdLocal(new Date(now.getFullYear(), now.getMonth(), now.getDate() - XP_DAYS_KEEP));
+  const out: XpDays = {};
+  for (const [key, days] of Object.entries(map || {})) {
+    const kept = Object.entries(days).filter(([d]) => d > cut);
+    if (kept.length) out[key] = Object.fromEntries(kept);
+  }
+  out[subjectKey] = { ...(out[subjectKey] || {}), [day]: (out[subjectKey]?.[day] || 0) + Math.round(gained) };
+  return out;
+}
+
+function cleanXpDays(raw: unknown): XpDays | undefined {
+  if (!raw || typeof raw !== 'object') return undefined;
+  const out: XpDays = {};
+  for (const [key, days] of Object.entries(raw as Record<string, unknown>)) {
+    if (!key || !days || typeof days !== 'object') continue;
+    const kept: Record<string, number> = {};
+    for (const [d, v] of Object.entries(days as Record<string, unknown>)) {
+      const n = Number(v);
+      if (YMD_RE.test(d) && Number.isFinite(n) && n > 0) kept[d] = Math.round(n);
+    }
+    if (Object.keys(kept).length) out[key] = kept;
+  }
+  return out;
+}
+
+/** Deux appareils : pour chaque matière et chaque jour, le plus grand nombre (comme le total d'XP). */
+function mergeXpDays(a?: XpDays, b?: XpDays): XpDays | undefined {
+  if (!a && !b) return undefined;
+  const out: XpDays = {};
+  for (const src of [b || {}, a || {}]) {
+    for (const [key, days] of Object.entries(src)) {
+      const m = (out[key] ||= {});
+      for (const [d, v] of Object.entries(days)) m[d] = Math.max(v, m[d] || 0);
+    }
+  }
+  return out;
+}
+
+/** XP d'une matière jour par jour, du plus ancien à aujourd'hui (`days` jours). */
+export function subjectXpByDay(map: XpDays | undefined, subjectKey: string, days: number, today: Date = new Date()): number[] {
+  const m = map?.[subjectKey] || {};
+  const out: number[] = [];
+  for (let i = days - 1; i >= 0; i--) out.push(m[ymdLocal(new Date(today.getFullYear(), today.getMonth(), today.getDate() - i))] || 0);
+  return out;
+}
+
+/** XP de chaque matière sur les `days` derniers jours (aujourd'hui compris). */
+export function xpBySubjectLastDays(map: XpDays | undefined, days: number, today: Date = new Date()): Record<string, number> {
+  const cut = ymdLocal(new Date(today.getFullYear(), today.getMonth(), today.getDate() - days));
+  const out: Record<string, number> = {};
+  for (const [key, m] of Object.entries(map || {})) {
+    let sum = 0;
+    for (const [d, v] of Object.entries(m)) if (d > cut) sum += v;
+    if (sum > 0) out[key] = sum;
+  }
+  return out;
 }
 
 // ---------------------------------------------------------------------------
@@ -263,6 +331,7 @@ export function awardMiniLesson(
       history,
       pendingEvents: withPending(g, [leagueEvent]),
       xpBySubject: addSubjectXp(g.xpBySubject, info.subjectKey, gained),
+      xpDays: addDayXp(g.xpDays, info.subjectKey, gained, now),
       updatedAt: now.toISOString(),
     },
     gained,
@@ -298,6 +367,7 @@ export function awardUnlockTest(
       history: pushEvents(g.history, [{ at: now.toISOString(), kind: 'xp', amount: gained, reason: `Test de déblocage réussi (${info.correct}/${info.total})` }]),
       pendingEvents: withPending(g, [leagueEvent]),
       xpBySubject: addSubjectXp(g.xpBySubject, info.subjectKey, gained),
+      xpDays: addDayXp(g.xpDays, info.subjectKey, gained, now),
       updatedAt: now.toISOString(),
     },
     gained,
@@ -429,6 +499,7 @@ export function mergeGamification(local?: Partial<GamificationState> | null, clo
     pendingEvents: withPending(a, b.pendingEvents || []),
     // XP par matière : le plus grand total de chaque matière (comme le total d'XP)
     xpBySubject: mergeMax(a.xpBySubject, b.xpBySubject),
+    xpDays: mergeXpDays(a.xpDays, b.xpDays),
   };
 }
 

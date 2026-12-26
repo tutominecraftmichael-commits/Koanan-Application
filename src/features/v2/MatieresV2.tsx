@@ -14,6 +14,7 @@ import { HomeworkView } from './HomeworkView';
 import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, requestOpenHomework, takeOpenHomework, whenLabel, type HomeworkItem, type MockMode } from '../../lib/homework';
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
+import type { XpDays } from '../../lib/gamification/gamification';
 import { classDaysByCard } from '../../lib/dailyQuests';
 import { requestEvening } from '../../lib/eveningProgramme';
 import { useRevisionCount } from './useRevisionCount';
@@ -52,15 +53,16 @@ interface Props {
   /** Petit mot sur le bouton du devoir blanc (« Offert ce mois-ci », « Pro »), ou null. */
   mockBadge?: (mode: MockMode) => string | null;
   onToast?: (message: string) => void;
-  /** XP gagnés par matière (statistiques). */
+  /** XP gagnés par matière, au total et jour par jour (statistiques en XP). */
   xpBySubject?: Record<string, number>;
+  xpDays?: XpDays;
   /** Emploi du temps : les devoirs ne se notent que pour ses matières. */
   subjects?: Subject[];
   classSlots?: ClassSlot[];
 }
 
 /** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
-export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onHomeworkMock, mockBadge, onToast, xpBySubject, subjects, classSlots }) => {
+export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onHomeworkMock, mockBadge, onToast, xpBySubject, xpDays, subjects, classSlots }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   // Matières de l'emploi du temps (null : pas d'emploi du temps → toutes)
   const timetableKeys = useMemo(() => {
@@ -155,9 +157,9 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
           onToast={onToast}
         />
       ) : statsCard ? (
-        <SubjectStatsView userId={userId} card={statsCard} xp={xpBySubject?.[statsCard.key] || 0} onBack={() => setStats(null)} />
+        <SubjectStatsView card={statsCard} xp={xpBySubject?.[statsCard.key] || 0} xpDays={xpDays} onBack={() => setStats(null)} />
       ) : stats === 'all' ? (
-        <AllSubjectsStatsView userId={userId} cards={timetableKeys ? cards.filter((c) => timetableKeys.has(c.key)) : cards} fromTimetable={!!timetableKeys} onBack={() => setStats(null)} onOpenSubject={(key) => setStats(key)} />
+        <AllSubjectsStatsView xpBySubject={xpBySubject} xpDays={xpDays} cards={timetableKeys ? cards.filter((c) => timetableKeys.has(c.key)) : cards} fromTimetable={!!timetableKeys} onBack={() => setStats(null)} onOpenSubject={(key) => setStats(key)} />
       ) : selected ? (
         <SubjectMap
           card={selected}

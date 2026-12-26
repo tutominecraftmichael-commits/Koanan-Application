@@ -3,7 +3,8 @@
  *
  * - Compte seulement pendant une mini-leçon / un test, appli visible, et si l'élève a touché l'écran
  *   dans les 2 dernières minutes (sinon il est en pause automatique). Jamais affiché pendant la leçon,
- *   jamais bloquant : il sert aux statistiques (minutes par jour) et à la suggestion de pause.
+ *   jamais bloquant : il sert à la pause du rythme et au choix des matières du programme du jour
+ *   (les statistiques affichées comptent les XP depuis le 2026-12-26, plus le temps).
  * - Au bout du bloc de travail du rythme (25 min ou 50 min), la pause est OBLIGATOIRE (2026-12-13) :
  *   elle commence à la fin de la mini-leçon en cours. Erreurs en série tard le soir : simple proposition
  *   « Pause 5 min » / « Je continue ».
@@ -221,21 +222,6 @@ export function currentStudyBreak(userId?: string, now = Date.now()): { leftSec:
   return { leftSec: Math.ceil((s.pauseEnd - now) / 1000), minutes: s.pauseLen || 5 };
 }
 
-/** Minutes de travail réel : aujourd'hui et les 7 derniers jours (aujourd'hui en dernier). */
-export function getStudyMinutes(userId: string, today: string = localYmd()): { today: number; week: { ymd: string; min: number }[] } {
-  const prev = uid;
-  uid = userId;
-  const s = read();
-  uid = prev;
-  const week: { ymd: string; min: number }[] = [];
-  const [y, m, d] = today.split('-').map(Number);
-  for (let i = 6; i >= 0; i--) {
-    const ymd = localYmd(new Date(y, m - 1, d - i));
-    week.push({ ymd, min: Math.round((s.days[ymd] || 0) / 60) });
-  }
-  return { today: week[6].min, week };
-}
-
 /** Matière de la source ouverte le plus récemment (celle qui a une matière). */
 function currentSubject(): string | undefined {
   let found: string | undefined;
@@ -263,13 +249,11 @@ function lastDays(today: string, n: number): string[] {
   return out;
 }
 
-/** Minutes de travail réel dans une matière, jour par jour (aujourd'hui en dernier). */
-export function getSubjectMinutes(userId: string, subjectKey: string, days = 7, today: string = localYmd()): { ymd: string; min: number }[] {
-  const m = readFor(userId).subj[subjectKey] || {};
-  return lastDays(today, days).map((ymd) => ({ ymd, min: Math.round((m[ymd] || 0) / 60) }));
-}
-
-/** Minutes de travail réel par matière sur les `days` derniers jours (0 = depuis le début). */
+/**
+ * Minutes de travail réel par matière sur les `days` derniers jours (0 = depuis le début), pour choisir les
+ * matières du programme du jour (la moins travaillée d'abord). Les statistiques affichées comptent les XP
+ * depuis le 2026-12-26 (gamification.ts, xpDays).
+ */
 export function getMinutesBySubject(userId: string, days = 7, today: string = localYmd()): Record<string, number> {
   const s = readFor(userId);
   const keep = days > 0 ? new Set(lastDays(today, days)) : null;

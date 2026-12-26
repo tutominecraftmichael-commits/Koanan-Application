@@ -185,8 +185,7 @@ import { RunningExamPill } from './features/exam/runningExam';
 import { consumeFreeMock, daysUntil, freeMockAvailable, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
 import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
 import { setWorkRhythm } from './lib/studyChrono';
-import { requestEvening } from './lib/eveningProgramme';
-// Entraînement du soir (leçons du programme finies avant la fin du temps) et refus d'une nouvelle leçon
+// Série « Révisions », ouverte depuis Mes matières ou le programme du jour
 const EveningPracticeHost = lazyView(() => import('./features/v2/EveningPractice').then(m => m.EveningPracticeHost));
 import type { SubjectCardModel } from './lib/curriculum/mastery';
 
@@ -2878,23 +2877,11 @@ export function App() {
    * Callback de complétion du Tuteur Interactif Duolingo / Séries de préparation examen :
    * Valide la séance, incrémente les statistiques et affiche la célébration avec le temps exact réalisé.
    */
-  /** KONAN V2 : lance UNE mini-leçon choisie à l'accueil ou sur la carte d'une matière. */
   /**
-   * Soirée en minutes réelles (fondateur, 2026-12-13, option A) : une NOUVELLE mini-leçon ne s'ouvre pas
-   * quand le programme du soir est fait (entraînement à la place) ou que la ligne de cette matière est finie.
+   * KONAN V2 : lance UNE mini-leçon choisie à l'accueil ou sur la carte d'une matière. Jamais refusée
+   * (fondateur 2026-12-26 : plus d'entraînement imposé ni de « Pas de nouvelle leçon ce soir »).
    */
-  const handleLaunchMapLesson = (args: LaunchLessonArgs) => {
-    const uid = state.userAccount?.googleId || 'local_student';
-    const rhythm = state.preferences?.burnoutPlan;
-    if (!rhythm) { openMapLesson(args); return; }
-    void import('./lib/eveningGuard')
-      .then(({ checkNewLessonTonight }) => {
-        const refusal = checkNewLessonTonight(uid, rhythm, args.card, args.pointId);
-        if (refusal) requestEvening(refusal);
-        else openMapLesson(args);
-      })
-      .catch(() => openMapLesson(args));
-  };
+  const handleLaunchMapLesson = (args: LaunchLessonArgs) => openMapLesson(args);
 
   const openMapLesson = ({ card, volet, pointId }: LaunchLessonArgs) => {
     const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
@@ -3404,6 +3391,7 @@ export function App() {
                 grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
                 classLabel={effectiveClassLabel}
                 xpBySubject={state.gamification?.xpBySubject}
+                xpDays={state.gamification?.xpDays}
                 openKey={matiereOpenKey}
                 onOpenKeyConsumed={() => setMatiereOpenKey(null)}
                 onLaunchLesson={handleLaunchMapLesson}
@@ -3774,6 +3762,7 @@ export function App() {
                   userId={state.userAccount?.googleId || 'local_student'}
                   grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
                   xpBySubject={state.gamification?.xpBySubject}
+                  xpDays={state.gamification?.xpDays}
                   subjects={state.subjects}
                   classSlots={state.classSlots}
                 />
