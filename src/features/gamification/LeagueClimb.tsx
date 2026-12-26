@@ -16,7 +16,7 @@ import { FitText } from './FitText';
 import { DivisionBadge } from './LeagueView';
 import { raceSfx } from '../../lib/sound/raceSounds';
 
-const PROMOTE_COUNT = 15;
+const PROMOTE_COUNT = 10; // comme le serveur : les 10 premiers montent (groupes de 17)
 const MAX_PASSED_SHOWN = 3;
 const ROW_H = 58;
 const ordinal = (n: number) => (n === 1 ? '1re' : `${n}e`);
@@ -63,7 +63,7 @@ export function computeLeagueClimb(before: LeagueBoard | null, after: LeagueBoar
   for (const p of shown) rows.push({ key: keyOf(p.after), before: p.before, after: p.after, me: false, passed: true });
   rows.push({ key: '__me', before: meB, after: meA, me: true, passed: false });
 
-  const limit = Math.max(after.promoteCount || 0, after.keepCount || 0, PROMOTE_COUNT);
+  const limit = Math.max(after.promoteCount || 0, after.keepCount || 0) || PROMOTE_COUNT;
   return {
     division: after.division,
     divisionName: after.divisionName || DIVISION_STYLES[after.division]?.name || '',

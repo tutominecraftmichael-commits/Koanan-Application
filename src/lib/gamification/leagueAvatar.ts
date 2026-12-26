@@ -1,7 +1,7 @@
 /**
  * Photo de profil pour le classement de la ligue : un lien (photo Google) est envoyé tel quel ;
  * une photo choisie dans l'appli est réduite à 64 × 64 px (≈ 3 Ko) pour que le classement de
- * 30 élèves reste léger sur téléphone.
+ * 17 élèves reste léger sur téléphone.
  */
 const cache = new Map<string, string>();
 

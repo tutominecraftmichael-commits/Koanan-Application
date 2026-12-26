@@ -98,7 +98,7 @@ async function repackWeekOnce(db, metaRef, current, nowMs) {
 
 /**
  * Réunit les groupes trop éclatés de la semaine : pour chaque division, tous les élèves des groupes de la
- * semaine sont répartis dans le plus petit nombre de groupes possible (≤ 30, tailles équilibrées). Les XP de la
+ * semaine sont répartis dans le plus petit nombre de groupes possible (≤ 17, tailles équilibrées). Les XP de la
  * semaine ne changent pas (ils sont dans la fiche de l'élève). Une division déjà bien rangée n'est pas touchée.
  * Les groupes vidés restent fermés (open: false, mergedInto).
  */
@@ -188,7 +188,7 @@ function shuffle(list, rand = Math.random) {
 
 /**
  * Élèves classés la semaine `closedWeek` avec au moins 1 XP → groupes de `currentWeek` dans leur division
- * (déjà mise à jour par le classement). Groupes équilibrés (31 élèves → 16 + 15), ouverts tant qu'ils ne sont
+ * (déjà mise à jour par le classement). Groupes équilibrés (35 élèves → 12 + 12 + 11), ouverts tant qu'ils ne sont
  * pas pleins : les élèves qui se connectent ensuite les complètent. Un élève déjà placé cette semaine (il s'est
  * connecté avant) n'est pas touché.
  */

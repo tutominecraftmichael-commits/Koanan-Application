@@ -146,7 +146,7 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
       { title: 'Cours guidés du programme officiel', detail: 'Seconde à Terminale, Licence 1 et Licence 2 (ENTD & SRIT) : mini-leçons, QCM et rattrapage de tes erreurs.' },
       { title: 'Quêtes du jour et bougie quotidienne', detail: 'Des objectifs de révision chaque jour avec rappels automatiques.' },
       { title: 'KONAN retient tes erreurs', detail: 'Il te les repose au bon moment, dans « Révisions ».' },
-      { title: 'Ligue de la semaine', detail: 'Gagne des XP et affronte 30 élèves, de Bronze à Perle.' },
+      { title: 'Ligue de la semaine', detail: 'Gagne des XP et affronte 16 élèves, de Bronze à Perle.' },
       { title: 'Un rythme de travail réglé pour toi', detail: 'Des pauses au bon moment, rien à choisir.' },
     ],
   },

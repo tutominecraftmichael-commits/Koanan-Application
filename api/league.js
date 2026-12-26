@@ -97,7 +97,8 @@ async function buildBoard(db, player, nowMs, out = null) {
     totalXp: player.totalXp || 0,
     promoteCount: division === DIVISIONS.length ? 0 : PROMOTE_COUNT,
     keepCount: division === DIVISIONS.length ? PROMOTE_COUNT : 0,
-    demoteCount: division === 1 ? 0 : division === DIVISIONS.length ? null : DEMOTE_COUNT,
+    // Les 5 derniers descendent (Perle comprise) ; Bronze : personne
+    demoteCount: division === 1 ? 0 : DEMOTE_COUNT,
     lastResult: player.lastResult || null,
     // KONAN V2 : bougie du jour et série, comptées par le serveur
     candle: candleOf(player, nowMs),

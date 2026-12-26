@@ -62,7 +62,7 @@ await test('overtakeMessage : prénom, place, XP qui manquent, ton positif', () 
   assert.equal(one.gap, 8);
   assert.match(one.body, /^Te voilà 6e de ta ligue\. /);
   assert.match(one.body, /8 XP/);
-  const many = overtakeMessage({ me: { weekXp: 10 }, ahead: [{ displayName: 'Koffi', weekXp: 40 }, { displayName: 'Awa', weekXp: 30 }], rank: 16, division: 1, seed: 1 });
+  const many = overtakeMessage({ me: { weekXp: 10 }, ahead: [{ displayName: 'Koffi', weekXp: 40 }, { displayName: 'Awa', weekXp: 30 }], rank: 11, division: 1, seed: 1 }); // 10 premiers montent
   assert.equal(many.title, '2 élèves viennent de te dépasser !');
   assert.match(many.body, /^Tu es juste sous la zone de montée\. /);
   assert.match(many.body, /21 XP/); // le plus proche : Awa (30 − 10 + 1)
