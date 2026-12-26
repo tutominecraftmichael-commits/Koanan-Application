@@ -210,7 +210,7 @@ export const LabPanel: React.FC<{
     <p className={`mb-1 text-sm font-bold ${fill ? 'text-white' : 'text-slate-800 dark:text-slate-100'}`}>{title}</p>
     {sliders?.map((s) => (
       <label key={s.key} className="mt-1.5 flex items-center gap-3">
-        <span className={`w-24 text-sm font-black ${fill ? TONE[s.tone].fill : TONE[s.tone].light}`}>
+        <span className={`min-w-24 shrink-0 whitespace-nowrap text-sm font-black ${fill ? TONE[s.tone].fill : TONE[s.tone].light}`}>
           {s.name} = {fmt(s.value, s.step < 1 ? 1 : 0)} {s.unit}
         </span>
         <input
