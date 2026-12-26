@@ -18,7 +18,7 @@ import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { Subtitles } from './Subtitles';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { soundFX } from '../../lib/audioEffects';
-import { COMBO_FIRE, LessonFxStyles, LessonProgressBar, XpCounter } from '../tutor/lessonFx';
+import { COMBO_FIRE, LessonFxStyles, LessonProgressBar } from '../tutor/lessonFx';
 import { buzz, useBoltStrike } from '../tutor/lessonFxHooks';
 
 interface Props<S> {
@@ -33,8 +33,6 @@ interface Props<S> {
   autoStart?: boolean;
   /** Fin de l'explication, avec le score : questions réussies du premier coup sur le nombre de questions. */
   onDone?: (result: ExplainerResult) => void;
-  /** XP de la séance au début de l'explication (dans la leçon) : affichés en haut, −1 à chaque erreur. */
-  xp?: number;
 }
 
 export interface ExplainerResult {
@@ -139,7 +137,7 @@ const isFullscreenNow = () => {
   return !!(doc.fullscreenElement || doc.webkitFullscreenElement);
 };
 
-export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone, xp }: Props<S>) {
+export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone }: Props<S>) {
   const still = stillScene !== undefined;
   const [started, setStarted] = useState(still || !!autoStart);
   /**
@@ -172,7 +170,6 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
    * à 5, 10, 15… bonnes réponses d'affilée (la barre passe alors en bleu électrique), vibrations, « −1 XP » à chaque erreur.
    */
   const [streak, setStreak] = useState(0);
-  const [mistakes, setMistakes] = useState(0);
   const mistakesRef = useRef(0);
   const bestStreakRef = useRef(0);
   const bolt = useBoltStrike();
@@ -288,7 +285,6 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   /** Une erreur : −1 XP qui s'envole, la série retombe, le téléphone vibre. */
   const countMistake = () => {
     mistakesRef.current += 1;
-    setMistakes(mistakesRef.current);
     buzz([80, 50, 80]);
     try { soundFX.playWrong(); } catch { /* idem */ }
   };
@@ -437,11 +433,10 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
             <RotateCcw className="h-[18px] w-[18px]" strokeWidth={2.6} />
             <span>Revenir</span>
           </RoundButton>
-          {/* Barre de la mini-leçon : l'éclair de chaque bonne réponse vient la frapper ; XP de la séance */}
+          {/* Barre de la mini-leçon : à 5, 10, 15 bonnes réponses d'affilée, l'éclair vient la frapper */}
           {!still && (
             <div className="mx-3 flex min-w-0 flex-1 items-center gap-2">
               <LessonProgressBar onDark done={pos + (quiz && quizAnswered ? 1 : 0)} total={order.length} combo={streak} />
-              {xp !== undefined && <XpCounter onDark xp={Math.max(0, xp - mistakes)} mistakes={mistakes} />}
             </div>
           )}
           {!still && fullscreenSupported() && (

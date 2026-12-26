@@ -80,7 +80,7 @@ import { MatchPairsExercise } from './MatchPairsExercise';
 import { AskCommunityButton } from '../community/AskCommunity';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
 import { FullscreenReturnIcon, KonanSays, LessonFlame, LessonStreakLine } from './lessonUi';
-import { CelebrationBurst, COMBO_FIRE, CorrectSparks, CountUp, LessonFxStyles, LessonProgressBar, Reveal, XpCounter } from './lessonFx';
+import { CelebrationBurst, COMBO_FIRE, CorrectSparks, CountUp, LessonFxStyles, LessonProgressBar, Reveal } from './lessonFx';
 
 /** Fin de mini-leçon : la bougie s'allume à 0,7 s, le bilan apparaît à 1,6 s (puis ses chiffres montent). */
 const CANDLE_IGNITE_MS = 700;
@@ -2260,7 +2260,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <LessonExplainer
           key={`explainer-${currentPoint.id}`}
           pointId={currentPoint.id}
-          xp={sessionXp}
           onFinish={(result) => {
             if (!result) {
               // Explication introuvable (réseau) : la leçon classique prend le relais
@@ -2336,8 +2335,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <span className="shrink-0 font-display text-[14px] font-black tabular-nums text-slate-600 dark:text-slate-300" title={phase === 'warmup' ? 'Questions déjà vues' : 'Étapes de la leçon'}>
             {phase === 'warmup' ? `${Math.min(barDone + 1, barTotal)} / ${barTotal}` : `${activeStepIndex + 1} / ${totalSteps}`}
           </span>
-          {/* XP de la séance : chaque erreur le fait trembler et « −1 XP » s'envole */}
-          <XpCounter xp={sessionXp} mistakes={mistakeCount} />
           <FullscreenReturnIcon />
         </div>
         <div className="mt-3 flex items-start gap-2">

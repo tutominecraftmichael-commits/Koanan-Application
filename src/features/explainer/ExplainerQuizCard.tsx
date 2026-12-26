@@ -49,7 +49,8 @@ function Rich({ text }: { text: string }) {
   );
 }
 
-function Feedback({ correct, explain, answerText, details }: { correct: boolean; explain: string; answerText?: string; details?: string[] }) {
+/** `xpLost` : XP retirés (1 par erreur, 1 par liaison fausse), affichés « −1 XP » en rouge (fondateur 2026-12-25). */
+function Feedback({ correct, explain, answerText, details, xpLost = 0 }: { correct: boolean; explain: string; answerText?: string; details?: string[]; xpLost?: number }) {
   const [open, setOpen] = useState(false);
   const detailsRef = useRef<HTMLDivElement>(null);
   const showDetails = !correct && !!details?.length;
@@ -71,6 +72,11 @@ function Feedback({ correct, explain, answerText, details }: { correct: boolean;
           <X className="h-4 w-4" strokeWidth={3} />
         )}
         {correct ? 'Bien vu !' : 'Pas tout à fait…'}
+        {xpLost > 0 && (
+          <span className="ml-auto shrink-0 rounded-full bg-red-600 px-2.5 py-0.5 text-[12.5px] font-black text-white shadow-[0_2px_0_#991B1B]">
+            −{xpLost} XP
+          </span>
+        )}
       </p>
       {!correct && answerText && (
         <p className="mb-1.5 text-[15px] font-semibold text-slate-800 dark:text-slate-100">
@@ -149,7 +155,7 @@ export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, onMistake
             );
           })}
         </div>
-        {answered && <Feedback correct={correct} explain={quiz.explain} answerText={options[answer]} details={quiz.details} />}
+        {answered && <Feedback correct={correct} explain={quiz.explain} answerText={options[answer]} details={quiz.details} xpLost={correct ? 0 : 1} />}
       </div>
     );
   }
@@ -187,6 +193,7 @@ export const ExplainerQuizCard: React.FC<Props> = ({ quiz, onAnswered, onMistake
             explain={quiz.explain}
             answerText={`${before}${quiz.bank[quiz.answer]}${after}`.replace(/\s+/g, ' ').trim()}
             details={quiz.details}
+            xpLost={correct ? 0 : 1}
           />
         )}
       </div>
@@ -252,7 +259,7 @@ function MatchQuiz({ quiz, onAnswered, onMistake }: { quiz: Extract<ExplainerQui
         </div>
       </div>
       {!done && <p className="mt-2 text-center text-xs font-semibold text-slate-500 dark:text-slate-400">Touche un élément à gauche, puis son partenaire à droite.</p>}
-      {done && <Feedback correct={mistakes === 0} explain={quiz.explain} details={quiz.details} />}
+      {done && <Feedback correct={mistakes === 0} explain={quiz.explain} details={quiz.details} xpLost={mistakes} />}
     </div>
   );
 }
