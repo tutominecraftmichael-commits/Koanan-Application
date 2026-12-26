@@ -213,6 +213,30 @@ function takePourDemainParam(): string | null {
   return key;
 }
 
+/** Post de « ?entraide=<id> » (notification Entraide : réaction, commentaire), « 1 » = l'onglet seulement, ou null. */
+function entraideParamOf(url: string): string | null {
+  try {
+    const id = new URL(url, window.location.origin).searchParams.get('entraide');
+    return id && /^[\w-]{1,140}$/.test(id) ? id : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Lit « ?entraide= » à l'ouverture de l'appli puis l'enlève de l'adresse. */
+function takeEntraideParam(): string | null {
+  if (typeof window === 'undefined') return null;
+  const id = entraideParamOf(window.location.href);
+  if (id) {
+    try {
+      const u = new URL(window.location.href);
+      u.searchParams.delete('entraide');
+      window.history.replaceState(window.history.state, '', `${u.pathname}${u.search}${u.hash}`);
+    } catch { /* adresse laissée telle quelle */ }
+  }
+  return id;
+}
+
 export function App() {
   const [state, setState] = useState<AppState>(() => loadAppState());
 
@@ -237,6 +261,9 @@ export function App() {
   // « Pour demain » (2026-12-25) : notification touchée → /?pourdemain=<matière> : l'accueil ouvre la mini-leçon.
   // Appli déjà ouverte : le Service Worker transmet l'adresse (KONAN_OPEN_URL).
   const [pourDemainKey, setPourDemainKey] = useState<string | null>(() => takePourDemainParam());
+  // Notification Entraide touchée (2026-12-26) : /?entraide=<post> ouvre l'onglet Entraide sur ce post
+  const [entraideTarget, setEntraideTarget] = useState<string | null>(() => takeEntraideParam());
+  const clearEntraideTarget = useCallback(() => setEntraideTarget(null), []);
   useEffect(() => {
     const sw = typeof navigator !== 'undefined' ? navigator.serviceWorker : undefined;
     if (!sw) return;
@@ -244,6 +271,8 @@ export function App() {
       if (e.data?.type !== 'KONAN_OPEN_URL') return;
       const key = pourDemainParamOf(String(e.data.url || ''));
       if (key) setPourDemainKey(key);
+      const post = entraideParamOf(String(e.data.url || ''));
+      if (post) setEntraideTarget(post);
     };
     sw.addEventListener('message', onMessage);
     return () => sw.removeEventListener('message', onMessage);
@@ -1383,6 +1412,13 @@ export function App() {
     if (activeView === 'dashboard' || activeView === 'tutor' || activeView === 'landing') return;
     setActiveView('dashboard');
   }, [pourDemainKey, state.userAccount?.isLoggedIn, activeView, setActiveView]);
+  // Notification Entraide touchée : l'onglet Entraide, sur le post (jamais en pleine leçon : après, au retour).
+  // L'onglet montre le post puis efface la demande (clearEntraideTarget).
+  useEffect(() => {
+    if (!entraideTarget || !state.userAccount?.isLoggedIn) return;
+    if (activeView === 'tutor' || activeView === 'landing' || activeView === 'community') return;
+    setActiveView('community');
+  }, [entraideTarget, state.userAccount?.isLoggedIn, activeView, setActiveView]);
   const canOpenAdmin = isLocalAdminEnvironment() || isAdminAccount;
   // KONAN Plus seulement (choix du fondateur, 2026-11-24) : l'administrateur l'a en « Mode Plus », pas en « Mode Pro »
   const plusAccess = effectivePlanTier === 'plus';
@@ -3356,6 +3392,17 @@ export function App() {
               const ready = !v.login.claimedToday || v.quests.some((q) => q.progress >= q.target && !q.claimed) || (v.lanterns.length >= v.lanternsForFrame && !v.pathClaimed);
               return <HolidayEventBanner label={holidayThemeOf(v.phase).buttonLabel} ready={ready} onOpen={() => setHolidayOpen(true)} />;
             })()}
+            {/* Notifications pas encore autorisées (ou bloquées, ou iPhone sans installation) : la carte pour les activer,
+                en haut de l'accueil (2026-12-26 : avant, elle n'était que sur l'ancien tableau de bord, introuvable) */}
+            {activeView === 'dashboard' && state.userAccount?.isLoggedIn && !state.isDemoMode && !profileScreen && (
+              <NotificationActivationCard
+                uid={state.userAccount?.googleId}
+                email={state.userAccount?.email}
+                planTier={effectivePlanTier}
+                onActivated={syncAlertsNow}
+                className="mb-5"
+              />
+            )}
             {/* KONAN V2 : Accueil = chapitre en cours + chemin des mini-leçons + KONAN */}
             {activeView === 'dashboard' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
               <HomeV2
@@ -3416,6 +3463,8 @@ export function App() {
                 userId={state.userAccount?.googleId || 'local_student'}
                 isLoggedIn={Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
                 classLabel={effectiveClassLabel}
+                focusPostId={entraideTarget}
+                onFocused={clearEntraideTarget}
               />
             )}
 

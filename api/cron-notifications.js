@@ -16,7 +16,8 @@
  * Accès : secret CRON_SECRET, dans l'en-tête « X-Cron-Secret », « Authorization: Bearer … » ou « ?key=… ».
  * Outils (même secret) : ?diagnostic=1 (état de la configuration), ?test=<email>&situation=avant|retard|manquee|rattrapage|rappel
  * (envoie une vraie notification à cet élève), &dry=1 (écrit le message sans l'envoyer),
- * ?test=<email>&depasse=1 (exemple de « … vient de te dépasser ! » à cet élève).
+ * ?test=<email>&depasse=1 (exemple de « … vient de te dépasser ! » à cet élève),
+ * ?test=<email>&entraide=reaction|commentaire (exemple de notification d'Entraide à cet élève, &dry=1 possible).
  */
 
 import { loadLocalEnvIfPresent, secretsMatch, providedSecret } from './_env.js';
@@ -40,6 +41,14 @@ import { firstNameOf, nextWeekPourDemain, tomorrowMessage, tomorrowPayload } fro
 const APP_VAPID_PUBLIC_KEY = 'BFMUUoknQ9de4CCl1wew4j3SGHtMDBRpk9DhE1vAH3OewLXF8m43FhO26yq1X5eeOZ97jNvbScN_41u10gxy4PY';
 const STALE_MS = 20 * 60 * 1000;
 const MAX_PER_RUN = 150;
+/** Rappel du jour (bougie + quête, « Pour demain ») : encore utile 1 h plus tard si le téléphone était hors connexion. */
+const REMINDER_TTL_S = 60 * 60;
+/**
+ * Alertes de séance (avant, retard, manquée, rattrapage) : coupées le 2026-12-26 (KONAN V2 ne montre plus de séances
+ * à heure fixe). Les anciennes enveloppes de séance encore dans la file sont écartées et jamais reprogrammées ;
+ * l'appli à jour dépose les rappels « bougie + quête » à la place. Même interrupteur dans src/services/pushQueueService.ts.
+ */
+const SESSION_ALERTS = false;
 
 let webpush, initializeApp, getApps, cert, getFirestore, FieldValue;
 let modulesLoaded = false;
@@ -168,6 +177,7 @@ function checkEnvelope(env, userData) {
   // Enveloppes d'avant la v3 : déposées sans nettoyage des anciens plannings, elles pouvaient
   // annoncer une matière ou une heure qui n'existe plus. L'application les remplace dès son ouverture.
   if (Number(env.v) !== 3) return { ok: false, reason: 'ancienne enveloppe (v2)' };
+  if (!SESSION_ALERTS && env.kind !== 'rappel') return { ok: false, reason: 'alerte de séance (coupée en V2)' };
 
   // L'enveloppe vient du planning de l'appareil que l'élève utilise (le serveur efface toutes les
   // autres) : c'est elle qui fait foi pour la matière et l'heure. La fiche cloud peut être en retard
@@ -205,6 +215,7 @@ function addDaysYmd(ymd, days) {
  */
 export function nextWeekEnvelope(id, env, deviceData, nowMs) {
   if (Number(env?.v) !== 3 || !ALERT_KINDS[env.kind] || !/^\d{4}-\d{2}-\d{2}$/.test(String(env.date || ''))) return null;
+  if (!SESSION_ALERTS && env.kind !== 'rappel') return null;
   const lastPlanAt = Number(deviceData?.lastPlanAt) || 0;
   if (nowMs - lastPlanAt < AUTONOMY_AFTER_MS) return null;
   const gen = Number(env.gen) || 0;
@@ -347,14 +358,19 @@ function pushPayload(message, alert) {
   });
 }
 
-/** Envoie sur tous les appareils ; renvoie le nombre de réussites et les abonnements morts. */
-async function sendToDevices(subs, payload) {
+/**
+ * Envoie sur tous les appareils ; renvoie le nombre de réussites et les abonnements morts.
+ * `ttl` (secondes) : combien de temps le service push garde la notification si le téléphone est hors
+ * connexion (données coupées, téléphone éteint). 15 min pour une alerte de séance (après, elle serait fausse) ;
+ * plus long pour un rappel du jour (1 h) ou une notification d'Entraide (6 h).
+ */
+async function sendToDevices(subs, payload, { ttl = 900 } = {}) {
   let delivered = 0;
   const dead = [];
   const errors = [];
   await Promise.all(subs.map(async ({ key, subscription }) => {
     try {
-      await webpush.sendNotification(subscription, payload, { TTL: 900, urgency: 'high' });
+      await webpush.sendNotification(subscription, payload, { TTL: ttl, urgency: 'high' });
       delivered += 1;
     } catch (err) {
       const code = err?.statusCode;
@@ -689,6 +705,24 @@ export default async function handler(req, res) {
       await removeDeadSubscriptions(db, userId, sent.dead);
       return res.status(200).json({ success: sent.delivered > 0, testMode: true, message: msg, devices: subs.length, delivered: sent.delivered, errors: sent.errors });
     }
+    if (testEmail && params.get('entraide')) {
+      // Exemple de notification d'Entraide à CE seul élève (aucun post modifié) : &entraide=reaction|commentaire
+      const { communityMessage, communityPayload, COMMUNITY_TTL_S } = await import('./_communityAlerts.js');
+      const userSnap = await db.collection('users').where('email', '==', testEmail).limit(1).get();
+      if (userSnap.empty) return res.status(200).json({ success: false, testMode: true, diagnostic: 'USER_NOT_FOUND' });
+      const userId = userSnap.docs[0].id;
+      const { device } = (await loadUsers(db, [userId])).get(userId);
+      const sample = params.get('entraide') === 'commentaire'
+        ? { exemple: { type: 'checkin', newReactions: 2, newReplies: 1, newAnswers: 0, lastReaction: 'support', totalReactions: 5, lastReply: { name: 'Aïcha', text: 'Courage, demain ça ira mieux ! On est ensemble.' }, at: nowMs } }
+        : { exemple: { type: 'checkin', newReactions: 3, newReplies: 0, newAnswers: 0, lastReaction: 'celebrate', totalReactions: 5, at: nowMs } };
+      const msg = communityMessage(sample);
+      const subs = subscriptionsOf(device);
+      if (params.get('dry')) return res.status(200).json({ success: true, testMode: true, dry: true, message: msg, devices: subs.length });
+      if (!subs.length) return res.status(200).json({ success: false, testMode: true, diagnostic: 'NO_DEVICE', message: msg });
+      const sent = await sendToDevices(subs, communityPayload(msg), { ttl: COMMUNITY_TTL_S });
+      await removeDeadSubscriptions(db, userId, sent.dead);
+      return res.status(200).json({ success: sent.delivered > 0, testMode: true, message: msg, devices: subs.length, delivered: sent.delivered, errors: sent.errors });
+    }
     if (testEmail && params.get('pourdemain')) {
       // « Pour demain » à CE seul élève : sa prochaine notification déposée par l'appli, envoyée tout de suite
       // (&dry=1 : texte seulement). L'enveloppe reste dans la file : elle partira aussi à son heure.
@@ -775,7 +809,7 @@ export default async function handler(req, res) {
         const recent = [...already.flatMap((m) => [m.body, m.title]), ...recentOf(person.device)];
         const message = tomorrowMessage(env.pourDemain, { prenom: firstNameOf(person.user), seed: `${env.date}|${env.userId}`, recent });
         stats.pourDemain = (stats.pourDemain || 0) + 1;
-        const sent = await sendToDevices(subs, tomorrowPayload(message, alertToSend));
+        const sent = await sendToDevices(subs, tomorrowPayload(message, alertToSend), { ttl: REMINDER_TTL_S });
         if (sent.delivered > 0) sentByUser.set(env.userId, [...already, message]);
         stats.sent += 1;
         stats.delivered += sent.delivered;
@@ -794,7 +828,7 @@ export default async function handler(req, res) {
       const recent = [...already.flatMap((m) => [m.body, m.title]), ...recentOf(person.device)];
       const { message } = await writeMessage(alertToSend, person.user, person.device, now, recent, person.goal);
       if (message.source === 'ia') stats.ai += 1; else stats.fallback += 1;
-      const sent = await sendToDevices(subs, pushPayload(message, alertToSend));
+      const sent = await sendToDevices(subs, pushPayload(message, alertToSend), { ttl: env.kind === 'rappel' ? REMINDER_TTL_S : 900 });
       if (sent.delivered > 0) sentByUser.set(env.userId, [...already, message]);
       stats.sent += 1;
       stats.delivered += sent.delivered;
@@ -861,6 +895,15 @@ export default async function handler(req, res) {
       if (overtakes) stats.leagueOvertakes = overtakes;
     } catch (e) {
       stats.leagueOvertakesError = String(e?.message || e).slice(0, 120);
+    }
+
+    // Entraide : réactions, commentaires et réponses au quiz sur les posts de l'élève (nuit : attend 7 h)
+    try {
+      const { runCommunityAlerts } = await import('./_communityAlerts.js');
+      const community = await runCommunityAlerts(db, nowMs, { loadUsers, subscriptionsOf, sendToDevices, removeDeadSubscriptions, mapWithLimit });
+      if (community) stats.community = community;
+    } catch (e) {
+      stats.communityError = String(e?.message || e).slice(0, 120);
     }
 
     // Bilan de la semaine aux parents par e-mail (dimanche 18 h, parents qui ont accepté seulement)

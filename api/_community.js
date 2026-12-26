@@ -11,6 +11,8 @@
  * - Protection des élèves : prénom, photo vérifiée et classe seulement (jamais l'école ni la ville). Textes vérifiés
  *   (insultes, moqueries, liens, numéros) avec les mêmes règles que l'appli (_communityRules.js).
  * - Limites par jour (questions, check-ins, réponses) tenues par le serveur.
+ * - Notifications (2026-12-26) : chaque première réaction, chaque commentaire et chaque réponse au quiz prévient
+ *   l'auteur du post (voir _communityAlerts.js ; le cron envoie).
  * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league, actions community_*).
  */
 import { FieldPath, FieldValue } from 'firebase-admin/firestore';
@@ -18,6 +20,19 @@ import { leagueCol } from './_leagueRules.js';
 import { firstNameOf } from './_feed.js';
 import { approvedAvatar } from './_photoModeration.js';
 import { COMMUNITY_LIMITS as L, COMMUNITY_REACTIONS, checkCommunityText, classKey, cleanQuestionSnapshot } from './_communityRules.js';
+import { recordCommunityEvent } from './_communityAlerts.js';
+
+/**
+ * Notification Entraide (fondateur 2026-12-26) : rangée pour le cron, jamais bloquante (la réaction ou le
+ * commentaire est déjà enregistré ; une erreur ici ne le fait pas échouer).
+ */
+async function notifyLater(db, targetUid, ev, nowMs) {
+  try {
+    await recordCommunityEvent(db, targetUid, ev, nowMs);
+  } catch (err) {
+    console.warn('[community/alert]', err?.message || err);
+  }
+}
 
 const postsCol = (db) => leagueCol(db, 'community');
 const quotaCol = (db) => leagueCol(db, 'community_quota');
@@ -170,7 +185,7 @@ export async function answerPost(db, uid, id, rawChoice, nowMs = Date.now()) {
   const choice = Number(rawChoice);
   if (!Number.isInteger(choice) || choice < 0) return { error: 'BAD_CHOICE' };
   const ref = postsCol(db).doc(String(id || '').slice(0, 140));
-  return db.runTransaction(async (tx) => {
+  const out = await db.runTransaction(async (tx) => {
     const snap = await tx.get(ref);
     if (!snap.exists) return { error: 'NOT_FOUND' };
     const key = snap.get('answerKey');
@@ -184,8 +199,16 @@ export async function answerPost(db, uid, id, rawChoice, nowMs = Date.now()) {
     if (Object.keys(answers).length >= MAX_ANSWERS) return { error: 'TOO_MANY' };
     const mine = { c: choice, ok: choice === key.index, at: nowMs };
     tx.update(ref, new FieldPath('answersBy', uid), mine);
-    return { myAnswer: result(mine), answerCount: Object.keys(answers).length + 1 };
+    return {
+      myAnswer: result(mine), answerCount: Object.keys(answers).length + 1,
+      notify: { to: snap.get('uid'), subject: snap.get('subject') || '' },
+    };
   });
+  if (!out.notify) return out;
+  // L'auteur apprend combien d'élèves ont répondu (jamais qui, ni juste ou faux)
+  await notifyLater(db, out.notify.to, { postId: ref.id, postType: 'question', subject: out.notify.subject, kind: 'answer', total: out.answerCount }, nowMs);
+  const { notify: _n, ...pub } = out;
+  return pub;
 }
 
 /** Check-in partagé (amis ou communauté). Une seule publication par check-in (clé fixe), 1 par jour. */
@@ -212,20 +235,37 @@ export async function postCheckIn(db, uid, body, nowMs = Date.now()) {
   return { id: ref.id };
 }
 
-/** Réaction (une par élève, changeable ; null = retirer). Pas sur ses propres posts. */
-export async function reactPost(db, uid, id, reaction) {
+/**
+ * Réaction (une par élève, changeable ; null = retirer). Pas sur ses propres posts.
+ * La PREMIÈRE réaction d'un élève sur un post prévient l'auteur (notification Entraide) ; la changer, la retirer
+ * puis la remettre ne le prévient pas une deuxième fois (reactNotified).
+ */
+export async function reactPost(db, uid, id, reaction, nowMs = Date.now()) {
   const r = reaction === null || reaction === undefined || reaction === '' ? null : String(reaction);
   if (r !== null && !COMMUNITY_REACTIONS.includes(r)) return { error: 'BAD_REACTION' };
   const ref = postsCol(db).doc(String(id || '').slice(0, 140));
-  return db.runTransaction(async (tx) => {
+  const out = await db.runTransaction(async (tx) => {
     const snap = await tx.get(ref);
     if (!snap.exists) return { error: 'NOT_FOUND' };
     if (snap.get('uid') === uid) return { error: 'OWN_POST' };
-    tx.update(ref, new FieldPath('reactionsBy', uid), r === null ? FieldValue.delete() : r);
-    const next = { ...(snap.get('reactionsBy') || {}) };
+    const before = snap.get('reactionsBy') || {};
+    const first = r !== null && !before[uid] && !(snap.get('reactNotified') || {})[uid];
+    if (first) tx.update(ref, new FieldPath('reactionsBy', uid), r, new FieldPath('reactNotified', uid), true);
+    else tx.update(ref, new FieldPath('reactionsBy', uid), r === null ? FieldValue.delete() : r);
+    const next = { ...before };
     if (r === null) delete next[uid]; else next[uid] = r;
-    return { reactions: reactionCounts(next), myReaction: r };
+    const counts = reactionCounts(next);
+    return {
+      reactions: counts, myReaction: r,
+      notify: first ? { to: snap.get('uid'), postType: snap.get('type'), subject: snap.get('subject') || '', total: counts.support + counts.helpful + counts.celebrate } : null,
+    };
   });
+  if (out.error) return out;
+  const { notify, ...pub } = out;
+  if (notify) {
+    await notifyLater(db, notify.to, { postId: ref.id, postType: notify.postType, subject: notify.subject, kind: 'reaction', reaction: r, total: notify.total }, nowMs);
+  }
+  return pub;
 }
 
 /** Réponse (explication ou encouragement). Texte vérifié, limites par post et par jour. */
@@ -243,7 +283,7 @@ export async function replyPost(db, uid, id, rawText, nowMs = Date.now()) {
   }
   if (!(await takeQuota(db, uid, 'replies', L.repliesPerDay, nowMs))) return { error: 'DAY_LIMIT' };
   const author = await authorOf(db, uid);
-  return db.runTransaction(async (tx) => {
+  const out = await db.runTransaction(async (tx) => {
     const snap = await tx.get(ref);
     if (!snap.exists) return { error: 'NOT_FOUND' };
     const replies = Array.isArray(snap.get('replies')) ? snap.get('replies') : [];
@@ -254,8 +294,20 @@ export async function replyPost(db, uid, id, rawText, nowMs = Date.now()) {
     };
     tx.update(ref, { replies: [...replies, reply] });
     const { uid: _u, ...pub } = reply;
-    return { reply: { ...pub, mine: true } };
+    return { reply: { ...pub, mine: true }, postUid: snap.get('uid'), postType: snap.get('type'), earlier: replies.map((x) => x?.uid) };
   });
+  if (out.error) return out;
+  const { postUid, postType, earlier, ...pub } = out;
+  const ev = { postId: ref.id, postType, kind: 'reply', name: author.authorName, text: t.text };
+  if (postUid !== uid) {
+    // Un commentaire sous le post de quelqu'un : son auteur est prévenu
+    await notifyLater(db, postUid, ev, nowMs);
+  } else {
+    // L'auteur répond sous son propre post : ceux qui y avaient écrit sont prévenus (10 au plus)
+    const others = [...new Set((earlier || []).filter((u) => u && u !== uid))].slice(-10);
+    await Promise.all(others.map((u) => notifyLater(db, u, { ...ev, theirs: true }, nowMs)));
+  }
+  return pub;
 }
 
 

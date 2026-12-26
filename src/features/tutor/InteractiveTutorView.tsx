@@ -2788,12 +2788,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                         return CORRECT_LINES[seed % CORRECT_LINES.length];
                       })()}
                     </p>
-                    {/* L'erreur se paie tout de suite : 1 XP en moins (chaque liaison fausse aussi) */}
-                    {(!isAnswerCorrect || fixedMatch) && (
-                      <span className="k-pop ml-auto shrink-0 rounded-full bg-red-600 px-2.5 py-1 font-display text-[13px] font-black text-white shadow-[0_2px_0_#991B1B]">
-                        −{fixedMatch ? matchMistakes : 1} XP
-                      </span>
-                    )}
+                    {/* Plus de badge rouge « −1 XP » dans la correction (fondateur 2026-12-26) */}
                     {/* Combo (fondateur 2026-12-26) : visible ici même quand la barre du haut est sortie de l'écran */}
                     {isAnswerCorrect && !fixedMatch && correctStreak >= COMBO_MIN && (
                       <span className="k-pop ml-auto shrink-0 whitespace-nowrap rounded-full bg-[#FF9600] px-2.5 py-1 font-display text-[13px] font-black tracking-wide text-white shadow-[0_2px_0_#C2570C]">
@@ -2804,7 +2799,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   <div className={`text-[14px] leading-relaxed max-h-44 overflow-y-auto ${isAnswerCorrect ? 'text-emerald-950 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
                     {fixedMatch && (
                       <p className="font-semibold mb-1">
-                        {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier : −{matchMistakes} XP. Tu t’es corrigé, la question est faite.
+                        {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier. Tu t’es corrigé, la question est faite.
                       </p>
                     )}
                     {!isAnswerCorrect && !isMatchExercise && activeExercise.options && activeExercise.correctAnswerIndex !== undefined && (
