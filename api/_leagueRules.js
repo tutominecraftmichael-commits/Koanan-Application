@@ -2,10 +2,10 @@
  * LIGUE KONAN — règles (sans accès réseau : testables à blanc).
  *
  * - Semaine de ligue : du lundi 00:00 au dimanche 23:59 (heure d'Abidjan = UTC).
- * - Groupes de 30 élèves de même division (classes et pays mélangés).
- * - Fin de semaine : les 15 premiers montent (les 5 premiers sont en Zone d'excellence ; en Perle, les 15
- *   premiers restent en Perle), les 16 derniers (dès la 16e place) sont en Zone de relégation et descendent
- *   (pas plus bas que Bronze).
+ * - Groupes de 17 élèves au plus, de même division (classes et pays mélangés). Fondateur 2026-12-26.
+ * - Fin de semaine : les 10 premiers montent (en Perle, ils restent en Perle) ; les 5 derniers sont en
+ *   Zone de relégation et descendent (pas plus bas que Bronze) ; ceux entre les deux (11e, 12e) restent.
+ *   Petit groupe : les 10 premiers d'abord, la relégation ne prend que les places après la 10e.
  *   Pour monter, il faut avoir gagné au moins 1 XP dans la semaine.
  * - Plus de réputation ni de division gelée (choix du fondateur, 2026-11-22 : l'appli démarre, on ne pénalise
  *   pas les nouveaux élèves). Tous les XP vérifiés comptent dans le classement de la semaine.
@@ -23,10 +23,10 @@ export const DIVISIONS = [
   { id: 4, name: 'Diamant', color: '#2563EB' },
   { id: 5, name: 'Perle', color: '#DB2777' },
 ];
-export const GROUP_SIZE = 30;
+export const GROUP_SIZE = 17;
 export const EXCELLENCE_COUNT = 5;
-export const PROMOTE_COUNT = 15;
-export const DEMOTE_COUNT = 15;
+export const PROMOTE_COUNT = 10;
+export const DEMOTE_COUNT = 5;
 
 // Mêmes valeurs que src/lib/gamification/gamification.ts
 export const LESSON_XP = [35, 50, 90, 140];
@@ -346,13 +346,15 @@ export function computeMovements(players, division) {
   ranked.forEach((p, i) => {
     const rank = i + 1;
     const top = rank <= PROMOTE_COUNT;
+    // Les 5 derniers du groupe (jamais parmi les 10 premiers)
+    const bottom = !top && rank > size - DEMOTE_COUNT;
     let to = division;
     if (division === DIVISIONS.length) {
-      // Perle : les 15 premiers gardent leur place, tous les autres redescendent
-      if (!top) to = division - 1;
+      // Perle : les 10 premiers gardent leur place, les 5 derniers redescendent, les autres restent
+      if (bottom) to = division - 1;
     } else if (top && (p.weekXp || 0) > 0) {
       to = division + 1;
-    } else if (!top && (rank > PROMOTE_COUNT || rank > size - DEMOTE_COUNT) && division > 1) {
+    } else if (bottom && division > 1) {
       to = division - 1;
     }
     out.set(p.uid, { rank, toDivision: to, movement: to > division ? 'up' : to < division ? 'down' : 'stay' });

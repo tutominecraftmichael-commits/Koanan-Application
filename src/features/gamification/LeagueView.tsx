@@ -10,7 +10,7 @@ import { FitText } from './FitText';
 
 /**
  * Ligue : carte du tableau de bord + écran du classement de la semaine (format Duolingo).
- * Les données viennent du serveur (/api/league) : XP vérifiés, groupes de 30, divisions.
+ * Les données viennent du serveur (/api/league) : XP vérifiés, groupes de 17, divisions.
  */
 
 const DIVISION_ORDER = [1, 2, 3, 4, 5] as const;
@@ -27,7 +27,9 @@ const DIVISION_META: Record<number, {
   4: { slug: 'diamant', src: '/league-badges/diamant.webp?v=3', tint: '#38BDF8', sparkColor: '#7DD3FC', auraLevel: 'intense' },
   5: { slug: 'perle', src: '/league-badges/perle.webp?v=3', tint: '#F472B6', sparkColor: '#FBCFE8', auraLevel: 'iridescent' },
 };
-const PROMOTE_COUNT = 15;
+// Mêmes valeurs que le serveur (api/_leagueRules.js) : groupes de 17, 10 montent, 5 descendent
+const PROMOTE_COUNT = 10;
+const DEMOTE_COUNT = 5;
 const ordinal = (n: number) => (n === 1 ? '1er' : `${n}e`);
 
 export function timeLeftLabel(endsAt: number, now = Date.now()): string {
@@ -99,13 +101,23 @@ export const DivisionBadge: React.FC<{ division: number; size?: number }> = ({ d
 
 /**
  * Zone d'un rang (mêmes règles que le serveur, api/_leagueRules.js computeMovements) :
- * - 15 premiers : zone de montée (maintien en Perle) ;
- * - les autres : zone de relégation, sauf en Bronze où personne ne descend (« stay »).
+ * - 10 premiers : zone de montée (maintien en Perle) ;
+ * - 5 derniers : zone de relégation, sauf en Bronze où personne ne descend ;
+ * - entre les deux (11e, 12e dans un groupe de 17) : ils restent (« stay »).
  */
+function promoteLimitOf(board: LeagueBoard): number {
+  return Math.max(board.promoteCount || 0, board.keepCount || 0) || PROMOTE_COUNT;
+}
+/** Première place de la zone de relégation (au-delà de la taille du groupe : personne ne descend). */
+function firstDownRankOf(board: LeagueBoard): number {
+  const size = board.rows.length;
+  // null (ancien serveur, Perle) : tous ceux après la zone de montée descendent
+  const demote = board.division <= 1 ? 0 : board.demoteCount === null ? size : (board.demoteCount ?? DEMOTE_COUNT);
+  return demote > 0 ? Math.max(promoteLimitOf(board), size - demote) + 1 : size + 1;
+}
 function zoneOf(board: LeagueBoard, rank: number): 'up' | 'keep' | 'stay' | 'down' {
-  const promoteLimit = Math.max(board.promoteCount || 0, board.keepCount || 0, PROMOTE_COUNT);
-  if (rank <= promoteLimit) return board.division === 5 ? 'keep' : 'up';
-  return board.division > 1 ? 'down' : 'stay';
+  if (rank <= promoteLimitOf(board)) return board.division === 5 ? 'keep' : 'up';
+  return rank >= firstDownRankOf(board) ? 'down' : 'stay';
 }
 
 /** Raison lisible d'un échec de chargement de la ligue. */
@@ -226,10 +238,11 @@ const LeagueRules: React.FC = () => (
     </div>
     <div className="space-y-1">
       <p className="font-extrabold text-slate-900 dark:text-white">Zones du classement & Fin de semaine</p>
-      <p>Groupes de 30 élèves au plus :</p>
+      <p>Groupes de 17 élèves au plus :</p>
       <ul className="space-y-1 pl-1">
-        <li><b className="text-emerald-600 dark:text-emerald-400">Zone de montée (15 premiers)</b> : ils montent d’une division (ou restent en Perle). Leur numéro est en vert.</li>
-        <li><b className="text-rose-600 dark:text-rose-400">Zone de relégation (les suivants)</b> : ils descendent d’une division à la fin de la semaine (sauf en Bronze). Leur numéro est en rouge.</li>
+        <li><b className="text-emerald-600 dark:text-emerald-400">Zone de montée (10 premiers)</b> : ils montent d’une division (ou restent en Perle). Leur numéro est en vert.</li>
+        <li><b className="text-slate-700 dark:text-slate-200">Juste après (11e et 12e)</b> : ils restent dans leur division. Leur numéro est en gris.</li>
+        <li><b className="text-rose-600 dark:text-rose-400">Zone de relégation (5 derniers)</b> : ils descendent d’une division à la fin de la semaine (sauf en Bronze). Leur numéro est en rouge.</li>
         <li>Le point vert sur une photo : l’élève est en ligne. Ta photo de profil est vue par tous les élèves après une vérification automatique ; sans photo, on voit tes initiales.</li>
       </ul>
     </div>
@@ -239,7 +252,8 @@ const LeagueRules: React.FC = () => (
 export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId: string) => void; questSection?: React.ReactNode }> = ({ board, onOpenPlayer, questSection }) => {
   const size = board.rows.length;
   const [showRules, setShowRules] = React.useState(false);
-  const promoteLimit = Math.max(board.promoteCount || 0, board.keepCount || 0, PROMOTE_COUNT);
+  const promoteLimit = promoteLimitOf(board);
+  const firstDown = firstDownRankOf(board);
   const current = DIVISION_STYLES[board.division] || DIVISION_STYLES[1];
   const nextDivisionName = DIVISION_STYLES[board.division + 1]?.name;
   // Ta ligne : combien d'XP pour dépasser l'élève juste devant
@@ -324,7 +338,8 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
             {board.rows.map((row) => {
               const zone = zoneOf(board, row.rank);
               const lastUp = row.rank === Math.min(promoteLimit, size);
-              const hasDownZone = board.division > 1 && size > promoteLimit;
+              // Bande « Zone de relégation » juste avant le premier élève qui descend
+              const beforeDown = row.rank === firstDown - 1 && firstDown <= size;
               // Fond de profil porté (Événement Fêtes) : dessiné sur toute la ligne, texte en clair par-dessus
               const bg = isBackgroundId(row.background) ? row.background : null;
               return (
@@ -370,8 +385,8 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
                       <ArrowUp className="h-3.5 w-3.5" />{board.division === 5 ? 'Zone de maintien' : 'Zone de montée'}
                     </li>
                   )}
-                  {lastUp && hasDownZone && (
-                    <li aria-hidden="true" className="flex items-center justify-center gap-2 border-b border-slate-100 bg-slate-50 py-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-red-700 dark:border-white/[0.06] dark:bg-white/[0.03] dark:text-red-400">
+                  {beforeDown && (
+                    <li aria-hidden="true" className={`flex items-center justify-center gap-2 ${lastUp ? 'border-b' : 'border-y'} border-slate-100 bg-slate-50 py-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-red-700 dark:border-white/[0.06] dark:bg-white/[0.03] dark:text-red-400`}>
                       <ArrowDown className="h-3.5 w-3.5" />Zone de relégation
                     </li>
                   )}
@@ -386,7 +401,7 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
         {questSection}
 
         <p className="text-xs text-center text-slate-500 dark:text-slate-400 pb-4">
-          Groupe de {size} élève{size > 1 ? 's' : ''} (30 au maximum). Les XP sont vérifiés par KONAN. Les XP du classement repartent de 0 chaque semaine (et donc dans ta nouvelle division) ; ton total est dans ton profil.
+          Groupe de {size} élève{size > 1 ? 's' : ''} (17 au maximum). Les XP sont vérifiés par KONAN. Les XP du classement repartent de 0 chaque semaine (et donc dans ta nouvelle division) ; ton total est dans ton profil.
         </p>
       </div>
     </div>
