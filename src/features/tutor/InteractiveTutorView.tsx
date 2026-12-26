@@ -67,7 +67,7 @@ import { afterShine } from '../../lib/shineClick';
 import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { soundFX } from '../../lib/audioEffects';
-import { lessonXp, lessonXpAfterMistakes } from '../../lib/gamification/gamification';
+import { lessonXp, lessonXpAfterMistakes, type MiniLessonXp } from '../../lib/gamification/gamification';
 import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
 import { reportStudyAnswer, startStudyActivity, subjectCardKey } from '../../lib/studyChrono';
 import { DevoirExerciseView } from './DevoirExerciseView';
@@ -118,8 +118,11 @@ export interface InteractiveTutorViewProps {
   canExplain?: boolean;
   /** Mode « Je ne comprends pas » (KONAN Pro) : ouvre la discussion avec KONAN sur l'étape affichée. */
   onNotUnderstood?: (context: TutorContext) => void;
-  /** Appelé dès qu'une mini-leçon est validée : score réel et durée (bougie bleue + XP, vérifiés par le serveur). */
-  onMiniLessonCompleted?: (pointId: string, stats: { firstTry: number; total: number; seconds: number; subCategory: StemSubCategory }) => void;
+  /**
+   * Appelé dès qu'une mini-leçon est validée : score réel et durée (bougie bleue + XP, vérifiés par le serveur).
+   * Renvoie les XP vraiment comptés, affichés à la fin de la mini-leçon.
+   */
+  onMiniLessonCompleted?: (pointId: string, stats: { firstTry: number; total: number; seconds: number; subCategory: StemSubCategory }) => MiniLessonXp | undefined | void;
   /** Ouvre les mini-jeux (XP à gogo, Course aux Questions) sans modifier le planning du lendemain. */
   onOpenMiniGames?: () => void;
   /** KONAN V2 : mini-leçon choisie sur la carte de la matière (séance d'une seule mini-leçon, sans échauffement). */
@@ -544,6 +547,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const pointStartedAtRef = useRef<number>(Date.now());
   // Durée de la mini-leçon qui vient d'être validée : carte « Vitesse » du bilan (fondateur 2026-12-26)
   const [pointSeconds, setPointSeconds] = useState<number>(0);
+  // XP vraiment comptés pour la mini-leçon qui vient d'être validée (carte « XP gagnés », fondateur 2026-12-26)
+  const [pointXp, setPointXp] = useState<MiniLessonXp | null>(null);
 
   /**
    * Prépare la révision du jour : les questions dues dans ce volet (3 pour 25 min, 4 pour 45 min, 5 au-delà),
@@ -1096,12 +1101,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         : { answered: totalExercisesAnswered, correct: totalFirstTryCorrect };
       const seconds = Math.round((Date.now() - pointStartedAtRef.current) / 1000);
       setPointSeconds(seconds);
-      onMiniLessonCompleted?.(currentItem.point.id, {
+      const counted = onMiniLessonCompleted?.(currentItem.point.id, {
         firstTry,
         total,
         seconds,
         subCategory: activeSubCategory,
       });
+      setPointXp(counted || null);
     }
   };
 
@@ -2882,6 +2888,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         const precision = recorded && recorded.total > 0
           ? Math.round((100 * recorded.firstTry) / recorded.total)
           : Math.round((100 * firstTry) / Math.max(1, pointExercises.length));
+        // Fondateur 2026-12-26 : « affiche les vrais XP comptés à la fin ». Mini-leçon de la carte : les XP que la
+        // ligue et les statistiques comptent (4 à 12 × bougie, 0 si déjà faite aujourd'hui). Séance du planning :
+        // les XP de la séance (donnés à la fin de la séance), comme avant.
+        const countedXp = pointXp && pointXp.reason !== 'in_session' ? pointXp : null;
+        const shownXp = countedXp ? countedXp.gained : sessionXp;
+        const scoreFirstTry = recorded ? recorded.firstTry : firstTry;
+        const scoreTotal = recorded ? recorded.total : pointExercises.length;
         const remainingInChapter = currentItem.totalPointsInChapter - (currentItem.pointIndexInChapter + 1);
         const isLastOfSession = activeItemIndex >= items.length - 1;
         return (
@@ -2926,12 +2939,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               <dl className="grid grid-cols-3 gap-2.5 text-center">
                 {/* Fondateur 2026-12-26 : XP gagnés · Précision · Vitesse. Les chiffres montent de 0 ; les cartes
                     tremblent et le téléphone vibre pendant le comptage. */}
-                {/* XP de la séance (vrais chiffres : barème de la séance moins 1 XP par erreur, rattrapage compris) : ils comptent pour la ligue */}
-                <div className={`${sessionXp > 0 ? 'kfx-rumble' : ''} overflow-hidden rounded-2xl border-2 border-[#FF9600] bg-[#FFF4E0] shadow-[0_4px_0_#E07F00] dark:bg-[#FF9600]/15`}>
+                {/* XP vraiment comptés (ligue, statistiques) : ceux de la mini-leçon, ou ceux de la séance du planning */}
+                <div className={`${shownXp > 0 ? 'kfx-rumble' : ''} overflow-hidden rounded-2xl border-2 border-[#FF9600] bg-[#FFF4E0] shadow-[0_4px_0_#E07F00] dark:bg-[#FF9600]/15`}>
                   <dt className="flex items-center justify-center gap-1 bg-[#FF9600] px-1 py-1 text-[11px] font-black uppercase tracking-wide text-white">
                     <Zap className="h-3.5 w-3.5 fill-current" aria-hidden="true" /> XP gagnés
                   </dt>
-                  <dd className="px-1 pb-2 pt-1.5 font-display text-[22px] font-black tabular-nums text-[#B35F00] dark:text-amber-200">+<CountUp value={sessionXp} vibrate /></dd>
+                  <dd className="px-1 pb-2 pt-1.5 font-display text-[22px] font-black tabular-nums text-[#B35F00] dark:text-amber-200">+<CountUp value={shownXp} vibrate /></dd>
                 </div>
                 {/* Précision = questions réussies du premier coup (les ratées restent ratées après le rattrapage) */}
                 <div className={`${precision > 0 ? 'kfx-rumble' : ''} overflow-hidden rounded-2xl border-2 border-[#58CC02] bg-[#EEFBE3] shadow-[0_4px_0_#46A302] dark:bg-[#58CC02]/15`}>
@@ -2954,7 +2967,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 Meilleur combo : <span className="font-black text-[#E07F00] dark:text-amber-300">×{bestStreak}</span> ({bestStreak} bonnes réponses d’affilée)
               </p>
             )}
-            {mistakeCount > 0 && (
+            {countedXp ? (
+              // D'où viennent les XP : bonnes réponses du premier coup, puis la bougie (jamais de reproche)
+              <p className="-mt-2 text-center text-[12.5px] leading-snug text-slate-600 dark:text-slate-400">
+                {countedXp.reason === 'already_today'
+                  ? 'Tu as déjà fait cette leçon aujourd’hui : ses XP sont déjà comptés. Refaire, c’est réviser !'
+                  : `${countedXp.base} XP pour ${scoreFirstTry} bonne${scoreFirstTry > 1 ? 's' : ''} réponse${scoreFirstTry > 1 ? 's' : ''} du premier coup sur ${scoreTotal}${countedXp.multiplier > 1 ? `, × ${countedXp.multiplier} grâce à ta bougie (${countedXp.multiplier} matières aujourd’hui)` : ''}.`}
+                {missedCount > 0 && ' Les questions ratées reviendront dans tes révisions.'}
+              </p>
+            ) : mistakeCount > 0 && (
               <p className="-mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">{sessionBaseXp} XP moins 1 XP par erreur ({mistakeCount} erreur{mistakeCount > 1 ? 's' : ''} : −{sessionBaseXp - sessionXp} XP). Les questions ratées reviendront dans tes révisions.</p>
             )}
 

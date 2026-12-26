@@ -71,7 +71,7 @@ import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
 import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
-import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, clearPendingEvents, gamificationOf, lessonXp } from './lib/gamification/gamification';
+import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, clearPendingEvents, gamificationOf, lessonXp, miniLessonXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
 import {
   clearFriendNotices,
@@ -3648,20 +3648,22 @@ export function App() {
                   const { after } = recordCandleActivity(uid, key);
                   const firstTimeToday = markPointDoneToday(uid, pointId);
                   recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
-                  if (stats.total > 0) {
-                    // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
-                    if (stats.total >= 2) addQuestLesson(uid, key);
-                    updateGamification((prev) => awardMiniLesson(prev.gamification, {
-                      subjectKey: key,
-                      pointId,
-                      total: stats.total,
-                      firstTry: stats.firstTry,
-                      seconds: stats.seconds,
-                      inSession: !activeTutorSession.focusPointId,
-                      multiplier: Math.max(1, after),
-                      firstTimeToday,
-                    }).gamification);
-                  }
+                  if (stats.total <= 0) return undefined;
+                  // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
+                  if (stats.total >= 2) addQuestLesson(uid, key);
+                  const info = {
+                    subjectKey: key,
+                    pointId,
+                    total: stats.total,
+                    firstTry: stats.firstTry,
+                    seconds: stats.seconds,
+                    inSession: !activeTutorSession.focusPointId,
+                    multiplier: Math.max(1, after),
+                    firstTimeToday,
+                  };
+                  updateGamification((prev) => awardMiniLesson(prev.gamification, info).gamification);
+                  // Les XP vraiment comptés : affichés à la fin de la mini-leçon (fondateur 2026-12-26)
+                  return miniLessonXp(info);
                 }}
               />
             )}

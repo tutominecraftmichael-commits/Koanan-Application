@@ -297,6 +297,26 @@ export function miniLessonBaseXp(firstTry: number, total: number): number {
 }
 
 /**
+ * XP vraiment comptés pour une mini-leçon (même calcul que api/_leagueRules.js) : 4 à 12 selon les étapes
+ * réussies du premier coup, × la bougie (1 à 3 matières aujourd'hui). 0 si elle est déjà faite aujourd'hui
+ * ou si elle fait partie d'une séance du planning (la séance donne ses XP à la fin).
+ * Fondateur 2026-12-26 : c'est ce chiffre qui s'affiche à la fin de la mini-leçon (« les vrais XP comptés »).
+ */
+export interface MiniLessonXp {
+  gained: number;
+  base: number;
+  multiplier: number;
+  reason: 'counted' | 'already_today' | 'in_session';
+}
+export function miniLessonXp(info: { total: number; firstTry: number; inSession: boolean; multiplier: number; firstTimeToday: boolean }): MiniLessonXp {
+  const multiplier = Math.max(1, Math.min(3, Math.round(info.multiplier) || 1));
+  const base = miniLessonBaseXp(info.firstTry, info.total);
+  if (info.inSession) return { gained: 0, base, multiplier, reason: 'in_session' };
+  if (!info.firstTimeToday) return { gained: 0, base, multiplier, reason: 'already_today' };
+  return { gained: base * multiplier, base, multiplier, reason: 'counted' };
+}
+
+/**
  * Mini-leçon validée : envoyée au serveur, qui allume la bougie et compte les XP (×1, ×2 ou ×3 selon le
  * nombre de matières différentes du jour). Ici : estimation affichée tout de suite (le serveur fait foi).
  * `inSession` : mini-leçon d'une séance du planning (XP déjà donnés par la séance) → bougie seulement.
@@ -307,8 +327,7 @@ export function awardMiniLesson(
   now: Date = new Date(),
 ): { gamification: GamificationState; gained: number } {
   const g = gamificationOf(g0);
-  const mult = Math.max(1, Math.min(3, Math.round(info.multiplier) || 1));
-  const gained = info.inSession || !info.firstTimeToday ? 0 : miniLessonBaseXp(info.firstTry, info.total) * mult;
+  const { gained, multiplier: mult } = miniLessonXp(info);
   const leagueEvent: LeagueEvent = {
     id: `M_${now.getTime().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
     kind: 'minilesson',
