@@ -293,19 +293,7 @@ function sessionInput(uid: string, rhythm: BurnoutPlan | null | undefined, ymd: 
   return { workMinutes: evening.workMinutes, catchUpMinutes: catchUp };
 }
 
-/**
- * Minutes de vrai travail prévues ce soir (créneau validé sans les pauses + rattrapage), ou null
- * (week-end, pas de rythme validé). Étape 2 du temps réel (fondateur, 2026-12-13) : le programme du soir
- * se compte en minutes, pas seulement en mini-leçons.
- */
-export function tonightWorkMinutes(uid: string, rhythm: BurnoutPlan | null | undefined, ymd: string = localYmd()): number | null {
-  // « Pour demain » : pas de minutes à remplir ni de leçon bloquée (mode libre)
-  if (tomorrowPlanMode()) return null;
-  const s = sessionInput(uid, rhythm, ymd);
-  if (!s) return null;
-  const total = Math.round(s.workMinutes + s.catchUpMinutes);
-  return total > 0 ? total : null;
-}
+// « Travail ce soir X / Y min » (tonightWorkMinutes) supprimé le 2026-12-26 (fondateur) : le soir ne se compte plus en minutes.
 
 function rhythmContext(rhythm: BurnoutPlan | null | undefined, session: QuestInput['session']): string {
   if (!rhythm) return '';

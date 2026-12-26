@@ -18,8 +18,8 @@ import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { Subtitles } from './Subtitles';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { soundFX } from '../../lib/audioEffects';
-import { COMBO_FIRE, LessonFxStyles, LessonProgressBar } from '../tutor/lessonFx';
-import { buzz, useBoltStrike } from '../tutor/lessonFxHooks';
+import { COMBO_MIN, isComboCheer, LessonFxStyles, LessonProgressBar } from '../tutor/lessonFx';
+import { buzz } from '../tutor/lessonFxHooks';
 
 interface Props<S> {
   def: ExplainerDef<S>;
@@ -166,13 +166,12 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   /** Premier essai de chaque question (scène → juste ou non) : c'est le score de la mini-leçon. */
   const firstTries = useRef(new Map<number, boolean>());
   /**
-   * Mêmes animations que la mini-leçon (fondateur 2026-12-25) : éclair bleu de la réponse vers la barre,
-   * à 5, 10, 15… bonnes réponses d'affilée (la barre passe alors en bleu électrique), vibrations, « −1 XP » à chaque erreur.
+   * Mêmes animations que la mini-leçon : badge « COMBO ×3 » et barre dorée dès 3 bonnes réponses d'affilée
+   * (fondateur 2026-12-26, à la place des éclairs), vibrations, « −1 XP » à chaque erreur.
    */
   const [streak, setStreak] = useState(0);
   const mistakesRef = useRef(0);
   const bestStreakRef = useRef(0);
-  const bolt = useBoltStrike();
 
   const index = order[pos] ?? 0;
   const scene = def.scenes[index];
@@ -294,22 +293,21 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   };
 
   /** Réponse à une question : une erreur (hors « relier » et hors rattrapage) la remet en rattrapage. */
-  const onAnswered = (correct: boolean, origin?: HTMLElement | null) => {
+  const onAnswered = (correct: boolean) => {
     setQuizAnswered(true);
     // Le score ne retient que le premier essai (ni le rattrapage, ni une question rejouée avec « Revenir »).
     if (!firstTries.current.has(index)) firstTries.current.set(index, correct);
     if (!correct && quiz && quiz.kind !== 'match' && !isRetry && !missed.current.includes(index)) missed.current.push(index);
     if (correct) {
       const next = streak + 1;
-      const ignite = next >= COMBO_FIRE && next % COMBO_FIRE === 0;
+      const comboStart = next === COMBO_MIN;
+      const cheer = isComboCheer(next);
       setStreak(next);
       bestStreakRef.current = Math.max(bestStreakRef.current, next);
-      // L'éclair seulement à 5, 10, 15… d'affilée (fondateur 2026-12-25)
-      if (ignite) bolt.fire(origin);
-      buzz(ignite ? [90, 50, 90, 50, 220] : next >= COMBO_FIRE ? [50, 40, 60] : 45);
+      buzz(cheer ? [90, 50, 90, 50, 220] : comboStart ? [60, 40, 90] : next >= COMBO_MIN ? [50, 40, 60] : 45);
       try {
         soundFX.playCorrectCombo(next);
-        if (ignite) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 260);
+        if (comboStart || cheer) window.setTimeout(() => { try { soundFX.playStreakIgniteChime(); } catch { /* idem */ } }, 120);
       } catch {
         /* le son ne bloque jamais la question */
       }
@@ -433,7 +431,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
             <RotateCcw className="h-[18px] w-[18px]" strokeWidth={2.6} />
             <span>Revenir</span>
           </RoundButton>
-          {/* Barre de la mini-leçon : à 5, 10, 15 bonnes réponses d'affilée, l'éclair vient la frapper */}
+          {/* Barre de la mini-leçon : dorée avec le badge « COMBO ×N » dès 3 bonnes réponses d'affilée */}
           {!still && (
             <div className="mx-3 flex min-w-0 flex-1 items-center gap-2">
               <LessonProgressBar onDark done={pos + (quiz && quizAnswered ? 1 : 0)} total={order.length} combo={streak} />
@@ -490,7 +488,6 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
       )}
 
       <LessonFxStyles />
-      {bolt.node}
       <style>{`
         .explainer-pop{animation:explainer-pop .35s cubic-bezier(.3,1.5,.5,1) both}
         @keyframes explainer-pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}

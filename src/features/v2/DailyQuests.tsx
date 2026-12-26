@@ -16,11 +16,9 @@ import {
   readQuestsSeen,
   targetClassDay,
   tomorrowPlanMode,
-  tonightWorkMinutes,
   type QuestProgress,
 } from '../../lib/dailyQuests';
-import { getStudyMinutes } from '../../lib/studyChrono';
-import { eveningPhase, requestEvening } from '../../lib/eveningProgramme';
+import { requestEvening } from '../../lib/eveningProgramme';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { CANDLE_EVENT } from '../../lib/candle';
 import { HOMEWORK_EVENT, homeworkPhrase, whenLabel } from '../../lib/homework';
@@ -177,46 +175,6 @@ export const DailyQuestsList: React.FC<TimetableProps & { onOpenQuest?: (quest: 
 };
 
 /**
- * Temps de vrai travail ce soir (chrono : seulement pendant les leçons et entraînements, écran touché).
- * Leçons finies avant la fin du temps : bouton « S'entraîner » (option A, pas de nouvelle leçon).
- */
-const EveningTime: React.FC<{ minutes: number; goal: number; phase: ReturnType<typeof eveningPhase> }> = ({ minutes, goal, phase }) => {
-  const shown = Math.min(minutes, goal);
-  const left = Math.max(0, goal - minutes);
-  return (
-    <div className="border-t border-slate-100 py-3 dark:border-slate-800">
-      <div className="flex items-baseline justify-between gap-2">
-        <p className="text-[13.5px] font-semibold text-slate-800 dark:text-slate-200">Travail ce soir</p>
-        <span className="text-[13px] font-semibold tabular-nums text-slate-600 dark:text-slate-400">{shown} / {goal} min</span>
-      </div>
-      <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={goal} aria-valuenow={shown} aria-label="Minutes de travail ce soir">
-        {shown > 0 && <div className={`h-full rounded-full ${phase === 'finished' ? 'bg-emerald-600 dark:bg-emerald-500' : 'bg-blue-600 dark:bg-blue-500'}`} style={{ width: `${Math.round((100 * shown) / goal)}%` }} />}
-      </div>
-      {phase === 'practice' && (
-        <>
-          <p className="mt-2 text-[12.5px] leading-snug text-slate-600 dark:text-slate-400">
-            Mini-leçons faites. Il reste {left} min : révise ce que tu as déjà vu, tes erreurs d’abord (pas de nouvelle leçon ce soir).
-          </p>
-          <button
-            type="button"
-            onClick={() => { play(() => soundFX.playClick()); requestEvening({ kind: 'practice' }); }}
-            className="mt-2 h-11 w-full rounded-lg bg-blue-600 text-[14.5px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
-          >
-            Réviser · encore {left} min
-          </button>
-        </>
-      )}
-      {phase === 'finished' && (
-        <p className="mt-2 text-[12.5px] font-medium text-emerald-700 dark:text-emerald-400">Soirée de travail terminée. Repose-toi, la suite demain.</p>
-      )}
-      {phase === 'lessons' && minutes >= goal && (
-        <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Ton temps de ce soir est fait. Termine la mini-leçon en cours puis repose-toi : le reste du programme peut attendre demain.</p>
-      )}
-    </div>
-  );
-};
-
-/**
  * « Révisions » (fondateur, 2026-12-14) : les questions déjà vues qui arrivent à leur date (ratées : le lendemain ;
  * réussies : 1, 3, 7, 14, 30 jours plus tard). Rien si aucune n'est due. Même série que la tuile de Mes matières.
  */
@@ -262,10 +220,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & {
   const openHomework = onOpenHomework ? (q: QuestProgress) => { if (q.homework) onOpenHomework(q.subjectKey, q.homework.id); } : undefined;
   const noTimetable = props.classSlots.length < 3 && !importQuestPaid(props.userId);
   const done = quests.filter((q) => q.completed).length;
-  // Soirée en minutes réelles (2026-12-13) : temps de travail du créneau, et entraînement quand les leçons sont faites
-  const goal = tonightWorkMinutes(props.userId, props.rhythmPlan);
-  const minutes = goal ? getStudyMinutes(props.userId).today : 0;
-  const phase = eveningPhase(quests, goal, minutes);
+  // Fondateur 2026-12-26 : plus de barre « Travail ce soir X / Y min » ni d'entraînement imposé quand les leçons sont faites
   const tomorrow = tomorrowPlanMode();
   const started = quests.some((q) => q.done > 0);
   return (
@@ -290,8 +245,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & {
           {done === quests.length ? `Prêt ${tomorrowTitle().toLowerCase()}. Tu peux t’arrêter là, ou avancer où tu veux.` : 'Journée réussie : ta bougie est allumée.'}
         </p>
       )}
-      {phase !== 'practice' && <RevisionRow userId={props.userId} grade={props.grade} refreshKey={quests} />}
-      {goal && <EveningTime minutes={minutes} goal={goal} phase={phase} />}
+      <RevisionRow userId={props.userId} grade={props.grade} refreshKey={quests} />
       {noTimetable && props.onImportSchedule && (
         <button
           type="button"

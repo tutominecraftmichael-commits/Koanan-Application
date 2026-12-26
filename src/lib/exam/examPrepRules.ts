@@ -13,6 +13,7 @@
  */
 import type { ExamPrepMode, Subject } from '../../types';
 import { matchSubjectToStemCurriculum, tryResolveGradeLevel } from '../curriculum/curriculumMatcher';
+import { deLabel } from '../frenchText';
 import { LMD_SUBJECT_IDS } from '../curriculum/types';
 
 /**
@@ -161,7 +162,7 @@ export function examPrepSessionText(
   const when = daysToExam === 1 ? 'demain' : `dans ${daysToExam} jours`;
   if (mode === 'qcm30') {
     return {
-      title: `${examLabel} ${when} : 30 questions de ${subjectName}`,
+      title: `${examLabel} ${when} : 30 questions ${deLabel(subjectName)}`,
       description: `Série de 30 questions sur les chapitres de ton ${examLabel.toLowerCase()}. Repère : 45 min, mais tu vas jusqu'à la 30e question.`,
       objectives: [
         'Répondre aux 30 questions sans regarder le cours',
@@ -172,7 +173,7 @@ export function examPrepSessionText(
   }
   if (mode === 'sujet2h') {
     return {
-      title: `${examLabel} ${when} : sujet complet de ${subjectName} (2 h)`,
+      title: `${examLabel} ${when} : sujet complet ${deLabel(subjectName)} (2 h)`,
       description: `Sujet complet noté sur 20, à traiter sur une copie en 2 h. Prends ensuite ta copie en photo : KONAN la corrige et te donne ta note sur 20.`,
       objectives: [
         'Traiter le sujet sur une feuille de copie, comme le jour J',
@@ -182,7 +183,7 @@ export function examPrepSessionText(
     };
   }
   return {
-    title: `${examLabel} ${when} : révision de ${subjectName} (75 min)`,
+    title: `${examLabel} ${when} : révision ${deLabel(subjectName)} (75 min)`,
     description: `Pas encore de cours ${subjectName} dans KONAN : révise sur ton cahier pendant 75 minutes, puis valide la séance.`,
     objectives: [
       'Relire le cours et refaire les exercices du cahier',

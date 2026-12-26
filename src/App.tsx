@@ -71,7 +71,7 @@ import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
 import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
-import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, clearPendingEvents, gamificationOf, lessonXp } from './lib/gamification/gamification';
+import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, clearPendingEvents, gamificationOf, lessonXp, miniLessonXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
 import {
   clearFriendNotices,
@@ -90,6 +90,7 @@ import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
 import { useHolidayEvent } from './components/konan-holiday-event/eventState';
 import { holidayTheme as holidayThemeOf } from './components/konan-holiday-event/eventDateTheme';
+import { HolidayEventBanner } from './components/konan-holiday-event/HolidayEventBanner';
 const HolidayEventOverlay = lazyView(() => import('./components/konan-holiday-event/HolidayEventOverlay').then((m) => m.HolidayEventOverlay));
 const GalleryPage = lazyView(() => import('./components/konan-holiday-event/GalleryPage').then((m) => m.GalleryPage));
 const HolidayAmbientMusic = lazyView(() => import('./components/konan-holiday-event/HolidayAmbientMusic').then((m) => m.HolidayAmbientMusic));
@@ -112,6 +113,7 @@ import { getDisplayAvatar } from './lib/avatar';
 import { XpBurst } from './features/gamification/XpBurst';
 import { useCandle } from './features/v2/useCandle';
 import { CandleCelebration } from './features/v2/CandleCelebration';
+import { deLabel } from './lib/frenchText';
 import { BreakSuggestion } from './features/v2/BreakSuggestion';
 // Onglet EDT (refonte 2026-12-09) : grille de la semaine, import photo, révisions dans les heures libres
 const TimetableV2 = lazyView(() => import('./features/v2/TimetableV2').then(m => m.TimetableV2));
@@ -183,8 +185,7 @@ import { RunningExamPill } from './features/exam/runningExam';
 import { consumeFreeMock, daysUntil, freeMockAvailable, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
 import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
 import { setWorkRhythm } from './lib/studyChrono';
-import { requestEvening } from './lib/eveningProgramme';
-// Entraînement du soir (leçons du programme finies avant la fin du temps) et refus d'une nouvelle leçon
+// Série « Révisions », ouverte depuis Mes matières ou le programme du jour
 const EveningPracticeHost = lazyView(() => import('./features/v2/EveningPractice').then(m => m.EveningPracticeHost));
 import type { SubjectCardModel } from './lib/curriculum/mastery';
 
@@ -1047,12 +1048,10 @@ export function App() {
       // Bougie et série comptées par le serveur (KONAN V2)
       if (r.board?.candle) adoptServerCandle(candleUidRef.current, r.board.candle);
       if (typeof r.gold === 'number') setUserGold(r.gold);
-      // Gains refusés par le serveur : avant, ils disparaissaient sans un mot (« mes XP ne comptent pas »)
+      // Gains refusés par le serveur : seulement dans la console. Fondateur 2026-12-26 : jamais de message
+      // qui accuse l'élève (« durée impossible » après un 6/6) ; le serveur donne déjà le minimum d'XP aux leçons rapides.
       const refused = r.rejected || [];
-      if (refused.length) {
-        console.warn('[ligue] gains refusés :', refused);
-        showToast(`${refused.length > 1 ? `${refused.length} gains d’XP n’ont` : 'Un gain d’XP n’a'} pas été compté${refused.length > 1 ? 's' : ''} dans la ligue (${refused[0].reason}).`, 7000);
-      }
+      if (refused.length) console.warn('[ligue] gains refusés :', refused);
       const done = [...(r.accepted || []), ...refused.map((x) => x.id)];
       if (done.length) updateGamification((prev) => clearPendingEvents(prev.gamification, done));
       if ((r.accepted || []).length > 0) reloadQuestsRef.current();
@@ -2816,7 +2815,7 @@ export function App() {
         // Avant : bascule SILENCIEUSE sur le chronomètre, l'élève ne comprenait pas pourquoi il n'avait pas son sujet
         const examLabel = sub?.examType === 'devoir' ? 'devoir' : 'examen';
         if (resolvedGrade && examKey && !chapterIds?.length) {
-          showToast(`Choisis les chapitres de ton ${examLabel} de ${subjectName} (bouton « Modifier » de la matière) : KONAN pourra alors préparer ton sujet et tes questions.`, 9000);
+          showToast(`Choisis les chapitres de ton ${examLabel} ${deLabel(subjectName)} (bouton « Modifier » de la matière) : KONAN pourra alors préparer ton sujet et tes questions.`, 9000);
           setActiveView('subjects');
           return;
         }
@@ -2878,23 +2877,11 @@ export function App() {
    * Callback de complétion du Tuteur Interactif Duolingo / Séries de préparation examen :
    * Valide la séance, incrémente les statistiques et affiche la célébration avec le temps exact réalisé.
    */
-  /** KONAN V2 : lance UNE mini-leçon choisie à l'accueil ou sur la carte d'une matière. */
   /**
-   * Soirée en minutes réelles (fondateur, 2026-12-13, option A) : une NOUVELLE mini-leçon ne s'ouvre pas
-   * quand le programme du soir est fait (entraînement à la place) ou que la ligne de cette matière est finie.
+   * KONAN V2 : lance UNE mini-leçon choisie à l'accueil ou sur la carte d'une matière. Jamais refusée
+   * (fondateur 2026-12-26 : plus d'entraînement imposé ni de « Pas de nouvelle leçon ce soir »).
    */
-  const handleLaunchMapLesson = (args: LaunchLessonArgs) => {
-    const uid = state.userAccount?.googleId || 'local_student';
-    const rhythm = state.preferences?.burnoutPlan;
-    if (!rhythm) { openMapLesson(args); return; }
-    void import('./lib/eveningGuard')
-      .then(({ checkNewLessonTonight }) => {
-        const refusal = checkNewLessonTonight(uid, rhythm, args.card, args.pointId);
-        if (refusal) requestEvening(refusal);
-        else openMapLesson(args);
-      })
-      .catch(() => openMapLesson(args));
-  };
+  const handleLaunchMapLesson = (args: LaunchLessonArgs) => openMapLesson(args);
 
   const openMapLesson = ({ card, volet, pointId }: LaunchLessonArgs) => {
     const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
@@ -3192,7 +3179,7 @@ export function App() {
   };
 
   return (
-    <div className={`min-h-screen bg-[#F9FAFB] dark:bg-[#0A0F1C] text-[#0F172A] dark:text-slate-100 flex flex-col selection:bg-sky-300 selection:text-slate-950 w-full max-w-full overflow-x-hidden transition-colors duration-300 ${activeView !== 'landing' && activeView !== 'admin' && activeView !== 'auth' ? 'k-app-bg' : ''
+    <div className={`min-h-screen bg-[#F7F9FC] dark:bg-[#0A0F1C] text-[#0F172A] dark:text-slate-100 flex flex-col selection:bg-sky-300 selection:text-slate-950 w-full max-w-full overflow-x-hidden transition-colors duration-300 ${activeView !== 'landing' && activeView !== 'admin' && activeView !== 'auth' ? 'k-app-bg' : ''
       }`}>
 
       {/* Hidden file input for JSON configuration backup imports */}
@@ -3362,6 +3349,13 @@ export function App() {
               )
             )}
 
+            {/* Bandeau « Événement Noël » (22 déc. 2026 → 5 janv. 2027, date du serveur), fondateur 2026-12-26 :
+                dans la page, en haut de l'accueil et de « Mes matières » (avant : bouton collé à droite qui cachait les %) */}
+            {holiday.view?.active && (activeView === 'dashboard' || activeView === 'matieres') && !holidayOpen && !profileScreen && (state.userAccount?.isLoggedIn || state.isDemoMode) && (() => {
+              const v = holiday.view;
+              const ready = !v.login.claimedToday || v.quests.some((q) => q.progress >= q.target && !q.claimed) || (v.lanterns.length >= v.lanternsForFrame && !v.pathClaimed);
+              return <HolidayEventBanner label={holidayThemeOf(v.phase).buttonLabel} ready={ready} onOpen={() => setHolidayOpen(true)} />;
+            })()}
             {/* KONAN V2 : Accueil = chapitre en cours + chemin des mini-leçons + KONAN */}
             {activeView === 'dashboard' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
               <HomeV2
@@ -3397,6 +3391,7 @@ export function App() {
                 grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
                 classLabel={effectiveClassLabel}
                 xpBySubject={state.gamification?.xpBySubject}
+                xpDays={state.gamification?.xpDays}
                 openKey={matiereOpenKey}
                 onOpenKeyConsumed={() => setMatiereOpenKey(null)}
                 onLaunchLesson={handleLaunchMapLesson}
@@ -3653,20 +3648,22 @@ export function App() {
                   const { after } = recordCandleActivity(uid, key);
                   const firstTimeToday = markPointDoneToday(uid, pointId);
                   recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
-                  if (stats.total > 0) {
-                    // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
-                    if (stats.total >= 2) addQuestLesson(uid, key);
-                    updateGamification((prev) => awardMiniLesson(prev.gamification, {
-                      subjectKey: key,
-                      pointId,
-                      total: stats.total,
-                      firstTry: stats.firstTry,
-                      seconds: stats.seconds,
-                      inSession: !activeTutorSession.focusPointId,
-                      multiplier: Math.max(1, after),
-                      firstTimeToday,
-                    }).gamification);
-                  }
+                  if (stats.total <= 0) return undefined;
+                  // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
+                  if (stats.total >= 2) addQuestLesson(uid, key);
+                  const info = {
+                    subjectKey: key,
+                    pointId,
+                    total: stats.total,
+                    firstTry: stats.firstTry,
+                    seconds: stats.seconds,
+                    inSession: !activeTutorSession.focusPointId,
+                    multiplier: Math.max(1, after),
+                    firstTimeToday,
+                  };
+                  updateGamification((prev) => awardMiniLesson(prev.gamification, info).gamification);
+                  // Les XP vraiment comptés : affichés à la fin de la mini-leçon (fondateur 2026-12-26)
+                  return miniLessonXp(info);
                 }}
               />
             )}
@@ -3767,6 +3764,7 @@ export function App() {
                   userId={state.userAccount?.googleId || 'local_student'}
                   grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
                   xpBySubject={state.gamification?.xpBySubject}
+                  xpDays={state.gamification?.xpDays}
                   subjects={state.subjects}
                   classSlots={state.classSlots}
                 />
@@ -3940,33 +3938,7 @@ export function App() {
         />
       )}
 
-      {/* Bouton latéral « Événement Noël » (22 déc. 2026 → 5 janv. 2027, date du serveur), masqué après le 5 janv. */}
-      {holiday.view?.active && (activeView === 'dashboard' || activeView === 'matieres') && !holidayOpen && !profileScreen && (() => {
-        const v = holiday.view;
-        const t = holidayThemeOf(v.phase);
-        const ready = !v.login.claimedToday || v.quests.some((q) => q.progress >= q.target && !q.claimed) || (v.lanterns.length >= v.lanternsForFrame && !v.pathClaimed);
-        return (
-          <button
-            type="button"
-            onClick={() => setHolidayOpen(true)}
-            style={{ background: `linear-gradient(160deg, ${t.accent} 0%, #1E3A8A 100%)` }}
-            className="fixed right-0 top-[42%] z-40 flex flex-col items-center gap-1 rounded-l-2xl border-2 border-r-0 border-white/70 px-2 py-2.5 text-white shadow-[0_6px_18px_rgba(30,58,138,0.35)] transition-transform active:scale-95 cursor-pointer"
-            aria-label="Ouvrir l’Événement Noël KONAN"
-          >
-            <span className="relative" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width={30} height={30}>
-                <rect x="7" y="20" width="34" height="23" rx="3" fill="#FFFFFF" />
-                <rect x="21" y="20" width="6" height="23" fill="#F59E0B" />
-                <rect x="4" y="13" width="40" height="9" rx="3" fill="#F1F5F9" />
-                <rect x="21" y="13" width="6" height="9" fill="#F59E0B" />
-                <path d="M24 13 C 18 4, 10 6, 13 11 C 15 14, 21 13, 24 13 Z M24 13 C 30 4, 38 6, 35 11 C 33 14, 27 13, 24 13 Z" fill="#F59E0B" />
-              </svg>
-              {ready && <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-white bg-rose-500" />}
-            </span>
-            <span className="max-w-[54px] text-center text-[10px] font-black leading-tight">{t.buttonLabel}</span>
-          </button>
-        );
-      })()}
+      {/* Événement Noël : bandeau en haut de l'accueil et de « Mes matières » (HolidayEventBanner, dans <main>) ; plus de bouton collé à droite */}
 
       {/* Fêtes : le remix de Noël en fond, partout dans l'appli (se coupe dans les Paramètres) */}
       {(state.userAccount?.isLoggedIn || state.isDemoMode) && (

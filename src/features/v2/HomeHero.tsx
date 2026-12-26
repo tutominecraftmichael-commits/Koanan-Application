@@ -11,6 +11,7 @@ import { LookingPlush } from '../landing/film/LookingPlush';
 import { SantaKone } from './SantaKone';
 import { dayPhaseAt, greetingAt, type DayPhase } from '../../lib/dayPhase';
 import { isSnowSeason, SnowCap, SnowFall } from '../../components/konan-holiday-event/HolidaySnow';
+import { useMascotCheer } from '../../lib/useMascotCheer';
 type SkyKind = DayPhase;
 
 const SKY: Record<SkyKind, { bg: string; glow: string }> = {
@@ -79,6 +80,8 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
   const starry = kind === 'night' || kind === 'dusk';
   const snow = isSnowSeason();
   const nameClass = plan === 'plus' ? 'plus-multicolor-shimmer-text' : plan === 'pro' ? 'gold-shimmer-text' : '';
+  // Fondateur 2026-12-26 (« fais-les bouger ») : la peluche fait la fête au retour d'une leçon validée, saute si on la touche
+  const { ref: plushRef, hop: plushHop } = useMascotCheer<HTMLButtonElement>();
 
   return (
     <div className={`relative ${snow ? 'mt-2.5' : ''}`}>
@@ -145,8 +148,9 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
 
       {/* Fêtes : flocons qui tombent dans le ciel */}
       {snow && <SnowFall count={18} />}
-      {/* La peluche KONÉ, posée sur l'horizon, immobile (cligne seulement des yeux) ; pendant les Fêtes, en Père Noël */}
-      <div className="absolute -bottom-1 right-0">{snow ? <SantaKone size={128} /> : <LookingPlush size={128} still />}</div>
+      {/* La peluche KONÉ, posée sur l'horizon : calme au repos, elle saute quand on la touche et fait la fête
+          au retour d'une leçon validée (fondateur 2026-12-26) ; pendant les Fêtes, en Père Noël */}
+      <button type="button" ref={plushRef} onClick={plushHop} aria-label="KONÉ" className="absolute -bottom-1 right-0 cursor-pointer">{snow ? <SantaKone size={128} /> : <LookingPlush size={128} still />}</button>
     </section>
     </div>
   );

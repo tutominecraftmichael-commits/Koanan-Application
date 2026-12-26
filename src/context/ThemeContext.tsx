@@ -4,9 +4,8 @@ import { autoThemeAt } from '../lib/dayPhase';
 /** Thème affiché. */
 export type ThemeMode = 'dark' | 'light';
 /**
- * Choix de l'élève (fondateur, 2026-12-14) : « auto » suit l'heure (mode nuit la nuit, mode jour le jour),
- * comme le ciel de l'accueil, pour ne plus avoir de mode nuit en plein jour ni l'inverse. Par défaut : auto.
- * L'élève peut toujours imposer le jour ou la nuit dans les paramètres.
+ * Choix de l'élève : « auto » suit l'heure (mode nuit de 19 h à 5 h), « light » / « dark » imposent.
+ * Par défaut : jour (fondateur 2026-12-26). Le mode nuit et l'automatique restent dans les paramètres.
  */
 export type ThemePreference = 'auto' | ThemeMode;
 
@@ -26,9 +25,11 @@ const ThemeContext = createContext<ThemeContextType>({
   isLight: false,
 });
 
-// Nouvelle clé : l'ancienne (konan_theme_mode) était enregistrée même sans choix de l'élève ;
-// tout le monde repart donc en « automatique », et un vrai choix est gardé ensuite.
-const THEME_PREF_KEY = 'konan_theme_pref_v2';
+// Fondateur 2026-12-26 : MODE JOUR PAR DÉFAUT, même le soir (le mode nuit automatique de 19 h à 5 h
+// donnait une appli sombre et lourde à l'heure où les élèves révisent). Nouvelle clé v3 :
+// « automatique » de l'ancienne clé (mis par l'accueil, pas choisi) → jour ; un « nuit » imposé est gardé.
+const THEME_PREF_KEY = 'konan_theme_pref_v3';
+const OLD_THEME_PREF_KEY = 'konan_theme_pref_v2';
 
 const nowTheme = (): ThemeMode => autoThemeAt(new Date().getHours());
 
@@ -37,8 +38,9 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     try {
       const saved = localStorage.getItem(THEME_PREF_KEY);
       if (saved === 'light' || saved === 'dark' || saved === 'auto') return saved;
+      if (localStorage.getItem(OLD_THEME_PREF_KEY) === 'dark') return 'dark';
     } catch {}
-    return 'auto';
+    return 'light';
   });
   // En automatique : l'heure est relue chaque minute et quand l'appli revient au premier plan
   const [autoTheme, setAutoTheme] = useState<ThemeMode>(nowTheme);

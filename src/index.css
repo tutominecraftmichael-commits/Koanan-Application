@@ -1461,7 +1461,18 @@ a, button, [role="button"], input, select, textarea, label {
 @keyframes kcx-in { from { opacity: 0; transform: translateY(4px) scale(.96) } to { opacity: 1; transform: none } }
 .kcx-breathe { transform-origin: 50% 100%; }
 .kcx-in { animation: kcx-in .28s cubic-bezier(.2,1.2,.4,1) both; }
-@media (prefers-reduced-motion: reduce) { .kcx-breathe, .kcx-in { animation: none !important; } }
+/* Étincelles autour de KONAN quand il fait la fête (fondateur 2026-12-26) */
+@keyframes kcx-spark {
+  0% { opacity: 0; transform: rotate(var(--r)) translateY(0) scale(.4); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(var(--r)) translateY(calc(-1 * var(--d, 50px))) scale(1); }
+}
+.kcx-spark { opacity: 0; animation: kcx-spark .8s cubic-bezier(.2, .8, .3, 1) .12s forwards; }
+/* Trois points qui sautent (chargement d'une leçon) */
+@keyframes k-dot { 0%, 80%, 100% { transform: translateY(0); opacity: .45; } 40% { transform: translateY(-7px); opacity: 1; } }
+.k-dot { animation: k-dot 1s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .k-dot { animation: none; opacity: .8; } }
+@media (prefers-reduced-motion: reduce) { .kcx-breathe, .kcx-in { animation: none !important; } .kcx-spark { display: none; } }
 
 /* KONAN garde une seule ombre pendant la danse : celle du sol (la sienne monterait avec lui) */
 .konan-dancer--konan .kcm-shadow { display: none; }
@@ -2346,10 +2357,11 @@ html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:
    Seulement transform et opacity animes ; mouvement reduit respecte.
    --------------------------------------------------------------------------- */
 /* Fond des pages de l'appli : ciel du matin en haut, qui se fond dans le blanc */
+/* Fondateur 2026-12-26 (« lumineux, façon jeu ») : fond très clair, cartes blanches nettes */
 .k-app-bg {
   background:
-    radial-gradient(140% 52% at 50% -8%, #CFDDF1 0%, rgba(207, 221, 241, 0) 62%),
-    linear-gradient(180deg, #E3EAF3 0%, #E7ECF3 38%, #E7ECF3 100%);
+    radial-gradient(140% 46% at 50% -8%, #DCEBFF 0%, rgba(220, 235, 255, 0) 62%),
+    linear-gradient(180deg, #EEF4FC 0%, #F7F9FC 34%, #F7F9FC 100%);
 }
 .dark .k-app-bg {
   background:
@@ -2360,17 +2372,27 @@ html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:
 /* Carte blanche nette, ombre bleutee tres douce */
 .k-card {
   border-radius: 22px;
-  background: #F6F8FB;
-  border: 1px solid #D6DFEB;
+  background: #FFFFFF;
+  border: 1px solid #DDE5EF;
   box-shadow: 0 1px 0 rgba(15, 23, 42, 0.03), 0 12px 32px -20px rgba(30, 64, 175, 0.35);
 }
 .dark .k-card {
-  background: #0E1830;
-  border-color: rgba(148, 178, 255, 0.10);
+  background: #0F1B36;
+  border-color: rgba(148, 178, 255, 0.16);
   box-shadow: 0 12px 32px -22px rgba(0, 0, 0, 0.8);
 }
 button.k-card, a.k-card { transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1); }
 button.k-card:active, a.k-card:active { transform: scale(0.98); }
+
+/* Carte à toucher (matières, raccourcis) : bord du bas épais qui s'enfonce au toucher, comme une touche */
+.k-press {
+  border-bottom-width: 4px;
+  border-bottom-color: #CFD9E6;
+  transition: transform 110ms ease, border-bottom-width 110ms ease, margin-bottom 110ms ease;
+}
+.k-press:active, .k-press:has(> button:first-child:active) { transform: translateY(3px); border-bottom-width: 1px; margin-bottom: 3px; }
+.dark .k-press { border-bottom-color: rgba(148, 178, 255, 0.30); }
+@media (prefers-reduced-motion: reduce) { .k-press:active, .k-press:has(> button:first-child:active) { transform: none; border-bottom-width: 4px; margin-bottom: 0; } }
 
 /* Petit titre en capitales, bleu KONAN */
 .k-label {
@@ -2462,27 +2484,28 @@ button.k-card:active, a.k-card:active { transform: scale(0.98); }
 /* Tuiles de réponse à relief (QCM, vrai/faux, mots à placer) : bleu choisi, vert juste, orange faux */
 .k-tile, .k-tile-sel, .k-tile-ok, .k-tile-bad, .k-tile-used {
   border: 2px solid #CBD5E1;
-  background: #F6F8FB;
+  background: #FFFFFF;
   color: #0F172A;
-  box-shadow: 0 3px 0 #CBD5E1;
+  box-shadow: 0 4px 0 #CBD5E1;
   transition: transform 110ms ease, box-shadow 110ms ease, background-color 160ms ease, border-color 160ms ease;
 }
-.k-tile:not(:disabled):hover { background: #EEF3FA; }
-.k-tile:not(:disabled):active, .k-tile-sel:not(:disabled):active { transform: translateY(2px); box-shadow: 0 1px 0 #CBD5E1; }
-.k-tile-sel { border-color: #2563EB; background: #EAF2FF; color: #1E3A8A; box-shadow: 0 3px 0 #2563EB; }
+.k-tile:not(:disabled):hover { background: #F3F7FD; }
+.k-tile:not(:disabled):active, .k-tile-sel:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1px 0 #CBD5E1; }
+.k-tile-sel { border-color: #2563EB; background: #EAF2FF; color: #1E3A8A; box-shadow: 0 4px 0 #2563EB; }
 .k-tile-sel:not(:disabled):active { box-shadow: 0 1px 0 #2563EB; }
-.k-tile-ok { border-color: #22C55E; background: #E9F9EF; color: #14532D; box-shadow: 0 3px 0 #16A34A; }
-.k-tile-bad { border-color: #F97316; background: #FFF1E6; color: #7C2D12; box-shadow: 0 3px 0 #EA580C; }
+.k-tile-ok { border-color: #22C55E; background: #E9F9EF; color: #14532D; box-shadow: 0 4px 0 #16A34A; }
+.k-tile-bad { border-color: #F97316; background: #FFF1E6; color: #7C2D12; box-shadow: 0 4px 0 #EA580C; }
 .k-tile-off { opacity: 0.5; box-shadow: none; }
 /* Mot déjà posé dans la phrase : sa place reste en creux, grisée */
 .k-tile-used { border-color: #DCE3EC; background: #DCE3EC; color: transparent; box-shadow: none; }
 .k-tile-used * { color: transparent !important; }
-.dark .k-tile { border-color: rgba(148, 178, 255, 0.20); background: #0E1830; color: #E2E8F0; box-shadow: 0 3px 0 rgba(148, 178, 255, 0.20); }
-.dark .k-tile:not(:disabled):hover { background: #13203D; }
-.dark .k-tile:not(:disabled):active { box-shadow: 0 1px 0 rgba(148, 178, 255, 0.20); }
-.dark .k-tile-sel { border-color: #60A5FA; background: rgba(37, 99, 235, 0.18); color: #DBEAFE; box-shadow: 0 3px 0 #3B82F6; }
-.dark .k-tile-ok { border-color: #4ADE80; background: rgba(34, 197, 94, 0.14); color: #BBF7D0; box-shadow: 0 3px 0 #16A34A; }
-.dark .k-tile-bad { border-color: #FB923C; background: rgba(249, 115, 22, 0.14); color: #FED7AA; box-shadow: 0 3px 0 #EA580C; }
+/* Mode nuit (fondateur 2026-12-26) : relief et contour plus marqués, pour qu'on voie la touche */
+.dark .k-tile { border-color: rgba(148, 178, 255, 0.32); background: #13203F; color: #E2E8F0; box-shadow: 0 4px 0 rgba(148, 178, 255, 0.34); }
+.dark .k-tile:not(:disabled):hover { background: #182850; }
+.dark .k-tile:not(:disabled):active { box-shadow: 0 1px 0 rgba(148, 178, 255, 0.34); }
+.dark .k-tile-sel { border-color: #60A5FA; background: rgba(37, 99, 235, 0.22); color: #DBEAFE; box-shadow: 0 4px 0 #3B82F6; }
+.dark .k-tile-ok { border-color: #4ADE80; background: rgba(34, 197, 94, 0.16); color: #BBF7D0; box-shadow: 0 4px 0 #16A34A; }
+.dark .k-tile-bad { border-color: #FB923C; background: rgba(249, 115, 22, 0.16); color: #FED7AA; box-shadow: 0 4px 0 #EA580C; }
 .dark .k-tile-used { border-color: rgba(148, 178, 255, 0.10); background: rgba(148, 178, 255, 0.10); }
 
 /* Bouton du bandeau de correction : vert si juste, orange sinon */
