@@ -215,6 +215,7 @@ export const twoForcesExplainer: ExplainerDef<TwoForcesState> = {
     {
       id: 'a-toi',
       text: 'À toi ! Incline la planche et change la masse du bloc : regarde le frottement f et Rₙ.',
+      say: 'À toi ! Incline la planche et change la masse du bloc : regarde le frottement effe et ère ène.',
       state: { mode: 'lab' },
       interactive: true,
     },
