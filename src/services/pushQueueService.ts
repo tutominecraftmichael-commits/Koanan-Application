@@ -31,6 +31,15 @@ import type { TomorrowAlertDay } from '../lib/dailyQuests';
 /** Identifiant de « séance » de la notification « Pour demain » (une par soir). */
 export const TOMORROW_ALERT_ID = 'pour-demain';
 
+/**
+ * Alertes de séance (5 min avant, retard, séance manquée, rattrapage) : COUPÉES le 2026-12-26. KONAN V2 ne montre
+ * plus de séances à heure fixe (quêtes + bougie) : ces alertes parlaient de séances que l'élève ne voit nulle part
+ * et ne pouvait jamais valider (« Tu as raté ta séance » même après ses quêtes). Tout le monde reçoit les rappels
+ * « bougie + quête » (12 h 30, soir, 20 h 45), annulés par le serveur dès que la journée est faite.
+ * Même interrupteur côté serveur : SESSION_ALERTS dans api/cron-notifications.js.
+ */
+const SESSION_ALERTS = false;
+
 export interface PlannedAlert {
   /** Identifiant du document push_queue */
   id: string;
@@ -208,7 +217,7 @@ export function planAlerts(
   // Le serveur vérifie l'état réel de la bougie ET des quêtes avant chaque envoi : dès que tout
   // est fait, les vagues suivantes sont annulées automatiquement.
   const etudiant = Boolean(input.etudiant);
-  const freeMode = etudiant || !(input.studySessions || []).some((s) => s && !s.isExpired);
+  const freeMode = etudiant || !SESSION_ALERTS || !(input.studySessions || []).some((s) => s && !s.isExpired);
   const mainEveningTime = eveningWaveTime(usualStudyTime());
 
   const pushWave = (

@@ -28,9 +28,11 @@ interface NotificationActivationCardProps {
   planTier?: string;
   /** Appelé dès que l'appareil est abonné (pour déposer les alertes de la semaine). */
   onActivated: () => void;
+  /** Marges autour de la carte (rien n'est affiché quand les notifications marchent). */
+  className?: string;
 }
 
-export const NotificationActivationCard: React.FC<NotificationActivationCardProps> = ({ uid, email, planTier, onActivated }) => {
+export const NotificationActivationCard: React.FC<NotificationActivationCardProps> = ({ uid, email, planTier, onActivated, className = '' }) => {
   const [status, setStatus] = useState<PushDeviceStatus | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -80,7 +82,7 @@ export const NotificationActivationCard: React.FC<NotificationActivationCardProp
   };
 
   return (
-    <div className="rounded-2xl border-2 border-emerald-300 dark:border-emerald-500/40 bg-emerald-50 dark:bg-emerald-950/40 p-3.5 sm:p-4 flex items-start gap-3">
+    <div className={`rounded-2xl border-2 border-emerald-300 dark:border-emerald-500/40 bg-emerald-50 dark:bg-emerald-950/40 p-3.5 sm:p-4 flex items-start gap-3 ${className}`}>
       <div className="p-2 rounded-xl bg-emerald-500 text-white shrink-0">
         <BellRing className="w-5 h-5" />
       </div>
@@ -89,7 +91,7 @@ export const NotificationActivationCard: React.FC<NotificationActivationCardProp
           <>
             <p className="text-sm font-extrabold text-slate-900 dark:text-white">Active les notifications</p>
             <p className="text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-snug">
-              KONAN te prévient 5 minutes avant chaque séance, et te dit à quelle heure elle est replacée si tu la rates.
+              KONAN te rappelle ta quête du jour, et te prévient quand quelqu’un t’encourage ou te répond dans Entraide.
             </p>
             <button
               type="button"

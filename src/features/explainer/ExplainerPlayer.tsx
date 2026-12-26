@@ -167,7 +167,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const firstTries = useRef(new Map<number, boolean>());
   /**
    * Mêmes animations que la mini-leçon : badge « COMBO ×3 » et barre dorée dès 3 bonnes réponses d'affilée
-   * (fondateur 2026-12-26, à la place des éclairs), vibrations, « −1 XP » à chaque erreur.
+   * (fondateur 2026-12-26, à la place des éclairs), vibrations (plus de badge « −1 XP » dans la correction).
    */
   const [streak, setStreak] = useState(0);
   const mistakesRef = useRef(0);
@@ -281,7 +281,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
     jumpTo(next, ord === order ? undefined : ord);
   }, [clearAll, def, jumpTo, onDone, order, pos, quitFullscreen]);
 
-  /** Une erreur : −1 XP qui s'envole, la série retombe, le téléphone vibre. */
+  /** Une erreur : comptée pour le bilan, la série retombe, le téléphone vibre. */
   const countMistake = () => {
     mistakesRef.current += 1;
     buzz([80, 50, 80]);

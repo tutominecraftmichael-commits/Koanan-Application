@@ -122,7 +122,7 @@ const LOADING_TIPS = [
   '3 bonnes réponses d’affilée : COMBO ! Ta barre devient dorée.',
   'Tes erreurs reviennent à la fin : c’est ta deuxième chance.',
   'Revoir une leçon quelques jours plus tard, c’est le secret pour ne pas oublier.',
-  'Chaque erreur coûte 1 XP : prends le temps de lire la question.',
+  'Juste du premier coup, c’est ce qui rapporte le plus d’XP : prends le temps de lire la question.',
 ];
 
 /**

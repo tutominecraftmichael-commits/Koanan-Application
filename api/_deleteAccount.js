@@ -81,6 +81,8 @@ async function removeFromLeague(db, FieldValue, uid) {
   await playerRef.delete();
   // Alerte « … vient de te dépasser » en attente
   await leagueCol(db, 'league_alerts').doc(uid).delete().catch(() => {});
+  // Notifications d'Entraide en attente (réactions, commentaires)
+  await leagueCol(db, 'community_alerts').doc(uid).delete().catch(() => {});
 }
 
 async function deleteWhere(db, query) {

@@ -5,7 +5,7 @@
  * - 3 bonnes réponses d'affilée : badge « COMBO ×3 » posé au bout de la barre (puis ×4, ×5…, il rebondit à
  *   chaque nouvelle réponse juste) et la barre passe au doré lumineux ; une erreur remet la série à 0 ;
  * - 5, 10, 15 d'affilée : KONAN fait la fête, carillon et vibration plus forte ;
- * - chaque erreur se voit : « −1 XP » en rouge dans la correction, vibration ;
+ * - une erreur : correction orange et vibration (plus de badge « −1 XP » depuis le 2026-12-26) ;
  * - à la fin : 3 cartes XP / Précision / Vitesse dont les chiffres montent, le téléphone vibre pendant le comptage.
  * Seulement transform et opacity (fluide sur les petits téléphones) ; si le téléphone demande moins
  * d'animations, rien ne bouge (les vibrations restent).

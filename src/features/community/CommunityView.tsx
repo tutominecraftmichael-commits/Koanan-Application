@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { RefreshCw, Send, Trash2, Users } from 'lucide-react';
 import { ProfilePhoto } from '../profile/ProfilePhoto';
 import { formatNotificationTime } from '../../lib/utils';
@@ -106,7 +106,7 @@ const QuizStatus: React.FC<{ post: CommunityPost; mine: boolean }> = ({ post, mi
   );
 };
 
-const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: CommunityPost | null) => void }> = ({ post, api, onChange }) => {
+const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: CommunityPost | null) => void; focused?: boolean }> = ({ post, api, onChange, focused = false }) => {
   const isQuestion = post.type === 'question';
   const reactions = isQuestion ? QUESTION_REACTIONS : CHECKIN_REACTIONS;
   const [draft, setDraft] = useState('');
@@ -115,6 +115,20 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
   const [showReplies, setShowReplies] = useState(post.replies.length > 0 && post.replies.length <= 2);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const mine = Boolean(post.mine);
+  const cardRef = useRef<HTMLLIElement>(null);
+
+  // Ouvert depuis une notification (réaction, commentaire) : ses réponses s'ouvrent, il brille 3 s et vient à l'écran
+  const [wasFocused, setWasFocused] = useState(focused);
+  if (focused !== wasFocused) {
+    setWasFocused(focused);
+    if (focused) setShowReplies(true);
+  }
+  useEffect(() => {
+    if (!focused) return;
+    const t = window.setTimeout(() => cardRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+    return () => window.clearTimeout(t);
+  }, [focused]);
+  const glow = focused;
 
   const react = async (r: CommunityReaction) => {
     if (mine || busy) return;
@@ -167,7 +181,12 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
   const total = post.reactions.support + post.reactions.helpful + post.reactions.celebrate;
 
   return (
-    <li className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm dark:border-white/[0.06] dark:bg-[#1E293B] dark:shadow-none">
+    <li
+      ref={cardRef}
+      className={`rounded-3xl border bg-white p-4 shadow-sm transition-[box-shadow,border-color] duration-500 dark:bg-[#1E293B] dark:shadow-none ${
+        glow ? 'border-[#2563EB] ring-4 ring-blue-200 dark:border-blue-400 dark:ring-blue-500/30' : 'border-slate-200 dark:border-white/[0.06]'
+      }`}
+    >
       {/* En-tête : prénom, classe, matière, heure */}
       <div className="flex items-start gap-3">
         <ProfilePhoto name={post.authorName} src={post.avatar} size={40} />
@@ -285,17 +304,47 @@ interface Props {
   classLabel?: string;
   /** Aperçu sans serveur (tests visuels) */
   preview?: CommunityPost[];
+  /** Post à montrer (notification Entraide touchée), puis onFocused une fois montré. */
+  focusPostId?: string | null;
+  onFocused?: () => void;
 }
 
-export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel, preview }) => {
+export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel, preview, focusPostId = null, onFocused }) => {
   const [posts, setPosts] = useState<CommunityPost[] | null>(preview || null);
   const [failed, setFailed] = useState(false);
   const [filter, setFilter] = useState<Filter>('all');
   const [loading, setLoading] = useState(false);
+  const [focused, setFocused] = useState<string | null>(null);
   const api = preview ? previewApi : serverApi;
 
+  // Notification touchée : le fil est relu (nouveau commentaire), puis tout est affiché et le post vient à l'écran
+  const pendingFocusRef = useRef<string | null>(null);
+  const [seenFocus, setSeenFocus] = useState<string | null>(null);
+  const [reloadTick, setReloadTick] = useState(0);
+  if (focusPostId !== seenFocus) {
+    setSeenFocus(focusPostId);
+    if (focusPostId) setReloadTick((t) => t + 1);
+  }
+  useEffect(() => {
+    if (!focusPostId) return;
+    pendingFocusRef.current = focusPostId;
+    onFocused?.();
+  }, [focusPostId, onFocused]);
+  // Le post brille 3 s ; une autre notification sur le même post pourra le remontrer
+  useEffect(() => {
+    if (!focused) return;
+    const t = window.setTimeout(() => setFocused(null), 3000);
+    return () => window.clearTimeout(t);
+  }, [focused]);
+
   const load = useCallback(async () => {
-    if (preview) return;
+    if (preview) {
+      // Aperçu : même mise en avant d'un post, sans serveur
+      const want = pendingFocusRef.current;
+      pendingFocusRef.current = null;
+      if (want) setFocused(preview.some((p) => p.id === want) ? want : null);
+      return;
+    }
     if (!isLoggedIn) { setPosts([]); return; }
     setLoading(true);
     const m = await import('./communityApi');
@@ -306,9 +355,15 @@ export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel,
     if (!r.ok) { setFailed(true); setPosts((p) => p || []); return; }
     setFailed(false);
     setPosts(r.data.posts);
+    const want = pendingFocusRef.current;
+    if (want) {
+      pendingFocusRef.current = null;
+      setFilter('all');
+      setFocused(r.data.posts.some((p) => p.id === want) ? want : null);
+    }
   }, [preview, isLoggedIn, userId, classLabel]);
 
-  useEffect(() => { void load(); }, [load]);
+  useEffect(() => { void load(); }, [load, reloadTick]);
 
   const shown = (posts || []).filter((p) => filter === 'all' || (filter === 'class' ? p.sameClass || p.mine : p.type === filter));
   const change = (id: string) => (next: CommunityPost | null) =>
@@ -366,7 +421,7 @@ export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel,
         <p className="mt-4 rounded-3xl border border-dashed border-slate-300 px-4 py-8 text-center text-[13.5px] font-semibold text-slate-500 dark:border-white/10 dark:text-slate-400">{empty}</p>
       ) : (
         <ul className="mt-4 space-y-3">
-          {shown.map((p) => <PostCard key={p.id} post={p} api={api} onChange={change(p.id)} />)}
+          {shown.map((p) => <PostCard key={p.id} post={p} api={api} onChange={change(p.id)} focused={focused === p.id} />)}
         </ul>
       )}
     </section>
