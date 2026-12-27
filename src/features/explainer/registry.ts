@@ -38,6 +38,7 @@ const LOADERS: Record<string, Loader> = {
   terminale_c_physique_l16_modele_ondulatoire_p03: () => import('./lessons/young').then((m) => m.youngExplainer),
   terminale_c_physique_l17_modele_corpusculaire_p01: () => import('./lessons/photoelectric').then((m) => m.photoelectricExplainer),
   terminale_c_physique_l18_nucleaires_spontanees_p05: () => import('./lessons/decay').then((m) => m.decayExplainer),
+  terminale_c_chimie_l11_dosage_p05: () => import('./lessons/dosagePh').then((m) => m.dosagePhExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
