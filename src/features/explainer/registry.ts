@@ -47,6 +47,8 @@ const LOADERS: Record<string, Loader> = {
   premiere_c_chimie_l11_electrolyse_p01: () => import('./lessons/electrolysis').then((m) => m.electrolysisExplainer),
   seconde_c_svt_ch9_p1_etapes_mitose_cytodierese: () => import('./lessons/mitosis').then((m) => m.mitosisExplainer),
   seconde_c_svt_ch11_p2_osmose_pression_osmotique_dutrochet: () => import('./lessons/osmosis').then((m) => m.osmosisExplainer),
+  premiere_c_svt_l01_structure_interne_globe_terrestre_p02: () => import('./lessons/seismic').then((m) => m.seismicExplainer),
+  premiere_d_svt_l06_activites_internes_globe_terrestre_p03: () => import('./lessons/seismic').then((m) => m.seismicExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
