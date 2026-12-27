@@ -44,6 +44,7 @@ const LOADERS: Record<string, Loader> = {
   premiere_c_physique_l09_energie_mecanique_p03: () => import('./lessons/energy').then((m) => m.energyExplainer),
   premiere_c_physique_l04_condensateur_p01: () => import('./lessons/capacitor').then((m) => m.capacitorExplainer),
   premiere_c_chimie_l08_classification_quantitative_p02: () => import('./lessons/daniell').then((m) => m.daniellExplainer),
+  premiere_c_chimie_l11_electrolyse_p01: () => import('./lessons/electrolysis').then((m) => m.electrolysisExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
