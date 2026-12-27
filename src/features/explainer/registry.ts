@@ -45,6 +45,7 @@ const LOADERS: Record<string, Loader> = {
   premiere_c_physique_l04_condensateur_p01: () => import('./lessons/capacitor').then((m) => m.capacitorExplainer),
   premiere_c_chimie_l08_classification_quantitative_p02: () => import('./lessons/daniell').then((m) => m.daniellExplainer),
   premiere_c_chimie_l11_electrolyse_p01: () => import('./lessons/electrolysis').then((m) => m.electrolysisExplainer),
+  seconde_c_svt_ch9_p1_etapes_mitose_cytodierese: () => import('./lessons/mitosis').then((m) => m.mitosisExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
