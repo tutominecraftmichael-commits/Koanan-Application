@@ -35,6 +35,7 @@ const LOADERS: Record<string, Loader> = {
   terminale_c_physique_l09_induction_p02: () => import('./lessons/induction').then((m) => m.inductionExplainer),
   terminale_c_physique_l10_auto_induction_p01: () => import('./lessons/selfInduction').then((m) => m.selfInductionExplainer),
   terminale_c_physique_l14_resonance_p01: () => import('./lessons/resonance').then((m) => m.resonanceExplainer),
+  terminale_c_physique_l16_modele_ondulatoire_p03: () => import('./lessons/young').then((m) => m.youngExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
