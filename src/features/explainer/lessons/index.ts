@@ -31,6 +31,7 @@ import { dosagePhExplainer } from './dosagePh';
 import { lensExplainer } from './lens';
 import { refractionExplainer } from './refraction';
 import { energyExplainer } from './energy';
+import { capacitorExplainer } from './capacitor';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -65,4 +66,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   lensExplainer,
   refractionExplainer,
   energyExplainer,
+  capacitorExplainer,
 ];

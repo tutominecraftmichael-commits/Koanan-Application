@@ -42,6 +42,7 @@ const LOADERS: Record<string, Loader> = {
   premiere_c_physique_l05_lentilles_minces_p04: () => import('./lessons/lens').then((m) => m.lensExplainer),
   premiere_c_physique_l13_reflexion_refraction_p03: () => import('./lessons/refraction').then((m) => m.refractionExplainer),
   premiere_c_physique_l09_energie_mecanique_p03: () => import('./lessons/energy').then((m) => m.energyExplainer),
+  premiere_c_physique_l04_condensateur_p01: () => import('./lessons/capacitor').then((m) => m.capacitorExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
