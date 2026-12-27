@@ -26,6 +26,7 @@ import { selfInductionExplainer } from './selfInduction';
 import { resonanceExplainer } from './resonance';
 import { youngExplainer } from './young';
 import { photoelectricExplainer } from './photoelectric';
+import { decayExplainer } from './decay';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -55,4 +56,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   resonanceExplainer,
   youngExplainer,
   photoelectricExplainer,
+  decayExplainer,
 ];
