@@ -25,6 +25,21 @@ import { inductionExplainer } from './induction';
 import { selfInductionExplainer } from './selfInduction';
 import { resonanceExplainer } from './resonance';
 import { youngExplainer } from './young';
+import { photoelectricExplainer } from './photoelectric';
+import { decayExplainer } from './decay';
+import { dosagePhExplainer } from './dosagePh';
+import { lensExplainer } from './lens';
+import { refractionExplainer } from './refraction';
+import { energyExplainer } from './energy';
+import { capacitorExplainer } from './capacitor';
+import { daniellExplainer } from './daniell';
+import { electrolysisExplainer } from './electrolysis';
+import { mitosisExplainer } from './mitosis';
+import { osmosisExplainer } from './osmosis';
+import { seismicExplainer } from './seismic';
+import { oceanFloorExplainer } from './oceanFloor';
+import { translationExplainer } from './translation';
+import { meiosisExplainer } from './meiosis';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -53,4 +68,19 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   selfInductionExplainer,
   resonanceExplainer,
   youngExplainer,
+  photoelectricExplainer,
+  decayExplainer,
+  dosagePhExplainer,
+  lensExplainer,
+  refractionExplainer,
+  energyExplainer,
+  capacitorExplainer,
+  daniellExplainer,
+  electrolysisExplainer,
+  mitosisExplainer,
+  osmosisExplainer,
+  seismicExplainer,
+  oceanFloorExplainer,
+  translationExplainer,
+  meiosisExplainer,
 ];

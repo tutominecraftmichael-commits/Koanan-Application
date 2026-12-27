@@ -36,6 +36,23 @@ const LOADERS: Record<string, Loader> = {
   terminale_c_physique_l10_auto_induction_p01: () => import('./lessons/selfInduction').then((m) => m.selfInductionExplainer),
   terminale_c_physique_l14_resonance_p01: () => import('./lessons/resonance').then((m) => m.resonanceExplainer),
   terminale_c_physique_l16_modele_ondulatoire_p03: () => import('./lessons/young').then((m) => m.youngExplainer),
+  terminale_c_physique_l17_modele_corpusculaire_p01: () => import('./lessons/photoelectric').then((m) => m.photoelectricExplainer),
+  terminale_c_physique_l18_nucleaires_spontanees_p05: () => import('./lessons/decay').then((m) => m.decayExplainer),
+  terminale_c_chimie_l11_dosage_p05: () => import('./lessons/dosagePh').then((m) => m.dosagePhExplainer),
+  premiere_c_physique_l05_lentilles_minces_p04: () => import('./lessons/lens').then((m) => m.lensExplainer),
+  premiere_c_physique_l13_reflexion_refraction_p03: () => import('./lessons/refraction').then((m) => m.refractionExplainer),
+  premiere_c_physique_l09_energie_mecanique_p03: () => import('./lessons/energy').then((m) => m.energyExplainer),
+  premiere_c_physique_l04_condensateur_p01: () => import('./lessons/capacitor').then((m) => m.capacitorExplainer),
+  premiere_c_chimie_l08_classification_quantitative_p02: () => import('./lessons/daniell').then((m) => m.daniellExplainer),
+  premiere_c_chimie_l11_electrolyse_p01: () => import('./lessons/electrolysis').then((m) => m.electrolysisExplainer),
+  seconde_c_svt_ch9_p1_etapes_mitose_cytodierese: () => import('./lessons/mitosis').then((m) => m.mitosisExplainer),
+  seconde_c_svt_ch11_p2_osmose_pression_osmotique_dutrochet: () => import('./lessons/osmosis').then((m) => m.osmosisExplainer),
+  premiere_c_svt_l01_structure_interne_globe_terrestre_p02: () => import('./lessons/seismic').then((m) => m.seismicExplainer),
+  premiere_d_svt_l06_activites_internes_globe_terrestre_p03: () => import('./lessons/seismic').then((m) => m.seismicExplainer),
+  premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02: () => import('./lessons/oceanFloor').then((m) => m.oceanFloorExplainer),
+  premiere_c_svt_l06_synthese_proteines_p04: () => import('./lessons/translation').then((m) => m.translationExplainer),
+  premiere_d_svt_l05_synthese_proteines_p04: () => import('./lessons/translation').then((m) => m.translationExplainer),
+  premiere_d_svt_l03_gametogenese_p04: () => import('./lessons/meiosis').then((m) => m.meiosisExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {

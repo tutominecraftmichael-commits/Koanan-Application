@@ -18,7 +18,7 @@ export const resonanceExplainer: ExplainerDef<ResonanceState> = {
     {
       id: 'intro',
       text: 'Voici un circuit **RLC série** : un résistor R, une bobine L et un condensateur C, branchés sur un **GBF**, un générateur basse fréquence. Un **ampèremètre** mesure l’intensité efficace I du courant.',
-      say: 'Voici un circuit RLC série : un résistor, ère, une bobine, èl, et un condensateur, cé, branchés sur un gé bé effe, un générateur basse fréquence. Un ampèremètre mesure l’intensité efficace, i, du courant.',
+      say: 'Voici un circuit ère-èl-cé série : un résistor, ère, une bobine, èl, et un condensateur, cé, branchés sur un gé bé effe, un générateur basse fréquence. Un ampèremètre mesure l’intensité efficace, i, du courant.',
       state: { mode: 'banc', N: 60, names: true },
       minMs: 13000,
     },
