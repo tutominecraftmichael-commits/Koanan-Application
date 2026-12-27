@@ -57,6 +57,8 @@ const LOADERS: Record<string, Loader> = {
   terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03: () => import('./lessons/actionPotential').then((m) => m.actionPotentialExplainer),
   terminale_c_svt_l01_communication_nerveuse_p06: () => import('./lessons/synapse').then((m) => m.synapseExplainer),
   terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07: () => import('./lessons/synapse').then((m) => m.synapseExplainer),
+  terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p02: () => import('./lessons/contraction').then((m) => m.contractionExplainer),
+  terminale_d_svt_l03_fonctionnement_muscle_strie_p02: () => import('./lessons/contraction').then((m) => m.contractionExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
