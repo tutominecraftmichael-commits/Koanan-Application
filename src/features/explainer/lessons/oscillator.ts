@@ -92,12 +92,14 @@ export const oscillatorExplainer: ExplainerDef<OscillatorState> = {
     {
       id: 'masse',
       text: 'Même ressort, masse **4 fois plus grande** : il oscille **2 fois plus lentement**. Pendant que le léger fait 2 allers-retours, le lourd n’en fait qu’un.',
+      say: 'Même ressort, masse quatre fois plus grande : il oscille deux fois plus lentement. Pendant que le léger fait deux allers-retours, le lourd n’en fait qu’un.',
       state: { mode: 'compare', cmp: 'masse', card: 'masse' },
       minMs: 11000,
     },
     {
       id: 'raideur',
       text: 'Même masse, ressort **4 fois plus raide** : il oscille **2 fois plus vite**. Un ressort raide ramène le solide plus fort.',
+      say: 'Même masse, ressort quatre fois plus raide : il oscille deux fois plus vite. Un ressort raide ramène le solide plus fort.',
       state: { mode: 'compare', cmp: 'raideur', card: 'raideur' },
       minMs: 10000,
     },
@@ -120,6 +122,7 @@ export const oscillatorExplainer: ExplainerDef<OscillatorState> = {
     {
       id: 'amplitude-cmp',
       text: 'Et si on l’écarte **plus loin** ? Regarde : les deux passent en O **en même temps**. La période **ne dépend pas** de l’amplitude !',
+      say: 'Et si on l’écarte plus loin ? Regarde : les deux passent en o en même temps. La période ne dépend pas de l’amplitude !',
       state: { mode: 'compare', cmp: 'amplitude', card: 'ampl' },
       minMs: 10000,
     },
@@ -164,7 +167,7 @@ export const oscillatorExplainer: ExplainerDef<OscillatorState> = {
     {
       id: 'exemple',
       text: 'Exemple : x = 2 × 10⁻²·cos(40πt − π/6), en unités SI. On **identifie** avec Xm·cos(ω₀t + φ) : **Xm = 2 cm**, **ω₀ = 40π rad/s**, **φ = −π/6 rad**.',
-      say: 'Exemple : ixe égale deux fois dix puissance moins deux, fois cosinus de quarante pi té, moins pi sur six, en unités S I. On identifie avec ixe aime cosinus de oméga zéro té plus phi : ixe aime égale deux centimètres, oméga zéro égale quarante pi radians par seconde, et phi égale moins pi sur six radian.',
+      say: 'Exemple : ixe égale deux fois dix puissance moins deux, fois cosinus de quarante pi té, moins pi sur six, en unités du système international. On identifie avec ixe aime cosinus de oméga zéro té plus phi : ixe aime égale deux centimètres, oméga zéro égale quarante pi radians par seconde, et phi égale moins pi sur six radian.',
       state: { mode: 'graph', graph: 'ex', showXm: true, card: 'ex-eq', card2: 'ex-res' },
       minMs: 15000,
     },
