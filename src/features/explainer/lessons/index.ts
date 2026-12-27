@@ -38,6 +38,7 @@ import { mitosisExplainer } from './mitosis';
 import { osmosisExplainer } from './osmosis';
 import { seismicExplainer } from './seismic';
 import { oceanFloorExplainer } from './oceanFloor';
+import { translationExplainer } from './translation';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -79,4 +80,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   osmosisExplainer,
   seismicExplainer,
   oceanFloorExplainer,
+  translationExplainer,
 ];

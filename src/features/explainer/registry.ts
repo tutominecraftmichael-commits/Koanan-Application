@@ -50,6 +50,8 @@ const LOADERS: Record<string, Loader> = {
   premiere_c_svt_l01_structure_interne_globe_terrestre_p02: () => import('./lessons/seismic').then((m) => m.seismicExplainer),
   premiere_d_svt_l06_activites_internes_globe_terrestre_p03: () => import('./lessons/seismic').then((m) => m.seismicExplainer),
   premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02: () => import('./lessons/oceanFloor').then((m) => m.oceanFloorExplainer),
+  premiere_c_svt_l06_synthese_proteines_p04: () => import('./lessons/translation').then((m) => m.translationExplainer),
+  premiere_d_svt_l05_synthese_proteines_p04: () => import('./lessons/translation').then((m) => m.translationExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
