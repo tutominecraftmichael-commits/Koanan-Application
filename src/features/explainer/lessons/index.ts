@@ -23,6 +23,7 @@ import { oscillatorExplainer } from './oscillator';
 import { laplaceExplainer } from './laplace';
 import { inductionExplainer } from './induction';
 import { selfInductionExplainer } from './selfInduction';
+import { resonanceExplainer } from './resonance';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -49,4 +50,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   laplaceExplainer,
   inductionExplainer,
   selfInductionExplainer,
+  resonanceExplainer,
 ];
