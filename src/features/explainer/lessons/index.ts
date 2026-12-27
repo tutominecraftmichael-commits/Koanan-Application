@@ -21,6 +21,7 @@ import { projectileExplainer } from './projectile';
 import { chargedParticleExplainer } from './chargedParticle';
 import { oscillatorExplainer } from './oscillator';
 import { laplaceExplainer } from './laplace';
+import { inductionExplainer } from './induction';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -45,4 +46,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   chargedParticleExplainer,
   oscillatorExplainer,
   laplaceExplainer,
+  inductionExplainer,
 ];

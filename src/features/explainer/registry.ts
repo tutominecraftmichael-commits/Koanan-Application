@@ -32,6 +32,7 @@ const LOADERS: Record<string, Loader> = {
   terminale_c_physique_l04_champs_g_e_p05: () => import('./lessons/chargedParticle').then((m) => m.chargedParticleExplainer),
   terminale_c_physique_l05_oscillations_p03: () => import('./lessons/oscillator').then((m) => m.oscillatorExplainer),
   terminale_c_physique_l08_loi_laplace_p01: () => import('./lessons/laplace').then((m) => m.laplaceExplainer),
+  terminale_c_physique_l09_induction_p02: () => import('./lessons/induction').then((m) => m.inductionExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {

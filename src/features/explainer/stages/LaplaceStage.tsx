@@ -124,7 +124,7 @@ const Room: React.FC = () => (
 );
 
 /** Symbole du champ perpendiculaire à l'écran : ⊗ (entrant) ou ⊙ (sortant). */
-const FieldSym: React.FC<{ x: number; y: number; out?: boolean; r?: number }> = ({ x, y, out, r = 4.2 }) => (
+export const FieldSym: React.FC<{ x: number; y: number; out?: boolean; r?: number }> = ({ x, y, out, r = 4.2 }) => (
   <g>
     <circle cx={x} cy={y} r={r} fill="#FFFFFF" fillOpacity={0.85} stroke={PURPLE} strokeWidth={1.2} />
     {out ? (
@@ -136,7 +136,7 @@ const FieldSym: React.FC<{ x: number; y: number; out?: boolean; r?: number }> = 
 );
 
 /** Points jaunes qui avancent le long d'un trajet (le courant). */
-const CurrentDots: React.FC<{ pts: { x: number; y: number }[]; t: number; speed: number }> = ({ pts, t, speed }) => {
+export const CurrentDots: React.FC<{ pts: { x: number; y: number }[]; t: number; speed: number }> = ({ pts, t, speed }) => {
   const seg: number[] = [];
   let total = 0;
   for (let i = 1; i < pts.length; i++) {
