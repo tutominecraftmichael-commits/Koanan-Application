@@ -55,6 +55,8 @@ const LOADERS: Record<string, Loader> = {
   premiere_d_svt_l03_gametogenese_p04: () => import('./lessons/meiosis').then((m) => m.meiosisExplainer),
   terminale_c_svt_l01_communication_nerveuse_p03: () => import('./lessons/actionPotential').then((m) => m.actionPotentialExplainer),
   terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03: () => import('./lessons/actionPotential').then((m) => m.actionPotentialExplainer),
+  terminale_c_svt_l01_communication_nerveuse_p06: () => import('./lessons/synapse').then((m) => m.synapseExplainer),
+  terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07: () => import('./lessons/synapse').then((m) => m.synapseExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
