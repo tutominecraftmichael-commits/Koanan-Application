@@ -24,6 +24,7 @@ export const seismicExplainer: ExplainerDef<SeismicState> = {
     {
       id: 'ondes',
       text: 'Le séisme se produit : des **ondes** partent du foyer dans toutes les directions. Le sismographe trace un **sismogramme** : on y voit arriver trois ondes, **P**, **S** et **L**.',
+      say: 'Le séisme se produit : des ondes partent du foyer dans toutes les directions. Le sismographe trace un sismogramme : on y voit arriver trois ondes, pé, esse et èl.',
       state: { mode: 'section', run: true, card: 'ondes' },
       minMs: 14000,
     },
@@ -42,6 +43,7 @@ export const seismicExplainer: ExplainerDef<SeismicState> = {
     {
       id: 'sismo',
       text: 'Sur le sismogramme : l’onde **P** arrive la **première**, avec une **petite** amplitude ; puis l’onde **S**, d’amplitude **moyenne** ; enfin l’onde **L**, la **dernière**, de **grande** amplitude.',
+      say: 'Sur le sismogramme : l’onde pé arrive la première, avec une petite amplitude ; puis l’onde esse, d’amplitude moyenne ; enfin l’onde èl, la dernière, de grande amplitude.',
       state: { mode: 'sismo', card: 'sismo' },
       minMs: 15000,
     },
@@ -60,6 +62,7 @@ export const seismicExplainer: ExplainerDef<SeismicState> = {
     {
       id: 'onde-p',
       text: 'L’onde **P** (primaire), la plus **rapide**, est une onde de **compression** : les particules du sol vont et viennent **dans le même sens** que la propagation. Elle traverse les **solides** et les **liquides**, et donne le **grondement sourd** du début.',
+      say: 'L’onde pé, l’onde primaire, est la plus rapide. C’est une onde de compression : les particules du sol vont et viennent dans le même sens que la propagation. Elle traverse les solides et les liquides, et donne le grondement sourd du début.',
       state: { mode: 'motion', wave: 'P', card: 'P' },
       minMs: 16000,
     },
@@ -78,6 +81,7 @@ export const seismicExplainer: ExplainerDef<SeismicState> = {
     {
       id: 'onde-s',
       text: 'L’onde **S** (secondaire), moins rapide, est une onde de **cisaillement** : les particules bougent **perpendiculairement** à la propagation, comme une corde qu’on secoue.',
+      say: 'L’onde esse, l’onde secondaire, est moins rapide. C’est une onde de cisaillement : les particules bougent perpendiculairement à la propagation, comme une corde qu’on secoue.',
       state: { mode: 'motion', wave: 'S', card: 'S' },
       minMs: 12000,
     },
@@ -120,6 +124,7 @@ export const seismicExplainer: ExplainerDef<SeismicState> = {
     {
       id: 'trois',
       text: 'Les trois ondes côte à côte : P **pousse et tire**, S **secoue de côté**, L fait **tourner** le sol en surface.',
+      say: 'Les trois ondes côte à côte : l’onde pé pousse et tire, l’onde esse secoue de côté, l’onde èl fait tourner le sol en surface.',
       state: { mode: 'motion', wave: 'all', card: 'trois' },
       minMs: 11000,
     },
@@ -144,7 +149,7 @@ export const seismicExplainer: ExplainerDef<SeismicState> = {
     {
       id: 'hodo',
       text: 'L’**hodographe** donne le temps d’arrivée de chaque onde selon la **distance à l’épicentre**. Pour une station à 700 km (vitesses typiques) : P d’abord, puis S, puis L. Plus la station est loin, plus les ondes s’**écartent**.',
-      say: 'L’hodographe donne le temps d’arrivée de chaque onde selon la distance à l’épicentre. Pour une station à sept cents kilomètres, avec des vitesses typiques : P d’abord, puis S, puis L. Plus la station est loin, plus les ondes s’écartent.',
+      say: 'L’hodographe donne le temps d’arrivée de chaque onde selon la distance à l’épicentre. Pour une station à sept cents kilomètres, avec des vitesses typiques : l’onde pé d’abord, puis l’onde esse, puis l’onde èl. Plus la station est loin, plus les ondes s’écartent.',
       state: { mode: 'hodo', card: 'hodo' },
       minMs: 16000,
     },
@@ -181,6 +186,7 @@ export const seismicExplainer: ExplainerDef<SeismicState> = {
     {
       id: 'retenir',
       text: 'Retenons : l’onde P, la plus rapide, de compression, traverse solides et liquides. L’onde S, de cisaillement, ne traverse que les solides. L’onde L, la plus lente, reste en surface. Les ondes S et L sont les plus destructrices.',
+      say: 'Retenons : l’onde pé, la plus rapide, de compression, traverse solides et liquides. L’onde esse, de cisaillement, ne traverse que les solides. L’onde èl, la plus lente, reste en surface. Les ondes esse et èl sont les plus destructrices.',
       state: { mode: 'motion', wave: 'all', overlay: 'recap' },
       minMs: 17000,
     },

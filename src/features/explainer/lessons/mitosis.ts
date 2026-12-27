@@ -20,7 +20,7 @@ export const mitosisExplainer: ExplainerDef<MitosisState> = {
     {
       id: 'intro',
       text: 'Voici une cellule **animale** avant sa division. Dans son **noyau**, l’ADN forme de fins filaments : la **chromatine**. Pour bien voir, elle n’a que **4 chromosomes** (2n = 4) ; chez l’Homme, il y en a 46.',
-      say: 'Voici une cellule animale avant sa division. Dans son noyau, l’ADN forme de fins filaments : la chromatine. Pour bien voir, elle n’a que quatre chromosomes ; chez l’Homme, il y en a quarante-six.',
+      say: 'Voici une cellule animale avant sa division. Dans son noyau, l’a-dé-ène forme de fins filaments : la chromatine. Pour bien voir, elle n’a que quatre chromosomes ; chez l’Homme, il y en a quarante-six.',
       state: { mode: 'cell', from: 0, to: 0, marks: ['chromatine', 'noyau', 'centrosome'], card: 'cellule' },
       minMs: 14000,
     },
@@ -40,6 +40,7 @@ export const mitosisExplainer: ExplainerDef<MitosisState> = {
     {
       id: 'chromosome',
       text: 'Regarde un chromosome de près : il est fait de **deux chromatides sœurs**, identiques, réunies par le **centromère**. Son ADN a été **copié** avant la mitose.',
+      say: 'Regarde un chromosome de près : il est fait de deux chromatides sœurs, identiques, réunies par le centromère. Son a-dé-ène a été copié avant la mitose.',
       state: { mode: 'chromo', card: 'chromosome' },
       minMs: 12000,
     },
@@ -169,7 +170,7 @@ export const mitosisExplainer: ExplainerDef<MitosisState> = {
     {
       id: 'ordre',
       text: 'Dans une racine d’**oignon**, on observe 4 cellules en division. On les range : **prophase** (cellule 3), **métaphase** (1), **anaphase** (2), **télophase** (4). Retiens : **P-M-A-T**.',
-      say: 'Dans une racine d’oignon, on observe quatre cellules en division. On les range : prophase, la cellule trois ; métaphase, la une ; anaphase, la deux ; télophase, la quatre. Retiens : P, M, A, T.',
+      say: 'Dans une racine d’oignon, on observe quatre cellules en division. On les range : prophase, la cellule trois ; métaphase, la une ; anaphase, la deux ; télophase, la quatre. Retiens les initiales : pé, èm, a, té.',
       state: { mode: 'order', card: 'ordre' },
       minMs: 16000,
     },

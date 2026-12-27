@@ -27,7 +27,7 @@ export const energyExplainer: ExplainerDef<EnergyState> = {
     {
       id: 'haut',
       text: 'Au départ, le rocher est **immobile** : Ec = 0. Toute son énergie est **potentielle** : Em = Ep = m·g·H = 300 × 10 × 240 = **720 kJ**.',
-      say: 'Au départ, le rocher est immobile : son énergie cinétique est nulle. Toute son énergie est potentielle : m g H, trois cents fois dix fois deux cent quarante, soit sept cent vingt kilojoules.',
+      say: 'Au départ, le rocher est immobile : son énergie cinétique est nulle. Toute son énergie est potentielle : èm, gé, grand ache, trois cents fois dix fois deux cent quarante, soit sept cent vingt kilojoules.',
       state: { mode: 'cliff', hold: true, card: 'haut' },
       minMs: 14000,
     },
@@ -88,7 +88,7 @@ export const energyExplainer: ExplainerDef<EnergyState> = {
     {
       id: 'vitesse',
       text: 'Les **trois quarts** de l’énergie sont devenus cinétiques. Vitesse : ½·m·v² = 540 000 J, donc v = √(2 × 540 000 / 300) = **60 m/s**.',
-      say: 'Les trois quarts de l’énergie sont devenus cinétiques. Pour la vitesse : un demi de m v carré égale cinq cent quarante mille joules, donc v égale racine de deux fois cinq cent quarante mille, divisé par trois cents : soixante mètres par seconde.',
+      say: 'Les trois quarts de l’énergie sont devenus cinétiques. Pour la vitesse : un demi de èm vé carré égale cinq cent quarante mille joules, donc vé égale racine de deux fois cinq cent quarante mille, divisé par trois cents : soixante mètres par seconde.',
       state: { mode: 'cliff', quarter: true, card: 'vitesse' },
       minMs: 16000,
     },

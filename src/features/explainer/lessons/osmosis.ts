@@ -26,7 +26,7 @@ export const osmosisExplainer: ExplainerDef<OsmosisState> = {
     {
       id: 'monte',
       text: 'Quelques heures plus tard : le niveau **monte** dans le tube, de h₀ à h₁. Dans le cristallisoir, le niveau d’eau **baisse** un peu. L’eau est **entrée** dans l’entonnoir, à travers la membrane.',
-      say: 'Quelques heures plus tard : le niveau monte dans le tube, de h zéro à h un. Dans le cristallisoir, le niveau d’eau baisse un peu. L’eau est entrée dans l’entonnoir, à travers la membrane.',
+      say: 'Quelques heures plus tard : le niveau monte dans le tube, de ache zéro à ache un. Dans le cristallisoir, le niveau d’eau baisse un peu. L’eau est entrée dans l’entonnoir, à travers la membrane.',
       state: { mode: 'bench', run: true, card: 'monte' },
       minMs: 15000,
     },
@@ -104,7 +104,7 @@ export const osmosisExplainer: ExplainerDef<OsmosisState> = {
     {
       id: 'formule',
       text: 'Elle se calcule par la loi de **Van ’t Hoff** : **Pos = n · R · C · T**. R vaut 0,082 ; C est en mol/L ; T en **kelvins** : T = θ + 273. La pression est alors en **atmosphères**.',
-      say: 'Elle se calcule par la loi de Van t’Hoff : la pression osmotique égale n fois R fois C fois T. R vaut zéro virgule zéro quatre-vingt-deux ; C est en moles par litre ; T en kelvins : la température en degrés, plus deux cent soixante-treize. La pression est alors en atmosphères.',
+      say: 'Elle se calcule par la loi de Van t’Hoff : la pression osmotique égale ène fois ère fois cé fois té. Ère vaut zéro virgule zéro quatre-vingt-deux ; cé est en moles par litre ; té, en kelvins : la température en degrés, plus deux cent soixante-treize. La pression est alors en atmosphères.',
       state: { mode: 'formula', card: 'formule' },
       minMs: 17000,
     },
@@ -130,7 +130,7 @@ export const osmosisExplainer: ExplainerDef<OsmosisState> = {
     {
       id: 'calc1',
       text: 'L’exemple du cours, à 28 °C : T = 28 + 273 = **301 K**. Le sel à 0,1 mol/L : n = 2, donc Pos₁ = 2 × 0,082 × 0,1 × 301 ≈ **4,94 atm**.',
-      say: 'L’exemple du cours, à vingt-huit degrés : T égale vingt-huit plus deux cent soixante-treize, soit trois cent un kelvins. Le sel à zéro virgule un mole par litre : n égale deux, donc sa pression osmotique vaut environ quatre virgule quatre-vingt-quatorze atmosphères.',
+      say: 'L’exemple du cours, à vingt-huit degrés : té égale vingt-huit plus deux cent soixante-treize, soit trois cent un kelvins. Le sel à zéro virgule un mole par litre : ène égale deux, donc sa pression osmotique vaut environ quatre virgule quatre-vingt-quatorze atmosphères.',
       state: { mode: 'calc', step: 1, card: 'calc' },
       minMs: 17000,
     },
@@ -150,14 +150,14 @@ export const osmosisExplainer: ExplainerDef<OsmosisState> = {
     {
       id: 'calc2',
       text: 'Le glucose à 36 g/L : n = 1 et C₂ = 36 / 180 = **0,2 mol/L**. Pos₂ = 1 × 0,082 × 0,2 × 301 ≈ **4,94 atm** : la **même** pression que le sel !',
-      say: 'Le glucose à trente-six grammes par litre : n égale un, et sa concentration vaut trente-six divisé par cent quatre-vingts, soit zéro virgule deux mole par litre. Sa pression osmotique vaut environ quatre virgule quatre-vingt-quatorze atmosphères : la même pression que le sel !',
+      say: 'Le glucose à trente-six grammes par litre : ène égale un, et sa concentration vaut trente-six divisé par cent quatre-vingts, soit zéro virgule deux mole par litre. Sa pression osmotique vaut environ quatre virgule quatre-vingt-quatorze atmosphères : la même pression que le sel !',
       state: { mode: 'calc', step: 2, card: 'calc2' },
       minMs: 18000,
     },
     {
       id: 'piege',
       text: 'Piège : le sel à 0,1 mol/L n’est **pas moins concentré** que le glucose à 0,2 mol/L ! Le sel donne **2 particules** : n × C est le même. Les deux solutions sont **isotoniques** : l’eau ne bouge pas.',
-      say: 'Piège : le sel à zéro virgule un mole par litre n’est pas moins concentré que le glucose à zéro virgule deux ! Le sel donne deux particules : n fois C est le même. Les deux solutions sont isotoniques : l’eau ne bouge pas.',
+      say: 'Piège : le sel à zéro virgule un mole par litre n’est pas moins concentré que le glucose à zéro virgule deux ! Le sel donne deux particules : ène fois cé est le même. Les deux solutions sont isotoniques : l’eau ne bouge pas.',
       state: { mode: 'utube', a: { s: 'sel', c: 0.1 }, b: { s: 'glucose', c: 0.2 }, card: 'piege' },
       minMs: 16000,
     },
@@ -209,6 +209,7 @@ export const osmosisExplainer: ExplainerDef<OsmosisState> = {
     {
       id: 'retenir',
       text: 'Retenons : l’osmose, c’est le passage de l’eau à travers une membrane semi-perméable, du milieu le moins concentré vers le plus concentré. La pression osmotique se calcule par n fois R fois C fois T.',
+      say: 'Retenons : l’osmose, c’est le passage de l’eau à travers une membrane semi-perméable, du milieu le moins concentré vers le plus concentré. La pression osmotique se calcule par ène fois ère fois cé fois té.',
       state: { mode: 'formula', overlay: 'recap' },
       minMs: 17000,
     },

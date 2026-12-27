@@ -5,7 +5,7 @@
  * d'incidence → on tourne le laser : n₁ sin i₁ reste égal à n₂ sin i₂ → 2e loi → plus réfringent : plus près de
  * la normale (eau, puis verre) → piège : 30° avec la surface = 60° avec la normale → le calcul (40,6°) → piège :
  * la réflexion, r = i₁ → le verre sous 30° (19,5°) → l'élève tourne le laser → à retenir → relier.
- * Voix : « i un », « i deux », « n un », « n deux », « sinus » ; nombres en toutes lettres ; le point I n'est
+ * Voix : « i un », « i deux », « ène un », « ène deux », « sinus » ; nombres en toutes lettres ; le point I n'est
  * pas nommé à voix haute.
  */
 import type { ExplainerDef } from '../types';
@@ -56,14 +56,14 @@ export const refractionExplainer: ExplainerDef<RefractionState> = {
     {
       id: 'toujours',
       text: 'Tournons le laser. Quand i₁ change, i₂ change aussi… mais **n₁·sin i₁** reste toujours **égal** à **n₂·sin i₂**.',
-      say: 'Tournons le laser. Quand l’angle d’incidence change, l’angle de réfraction change aussi… mais n un fois sinus de i un reste toujours égal à n deux fois sinus de i deux.',
+      say: 'Tournons le laser. Quand l’angle d’incidence change, l’angle de réfraction change aussi… mais ène un fois sinus de i un reste toujours égal à ène deux fois sinus de i deux.',
       state: { mode: 'bench', sweep: true, angles: true, calc: true, card: 'toujours' },
       minMs: 18000,
     },
     {
       id: 'loi',
       text: 'C’est la **deuxième loi** de Snell-Descartes : **n₁·sin i₁ = n₂·sin i₂**, où n₁ et n₂ sont les **indices** des deux milieux : 1,00 pour l’air, 1,33 pour l’eau.',
-      say: 'C’est la deuxième loi de Snell-Descartes : n un fois sinus de i un égale n deux fois sinus de i deux, où n un et n deux sont les indices des deux milieux : un pour l’air, un virgule trente-trois pour l’eau.',
+      say: 'C’est la deuxième loi de Snell-Descartes : ène un fois sinus de i un égale ène deux fois sinus de i deux, où ène un et ène deux sont les indices des deux milieux : un pour l’air, un virgule trente-trois pour l’eau.',
       state: { mode: 'bench', i1: 60, angles: true, calc: true, card: 'loi' },
       minMs: 15000,
     },
@@ -117,7 +117,7 @@ export const refractionExplainer: ExplainerDef<RefractionState> = {
     {
       id: 'calcul',
       text: 'On isole **sin i₂ = n₁·sin i₁ / n₂** = sin 60° / 1,33 ≈ 0,651, puis on prend l’arcsinus : **i₂ ≈ 40,6°**.',
-      say: 'On isole sinus de i deux, égale n un fois sinus de i un, divisé par n deux : sinus de soixante degrés divisé par un virgule trente-trois, environ zéro virgule six cent cinquante et un. Puis on prend l’arcsinus : environ quarante virgule six degrés.',
+      say: 'On isole sinus de i deux, égale ène un fois sinus de i un, divisé par ène deux : sinus de soixante degrés divisé par un virgule trente-trois, environ zéro virgule six cent cinquante et un. Puis on prend l’arcsinus : environ quarante virgule six degrés.',
       state: { mode: 'bench', i1: 60, angles: true, calc: true, card: 'calcul' },
       minMs: 16000,
     },
@@ -194,7 +194,7 @@ export const refractionExplainer: ExplainerDef<RefractionState> = {
     {
       id: 'retenir',
       text: 'Retenons : les angles se comptent depuis la normale, tout se passe dans le plan d’incidence, et n₁·sin i₁ = n₂·sin i₂. Dans un milieu plus réfringent, le rayon se rapproche de la normale. Et pour la réflexion : r = i₁.',
-      say: 'Retenons : les angles se comptent depuis la normale, tout se passe dans le plan d’incidence, et n un fois sinus de i un égale n deux fois sinus de i deux. Dans un milieu plus réfringent, le rayon se rapproche de la normale. Et pour la réflexion, l’angle de réflexion égale l’angle d’incidence.',
+      say: 'Retenons : les angles se comptent depuis la normale, tout se passe dans le plan d’incidence, et ène un fois sinus de i un égale ène deux fois sinus de i deux. Dans un milieu plus réfringent, le rayon se rapproche de la normale. Et pour la réflexion, l’angle de réflexion égale l’angle d’incidence.',
       state: { mode: 'bench', i1: 50, angles: true, overlay: 'recap' },
       minMs: 18000,
     },

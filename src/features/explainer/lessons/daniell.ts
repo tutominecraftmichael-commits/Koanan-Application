@@ -31,7 +31,7 @@ export const daniellExplainer: ExplainerDef<DaniellState> = {
     {
       id: 'oxydation',
       text: 'Tout près de la lame de zinc : un atome de zinc **laisse 2 électrons** dans le métal et part dans la solution en **ion Zn²⁺**. C’est une **oxydation** : Zn → Zn²⁺ + 2 e⁻.',
-      say: 'Tout près de la lame de zinc : un atome de zinc laisse deux électrons dans le métal, et part dans la solution en ion zinc deux plus. C’est une oxydation : le zinc donne un ion zinc deux plus et deux électrons.',
+      say: 'Tout près de la lame de zinc : un atome de zinc laisse deux électrons dans le métal, et part dans la solution en ion zinc deux plus. C’est une oxydation.',
       state: { mode: 'zoom', side: 'neg', card: 'oxydation' },
       minMs: 16000,
     },
