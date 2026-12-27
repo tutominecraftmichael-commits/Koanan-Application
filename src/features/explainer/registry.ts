@@ -52,6 +52,7 @@ const LOADERS: Record<string, Loader> = {
   premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02: () => import('./lessons/oceanFloor').then((m) => m.oceanFloorExplainer),
   premiere_c_svt_l06_synthese_proteines_p04: () => import('./lessons/translation').then((m) => m.translationExplainer),
   premiere_d_svt_l05_synthese_proteines_p04: () => import('./lessons/translation').then((m) => m.translationExplainer),
+  premiere_d_svt_l03_gametogenese_p04: () => import('./lessons/meiosis').then((m) => m.meiosisExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
