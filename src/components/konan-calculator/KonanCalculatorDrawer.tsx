@@ -46,6 +46,11 @@ import './konanCalculator.css';
 export interface KonanCalculatorDrawerProps {
   /** Contexte de la question courante : détermine automatiquement si la calculatrice est pertinente. */
   questionContext: CalculatorQuestionContext | null | undefined;
+  /**
+   * Où afficher le tiroir (par défaut : la page). Les explications animées passent leur propre lecteur : en plein
+   * écran, seul l'élément mis en plein écran est visible, un tiroir ajouté à la page n'apparaîtrait pas.
+   */
+  portalContainer?: HTMLElement | null;
 }
 
 const SWIPE_THRESHOLD_PX = 60;
@@ -79,7 +84,7 @@ const KoneSeriousFallbackSvg: React.FC = () => (
   </svg>
 );
 
-export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ questionContext }) => {
+export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ questionContext, portalContainer }) => {
   const shouldShow = useMemo(() => shouldShowCalculator(questionContext), [questionContext]);
 
   const [isOpen, setIsOpen] = useState(false);
@@ -772,6 +777,6 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
         )}
       </aside>
     </>,
-    document.body,
+    portalContainer ?? document.body,
   );
 };
