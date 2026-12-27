@@ -49,6 +49,7 @@ const LOADERS: Record<string, Loader> = {
   seconde_c_svt_ch11_p2_osmose_pression_osmotique_dutrochet: () => import('./lessons/osmosis').then((m) => m.osmosisExplainer),
   premiere_c_svt_l01_structure_interne_globe_terrestre_p02: () => import('./lessons/seismic').then((m) => m.seismicExplainer),
   premiere_d_svt_l06_activites_internes_globe_terrestre_p03: () => import('./lessons/seismic').then((m) => m.seismicExplainer),
+  premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02: () => import('./lessons/oceanFloor').then((m) => m.oceanFloorExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
