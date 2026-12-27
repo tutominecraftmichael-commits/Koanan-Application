@@ -6,6 +6,8 @@ S'il échoue, ce n'est pas grave : sur l'ordinateur, generateExplainerAudio.ts /
 """
 import json
 import os
+import subprocess
+import sys
 
 import av
 import numpy as np
@@ -27,6 +29,13 @@ def load(path):
     return np.concatenate(chunks).astype(np.float32) / 32768.0
 
 
+def probe():
+    """Essai à part : si les bibliothèques CUDA manquent, ctranslate2 fait planter tout le processus (pas une
+    exception qu'on peut rattraper), donc on l'essaie dans un processus séparé."""
+    model = WhisperModel("medium", device="cuda", compute_type="float16")
+    model.transcribe(np.zeros(16000, dtype=np.float32), language="fr")
+
+
 def main():
     todo = []
     for root, _, names in os.walk(OUT):
@@ -38,13 +47,14 @@ def main():
     print(f"moments des mots : {len(todo)} fichier(s)", flush=True)
     if not todo:
         return
-    try:
-        model = WhisperModel("medium", device="cuda", compute_type="float16")
-        model.transcribe(np.zeros(16000, dtype=np.float32), language="fr")
-        print("reconnaissance sur la carte graphique", flush=True)
-    except Exception as e:  # bibliothèques CUDA introuvables : on passe sur le processeur
-        print(f"carte graphique indisponible pour la reconnaissance ({e}) : processeur", flush=True)
-        model = WhisperModel("medium", device="cpu", compute_type="int8")
+    test = subprocess.run([sys.executable, "-W", "ignore", os.path.abspath(__file__), "--essai"], capture_output=True, text=True)
+    if test.returncode != 0:
+        # Sur le processeur de Colab ce serait très long : on laisse l'ordinateur de Claude les calculer.
+        print("carte graphique indisponible pour la reconnaissance : on passe (Claude les calculera sur l'ordinateur)", flush=True)
+        print(test.stderr[-1500:], flush=True)
+        return
+    model = WhisperModel("medium", device="cuda", compute_type="float16")
+    print("reconnaissance sur la carte graphique", flush=True)
     for src, out in todo:
         audio = load(src)
         segs, _ = model.transcribe(audio, language="fr", beam_size=5, word_timestamps=True, vad_filter=False)
@@ -60,4 +70,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--essai" in sys.argv:
+        probe()
+    else:
+        main()
