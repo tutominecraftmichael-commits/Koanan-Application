@@ -41,6 +41,7 @@ const LOADERS: Record<string, Loader> = {
   terminale_c_chimie_l11_dosage_p05: () => import('./lessons/dosagePh').then((m) => m.dosagePhExplainer),
   premiere_c_physique_l05_lentilles_minces_p04: () => import('./lessons/lens').then((m) => m.lensExplainer),
   premiere_c_physique_l13_reflexion_refraction_p03: () => import('./lessons/refraction').then((m) => m.refractionExplainer),
+  premiere_c_physique_l09_energie_mecanique_p03: () => import('./lessons/energy').then((m) => m.energyExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
