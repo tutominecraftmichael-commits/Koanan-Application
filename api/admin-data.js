@@ -17,6 +17,7 @@ import { initializeApp, getApps, cert } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
 import { loadLocalEnvIfPresent, providedSecret } from './_env.js';
 import { verifyAdminIdToken } from './_firebaseToken.js';
+import { deleteCourseRequest, listCourseRequests } from './_courseRequests.js';
 
 function getFirebaseAdmin() {
   loadLocalEnvIfPresent();
@@ -113,6 +114,17 @@ export default async function handler(req, res) {
   }
 
   const { db } = fb;
+
+  // Demandes de cours (pays ou filière absents) : lues à part, sans charger tous les élèves
+  if (requestUrl.searchParams.get('view') === 'course_requests') {
+    try {
+      if (req.method === 'DELETE') await deleteCourseRequest(db, requestUrl.searchParams.get('id'));
+      return sendJson(200, { success: true, requests: await listCourseRequests(db) });
+    } catch (err) {
+      console.error('[admin-data] demandes de cours :', String(err?.message || err).slice(0, 160));
+      return sendJson(503, { success: false, error: 'FIRESTORE_ERROR' });
+    }
+  }
 
   // Cache en mémoire pour préserver le quota Firestore (valable 60 secondes sauf si ?force=true)
   const urlObj = new URL(req.url, 'http://localhost');

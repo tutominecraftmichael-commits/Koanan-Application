@@ -208,6 +208,11 @@ export const PRO_NO_COURSES_NOTICE =
   + 'Avec Pro, tu as le mode « Je ne comprends pas » (KONE dans toutes les matières, 30 messages par jour), '
   + 'la méthode Feynman à l’oral et les imports d’emploi du temps illimités, mais pas encore de cours.';
 
+/** Même avertissement pour l'élève d'un pays dont les cours ne sont pas prêts (fondateur, 2026-12-28 : « on va prévenir l'élève »). */
+export const PRO_OUTSIDE_PROGRAM_NOTICE =
+  'Les cours et les devoirs de KONAN suivent le programme de Côte d’Ivoire, pas celui de ton pays. '
+  + 'Beaucoup de notions de maths et de physique-chimie sont les mêmes, mais pas toutes.';
+
 /** Formules affichées aux élèves. */
 export const VISIBLE_DISPLAY_PLANS: DisplayPlan[] = DISPLAY_PLANS.filter((p) => p.id !== 'plus' || PLUS_VISIBLE);
 

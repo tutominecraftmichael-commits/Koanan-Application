@@ -1,7 +1,9 @@
 /**
  * Pays de l'élève (choix du fondateur, 2026-11-22).
  *
- * Les cours de KONAN sont écrits à partir du programme ivoirien, mais ON NE LE DIT JAMAIS à l'élève.
+ * Les cours de KONAN sont écrits à partir du programme ivoirien. Depuis le 2026-12-28 (fondateur), on le DIT à
+ * l'élève d'un autre pays, et l'inscription ne propose que les pays dont les cours sont prêts (AVAILABLE_COUNTRIES) ;
+ * les autres envoient une demande (CourseRequestStep). Les comptes déjà créés ailleurs gardent leur pays.
  * Depuis le 2026-11-22 au soir, TOUS les pays ont accès à tout (Pro et devoirs compris), avec deux différences
  * hors Côte d'Ivoire : pas d'Histoire-Géographie du lycée (subjectVisibility), et aucune mention
  * « Côte d'Ivoire », « DRENA », « MENA » (en-têtes des sujets, tuteur).
@@ -43,6 +45,9 @@ export const COUNTRIES: CountryOption[] = [
   { code: OTHER_COUNTRY, name: 'Autre pays', flag: '🌍' },
 ];
 
+/** Pays proposés à l'inscription : seulement ceux dont les cours existent. Ajouter 'CD' avec la L1 Droit de RDC. */
+export const AVAILABLE_COUNTRIES: CountryOption[] = COUNTRIES.filter((c) => c.code === PROGRAM_COUNTRY);
+
 export function normalizeCountry(raw?: string | null): string {
   const code = String(raw || '').trim().toUpperCase();
   return COUNTRIES.some((c) => c.code === code) ? code : '';
@@ -60,4 +65,4 @@ export function followsIvorianProgram(raw?: string | null): boolean {
 }
 
 export const OUTSIDE_PROGRAM_TEXT =
-  'Dans ton pays, l’Histoire-Géographie du lycée n’est pas encore disponible dans KONAN. Tout le reste fonctionne pour toi.';
+  'Les cours de KONAN suivent le programme de Côte d’Ivoire. Beaucoup de notions de maths et de physique-chimie sont les mêmes chez toi, mais pas toutes : compare avec ton cahier.';

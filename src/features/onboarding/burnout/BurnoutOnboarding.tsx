@@ -16,6 +16,7 @@ import type { UserAccount } from '../../../types';
 import { useTheme } from '../../../context/ThemeContext';
 import { LandingFilm } from '../../landing/film/LandingFilm';
 import { ClassStep } from './ClassStep';
+import { CourseRequestStep } from './CourseRequestStep';
 import { fetchDiagnostic } from './diagnostic';
 import { EdtStep } from './EdtStep';
 import { HabitQuestions, type HabitAnswers } from './HabitQuestions';
@@ -29,7 +30,7 @@ import {
   type OnboardingPayload,
 } from './payload';
 
-type Step = 'film' | 'edt' | 'questions' | 'verdict' | 'negotiation' | 'class' | 'preview' | 'signup';
+type Step = 'film' | 'edt' | 'questions' | 'verdict' | 'negotiation' | 'class' | 'preview' | 'signup' | 'request';
 
 export interface BurnoutOnboardingProps {
   /** Élève qui a déjà un compte : page de connexion */
@@ -47,6 +48,9 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
   const [answers, setAnswers] = useState<HabitAnswers | null>(null);
   const [rhythm, setRhythm] = useState<NegotiatedRhythm | null>(null);
   const [cameFrom, setCameFrom] = useState<'verdict' | 'negotiation'>('negotiation');
+  // « Demander mes cours » s'ouvre depuis la première page ou l'étape « classe », et y revient
+  const [requestFrom, setRequestFrom] = useState<Step>('edt');
+  const openRequest = (from: Step) => { setRequestFrom(from); setStep('request'); };
   const [grade, setGrade] = useState<CurriculumGradeLevel | null>(null);
   const [country, setCountry] = useState(PROGRAM_COUNTRY);
   const [diag, setDiag] = useState<{ key: string; causes: string[] | null; loading: boolean } | null>(null);
@@ -125,8 +129,12 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
   }
 
   const screen = (() => {
+  if (step === 'request') {
+    return <CourseRequestStep onBack={() => setStep(requestFrom)} />;
+  }
+
   if (step === 'edt') {
-    return <EdtStep initial={week} onLogin={onOpenLogin} onDone={(w) => { setWeek(w); setStep('questions'); }} />;
+    return <EdtStep initial={week} onLogin={onOpenLogin} onRequest={() => openRequest('edt')} onDone={(w) => { setWeek(w); setStep('questions'); }} />;
   }
 
   if (step === 'questions' || !answers || !breakdown || !ctx || !base) {
@@ -169,6 +177,7 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
         initialGrade={grade || suggestedGrade}
         initialCountry={country}
         onBack={() => setStep(cameFrom)}
+        onRequest={() => openRequest('class')}
         onDone={(g, c) => { setGrade(g); setCountry(c); setCurriculumCountry(c); setStep('preview'); }}
       />
     );

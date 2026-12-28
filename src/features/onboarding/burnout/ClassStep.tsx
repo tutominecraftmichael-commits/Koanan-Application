@@ -1,14 +1,14 @@
 /**
  * Étape 5a de l'accueil anti-burnout : la classe (et le pays, discret).
  * Seconde, Première A/C/D, Terminale A/C/D, Université (seulement les filières qui ont des cours : ENTD et SRIT L1/L2 ;
- * pas d'« autre licence » ni de BTS : celui dont la filière manque ne s'inscrit pas pour l'instant).
+ * pas d'« autre licence » ni de BTS : celui dont la filière ou le pays manque envoie une demande, onRequest).
  * La classe lue sur l'emploi du temps est proposée d'office.
  */
 import React, { useState } from 'react';
 import { ArrowLeft, Check, GraduationCap, Library, School, Sprout } from 'lucide-react';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, type Tone } from './ui';
 import type { CurriculumGradeLevel } from '../../../lib/curriculum/types';
-import { COUNTRIES } from '../../../lib/country';
+import { AVAILABLE_COUNTRIES } from '../../../lib/country';
 
 const LYCEE: Array<{ level: string; tone: Tone; icon: React.ElementType; options: Array<{ id: CurriculumGradeLevel; label: string }> }> = [
   { level: 'Seconde', tone: 'emerald', icon: Sprout, options: [{ id: 'seconde_a', label: 'A' }, { id: 'seconde_c', label: 'C' }] },
@@ -32,7 +32,9 @@ export const ClassStep: React.FC<{
   initialCountry: string;
   onBack: () => void;
   onDone: (grade: CurriculumGradeLevel, country: string) => void;
-}> = ({ initialGrade, initialCountry, onBack, onDone }) => {
+  /** Pays ou filière absents : « Demander mes cours » */
+  onRequest: () => void;
+}> = ({ initialGrade, initialCountry, onBack, onDone, onRequest }) => {
   const [grade, setGrade] = useState<CurriculumGradeLevel | null>(isOffered(initialGrade) ? initialGrade : null);
   const [uni, setUni] = useState(isUniversity(initialGrade));
   const [country, setCountry] = useState(initialCountry);
@@ -102,14 +104,21 @@ export const ClassStep: React.FC<{
 
         <label className={`mt-4 flex items-center justify-between gap-3 px-4 py-3 ${KB_CARD}`}>
           <span className="text-[14px] text-[#64748B]">Pays</span>
-          <select
-            value={country}
-            onChange={(e) => setCountry(e.target.value)}
-            className="max-w-[60%] cursor-pointer appearance-none bg-transparent text-right text-[15px] font-semibold text-[#0F172A] outline-none"
-          >
-            {COUNTRIES.map((c) => <option key={c.code} value={c.code}>{c.name}</option>)}
-          </select>
+          {AVAILABLE_COUNTRIES.length > 1 ? (
+            <select
+              value={country}
+              onChange={(e) => setCountry(e.target.value)}
+              className="max-w-[60%] cursor-pointer appearance-none bg-transparent text-right text-[15px] font-semibold text-[#0F172A] outline-none"
+            >
+              {AVAILABLE_COUNTRIES.map((c) => <option key={c.code} value={c.code}>{c.name}</option>)}
+            </select>
+          ) : (
+            <span className="text-[15px] font-semibold text-[#0F172A]">{AVAILABLE_COUNTRIES[0].name}</span>
+          )}
         </label>
+        <button type="button" onClick={onRequest} className="mx-auto mt-2 min-h-11 rounded-xl px-3 text-[14.5px] font-semibold text-blue-600 hover:bg-blue-50 cursor-pointer">
+          Mon pays ou ma filière n’est pas là
+        </button>
       </div>
 
       <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">

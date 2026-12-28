@@ -134,9 +134,9 @@ import { BurnoutOnboarding } from './features/onboarding/burnout/BurnoutOnboardi
 import { ViewLoader, ViewErrorBoundary, lazyView, prefetchViews } from './components/common/ViewLoader';
 import { tryResolveGradeLevel, canonicalGradeLevel, shouldLaunchInteractiveTutor, matchSubjectToStemCurriculum, studentClassLabel } from './lib/curriculum/curriculumMatcher';
 import { isExamPrepOpenFor } from './lib/featureFlags';
-import { normalizeCountry } from './lib/country';
+import { followsIvorianProgram, normalizeCountry } from './lib/country';
 import { setCurriculumCountry } from './lib/curriculum/subjectVisibility';
-import { PAYMENTS_OPEN, PLUS_VISIBLE, PRO_NO_COURSES_NOTICE } from './lib/subscriptionPlans';
+import { PAYMENTS_OPEN, PLUS_VISIBLE, PRO_NO_COURSES_NOTICE, PRO_OUTSIDE_PROGRAM_NOTICE } from './lib/subscriptionPlans';
 import { gradeInLeague } from './lib/gamification/leagueGrades';
 import { clearAdminSession } from './lib/adminAuth';
 import { isLocalAdminEnvironment } from './lib/adminAccess';
@@ -495,10 +495,11 @@ export function App() {
   setCurriculumCountry(studentCountry);
   // KONAN Pro est vendu à TOUTES les classes et dans tous les pays (choix du fondateur, 2026-11-22 au soir).
   // Les classes qui n'ont pas encore les cours guidés ni les devoirs sont prévenues AVANT de payer
-  // (PRO_NO_COURSES_NOTICE + case « J'ai compris »). On ne parle jamais du « programme ivoirien » à l'élève.
+  // (PRO_NO_COURSES_NOTICE + case « J'ai compris ») ; l'élève d'un autre pays aussi (fondateur, 2026-12-28).
   const proSellableForClass = true;
   const classHasCourses = isExamPrepOpenFor(studentGradeRaw, studentCountry);
-  const proNoCoursesNotice = !classHasCourses ? PRO_NO_COURSES_NOTICE : undefined;
+  const proNoCoursesNotice = !classHasCourses ? PRO_NO_COURSES_NOTICE
+    : followsIvorianProgram(studentCountry) ? undefined : PRO_OUTSIDE_PROGRAM_NOTICE;
   const PRO_NOT_FOR_CLASS_TEXT = 'KONAN Pro n’est pas encore disponible pour toi.';
   const effectiveClassLabel = studentClassLabel(
     studentGradeRaw,
