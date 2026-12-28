@@ -12,6 +12,7 @@ import { SantaKone } from './SantaKone';
 import { dayPhaseAt, greetingAt, type DayPhase } from '../../lib/dayPhase';
 import { isSnowSeason, SnowCap, SnowFall } from '../../components/konan-holiday-event/HolidaySnow';
 import { useMascotCheer } from '../../lib/useMascotCheer';
+import type { ScreenShape } from '../../lib/useScreenShape';
 type SkyKind = DayPhase;
 
 const SKY: Record<SkyKind, { bg: string; glow: string }> = {
@@ -69,7 +70,9 @@ function candleLine(c: CandleSnapshot): string {
 /** Offre de l'élève : le prénom est doré (Pro) ou multicolore (Plus), comme dans le reste de l'appli. */
 export type HeroPlan = 'free' | 'pro' | 'plus';
 
-export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?: string; plan?: HeroPlan }> = ({ userId, firstName, classLabel, plan = 'free' }) => {
+export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?: string; plan?: HeroPlan; shape?: ScreenShape }> = ({ userId, firstName, classLabel, plan = 'free', shape = 'tall' }) => {
+  // Ordinateur : peluche plus grande dans un en-tête large ; téléphone couché : en-tête court
+  const plush = shape === 'wide' ? 172 : shape === 'flat' ? 112 : 128;
   const hour = useHour();
   const kind = dayPhaseAt(hour);
   const sky = SKY[kind];
@@ -89,8 +92,8 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
     {snow && <SnowCap height={26} overhang={9} bumps={9} className="inset-x-2" drips={[12, 34, 57, 79]} />}
     <section
       aria-label="Bienvenue"
-      className={`k-hero relative isolate overflow-hidden rounded-[28px] px-5 pb-5 ${snow ? 'pt-6' : 'pt-5'} text-white shadow-[0_18px_40px_-22px_rgba(30,64,175,0.75)]`}
-      style={{ background: sky.bg, minHeight: 176 }}
+      className={`k-hero relative isolate overflow-hidden rounded-[28px] px-5 pb-5 ${snow ? 'pt-6 flat:pt-4' : 'pt-5 flat:pt-3.5'} lg:px-7 flat:rounded-[22px] flat:px-4 flat:pb-3.5 text-white shadow-[0_18px_40px_-22px_rgba(30,64,175,0.75)]`}
+      style={{ background: sky.bg, minHeight: shape === 'wide' ? 188 : shape === 'flat' ? 142 : 176 }}
     >
       {/* Ciel : astre et halo, étoiles la nuit */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
@@ -122,9 +125,9 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
         <div className="absolute inset-x-0 bottom-0 h-16" style={{ background: 'linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.10))' }} />
       </div>
 
-      <div className="relative pr-[118px]">
+      <div className="relative pr-[118px] lg:pr-[150px] xl:pr-[190px] flat:pr-[96px]">
         <p className="text-[13px] font-semibold text-white/80">{dateLabel}</p>
-        <h1 className="mt-1 font-display text-[28px] font-black leading-[1.08] tracking-tight">
+        <h1 className="mt-1 font-display text-[28px] font-black leading-[1.08] tracking-tight lg:text-[30px] xl:text-[36px] flat:text-[22px]">
           {hello}
           {/* Prénom doré (Pro) ou multicolore (Plus), comme dans le reste de l'appli */}
           {firstName && <> <span className={nameClass}>{firstName}</span></>}
@@ -138,7 +141,7 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
       </div>
 
       <div
-        className={`relative mt-4 inline-flex max-w-[calc(100%-110px)] items-center gap-1.5 rounded-full py-1.5 pl-1.5 pr-3.5 text-[13px] font-bold shadow-sm ${
+        className={`relative mt-4 flat:mt-2.5 inline-flex max-w-[calc(100%-110px)] items-center gap-1.5 rounded-full py-1.5 pl-1.5 pr-3.5 text-[13px] font-bold shadow-sm ${
           candle.litToday ? 'bg-white text-sky-700' : 'bg-white/90 text-slate-700'
         }`}
       >
@@ -150,7 +153,7 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
       {snow && <SnowFall count={18} />}
       {/* La peluche KONÉ, posée sur l'horizon : calme au repos, elle saute quand on la touche et fait la fête
           au retour d'une leçon validée (fondateur 2026-12-26) ; pendant les Fêtes, en Père Noël */}
-      <button type="button" ref={plushRef} onClick={plushHop} aria-label="KONÉ" className="absolute -bottom-1 right-0 cursor-pointer">{snow ? <SantaKone size={128} /> : <LookingPlush size={128} still />}</button>
+      <button type="button" ref={plushRef} onClick={plushHop} aria-label="KONÉ" className="absolute -bottom-1 right-0 lg:right-5 cursor-pointer">{snow ? <SantaKone size={plush} /> : <LookingPlush size={plush} still />}</button>
     </section>
     </div>
   );

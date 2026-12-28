@@ -20,6 +20,7 @@ import { requestEvening } from '../../lib/eveningProgramme';
 import { useRevisionCount } from './useRevisionCount';
 import type { ClassSlot, Subject } from '../../types';
 import { SubjectTile } from './SubjectGlyph';
+import { useScreenShape } from '../../lib/useScreenShape';
 import { IconTile } from '../onboarding/burnout/ui';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
@@ -64,6 +65,7 @@ interface Props {
 /** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
 export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onHomeworkMock, mockBadge, onToast, xpBySubject, xpDays, subjects, classSlots }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
+  const shape = useScreenShape();
   // Matières de l'emploi du temps (null : pas d'emploi du temps → toutes)
   const timetableKeys = useMemo(() => {
     if (!cards || !subjects?.length || !classSlots?.length) return null;
@@ -136,7 +138,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   }
 
   return (
-    <div className="mx-auto w-full max-w-xl pb-28">
+    <div className={`mx-auto w-full max-w-xl pb-28 duo:pb-4 ${homeworkCard ? 'duo:max-w-3xl' : 'duo:max-w-none'}`}>
       {homeworkCard ? (
         <HomeworkView
           key={homeworkCard.key}
@@ -178,14 +180,18 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
         <>
           {/* Design « aube », lot 3 (2026-12-14) : titre, deux tuiles raccourcis, une carte par matière (tuile à sa couleur) */}
           <div className="k-stagger">
-          <header className="mb-4 px-1">
+          {/* Ordinateur et téléphone couché : le titre est dans la barre du haut */}
+          <header className="mb-4 px-1 duo:hidden">
             <h1 className="font-display text-[27px] font-black leading-tight text-slate-900 dark:text-white">Mes matières</h1>
             {classLabel && <p className="mt-0.5 text-[13.5px] text-slate-600 dark:text-slate-400">Programme officiel · {classLabel}</p>}
           </header>
 
-          {resume && (
-            <div className="mb-4">
+          <div className="lg:mb-5 lg:grid lg:gap-4 xl:grid-cols-[minmax(0,1fr)_auto]">
+          {/* Téléphone couché : la leçon à reprendre est déjà sur l'accueil, ici on voit tout de suite les matières */}
+          {resume && shape !== 'flat' && (
+            <div className="mb-4 lg:mb-0">
               <ResumeCard
+                compact={shape === 'wide'}
                 target={resume}
                 onLaunch={(pointId) => {
                   rememberLastSubject(resume.card.key);
@@ -196,12 +202,12 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             </div>
           )}
 
-          <div className="mb-4 grid grid-cols-2 gap-3">
+          <div className="mb-4 grid grid-cols-2 gap-3 lg:mb-0 xl:col-start-2 xl:w-[360px] flat:mb-2.5 flat:gap-2.5">
             {/* « Révisions » : tes erreurs + ce qu'il est temps de revoir (fondateur, 2026-12-14 ; avant « Mes erreurs ») */}
             <button
               type="button"
               onClick={openRevision}
-              className="k-card k-press flex items-center gap-3 p-3.5 text-left cursor-pointer"
+              className="k-card k-press flex items-center gap-3 p-3.5 flat:py-1.5 text-left cursor-pointer"
             >
               <IconTile tone="rose" icon={RotateCcw} size={42} />
               <span className="min-w-0">
@@ -214,7 +220,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             <button
               type="button"
               onClick={() => setStats('all')}
-              className="k-card k-press flex items-center gap-3 p-3.5 text-left cursor-pointer"
+              className="k-card k-press flex items-center gap-3 p-3.5 flat:py-1.5 text-left cursor-pointer"
             >
               <IconTile tone="blue" icon={BarChart3} size={42} />
               <span className="min-w-0">
@@ -223,38 +229,39 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
               </span>
             </button>
           </div>
+          </div>
 
-          <ul className="space-y-2.5">
+          <ul className="space-y-2.5 duo:grid flat:grid-cols-2 flat:gap-2.5 duo:space-y-0 lg:grid-cols-3 lg:gap-4 xl:grid-cols-4">
             {cards.map((card) => (
               <li key={card.key} className="k-card k-press relative flex items-stretch">
                 <button
                   type="button"
                   onClick={() => setSelectedKey(card.key)}
-                  className="flex min-w-0 flex-1 items-center gap-3.5 rounded-l-[22px] py-3.5 pl-3.5 text-left cursor-pointer"
+                  className="flex min-w-0 flex-1 items-center gap-3.5 rounded-l-[22px] py-3.5 pl-3.5 flat:py-2.5 text-left cursor-pointer lg:min-h-[196px] lg:flex-col lg:items-stretch lg:gap-4 lg:p-4"
                 >
-                  <SubjectTile glyph={card.glyph} color={card.color} size={50} />
-                  <span className="min-w-0 flex-1">
+                  <SubjectTile glyph={card.glyph} color={card.color} size={shape === 'wide' ? 72 : 50} />
+                  <span className="min-w-0 flex-1 lg:flex lg:flex-col">
                     {/* Nom complet de la matière, sur 2 lignes s'il le faut (fondateur 2026-12-26 : plus de « … ») */}
                     <span className="flex items-start justify-between gap-2">
-                      <span className="min-w-0 line-clamp-2 break-words font-display text-[17px] font-black leading-tight text-slate-900 dark:text-white">{card.title}</span>
+                      <span className="min-w-0 line-clamp-2 break-words font-display text-[17px] font-black leading-tight text-slate-900 dark:text-white lg:text-[19px]">{card.title}</span>
                       <span className="shrink-0 font-display text-[14px] font-black tabular-nums dark:brightness-150" style={{ color: card.color }}>{card.percent} %</span>
                     </span>
-                    <span className="mt-0.5 block truncate text-[13px] text-slate-600 dark:text-slate-400">
+                    <span className="mt-0.5 block truncate text-[13px] text-slate-600 dark:text-slate-400 lg:mt-1 lg:line-clamp-2 lg:whitespace-normal lg:text-[13.5px] lg:leading-snug">
                       {card.next
                         ? <>Ch. {card.next.chapterNumber} · <MathRenderer text={cleanChapterTitle(card.next.chapterTitle, card.next.chapterNumber)} /></>
                         : card.started
                           ? card.positioned ? 'Programme parcouru · révise quand tu veux' : 'Un volet attend ta réponse'
                           : 'Ton prof en est à quel chapitre ? Réponds pour commencer'}
                     </span>
-                    <ColorBar percent={card.percent} color={card.color} className="mt-2" />
+                    <span className="mt-2 block lg:mt-auto lg:pt-3"><ColorBar percent={card.percent} color={card.color} /></span>
                     {upcoming[card.key] && (
-                      <span className="mt-2 inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-[12px] font-bold text-amber-800 dark:bg-amber-400/15 dark:text-amber-300">
+                      <span className="mt-2 inline-flex items-center gap-1 self-start rounded-full bg-amber-100 px-2.5 py-0.5 text-[12px] font-bold text-amber-800 dark:bg-amber-400/15 dark:text-amber-300">
                         <ClipboardList className="h-3.5 w-3.5" aria-hidden="true" /> {upcoming[card.key]}
                       </span>
                     )}
                   </span>
                 </button>
-                <div className="flex items-center pr-1.5">
+                <div className="flex items-center pr-1.5 lg:absolute lg:right-1.5 lg:top-3 lg:pr-0">
                   <button
                     type="button"
                     onClick={(e) => { e.stopPropagation(); setMenuKey(menuKey === card.key ? null : card.key); }}
@@ -373,6 +380,7 @@ const SubjectMap: React.FC<{
   const defaultOpen = useMemo(() => track.chapters.find((c) => c.status === 'current')?.id || null, [track]);
   const [openChapter, setOpenChapter] = useState<string | null>(defaultOpen);
   const [lockedNote, setLockedNote] = useState<string | null>(null);
+  const shape = useScreenShape();
   useEffect(() => { setOpenChapter(defaultOpen); setLockedNote(null); }, [defaultOpen]);
 
   const toggleChapter = (c: ChapterNode) => {
@@ -393,19 +401,21 @@ const SubjectMap: React.FC<{
         <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Mes matières
       </button>
 
+      <div className="duo:grid duo:grid-cols-[minmax(270px,36%)_minmax(0,1fr)] duo:items-start flat:gap-4 lg:gap-5">
+      <div>
       {/* En-tête de la matière */}
-      <section className="k-card p-4 sm:p-5">
-        <div className="flex items-center gap-3.5">
-          <SubjectTile glyph={card.glyph} color={card.color} size={58} />
+      <section className="k-card p-4 sm:p-5 flat:p-3.5">
+        <div className="flex items-center gap-3.5 flat:gap-2.5">
+          <SubjectTile glyph={card.glyph} color={card.color} size={shape === 'flat' ? 40 : 58} />
           <div className="min-w-0 flex-1">
-            <h1 className="font-display text-[24px] font-black leading-tight text-slate-900 dark:text-white">{card.title}</h1>
+            <h1 className="font-display text-[24px] font-black leading-tight text-slate-900 dark:text-white flat:text-[17px]">{card.title}</h1>
             <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">
               {card.chaptersDone} chapitre{card.chaptersDone > 1 ? 's' : ''} terminé{card.chaptersDone > 1 ? 's' : ''} sur {card.chaptersTotal}
             </p>
           </div>
           <p className="shrink-0 text-right">
-            <span className="block font-display text-[26px] font-black leading-none tabular-nums dark:brightness-150" style={{ color: card.color }}>{card.percent} %</span>
-            <span className="mt-1 block text-[11.5px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">maîtrise</span>
+            <span className="block font-display text-[26px] font-black leading-none tabular-nums dark:brightness-150 flat:text-[20px]" style={{ color: card.color }}>{card.percent} %</span>
+            <span className="mt-1 block text-[11.5px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 flat:hidden">maîtrise</span>
           </p>
         </div>
         <ColorBar percent={card.percent} color={card.color} height={10} className="mt-4" />
@@ -445,9 +455,10 @@ const SubjectMap: React.FC<{
           ))}
         </div>
       )}
+      </div>
 
       {!track.positioned ? (
-        <section className="k-card mt-3 p-5">
+        <section className="k-card mt-3 p-5 duo:mt-0">
           <h2 className="font-display text-[19px] font-black text-slate-900 dark:text-white">Ton prof en est à quel chapitre ?</h2>
           <p className="mt-1 text-[14px] leading-relaxed text-slate-700 dark:text-slate-300">
             KONAN ouvre les chapitres déjà vus en classe et te propose la bonne leçon.
@@ -457,7 +468,7 @@ const SubjectMap: React.FC<{
           </button>
         </section>
       ) : (
-        <ol className="mt-3 space-y-2.5">
+        <ol className="mt-3 space-y-2.5 duo:mt-0">
           {track.chapters.map((c) => {
             const isOpen = openChapter === c.id;
             const locked = c.status === 'locked';
@@ -529,6 +540,7 @@ const SubjectMap: React.FC<{
           })}
         </ol>
       )}
+      </div>
     </div>
   );
 };
@@ -629,7 +641,7 @@ const EmptyState: React.FC<{ title: string; text: string }> = ({ title, text }) 
 );
 
 export const ListSkeleton: React.FC = () => (
-  <div className="mx-auto w-full max-w-xl space-y-2.5" aria-busy="true" aria-label="Chargement">
+  <div className="mx-auto w-full max-w-xl space-y-2.5 duo:max-w-none" aria-busy="true" aria-label="Chargement">
     {[0, 1, 2, 3].map((i) => (
       <div key={i} className="k-card h-[78px] animate-pulse" />
     ))}

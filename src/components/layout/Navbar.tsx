@@ -13,31 +13,23 @@ import {
 } from 'lucide-react';
 import type { ActiveAppView, UserAccount, PlusInvitationNotification } from '../../types';
 import type { FriendCard, FriendNotice, FriendQuest, QuestNotice } from '../../services/friendsApi';
-import { GoldCoinIcon } from '../../features/gamification/GoldCoin';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { getDisplayAvatar } from '../../lib/avatar';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import { Badge } from '../ui/Badge';
 import { KonanCube } from '../common/KonanCube';
 import { useMascotCheer } from '../../lib/useMascotCheer';
-import { useLanguage, t } from '../../lib/i18n';
 import { formatNotificationTime } from '../../lib/utils';
 import { soundFX } from '../../lib/audioEffects';
 import { verifyAdminPassword, adminLoginErrorMessage } from '../../lib/adminAuth';
 import { AdminGoogleLoginButton } from '../common/AdminGoogleLoginButton';
-import {
-  AnimatedDashboardIcon,
-  AnimatedSubjectsIcon,
-  AnimatedScheduleIcon,
-} from '../common/AnimatedNavIcons';
-import { BarChart3, BookOpen, CalendarDays, Home, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, UserRound, Users, Zap } from 'lucide-react';
+import { BarChart3, BookOpen, CalendarDays, Home, Infinity as InfinityIcon, UserRound, Users, Zap } from 'lucide-react';
 import { CandleIcon } from '../../features/v2/CandleIcon';
+import { useScreenShape } from '../../lib/useScreenShape';
+import { SideNav, type SideNavItem } from './SideNav';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { ParentEncouragementList, useParentInbox } from '../../features/parent-positivity/ParentRuntime';
 import { markAllParentRead } from '../../features/parent-positivity/parentStore';
-
-/** Onglet Entraide (communauté, étape 2, 2026-12-15) dans la barre du haut (ordinateur) */
-const CommunityTabIcon: React.FC<{ isActive?: boolean; className?: string }> = ({ className }) => <Users className={className} />;
 
 export interface OwnerNotificationItem {
   id: string;
@@ -282,9 +274,7 @@ export interface NavbarProps {
   /** Avatar animé personnalisé de l'élève */
   avatarConfig?: AvatarConfig | null;
   hasCustomizedAvatar?: boolean;
-  /** Monnaie virtuelle Or (Gold) + notifications de quêtes en duo */
-  gold?: number | null;
-  onOpenShop?: () => void;
+  /** Notifications de quêtes en duo */
   questNotices?: QuestNotice[];
   incomingQuests?: FriendQuest[];
   onRespondQuest?: (questId: string, accept: boolean) => Promise<void>;
@@ -298,6 +288,12 @@ export interface NavbarProps {
   onOpenExercises?: () => void;
   /** Sac à dos des matières, affiché à côté de l'avatar (KONAN V2, 2026-12-09) */
   subjectBackpack?: React.ReactNode;
+  /** Ordinateur : ce qui se place à gauche de la barre du haut (bandeau de l'événement), à la place du titre */
+  topSlot?: React.ReactNode;
+  /** KONÉ (Pro / Plus) : bouton en bas du menu de gauche, sur ordinateur */
+  onAskKone?: () => void;
+  /** Page Profil ouverte par-dessus : son onglet est allumé dans le menu de gauche */
+  profileOpen?: boolean;
   /** Division actuelle de l'élève dans la Ligue (1=Bronze, 2=Argent, 3=Gold, 4=Diamant, 5=Perle) */
   leagueDivision?: number | null;
 }
@@ -360,8 +356,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   onClearFriendNotices,
   onOpenFriends,
   onOpenProfile,
-  gold = null,
-  onOpenShop,
   questNotices = [],
   incomingQuests = [],
   onRespondQuest,
@@ -372,8 +366,11 @@ export const Navbar: React.FC<NavbarProps> = ({
   energy = null,
   onOpenExercises,
   leagueDivision = null,
+  topSlot,
+  onAskKone,
+  profileOpen = false,
 }) => {
-  const [lang] = useLanguage();
+  const shape = useScreenShape();
   // KONAN de l'en-tête : il fait la fête quand une leçon vient d'être validée (fondateur 2026-12-26)
   const { ref: logoMascotRef } = useMascotCheer<HTMLDivElement>();
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
@@ -564,15 +561,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   // Icône de l'onglet Ligue : affiche le vrai trophée de la division actuelle (Bronze, Argent, Gold, Diamant, Perle)
   const LeagueTabIcon = React.useMemo(() => makeLeagueTabIcon(leagueDivision), [leagueDivision]);
 
-  // KONAN V2 : Accueil, Matières, Ligue, EDT ; le reste est rangé dans « … »
-  const navItems = [
-    { id: 'dashboard' as ActiveAppView, label: lang === 'fr' ? 'Accueil' : 'Home', component: AnimatedDashboardIcon, icon: AnimatedDashboardIcon },
-    { id: 'matieres' as ActiveAppView, label: lang === 'fr' ? 'Matières' : 'Subjects', component: AnimatedSubjectsIcon, icon: AnimatedSubjectsIcon },
-    { id: 'league' as ActiveAppView, label: 'Ligue', component: LeagueTabIcon, icon: LeagueTabIcon },
-    { id: 'community' as ActiveAppView, label: 'Entraide', component: CommunityTabIcon, icon: CommunityTabIcon },
-    { id: 'schedule' as ActiveAppView, label: t('navSchedule', lang), component: AnimatedScheduleIcon, icon: AnimatedScheduleIcon },
-  ];
-
   // Barre du bas (téléphone), KONAN sérieux (2026-12-12) : Accueil, Matières, EDT (+ Profil, bouton à part)
   const mobileItems: Array<{ id: ActiveAppView; label: string; icon: React.ComponentType<{ className?: string; strokeWidth?: number }> }> = [
     { id: 'dashboard', label: 'Accueil', icon: Home },
@@ -581,12 +569,9 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'community', label: 'Entraide', icon: Users },
     { id: 'schedule', label: 'EDT', icon: CalendarDays },
   ];
-  const moreViews: ActiveAppView[] = ['analytics', 'subjects'];
-  const isMoreActive = moreViews.includes(activeView);
-  const [isMoreOpen, setIsMoreOpen] = useState(false);
   const goTo = (view: ActiveAppView) => {
     soundFX.playCheckmarkPop();
-    setIsMoreOpen(false);
+    setIsNotificationsOpen(false);
     if (!userAccount?.isLoggedIn && !isDemoMode) onNavigate('auth');
     else onNavigate(view);
   };
@@ -609,19 +594,57 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   const displayName = userAccount?.isLoggedIn ? userAccount.name : studentName;
 
+  // Ordinateur et téléphone couché (fondateur 2026-12-28) : menu à gauche, titre de la page en haut
+  const sideMenu = isAppView && shape !== 'tall';
+  const sideItems: SideNavItem[] = [
+    { id: 'dashboard', label: 'Accueil', icon: Home, view: 'dashboard' as ActiveAppView },
+    { id: 'matieres', label: 'Matières', icon: BookOpen, view: 'matieres' as ActiveAppView },
+    { id: 'league', label: 'Ligue', icon: LeagueTabIcon as SideNavItem['icon'], view: 'league' as ActiveAppView, wideOnly: true },
+    { id: 'community', label: 'Entraide', icon: Users, view: 'community' as ActiveAppView },
+    { id: 'schedule', label: 'Emploi du temps', short: 'EDT', icon: CalendarDays, view: 'schedule' as ActiveAppView },
+    { id: 'analytics', label: 'Statistiques', icon: BarChart3, view: 'analytics' as ActiveAppView, wideOnly: true },
+  ].map(({ view, ...item }) => ({ ...item, active: !profileOpen && activeView === view, onSelect: () => goTo(view) }));
+  sideItems.push({
+    id: 'profile',
+    label: 'Profil',
+    icon: UserRound,
+    active: profileOpen,
+    onSelect: () => {
+      if (!userAccount?.isLoggedIn && !isDemoMode) { onNavigate('auth'); return; }
+      if (profileOpen) return;
+      soundFX.playCheckmarkPop();
+      setIsNotificationsOpen(false);
+      (onOpenProfile || onOpenSettings)?.();
+    },
+  });
+  const pageTitle: Partial<Record<ActiveAppView, string>> = {
+    dashboard: 'Accueil', matieres: 'Mes matières', league: 'Ligue', community: 'Entraide', schedule: 'Emploi du temps',
+    analytics: 'Statistiques', subjects: 'Réglages des matières',
+  };
+
   return (
     <>
-      <header className={`sticky top-0 z-40 w-full transition-all pt-safe ${activeView === 'landing'
+      {sideMenu && (
+        <SideNav kind={shape === 'wide' ? 'wide' : 'flat'} items={sideItems} onHome={() => goTo('dashboard')} onAskKone={onAskKone} />
+      )}
+      <header className={`${sideMenu ? 'k-plain-head relative' : 'sticky'} top-0 z-40 w-full transition-all pt-safe ${activeView === 'landing'
           ? 'bg-[#F9FAFB]/90 dark:bg-[#0A0E1A]/85 backdrop-blur-xl lg:border-b lg:border-slate-200/80 lg:dark:border-white/[0.08]'
-          : 'lg:border-b lg:border-slate-200/80 lg:dark:border-slate-800/80 bg-[#F3F8FF]/80 dark:bg-[#08112A]/80 backdrop-blur-xl'
+          : sideMenu ? '' : 'bg-[#F3F8FF]/80 dark:bg-[#08112A]/80 backdrop-blur-xl'
         }`}>
         <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8">
 
           {/* Main Navbar Top Row */}
-          <div className="flex items-center justify-between h-14 sm:h-[68px] gap-1.5 sm:gap-4">
+          <div className="flex items-center justify-between h-14 sm:h-[68px] flat:h-12 gap-1.5 sm:gap-4">
 
             {/* KONAN sérieux (fondateur, 2026-12-12) : sur téléphone, plus d'avatar ni de sac à dos en haut ;
               le profil et les matières sont dans la barre du bas. Le logo reste visible. */}
+            {sideMenu ? (
+              <div className="min-w-0 flex-1">
+                {shape === 'wide' && topSlot ? topSlot : (
+                  <p className="truncate font-display text-[27px] font-black leading-tight text-slate-900 dark:text-white flat:text-[20px]">{pageTitle[activeView] || 'KONAN'}</p>
+                )}
+              </div>
+            ) : (
             <div className="flex items-center shrink-0 min-w-0">
               <button
                 onClick={() => onNavigate(isAppView && (userAccount?.isLoggedIn || isDemoMode) ? 'dashboard' : 'landing')}
@@ -652,52 +675,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </div>
               </button>
             </div>
-
-            {/* Desktop Navigation Links - Centered, shrink-0, perfectly spaced */}
-            {activeView !== 'landing' && activeView !== 'auth' && activeView !== 'pro-wizard' && (
-              <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 bg-slate-100 dark:bg-slate-900/90 p-1 rounded-xl border border-slate-200 dark:border-slate-800/80 shrink-0 mx-2 shadow-xs">
-                {navItems.map((item) => {
-                  const IconComponent = item.component;
-                  const isActive = activeView === item.id;
-                  return (
-                    <button
-                      key={item.id}
-                      onClick={() => {
-                        soundFX.playCheckmarkPop();
-                        if (!userAccount?.isLoggedIn && !isDemoMode) {
-                          onNavigate('auth');
-                        } else {
-                          onNavigate(item.id);
-                        }
-                      }}
-                      className={`group flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-lg text-xs font-semibold transition-all duration-200 cursor-pointer shrink-0 whitespace-nowrap active:scale-95 ${isActive
-                          ? 'bg-gradient-to-r from-blue-600 to-sky-400 text-white shadow-md shadow-blue-600/40 ring-1 ring-blue-400/40'
-                          : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/80 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800/80'
-                        }`}
-                    >
-                      <IconComponent
-                        isActive={isActive}
-                        className={`w-4 h-4 shrink-0 transition-transform duration-300 ease-out ${isActive
-                            ? 'scale-110 text-white drop-shadow-[0_0_6px_rgba(255,255,255,0.6)]'
-                            : 'group-hover:text-blue-500 dark:group-hover:text-blue-300'
-                          }`}
-                      />
-                      <span className="transition-colors duration-200">{item.label}</span>
-                    </button>
-                  );
-                })}
-                <button
-                  type="button"
-                  onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(true); }}
-                  aria-haspopup="dialog"
-                  className={`flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${isMoreActive
-                      ? 'bg-gradient-to-r from-blue-600 to-sky-400 text-white shadow-md shadow-blue-600/40'
-                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/80 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800/80'
-                    }`}
-                >
-                  <MoreHorizontal className="w-4 h-4" /> Plus
-                </button>
-              </nav>
             )}
 
             {/* Right Action Controls */}
@@ -811,7 +788,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                             <p>Aucune notification pour le moment.</p>
                           </div>
                         ) : (
-                          <div className="space-y-2 max-h-80 overflow-y-auto custom-scrollbar">
+                          <div className="space-y-2 max-h-80 flat:max-h-[58vh] overflow-y-auto custom-scrollbar">
                             {/* Quêtes d'XP en duo : invitations, relances, réussites */}
                             {effectiveQuestNotices.map((n) => (
                               <QuestNoticeItem key={n.id} notice={n} onRespond={onRespondQuest} onOpen={() => { setIsNotificationsOpen(false); onOpenQuest?.(); }} />
@@ -1123,17 +1100,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                         className="hidden lg:flex items-center gap-1 sm:gap-2 hover:opacity-90 transition-opacity cursor-pointer text-left shrink-0"
                       >
                         <ProfilePhoto name={displayName} src={getDisplayAvatar(userAccount)} size={34} />
-                        <div className="hidden xl:block">
-                          <p className={`text-xs font-bold leading-tight truncate max-w-[120px] ${effectivePlan === 'plus'
-                              ? 'plus-multicolor-shimmer-text font-black'
-                              : effectivePlan === 'pro'
-                                ? 'gold-shimmer-text font-black'
-                                : 'text-slate-900 dark:text-white'
-                            }`}>{displayName}</p>
-                          <p className="text-[10px] text-cyan-600 dark:text-cyan-400 font-mono truncate max-w-[120px]">
-                            {userAccount.isDemo ? t('demoAccount', lang) : userAccount.email || 'Connecté'}
-                          </p>
-                        </div>
                       </div>
 
                       {/* Badge de version : Pro ou Plus, cliquable → page « Abonnements » (refonte 2026-11-30) */}
@@ -1242,11 +1208,11 @@ export const Navbar: React.FC<NavbarProps> = ({
       </header>
 
       {/* Fixed Bottom Navigation Bar on Mobile (Fini les éléments coupés et zéro bordure noire) */}
-      {activeView !== 'landing' && activeView !== 'auth' && activeView !== 'pro-wizard' && (
+      {isAppView && !sideMenu && (
         <nav
           role="navigation"
           aria-label="Navigation principale mobile"
-          className="lg:hidden fixed bottom-0 left-0 right-0 z-50 px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))] pointer-events-none"
+          className="fixed bottom-0 left-0 right-0 z-50 px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))] pointer-events-none"
         >
           {/* KONAN sérieux (fondateur, 2026-12-12) : Accueil · Matières · EDT · Profil. La ligue, les statistiques
             et les réglages sont dans Profil ; les notifications sous la cloche, en haut.
@@ -1292,59 +1258,6 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
           </div>
         </nav>
-      )}
-
-      {isMoreOpen && createPortal(
-        <div className="fixed inset-0 z-[70] flex items-end lg:items-start lg:justify-end lg:pt-20 lg:pr-8" role="dialog" aria-modal="true" aria-label="Plus">
-          <button type="button" aria-label="Fermer" onClick={() => setIsMoreOpen(false)} className="absolute inset-0 bg-slate-950/40 cursor-default" />
-          <div className="relative w-full lg:w-80 rounded-t-3xl lg:rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl px-3 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
-            <div className="mx-auto mb-2 h-1 w-10 rounded-full bg-slate-200 dark:bg-slate-700 lg:hidden" />
-            {([
-              { view: 'analytics' as ActiveAppView, label: 'Statistiques', hint: 'Temps de travail et progrès', Icon: BarChart3 },
-              { view: 'subjects' as ActiveAppView, label: 'Réglages des matières', hint: 'Coefficients, dates d’examen', Icon: Settings2 },
-            ]).map(({ view, label, hint, Icon }) => (
-              <button
-                key={view}
-                type="button"
-                onClick={() => goTo(view)}
-                className={`w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left cursor-pointer ${activeView === view ? 'bg-slate-100 dark:bg-slate-800' : 'hover:bg-slate-50 dark:hover:bg-slate-800/60'
-                  }`}
-              >
-                <Icon className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
-                <span className="min-w-0">
-                  <span className="block text-[14px] font-bold text-slate-900 dark:text-white">{label}</span>
-                  <span className="block text-[12px] font-medium text-slate-500 dark:text-slate-400">{hint}</span>
-                </span>
-              </button>
-            ))}
-            {onOpenShop && (
-              <button
-                type="button"
-                onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(false); onOpenShop(); }}
-                className="w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer"
-              >
-                <Store className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
-                <span className="flex-1 text-[14px] font-bold text-slate-900 dark:text-white">Boutique</span>
-                {typeof gold === 'number' && (
-                  <span className="flex items-center gap-1 text-[13px] font-black tabular-nums text-amber-700 dark:text-amber-300">
-                    <GoldCoinIcon size={15} /> {gold.toLocaleString('fr-FR')}
-                  </span>
-                )}
-              </button>
-            )}
-            {(onOpenProfile || onOpenSettings) && (
-              <button
-                type="button"
-                onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(false); (onOpenProfile || onOpenSettings)?.(); }}
-                className="w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer"
-              >
-                <UserRound className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
-                <span className="text-[14px] font-bold text-slate-900 dark:text-white">Profil et paramètres</span>
-              </button>
-            )}
-          </div>
-        </div>,
-        document.body
       )}
 
       {/* Modal d'authentification administrateur */}

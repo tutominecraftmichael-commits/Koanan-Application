@@ -163,7 +163,7 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onC
       aria-pressed={side === 'l' ? pickLeft === pair : pickRight === pair}
       disabled={locked || allMatched.includes(pair)}
       onClick={() => tap(side, pair)}
-      className={`relative w-full min-h-[56px] px-2.5 py-2 rounded-2xl border-2 text-[14px] leading-snug font-bold text-center flex items-center justify-center whitespace-normal [overflow-wrap:anywhere] select-none touch-manipulation transition-all cursor-pointer disabled:cursor-default active:translate-y-[2px] ${tileClass(side, pair)}`}
+      className={`relative w-full min-h-[56px] flat:min-h-[44px] flat:py-1 px-2.5 py-2 rounded-2xl border-2 text-[14px] leading-snug font-bold text-center flex items-center justify-center whitespace-normal [overflow-wrap:anywhere] select-none touch-manipulation transition-all cursor-pointer disabled:cursor-default active:translate-y-[2px] ${tileClass(side, pair)}`}
     >
       <span className="min-w-0 pointer-events-none"><MathRenderer text={side === 'l' ? pairs[pair].left : pairs[pair].right} /></span>
     </button>
@@ -186,7 +186,7 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onC
           {allMatched.length}/{pairs.length}
         </span>
       </div>
-      <div ref={boxRef} className="relative grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-x-9 sm:gap-x-14">
+      <div ref={boxRef} className="relative grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-x-9 sm:gap-x-14 flat:gap-x-9">
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 w-full h-full overflow-visible z-10">
           {lines.map((l) => (
             <g key={l.key}>
@@ -195,8 +195,8 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onC
             </g>
           ))}
         </svg>
-        <div className="grid gap-2.5 content-start">{leftOrder.map((pair, slot) => tile('l', pair, slot))}</div>
-        <div className="grid gap-2.5 content-start">{rightOrder.map((pair, slot) => tile('r', pair, slot))}</div>
+        <div className="grid gap-2.5 flat:gap-2 content-start">{leftOrder.map((pair, slot) => tile('l', pair, slot))}</div>
+        <div className="grid gap-2.5 flat:gap-2 content-start">{rightOrder.map((pair, slot) => tile('r', pair, slot))}</div>
       </div>
       {mistakes > 0 && !locked && (
         <p className="text-[12px] font-bold text-orange-700 dark:text-orange-300">

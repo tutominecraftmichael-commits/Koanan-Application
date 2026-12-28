@@ -1,4 +1,4 @@
-import type { CurriculumChapter, CurriculumGradeLevel, DevoirExercise, StemSubjectId } from './types';
+import type { CurriculumChapter, CurriculumGradeLevel, StemSubjectId } from './types';
 import { expandChapterTo6MiniLessons } from './curriculumExpander';
 import { applyIllustrations } from '../../data/illustrations';
 import { isSubjectHidden } from './subjectVisibility';
@@ -238,25 +238,12 @@ function packKeysFor(gradeLevel?: string | null, subjects?: readonly StemSubject
     .filter((k) => PACK_LOADERS[k]);
 }
 
-/**
- * « Exercices type devoir » (2026-12-13), rangés à part des cours : src/data/devoirs/<paquet>.ts
- * ({ id de mini-leçon → exercice }). Chargés avec le paquet de cours, accrochés aux mini-leçons découpées.
- */
-const DEVOIR_LOADERS: Partial<Record<PackKey, () => Promise<{ DEVOIRS: Record<string, DevoirExercise> }>>> = {
-  seconde_maths: () => import('../../data/devoirs/seconde_maths'),
-  seconde_physique_chimie: () => import('../../data/devoirs/seconde_physique_chimie'),
-  premiere_maths: () => import('../../data/devoirs/premiere_maths'),
-};
-const devoirIndex = new Map<string, DevoirExercise>();
-
 function loadPack(key: PackKey): Promise<void> {
   if (loadedPacks.has(key)) return Promise.resolve();
   let pending = pendingPacks.get(key);
   if (!pending) {
-    const devoirs = DEVOIR_LOADERS[key]?.().catch(() => null) ?? Promise.resolve(null);
-    pending = Promise.all([PACK_LOADERS[key]!(), devoirs])
-      .then(([m, d]) => {
-        for (const [pointId, ex] of Object.entries(d?.DEVOIRS || {})) devoirIndex.set(pointId, ex);
+    pending = PACK_LOADERS[key]!()
+      .then((m) => {
         loadedPacks.set(key, m.CHAPTERS);
         // Ordre stable : niveau puis matière / paquet
         AUTHORED_CHAPTERS = ALL_PACK_ORDER.flatMap((k) => loadedPacks.get(k) || []);
@@ -304,9 +291,6 @@ function getExpandedChapter(chapter: CurriculumChapter): CurriculumChapter {
   let expanded = expandedChapterCache.get(chapter.id);
   if (!expanded) {
     expanded = expandChapterTo6MiniLessons(applyIllustrations(chapter));
-    if (devoirIndex.size && expanded.points.some((p) => devoirIndex.has(p.id))) {
-      expanded = { ...expanded, points: expanded.points.map((p) => (devoirIndex.has(p.id) ? { ...p, devoir: devoirIndex.get(p.id) } : p)) };
-    }
     expandedChapterCache.set(chapter.id, expanded);
   }
   return expanded;

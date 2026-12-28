@@ -16,6 +16,7 @@ import { pickPoint, resumeTargetOf } from './resumeTarget';
 import { ResumeCard } from './ResumeCard';
 import { IconTile } from '../onboarding/burnout/ui';
 import { DailyCheckIn } from '../checkin/DailyCheckIn';
+import { useScreenShape } from '../../lib/useScreenShape';
 import { isSnowSeason, SnowCap } from '../../components/konan-holiday-event/HolidaySnow';
 
 /**
@@ -57,6 +58,8 @@ interface Props {
   /** Notification « Pour demain » touchée : matière dont la mini-leçon s'ouvre tout de suite */
   openQuestKey?: string | null;
   onQuestKeyConsumed?: () => void;
+  /** Téléphone couché : bandeau de l'événement et carte des notifications, rangés dans la colonne de gauche */
+  notices?: React.ReactNode;
 }
 
 /**
@@ -94,8 +97,9 @@ function useNextHomework(userId: string): { next: HomeworkItem | null; ask: bool
 
 export const HomeV2: React.FC<Props> = ({
   userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, onToast, subjects, classSlots, onImportSchedule,
-  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, planTier, openQuestKey, onQuestKeyConsumed,
+  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, planTier, openQuestKey, onQuestKeyConsumed, notices,
 }) => {
+  const shape = useScreenShape();
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [key] = useState<string | null>(() => readLastSubject());
   const [profOpen, setProfOpen] = useState(false);
@@ -150,15 +154,14 @@ export const HomeV2: React.FC<Props> = ({
     rememberLastSubject(card.key);
     onLaunchLesson({ card, volet: track.volet, pointId });
   };
-  return (
-    <div className="k-stagger mx-auto w-full max-w-xl space-y-4">
-      {/* Ciel de l'heure, bonjour, bougie du jour et peluche KONAN */}
-      <HomeHero userId={userId} firstName={firstName} classLabel={classLabel} plan={planTier} />
+  // Ciel de l'heure, bonjour, bougie du jour et peluche KONAN
+  const hero = <HomeHero userId={userId} firstName={firstName} classLabel={classLabel} plan={planTier} shape={shape} />;
 
-      {/* Ton rythme : indice du jour, séances ratées, rattrapage */}
-      {rhythmPlan && <RhythmCard userId={userId} plan={rhythmPlan} />}
+  // Ton rythme : indice du jour, séances ratées, rattrapage
+  const rhythm = rhythmPlan ? <RhythmCard userId={userId} plan={rhythmPlan} /> : null;
 
-      {/* À reprendre (fondateur 2026-12-26) : la carte partagée avec « Mes matières », un seul gros bouton */}
+  // À reprendre (fondateur 2026-12-26) : la carte partagée avec « Mes matières », un seul gros bouton
+  const resume = (
       <ResumeCard
         target={target}
         label="À travailler maintenant"
@@ -176,8 +179,10 @@ export const HomeV2: React.FC<Props> = ({
           </button>
         )}
       />
+  );
 
-      {/* Prochain devoir */}
+  // Prochain devoir
+  const homeworkBlock = (
       <section className="k-card p-5" aria-label="Prochain devoir">
         <div className="flex items-center justify-between gap-3">
           <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">Prochain devoir</h2>
@@ -250,14 +255,15 @@ export const HomeV2: React.FC<Props> = ({
           </button>
         )}
       </section>
+  );
 
-      {/* Programme du jour */}
-      {subjects && classSlots && (
+  // Programme du jour
+  const quests = subjects && classSlots ? (
         <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} rhythmPlan={rhythmPlan} onImportSchedule={onImportSchedule} onOpenHomework={onOpenHomework} onOpenQuest={openQuest} />
-      )}
+  ) : null;
 
-      {/* Ligue et KONÉ : deux tuiles */}
-      {(league && onOpenLeague) || onAskKone ? (
+  // Ligue et KONÉ : deux tuiles
+  const leagueAndKone = (league && onOpenLeague) || onAskKone ? (
         <div className="grid grid-cols-2 gap-3">
           {league && onOpenLeague && (
             <button type="button" onClick={onOpenLeague} className={`k-card flex flex-col items-start p-4 text-left cursor-pointer ${onAskKone ? '' : 'col-span-2'}`}>
@@ -276,8 +282,10 @@ export const HomeV2: React.FC<Props> = ({
             </button>
           )}
         </div>
-      ) : null}
+  ) : null;
 
+  const sheets = (
+    <>
       {noting && subjects && classSlots && (
         <QuickHomeworkFlow
           userId={userId}
@@ -302,6 +310,38 @@ export const HomeV2: React.FC<Props> = ({
 
       {/* « Comment était ta journée ? » : après une journée chargée, 16 h 30 – 21 h 30, au plus une fois en 48 h */}
       <DailyCheckIn userId={userId} classSlots={classSlots} classLabel={classLabel} />
+    </>
+  );
+
+  // Ordinateur : la leçon et le programme au milieu, le reste à droite (fondateur 2026-12-28)
+  if (shape === 'wide') {
+    return (
+      <div className="grid grid-cols-[minmax(0,1fr)_270px] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(280px,340px)]">
+        <div className="k-stagger space-y-5">{hero}{resume}{quests}</div>
+        <div className="k-stagger space-y-5">{rhythm}{homeworkBlock}{leagueAndKone}</div>
+        {sheets}
+      </div>
+    );
+  }
+  // Téléphone couché : la leçon à reprendre est tout de suite à droite, bouton visible sans descendre
+  if (shape === 'flat') {
+    return (
+      <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] items-start gap-3">
+        <div className="k-stagger space-y-3">{hero}{notices}{rhythm}{homeworkBlock}</div>
+        <div className="k-stagger space-y-3">{resume}{quests}{leagueAndKone}</div>
+        {sheets}
+      </div>
+    );
+  }
+  return (
+    <div className="k-stagger mx-auto w-full max-w-xl space-y-4">
+      {hero}
+      {rhythm}
+      {resume}
+      {homeworkBlock}
+      {quests}
+      {leagueAndKone}
+      {sheets}
     </div>
   );
 };

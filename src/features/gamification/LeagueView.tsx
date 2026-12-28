@@ -7,6 +7,7 @@ import { LeagueAvatar } from '../../components/konan-holiday-event/LeagueAvatar'
 import { isBackgroundId, isTitleId } from '../../components/konan-holiday-event/eventConfig';
 import { ProfileTitleBadge } from '../../components/konan-holiday-event/ProfileCosmetics';
 import { FitText } from './FitText';
+import { useScreenShape } from '../../lib/useScreenShape';
 
 /**
  * Ligue : carte du tableau de bord + écran du classement de la semaine (format Duolingo).
@@ -78,7 +79,7 @@ const LockedDivisionSquare: React.FC<{ division: number }> = ({ division }) => {
     <span
       title={`Division ${st.name} — à débloquer`}
       aria-label={`Division ${st.name} verrouillée`}
-      className="relative inline-flex items-center justify-center w-[clamp(44px,13vw,58px)] h-[clamp(44px,13vw,58px)] sm:w-[66px] sm:h-[66px] rounded-2xl overflow-hidden border border-slate-200/90 dark:border-white/10 bg-slate-100/90 dark:bg-slate-800/85 shadow-inner select-none shrink-0"
+      className="relative inline-flex items-center justify-center w-[clamp(44px,13vw,58px)] h-[clamp(44px,13vw,58px)] sm:w-[66px] sm:h-[66px] duo:h-10 duo:w-10 duo:rounded-xl rounded-2xl overflow-hidden border border-slate-200/90 dark:border-white/10 bg-slate-100/90 dark:bg-slate-800/85 shadow-inner select-none shrink-0"
     >
       {/* Lueur de couleur abstraite fortement floutée (impossible de deviner la forme du trophée) */}
       <span
@@ -211,7 +212,7 @@ export const LeaguePage: React.FC<{
 }> = ({ board, hasCourses = true, offline, errorText, resultSeen, onDismissResult, onRefresh, onOpenPlayer, questSection }) => {
   React.useEffect(() => { onRefresh(); }, [onRefresh]);
   return (
-    <div className="space-y-3 pb-24">
+    <div className="space-y-3 pb-24 duo:pb-2">
       {board?.lastResult && board.lastResult.weekId !== resultSeen && (
         <LeagueResultBanner board={board} onClose={() => onDismissResult(board.lastResult?.weekId || '')} />
       )}
@@ -252,6 +253,7 @@ const LeagueRules: React.FC = () => (
 export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId: string) => void; questSection?: React.ReactNode }> = ({ board, onOpenPlayer, questSection }) => {
   const size = board.rows.length;
   const [showRules, setShowRules] = React.useState(false);
+  const shape = useScreenShape();
   const promoteLimit = promoteLimitOf(board);
   const firstDown = firstDownRankOf(board);
   const current = DIVISION_STYLES[board.division] || DIVISION_STYLES[1];
@@ -263,9 +265,11 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
 
   return (
     <div>
-      <div className="max-w-xl mx-auto space-y-4">
+      {/* Ordinateur et téléphone couché (fondateur 2026-12-28) : le classement à gauche, la division à droite */}
+      <div className="max-w-xl mx-auto space-y-4 duo:grid duo:max-w-none duo:grid-cols-[minmax(0,1fr)_minmax(290px,36%)] duo:grid-rows-[auto_1fr] duo:items-start flat:gap-x-3 duo:space-y-0 lg:gap-x-6">
         {/* Bloc principal sobre : titre + temps restant, rangée des trophées de division, puis classement */}
-        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-white/10 dark:bg-slate-900">
+        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-white/10 dark:bg-slate-900 duo:contents">
+          <div className="duo:col-start-2 duo:row-start-1 duo:rounded-[22px] duo:border duo:border-slate-200 duo:bg-white duo:dark:border-white/10 duo:dark:bg-slate-900">
           {/* En-tête épuré façon Duolingo */}
           <div className="px-4 sm:px-5 pt-4 sm:pt-5 pb-2">
             <div className="flex items-center justify-between gap-2">
@@ -322,7 +326,7 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
                   {isUnlocked ? (
                     <LeagueTrophyArt
                       division={d}
-                      size={isCurrent ? 'clamp(76px, 25vw, 104px)' : 'clamp(44px, 13vw, 64px)'}
+                      size={shape !== 'tall' ? (isCurrent ? 82 : 42) : isCurrent ? 'clamp(76px, 25vw, 104px)' : 'clamp(44px, 13vw, 64px)'}
                       active={isCurrent}
                     />
                   ) : (
@@ -333,8 +337,10 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
             })}
           </div>
 
+          </div>
+
           {/* Ligne fine de séparation façon Duolingo puis classement */}
-          <ol className="border-t border-slate-200 dark:border-white/10 py-1">
+          <ol className="border-t border-slate-200 dark:border-white/10 py-1 duo:col-start-1 duo:row-start-1 duo:row-end-3 duo:overflow-hidden duo:rounded-[22px] duo:border duo:bg-white duo:dark:bg-slate-900">
             {board.rows.map((row) => {
               const zone = zoneOf(board, row.rank);
               const lastUp = row.rank === Math.min(promoteLimit, size);
@@ -398,11 +404,13 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
         </div>
 
         {/* Quête d'XP hebdomadaire en duo entre amis (placée sous le classement pour garder l'en-tête Duolingo épuré) */}
+        <div className="space-y-4 duo:col-start-2 duo:row-start-2 duo:pt-4">
         {questSection}
 
         <p className="text-xs text-center text-slate-500 dark:text-slate-400 pb-4">
           Groupe de {size} élève{size > 1 ? 's' : ''} (17 au maximum). Les XP sont vérifiés par KONAN. Les XP du classement repartent de 0 chaque semaine (et donc dans ta nouvelle division) ; ton total est dans ton profil.
         </p>
+        </div>
       </div>
     </div>
   );

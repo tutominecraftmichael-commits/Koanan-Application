@@ -116,7 +116,7 @@ export const PwaInstallPromptModal: React.FC = () => {
 
       {/* Bannière discrète d'installation sur mobile / desktop */}
       {!isBannerDismissed && (
-        <div className="fixed bottom-3 left-3 right-3 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-md z-40 p-3.5 sm:p-4 rounded-2xl bg-slate-900/95 dark:bg-slate-900/95 backdrop-blur-md border border-sky-400/30 shadow-2xl animate-in fade-in slide-in-from-bottom duration-300">
+        <div className="flat:hidden fixed bottom-3 left-3 right-3 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-md z-40 p-3.5 sm:p-4 rounded-2xl bg-slate-900/95 dark:bg-slate-900/95 backdrop-blur-md border border-sky-400/30 shadow-2xl animate-in fade-in slide-in-from-bottom duration-300">
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-3 min-w-0">
               <div className="w-10 h-10 rounded-xl bg-sky-400 p-0.5 shrink-0 shadow-md">

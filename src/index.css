@@ -1,5 +1,13 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
+/* Écrans larges (fondateur 2026-12-28). Mêmes limites que src/lib/useScreenShape.ts : les changer ensemble.
+   flat: téléphone tenu couché ; duo: téléphone couché OU ordinateur (deux colonnes) */
+@custom-variant flat {
+  @media (orientation: landscape) and (max-height: 500px) and (min-width: 560px) and (max-width: 1023.98px) { @slot; }
+}
+@custom-variant duo {
+  @media (min-width: 1024px), (orientation: landscape) and (max-height: 500px) and (min-width: 560px) { @slot; }
+}
 
 @theme {
   --color-slate-750: #1b253b;
@@ -953,7 +961,7 @@ html.light .bg-\[\#070B13\]\/95 {
 }
 
 /* Barres du haut seulement : les titres de page (<header> dans <main>) restent transparents sur le fond « aube » */
-html.light header:not(main header):not(.keep-dark *) {
+html.light header:not(main header):not(.keep-dark *):not(.k-plain-head) {
   background-color: rgba(255, 255, 255, 0.92) !important;
   border-color: rgba(226, 232, 240, 0.8) !important;
 }
@@ -2369,6 +2377,14 @@ html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:
     linear-gradient(180deg, #08112A 0%, #070D1C 40%, #070D1C 100%);
 }
 
+/* Largeur du menu de gauche (SideNav) : 0 sur téléphone debout. Les pages plein écran (profil) s'y calent aussi */
+:root { --k-side: 0px; }
+@media (min-width: 1024px) { :root { --k-side: 232px; } }
+@media (orientation: landscape) and (max-height: 500px) and (min-width: 560px) and (max-width: 1023.98px) {
+  :root { --k-side: calc(78px + env(safe-area-inset-left)); }
+}
+.k-with-side { padding-left: var(--k-side); }
+
 /* Carte blanche nette, ombre bleutee tres douce */
 .k-card {
   border-radius: 22px;
@@ -2414,6 +2430,10 @@ button.k-card:active, a.k-card:active { transform: scale(0.98); }
   box-shadow: 0 4px 0 #1E40AF;
   transition: transform 120ms ease, box-shadow 120ms ease, background-color 160ms ease;
   cursor: pointer;
+}
+/* Téléphone couché : la hauteur manque, les boutons sont un peu moins hauts */
+@media (orientation: landscape) and (max-height: 500px) and (min-width: 560px) and (max-width: 1023.98px) {
+  .k-btn { min-height: 46px; font-size: 16px; }
 }
 .k-btn:hover { background: #1D4ED8; }
 .k-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #1E40AF; }

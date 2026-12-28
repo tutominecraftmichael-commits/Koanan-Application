@@ -99,6 +99,7 @@ import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
 import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
 import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, setAdminTier, subscriptionErrorText, type PaidTier, type StudyGoal, type SubscriptionInfo } from './services/subscriptionApi';
 import { studyGoalInfo } from './lib/studyGoals';
+import { useScreenShape } from './lib/useScreenShape';
 import { enterSessionFullscreen, exitSessionFullscreen, isFullscreenSupported, isInFullscreen } from './lib/fullscreen';
 import {
   getTutorStatus,
@@ -1164,6 +1165,8 @@ export function App() {
   // Réservé aux abonnés KONAN Pro (rappel du fondateur, 2026-11-23) : un élève Gratuit ne voit ni la peluche,
   // ni les boutons « Je ne comprends pas » (le serveur refuse aussi tout élève sans abonnement payé).
   const tutorAvailable = Boolean(tutorStatus?.enabled && tutorStatus.paid);
+  // Ordinateur, téléphone couché ou debout (fondateur 2026-12-28)
+  const screenShape = useScreenShape();
 
   // Amis (2026-11-17) : état complet (amis, demandes reçues/envoyées, notifications cloche, confidentialité)
   const [friendsData, setFriendsData] = useState<FriendsState | null>(null);
@@ -3218,8 +3221,30 @@ export function App() {
     }
   };
 
+  // Bandeau « Événement Noël » (22 déc. 2026 → 5 janv. 2027, date du serveur), fondateur 2026-12-26 : dans la page,
+  // en haut de l'accueil et de « Mes matières » (avant : bouton collé à droite qui cachait les %). Sur ordinateur, dans
+  // la barre du haut de l'accueil ; sur téléphone couché, dans la colonne de gauche de l'accueil.
+  const holidayBanner = (className?: string) => {
+    if (!holiday.view?.active || holidayOpen || profileScreen || !(state.userAccount?.isLoggedIn || state.isDemoMode)) return null;
+    const v = holiday.view;
+    const ready = !v.login.claimedToday || v.quests.some((q) => q.progress >= q.target && !q.claimed) || (v.lanterns.length >= v.lanternsForFrame && !v.pathClaimed);
+    return <HolidayEventBanner label={holidayThemeOf(v.phase).buttonLabel} ready={ready} onOpen={() => setHolidayOpen(true)} className={className} />;
+  };
+  // Notifications pas encore autorisées (ou bloquées, ou iPhone sans installation) : la carte pour les activer,
+  // en haut de l'accueil (2026-12-26 : avant, elle n'était que sur l'ancien tableau de bord, introuvable)
+  const notificationCard = activeView === 'dashboard' && state.userAccount?.isLoggedIn && !state.isDemoMode && !profileScreen ? (
+    <NotificationActivationCard
+      uid={state.userAccount?.googleId}
+      email={state.userAccount?.email}
+      planTier={effectivePlanTier}
+      onActivated={syncAlertsNow}
+      className={screenShape === 'flat' ? '' : 'mb-5'}
+    />
+  ) : null;
+  const navbarShown = activeView !== 'admin' && activeView !== 'landing' && activeView !== 'tutor' && activeView !== 'focus';
+
   return (
-    <div className={`min-h-screen bg-[#F7F9FC] dark:bg-[#0A0F1C] text-[#0F172A] dark:text-slate-100 flex flex-col selection:bg-sky-300 selection:text-slate-950 w-full max-w-full overflow-x-hidden transition-colors duration-300 ${activeView !== 'landing' && activeView !== 'admin' && activeView !== 'auth' ? 'k-app-bg' : ''
+    <div className={`min-h-screen bg-[#F7F9FC] dark:bg-[#0A0F1C] text-[#0F172A] dark:text-slate-100 flex flex-col selection:bg-sky-300 selection:text-slate-950 w-full max-w-full overflow-x-hidden transition-colors duration-300 ${navbarShown && activeView !== 'auth' && activeView !== 'pro-wizard' ? 'k-with-side ' : ''}${activeView !== 'landing' && activeView !== 'admin' && activeView !== 'auth' ? 'k-app-bg' : ''
       }`}>
 
       {/* Hidden file input for JSON configuration backup imports */}
@@ -3232,10 +3257,13 @@ export function App() {
       />
 
       {/* Persistent Navbar (Masquée sur la console Administrateur, sur l'accueil Onboarding immersif et pendant la leçon du Tuteur / Mode Focus) */}
-      {activeView !== 'admin' && activeView !== 'landing' && activeView !== 'tutor' && activeView !== 'focus' && (
+      {navbarShown && (
         <Navbar
           activeView={activeView}
-          onNavigate={handleNavigate}
+          onNavigate={(view) => { setProfileScreen(null); handleNavigate(view); }}
+          profileOpen={Boolean(profileScreen)}
+          topSlot={screenShape === 'wide' && activeView === 'dashboard' ? holidayBanner('max-w-lg') : undefined}
+          onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
           onViewPricing={handleViewPricing}
           onOpenPlans={() => setIsPlansOpen(true)}
           onUpgradeToPro={() => handleSelectPlan('pro')}
@@ -3263,7 +3291,6 @@ export function App() {
           onClearFriendNotices={handleClearFriendNotices}
           onOpenFriends={() => setProfileScreen('friends')}
           // KONAN sérieux (fondateur, 2026-12-12) : plus de boutique ni de pièces d'or affichées
-          gold={null}
           questNotices={questState?.questNotices || []}
           incomingQuests={questState?.incomingQuests || []}
           onRespondQuest={handleRespondQuest}
@@ -3297,7 +3324,7 @@ export function App() {
       {/* Main View Container */}
       <main className={`flex-1 w-full mx-auto overflow-x-hidden ${activeView === 'landing' || activeView === 'admin' || activeView === 'tutor'
         ? 'max-w-full p-0'
-        : 'k-view max-w-7xl px-3 sm:px-6 lg:px-8 py-4 sm:py-8 pb-28 lg:pb-8'
+        : 'k-view max-w-7xl px-3 sm:px-6 lg:px-8 py-4 sm:py-8 pb-28 lg:pt-3 lg:pb-8 flat:px-3 flat:pt-1 flat:pb-5'
         }`}>
         <ViewErrorBoundary resetKey={activeView}>
           <Suspense fallback={<ViewLoader />}>
@@ -3389,24 +3416,8 @@ export function App() {
               )
             )}
 
-            {/* Bandeau « Événement Noël » (22 déc. 2026 → 5 janv. 2027, date du serveur), fondateur 2026-12-26 :
-                dans la page, en haut de l'accueil et de « Mes matières » (avant : bouton collé à droite qui cachait les %) */}
-            {holiday.view?.active && (activeView === 'dashboard' || activeView === 'matieres') && !holidayOpen && !profileScreen && (state.userAccount?.isLoggedIn || state.isDemoMode) && (() => {
-              const v = holiday.view;
-              const ready = !v.login.claimedToday || v.quests.some((q) => q.progress >= q.target && !q.claimed) || (v.lanterns.length >= v.lanternsForFrame && !v.pathClaimed);
-              return <HolidayEventBanner label={holidayThemeOf(v.phase).buttonLabel} ready={ready} onOpen={() => setHolidayOpen(true)} />;
-            })()}
-            {/* Notifications pas encore autorisées (ou bloquées, ou iPhone sans installation) : la carte pour les activer,
-                en haut de l'accueil (2026-12-26 : avant, elle n'était que sur l'ancien tableau de bord, introuvable) */}
-            {activeView === 'dashboard' && state.userAccount?.isLoggedIn && !state.isDemoMode && !profileScreen && (
-              <NotificationActivationCard
-                uid={state.userAccount?.googleId}
-                email={state.userAccount?.email}
-                planTier={effectivePlanTier}
-                onActivated={syncAlertsNow}
-                className="mb-5"
-              />
-            )}
+            {screenShape === 'tall' && (activeView === 'dashboard' || activeView === 'matieres') && holidayBanner()}
+            {screenShape !== 'flat' && notificationCard}
             {/* KONAN V2 : Accueil = chapitre en cours + chemin des mini-leçons + KONAN */}
             {activeView === 'dashboard' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
               <HomeV2
@@ -3432,6 +3443,7 @@ export function App() {
                 onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
                 openQuestKey={pourDemainKey}
                 onQuestKeyConsumed={() => setPourDemainKey(null)}
+                notices={screenShape === 'flat' ? <>{holidayBanner('')}{notificationCard}</> : undefined}
               />
             )}
 

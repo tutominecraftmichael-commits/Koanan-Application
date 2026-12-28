@@ -14,6 +14,7 @@ import { holidayOn } from '../../lib/schoolCalendar';
 import { HomeworkEditor } from './HomeworkView';
 import { WeekTable } from './WeekTable';
 import { useSubjectCards } from './useSubjectCards';
+import { useScreenShape } from '../../lib/useScreenShape';
 
 /**
  * Onglet EDT. KONAN sérieux (2026-12-12, maquette validée) :
@@ -69,9 +70,10 @@ const preparedDay = (d: number) => (d === 4 || d === 5 ? 0 : (d + 1) % 7);
 /** « 8 h », « 10 h 10 ». */
 const hh = (t: string) => { const m = toMinutes(t); return m === null ? t : `${Math.floor(m / 60)} h${m % 60 ? ` ${String(m % 60).padStart(2, '0')}` : ''}`; };
 
-const card = 'rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900';
+const card = 'rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 duo:rounded-[22px]';
 
 export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlots, isDemoMode, onUploadSchedule, onOpenSubject, onSaveTimetable, onOpenHomework, onToast, canExplain, rhythmPlan }) => {
+  const shape = useScreenShape();
   const today = localYmd();
   const todayIdx = weekdayOf(today);
   const weekStart = addDays(today, -todayIdx);
@@ -116,23 +118,17 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
   const dayHomework = homeworkOn(dayYmd);
   const openAdd = () => { if (canEdit && canAddHomework) setAdding('choice'); else if (canEdit) setEditing('new'); else setAdding('subject'); };
 
-  return (
-    <div className="mx-auto w-full max-w-xl space-y-4 pb-28">
-      <header className="px-1 pt-1">
-        <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">Emploi du temps</h1>
-        <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">{classSlots.length ? `${classSlots.length} cours par semaine` : 'Aucun cours enregistré'}</p>
-      </header>
-
-      {/* Vacances : les cours habituels restent visibles (et modifiables), mais personne n'a cours */}
-      {holidayNow && classSlots.length > 0 && (
+  const holidayNote = holidayNow && classSlots.length > 0 ? (
         <p className={`${card} px-4 py-3 text-[14px] leading-snug text-slate-700 dark:text-slate-300`}>
           <span className="font-semibold text-slate-900 dark:text-white">
             {holidayNow.kind === 'vacances' ? 'Vacances' : 'Cours terminés'} jusqu’au {Number(holidayNow.to.slice(8))} {MONTHS[Number(holidayNow.to.slice(5, 7)) - 1]}.
           </span>{' '}
           Voici ta semaine habituelle{holidayNow.kind === 'vacances' ? ', pour la reprise' : ''}.
         </p>
-      )}
+  ) : null;
 
+  const week = (
+    <>
       {/* Le tableau de la semaine : cours + séances KONAN du soir (les en-têtes choisissent le jour) */}
       {(classSlots.length > 0 || rhythmPlan) && (
         <WeekTable
@@ -180,8 +176,9 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
         })}
       </nav>
       )}
-
-      {/* La journée choisie */}
+    </>
+  );
+  const dayBlock = (
       <section aria-label={`Cours du ${DAY_LONG[day]}`}>
         <div className="mb-2 flex items-center justify-between px-1">
           <h2 className="text-[15px] font-bold text-slate-900 dark:text-white">
@@ -229,7 +226,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
                     onClick={() => { if (canEdit) setEditing(c); }}
                     className={`flex w-full min-h-[48px] items-center gap-3.5 px-4 py-3 text-left ${canEdit ? 'cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/60' : 'cursor-default'} ${isPast ? 'text-slate-500' : ''}`}
                   >
-                    <span className="w-[86px] shrink-0 text-[13px] tabular-nums text-slate-600 dark:text-slate-400">{hh(c.startTime)} – {hh(c.endTime)}</span>
+                    <span className="w-[86px] shrink-0 text-[13px] tabular-nums text-slate-600 dark:text-slate-400 duo:w-[76px]"><span className="whitespace-nowrap">{hh(c.startTime)} –</span> <span className="whitespace-nowrap">{hh(c.endTime)}</span></span>
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-[14.5px] font-semibold text-slate-900 dark:text-white">{name}</span>
                       {(c.room || c.professor) && (
@@ -246,9 +243,8 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
           </ul>
         )}
       </section>
-
-      {/* Mes devoirs : tous les devoirs à venir */}
-      {(canAddHomework || upcoming.length > 0) && (
+  );
+  const homeworkBlock = (canAddHomework || upcoming.length > 0) ? (
         <section className={`${card} px-4 pb-2 pt-3.5`} aria-label="Mes devoirs">
           <div className="flex items-center justify-between gap-3">
             <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">Mes devoirs</h2>
@@ -283,11 +279,8 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
             </ul>
           )}
         </section>
-      )}
-
-      {/* Programme du jour : ce qu'il faut travailler le soir pour le jour de classe suivant */}
-      {/* Avec un rythme validé, le soir des autres jours est détaillé sous le tableau */}
-      {!isPast && (!rhythmPlan || day === todayIdx) && (
+  ) : null;
+  const programme = !isPast && (!rhythmPlan || day === todayIdx) ? (
         <section className={`${card} overflow-hidden`} aria-label="Préparer le prochain jour de cours">
           <div className="px-4 pt-3.5">
             <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">
@@ -327,9 +320,8 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
             </p>
           )}
         </section>
-      )}
-
-      {/* Méthode de travail : automatique, rien à choisir */}
+  ) : null;
+  const methods = (
       <section className={`${card} px-4 py-3.5`} aria-label="Ta méthode de travail">
         <h2 className="text-[15px] font-bold text-slate-900 dark:text-white">Tes méthodes de travail</h2>
         <p className="mt-0.5 text-[12.5px] text-slate-600 dark:text-slate-400">Appliquées automatiquement, rien à régler.</p>
@@ -351,11 +343,36 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
           ))}
         </ul>
       </section>
-
-      {!isDemoMode && (
+  );
+  const photo = !isDemoMode ? (
         <button type="button" onClick={onUploadSchedule} className="flex min-h-[44px] items-center gap-2.5 px-1 text-[14px] font-semibold text-blue-600 hover:underline dark:text-blue-400 cursor-pointer">
           <Camera className="h-[18px] w-[18px]" aria-hidden="true" />{classSlots.length ? 'Mettre à jour depuis une photo' : 'Importer une photo de mon emploi du temps'}
         </button>
+  ) : null;
+
+  return (
+    <div className="mx-auto w-full max-w-xl space-y-4 pb-28 duo:max-w-none duo:pb-4">
+      <header className="px-1 pt-1 duo:hidden">
+        <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">Emploi du temps</h1>
+        <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">{classSlots.length ? `${classSlots.length} cours par semaine` : 'Aucun cours enregistré'}</p>
+      </header>
+
+      {/* Ordinateur et téléphone couché (fondateur 2026-12-28) : la semaine en grand, la journée et les devoirs à droite */}
+      {shape === 'tall' ? (
+        <>
+          {holidayNote}
+          {week}
+          {dayBlock}
+          {homeworkBlock}
+          {programme}
+          {methods}
+          {photo}
+        </>
+      ) : (
+        <div className="grid grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] items-start gap-3 lg:grid-cols-1 lg:gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(290px,350px)]">
+          <div className="space-y-3 lg:space-y-5">{holidayNote}{week}{programme}</div>
+          <div className="space-y-3 lg:space-y-5">{dayBlock}{homeworkBlock}{photo}{methods}</div>
+        </div>
       )}
 
       {adding === 'choice' && (
