@@ -55,15 +55,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q1",
             "type": "mcq",
-            "prompt": "Soit $z = 3 - 2i$. Que valent $\\mathcal{Re}(z)$ et $\\mathcal{Im}(z)$ ?",
+            "prompt": "Soit $z = -7i + 4$. Que valent $\\mathcal{Re}(z)$ et $\\mathcal{Im}(z)$ ?",
             "options": [
-              "$\\mathcal{Re}(z) = 3$ et $\\mathcal{Im}(z) = -2$",
-              "$\\mathcal{Re}(z) = 3$ et $\\mathcal{Im}(z) = 2$",
-              "$\\mathcal{Re}(z) = -2$ et $\\mathcal{Im}(z) = 3$",
-              "$\\mathcal{Re}(z) = 3 - 2i$ et $\\mathcal{Im}(z) = 0$"
+              "$\\mathcal{Re}(z) = 4$ et $\\mathcal{Im}(z) = -7$",
+              "$\\mathcal{Re}(z) = -7$ et $\\mathcal{Im}(z) = 4$",
+              "$\\mathcal{Re}(z) = 4$ et $\\mathcal{Im}(z) = -7i$",
+              "$\\mathcal{Re}(z) = 4$ et $\\mathcal{Im}(z) = 7$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pour $z = 3 - 2i$, la partie réelle est $3$ et la partie imaginaire est $-2$."
+            "explanation": "$z = 4 - 7i$ : la partie réelle est $4$ et la partie imaginaire est le nombre réel $-7$, sans le $i$."
           }
         },
         {
@@ -95,6 +95,12 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "prompt": "Que vaut $\\frac{5}{2 + i}$ sous forme algébrique ?",
             "options": ["$2 - i$","$2 + i$","$10 - 5i$","$\\frac{2}{5} - \\frac{1}{5}i$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie le conjugué du dénominateur : dans $2 + i$, on change le signe de la partie imaginaire.",
+              "Le numérateur est bon. Il reste à diviser par $(2 + i)(2 - i)$, qui vaut $5$.",
+              "C'est la valeur de $\\frac{1}{2 + i}$. Le numérateur de départ est $5$."
+            ],
             "explanation": "On multiplie par le conjugué : $\\frac{5(2 - i)}{(2 + i)(2 - i)} = \\frac{5(2 - i)}{5} = 2 - i$."
           }
         },
@@ -108,10 +114,13 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q4",
             "type": "true_false",
-            "prompt": "Avec $z = a + 2 + i(b + 5)$ et $z' = -1 + 3i$ ($a$, $b$ réels), on a $z = z'$ pour $a = -3$ et $b = -2$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : $a + 2 = -1$ donne $a = -3$ et $b + 5 = 3$ donne $b = -2$."
+            "prompt": "Avec $z = 2a - 1 + i(b - 4)$ et $z' = 5 - 2i$ ($a$, $b$ réels), on a $z = z'$ pour $a = 3$ et $b = -2$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $2a - 1 = 5$ donne bien $a = 3$, mais $b - 4 = -2$ donne $b = 2$."
           }
         },
         {
@@ -124,10 +133,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q5",
             "type": "fill_words",
-            "prompt": "Comme $2019 = 4 \\times 504 + 3$, le nombre $i^{2019}$ vaut ___.",
-            "options": ["$-i$","$i$","$1$","$-1$"],
+            "prompt": "Le nombre $i^{2026}$ vaut ___.",
+            "options": [
+              "$-1$",
+              "$i$",
+              "$1$",
+              "$-i$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$i^4 = 1$, donc $i^{2019} = i^3 = -i$."
+            "explanation": "$2026 = 4 \\times 506 + 2$, donc $i^{2026} = i^2 = -1$."
           }
         },
         {
@@ -143,6 +157,12 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "prompt": "Que vaut $(1 + i)^5$ sous forme algébrique ?",
             "options": ["$-4 - 4i$","$4 + 4i$","$-4 + 4i$","$1 + 5i$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$(1 + i)^2 = 2i$, donc $(1 + i)^4 = (2i)^2$. Quel est le signe de $(2i)^2$ ?",
+              "Tu y es presque : dans $-4(1 + i)$, le $-4$ multiplie les deux termes.",
+              "$(1 + i)^5$ n'est pas $1 + 5i$ : il manque des termes. Commence par calculer $(1 + i)^2$, puis $(1 + i)^4$."
+            ],
             "explanation": "$(1 + i)^2 = 2i$, donc $(1 + i)^4 = (2i)^2 = -4$ et $(1 + i)^5 = -4(1 + i) = -4 - 4i$."
           }
         },
@@ -183,15 +203,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q1",
           "type": "mcq",
-          "prompt": "Soit $z = 3 - 2i$. Que valent $\\mathcal{Re}(z)$ et $\\mathcal{Im}(z)$ ?",
+          "prompt": "Soit $z = -7i + 4$. Que valent $\\mathcal{Re}(z)$ et $\\mathcal{Im}(z)$ ?",
           "options": [
-            "$\\mathcal{Re}(z) = 3$ et $\\mathcal{Im}(z) = -2$",
-            "$\\mathcal{Re}(z) = 3$ et $\\mathcal{Im}(z) = 2$",
-            "$\\mathcal{Re}(z) = -2$ et $\\mathcal{Im}(z) = 3$",
-            "$\\mathcal{Re}(z) = 3 - 2i$ et $\\mathcal{Im}(z) = 0$"
+            "$\\mathcal{Re}(z) = 4$ et $\\mathcal{Im}(z) = -7$",
+            "$\\mathcal{Re}(z) = -7$ et $\\mathcal{Im}(z) = 4$",
+            "$\\mathcal{Re}(z) = 4$ et $\\mathcal{Im}(z) = -7i$",
+            "$\\mathcal{Re}(z) = 4$ et $\\mathcal{Im}(z) = 7$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pour $z = 3 - 2i$, la partie réelle est $3$ et la partie imaginaire est $-2$."
+          "explanation": "$z = 4 - 7i$ : la partie réelle est $4$ et la partie imaginaire est le nombre réel $-7$, sans le $i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q2",
@@ -207,23 +227,37 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "prompt": "Que vaut $\\frac{5}{2 + i}$ sous forme algébrique ?",
           "options": ["$2 - i$","$2 + i$","$10 - 5i$","$\\frac{2}{5} - \\frac{1}{5}i$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie le conjugué du dénominateur : dans $2 + i$, on change le signe de la partie imaginaire.",
+            "Le numérateur est bon. Il reste à diviser par $(2 + i)(2 - i)$, qui vaut $5$.",
+            "C'est la valeur de $\\frac{1}{2 + i}$. Le numérateur de départ est $5$."
+          ],
           "explanation": "On multiplie par le conjugué : $\\frac{5(2 - i)}{(2 + i)(2 - i)} = \\frac{5(2 - i)}{5} = 2 - i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q4",
           "type": "true_false",
-          "prompt": "Avec $z = a + 2 + i(b + 5)$ et $z' = -1 + 3i$ ($a$, $b$ réels), on a $z = z'$ pour $a = -3$ et $b = -2$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : $a + 2 = -1$ donne $a = -3$ et $b + 5 = 3$ donne $b = -2$."
+          "prompt": "Avec $z = 2a - 1 + i(b - 4)$ et $z' = 5 - 2i$ ($a$, $b$ réels), on a $z = z'$ pour $a = 3$ et $b = -2$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $2a - 1 = 5$ donne bien $a = 3$, mais $b - 4 = -2$ donne $b = 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q5",
           "type": "fill_words",
-          "prompt": "Comme $2019 = 4 \\times 504 + 3$, le nombre $i^{2019}$ vaut ___.",
-          "options": ["$-i$","$i$","$1$","$-1$"],
+          "prompt": "Le nombre $i^{2026}$ vaut ___.",
+          "options": [
+            "$-1$",
+            "$i$",
+            "$1$",
+            "$-i$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$i^4 = 1$, donc $i^{2019} = i^3 = -i$."
+          "explanation": "$2026 = 4 \\times 506 + 2$, donc $i^{2026} = i^2 = -1$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q6",
@@ -231,6 +265,12 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "prompt": "Que vaut $(1 + i)^5$ sous forme algébrique ?",
           "options": ["$-4 - 4i$","$4 + 4i$","$-4 + 4i$","$1 + 5i$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$(1 + i)^2 = 2i$, donc $(1 + i)^4 = (2i)^2$. Quel est le signe de $(2i)^2$ ?",
+            "Tu y es presque : dans $-4(1 + i)$, le $-4$ multiplie les deux termes.",
+            "$(1 + i)^5$ n'est pas $1 + 5i$ : il manque des termes. Commence par calculer $(1 + i)^2$, puis $(1 + i)^4$."
+          ],
           "explanation": "$(1 + i)^2 = 2i$, donc $(1 + i)^4 = (2i)^2 = -4$ et $(1 + i)^5 = -4(1 + i) = -4 - 4i$."
         },
         {
@@ -315,10 +355,13 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q2",
             "type": "true_false",
-            "prompt": "Pour $z = 1 - 3i$, on a $z \\times \\bar{z} = -8$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : $z \\bar{z} = 1^2 + 3^2 = 10$ ; ce produit est toujours un réel positif."
+            "prompt": "Pour $z = 2 + 5i$, on a $z \\times \\bar{z} = 29$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $z\\bar{z} = 2^2 + 5^2 = 4 + 25 = 29$."
           }
         },
         {
@@ -331,10 +374,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q3",
             "type": "fill_words",
-            "prompt": "Le module $|3 - 4i|$ vaut ___.",
-            "options": ["$5$","$7$","$1$","$25$"],
+            "prompt": "Le module $|-5 + 12i|$ vaut ___.",
+            "options": [
+              "$13$",
+              "$7$",
+              "$17$",
+              "$169$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
+            "explanation": "$\\sqrt{(-5)^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$."
           }
         },
         {
@@ -347,15 +395,21 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q4",
             "type": "mcq",
-            "prompt": "Que vaut $|(3 + i)^3|$ ?",
+            "prompt": "Que vaut $|(1 - 2i)^4|$ ?",
             "options": [
-              "$10\\sqrt{10}$",
-              "$3\\sqrt{10}$",
-              "$30$",
-              "$\\sqrt{10}$"
+              "$25$",
+              "$4\\sqrt{5}$",
+              "$5$",
+              "$625$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$|(3 + i)^3| = |3 + i|^3 = (\\sqrt{10})^3 = 10\\sqrt{10}$."
+            "wrongHints": [
+              null,
+              "Tu as multiplié le module par $4$. Or $|z^n| = |z|^n$ : c'est une puissance.",
+              "C'est $|1 - 2i|^2$. Il faut aller jusqu'à la puissance $4$.",
+              "Recalcule $|1 - 2i| = \\sqrt{1^2 + 2^2}$ : n'oublie pas la racine carrée."
+            ],
+            "explanation": "$|1 - 2i| = \\sqrt{5}$, donc $|(1 - 2i)^4| = (\\sqrt{5})^4 = 25$."
           }
         },
         {
@@ -371,6 +425,12 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "prompt": "Soit $z = \\frac{1 + 2i}{x - i}$ avec $x \\in \\mathbb{R}$. Pour quelle valeur de $x$ le nombre $z$ est-il réel ?",
             "options": ["$x = -\\frac{1}{2}$","$x = 2$","$x = 0$","$x = \\frac{1}{2}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Avec cette valeur, c'est la partie réelle qui est nulle : $z$ serait imaginaire pur. Regarde plutôt la partie imaginaire.",
+              "Remplace $x$ par $0$ : $\\frac{1 + 2i}{-i} = -2 + i$. Est-ce un nombre réel ?",
+              "La partie imaginaire est $\\frac{2x + 1}{x^2 + 1}$. Vérifie le signe quand tu résous $2x + 1 = 0$."
+            ],
             "explanation": "$z = \\frac{(1 + 2i)(x + i)}{x^2 + 1} = \\frac{x - 2}{x^2 + 1} + i\\frac{2x + 1}{x^2 + 1}$ : $z$ est réel quand $2x + 1 = 0$, soit $x = -\\frac{1}{2}$."
           }
         },
@@ -384,15 +444,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q6",
             "type": "mcq",
-            "prompt": "Pour $z = 3 - 4i$, que valent $|z|$, $\\mathcal{Re}(z)$ et $\\mathcal{Im}(z)$ ?",
+            "prompt": "Pour $z = -6 + 8i$, que valent $|z|$, $\\mathcal{Re}(z)$ et $\\mathcal{Im}(z)$ ?",
             "options": [
-              "$|z| = 5$, $\\mathcal{Re}(z) = 3$, $\\mathcal{Im}(z) = -4$",
-              "$|z| = 3$, $\\mathcal{Re}(z) = 5$, $\\mathcal{Im}(z) = -4$",
-              "$|z| = 7$, $\\mathcal{Re}(z) = 3$, $\\mathcal{Im}(z) = 4$",
-              "$|z| = 5$, $\\mathcal{Re}(z) = -4$, $\\mathcal{Im}(z) = 3$"
+              "$|z| = 10$, $\\mathcal{Re}(z) = -6$, $\\mathcal{Im}(z) = 8$",
+              "$|z| = 6$, $\\mathcal{Re}(z) = -6$, $\\mathcal{Im}(z) = 8$",
+              "$|z| = 2$, $\\mathcal{Re}(z) = -6$, $\\mathcal{Im}(z) = 8$",
+              "$|z| = 10$, $\\mathcal{Re}(z) = 8$, $\\mathcal{Im}(z) = -6$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$|z| = \\sqrt{9 + 16} = 5$, $\\mathcal{Re}(z) = 3$ et $\\mathcal{Im}(z) = -4$."
+            "explanation": "$|z| = \\sqrt{36 + 64} = 10$, $\\mathcal{Re}(z) = -6$ et $\\mathcal{Im}(z) = 8$."
           }
         },
         {
@@ -440,31 +500,45 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q2",
           "type": "true_false",
-          "prompt": "Pour $z = 1 - 3i$, on a $z \\times \\bar{z} = -8$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : $z \\bar{z} = 1^2 + 3^2 = 10$ ; ce produit est toujours un réel positif."
+          "prompt": "Pour $z = 2 + 5i$, on a $z \\times \\bar{z} = 29$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $z\\bar{z} = 2^2 + 5^2 = 4 + 25 = 29$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q3",
           "type": "fill_words",
-          "prompt": "Le module $|3 - 4i|$ vaut ___.",
-          "options": ["$5$","$7$","$1$","$25$"],
+          "prompt": "Le module $|-5 + 12i|$ vaut ___.",
+          "options": [
+            "$13$",
+            "$7$",
+            "$17$",
+            "$169$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
+          "explanation": "$\\sqrt{(-5)^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q4",
           "type": "mcq",
-          "prompt": "Que vaut $|(3 + i)^3|$ ?",
+          "prompt": "Que vaut $|(1 - 2i)^4|$ ?",
           "options": [
-            "$10\\sqrt{10}$",
-            "$3\\sqrt{10}$",
-            "$30$",
-            "$\\sqrt{10}$"
+            "$25$",
+            "$4\\sqrt{5}$",
+            "$5$",
+            "$625$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$|(3 + i)^3| = |3 + i|^3 = (\\sqrt{10})^3 = 10\\sqrt{10}$."
+          "wrongHints": [
+            null,
+            "Tu as multiplié le module par $4$. Or $|z^n| = |z|^n$ : c'est une puissance.",
+            "C'est $|1 - 2i|^2$. Il faut aller jusqu'à la puissance $4$.",
+            "Recalcule $|1 - 2i| = \\sqrt{1^2 + 2^2}$ : n'oublie pas la racine carrée."
+          ],
+          "explanation": "$|1 - 2i| = \\sqrt{5}$, donc $|(1 - 2i)^4| = (\\sqrt{5})^4 = 25$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q5",
@@ -472,20 +546,26 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "prompt": "Soit $z = \\frac{1 + 2i}{x - i}$ avec $x \\in \\mathbb{R}$. Pour quelle valeur de $x$ le nombre $z$ est-il réel ?",
           "options": ["$x = -\\frac{1}{2}$","$x = 2$","$x = 0$","$x = \\frac{1}{2}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Avec cette valeur, c'est la partie réelle qui est nulle : $z$ serait imaginaire pur. Regarde plutôt la partie imaginaire.",
+            "Remplace $x$ par $0$ : $\\frac{1 + 2i}{-i} = -2 + i$. Est-ce un nombre réel ?",
+            "La partie imaginaire est $\\frac{2x + 1}{x^2 + 1}$. Vérifie le signe quand tu résous $2x + 1 = 0$."
+          ],
           "explanation": "$z = \\frac{(1 + 2i)(x + i)}{x^2 + 1} = \\frac{x - 2}{x^2 + 1} + i\\frac{2x + 1}{x^2 + 1}$ : $z$ est réel quand $2x + 1 = 0$, soit $x = -\\frac{1}{2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q6",
           "type": "mcq",
-          "prompt": "Pour $z = 3 - 4i$, que valent $|z|$, $\\mathcal{Re}(z)$ et $\\mathcal{Im}(z)$ ?",
+          "prompt": "Pour $z = -6 + 8i$, que valent $|z|$, $\\mathcal{Re}(z)$ et $\\mathcal{Im}(z)$ ?",
           "options": [
-            "$|z| = 5$, $\\mathcal{Re}(z) = 3$, $\\mathcal{Im}(z) = -4$",
-            "$|z| = 3$, $\\mathcal{Re}(z) = 5$, $\\mathcal{Im}(z) = -4$",
-            "$|z| = 7$, $\\mathcal{Re}(z) = 3$, $\\mathcal{Im}(z) = 4$",
-            "$|z| = 5$, $\\mathcal{Re}(z) = -4$, $\\mathcal{Im}(z) = 3$"
+            "$|z| = 10$, $\\mathcal{Re}(z) = -6$, $\\mathcal{Im}(z) = 8$",
+            "$|z| = 6$, $\\mathcal{Re}(z) = -6$, $\\mathcal{Im}(z) = 8$",
+            "$|z| = 2$, $\\mathcal{Re}(z) = -6$, $\\mathcal{Im}(z) = 8$",
+            "$|z| = 10$, $\\mathcal{Re}(z) = 8$, $\\mathcal{Im}(z) = -6$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$|z| = \\sqrt{9 + 16} = 5$, $\\mathcal{Re}(z) = 3$ et $\\mathcal{Im}(z) = -4$."
+          "explanation": "$|z| = \\sqrt{36 + 64} = 10$, $\\mathcal{Re}(z) = -6$ et $\\mathcal{Im}(z) = 8$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_relier",
@@ -584,15 +664,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p03_q3",
             "type": "mcq",
-            "prompt": "Soit $M$ le point image du complexe $z$. Que vaut $|z|$ géométriquement ?",
+            "prompt": "Quel est l'ensemble des points $M$ du plan dont l'affixe $z$ vérifie $|z| = 3$ ?",
             "options": [
-              "La distance $OM$",
-              "L'abscisse de $M$",
-              "L'ordonnée de $M$",
-              "La distance entre $M$ et l'axe réel"
+              "Le cercle de centre $O$ et de rayon $3$",
+              "Le point d'affixe $3$",
+              "La droite d'équation $x = 3$",
+              "Le disque de centre $O$ et de rayon $3$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$|z| = OM$ : le module est la distance entre l'origine et le point image de $z$."
+            "explanation": "$|z| = OM$, donc $OM = 3$ : $M$ est à la distance $3$ de l'origine, c'est-à-dire sur le cercle de centre $O$ et de rayon $3$."
           }
         },
         {
@@ -605,15 +685,21 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p03_q4",
             "type": "mcq",
-            "prompt": "Soient $A$ d'affixe $2 + i$ et $B$ d'affixe $-4 + 7i$. Que vaut la distance $AB$ ?",
+            "prompt": "Soient $A$ d'affixe $1 - 2i$ et $B$ d'affixe $6 + 10i$. Que vaut la distance $AB$ ?",
             "options": [
-              "$6\\sqrt{2}$",
-              "$6$",
-              "$12$",
-              "$\\sqrt{72}$ sans simplification"
+              "$13$",
+              "$17$",
+              "$169$",
+              "$\\sqrt{113}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$AB = |z_B - z_A| = |-6 + 6i| = \\sqrt{36 + 36} = \\sqrt{72} = 6\\sqrt{2}$."
+            "wrongHints": [
+              null,
+              "Tu as additionné $5$ et $12$. Le module est $\\sqrt{a^2 + b^2}$.",
+              "C'est $AB^2$. Il manque la racine carrée.",
+              "Tu as additionné les affixes. La distance vient de la différence $z_B - z_A$."
+            ],
+            "explanation": "$z_B - z_A = 5 + 12i$, donc $AB = \\sqrt{25 + 144} = \\sqrt{169} = 13$."
           }
         },
         {
@@ -626,10 +712,13 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p03_q5",
             "type": "true_false",
-            "prompt": "Le point image d'un nombre imaginaire pur est situé sur l'axe imaginaire.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : sa partie réelle est nulle, donc son abscisse vaut $0$."
+            "prompt": "Les points d'affixes $4 - 3i$ et $-4 - 3i$ sont symétriques par rapport à l'axe réel.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils ont la même partie imaginaire et des parties réelles opposées, donc ils sont symétriques par rapport à l'axe imaginaire. Le symétrique de $4 - 3i$ par rapport à l'axe réel est $4 + 3i$."
           }
         },
         {
@@ -642,15 +731,21 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p03_q6",
             "type": "mcq",
-            "prompt": "Soient $A$ d'affixe $2 + i$ et $B$ d'affixe $-4 + 7i$. Que vaut $z_{3\\overrightarrow{AB}}$ ?",
+            "prompt": "Soient $A$ d'affixe $3 - i$ et $B$ d'affixe $1 + 2i$. Quelle est l'affixe du vecteur $-2\\overrightarrow{AB}$ ?",
             "options": [
-              "$-18 + 18i$",
-              "$-12 + 21i$",
-              "$-6 + 6i$",
-              "$6 - 6i$"
+              "$4 - 6i$",
+              "$-4 + 6i$",
+              "$-2 - 4i$",
+              "$-2 + 3i$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$z_{\\overrightarrow{AB}} = -6 + 6i$ donc $z_{3\\overrightarrow{AB}} = 3 \\times (-6 + 6i) = -18 + 18i$."
+            "wrongHints": [
+              null,
+              "Vérifie l'ordre et le signe : $z_{\\overrightarrow{AB}} = z_B - z_A$, puis on multiplie par $-2$, pas par $2$.",
+              "Tu as multiplié l'affixe du point $B$. Calcule d'abord celle du vecteur : $z_B - z_A$.",
+              "C'est l'affixe de $\\overrightarrow{AB}$. Il reste à la multiplier par $-2$."
+            ],
+            "explanation": "$z_{\\overrightarrow{AB}} = (1 + 2i) - (3 - i) = -2 + 3i$, donc l'affixe de $-2\\overrightarrow{AB}$ est $-2(-2 + 3i) = 4 - 6i$."
           }
         },
         {
@@ -706,49 +801,64 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q3",
           "type": "mcq",
-          "prompt": "Soit $M$ le point image du complexe $z$. Que vaut $|z|$ géométriquement ?",
+          "prompt": "Quel est l'ensemble des points $M$ du plan dont l'affixe $z$ vérifie $|z| = 3$ ?",
           "options": [
-            "La distance $OM$",
-            "L'abscisse de $M$",
-            "L'ordonnée de $M$",
-            "La distance entre $M$ et l'axe réel"
+            "Le cercle de centre $O$ et de rayon $3$",
+            "Le point d'affixe $3$",
+            "La droite d'équation $x = 3$",
+            "Le disque de centre $O$ et de rayon $3$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$|z| = OM$ : le module est la distance entre l'origine et le point image de $z$."
+          "explanation": "$|z| = OM$, donc $OM = 3$ : $M$ est à la distance $3$ de l'origine, c'est-à-dire sur le cercle de centre $O$ et de rayon $3$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q4",
           "type": "mcq",
-          "prompt": "Soient $A$ d'affixe $2 + i$ et $B$ d'affixe $-4 + 7i$. Que vaut la distance $AB$ ?",
+          "prompt": "Soient $A$ d'affixe $1 - 2i$ et $B$ d'affixe $6 + 10i$. Que vaut la distance $AB$ ?",
           "options": [
-            "$6\\sqrt{2}$",
-            "$6$",
-            "$12$",
-            "$\\sqrt{72}$ sans simplification"
+            "$13$",
+            "$17$",
+            "$169$",
+            "$\\sqrt{113}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$AB = |z_B - z_A| = |-6 + 6i| = \\sqrt{36 + 36} = \\sqrt{72} = 6\\sqrt{2}$."
+          "wrongHints": [
+            null,
+            "Tu as additionné $5$ et $12$. Le module est $\\sqrt{a^2 + b^2}$.",
+            "C'est $AB^2$. Il manque la racine carrée.",
+            "Tu as additionné les affixes. La distance vient de la différence $z_B - z_A$."
+          ],
+          "explanation": "$z_B - z_A = 5 + 12i$, donc $AB = \\sqrt{25 + 144} = \\sqrt{169} = 13$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q5",
           "type": "true_false",
-          "prompt": "Le point image d'un nombre imaginaire pur est situé sur l'axe imaginaire.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : sa partie réelle est nulle, donc son abscisse vaut $0$."
+          "prompt": "Les points d'affixes $4 - 3i$ et $-4 - 3i$ sont symétriques par rapport à l'axe réel.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils ont la même partie imaginaire et des parties réelles opposées, donc ils sont symétriques par rapport à l'axe imaginaire. Le symétrique de $4 - 3i$ par rapport à l'axe réel est $4 + 3i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q6",
           "type": "mcq",
-          "prompt": "Soient $A$ d'affixe $2 + i$ et $B$ d'affixe $-4 + 7i$. Que vaut $z_{3\\overrightarrow{AB}}$ ?",
+          "prompt": "Soient $A$ d'affixe $3 - i$ et $B$ d'affixe $1 + 2i$. Quelle est l'affixe du vecteur $-2\\overrightarrow{AB}$ ?",
           "options": [
-            "$-18 + 18i$",
-            "$-12 + 21i$",
-            "$-6 + 6i$",
-            "$6 - 6i$"
+            "$4 - 6i$",
+            "$-4 + 6i$",
+            "$-2 - 4i$",
+            "$-2 + 3i$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$z_{\\overrightarrow{AB}} = -6 + 6i$ donc $z_{3\\overrightarrow{AB}} = 3 \\times (-6 + 6i) = -18 + 18i$."
+          "wrongHints": [
+            null,
+            "Vérifie l'ordre et le signe : $z_{\\overrightarrow{AB}} = z_B - z_A$, puis on multiplie par $-2$, pas par $2$.",
+            "Tu as multiplié l'affixe du point $B$. Calcule d'abord celle du vecteur : $z_B - z_A$.",
+            "C'est l'affixe de $\\overrightarrow{AB}$. Il reste à la multiplier par $-2$."
+          ],
+          "explanation": "$z_{\\overrightarrow{AB}} = (1 + 2i) - (3 - i) = -2 + 3i$, donc l'affixe de $-2\\overrightarrow{AB}$ est $-2(-2 + 3i) = 4 - 6i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_relier",
@@ -837,10 +947,13 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p04_q2",
             "type": "true_false",
-            "prompt": "Un argument de $z = 1 - i\\sqrt{3}$ est $\\frac{\\pi}{3}$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Un argument de $z = -2 - 2i$ est $\\frac{\\pi}{4}$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : la partie imaginaire est négative ; un argument est $-\\frac{\\pi}{3}$."
+            "explanation": "Faux : les deux parties sont négatives. $\\cos\\theta = \\sin\\theta = -\\frac{\\sqrt{2}}{2}$, donc un argument est $-\\frac{3\\pi}{4}$. ($\\tan\\theta = 1$ ne suffit pas pour choisir.)"
           }
         },
         {
@@ -861,6 +974,12 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
               "$2\\left(\\cos\\frac{7\\pi}{6} + i\\sin\\frac{7\\pi}{6}\\right)$"
             ],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Regarde les signes : la partie réelle de $z$ est négative, alors que $\\cos\\frac{\\pi}{6}$ est positif.",
+              "L'angle est bon. Recalcule le module : $\\sqrt{(-\\sqrt{3})^2 + 1^2}$.",
+              "Regarde les signes : la partie imaginaire de $z$ est positive, alors que $\\sin\\frac{7\\pi}{6}$ est négatif."
+            ],
             "explanation": "$|z| = 2$, $\\cos\\varphi = -\\frac{\\sqrt{3}}{2}$ et $\\sin\\varphi = \\frac{1}{2}$ : un argument est $\\frac{5\\pi}{6}$."
           }
         },
@@ -874,10 +993,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p04_q4",
             "type": "fill_words",
-            "prompt": "La forme exponentielle de $z = 1 + i\\sqrt{3}$ est ___.",
-            "options": ["$2e^{i\\frac{\\pi}{3}}$","$2e^{i\\frac{\\pi}{6}}$","$\\sqrt{2}e^{i\\frac{\\pi}{3}}$","$2e^{-i\\frac{\\pi}{3}}$"],
+            "prompt": "La forme exponentielle de $z = \\sqrt{3} - i$ est ___.",
+            "options": [
+              "$2e^{-i\\frac{\\pi}{6}}$",
+              "$2e^{i\\frac{\\pi}{6}}$",
+              "$2e^{-i\\frac{\\pi}{3}}$",
+              "$4e^{-i\\frac{\\pi}{6}}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$|z| = 2$, $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = \\frac{\\sqrt{3}}{2}$, donc $\\theta = \\frac{\\pi}{3}$."
+            "explanation": "$|z| = \\sqrt{3 + 1} = 2$, $\\cos\\theta = \\frac{\\sqrt{3}}{2}$ et $\\sin\\theta = -\\frac{1}{2}$, donc $\\theta = -\\frac{\\pi}{6}$."
           }
         },
         {
@@ -890,15 +1014,21 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p04_q5",
             "type": "mcq",
-            "prompt": "Que vaut un argument de $z = (-\\sqrt{3} + i)(1 - i)$ ?",
+            "prompt": "Que vaut un argument de $z = (\\sqrt{3} + i)(-1 + i)$ ?",
             "options": [
-              "$\\frac{7\\pi}{12}$",
-              "$\\frac{5\\pi}{12}$",
               "$\\frac{11\\pi}{12}$",
-              "$\\frac{\\pi}{12}$"
+              "$\\frac{5\\pi}{12}$",
+              "$\\frac{\\pi}{8}$",
+              "$\\frac{7\\pi}{12}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\arg(-\\sqrt{3} + i) = \\frac{5\\pi}{6}$ et $\\arg(1 - i) = -\\frac{\\pi}{4}$ : la somme est $\\frac{7\\pi}{12}$."
+            "wrongHints": [
+              null,
+              "L'argument de $-1 + i$ n'est pas $\\frac{\\pi}{4}$ : sa partie réelle est négative.",
+              "Les modules se multiplient, mais les arguments s'additionnent.",
+              "Tu as soustrait les arguments : c'est la règle du quotient. Ici, c'est un produit."
+            ],
+            "explanation": "$\\arg(\\sqrt{3} + i) = \\frac{\\pi}{6}$ et $\\arg(-1 + i) = \\frac{3\\pi}{4}$ : la somme est $\\frac{2\\pi}{12} + \\frac{9\\pi}{12} = \\frac{11\\pi}{12}$."
           }
         },
         {
@@ -911,15 +1041,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p04_q6",
             "type": "mcq",
-            "prompt": "Que vaut $\\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)^{300}$ ?",
+            "prompt": "Que vaut $\\left(\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}\\right)^{10}$ ?",
             "options": [
-              "$1$",
-              "$-1$",
               "$i$",
-              "$\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$"
+              "$-i$",
+              "$1$",
+              "$-1$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par la formule de Moivre : $\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)^{300} = \\cos(100\\pi) + i\\sin(100\\pi) = 1$."
+            "explanation": "Par la formule de Moivre : $\\left(\\cos\\frac{\\pi}{4} + i\\sin\\frac{\\pi}{4}\\right)^{10} = \\cos\\frac{5\\pi}{2} + i\\sin\\frac{5\\pi}{2} = i$, car $\\frac{5\\pi}{2} = 2\\pi + \\frac{\\pi}{2}$."
           }
         },
         {
@@ -967,10 +1097,13 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q2",
           "type": "true_false",
-          "prompt": "Un argument de $z = 1 - i\\sqrt{3}$ est $\\frac{\\pi}{3}$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Un argument de $z = -2 - 2i$ est $\\frac{\\pi}{4}$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : la partie imaginaire est négative ; un argument est $-\\frac{\\pi}{3}$."
+          "explanation": "Faux : les deux parties sont négatives. $\\cos\\theta = \\sin\\theta = -\\frac{\\sqrt{2}}{2}$, donc un argument est $-\\frac{3\\pi}{4}$. ($\\tan\\theta = 1$ ne suffit pas pour choisir.)"
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q3",
@@ -983,41 +1116,58 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "$2\\left(\\cos\\frac{7\\pi}{6} + i\\sin\\frac{7\\pi}{6}\\right)$"
           ],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Regarde les signes : la partie réelle de $z$ est négative, alors que $\\cos\\frac{\\pi}{6}$ est positif.",
+            "L'angle est bon. Recalcule le module : $\\sqrt{(-\\sqrt{3})^2 + 1^2}$.",
+            "Regarde les signes : la partie imaginaire de $z$ est positive, alors que $\\sin\\frac{7\\pi}{6}$ est négatif."
+          ],
           "explanation": "$|z| = 2$, $\\cos\\varphi = -\\frac{\\sqrt{3}}{2}$ et $\\sin\\varphi = \\frac{1}{2}$ : un argument est $\\frac{5\\pi}{6}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q4",
           "type": "fill_words",
-          "prompt": "La forme exponentielle de $z = 1 + i\\sqrt{3}$ est ___.",
-          "options": ["$2e^{i\\frac{\\pi}{3}}$","$2e^{i\\frac{\\pi}{6}}$","$\\sqrt{2}e^{i\\frac{\\pi}{3}}$","$2e^{-i\\frac{\\pi}{3}}$"],
+          "prompt": "La forme exponentielle de $z = \\sqrt{3} - i$ est ___.",
+          "options": [
+            "$2e^{-i\\frac{\\pi}{6}}$",
+            "$2e^{i\\frac{\\pi}{6}}$",
+            "$2e^{-i\\frac{\\pi}{3}}$",
+            "$4e^{-i\\frac{\\pi}{6}}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$|z| = 2$, $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = \\frac{\\sqrt{3}}{2}$, donc $\\theta = \\frac{\\pi}{3}$."
+          "explanation": "$|z| = \\sqrt{3 + 1} = 2$, $\\cos\\theta = \\frac{\\sqrt{3}}{2}$ et $\\sin\\theta = -\\frac{1}{2}$, donc $\\theta = -\\frac{\\pi}{6}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q5",
           "type": "mcq",
-          "prompt": "Que vaut un argument de $z = (-\\sqrt{3} + i)(1 - i)$ ?",
+          "prompt": "Que vaut un argument de $z = (\\sqrt{3} + i)(-1 + i)$ ?",
           "options": [
-            "$\\frac{7\\pi}{12}$",
-            "$\\frac{5\\pi}{12}$",
             "$\\frac{11\\pi}{12}$",
-            "$\\frac{\\pi}{12}$"
+            "$\\frac{5\\pi}{12}$",
+            "$\\frac{\\pi}{8}$",
+            "$\\frac{7\\pi}{12}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\arg(-\\sqrt{3} + i) = \\frac{5\\pi}{6}$ et $\\arg(1 - i) = -\\frac{\\pi}{4}$ : la somme est $\\frac{7\\pi}{12}$."
+          "wrongHints": [
+            null,
+            "L'argument de $-1 + i$ n'est pas $\\frac{\\pi}{4}$ : sa partie réelle est négative.",
+            "Les modules se multiplient, mais les arguments s'additionnent.",
+            "Tu as soustrait les arguments : c'est la règle du quotient. Ici, c'est un produit."
+          ],
+          "explanation": "$\\arg(\\sqrt{3} + i) = \\frac{\\pi}{6}$ et $\\arg(-1 + i) = \\frac{3\\pi}{4}$ : la somme est $\\frac{2\\pi}{12} + \\frac{9\\pi}{12} = \\frac{11\\pi}{12}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q6",
           "type": "mcq",
-          "prompt": "Que vaut $\\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)^{300}$ ?",
+          "prompt": "Que vaut $\\left(\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}\\right)^{10}$ ?",
           "options": [
-            "$1$",
-            "$-1$",
             "$i$",
-            "$\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$"
+            "$-i$",
+            "$1$",
+            "$-1$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par la formule de Moivre : $\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)^{300} = \\cos(100\\pi) + i\\sin(100\\pi) = 1$."
+          "explanation": "Par la formule de Moivre : $\\left(\\cos\\frac{\\pi}{4} + i\\sin\\frac{\\pi}{4}\\right)^{10} = \\cos\\frac{5\\pi}{2} + i\\sin\\frac{5\\pi}{2} = i$, car $\\frac{5\\pi}{2} = 2\\pi + \\frac{\\pi}{2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_relier",
@@ -1089,6 +1239,12 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
               "$4 - 3i$ et $-4 + 3i$"
             ],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "On a $2xy = -6$ : $x$ et $y$ peuvent-ils avoir le même signe ?",
+              "Vérifie en élevant au carré : $(2 - 3i)^2 = -5 - 12i$. Utilise plutôt $x^2 + y^2 = 10$ et $x^2 - y^2 = 8$.",
+              "Une racine carrée, ce n'est pas la moitié. Vérifie : $(4 - 3i)^2 = 7 - 24i$."
+            ],
             "explanation": "Avec $x^2 + y^2 = 10$, $x^2 - y^2 = 8$ et $2xy = -6$, on trouve $x = \\pm 3$ et $y = \\mp 1$ : les racines sont $3 - i$ et $-3 + i$."
           }
         },
@@ -1102,10 +1258,14 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p05_q2",
             "type": "fill_words",
-            "prompt": "Dans $\\mathbb{C}$, les racines carrées de $-5$ sont ___.",
-            "options": ["$i\\sqrt{5}$ et $-i\\sqrt{5}$","$\\sqrt{5}$ et $-\\sqrt{5}$","$5i$ et $-5i$"],
+            "prompt": "Dans $\\mathbb{C}$, les racines carrées de $-49$ sont ___.",
+            "options": [
+              "$7i$ et $-7i$",
+              "$7$ et $-7$",
+              "$49i$ et $-49i$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$(i\\sqrt{5})^2 = i^2 \\times 5 = -5$."
+            "explanation": "$(7i)^2 = 49 \\times i^2 = -49$ et $(-7i)^2 = -49$."
           }
         },
         {
@@ -1153,6 +1313,12 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 - 3z + 3 + i = 0$ ?",
             "options": ["$\\{1 + i ; 2 - i\\}$","$\\{1 - i ; 2 + i\\}$","$\\{-1 - i ; -2 + i\\}$","$\\{3 ; i\\}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie avec le produit des solutions, qui doit valoir $3 + i$. Or $(1 - i)(2 + i) = 3 - i$.",
+              "Vérifie avec la somme des solutions : elle doit valoir $3$, pas $-3$.",
+              "Vérifie avec le produit des solutions : il doit valoir $3 + i$, et non $3i$. Calcule le discriminant."
+            ],
             "explanation": "$\\Delta = 9 - 4(3 + i) = -3 - 4i$, et $(1 - 2i)^2 = 1 - 4i - 4 = -3 - 4i$ : les solutions sont $\\frac{3 \\pm (1 - 2i)}{2}$, soit $2 - i$ et $1 + i$."
           }
         },
@@ -1166,10 +1332,13 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p05_q6",
             "type": "true_false",
-            "prompt": "Si $a$, $b$, $c$ sont réels ($a \\neq 0$) et $\\Delta < 0$, les solutions de $az^2 + bz + c = 0$ dans $\\mathbb{C}$ sont complexes conjuguées.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Dans $\\mathbb{C}$, les solutions de $z^2 - 4z + 13 = 0$ sont $2 + 3i$ et $2 - 3i$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : $z = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$."
+            "explanation": "Vrai : $\\Delta = 16 - 52 = -36 = (6i)^2$, donc $z = \\frac{4 \\pm 6i}{2} = 2 \\pm 3i$."
           }
         },
         {
@@ -1217,15 +1386,25 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "$4 - 3i$ et $-4 + 3i$"
           ],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "On a $2xy = -6$ : $x$ et $y$ peuvent-ils avoir le même signe ?",
+            "Vérifie en élevant au carré : $(2 - 3i)^2 = -5 - 12i$. Utilise plutôt $x^2 + y^2 = 10$ et $x^2 - y^2 = 8$.",
+            "Une racine carrée, ce n'est pas la moitié. Vérifie : $(4 - 3i)^2 = 7 - 24i$."
+          ],
           "explanation": "Avec $x^2 + y^2 = 10$, $x^2 - y^2 = 8$ et $2xy = -6$, on trouve $x = \\pm 3$ et $y = \\mp 1$ : les racines sont $3 - i$ et $-3 + i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q2",
           "type": "fill_words",
-          "prompt": "Dans $\\mathbb{C}$, les racines carrées de $-5$ sont ___.",
-          "options": ["$i\\sqrt{5}$ et $-i\\sqrt{5}$","$\\sqrt{5}$ et $-\\sqrt{5}$","$5i$ et $-5i$"],
+          "prompt": "Dans $\\mathbb{C}$, les racines carrées de $-49$ sont ___.",
+          "options": [
+            "$7i$ et $-7i$",
+            "$7$ et $-7$",
+            "$49i$ et $-49i$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$(i\\sqrt{5})^2 = i^2 \\times 5 = -5$."
+          "explanation": "$(7i)^2 = 49 \\times i^2 = -49$ et $(-7i)^2 = -49$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q3",
@@ -1249,15 +1428,24 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 - 3z + 3 + i = 0$ ?",
           "options": ["$\\{1 + i ; 2 - i\\}$","$\\{1 - i ; 2 + i\\}$","$\\{-1 - i ; -2 + i\\}$","$\\{3 ; i\\}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie avec le produit des solutions, qui doit valoir $3 + i$. Or $(1 - i)(2 + i) = 3 - i$.",
+            "Vérifie avec la somme des solutions : elle doit valoir $3$, pas $-3$.",
+            "Vérifie avec le produit des solutions : il doit valoir $3 + i$, et non $3i$. Calcule le discriminant."
+          ],
           "explanation": "$\\Delta = 9 - 4(3 + i) = -3 - 4i$, et $(1 - 2i)^2 = 1 - 4i - 4 = -3 - 4i$ : les solutions sont $\\frac{3 \\pm (1 - 2i)}{2}$, soit $2 - i$ et $1 + i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q6",
           "type": "true_false",
-          "prompt": "Si $a$, $b$, $c$ sont réels ($a \\neq 0$) et $\\Delta < 0$, les solutions de $az^2 + bz + c = 0$ dans $\\mathbb{C}$ sont complexes conjuguées.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Dans $\\mathbb{C}$, les solutions de $z^2 - 4z + 13 = 0$ sont $2 + 3i$ et $2 - 3i$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : $z = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$."
+          "explanation": "Vrai : $\\Delta = 16 - 52 = -36 = (6i)^2$, donc $z = \\frac{4 \\pm 6i}{2} = 2 \\pm 3i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_relier",
@@ -1347,10 +1535,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q2",
             "type": "fill_words",
-            "prompt": "Avec $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, la somme $j^2 + j + 1$ vaut ___.",
-            "options": ["$0$","$1$","$j$","$-1$"],
+            "prompt": "Soit $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, qui vérifie $j^3 = 1$. Le nombre $j^{20}$ est égal à ___.",
+            "options": [
+              "$j^2$",
+              "$j$",
+              "$1$",
+              "$0$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$j$ est une racine cubique de l'unité différente de $1$, donc $1 + j + j^2 = 0$."
+            "explanation": "$20 = 3 \\times 6 + 2$, donc $j^{20} = (j^3)^6 \\times j^2 = j^2$."
           }
         },
         {
@@ -1366,6 +1559,12 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "prompt": "Sachant que $\\frac{7\\pi}{12} = \\frac{\\pi}{3} + \\frac{\\pi}{4}$, la valeur exacte de $\\cos\\frac{7\\pi}{12}$ est ___.",
             "options": ["$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$","$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$","$\\frac{\\sqrt{2} + \\sqrt{6}}{4}$","$-\\frac{1}{2}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$\\frac{7\\pi}{12}$ est plus grand que $\\frac{\\pi}{2}$ : quel doit être le signe de son cosinus ?",
+              "Vérifie la formule : $\\cos(a + b) = \\cos a\\cos b - \\sin a\\sin b$, avec un signe $-$.",
+              "C'est $\\cos\\frac{2\\pi}{3}$. Utilise plutôt $\\cos(a + b)$ avec $a = \\frac{\\pi}{3}$ et $b = \\frac{\\pi}{4}$."
+            ],
             "explanation": "$\\cos\\frac{\\pi}{3}\\cos\\frac{\\pi}{4} - \\sin\\frac{\\pi}{3}\\sin\\frac{\\pi}{4} = \\frac{1}{2} \\cdot \\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$, négatif car $\\frac{7\\pi}{12} > \\frac{\\pi}{2}$."
           }
         },
@@ -1379,10 +1578,13 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q4",
             "type": "true_false",
-            "prompt": "Pour $A$, $B$, $C$ d'affixes $-1 - i$, $2 - 2i$ et $2i$, on a $\\frac{z_B - z_A}{z_C - z_A} = i$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : $\\frac{3 - i}{1 + 3i} = -i$ ; le triangle $ABC$ est rectangle et isocèle en $A$."
+            "prompt": "Les points $A$, $B$ et $C$ d'affixes $1$, $3 + i$ et $2i$ forment un triangle rectangle et isocèle en $A$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\frac{z_B - z_A}{z_C - z_A} = \\frac{2 + i}{-1 + 2i} = -i$. Ce quotient est imaginaire pur et de module $1$ : le triangle est rectangle et isocèle en $A$."
           }
         },
         {
@@ -1395,15 +1597,21 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q5",
             "type": "mcq",
-            "prompt": "Quel est le centre et le rayon du cercle passant par $A$, $B$, $C$ et $E$ (d'affixes $-1 - i$, $2 - 2i$, $2i$ et $2 + 2i$) ?",
+            "prompt": "Soient $B$ d'affixe $1 + 4i$ et $C$ d'affixe $3 - 2i$. Quels sont le centre et le rayon du cercle de diamètre $[BC]$ ?",
             "options": [
-              "Centre d'affixe $1$ et rayon $\\sqrt{5}$",
-              "Centre d'affixe $0$ et rayon $\\sqrt{5}$",
-              "Centre d'affixe $1$ et rayon $5$",
-              "Centre d'affixe $2$ et rayon $\\sqrt{5}$"
+              "Centre d'affixe $2 + i$ et rayon $\\sqrt{10}$",
+              "Centre d'affixe $2 + i$ et rayon $2\\sqrt{10}$",
+              "Centre d'affixe $1 - 3i$ et rayon $\\sqrt{10}$",
+              "Centre d'affixe $4 + 2i$ et rayon $\\sqrt{10}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cercle a pour diamètre $[BC]$ : son centre est le milieu $I$ de $[BC]$, d'affixe $\\frac{(2 - 2i) + 2i}{2} = 1$, et son rayon est $IC = |-1 + 2i| = \\sqrt{5}$."
+            "wrongHints": [
+              null,
+              "Le centre est bon. Mais $BC$ est le diamètre : que faut-il faire pour avoir le rayon ?",
+              "Le centre est le milieu de $[BC]$ : on fait la demi-somme des affixes, pas la demi-différence.",
+              "Pour le milieu, il reste à diviser la somme des affixes par $2$."
+            ],
+            "explanation": "Le centre est le milieu de $[BC]$ : $\\frac{(1 + 4i) + (3 - 2i)}{2} = 2 + i$. $BC = |2 - 6i| = \\sqrt{40} = 2\\sqrt{10}$, donc le rayon est $\\sqrt{10}$."
           }
         },
         {
@@ -1416,15 +1624,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q6",
             "type": "mcq",
-            "prompt": "Si $A = x^2 + y^2$ avec $x, y$ entiers, pourquoi $A^n$ est-il aussi la somme de deux carrés ?",
+            "prompt": "On a $|1 + 2i|^2 = 5$ et $(1 + 2i)^3 = -11 - 2i$. Quelle égalité peut-on en déduire ?",
             "options": [
-              "Parce que $A^n = |z^n|^2 = x_n^2 + y_n^2$ avec $z = x + iy$ et $x_n, y_n$ entiers",
-              "Parce que $A^n = (x^2 + y^2)^n$ se développe",
-              "Parce que $A$ est un carré parfait",
-              "Parce que $n$ est un entier"
+              "$5^3 = 11^2 + 2^2$",
+              "$5^2 = 11^2 + 2^2$",
+              "$5^3 = 11^2 - 2^2$",
+              "$5^3 = (11 + 2)^2$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $z = x + iy$, $A = |z|^2$ et $z^n = x_n + iy_n$ (entiers par récurrence) : $A^n = |z^n|^2 = x_n^2 + y_n^2$."
+            "explanation": "$5^3 = (|1 + 2i|^2)^3 = |(1 + 2i)^3|^2 = (-11)^2 + (-2)^2 = 121 + 4 = 125$ : une puissance d'une somme de deux carrés est encore une somme de deux carrés."
           }
         },
         {
@@ -1477,10 +1685,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q2",
           "type": "fill_words",
-          "prompt": "Avec $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, la somme $j^2 + j + 1$ vaut ___.",
-          "options": ["$0$","$1$","$j$","$-1$"],
+          "prompt": "Soit $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, qui vérifie $j^3 = 1$. Le nombre $j^{20}$ est égal à ___.",
+          "options": [
+            "$j^2$",
+            "$j$",
+            "$1$",
+            "$0$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$j$ est une racine cubique de l'unité différente de $1$, donc $1 + j + j^2 = 0$."
+          "explanation": "$20 = 3 \\times 6 + 2$, donc $j^{20} = (j^3)^6 \\times j^2 = j^2$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q3",
@@ -1488,41 +1701,56 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "prompt": "Sachant que $\\frac{7\\pi}{12} = \\frac{\\pi}{3} + \\frac{\\pi}{4}$, la valeur exacte de $\\cos\\frac{7\\pi}{12}$ est ___.",
           "options": ["$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$","$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$","$\\frac{\\sqrt{2} + \\sqrt{6}}{4}$","$-\\frac{1}{2}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$\\frac{7\\pi}{12}$ est plus grand que $\\frac{\\pi}{2}$ : quel doit être le signe de son cosinus ?",
+            "Vérifie la formule : $\\cos(a + b) = \\cos a\\cos b - \\sin a\\sin b$, avec un signe $-$.",
+            "C'est $\\cos\\frac{2\\pi}{3}$. Utilise plutôt $\\cos(a + b)$ avec $a = \\frac{\\pi}{3}$ et $b = \\frac{\\pi}{4}$."
+          ],
           "explanation": "$\\cos\\frac{\\pi}{3}\\cos\\frac{\\pi}{4} - \\sin\\frac{\\pi}{3}\\sin\\frac{\\pi}{4} = \\frac{1}{2} \\cdot \\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$, négatif car $\\frac{7\\pi}{12} > \\frac{\\pi}{2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q4",
           "type": "true_false",
-          "prompt": "Pour $A$, $B$, $C$ d'affixes $-1 - i$, $2 - 2i$ et $2i$, on a $\\frac{z_B - z_A}{z_C - z_A} = i$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : $\\frac{3 - i}{1 + 3i} = -i$ ; le triangle $ABC$ est rectangle et isocèle en $A$."
+          "prompt": "Les points $A$, $B$ et $C$ d'affixes $1$, $3 + i$ et $2i$ forment un triangle rectangle et isocèle en $A$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\frac{z_B - z_A}{z_C - z_A} = \\frac{2 + i}{-1 + 2i} = -i$. Ce quotient est imaginaire pur et de module $1$ : le triangle est rectangle et isocèle en $A$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q5",
           "type": "mcq",
-          "prompt": "Quel est le centre et le rayon du cercle passant par $A$, $B$, $C$ et $E$ (d'affixes $-1 - i$, $2 - 2i$, $2i$ et $2 + 2i$) ?",
+          "prompt": "Soient $B$ d'affixe $1 + 4i$ et $C$ d'affixe $3 - 2i$. Quels sont le centre et le rayon du cercle de diamètre $[BC]$ ?",
           "options": [
-            "Centre d'affixe $1$ et rayon $\\sqrt{5}$",
-            "Centre d'affixe $0$ et rayon $\\sqrt{5}$",
-            "Centre d'affixe $1$ et rayon $5$",
-            "Centre d'affixe $2$ et rayon $\\sqrt{5}$"
+            "Centre d'affixe $2 + i$ et rayon $\\sqrt{10}$",
+            "Centre d'affixe $2 + i$ et rayon $2\\sqrt{10}$",
+            "Centre d'affixe $1 - 3i$ et rayon $\\sqrt{10}$",
+            "Centre d'affixe $4 + 2i$ et rayon $\\sqrt{10}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cercle a pour diamètre $[BC]$ : son centre est le milieu $I$ de $[BC]$, d'affixe $\\frac{(2 - 2i) + 2i}{2} = 1$, et son rayon est $IC = |-1 + 2i| = \\sqrt{5}$."
+          "wrongHints": [
+            null,
+            "Le centre est bon. Mais $BC$ est le diamètre : que faut-il faire pour avoir le rayon ?",
+            "Le centre est le milieu de $[BC]$ : on fait la demi-somme des affixes, pas la demi-différence.",
+            "Pour le milieu, il reste à diviser la somme des affixes par $2$."
+          ],
+          "explanation": "Le centre est le milieu de $[BC]$ : $\\frac{(1 + 4i) + (3 - 2i)}{2} = 2 + i$. $BC = |2 - 6i| = \\sqrt{40} = 2\\sqrt{10}$, donc le rayon est $\\sqrt{10}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q6",
           "type": "mcq",
-          "prompt": "Si $A = x^2 + y^2$ avec $x, y$ entiers, pourquoi $A^n$ est-il aussi la somme de deux carrés ?",
+          "prompt": "On a $|1 + 2i|^2 = 5$ et $(1 + 2i)^3 = -11 - 2i$. Quelle égalité peut-on en déduire ?",
           "options": [
-            "Parce que $A^n = |z^n|^2 = x_n^2 + y_n^2$ avec $z = x + iy$ et $x_n, y_n$ entiers",
-            "Parce que $A^n = (x^2 + y^2)^n$ se développe",
-            "Parce que $A$ est un carré parfait",
-            "Parce que $n$ est un entier"
+            "$5^3 = 11^2 + 2^2$",
+            "$5^2 = 11^2 + 2^2$",
+            "$5^3 = 11^2 - 2^2$",
+            "$5^3 = (11 + 2)^2$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $z = x + iy$, $A = |z|^2$ et $z^n = x_n + iy_n$ (entiers par récurrence) : $A^n = |z^n|^2 = x_n^2 + y_n^2$."
+          "explanation": "$5^3 = (|1 + 2i|^2)^3 = |(1 + 2i)^3|^2 = (-11)^2 + (-2)^2 = 121 + 4 = 125$ : une puissance d'une somme de deux carrés est encore une somme de deux carrés."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_relier",
