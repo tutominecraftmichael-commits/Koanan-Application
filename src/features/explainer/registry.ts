@@ -61,6 +61,13 @@ const LOADERS: Record<string, Loader> = {
   terminale_d_svt_l03_fonctionnement_muscle_strie_p02: () => import('./lessons/contraction').then((m) => m.contractionExplainer),
   // LMD (fondateur, 2026-12-28 : « commence les animations »)
   lmd_srit_l1_pde_c3_p1: () => import('./lessons/junction').then((m) => m.junctionExplainer),
+  lmd_srit_l1_elecnum_ch3_p2: () => import('./lessons/flipFlops').then((m) => m.flipFlopsExplainer),
+  lmd_srit_l2_filtrage_ch2_p4: () => import('./lessons/bode').then((m) => m.bodeExplainer),
+  lmd_srit_l2_thermo_ch4_p2: () => import('./lessons/carnot').then((m) => m.carnotExplainer),
+  lmd_entd_l1_reseaux_ch2_p1: () => import('./lessons/encapsulation').then((m) => m.encapsulationExplainer),
+  lmd_entd_l1_microeconomie_ch1_p3: () => import('./lessons/market').then((m) => m.marketExplainer),
+  lmd_entd_l1_algo_ch4_p3: () => import('./lessons/searchSort').then((m) => m.searchSortExplainer),
+  lmd_entd_l2_analyse_convexe_ch5_p1: () => import('./lessons/gradient').then((m) => m.gradientExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
