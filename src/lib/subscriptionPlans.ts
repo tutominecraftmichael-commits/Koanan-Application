@@ -214,10 +214,10 @@ export const PRO_OUTSIDE_PROGRAM_NOTICE =
   + 'Beaucoup de notions de maths et de physique-chimie sont les mêmes, mais pas toutes.';
 
 /**
- * KONAN Famille : 4 places KONAN Plus, 20 000 F par mois (prix fixé par le fondateur, 2026-12-28).
+ * KONAN Famille : 4 places KONAN Plus, 10 000 F par mois (prix fixé par le fondateur, 2026-12-28).
  * PAS en vente : le serveur ne connaît pas cette formule tant que le suivi des parents sur WhatsApp n'existe pas.
  */
-export const FAMILY_PLAN = { monthly: 20_000, seats: 4 } as const;
+export const FAMILY_PLAN = { monthly: 10_000, seats: 4 } as const;
 
 /** Formules affichées aux élèves. */
 export const VISIBLE_DISPLAY_PLANS: DisplayPlan[] = DISPLAY_PLANS.filter((p) => p.id !== 'plus' || PLUS_VISIBLE);
