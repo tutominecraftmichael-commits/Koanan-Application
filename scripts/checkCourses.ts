@@ -174,6 +174,7 @@ for (const [grade, topics] of Object.entries(TRIAL_TOPICS)) {
 }
 let nEx = 0;
 let nMatch = 0;
+let nHints = 0;
 const norm = (o: string) => String(o).toLowerCase().replace(/\s+/g, ' ').trim();
 for (const c of seen.values()) {
   for (const p of c.points) {
@@ -221,11 +222,27 @@ for (const c of seen.values()) {
         checkMath(`${w} ${label}`, txt); checkDisplay(`${w} ${label}`, txt);
       }
       checkComputedAnswer(w, raw.prompt, opts, raw.correctAnswerIndex);
+      // Pistes (2026-12-28) : une par réponse fausse, jamais la bonne réponse dedans, même texte dans les deux copies
+      const copy = (p.exercises || []).find((e: any) => e?.id === raw.id);
+      if (copy && JSON.stringify(copy.wrongHints ?? null) !== JSON.stringify(raw.wrongHints ?? null)) problems.push(`PISTES DIFFÉRENTES ENTRE LES DEUX COPIES : ${w}`);
+      if (raw.wrongHints) {
+        const hints: (string | null)[] = raw.wrongHints;
+        if (hints.length !== opts.length) problems.push(`PISTES : ${hints.length} POUR ${opts.length} PROPOSITIONS : ${w}`);
+        const answer = norm(opts[raw.correctAnswerIndex]);
+        hints.forEach((h, i) => {
+          if (i === raw.correctAnswerIndex) { if (h !== null) problems.push(`PISTE SUR LA BONNE RÉPONSE : ${w}`); return; }
+          if (!h?.trim()) { problems.push(`PISTE MANQUANTE : ${w} proposition ${i}`); return; }
+          nHints++;
+          if (norm(h).includes(answer)) problems.push(`LA PISTE DONNE LA RÉPONSE : ${w} proposition ${i}`);
+          checkMath(`${w} piste ${i}`, h); checkDisplay(`${w} piste ${i}`, h);
+          if (shown.wrongHints?.[shown.options!.indexOf(opts[i])] !== h) problems.push(`PISTE MÉLANGÉE AVEC UNE AUTRE PROPOSITION : ${w}`);
+        });
+      }
     }
   }
 }
 
-console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées, ${nTrial} sujets de leçon d'essai trouvés.`);
+console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées, ${nTrial} sujets de leçon d'essai trouvés, ${nHints} pistes contrôlées.`);
 if (problems.length) {
   console.log(`\n${problems.length} problème(s) :\n` + problems.join('\n'));
   process.exit(1);

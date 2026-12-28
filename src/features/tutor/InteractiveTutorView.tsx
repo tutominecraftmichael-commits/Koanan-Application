@@ -23,7 +23,8 @@ import {
   Gamepad2,
   Target,
   Timer,
-  X
+  X,
+  Lightbulb
 } from 'lucide-react';
 import type { TutorContext } from '../../services/tutorApi';
 import type {
@@ -93,6 +94,10 @@ import { CelebrationBurst, COMBO_MIN, CorrectSparks, CountUp, isComboCheer, Less
 const CORRECT_LINES = ['Bien joué !', 'Impeccable !', 'Exact !', 'Bravo !', 'Parfait !', 'Tu gères !'];
 const STREAK_LINES = ['En feu !', 'Inarrêtable !', 'Quelle série !'];
 const WRONG_LINES = ['Presque !', 'Pas tout à fait !', 'Oups, presque !'];
+// Pistes (fondateur 2026-12-28) : une erreur donne d'abord une piste, l'élève réessaie une fois
+const HINT_TITLE = 'Presque ! Une piste :';
+const HINT_FOUND_LINE = 'Voilà, tu l’as trouvé toi-même !';
+const HINT_MISSED_LINE = 'Pas grave, on regarde ensemble.';
 const SECOND_CHANCE_LINES = ['Pas grave, on la refait ensemble !', 'Allez, celle-là tu l’as !', 'Cette fois, c’est la bonne !'];
 /** Durée en « 1:35 » (carte « Vitesse » du bilan). */
 const formatMinSec = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, Math.round(s)) % 60).padStart(2, '0')}`;
@@ -471,6 +476,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    * (toutes les paires restaient reliées, plus rien à toucher) et l'élève restait bloqué.
    */
   const [attemptNonce, setAttemptNonce] = useState<number>(0);
+  /**
+   * Piste après la PREMIÈRE erreur (fondateur 2026-12-28) : l'élève lit une piste liée à la réponse choisie et réessaie
+   * une fois. `key` : la question concernée (dès qu'elle change, la piste ne compte plus). `open` : bandeau affiché.
+   */
+  const [hintTry, setHintTry] = useState<{ key: string; pick: number; hint: string; open: boolean } | null>(null);
   // Affichage de la justification à la demande (bouton "Pourquoi ?") sur bonne réponse
   const [, setShowExplanation] = useState<boolean>(false);
 
@@ -686,6 +696,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    */
   const startLearningAt = (fallbackIndex: number, point?: CurriculumPoint, isReviewItem = false) => {
     setTimerStarted(true);
+    setHintTry(null);
     setSelectedOptionIndex(null);
     setIsAnswerChecked(false);
     setIsAnswerCorrect(false);
@@ -833,6 +844,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const isFillWords = activeExercise?.type === 'fill_words' && activeExercise.prompt.includes('___') && (activeExercise.options?.length ?? 0) >= 2;
   const isTrueFalse = activeExercise?.type === 'true_false' && activeExercise.options?.length === 2;
 
+  // Piste de la question affichée (null : pas encore d'erreur, ou question sans piste)
+  const hintKey = `${phase}-${currentPoint?.id}-${activeExercise?.id}-${attemptNonce}`;
+  const activeHint = hintTry?.key === hintKey ? hintTry : null;
+  const hintOpen = Boolean(activeHint?.open);
+
   // Portion du cours progressif associée à l'étape active
   const activeCourseSlice: ProgressiveCourseSlice | null = useMemo(() => {
     if (phase === 'warmup') {
@@ -876,7 +892,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   // Sélection d'une option de réponse (mise à jour d'état immédiate garantie à 100%)
   const handleSelectOption = (idx: number) => {
-    if (isAnswerChecked) return;
+    if (isAnswerChecked || hintOpen || idx === activeHint?.pick) return;
     setSelectedOptionIndex(idx);
     try {
       // « Pop » rond quand on touche une réponse (fondateur 2026-12-26)
@@ -888,8 +904,32 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   // Vérification de la réponse (QCM)
   const handleVerifyAnswer = () => {
-    if (selectedOptionIndex === null || !activeExercise) return;
-    applyAnswerResult(Number(selectedOptionIndex) === Number(activeExercise.correctAnswerIndex), activeExercise.options?.[selectedOptionIndex]);
+    if (selectedOptionIndex === null || !activeExercise || hintOpen) return;
+    const isCorrect = Number(selectedOptionIndex) === Number(activeExercise.correctAnswerIndex);
+    const wrongPick = activeExercise.options?.[selectedOptionIndex];
+    if (activeHint) {
+      // Deuxième essai. Trouvé : la faute compte une fois, la question n'est pas refaite en fin de leçon.
+      // Raté : correction habituelle (la faute est comptée là-bas, une seule fois elle aussi).
+      if (isCorrect) setMistakeCount(prev => prev + 1);
+      applyAnswerResult(isCorrect, isCorrect ? activeExercise.options?.[activeHint.pick] : wrongPick, isCorrect ? 1 : 0);
+      return;
+    }
+    const hint = !isCorrect && phase === 'learning' ? activeExercise.wrongHints?.[selectedOptionIndex] : null;
+    if (hint) {
+      setHintTry({ key: hintKey, pick: selectedOptionIndex, hint, open: true });
+      setCorrectStreak(0);
+      buzz([80, 50, 80]);
+      try { soundFX.playWrong(); } catch { /* le son ne bloque jamais la leçon */ }
+      return;
+    }
+    applyAnswerResult(isCorrect, wrongPick);
+  };
+
+  /** « Je réessaie » : la réponse fausse reste barrée, les autres sont de nouveau à choisir. */
+  const handleRetryAfterHint = () => {
+    try { soundFX.playClick(); } catch { /* idem */ }
+    setSelectedOptionIndex(null);
+    setHintTry(prev => (prev ? { ...prev, open: false } : prev));
   };
 
   /**
@@ -908,7 +948,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     applyAnswerResult(true, undefined, mistakes);
   };
 
-  /** `matchMistakes` : « Relier » réussi après ce nombre de liaisons fausses (déjà comptées comme erreurs). */
+  /**
+   * `matchMistakes` : fautes faites avant de réussir (liaisons fausses de « Relier », ou erreur suivie d'une piste),
+   * déjà comptées comme erreurs.
+   */
   const applyAnswerResult = (isCorrect: boolean, wrongPick?: string, matchMistakes = 0) => {
     if (!activeExercise) return;
     const clean = isCorrect && matchMistakes === 0;
@@ -931,7 +974,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       // Mémoire des erreurs : question, chapitre et réponse fausse choisie
       const details = {
         prompt: activeExercise.prompt,
-        wrongAnswer: clean ? undefined : matchMistakes > 0 ? `${matchMistakes} liaison(s) fausse(s)` : wrongPick,
+        wrongAnswer: clean ? undefined : matchMistakes > 0 && !wrongPick ? `${matchMistakes} liaison(s) fausse(s)` : wrongPick,
         source: 'cours' as const,
       };
       // « Relier » corrigé sur place : la question reviendra quand même en révision (pas sue du premier coup)
@@ -2551,10 +2594,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Fondateur 2026-12-26 (« fais-les bouger ») : saut à chaque bonne réponse, fête avec étincelles à 5, 10, 15
                 d'affilée, petite mine penchée et bienveillante sur une erreur ; un mot à mi-parcours. Calme au repos. */}
             <KonanSays
-              pose={!isAnswerChecked ? 'notes' : isAnswerCorrect ? (isComboCheer(correctStreak) ? 'jump' : 'done') : 'encourage'}
+              pose={hintOpen ? 'encourage' : !isAnswerChecked ? 'notes' : isAnswerCorrect ? (isComboCheer(correctStreak) ? 'jump' : 'done') : 'encourage'}
               size={screenShape === 'flat' ? 50 : 76}
-              react={!isAnswerChecked ? null : isAnswerCorrect ? (isComboCheer(correctStreak) ? 'cheer' : 'hop') : 'nod'}
-              reactKey={totalExercisesAnswered}
+              react={hintOpen ? 'nod' : !isAnswerChecked ? null : isAnswerCorrect ? (isComboCheer(correctStreak) ? 'cheer' : 'hop') : 'nod'}
+              reactKey={`${totalExercisesAnswered}${hintOpen ? '-piste' : ''}`}
               cheer={phase === 'learning' && !isAnswerChecked && totalSteps >= 4 && activeStepIndex === Math.floor(totalSteps / 2) ? 'Déjà la moitié, continue !' : null}
             >
               <p className="text-[17px] leading-relaxed font-semibold text-slate-900 dark:text-white flat:text-[15.5px] flat:leading-snug">
@@ -2572,7 +2615,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               const picked = selectedOptionIndex !== null ? activeExercise.options![selectedOptionIndex] : null;
               const slotTone = !picked
                 ? 'border-dashed border-slate-300 dark:border-white/25 text-transparent'
-                : isAnswerChecked
+                : isAnswerChecked || hintOpen
                   ? (isAnswerCorrect ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-400/15 dark:text-emerald-200' : 'border-orange-400 bg-orange-50 text-orange-800 dark:bg-orange-400/15 dark:text-orange-200 line-through')
                   : 'border-blue-600 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100';
               return (
@@ -2588,8 +2631,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     {activeExercise.options!.map((opt, oIdx) => {
                       const isSelected = selectedOptionIndex === oIdx;
                       const isRight = isAnswerChecked && oIdx === activeExercise.correctAnswerIndex;
+                      const struck = oIdx === activeHint?.pick;
                       const tone = isRight
                         ? 'k-tile-ok'
+                        : struck
+                        ? 'k-tile k-tile-off line-through'
                         : isSelected
                           ? 'k-tile-used'
                           : 'k-tile';
@@ -2599,7 +2645,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                           type="button"
                           role="radio"
                           aria-checked={isSelected}
-                          disabled={isAnswerChecked}
+                          disabled={isAnswerChecked || hintOpen || struck}
                           onClick={() => handleSelectOption(oIdx)}
                           className={`min-h-[46px] rounded-xl px-4 py-2 text-[15.5px] font-semibold cursor-pointer disabled:cursor-default select-none touch-manipulation ${tone}`}
                         >
@@ -2673,12 +2719,16 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   const isSelected = selectedOptionIndex === oIdx;
                   const letter = String.fromCharCode(65 + oIdx);
                   const isRight = isAnswerChecked && oIdx === activeExercise.correctAnswerIndex;
-                  const isWrongPick = isAnswerChecked && isSelected && !isAnswerCorrect;
+                  const isWrongPick = isSelected && (hintOpen || (isAnswerChecked && !isAnswerCorrect));
+                  // Déjà essayée avant la piste : barrée, on ne peut plus la choisir
+                  const struck = !hintOpen && oIdx === activeHint?.pick;
                   // Design « aube » (lot 2) : tuiles à relief façon Duolingo (bleu choisi, vert juste, orange faux)
                   const tile = isRight
                     ? 'k-tile-ok font-semibold'
                     : isWrongPick
                     ? 'k-tile-bad font-semibold'
+                    : struck
+                    ? 'k-tile k-tile-off line-through'
                     : isAnswerChecked
                     ? 'k-tile k-tile-off'
                     : isSelected
@@ -2697,12 +2747,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       type="button"
                       role="radio"
                       aria-checked={isSelected}
-                      disabled={isAnswerChecked}
+                      disabled={isAnswerChecked || hintOpen || struck}
                       onClick={() => handleSelectOption(oIdx)}
                       className={`w-full min-h-[54px] flex items-center gap-3 px-3.5 py-3 flat:min-h-[42px] flat:py-1 flat:text-[14.5px] rounded-2xl text-left text-[15.5px] cursor-pointer disabled:cursor-default select-none touch-manipulation ${tile}`}
                     >
                       <span className={`w-8 h-8 rounded-xl border font-display text-[14px] font-black flex items-center justify-center shrink-0 pointer-events-none ${key}`}>
-                        {isRight ? <CheckCircle2 className="w-4 h-4 stroke-[2.5]" /> : letter}
+                        {isRight ? <CheckCircle2 className="w-4 h-4 stroke-[2.5]" /> : struck ? <X className="w-4 h-4" strokeWidth={3} /> : letter}
                       </span>
                       <span className="leading-snug min-w-0 pointer-events-none"><MathRenderer text={opt} /></span>
                     </button>
@@ -2711,8 +2761,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               </div>
             )}
 
+            {/* La piste reste sous les yeux pendant le deuxième essai */}
+            {activeHint && !hintOpen && !isAnswerChecked && (
+              <p className="rounded-2xl border-2 border-amber-300 bg-[#FFF8DB] px-3.5 py-2.5 text-[14.5px] leading-relaxed text-amber-950 dark:border-amber-400/40 dark:bg-[#2B2208] dark:text-amber-50 flat:py-1.5 flat:text-[13.5px] flat:leading-snug">
+                <span className="font-extrabold">Piste : </span><MathRenderer text={activeHint.hint} />
+              </p>
+            )}
+
             {/* Bouton « Vérifier » (avant la réponse) — « Relier » se vérifie tout seul quand tout est relié */}
-            {!isAnswerChecked && !isMatchExercise && (
+            {!isAnswerChecked && !hintOpen && !isMatchExercise && (
               <button
                 type="button"
                 disabled={selectedOptionIndex === null}
@@ -2730,12 +2787,39 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               </button>
             )}
 
-            {!isAnswerChecked && !isMatchExercise && selectedOptionIndex !== null && <div aria-hidden="true" className="hidden h-12 flat:block" />}
+            {!isAnswerChecked && !hintOpen && !isMatchExercise && selectedOptionIndex !== null && <div aria-hidden="true" className="hidden h-12 flat:block" />}
 
             {/* Après la réponse : place réservée pour le bandeau du bas */}
-            {isAnswerChecked && <div aria-hidden="true" className="h-64 duo:h-40" />}
+            {(isAnswerChecked || hintOpen) && <div aria-hidden="true" className="h-64 duo:h-40" />}
             </div>
           </div>
+
+          {/* Première erreur : une piste (jaune), pas la réponse. Même place et mêmes tailles que la correction. */}
+          {hintOpen && activeHint && (
+            <div
+              role="status"
+              className="k-sheet-up fixed inset-x-0 bottom-0 z-[60] rounded-t-[26px] border-t-2 border-amber-300 bg-[#FFF8DB] shadow-[0_-12px_32px_rgba(15,23,42,0.12)] dark:border-amber-400/40 dark:bg-[#2B2208]"
+            >
+              <div className="max-w-2xl mx-auto px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] space-y-3 duo:grid duo:max-w-6xl duo:grid-cols-[minmax(0,1fr)_minmax(210px,300px)] duo:items-center duo:gap-x-6 duo:space-y-0 flat:pb-[max(0.6rem,env(safe-area-inset-bottom))] flat:pt-2">
+                <div className="flex items-center gap-2.5">
+                  <span className="k-pop flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-amber-400 text-amber-950" aria-hidden="true">
+                    <Lightbulb className="h-5 w-5" strokeWidth={2.6} />
+                  </span>
+                  <p className="font-display text-[21px] font-black text-amber-900 dark:text-amber-200">{HINT_TITLE}</p>
+                </div>
+                <div className="max-h-44 overflow-y-auto pb-1.5 text-[15px] leading-relaxed text-amber-950 dark:text-amber-50 duo:col-start-1 duo:row-start-2 duo:mt-2 flat:mt-1 flat:max-h-[30vh] flat:leading-snug">
+                  <MathRenderer text={activeHint.hint} />
+                </div>
+                <button
+                  type="button"
+                  onClick={handleRetryAfterHint}
+                  className="k-btn select-none duo:col-start-2 duo:row-start-1 duo:row-end-3"
+                >
+                  Je réessaie
+                </button>
+              </div>
+            </div>
+          )}
 
           {/* Correction en bas de l'écran : bordure verte si juste, orange sinon ; des mots variés et encourageants */}
           {isAnswerChecked && (() => {
@@ -2774,6 +2858,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       {(() => {
                         const seed = totalExercisesAnswered + activeStepIndex;
                         if (fixedMatch) return 'Tout est relié !';
+                        if (activeHint) return isAnswerCorrect ? HINT_FOUND_LINE : HINT_MISSED_LINE;
                         if (!isAnswerCorrect) return WRONG_LINES[seed % WRONG_LINES.length];
                         if (phase === 'catchup') return 'Bien rattrapé !';
                         if (correctStreak >= COMBO_MIN) return STREAK_LINES[seed % STREAK_LINES.length];

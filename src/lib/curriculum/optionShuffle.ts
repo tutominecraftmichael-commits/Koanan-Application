@@ -57,5 +57,7 @@ export function shuffleExerciseOptions(exercise: InteractiveExercise): Interacti
     ...exercise,
     options: order.map(i => options[i]),
     correctAnswerIndex: order.indexOf(correct),
+    // Les pistes suivent leur proposition
+    ...(exercise.wrongHints ? { wrongHints: order.map(i => exercise.wrongHints![i] ?? null) } : {}),
   };
 }
