@@ -83,15 +83,15 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q3",
             "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\left(4 + \\frac{2}{x^2+1}\\right)$ ?",
+            "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\left(9 - \\frac{5}{x^2+3}\\right)$ ?",
             "options": [
               "$0$",
-              "$2$",
               "$4$",
-              "$+\\infty$"
+              "$9$",
+              "$-\\infty$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Quand $x$ tend vers $+\\infty$, $\\frac{2}{x^2+1}$ tend vers $0$, donc $4 + \\frac{2}{x^2+1}$ tend vers $4$."
+            "explanation": "Quand $x$ tend vers $+\\infty$, $\\frac{5}{x^2+3}$ tend vers $0$, donc $9 - \\frac{5}{x^2+3}$ tend vers $9$."
           }
         },
         {
@@ -104,10 +104,13 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q4",
             "type": "true_false",
-            "prompt": "On a $\\lim_{x \\to +\\infty} \\sqrt{4 + \\frac{2}{x^2+1}} = 2$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "On a $\\lim_{x \\to +\\infty} \\sqrt{25 - \\frac{4}{x+1}} = 5$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : l'intérieur tend vers $4$ et $\\sqrt{4} = 2$."
+            "explanation": "Vrai : l'intérieur tend vers $25$ et $\\sqrt{25} = 5$."
           }
         },
         {
@@ -120,10 +123,21 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q5",
             "type": "fill_words",
-            "prompt": "La limite de $\\frac{\\sin(2x)}{x}$ quand $x$ tend vers $0$ vaut ___.",
-            "options": ["$2$","$1$","$0$","$+\\infty$"],
+            "prompt": "La limite de $\\frac{\\sin(5x)}{3x}$ quand $x$ tend vers $0$ vaut ___.",
+            "options": [
+              "$\\frac{5}{3}$",
+              "$1$",
+              "$0$",
+              "$\\frac{3}{5}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{\\sin(2x)}{x} = 2 \\times \\frac{\\sin(2x)}{2x}$ et $\\frac{\\sin u}{u} \\to 1$."
+            "wrongHints": [
+              null,
+              "$\\frac{\\sin u}{u}$ tend vers $1$, mais il faut le même $u$ en haut et en bas. Ici $u = 5x$ : comment faire apparaître $5x$ en bas ?",
+              "Le haut et le bas tendent tous les deux vers $0$ : on ne peut pas conclure tout de suite. Fais apparaître $\\frac{\\sin(5x)}{5x}$.",
+              "Tu y es presque : refais l'écriture $\\frac{\\sin(5x)}{3x} = \\dots \\times \\frac{\\sin(5x)}{5x}$. Quel nombre faut-il devant ?"
+            ],
+            "explanation": "$\\frac{\\sin(5x)}{3x} = \\frac{5}{3} \\times \\frac{\\sin(5x)}{5x}$ et $\\frac{\\sin u}{u} \\to 1$ quand $u \\to 0$."
           }
         },
         {
@@ -136,15 +150,21 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q6",
             "type": "mcq",
-            "prompt": "Soit $f$ une fonction continue sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$, avec $\\lim_{x \\to -\\infty} f(x) = -2$, $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $\\lim_{x \\to -\\infty} f(x^2)$ ?",
+            "prompt": "Soit $f$ une fonction continue sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = -4$ et $\\lim_{x \\to +\\infty} f(x) = 6$. Que vaut $\\lim_{x \\to +\\infty} f\\left(\\frac{1}{x}\\right)$ ?",
             "options": [
-              "$-2$",
+              "$6$",
               "$0$",
-              "$1$",
-              "$5$"
+              "$-4$",
+              "$+\\infty$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Quand $x$ tend vers $-\\infty$, $x^2$ tend vers $+\\infty$ et $f$ tend vers $1$ en $+\\infty$ : par composition, la limite vaut $1$."
+            "wrongHints": [
+              "$6$ est la limite de $f(x)$ en $+\\infty$. Mais ici, on calcule $f$ en $\\frac{1}{x}$ : vers quoi tend $\\frac{1}{x}$ ?",
+              "$\\frac{1}{x}$ tend bien vers $0$. Il reste à chercher ce que fait $f$ près de $0$.",
+              null,
+              "Commence par l'intérieur : vers quoi tend $\\frac{1}{x}$ quand $x$ tend vers $+\\infty$ ?"
+            ],
+            "explanation": "Quand $x$ tend vers $+\\infty$, $\\frac{1}{x}$ tend vers $0$ par valeurs positives, et $f$ tend vers $-4$ en $0^+$ : par composition, la limite vaut $-4$."
           }
         },
         {
@@ -200,44 +220,64 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q3",
           "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\left(4 + \\frac{2}{x^2+1}\\right)$ ?",
+          "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\left(9 - \\frac{5}{x^2+3}\\right)$ ?",
           "options": [
             "$0$",
-            "$2$",
             "$4$",
-            "$+\\infty$"
+            "$9$",
+            "$-\\infty$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Quand $x$ tend vers $+\\infty$, $\\frac{2}{x^2+1}$ tend vers $0$, donc $4 + \\frac{2}{x^2+1}$ tend vers $4$."
+          "explanation": "Quand $x$ tend vers $+\\infty$, $\\frac{5}{x^2+3}$ tend vers $0$, donc $9 - \\frac{5}{x^2+3}$ tend vers $9$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q4",
           "type": "true_false",
-          "prompt": "On a $\\lim_{x \\to +\\infty} \\sqrt{4 + \\frac{2}{x^2+1}} = 2$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "On a $\\lim_{x \\to +\\infty} \\sqrt{25 - \\frac{4}{x+1}} = 5$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : l'intérieur tend vers $4$ et $\\sqrt{4} = 2$."
+          "explanation": "Vrai : l'intérieur tend vers $25$ et $\\sqrt{25} = 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q5",
           "type": "fill_words",
-          "prompt": "La limite de $\\frac{\\sin(2x)}{x}$ quand $x$ tend vers $0$ vaut ___.",
-          "options": ["$2$","$1$","$0$","$+\\infty$"],
+          "prompt": "La limite de $\\frac{\\sin(5x)}{3x}$ quand $x$ tend vers $0$ vaut ___.",
+          "options": [
+            "$\\frac{5}{3}$",
+            "$1$",
+            "$0$",
+            "$\\frac{3}{5}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{\\sin(2x)}{x} = 2 \\times \\frac{\\sin(2x)}{2x}$ et $\\frac{\\sin u}{u} \\to 1$."
+          "wrongHints": [
+            null,
+            "$\\frac{\\sin u}{u}$ tend vers $1$, mais il faut le même $u$ en haut et en bas. Ici $u = 5x$ : comment faire apparaître $5x$ en bas ?",
+            "Le haut et le bas tendent tous les deux vers $0$ : on ne peut pas conclure tout de suite. Fais apparaître $\\frac{\\sin(5x)}{5x}$.",
+            "Tu y es presque : refais l'écriture $\\frac{\\sin(5x)}{3x} = \\dots \\times \\frac{\\sin(5x)}{5x}$. Quel nombre faut-il devant ?"
+          ],
+          "explanation": "$\\frac{\\sin(5x)}{3x} = \\frac{5}{3} \\times \\frac{\\sin(5x)}{5x}$ et $\\frac{\\sin u}{u} \\to 1$ quand $u \\to 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q6",
           "type": "mcq",
-          "prompt": "Soit $f$ une fonction continue sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$, avec $\\lim_{x \\to -\\infty} f(x) = -2$, $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $\\lim_{x \\to -\\infty} f(x^2)$ ?",
+          "prompt": "Soit $f$ une fonction continue sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = -4$ et $\\lim_{x \\to +\\infty} f(x) = 6$. Que vaut $\\lim_{x \\to +\\infty} f\\left(\\frac{1}{x}\\right)$ ?",
           "options": [
-            "$-2$",
+            "$6$",
             "$0$",
-            "$1$",
-            "$5$"
+            "$-4$",
+            "$+\\infty$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Quand $x$ tend vers $-\\infty$, $x^2$ tend vers $+\\infty$ et $f$ tend vers $1$ en $+\\infty$ : par composition, la limite vaut $1$."
+          "wrongHints": [
+            "$6$ est la limite de $f(x)$ en $+\\infty$. Mais ici, on calcule $f$ en $\\frac{1}{x}$ : vers quoi tend $\\frac{1}{x}$ ?",
+            "$\\frac{1}{x}$ tend bien vers $0$. Il reste à chercher ce que fait $f$ près de $0$.",
+            null,
+            "Commence par l'intérieur : vers quoi tend $\\frac{1}{x}$ quand $x$ tend vers $+\\infty$ ?"
+          ],
+          "explanation": "Quand $x$ tend vers $+\\infty$, $\\frac{1}{x}$ tend vers $0$ par valeurs positives, et $f$ tend vers $-4$ en $0^+$ : par composition, la limite vaut $-4$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_relier",
@@ -364,15 +404,21 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q4",
             "type": "mcq",
-            "prompt": "On a $\\lim_{x \\to +\\infty} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} \\frac{f(x)}{x} = 0$. Quelle est la branche parabolique de $(C)$ en $+\\infty$ ?",
+            "prompt": "Pour $f(x) = 3\\sqrt{x} + 1$, quelle branche la courbe $(C)$ admet-elle en $+\\infty$ ?",
             "options": [
-              "Direction $(OI)$",
-              "Direction $(OJ)$",
+              "Branche parabolique de direction $(OI)$",
+              "Branche parabolique de direction $(OJ)$",
               "Asymptote horizontale",
-              "Asymptote oblique"
+              "Asymptote oblique de pente $3$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Quand $f(x)$ tend vers l'infini et $\\frac{f(x)}{x}$ tend vers $0$, la courbe s'aplatit vers l'horizontale : branche parabolique de direction $(OI)$."
+            "wrongHints": [
+              null,
+              "Calcule $\\frac{f(x)}{x} = \\frac{3}{\\sqrt{x}} + \\frac{1}{x}$. Vers quoi tend-il quand $x$ tend vers $+\\infty$ ?",
+              "Pour une asymptote horizontale, $f(x)$ devrait tendre vers un nombre. Vers quoi tend $3\\sqrt{x} + 1$ ?",
+              "Le $3$ multiplie $\\sqrt{x}$, pas $x$. Calcule $\\frac{f(x)}{x}$ et cherche sa limite en $+\\infty$."
+            ],
+            "explanation": "$f(x)$ tend vers $+\\infty$ et $\\frac{f(x)}{x} = \\frac{3}{\\sqrt{x}} + \\frac{1}{x}$ tend vers $0$ : branche parabolique de direction $(OI)$."
           }
         },
         {
@@ -385,10 +431,14 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q5",
             "type": "fill_words",
-            "prompt": "Pour $g(x) = 2x^2 - 2x$, la courbe admet en $+\\infty$ une branche parabolique de direction ___.",
-            "options": ["$(OJ)$","$(OI)$","$y = 2x$"],
+            "prompt": "Pour $g(x) = x^3 - 4x$, la courbe admet en $+\\infty$ une branche parabolique de direction ___.",
+            "options": [
+              "$(OJ)$",
+              "$(OI)$",
+              "$y = -4x$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{g(x)}{x} = 2x - 2 \\to +\\infty$ : direction de l'axe des ordonnées."
+            "explanation": "$g(x) \\to +\\infty$ et $\\frac{g(x)}{x} = x^2 - 4 \\to +\\infty$ : direction de l'axe des ordonnées."
           }
         },
         {
@@ -401,10 +451,13 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q6",
             "type": "true_false",
-            "prompt": "Pour $h(x) = \\frac{2x - 1}{\\sqrt{x}}$, la courbe admet en $+\\infty$ une branche parabolique de direction $(OJ)$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Pour $h(x) = x\\sqrt{x}$, la courbe admet en $+\\infty$ une branche parabolique de direction $(OI)$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : $\\frac{h(x)}{x} = \\frac{2x - 1}{x\\sqrt{x}} \\to 0$, donc la direction est $(OI)$."
+            "explanation": "Faux : $\\frac{h(x)}{x} = \\sqrt{x} \\to +\\infty$, donc la direction est $(OJ)$."
           }
         },
         {
@@ -473,31 +526,44 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q4",
           "type": "mcq",
-          "prompt": "On a $\\lim_{x \\to +\\infty} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} \\frac{f(x)}{x} = 0$. Quelle est la branche parabolique de $(C)$ en $+\\infty$ ?",
+          "prompt": "Pour $f(x) = 3\\sqrt{x} + 1$, quelle branche la courbe $(C)$ admet-elle en $+\\infty$ ?",
           "options": [
-            "Direction $(OI)$",
-            "Direction $(OJ)$",
+            "Branche parabolique de direction $(OI)$",
+            "Branche parabolique de direction $(OJ)$",
             "Asymptote horizontale",
-            "Asymptote oblique"
+            "Asymptote oblique de pente $3$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Quand $f(x)$ tend vers l'infini et $\\frac{f(x)}{x}$ tend vers $0$, la courbe s'aplatit vers l'horizontale : branche parabolique de direction $(OI)$."
+          "wrongHints": [
+            null,
+            "Calcule $\\frac{f(x)}{x} = \\frac{3}{\\sqrt{x}} + \\frac{1}{x}$. Vers quoi tend-il quand $x$ tend vers $+\\infty$ ?",
+            "Pour une asymptote horizontale, $f(x)$ devrait tendre vers un nombre. Vers quoi tend $3\\sqrt{x} + 1$ ?",
+            "Le $3$ multiplie $\\sqrt{x}$, pas $x$. Calcule $\\frac{f(x)}{x}$ et cherche sa limite en $+\\infty$."
+          ],
+          "explanation": "$f(x)$ tend vers $+\\infty$ et $\\frac{f(x)}{x} = \\frac{3}{\\sqrt{x}} + \\frac{1}{x}$ tend vers $0$ : branche parabolique de direction $(OI)$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q5",
           "type": "fill_words",
-          "prompt": "Pour $g(x) = 2x^2 - 2x$, la courbe admet en $+\\infty$ une branche parabolique de direction ___.",
-          "options": ["$(OJ)$","$(OI)$","$y = 2x$"],
+          "prompt": "Pour $g(x) = x^3 - 4x$, la courbe admet en $+\\infty$ une branche parabolique de direction ___.",
+          "options": [
+            "$(OJ)$",
+            "$(OI)$",
+            "$y = -4x$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{g(x)}{x} = 2x - 2 \\to +\\infty$ : direction de l'axe des ordonnées."
+          "explanation": "$g(x) \\to +\\infty$ et $\\frac{g(x)}{x} = x^2 - 4 \\to +\\infty$ : direction de l'axe des ordonnées."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q6",
           "type": "true_false",
-          "prompt": "Pour $h(x) = \\frac{2x - 1}{\\sqrt{x}}$, la courbe admet en $+\\infty$ une branche parabolique de direction $(OJ)$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Pour $h(x) = x\\sqrt{x}$, la courbe admet en $+\\infty$ une branche parabolique de direction $(OI)$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : $\\frac{h(x)}{x} = \\frac{2x - 1}{x\\sqrt{x}} \\to 0$, donc la direction est $(OI)$."
+          "explanation": "Faux : $\\frac{h(x)}{x} = \\sqrt{x} \\to +\\infty$, donc la direction est $(OJ)$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_relier",
@@ -561,15 +627,15 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q1",
             "type": "mcq",
-            "prompt": "Que signifie « $f$ est continue sur l'intervalle $I$ » ?",
+            "prompt": "Sur lequel de ces intervalles la fonction $f(x) = \\frac{x+1}{x-2}$ est-elle continue ?",
             "options": [
-              "$f$ est dérivable sur $I$",
-              "$f$ est continue en tout élément de $I$",
-              "$f$ est monotone sur $I$",
-              "$f$ est bornée sur $I$"
+              "$\\mathbb{R}$",
+              "$]2 ; +\\infty[$",
+              "$[0 ; 5]$",
+              "$]-\\infty ; 3]$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Par définition, $f$ est continue sur $I$ si elle est continue en chaque point de $I$."
+            "explanation": "$f$ est une fonction rationnelle, définie partout sauf en $2$ : elle est continue sur tout intervalle qui ne contient pas $2$. Seul $]2 ; +\\infty[$ convient."
           }
         },
         {
@@ -582,10 +648,14 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q2",
             "type": "fill_words",
-            "prompt": "$f(x) = \\frac{\\sin x}{x}$ ($x \\neq 0$) a pour limite $1$ en $0$. Son prolongement par continuité $g$ vérifie $g(0)$ = ___.",
-            "options": ["$1$","$0$","$-1$"],
+            "prompt": "$f(x) = \\frac{x^2 - 4}{x - 2}$ n'est pas définie en $2$. Son prolongement par continuité $g$ vérifie $g(2)$ = ___.",
+            "options": [
+              "$4$",
+              "$0$",
+              "$2$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "On pose $g(0)$ égal à la limite de $f$ en $0$."
+            "explanation": "Pour $x \\neq 2$, $f(x) = \\frac{(x-2)(x+2)}{x-2} = x + 2$, qui tend vers $4$ en $2$. On pose donc $g(2) = 4$."
           }
         },
         {
@@ -598,10 +668,21 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q3",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = \\frac{x - 9}{\\sqrt{x - 5} - 2}$, la limite de $f$ en $9$ vaut ___.",
-            "options": ["$4$","$0$","$2$","$9$"],
+            "prompt": "Pour $f(x) = \\frac{x - 7}{\\sqrt{x + 2} - 3}$, la limite de $f$ en $7$ vaut ___.",
+            "options": [
+              "$6$",
+              "$0$",
+              "$3$",
+              "$7$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec la quantité conjuguée, $f(x) = \\sqrt{x - 5} + 2$, qui tend vers $2 + 2 = 4$."
+            "wrongHints": [
+              null,
+              "Le haut tend vers $0$, mais le bas aussi : on ne peut pas conclure. Multiplie en haut et en bas par $\\sqrt{x + 2} + 3$.",
+              "Tu as calculé $\\sqrt{7 + 2}$. Après avoir multiplié par la quantité conjuguée, que reste-t-il en entier ?",
+              "$7$, c'est la valeur de $x$. Simplifie d'abord $f(x)$ en multipliant en haut et en bas par $\\sqrt{x + 2} + 3$."
+            ],
+            "explanation": "Avec la quantité conjuguée, $(\\sqrt{x+2} - 3)(\\sqrt{x+2} + 3) = x - 7$, donc $f(x) = \\sqrt{x + 2} + 3$, qui tend vers $3 + 3 = 6$."
           }
         },
         {
@@ -614,15 +695,21 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q4",
             "type": "mcq",
-            "prompt": "Une fonction vérifie $\\lim_{x \\to 0^-} g(x) = 1$ et $\\lim_{x \\to 0^+} g(x) = -1$. Est-elle prolongeable par continuité en $0$ ?",
+            "prompt": "Soit $g(x) = \\frac{x^2 + 3x}{|x|}$ pour $x \\neq 0$. Est-elle prolongeable par continuité en $0$ ?",
             "options": [
-              "Oui, avec $g(0) = 1$",
-              "Oui, avec $g(0) = -1$",
+              "Oui, avec $g(0) = 3$",
+              "Oui, avec $g(0) = -3$",
               "Non, car elle n'admet pas de limite en $0$",
               "Oui, avec $g(0) = 0$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les limites à gauche et à droite sont différentes : $g$ n'admet pas de limite en $0$, donc elle n'est pas prolongeable par continuité en $0$."
+            "wrongHints": [
+              "$3$ est la limite à droite, où $|x| = x$. Que devient $|x|$ quand $x$ est négatif ?",
+              "$-3$ est la limite à gauche, où $|x| = -x$. Regarde aussi ce qui se passe à droite de $0$.",
+              null,
+              "Le haut tend vers $0$, mais le bas aussi. Écris $g(x)$ sans valeur absolue, d'abord pour $x > 0$, puis pour $x < 0$."
+            ],
+            "explanation": "Pour $x > 0$, $g(x) = x + 3$ tend vers $3$ ; pour $x < 0$, $g(x) = -x - 3$ tend vers $-3$. Les deux limites sont différentes : pas de prolongement par continuité en $0$."
           }
         },
         {
@@ -635,10 +722,13 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q5",
             "type": "true_false",
-            "prompt": "La fonction $g(x) = x^3 + \\sin x$ est continue sur $\\mathbb{R}$, comme somme de deux fonctions continues sur $\\mathbb{R}$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "La fonction $h(x) = \\frac{\\cos x}{x^2 + 1}$ est continue sur $\\mathbb{R}$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : $x \\mapsto x^3$ et $\\sin$ sont continues sur $\\mathbb{R}$."
+            "explanation": "Vrai : $\\cos$ et $x \\mapsto x^2 + 1$ sont continues sur $\\mathbb{R}$, et $x^2 + 1$ ne s'annule jamais."
           }
         },
         {
@@ -694,52 +784,76 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q1",
           "type": "mcq",
-          "prompt": "Que signifie « $f$ est continue sur l'intervalle $I$ » ?",
+          "prompt": "Sur lequel de ces intervalles la fonction $f(x) = \\frac{x+1}{x-2}$ est-elle continue ?",
           "options": [
-            "$f$ est dérivable sur $I$",
-            "$f$ est continue en tout élément de $I$",
-            "$f$ est monotone sur $I$",
-            "$f$ est bornée sur $I$"
+            "$\\mathbb{R}$",
+            "$]2 ; +\\infty[$",
+            "$[0 ; 5]$",
+            "$]-\\infty ; 3]$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Par définition, $f$ est continue sur $I$ si elle est continue en chaque point de $I$."
+          "explanation": "$f$ est une fonction rationnelle, définie partout sauf en $2$ : elle est continue sur tout intervalle qui ne contient pas $2$. Seul $]2 ; +\\infty[$ convient."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q2",
           "type": "fill_words",
-          "prompt": "$f(x) = \\frac{\\sin x}{x}$ ($x \\neq 0$) a pour limite $1$ en $0$. Son prolongement par continuité $g$ vérifie $g(0)$ = ___.",
-          "options": ["$1$","$0$","$-1$"],
+          "prompt": "$f(x) = \\frac{x^2 - 4}{x - 2}$ n'est pas définie en $2$. Son prolongement par continuité $g$ vérifie $g(2)$ = ___.",
+          "options": [
+            "$4$",
+            "$0$",
+            "$2$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "On pose $g(0)$ égal à la limite de $f$ en $0$."
+          "explanation": "Pour $x \\neq 2$, $f(x) = \\frac{(x-2)(x+2)}{x-2} = x + 2$, qui tend vers $4$ en $2$. On pose donc $g(2) = 4$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q3",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = \\frac{x - 9}{\\sqrt{x - 5} - 2}$, la limite de $f$ en $9$ vaut ___.",
-          "options": ["$4$","$0$","$2$","$9$"],
+          "prompt": "Pour $f(x) = \\frac{x - 7}{\\sqrt{x + 2} - 3}$, la limite de $f$ en $7$ vaut ___.",
+          "options": [
+            "$6$",
+            "$0$",
+            "$3$",
+            "$7$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec la quantité conjuguée, $f(x) = \\sqrt{x - 5} + 2$, qui tend vers $2 + 2 = 4$."
+          "wrongHints": [
+            null,
+            "Le haut tend vers $0$, mais le bas aussi : on ne peut pas conclure. Multiplie en haut et en bas par $\\sqrt{x + 2} + 3$.",
+            "Tu as calculé $\\sqrt{7 + 2}$. Après avoir multiplié par la quantité conjuguée, que reste-t-il en entier ?",
+            "$7$, c'est la valeur de $x$. Simplifie d'abord $f(x)$ en multipliant en haut et en bas par $\\sqrt{x + 2} + 3$."
+          ],
+          "explanation": "Avec la quantité conjuguée, $(\\sqrt{x+2} - 3)(\\sqrt{x+2} + 3) = x - 7$, donc $f(x) = \\sqrt{x + 2} + 3$, qui tend vers $3 + 3 = 6$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q4",
           "type": "mcq",
-          "prompt": "Une fonction vérifie $\\lim_{x \\to 0^-} g(x) = 1$ et $\\lim_{x \\to 0^+} g(x) = -1$. Est-elle prolongeable par continuité en $0$ ?",
+          "prompt": "Soit $g(x) = \\frac{x^2 + 3x}{|x|}$ pour $x \\neq 0$. Est-elle prolongeable par continuité en $0$ ?",
           "options": [
-            "Oui, avec $g(0) = 1$",
-            "Oui, avec $g(0) = -1$",
+            "Oui, avec $g(0) = 3$",
+            "Oui, avec $g(0) = -3$",
             "Non, car elle n'admet pas de limite en $0$",
             "Oui, avec $g(0) = 0$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les limites à gauche et à droite sont différentes : $g$ n'admet pas de limite en $0$, donc elle n'est pas prolongeable par continuité en $0$."
+          "wrongHints": [
+            "$3$ est la limite à droite, où $|x| = x$. Que devient $|x|$ quand $x$ est négatif ?",
+            "$-3$ est la limite à gauche, où $|x| = -x$. Regarde aussi ce qui se passe à droite de $0$.",
+            null,
+            "Le haut tend vers $0$, mais le bas aussi. Écris $g(x)$ sans valeur absolue, d'abord pour $x > 0$, puis pour $x < 0$."
+          ],
+          "explanation": "Pour $x > 0$, $g(x) = x + 3$ tend vers $3$ ; pour $x < 0$, $g(x) = -x - 3$ tend vers $-3$. Les deux limites sont différentes : pas de prolongement par continuité en $0$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q5",
           "type": "true_false",
-          "prompt": "La fonction $g(x) = x^3 + \\sin x$ est continue sur $\\mathbb{R}$, comme somme de deux fonctions continues sur $\\mathbb{R}$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "La fonction $h(x) = \\frac{\\cos x}{x^2 + 1}$ est continue sur $\\mathbb{R}$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : $x \\mapsto x^3$ et $\\sin$ sont continues sur $\\mathbb{R}$."
+          "explanation": "Vrai : $\\cos$ et $x \\mapsto x^2 + 1$ sont continues sur $\\mathbb{R}$, et $x^2 + 1$ ne s'annule jamais."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q6",
@@ -811,15 +925,15 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q1",
             "type": "mcq",
-            "prompt": "Que peut-on dire de l'image d'un intervalle $I$ par une fonction continue sur $I$ ?",
+            "prompt": "$f$ est continue sur $[0 ; 5]$, avec $f(0) = -2$ et $f(5) = 3$. On ne connaît pas ses variations. De quoi est-on sûr ?",
             "options": [
-              "C'est toujours un segment",
-              "C'est un intervalle ou un singleton",
-              "C'est toujours $\\mathbb{R}$",
-              "C'est un ensemble fini"
+              "$f([0 ; 5]) = [-2 ; 3]$",
+              "$f([0 ; 5])$ est un intervalle qui contient $[-2 ; 3]$",
+              "$f([0 ; 5]) = \\{-2 ; 3\\}$",
+              "$f$ est croissante sur $[0 ; 5]$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'image d'un intervalle par une fonction continue est un intervalle ou un singleton : la continuité empêche les « trous »."
+            "explanation": "L'image d'un intervalle par une fonction continue est un intervalle. Il contient $-2$ et $3$, donc tout $[-2 ; 3]$ ; mais $f$ peut monter plus haut ou descendre plus bas entre $0$ et $5$."
           }
         },
         {
@@ -848,10 +962,13 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q3",
             "type": "true_false",
-            "prompt": "$f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Alors $f(]-\\infty ; -1]) = [-2 ; 5]$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "$f$ est continue et strictement croissante sur $]-\\infty ; 4]$, avec $\\lim_{x \\to -\\infty} f(x) = 0$ et $f(4) = 9$. Alors $f(]-\\infty ; 4]) = [0 ; 9]$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : $-2$ est une limite, jamais atteinte ; l'image est $]-2 ; 5]$."
+            "explanation": "Faux : $0$ est une limite, jamais atteinte ; l'image est $]0 ; 9]$."
           }
         },
         {
@@ -883,6 +1000,12 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
             "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[2 ; 6[$, avec $f(2) = 7$ et $\\lim_{x \\to 6^-} f(x) = -1$. Que vaut $f([2 ; 6[)$ ?",
             "options": ["$[-1 ; 7]$","$]-1 ; 7]$","$[-1 ; 7[$","$]-1 ; 7[$"],
             "correctAnswerIndex": 1,
+            "wrongHints": [
+              "$-1$ est une limite quand $x$ tend vers $6$, et $6$ n'est pas dans l'intervalle. Cette valeur est-elle atteinte ?",
+              null,
+              "Regarde chaque borne : $f(2) = 7$ est une vraie valeur, alors que $-1$ est seulement une limite. Laquelle est atteinte ?",
+              "$2$ appartient à l'intervalle $[2 ; 6[$. La valeur $f(2) = 7$ est-elle atteinte ?"
+            ],
             "explanation": "Pour une fonction décroissante, $f([2 ; 6[) = ]\\lim_{x \\to 6^-} f(x) ; f(2)] = ]-1 ; 7]$ : la borne fermée $2$ donne la borne fermée $7$, la borne ouverte $6$ donne la borne ouverte $-1$."
           }
         },
@@ -896,15 +1019,15 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q6",
             "type": "mcq",
-            "prompt": "Que vaut l'image de l'intervalle $]-\\pi ; \\pi]$ par la fonction cosinus ?",
+            "prompt": "Que vaut l'image de l'intervalle $]0 ; \\pi[$ par la fonction sinus ?",
             "options": [
-              "$[-1 ; 1]$",
-              "$]-1 ; 1[$",
-              "$[-1 ; 1[$",
-              "$]0 ; 1]$"
+              "$]0 ; 1]$",
+              "$[0 ; 1]$",
+              "$]0 ; 1[$",
+              "$[-1 ; 1]$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cosinus est continu sur $]-\\pi ; \\pi]$, il prend toutes les valeurs entre $-1$ et $1$, et les deux bornes sont atteintes ($\\cos(\\pi) = -1$, $\\cos(0) = 1$) : l'image est $[-1 ; 1]$."
+            "explanation": "Sur $]0 ; \\pi[$, $\\sin x$ est strictement positif. Il s'approche de $0$ aux bornes sans l'atteindre, et il vaut $1$ en $\\frac{\\pi}{2}$ : l'image est $]0 ; 1]$."
           }
         },
         {
@@ -944,15 +1067,15 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q1",
           "type": "mcq",
-          "prompt": "Que peut-on dire de l'image d'un intervalle $I$ par une fonction continue sur $I$ ?",
+          "prompt": "$f$ est continue sur $[0 ; 5]$, avec $f(0) = -2$ et $f(5) = 3$. On ne connaît pas ses variations. De quoi est-on sûr ?",
           "options": [
-            "C'est toujours un segment",
-            "C'est un intervalle ou un singleton",
-            "C'est toujours $\\mathbb{R}$",
-            "C'est un ensemble fini"
+            "$f([0 ; 5]) = [-2 ; 3]$",
+            "$f([0 ; 5])$ est un intervalle qui contient $[-2 ; 3]$",
+            "$f([0 ; 5]) = \\{-2 ; 3\\}$",
+            "$f$ est croissante sur $[0 ; 5]$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'image d'un intervalle par une fonction continue est un intervalle ou un singleton : la continuité empêche les « trous »."
+          "explanation": "L'image d'un intervalle par une fonction continue est un intervalle. Il contient $-2$ et $3$, donc tout $[-2 ; 3]$ ; mais $f$ peut monter plus haut ou descendre plus bas entre $0$ et $5$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q2",
@@ -965,10 +1088,13 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q3",
           "type": "true_false",
-          "prompt": "$f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Alors $f(]-\\infty ; -1]) = [-2 ; 5]$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "$f$ est continue et strictement croissante sur $]-\\infty ; 4]$, avec $\\lim_{x \\to -\\infty} f(x) = 0$ et $f(4) = 9$. Alors $f(]-\\infty ; 4]) = [0 ; 9]$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : $-2$ est une limite, jamais atteinte ; l'image est $]-2 ; 5]$."
+          "explanation": "Faux : $0$ est une limite, jamais atteinte ; l'image est $]0 ; 9]$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q4",
@@ -984,20 +1110,26 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[2 ; 6[$, avec $f(2) = 7$ et $\\lim_{x \\to 6^-} f(x) = -1$. Que vaut $f([2 ; 6[)$ ?",
           "options": ["$[-1 ; 7]$","$]-1 ; 7]$","$[-1 ; 7[$","$]-1 ; 7[$"],
           "correctAnswerIndex": 1,
+          "wrongHints": [
+            "$-1$ est une limite quand $x$ tend vers $6$, et $6$ n'est pas dans l'intervalle. Cette valeur est-elle atteinte ?",
+            null,
+            "Regarde chaque borne : $f(2) = 7$ est une vraie valeur, alors que $-1$ est seulement une limite. Laquelle est atteinte ?",
+            "$2$ appartient à l'intervalle $[2 ; 6[$. La valeur $f(2) = 7$ est-elle atteinte ?"
+          ],
           "explanation": "Pour une fonction décroissante, $f([2 ; 6[) = ]\\lim_{x \\to 6^-} f(x) ; f(2)] = ]-1 ; 7]$ : la borne fermée $2$ donne la borne fermée $7$, la borne ouverte $6$ donne la borne ouverte $-1$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q6",
           "type": "mcq",
-          "prompt": "Que vaut l'image de l'intervalle $]-\\pi ; \\pi]$ par la fonction cosinus ?",
+          "prompt": "Que vaut l'image de l'intervalle $]0 ; \\pi[$ par la fonction sinus ?",
           "options": [
-            "$[-1 ; 1]$",
-            "$]-1 ; 1[$",
-            "$[-1 ; 1[$",
-            "$]0 ; 1]$"
+            "$]0 ; 1]$",
+            "$[0 ; 1]$",
+            "$]0 ; 1[$",
+            "$[-1 ; 1]$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cosinus est continu sur $]-\\pi ; \\pi]$, il prend toutes les valeurs entre $-1$ et $1$, et les deux bornes sont atteintes ($\\cos(\\pi) = -1$, $\\cos(0) = 1$) : l'image est $[-1 ; 1]$."
+          "explanation": "Sur $]0 ; \\pi[$, $\\sin x$ est strictement positif. Il s'approche de $0$ aux bornes sans l'atteindre, et il vaut $1$ en $\\frac{\\pi}{2}$ : l'image est $]0 ; 1]$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_relier",
@@ -1085,6 +1217,12 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
             "prompt": "La fonction $g(x) = -x^2 + 4x + 1$ est une bijection de $[2 ; 5]$ sur $[-4 ; 5]$. Que vaut sa réciproque $g^{-1}(x)$ ?",
             "options": ["$2 + \\sqrt{5-x}$","$2 - \\sqrt{5-x}$","$-2 + \\sqrt{5-x}$","$\\sqrt{5-x}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Le calcul est bon, mais il reste un choix de signe. $g^{-1}(x)$ doit être dans $[2 ; 5]$ : est-ce le cas ici ?",
+              "Vérifie la forme canonique : $-x^2 + 4x + 1 = 5 - (x - 2)^2$. Quand on isole $x$, que devient le $-2$ ?",
+              "$\\sqrt{5 - y}$, c'est $x - 2$. Il reste à isoler $x$."
+            ],
             "explanation": "$g(x) = 5 - (x - 2)^2$. On résout $y = 5 - (x-2)^2$ avec $x - 2 \\geq 0$ : $x = 2 + \\sqrt{5-y}$, donc $g^{-1}(x) = 2 + \\sqrt{5-x}$."
           }
         },
@@ -1098,15 +1236,15 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q3",
             "type": "mcq",
-            "prompt": "Que dit le théorème des valeurs intermédiaires pour une fonction $f$ continue sur $[a ; b]$ ?",
+            "prompt": "$f$ est continue sur $[2 ; 6]$, avec $f(2) = -1$ et $f(6) = 4$. Quelle équation a forcément une solution dans $[2 ; 6]$ ?",
             "options": [
-              "$f$ est dérivable sur $[a ; b]$",
-              "Tout $m$ entre $f(a)$ et $f(b)$ est atteint par $f$",
-              "$f$ est monotone sur $[a ; b]$",
-              "$f$ s'annule sur $[a ; b]$"
+              "$f(x) = 5$",
+              "$f(x) = 3$",
+              "$f(x) = -2$",
+              "$f(x) = 10$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le TVI affirme que tout nombre $m$ compris entre $f(a)$ et $f(b)$ est l'image d'au moins un $x$ entre $a$ et $b$."
+            "explanation": "D'après le théorème des valeurs intermédiaires, $f$ prend toutes les valeurs comprises entre $-1$ et $4$. Parmi les nombres proposés, seul $3$ est entre $-1$ et $4$."
           }
         },
         {
@@ -1119,10 +1257,13 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q4",
             "type": "true_false",
-            "prompt": "$f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$, avec $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ n'a aucune solution.",
-            "options": ["Vrai","Faux"],
+            "prompt": "$f$ est continue et strictement croissante sur $[0 ; +\\infty[$, avec $f([0 ; +\\infty[) = [2 ; 7[$. L'équation $f(x) = 7$ n'a aucune solution.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : $13$ n'appartient pas à l'image $]-\\infty ; 5]$."
+            "explanation": "Vrai : $7$ n'appartient pas à l'image $[2 ; 7[$, car la borne $7$ est ouverte."
           }
         },
         {
@@ -1135,10 +1276,19 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q5",
             "type": "fill_words",
-            "prompt": "$f(x) = 2x^3 + 3x - 1$ est continue et strictement croissante sur $[0 ; 1]$, avec $f(0) = -1$ et $f(1) = 4$. Dans $]0 ; 1[$, le nombre de solutions de $f(x) = 0$ est ___.",
-            "options": ["$1$","$0$","$2$"],
-            "correctAnswerIndex": 0,
-            "explanation": "$0$ est entre $-1$ et $4$ (valeurs intermédiaires), et la stricte monotonie donne l'unicité."
+            "prompt": "$f(x) = x^3 + x + 4$ est continue et strictement croissante sur $[0 ; 1]$, avec $f(0) = 4$ et $f(1) = 6$. Dans $]0 ; 1[$, le nombre de solutions de $f(x) = 0$ est ___.",
+            "options": [
+              "$1$",
+              "$0$",
+              "$2$"
+            ],
+            "correctAnswerIndex": 1,
+            "wrongHints": [
+              "Pour avoir une solution, il faut que la valeur cherchée soit comprise entre $f(0) = 4$ et $f(1) = 6$. Est-ce le cas ici ?",
+              null,
+              "Une fonction strictement croissante ne prend jamais deux fois la même valeur. Regarde aussi si la valeur cherchée est comprise entre $f(0) = 4$ et $f(1) = 6$."
+            ],
+            "explanation": "$f([0 ; 1]) = [4 ; 6]$ et $0$ n'y est pas : l'équation $f(x) = 0$ n'a pas de solution dans $]0 ; 1[$."
           }
         },
         {
@@ -1205,36 +1355,54 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "prompt": "La fonction $g(x) = -x^2 + 4x + 1$ est une bijection de $[2 ; 5]$ sur $[-4 ; 5]$. Que vaut sa réciproque $g^{-1}(x)$ ?",
           "options": ["$2 + \\sqrt{5-x}$","$2 - \\sqrt{5-x}$","$-2 + \\sqrt{5-x}$","$\\sqrt{5-x}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Le calcul est bon, mais il reste un choix de signe. $g^{-1}(x)$ doit être dans $[2 ; 5]$ : est-ce le cas ici ?",
+            "Vérifie la forme canonique : $-x^2 + 4x + 1 = 5 - (x - 2)^2$. Quand on isole $x$, que devient le $-2$ ?",
+            "$\\sqrt{5 - y}$, c'est $x - 2$. Il reste à isoler $x$."
+          ],
           "explanation": "$g(x) = 5 - (x - 2)^2$. On résout $y = 5 - (x-2)^2$ avec $x - 2 \\geq 0$ : $x = 2 + \\sqrt{5-y}$, donc $g^{-1}(x) = 2 + \\sqrt{5-x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q3",
           "type": "mcq",
-          "prompt": "Que dit le théorème des valeurs intermédiaires pour une fonction $f$ continue sur $[a ; b]$ ?",
+          "prompt": "$f$ est continue sur $[2 ; 6]$, avec $f(2) = -1$ et $f(6) = 4$. Quelle équation a forcément une solution dans $[2 ; 6]$ ?",
           "options": [
-            "$f$ est dérivable sur $[a ; b]$",
-            "Tout $m$ entre $f(a)$ et $f(b)$ est atteint par $f$",
-            "$f$ est monotone sur $[a ; b]$",
-            "$f$ s'annule sur $[a ; b]$"
+            "$f(x) = 5$",
+            "$f(x) = 3$",
+            "$f(x) = -2$",
+            "$f(x) = 10$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le TVI affirme que tout nombre $m$ compris entre $f(a)$ et $f(b)$ est l'image d'au moins un $x$ entre $a$ et $b$."
+          "explanation": "D'après le théorème des valeurs intermédiaires, $f$ prend toutes les valeurs comprises entre $-1$ et $4$. Parmi les nombres proposés, seul $3$ est entre $-1$ et $4$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q4",
           "type": "true_false",
-          "prompt": "$f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$, avec $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ n'a aucune solution.",
-          "options": ["Vrai","Faux"],
+          "prompt": "$f$ est continue et strictement croissante sur $[0 ; +\\infty[$, avec $f([0 ; +\\infty[) = [2 ; 7[$. L'équation $f(x) = 7$ n'a aucune solution.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : $13$ n'appartient pas à l'image $]-\\infty ; 5]$."
+          "explanation": "Vrai : $7$ n'appartient pas à l'image $[2 ; 7[$, car la borne $7$ est ouverte."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q5",
           "type": "fill_words",
-          "prompt": "$f(x) = 2x^3 + 3x - 1$ est continue et strictement croissante sur $[0 ; 1]$, avec $f(0) = -1$ et $f(1) = 4$. Dans $]0 ; 1[$, le nombre de solutions de $f(x) = 0$ est ___.",
-          "options": ["$1$","$0$","$2$"],
-          "correctAnswerIndex": 0,
-          "explanation": "$0$ est entre $-1$ et $4$ (valeurs intermédiaires), et la stricte monotonie donne l'unicité."
+          "prompt": "$f(x) = x^3 + x + 4$ est continue et strictement croissante sur $[0 ; 1]$, avec $f(0) = 4$ et $f(1) = 6$. Dans $]0 ; 1[$, le nombre de solutions de $f(x) = 0$ est ___.",
+          "options": [
+            "$1$",
+            "$0$",
+            "$2$"
+          ],
+          "correctAnswerIndex": 1,
+          "wrongHints": [
+            "Pour avoir une solution, il faut que la valeur cherchée soit comprise entre $f(0) = 4$ et $f(1) = 6$. Est-ce le cas ici ?",
+            null,
+            "Une fonction strictement croissante ne prend jamais deux fois la même valeur. Regarde aussi si la valeur cherchée est comprise entre $f(0) = 4$ et $f(1) = 6$."
+          ],
+          "explanation": "$f([0 ; 1]) = [4 ; 6]$ et $0$ n'y est pas : l'équation $f(x) = 0$ n'a pas de solution dans $]0 ; 1[$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q6",
@@ -1332,15 +1500,15 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q2",
             "type": "mcq",
-            "prompt": "Pour $x \\geq 0$, que vaut $\\sqrt[3]{x^3}$ ?",
+            "prompt": "Pour $x \\geq 0$, à quoi équivaut $x^4 = 10$ ?",
             "options": [
-              "$x^3$",
-              "$x$",
-              "$\\sqrt{x}$",
-              "$3x$"
+              "$x = \\frac{10}{4}$",
+              "$x = \\sqrt[4]{10}$",
+              "$x = \\sqrt{10}$",
+              "$x = 10^4$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La racine cubique est la réciproque de la puissance cubique : $\\sqrt[3]{x^3} = x$ pour $x \\geq 0$."
+            "explanation": "La racine quatrième est la réciproque de la puissance quatrième sur $[0 ; +\\infty[$ : $x^4 = 10$ équivaut à $x = \\sqrt[4]{10}$."
           }
         },
         {
@@ -1353,10 +1521,13 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q3",
             "type": "true_false",
-            "prompt": "Pour $a > 0$, on a $\\sqrt{\\sqrt{\\sqrt{a}}} = a^{\\frac{1}{6}}$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Pour $a > 0$, on a $\\sqrt{\\sqrt[3]{a}} = a^{\\frac{1}{5}}$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : chaque racine carrée divise l'exposant par $2$, d'où $a^{\\frac{1}{8}}$."
+            "explanation": "Faux : on multiplie les exposants, $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$, d'où $a^{\\frac{1}{6}}$."
           }
         },
         {
@@ -1369,10 +1540,21 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q4",
             "type": "fill_words",
-            "prompt": "Pour $a > 0$, le produit $\\sqrt[3]{a} \\times \\sqrt[4]{a}$ s'écrit ___.",
-            "options": ["$a^{\\frac{7}{12}}$","$a^{\\frac{1}{12}}$","$a^{\\frac{1}{7}}$","$a^{\\frac{5}{12}}$"],
+            "prompt": "Pour $a > 0$, le produit $\\sqrt{a} \\times \\sqrt[3]{a}$ s'écrit ___.",
+            "options": [
+              "$a^{\\frac{5}{6}}$",
+              "$a^{\\frac{1}{6}}$",
+              "$a^{\\frac{1}{5}}$",
+              "$a^{\\frac{2}{5}}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$a^{\\frac{1}{3}} \\times a^{\\frac{1}{4}} = a^{\\frac{4}{12} + \\frac{3}{12}} = a^{\\frac{7}{12}}$."
+            "wrongHints": [
+              null,
+              "Tu as multiplié $\\frac{1}{2}$ par $\\frac{1}{3}$. Pour un produit $a^r \\times a^{r'}$, que fait-on avec les exposants ?",
+              "Tu as ajouté les nombres du bas, $2$ et $3$. Pour additionner deux fractions, mets-les d'abord au même dénominateur.",
+              "$\\frac{1}{2} + \\frac{1}{3}$ ne vaut pas $\\frac{2}{5}$ : mets d'abord les deux fractions sur $6$."
+            ],
+            "explanation": "$a^{\\frac{1}{2}} \\times a^{\\frac{1}{3}} = a^{\\frac{3}{6} + \\frac{2}{6}} = a^{\\frac{5}{6}}$."
           }
         },
         {
@@ -1385,15 +1567,21 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q5",
             "type": "mcq",
-            "prompt": "Pour $a, b > 0$, que vaut $\\sqrt[3]{\\sqrt{a^5 b}} \\times \\sqrt{\\sqrt[3]{ab^5}}$ ?",
+            "prompt": "Pour $a > 0$, que vaut $\\sqrt[4]{a^6} \\times \\sqrt{a}$ ?",
             "options": [
-              "$a^2 b^2$",
-              "$ab$",
-              "$\\sqrt{ab}$",
-              "$a + b$"
+              "$a^{\\frac{3}{4}}$",
+              "$a^2$",
+              "$a^{\\frac{13}{2}}$",
+              "$a$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "En puissances : $a^{\\frac{5}{6}} b^{\\frac{1}{6}} \\times a^{\\frac{1}{6}} b^{\\frac{5}{6}} = a^{\\frac{6}{6}} b^{\\frac{6}{6}} = ab$."
+            "wrongHints": [
+              "Tu as multiplié les deux exposants. Pour un produit $a^r \\times a^{r'}$, que fait-on avec eux ?",
+              null,
+              "Tu as oublié la racine quatrième : $\\sqrt[4]{a^6}$ s'écrit $a^{\\frac{6}{4}}$, pas $a^6$.",
+              "Écris chaque facteur en puissance de $a$ : $\\sqrt[4]{a^6} = a^{\\frac{6}{4}}$ et $\\sqrt{a} = a^{\\frac{1}{2}}$. Puis ajoute les exposants."
+            ],
+            "explanation": "$a^{\\frac{6}{4}} \\times a^{\\frac{1}{2}} = a^{\\frac{3}{2} + \\frac{1}{2}} = a^2$."
           }
         },
         {
@@ -1457,44 +1645,64 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q2",
           "type": "mcq",
-          "prompt": "Pour $x \\geq 0$, que vaut $\\sqrt[3]{x^3}$ ?",
+          "prompt": "Pour $x \\geq 0$, à quoi équivaut $x^4 = 10$ ?",
           "options": [
-            "$x^3$",
-            "$x$",
-            "$\\sqrt{x}$",
-            "$3x$"
+            "$x = \\frac{10}{4}$",
+            "$x = \\sqrt[4]{10}$",
+            "$x = \\sqrt{10}$",
+            "$x = 10^4$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La racine cubique est la réciproque de la puissance cubique : $\\sqrt[3]{x^3} = x$ pour $x \\geq 0$."
+          "explanation": "La racine quatrième est la réciproque de la puissance quatrième sur $[0 ; +\\infty[$ : $x^4 = 10$ équivaut à $x = \\sqrt[4]{10}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q3",
           "type": "true_false",
-          "prompt": "Pour $a > 0$, on a $\\sqrt{\\sqrt{\\sqrt{a}}} = a^{\\frac{1}{6}}$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Pour $a > 0$, on a $\\sqrt{\\sqrt[3]{a}} = a^{\\frac{1}{5}}$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : chaque racine carrée divise l'exposant par $2$, d'où $a^{\\frac{1}{8}}$."
+          "explanation": "Faux : on multiplie les exposants, $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$, d'où $a^{\\frac{1}{6}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q4",
           "type": "fill_words",
-          "prompt": "Pour $a > 0$, le produit $\\sqrt[3]{a} \\times \\sqrt[4]{a}$ s'écrit ___.",
-          "options": ["$a^{\\frac{7}{12}}$","$a^{\\frac{1}{12}}$","$a^{\\frac{1}{7}}$","$a^{\\frac{5}{12}}$"],
+          "prompt": "Pour $a > 0$, le produit $\\sqrt{a} \\times \\sqrt[3]{a}$ s'écrit ___.",
+          "options": [
+            "$a^{\\frac{5}{6}}$",
+            "$a^{\\frac{1}{6}}$",
+            "$a^{\\frac{1}{5}}$",
+            "$a^{\\frac{2}{5}}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$a^{\\frac{1}{3}} \\times a^{\\frac{1}{4}} = a^{\\frac{4}{12} + \\frac{3}{12}} = a^{\\frac{7}{12}}$."
+          "wrongHints": [
+            null,
+            "Tu as multiplié $\\frac{1}{2}$ par $\\frac{1}{3}$. Pour un produit $a^r \\times a^{r'}$, que fait-on avec les exposants ?",
+            "Tu as ajouté les nombres du bas, $2$ et $3$. Pour additionner deux fractions, mets-les d'abord au même dénominateur.",
+            "$\\frac{1}{2} + \\frac{1}{3}$ ne vaut pas $\\frac{2}{5}$ : mets d'abord les deux fractions sur $6$."
+          ],
+          "explanation": "$a^{\\frac{1}{2}} \\times a^{\\frac{1}{3}} = a^{\\frac{3}{6} + \\frac{2}{6}} = a^{\\frac{5}{6}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q5",
           "type": "mcq",
-          "prompt": "Pour $a, b > 0$, que vaut $\\sqrt[3]{\\sqrt{a^5 b}} \\times \\sqrt{\\sqrt[3]{ab^5}}$ ?",
+          "prompt": "Pour $a > 0$, que vaut $\\sqrt[4]{a^6} \\times \\sqrt{a}$ ?",
           "options": [
-            "$a^2 b^2$",
-            "$ab$",
-            "$\\sqrt{ab}$",
-            "$a + b$"
+            "$a^{\\frac{3}{4}}$",
+            "$a^2$",
+            "$a^{\\frac{13}{2}}$",
+            "$a$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "En puissances : $a^{\\frac{5}{6}} b^{\\frac{1}{6}} \\times a^{\\frac{1}{6}} b^{\\frac{5}{6}} = a^{\\frac{6}{6}} b^{\\frac{6}{6}} = ab$."
+          "wrongHints": [
+            "Tu as multiplié les deux exposants. Pour un produit $a^r \\times a^{r'}$, que fait-on avec eux ?",
+            null,
+            "Tu as oublié la racine quatrième : $\\sqrt[4]{a^6}$ s'écrit $a^{\\frac{6}{4}}$, pas $a^6$.",
+            "Écris chaque facteur en puissance de $a$ : $\\sqrt[4]{a^6} = a^{\\frac{6}{4}}$ et $\\sqrt{a} = a^{\\frac{1}{2}}$. Puis ajoute les exposants."
+          ],
+          "explanation": "$a^{\\frac{6}{4}} \\times a^{\\frac{1}{2}} = a^{\\frac{3}{2} + \\frac{1}{2}} = a^2$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q6",
