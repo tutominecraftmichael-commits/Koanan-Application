@@ -22,6 +22,7 @@ import { CANDLE_EVENT, litDays } from '../../lib/candle';
 import { getDailyQuests, predictEveningQuests, QUEST_EVENT, type DailyQuest } from '../../lib/dailyQuests';
 import { HOMEWORK_EVENT } from '../../lib/homework';
 import { addDays } from '../../lib/studyOrganizer';
+import { holidayOn } from '../../lib/schoolCalendar';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { toMinutes } from '../../lib/timetableLayout';
 
@@ -261,7 +262,7 @@ export const WeekTable: React.FC<{
                 onClick={() => onSelect(d)}
                 className={`relative mx-0.5 cursor-pointer rounded-md ${d === selected ? 'bg-blue-50/70 dark:bg-blue-950/20' : ''}`}
               >
-                {/* Cours */}
+                {/* Cours (pâles pendant les vacances : la semaine habituelle reste visible et modifiable) */}
                 {classSlots.filter((c) => c.dayOfWeek === d).map((c, i) => {
                   const s = toMinutes(c.startTime);
                   const e = toMinutes(c.endTime);
@@ -272,8 +273,8 @@ export const WeekTable: React.FC<{
                   return (
                     <div
                       key={c.id}
-                      className="kb-screen absolute inset-x-0 overflow-hidden rounded-[5px] border-l-[3px] px-1 py-0.5"
-                      style={{ top: y(s) + 1, height: Math.max(12, h - 2), borderColor: color, background: `${color}26`, animationDelay: `${Math.min(400, i * 40)}ms` }}
+                      className={`kb-screen absolute inset-x-0 overflow-hidden rounded-[5px] border-l-[3px] px-1 py-0.5 ${holidayOn(addDays(weekStart, d)) ? 'grayscale' : ''}`}
+                      style={{ top: y(s) + 1, height: Math.max(12, h - 2), borderColor: color, background: `${color}${holidayOn(addDays(weekStart, d)) ? '12' : '26'}`, animationDelay: `${Math.min(400, i * 40)}ms` }}
                     >
                       <span className="block truncate text-[10px] font-semibold leading-tight text-slate-900 dark:text-white">{shortName(subject?.name || 'Cours')}</span>
                       {h >= 34 && <span className="block truncate text-[9.5px] leading-tight text-slate-600 dark:text-slate-300">{formatClock(s)}</span>}

@@ -10,6 +10,8 @@
  *   ramenés à 1 en premier ;
  * - une seule exception à « seulement demain » : un devoir dans les 7 jours reste dans la quête (en premier) ;
  * - prendre de l'avance n'est PAS dans la quête : c'est le mode libre, rien n'est bloqué.
+ * Vacances (2026-12-28) : pas de cours à préparer → les devoirs proches et 2 matières parmi les moins travaillées,
+ * différentes d'un jour à l'autre.
  * Sans emploi du temps : les 2 matières les plus importantes et les moins travaillées ces 14 jours.
  * Calcul pur (testé à part) : aucun accès au stockage.
  */
@@ -40,6 +42,8 @@ export interface TomorrowInput {
   homework: { id: string; subjectKey: string; kind: HomeworkKind; date: string; readiness: number }[];
   /** Minutes travaillées par carte sur 14 jours (sans emploi du temps seulement). */
   minutes14: Record<string, number>;
+  /** Le prochain jour de classe tombe pendant les vacances. */
+  holiday?: boolean;
   seed: string;
 }
 
@@ -184,7 +188,7 @@ export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
   }
 
   // 2. Matières du prochain jour de cours, la plus importante d'abord
-  if (hasTimetable) {
+  if (hasTimetable && !input.holiday) {
     const day = preparedClassDay(today);
     const tie = (key: string) => hash(`${input.seed}|${today}|${key}`);
     const tomorrow = cards
@@ -199,11 +203,17 @@ export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
 
   // 3. Sans emploi du temps : les 2 matières les moins travaillées ces 14 jours (la plus importante à égalité) ;
   //    avec un emploi du temps mais rien à préparer (demain : seulement EPS…) : une seule
-  if (!hasTimetable || !items.length) {
-    const wanted = hasTimetable ? 1 : 2;
-    const pool = cards
+  if (!hasTimetable || input.holiday || !items.length) {
+    const wanted = input.holiday ? Math.max(0, 2 - items.length) : hasTimetable ? 1 : 2;
+    let pool = cards
       .filter((c) => !taken(c.key))
       .sort((a, b) => (input.minutes14[a.key] || 0) - (input.minutes14[b.key] || 0) || weightOf(b.key) - weightOf(a.key));
+    if (input.holiday) {
+      // Deux semaines sans cours : on tourne parmi les moins travaillées, sinon ce serait les 2 mêmes chaque jour
+      pool = pool.slice(0, Math.max(4, Math.ceil(pool.length / 2)));
+      const shift = pool.length ? (daysBetween('2026-01-01', today) * 2) % pool.length : 0;
+      pool = [...pool.slice(shift), ...pool.slice(0, shift)];
+    }
     for (const card of pool.slice(0, wanted)) {
       items.push({ card, reason: 'peu_travaille', target: courseTarget(weightOf(card.key), heavy), weight: weightOf(card.key) });
     }

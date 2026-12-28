@@ -9,7 +9,8 @@ import { addDays, weekdayOf } from '../../lib/studyOrganizer';
 import { overlaps, toHHMM, toMinutes } from '../../lib/timetableLayout';
 import { daysUntil, HOMEWORK_EVENT, HOMEWORK_QUEST_DAYS, homeworkTitle, listHomework, saveHomework, whenLabel, type HomeworkItem } from '../../lib/homework';
 import { DailyQuestsList } from './DailyQuests';
-import { classDaysByCard } from '../../lib/dailyQuests';
+import { classDaysByCard, holidayEvening } from '../../lib/dailyQuests';
+import { holidayOn } from '../../lib/schoolCalendar';
 import { HomeworkEditor } from './HomeworkView';
 import { WeekTable } from './WeekTable';
 import { useSubjectCards } from './useSubjectCards';
@@ -59,6 +60,8 @@ const DAY_SHORT = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 const DAY_LONG = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
 const NEW_SUBJECT_COLORS = ['#2563EB', '#7C3AED', '#0D9488', '#16A34A', '#DC2626', '#B45309', '#0284C7', '#4F46E5', '#DB2777', '#65A30D'];
 
+const MONTHS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Jour de classe préparé le soir du jour `d` : le lendemain ; vendredi et samedi → lundi. */
@@ -100,9 +103,13 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
   const slotsOf = (d: number) => classSlots
     .filter((c) => c.dayOfWeek === d)
     .sort((a, b) => (toMinutes(a.startTime) ?? 0) - (toMinutes(b.startTime) ?? 0));
+  // Vacances : ni cours ce jour-là, ni cours à préparer le soir
+  const holiday = holidayOn(addDays(weekStart, day));
+  const freeEvening = holidayEvening(addDays(weekStart, day));
   const daySlots = slotsOf(day);
+  const holidayNow = holidayOn(today);
   const nextDay = preparedDay(day);
-  const nextSlots = slotsOf(nextDay);
+  const nextSlots = freeEvening ? [] : slotsOf(nextDay);
   const nextNames = [...new Set(nextSlots.map((c) => subjectById.get(c.subjectId)?.name).filter(Boolean))] as string[];
   const dateOf = (d: number) => Number(addDays(weekStart, d).slice(8));
   const isPast = day < todayIdx;
@@ -115,6 +122,16 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
         <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">Emploi du temps</h1>
         <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">{classSlots.length ? `${classSlots.length} cours par semaine` : 'Aucun cours enregistré'}</p>
       </header>
+
+      {/* Vacances : les cours habituels restent visibles (et modifiables), mais personne n'a cours */}
+      {holidayNow && classSlots.length > 0 && (
+        <p className={`${card} px-4 py-3 text-[14px] leading-snug text-slate-700 dark:text-slate-300`}>
+          <span className="font-semibold text-slate-900 dark:text-white">
+            {holidayNow.kind === 'vacances' ? 'Vacances' : 'Cours terminés'} jusqu’au {Number(holidayNow.to.slice(8))} {MONTHS[Number(holidayNow.to.slice(5, 7)) - 1]}.
+          </span>{' '}
+          Voici ta semaine habituelle{holidayNow.kind === 'vacances' ? ', pour la reprise' : ''}.
+        </p>
+      )}
 
       {/* Le tableau de la semaine : cours + séances KONAN du soir (les en-têtes choisissent le jour) */}
       {(classSlots.length > 0 || rhythmPlan) && (
@@ -168,7 +185,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
       <section aria-label={`Cours du ${DAY_LONG[day]}`}>
         <div className="mb-2 flex items-center justify-between px-1">
           <h2 className="text-[15px] font-bold text-slate-900 dark:text-white">
-            {day === todayIdx ? 'Aujourd’hui' : cap(DAY_LONG[day])} <span className="font-normal text-slate-600 dark:text-slate-400">· {daySlots.length ? `${daySlots.length} cours` : 'pas de cours'}</span>
+            {day === todayIdx ? 'Aujourd’hui' : cap(DAY_LONG[day])} <span className="font-normal text-slate-600 dark:text-slate-400">· {holiday ? (holiday.kind === 'vacances' ? 'vacances' : 'cours terminés') : daySlots.length ? `${daySlots.length} cours` : 'pas de cours'}</span>
           </h2>
           {(canEdit || canAddHomework) && (
             <button type="button" onClick={openAdd} className="inline-flex min-h-[40px] items-center gap-1 rounded-lg px-2.5 text-[13px] font-semibold text-blue-600 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-950/30 cursor-pointer">
@@ -180,7 +197,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
           <p className={`${card} px-4 py-4 text-[14px] text-slate-700 dark:text-slate-300`}>
             {classSlots.length === 0
               ? `Aucun cours enregistré. Importe une photo de ton emploi du temps${canEdit ? ' ou ajoute tes cours un par un' : ''}.`
-              : day >= 5
+              : day >= 5 && !holiday
                 ? 'Pas de cours : c’est le bon moment pour réviser. Ton programme a 3 lignes ce jour-là au lieu de 2.'
                 : 'Pas de cours ce jour-là.'}
           </p>
@@ -274,10 +291,14 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
         <section className={`${card} overflow-hidden`} aria-label="Préparer le prochain jour de cours">
           <div className="px-4 pt-3.5">
             <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">
-              {day === todayIdx ? 'Ce soir, prépare ' : `${cap(DAY_LONG[day])} soir, prépare `}{nextDay === (day + 1) % 7 ? (day === todayIdx ? 'demain' : DAY_LONG[nextDay]) : DAY_LONG[nextDay]}
+              {freeEvening
+                ? day === todayIdx ? 'Ton programme d’aujourd’hui' : `Ton programme de ${DAY_LONG[day]}`
+                : <>{day === todayIdx ? 'Ce soir, prépare ' : `${cap(DAY_LONG[day])} soir, prépare `}{nextDay === (day + 1) % 7 ? (day === todayIdx ? 'demain' : DAY_LONG[nextDay]) : DAY_LONG[nextDay]}</>}
             </h2>
             <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">
-              {nextSlots.length
+              {freeEvening
+                ? 'Pas de cours à préparer : KONAN choisit les matières que tu travailles le moins.'
+                : nextSlots.length
                 ? `${cap(DAY_LONG[nextDay])} : ${nextSlots.map((c) => `${subjectById.get(c.subjectId)?.name || 'Cours'} ${hh(c.startTime)}`).join(', ')}`
                 : `Pas de cours ${DAY_LONG[nextDay]} : KONAN choisit les matières que tu travailles le moins.`}
             </p>
