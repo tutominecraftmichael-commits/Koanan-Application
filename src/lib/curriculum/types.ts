@@ -28,6 +28,7 @@ export type CurriculumGradeLevel =
   | 'lmd_entd_l2'
   | 'lmd_srit_l1'
   | 'lmd_srit_l2'
+  | 'lmd_droit_l1' // Droit, Licence 1 : programme de RD Congo (2026-12-28)
   | 'superieur_lmd'
   | 'superieur_bts';
 
@@ -156,6 +157,13 @@ export const GRADE_LEVELS: GradeLevelMeta[] = [
     description: 'Systèmes et Réseaux Informatiques et Télécommunications — Licence 2',
   },
   {
+    id: 'lmd_droit_l1',
+    label: 'Droit RDC — Licence 1 (L1)',
+    category: 'superieur',
+    badge: 'Droit L1',
+    description: 'Faculté de Droit, République démocratique du Congo — Licence 1',
+  },
+  {
     id: 'superieur_lmd',
     label: 'Licence Universitaire (LMD)',
     category: 'superieur',
@@ -233,7 +241,9 @@ export type LmdSubjectId =
   | 'lmd_filtrage_analogique'
   | 'lmd_analyse_3'
   | 'lmd_thermodynamique'
-  | 'lmd_microcontroleur';
+  | 'lmd_microcontroleur'
+  // Lot 10 : Droit L1 de RD Congo (2026-12-28), d'autres matières arriveront
+  | 'lmd_sociologie_droit';
 
 export type StemSubjectId = LyceeSubjectId | LmdSubjectId;
 
@@ -264,6 +274,8 @@ export const LMD_SUBJECT_IDS: LmdSubjectId[] = [
   'lmd_marketing_digital',
   'lmd_finances_publiques',
   'lmd_environnement_numerique',
+  // « sociologie du droit » avant « droit »
+  'lmd_sociologie_droit',
   'lmd_intro_droit_num',
   'lmd_droit_numerique',
   'lmd_intro_droit',
@@ -1097,6 +1109,14 @@ export const STEM_SUBJECTS: Record<StemSubjectId, StemSubjectMeta> = {
       'systemes embarques',
       'informatique industrielle',
     ],
+  },
+  // ── Droit L1 (RD Congo) ──
+  lmd_sociologie_droit: {
+    id: 'lmd_sociologie_droit',
+    name: 'Sociologie du droit',
+    color: '#BE185D',
+    iconName: 'BookOpen',
+    aliases: ['sociologie du droit', 'sociologie juridique', 'socio du droit', 'socio droit'],
   },
 };
 

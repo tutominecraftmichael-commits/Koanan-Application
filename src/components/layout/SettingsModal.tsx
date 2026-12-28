@@ -21,12 +21,13 @@ import { getDisplayAvatar } from '../../lib/avatar';
 import type { UserAccount, AcademicGoal } from '../../types';
 import { Button } from '../ui/Button';
 import { DeleteAccountSection } from './DeleteAccountSection';
+import { CourseRequestStep } from '../../features/onboarding/burnout/CourseRequestStep';
 import { useLanguage, t } from '../../lib/i18n';
 import { soundFX } from '../../lib/audioEffects';
 import { useTheme } from '../../context/ThemeContext';
 import { checkStudentName, nextNameChangeAt } from '../../../api/_nameRules.js';
 import { LMD_PROGRAMS } from '../../lib/curriculum/lmdTracks';
-import { COUNTRIES, OUTSIDE_PROGRAM_TEXT, PROGRAM_COUNTRY, followsIvorianProgram, normalizeCountry } from '../../lib/country';
+import { AVAILABLE_COUNTRIES, COUNTRIES, OUTSIDE_PROGRAM_TEXT, PROGRAM_COUNTRY, followsIvorianProgram, normalizeCountry } from '../../lib/country';
 
 /** Seulement les classes qui ont des cours (pas de 3ème ni de BTS pour l'instant). */
 const PREDEFINED_LYCEE_CLASSES = [
@@ -160,6 +161,9 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   const [nameError, setNameError] = useState('');
   const [editFiliere, setEditFiliere] = useState('');
   const [editCountry, setEditCountry] = useState(PROGRAM_COUNTRY);
+  // Pays déjà enregistré : gardé dans la liste même si ses cours ne sont pas encore prêts
+  const savedCountry = normalizeCountry(country || userAccount?.country) || PROGRAM_COUNTRY;
+  const [requesting, setRequesting] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
   const [musicOn, setMusicState] = useState(isMusicOn);
   const [sfxOn, setSfxState] = useState(isSfxOn);
@@ -174,10 +178,19 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
       setEditFiliere(academicLevel || userAccount?.academicLevel || '');
       setEditCountry(normalizeCountry(country || userAccount?.country) || PROGRAM_COUNTRY);
       setSaveSuccess(false);
+      setRequesting(false);
     }
   }, [isOpen, studentName, academicLevel, userAccount, country]);
 
   if (!isOpen) return null;
+
+  if (requesting) {
+    return (
+      <div className="kb-light fixed inset-0 z-[95] overflow-y-auto" role="dialog" aria-modal="true" aria-label="Demander mes cours">
+        <CourseRequestStep initialCountry={savedCountry === PROGRAM_COUNTRY ? '' : savedCountry} onBack={() => setRequesting(false)} />
+      </div>
+    );
+  }
 
   const displayName = editName || studentName || userAccount?.name || 'Étudiant';
 
@@ -348,11 +361,14 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                       onChange={(e) => setEditCountry(e.target.value)}
                       className="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-300 dark:border-slate-700 text-xs font-bold text-slate-900 dark:bg-slate-900 dark:text-white focus:outline-none focus:border-sky-400"
                     >
-                      {COUNTRIES.map((c) => <option key={c.code} value={c.code}>{c.flag} {c.name}</option>)}
+                      {COUNTRIES.filter((c) => c.code === savedCountry || AVAILABLE_COUNTRIES.includes(c)).map((c) => <option key={c.code} value={c.code}>{c.flag} {c.name}</option>)}
                     </select>
                     {!followsIvorianProgram(editCountry) && (
                       <p className="mt-1 text-[11px] font-semibold text-amber-800 dark:text-amber-300">{OUTSIDE_PROGRAM_TEXT}</p>
                     )}
+                    <button type="button" onClick={() => setRequesting(true)} className="mt-1 min-h-10 text-xs font-bold text-blue-700 dark:text-sky-300 underline underline-offset-4 cursor-pointer">
+                      Mon pays ou ma filière n’est pas là
+                    </button>
                   </div>
 
                   {/* 2. Classe ou Filière LMD prédéfinie (zéro saisie libre) */}

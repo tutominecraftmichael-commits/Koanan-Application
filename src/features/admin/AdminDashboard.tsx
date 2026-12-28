@@ -16,6 +16,7 @@ import {
 import { AnimatedCounter } from '../../components/common/AnimatedCounter';
 import { getAdminAuthorizationHeader } from '../../lib/adminAuth';
 import { PaymentsPanel } from './PaymentsPanel';
+import { CourseRequestsPanel } from './CourseRequestsPanel';
 
 export interface AdminUserRecord {
   id: string;
@@ -314,6 +315,9 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
         {/* Paiements KONAN Pro à vérifier (Wave / Orange Money) */}
         <PaymentsPanel />
+
+        {/* Pays et filières demandés */}
+        <CourseRequestsPanel />
 
         {/* =========================================================================
             GRILLE DE KPI & CARTES MÉTRIQUES EN DIRECT

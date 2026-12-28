@@ -48,7 +48,8 @@ export const SUJET_TEMPLATE_SUBJECTS = [
   'histoire_geo',
   'francais',
   'philosophie',
-  ...LMD_SUBJECT_IDS,
+  // Sociologie du droit (RD Congo) : pas encore de modèle de sujet
+  ...LMD_SUBJECT_IDS.filter((id) => id !== 'lmd_sociologie_droit'),
 ] as const;
 
 /** Matières littéraires : le sujet s'affiche en texte simple (sans moteur de formules), lignes numérotées. */

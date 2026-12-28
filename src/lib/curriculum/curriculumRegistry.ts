@@ -17,8 +17,8 @@ import { isSubjectHidden } from './subjectVisibility';
 // Toute lecture des cours doit être précédée de `await loadCurriculumFor(classe, [matières])` ;
 // les scripts de contrôle appellent loadAllCurriculum().
 // ============================================================================
-export type CurriculumLevel = 'seconde' | 'premiere' | 'terminale' | 'lmd_entd_l1' | 'lmd_entd_l2' | 'lmd_srit_l1' | 'lmd_srit_l2';
-const LEVELS: CurriculumLevel[] = ['seconde', 'premiere', 'terminale', 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1', 'lmd_srit_l2'];
+export type CurriculumLevel = 'seconde' | 'premiere' | 'terminale' | 'lmd_entd_l1' | 'lmd_entd_l2' | 'lmd_srit_l1' | 'lmd_srit_l2' | 'lmd_droit_l1';
+const LEVELS: CurriculumLevel[] = ['seconde', 'premiere', 'terminale', 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1', 'lmd_srit_l2', 'lmd_droit_l1'];
 const SUBJECT_ORDER: StemSubjectId[] = [
   'maths', 'physique_chimie', 'svt', 'francais', 'histoire_geo', 'philosophie',
   'lmd_algorithmique', 'lmd_algebre', 'lmd_analyse', 'lmd_logique_math', 'lmd_stat_descriptive', 'lmd_reseaux',
@@ -31,6 +31,7 @@ const SUBJECT_ORDER: StemSubjectId[] = [
   'lmd_analyse_convexe', 'lmd_droit_penal_affaires', 'lmd_marketing_digital', 'lmd_referencement_web', 'lmd_finances_publiques', 'lmd_environnement_numerique',
   'lmd_management_grh',
   'lmd_bases_donnees', 'lmd_filtrage_analogique', 'lmd_analyse_3', 'lmd_thermodynamique', 'lmd_microcontroleur',
+  'lmd_sociologie_droit',
 ];
 
 type LmdEntdPackKey =
@@ -61,7 +62,9 @@ type LmdSrit2PackKey =
   | 'lmd_srit_l2_oge'
   | 'lmd_srit_l2_tef'
   | 'lmd_srit_l2_dev_perso';
-type LmdPackKey = LmdEntdPackKey | LmdEntd2PackKey | LmdSritPackKey | LmdSrit2PackKey;
+/** Droit L1 (RD Congo) : un paquet par matière. */
+type LmdDroitPackKey = 'lmd_droit_l1_sociologie';
+type LmdPackKey = LmdEntdPackKey | LmdEntd2PackKey | LmdSritPackKey | LmdSrit2PackKey | LmdDroitPackKey;
 type LyceePackKey = `${'seconde' | 'premiere' | 'terminale'}_${'maths' | 'physique_chimie' | 'svt' | 'francais' | 'histoire_geo' | 'philosophie'}`;
 type PackKey = LyceePackKey | LmdPackKey;
 
@@ -116,7 +119,10 @@ const LMD_SUBJECT_PACK: Partial<Record<StemSubjectId, LmdPackKey>> = {
   lmd_finances_publiques: 'lmd_entd_l2_finances_publiques',
   lmd_environnement_numerique: 'lmd_entd_l2_environnement',
   lmd_management_grh: 'lmd_entd_l2_management_grh',
+  // Droit L1 (RD Congo)
+  lmd_sociologie_droit: 'lmd_droit_l1_sociologie',
 };
+const DROIT1_PACKS: LmdDroitPackKey[] = ['lmd_droit_l1_sociologie'];
 const ENTD2_PACKS: LmdEntd2PackKey[] = [
   'lmd_entd_l2_analyse_convexe', 'lmd_entd_l2_droit_penal', 'lmd_entd_l2_marketing_digital',
   'lmd_entd_l2_referencement_web', 'lmd_entd_l2_finances_publiques', 'lmd_entd_l2_environnement',
@@ -143,6 +149,7 @@ const ALL_PACK_ORDER: PackKey[] = [
   ...ENTD2_PACKS,
   'lmd_srit_l1_maths_info', 'lmd_srit_l1_physique_elec', 'lmd_srit_l1_eco_droit_lang',
   ...SRIT2_PACKS,
+  ...DROIT1_PACKS,
 ];
 
 /** Paquets existants (src/data/coursePacks/<niveau>_<matière|groupe>.ts). */
@@ -186,6 +193,7 @@ const PACK_LOADERS: Partial<Record<PackKey, () => Promise<{ CHAPTERS: Curriculum
   lmd_srit_l2_oge: () => import('../../data/coursePacks/lmd_srit_l2_oge'),
   lmd_srit_l2_tef: () => import('../../data/coursePacks/lmd_srit_l2_tef'),
   lmd_srit_l2_dev_perso: () => import('../../data/coursePacks/lmd_srit_l2_dev_perso'),
+  lmd_droit_l1_sociologie: () => import('../../data/coursePacks/lmd_droit_l1_sociologie'),
 };
 // Pays de l'élève (subjectVisibility) : hors Côte d'Ivoire, pas d'Histoire-Géographie du lycée.
 // Sans cours, la matière n'a ni leçons guidées, ni QCM, ni sujet de 2 h (« Cours en préparation »).
@@ -232,6 +240,10 @@ function packKeysFor(gradeLevel?: string | null, subjects?: readonly StemSubject
   if (level === 'lmd_srit_l2') {
     if (!subjects?.length) return [...SRIT2_PACKS];
     return [...new Set(subjects.map((s) => SRIT2_SUBJECT_PACK[s]).filter((k): k is LmdSrit2PackKey => Boolean(k)))];
+  }
+  if (level === 'lmd_droit_l1') {
+    if (!subjects?.length) return [...DROIT1_PACKS];
+    return [...new Set(subjects.map((s) => LMD_SUBJECT_PACK[s]).filter((k): k is LmdPackKey => Boolean(k)))];
   }
   return (subjects?.length ? subjects : SUBJECT_ORDER)
     .map((s) => `${level}_${s}` as PackKey)

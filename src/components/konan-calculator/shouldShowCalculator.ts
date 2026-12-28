@@ -30,6 +30,7 @@ const PURE_TEXTUAL_SUBJECTS = new Set([
   'lmd_intro_droit_num',
   'lmd_droit_numerique',
   'lmd_intro_droit',
+  'lmd_sociologie_droit',
   'francais',
   'philosophie',
   'histoire',

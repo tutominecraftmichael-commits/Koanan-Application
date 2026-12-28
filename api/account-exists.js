@@ -124,6 +124,20 @@ async function handleDelete(req, res) {
 
 const EMAIL_RE =/^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,24}$/;
 
+/** « Demander mes cours » : pays ou filière absents de KONAN (sans compte, voir _courseRequests.js). */
+async function handleCourseRequest(body, res) {
+  const { cleanCourseRequest, saveCourseRequest } = await import('./_courseRequests.js');
+  const check = cleanCourseRequest(body);
+  if (!check.ok) return send(res, 400, { success: false, error: check.error });
+  try {
+    await saveCourseRequest(check.data);
+    return send(res, 200, { success: true });
+  } catch (err) {
+    console.error('[course-request]', String(err?.message || err).slice(0, 120));
+    return send(res, 503, { success: false, error: 'UNAVAILABLE' });
+  }
+}
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
@@ -144,6 +158,7 @@ export default async function handler(req, res) {
 
   // « Supprimer mon compte » (Paramètres) : jeton de l'élève + connexion récente obligatoires
   if (body.action === 'delete') return handleDelete(req, res);
+  if (body.action === 'course_request') return handleCourseRequest(body, res);
 
   const email = String(body.email || '').trim().toLowerCase();
   if (!EMAIL_RE.test(email)) return send(res, 400, { error: 'BAD_EMAIL' });
