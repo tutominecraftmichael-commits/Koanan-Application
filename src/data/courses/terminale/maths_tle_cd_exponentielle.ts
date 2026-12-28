@@ -883,7 +883,7 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
     {
       "id": "terminale_c_maths_numerique_l07_exponentielle_p04",
       "order": 4,
-      "title": "Dérivées et primitives de e^u",
+      "title": "Dérivées et primitives de $e^u$",
       "summary": "(e^u)' = u'·e^u ; une primitive de u'·e^u est e^u.",
       "conceptExplanation": "Dérivée de $e^u$ : si $u$ est dérivable sur un intervalle $K$, alors la fonction $x \\mapsto e^{u(x)}$ est dérivable sur $K$ et $(e^u)'(x) = u'(x) \\times e^{u(x)}$.\nPrimitive de $u'e^u$ : si $u$ est dérivable sur un intervalle $K$, alors la fonction $x \\mapsto u'(x) \\times e^{u(x)}$ a pour primitives sur $K$ les fonctions $x \\mapsto e^{u(x)} + c$ avec $c \\in \\mathbb{R}$.",
       "keyRule": "(e^u)' = u'·e^u. Primitive de u'·e^u : e^u + c. On reconnaît u' devant e^u.",

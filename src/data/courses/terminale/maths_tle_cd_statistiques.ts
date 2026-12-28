@@ -381,9 +381,9 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "Le point moyen de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
-          "stepTheme": "Le point moyen de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
-          "stepBadge": "Le point moyen de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+          "stepTitle": "Le point moyen de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
+          "stepTheme": "Le point moyen de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
+          "stepBadge": "Le point moyen de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
           "paragraphText": "• On a $x_G = \\bar{X} = \\frac{1 + 4 + 7 + 8 + 10}{5} = \\frac{30}{5} = 6$.\nEt $y_G = \\bar{Y} = \\frac{2 + 7 + 8 + 10 + 13}{5} = \\frac{40}{5} = 8$.\nDonc le point moyen est $G(6 ; 8)$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q3",
@@ -467,7 +467,7 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
                 "right": "$(\\bar{X} ; \\bar{Y})$"
               },
               {
-                "left": "$(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+                "left": "$(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
                 "right": "$G(6 ; 8)$"
               },
               {
@@ -561,7 +561,7 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
               "right": "$(\\bar{X} ; \\bar{Y})$"
             },
             {
-              "left": "$(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+              "left": "$(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
               "right": "$G(6 ; 8)$"
             },
             {
@@ -663,9 +663,9 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La covariance de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
-          "stepTheme": "La covariance de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
-          "stepBadge": "La covariance de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+          "stepTitle": "La covariance de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
+          "stepTheme": "La covariance de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
+          "stepBadge": "La covariance de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
           "paragraphText": "• Pour cette série, $\\bar{X} = 6$ et $\\bar{Y} = 8$.\nLa somme des produits vaut $\\sum x_i y_i = 1 \\times 2 + 4 \\times 7 + 7 \\times 8 + 8 \\times 10 + 10 \\times 13 = 296$.\nDonc $COV(X, Y) = \\frac{296}{5} - 6 \\times 8 = 59{,}2 - 48 = 11{,}2$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q3",

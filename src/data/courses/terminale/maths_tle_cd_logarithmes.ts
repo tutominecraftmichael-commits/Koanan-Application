@@ -355,15 +355,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q2",
             "type": "mcq",
-            "prompt": "Pour $x > 0$, que vaut $\\ln 12x - \\ln 4$ ?",
+            "prompt": "Pour $x > 0$, que vaut $\\ln 20x - \\ln 4$ ?",
             "options": [
-              "$\\ln 3x$",
-              "$\\ln(12x - 4)$",
-              "$\\ln 48x$",
-              "$\\frac{\\ln 12x}{\\ln 4}$"
+              "$\\ln 5x$",
+              "$\\ln(20x - 4)$",
+              "$\\ln 80x$",
+              "$\\frac{\\ln 20x}{\\ln 4}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln 12x - \\ln 4 = \\ln\\left(\\frac{12x}{4}\\right) = \\ln 3x$."
+            "explanation": "$\\ln 20x - \\ln 4 = \\ln\\left(\\frac{20x}{4}\\right) = \\ln 5x$."
           }
         },
         {
@@ -509,15 +509,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q2",
           "type": "mcq",
-          "prompt": "Pour $x > 0$, que vaut $\\ln 12x - \\ln 4$ ?",
+          "prompt": "Pour $x > 0$, que vaut $\\ln 20x - \\ln 4$ ?",
           "options": [
-            "$\\ln 3x$",
-            "$\\ln(12x - 4)$",
-            "$\\ln 48x$",
-            "$\\frac{\\ln 12x}{\\ln 4}$"
+            "$\\ln 5x$",
+            "$\\ln(20x - 4)$",
+            "$\\ln 80x$",
+            "$\\frac{\\ln 20x}{\\ln 4}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln 12x - \\ln 4 = \\ln\\left(\\frac{12x}{4}\\right) = \\ln 3x$."
+          "explanation": "$\\ln 20x - \\ln 4 = \\ln\\left(\\frac{20x}{4}\\right) = \\ln 5x$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q3",

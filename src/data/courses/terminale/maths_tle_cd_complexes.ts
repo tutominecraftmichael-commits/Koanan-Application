@@ -1535,15 +1535,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q2",
             "type": "fill_words",
-            "prompt": "Soit $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, qui vérifie $j^3 = 1$. Le nombre $j^{20}$ est égal à ___.",
+            "prompt": "Soit $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, qui vérifie $1 + j + j^2 = 0$ et $j^3 = 1$. Le produit $(2 + j)(2 + j^2)$ est égal à ___.",
             "options": [
-              "$j^2$",
-              "$j$",
-              "$1$",
-              "$0$"
+              "$3$",
+              "$5$",
+              "$4$",
+              "$7$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$20 = 3 \\times 6 + 2$, donc $j^{20} = (j^3)^6 \\times j^2 = j^2$."
+            "explanation": "$(2 + j)(2 + j^2) = 4 + 2(j + j^2) + j^3 = 4 + 2 \\times (-1) + 1 = 3$."
           }
         },
         {
@@ -1685,15 +1685,15 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q2",
           "type": "fill_words",
-          "prompt": "Soit $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, qui vérifie $j^3 = 1$. Le nombre $j^{20}$ est égal à ___.",
+          "prompt": "Soit $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, qui vérifie $1 + j + j^2 = 0$ et $j^3 = 1$. Le produit $(2 + j)(2 + j^2)$ est égal à ___.",
           "options": [
-            "$j^2$",
-            "$j$",
-            "$1$",
-            "$0$"
+            "$3$",
+            "$5$",
+            "$4$",
+            "$7$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$20 = 3 \\times 6 + 2$, donc $j^{20} = (j^3)^6 \\times j^2 = j^2$."
+          "explanation": "$(2 + j)(2 + j^2) = 4 + 2(j + j^2) + j^3 = 4 + 2 \\times (-1) + 1 = 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q3",
