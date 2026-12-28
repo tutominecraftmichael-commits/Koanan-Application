@@ -54,15 +54,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q1",
             "type": "mcq",
-            "prompt": "Comment est définie la fonction exponentielle népérienne ?",
+            "prompt": "L'égalité $e^x = 7$ équivaut à :",
             "options": [
-              "C'est la bijection réciproque de la fonction logarithme népérien",
-              "C'est la dérivée de la fonction logarithme népérien",
-              "C'est la primitive de $x \\mapsto \\frac{1}{x}$ qui s'annule en $1$",
-              "C'est la fonction $x \\mapsto \\ln x$"
+              "$x = \\ln 7$",
+              "$x = e^7$",
+              "$x = \\frac{7}{e}$",
+              "$x = \\frac{1}{7}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, $\\exp$ est la bijection réciproque de $\\ln$."
+            "explanation": "$\\exp$ est la réciproque de $\\ln$ : $e^x = y$ équivaut à $x = \\ln y$, pour $y > 0$."
           }
         },
         {
@@ -91,10 +91,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q3",
             "type": "fill_words",
-            "prompt": "Pour tous réels $a$ et $b$, le produit $e^a \\times e^b$ est égal à ___.",
-            "options": ["$e^{a+b}$","$e^{ab}$","$e^{a-b}$","$e^a + e^b$"],
+            "prompt": "Pour tout réel $x$, le produit $e^{2x} \\times e^{3-x}$ est égal à ___.",
+            "options": [
+              "$e^{x+3}$",
+              "$e^{2x(3-x)}$",
+              "$e^{3x+3}$",
+              "$e^{2x} + e^{3-x}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "L'exponentielle transforme les sommes en produits."
+            "explanation": "On additionne les exposants : $2x + (3 - x) = x + 3$."
           }
         },
         {
@@ -110,6 +115,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "prompt": "Comme $e^{\\ln 4} = 4$, l'expression $e^{x - \\ln 4}$ est égale à ___.",
             "options": ["$\\frac{e^x}{4}$","$e^x - 4$","$-4e^x$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Une soustraction dans l'exposant ne donne pas une soustraction en bas. À quelle opération correspond $e^{a-b}$ ?",
+              "Le signe $-$ est dans l'exposant : il ne rend pas le résultat négatif. Une exponentielle est toujours positive."
+            ],
             "explanation": "$e^{x - \\ln 4} = \\frac{e^x}{e^{\\ln 4}} = \\frac{e^x}{4}$."
           }
         },
@@ -123,10 +133,13 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q5",
             "type": "true_false",
-            "prompt": "Pour tous réels $a$ et $b$, l'inégalité $e^a < e^b$ équivaut à $a < b$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : la fonction exponentielle est strictement croissante sur $\\mathbb{R}$."
+            "prompt": "Pour tout réel $x$, on a $e^{-x} < e^x$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $e^{-x} < e^x$ équivaut à $-x < x$, soit $x > 0$. Par exemple, pour $x = -1$, on a $e^1 > e^{-1}$."
           }
         },
         {
@@ -139,15 +152,21 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q6",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(e^x - 2)(e^{-x} + 1) = 0$ ?",
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(e^x - 5)(e^{2x} + 3) = 0$ ?",
             "options": [
-              "$\\{\\ln 2\\}$",
-              "$\\{\\ln 2 ; -\\ln 2\\}$",
-              "$\\{2\\}$",
+              "$\\{\\ln 5\\}$",
+              "$\\{\\ln 5 ; \\frac{\\ln(-3)}{2}\\}$",
+              "$\\{5\\}$",
               "L'ensemble vide"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{-x} + 1 > 0$ pour tout $x$ : seul $e^x - 2 = 0$ donne une solution, $x = \\ln 2$."
+            "wrongHints": [
+              null,
+              "$\\ln(-3)$ n'existe pas : $e^{2x}$ peut-il être égal à $-3$ ?",
+              "$5$ est la valeur de $e^x$, pas celle de $x$.",
+              "Le facteur $e^{2x} + 3$ ne s'annule jamais, mais l'autre ? Résous $e^x = 5$."
+            ],
+            "explanation": "$e^{2x} + 3 > 0$ pour tout $x$ : seul $e^x - 5 = 0$ donne une solution, $x = \\ln 5$."
           }
         },
         {
@@ -187,15 +206,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q1",
           "type": "mcq",
-          "prompt": "Comment est définie la fonction exponentielle népérienne ?",
+          "prompt": "L'égalité $e^x = 7$ équivaut à :",
           "options": [
-            "C'est la bijection réciproque de la fonction logarithme népérien",
-            "C'est la dérivée de la fonction logarithme népérien",
-            "C'est la primitive de $x \\mapsto \\frac{1}{x}$ qui s'annule en $1$",
-            "C'est la fonction $x \\mapsto \\ln x$"
+            "$x = \\ln 7$",
+            "$x = e^7$",
+            "$x = \\frac{7}{e}$",
+            "$x = \\frac{1}{7}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, $\\exp$ est la bijection réciproque de $\\ln$."
+          "explanation": "$\\exp$ est la réciproque de $\\ln$ : $e^x = y$ équivaut à $x = \\ln y$, pour $y > 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q2",
@@ -208,10 +227,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q3",
           "type": "fill_words",
-          "prompt": "Pour tous réels $a$ et $b$, le produit $e^a \\times e^b$ est égal à ___.",
-          "options": ["$e^{a+b}$","$e^{ab}$","$e^{a-b}$","$e^a + e^b$"],
+          "prompt": "Pour tout réel $x$, le produit $e^{2x} \\times e^{3-x}$ est égal à ___.",
+          "options": [
+            "$e^{x+3}$",
+            "$e^{2x(3-x)}$",
+            "$e^{3x+3}$",
+            "$e^{2x} + e^{3-x}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "L'exponentielle transforme les sommes en produits."
+          "explanation": "On additionne les exposants : $2x + (3 - x) = x + 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q4",
@@ -219,28 +243,42 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "prompt": "Comme $e^{\\ln 4} = 4$, l'expression $e^{x - \\ln 4}$ est égale à ___.",
           "options": ["$\\frac{e^x}{4}$","$e^x - 4$","$-4e^x$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Une soustraction dans l'exposant ne donne pas une soustraction en bas. À quelle opération correspond $e^{a-b}$ ?",
+            "Le signe $-$ est dans l'exposant : il ne rend pas le résultat négatif. Une exponentielle est toujours positive."
+          ],
           "explanation": "$e^{x - \\ln 4} = \\frac{e^x}{e^{\\ln 4}} = \\frac{e^x}{4}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q5",
           "type": "true_false",
-          "prompt": "Pour tous réels $a$ et $b$, l'inégalité $e^a < e^b$ équivaut à $a < b$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : la fonction exponentielle est strictement croissante sur $\\mathbb{R}$."
+          "prompt": "Pour tout réel $x$, on a $e^{-x} < e^x$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $e^{-x} < e^x$ équivaut à $-x < x$, soit $x > 0$. Par exemple, pour $x = -1$, on a $e^1 > e^{-1}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q6",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(e^x - 2)(e^{-x} + 1) = 0$ ?",
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(e^x - 5)(e^{2x} + 3) = 0$ ?",
           "options": [
-            "$\\{\\ln 2\\}$",
-            "$\\{\\ln 2 ; -\\ln 2\\}$",
-            "$\\{2\\}$",
+            "$\\{\\ln 5\\}$",
+            "$\\{\\ln 5 ; \\frac{\\ln(-3)}{2}\\}$",
+            "$\\{5\\}$",
             "L'ensemble vide"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{-x} + 1 > 0$ pour tout $x$ : seul $e^x - 2 = 0$ donne une solution, $x = \\ln 2$."
+          "wrongHints": [
+            null,
+            "$\\ln(-3)$ n'existe pas : $e^{2x}$ peut-il être égal à $-3$ ?",
+            "$5$ est la valeur de $e^x$, pas celle de $x$.",
+            "Le facteur $e^{2x} + 3$ ne s'annule jamais, mais l'autre ? Résous $e^x = 5$."
+          ],
+          "explanation": "$e^{2x} + 3 > 0$ pour tout $x$ : seul $e^x - 5 = 0$ donne une solution, $x = \\ln 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_relier",
@@ -304,10 +342,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q1",
             "type": "fill_words",
-            "prompt": "L'équation $e^{2x-1} = e^{x+5}$ a pour unique solution $x$ = ___.",
-            "options": ["$6$","$4$","$-6$","$5$"],
+            "prompt": "L'équation $e^{4x-5} = e^{x+7}$ a pour unique solution $x$ = ___.",
+            "options": [
+              "$4$",
+              "$12$",
+              "$\\frac{2}{5}$",
+              "$-4$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$e^a = e^b \\iff a = b$ : $2x - 1 = x + 5$, donc $x = 6$."
+            "explanation": "$e^a = e^b \\iff a = b$ : $4x - 5 = x + 7$, donc $3x = 12$ et $x = 4$."
           }
         },
         {
@@ -336,10 +379,13 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q3",
             "type": "true_false",
-            "prompt": "L'équation $e^{2x} + e^x - 6 = 0$ a deux solutions réelles : $\\ln 2$ et $\\ln 3$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : avec $X = e^x$, $X^2 + X - 6 = (X - 2)(X + 3)$ ; $X = -3$ est impossible, il reste seulement $x = \\ln 2$."
+            "prompt": "L'équation $e^{2x} + 2e^x - 8 = 0$ a une seule solution réelle : $\\ln 2$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : avec $X = e^x$, $X^2 + 2X - 8 = (X - 2)(X + 4)$. $X = -4$ est impossible, il reste $e^x = 2$, soit $x = \\ln 2$."
           }
         },
         {
@@ -355,6 +401,12 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 5e^x + 4 = 0$ ?",
             "options": ["$\\{0 ; \\ln 4\\}$","$\\{\\ln 4\\}$","$\\{0\\}$","$\\{1 ; 4\\}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Il manque une solution : l'autre valeur de $X$ est $1$. Résous $e^x = 1$.",
+              "Il manque une solution : $X = 4$ est aussi positif. Résous $e^x = 4$.",
+              "Ce sont les valeurs de $X = e^x$. Il reste à trouver $x$."
+            ],
             "explanation": "En posant $X = e^x$ : $X^2 - 5X + 4 = (X - 1)(X - 4) = 0$, donc $e^x = 1$ ($x = 0$) ou $e^x = 4$ ($x = \\ln 4$)."
           }
         },
@@ -387,6 +439,12 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 6e^x + 8 > 0$ ?",
             "options": ["$]-\\infty ; \\ln 2[ \\cup ]\\ln 4 ; +\\infty[$","$]\\ln 2 ; \\ln 4[$","$]-\\infty ; \\ln 4[$","$]\\ln 4 ; +\\infty[$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Le trinôme $X^2 - 6X + 8$ est-il positif entre ses racines, ou à l'extérieur ?",
+              "Essaie $x = \\ln 3$ : $e^{2x} - 6e^x + 8 = 9 - 18 + 8$. Est-ce strictement positif ?",
+              "Essaie $x = 0$ : $1 - 6 + 8 = 3$. Cette valeur convient aussi."
+            ],
             "explanation": "Avec $X = e^x > 0$ : $X^2 - 6X + 8 = (X - 2)(X - 4) > 0$ pour $X < 2$ ou $X > 4$, soit $x < \\ln 2$ ou $x > \\ln 4$."
           }
         },
@@ -427,10 +485,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q1",
           "type": "fill_words",
-          "prompt": "L'équation $e^{2x-1} = e^{x+5}$ a pour unique solution $x$ = ___.",
-          "options": ["$6$","$4$","$-6$","$5$"],
+          "prompt": "L'équation $e^{4x-5} = e^{x+7}$ a pour unique solution $x$ = ___.",
+          "options": [
+            "$4$",
+            "$12$",
+            "$\\frac{2}{5}$",
+            "$-4$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$e^a = e^b \\iff a = b$ : $2x - 1 = x + 5$, donc $x = 6$."
+          "explanation": "$e^a = e^b \\iff a = b$ : $4x - 5 = x + 7$, donc $3x = 12$ et $x = 4$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q2",
@@ -443,10 +506,13 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q3",
           "type": "true_false",
-          "prompt": "L'équation $e^{2x} + e^x - 6 = 0$ a deux solutions réelles : $\\ln 2$ et $\\ln 3$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : avec $X = e^x$, $X^2 + X - 6 = (X - 2)(X + 3)$ ; $X = -3$ est impossible, il reste seulement $x = \\ln 2$."
+          "prompt": "L'équation $e^{2x} + 2e^x - 8 = 0$ a une seule solution réelle : $\\ln 2$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : avec $X = e^x$, $X^2 + 2X - 8 = (X - 2)(X + 4)$. $X = -4$ est impossible, il reste $e^x = 2$, soit $x = \\ln 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q4",
@@ -454,6 +520,12 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 5e^x + 4 = 0$ ?",
           "options": ["$\\{0 ; \\ln 4\\}$","$\\{\\ln 4\\}$","$\\{0\\}$","$\\{1 ; 4\\}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Il manque une solution : l'autre valeur de $X$ est $1$. Résous $e^x = 1$.",
+            "Il manque une solution : $X = 4$ est aussi positif. Résous $e^x = 4$.",
+            "Ce sont les valeurs de $X = e^x$. Il reste à trouver $x$."
+          ],
           "explanation": "En posant $X = e^x$ : $X^2 - 5X + 4 = (X - 1)(X - 4) = 0$, donc $e^x = 1$ ($x = 0$) ou $e^x = 4$ ($x = \\ln 4$)."
         },
         {
@@ -470,6 +542,12 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 6e^x + 8 > 0$ ?",
           "options": ["$]-\\infty ; \\ln 2[ \\cup ]\\ln 4 ; +\\infty[$","$]\\ln 2 ; \\ln 4[$","$]-\\infty ; \\ln 4[$","$]\\ln 4 ; +\\infty[$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Le trinôme $X^2 - 6X + 8$ est-il positif entre ses racines, ou à l'extérieur ?",
+            "Essaie $x = \\ln 3$ : $e^{2x} - 6e^x + 8 = 9 - 18 + 8$. Est-ce strictement positif ?",
+            "Essaie $x = 0$ : $1 - 6 + 8 = 3$. Cette valeur convient aussi."
+          ],
           "explanation": "Avec $X = e^x > 0$ : $X^2 - 6X + 8 = (X - 2)(X - 4) > 0$ pour $X < 2$ ou $X > 4$, soit $x < \\ln 2$ ou $x > \\ln 4$."
         },
         {
@@ -538,15 +616,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q1",
             "type": "mcq",
-            "prompt": "Que valent $\\lim_{x \\to -\\infty} e^x$ et $\\lim_{x \\to +\\infty} e^x$ ?",
+            "prompt": "Que vaut $\\lim_{x \\to +\\infty} (3 - 2e^{-x})$ ?",
             "options": [
-              "$0$ et $+\\infty$",
-              "$+\\infty$ et $0$",
-              "$1$ et $+\\infty$",
-              "$0$ et $1$"
+              "$3$",
+              "$1$",
+              "$+\\infty$",
+              "$-\\infty$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$e^x \\to 0$ quand $x \\to -\\infty$ et $e^x \\to +\\infty$ quand $x \\to +\\infty$."
+            "explanation": "Quand $x \\to +\\infty$, $-x \\to -\\infty$, donc $e^{-x} \\to 0$ et $3 - 2e^{-x} \\to 3$."
           }
         },
         {
@@ -559,15 +637,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q2",
             "type": "mcq",
-            "prompt": "Que vaut la dérivée de la fonction $x \\mapsto e^x$ ?",
+            "prompt": "Que vaut la dérivée de la fonction $x \\mapsto 5e^x - x^2$ ?",
             "options": [
-              "$e^x$",
-              "$xe^x$",
-              "$\\frac{1}{x}e^x$",
-              "$\\ln x$"
+              "$5e^x - 2x$",
+              "$5xe^{x-1} - 2x$",
+              "$e^x - 2x$",
+              "$5e^x - 2$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $e^x$ est $e^x$ elle-même."
+            "explanation": "$(e^x)' = e^x$, donc $(5e^x)' = 5e^x$, et $(x^2)' = 2x$."
           }
         },
         {
@@ -580,10 +658,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q3",
             "type": "fill_words",
-            "prompt": "La limite de $(x + 1)e^x$ quand $x$ tend vers $-\\infty$ vaut ___.",
-            "options": ["$0$","$-\\infty$","$+\\infty$","$1$"],
+            "prompt": "La limite de $(3x - 2)e^x + 4$ quand $x$ tend vers $-\\infty$ vaut ___.",
+            "options": [
+              "$4$",
+              "$0$",
+              "$-\\infty$",
+              "$2$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$xe^x \\to 0$ et $e^x \\to 0$ en $-\\infty$ : l'exponentielle l'emporte."
+            "explanation": "$(3x - 2)e^x = 3xe^x - 2e^x \\to 0$ en $-\\infty$ : il reste $4$."
           }
         },
         {
@@ -596,15 +679,21 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q4",
             "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} x(e^{-x} + 1)$ ?",
+            "prompt": "Que vaut $\\lim_{x \\to +\\infty} (x^2 + 1)(e^{-x} - 3)$ ?",
             "options": [
               "$0$",
-              "$1$",
-              "$+\\infty$",
-              "$-\\infty$"
+              "$-3$",
+              "$-\\infty$",
+              "$+\\infty$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "$x(e^{-x} + 1) = x\\left(\\frac{1}{e^x} + 1\\right) \\to +\\infty \\times 1 = +\\infty$."
+            "wrongHints": [
+              "$e^{-x}$ tend vers $0$, mais pas $e^{-x} - 3$. Vers quoi tend cette parenthèse ?",
+              "C'est la limite de la seconde parenthèse. Il reste à multiplier par $x^2 + 1$, qui devient très grand.",
+              null,
+              "La première parenthèse tend bien vers $+\\infty$. Mais quel est le signe de la limite de la seconde ?"
+            ],
+            "explanation": "$x^2 + 1 \\to +\\infty$ et $e^{-x} - 3 \\to -3$ : le produit tend vers $-\\infty$."
           }
         },
         {
@@ -620,6 +709,12 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "prompt": "Pour $f(x) = (2x + 3)e^x$, la dérivée $f'(x)$ vaut ___.",
             "options": ["$(2x + 5)e^x$","$(2x + 3)e^x$","$2e^x$","$(2x + 1)e^x$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Tu as gardé seulement le second morceau. Il manque la dérivée de $2x + 3$ multipliée par $e^x$.",
+              "Ici, c'est un produit : $(uv)' = u'v + uv'$. Il manque un morceau.",
+              "Vérifie le signe : on additionne $2$ et $2x + 3$."
+            ],
             "explanation": "$f'(x) = 2 \\times e^x + (2x + 3)e^x = (2x + 5)e^x$."
           }
         },
@@ -633,10 +728,13 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q6",
             "type": "true_false",
-            "prompt": "La fonction $f(x) = (x - 2)e^x$ admet sur $\\mathbb{R}$ un minimum égal à $-e$, atteint en $x = 1$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : $f'(x) = (x - 1)e^x$ change de signe en $1$ (négatif puis positif) et $f(1) = -e$."
+            "prompt": "Sur $\\mathbb{R}$, la fonction $g(x) = (x - 3)e^x$ atteint son minimum en $x = 3$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $g'(x) = e^x + (x - 3)e^x = (x - 2)e^x$ change de signe en $2$ (négatif puis positif). Le minimum est atteint en $x = 2$ ; en $3$, la fonction s'annule."
           }
         },
         {
@@ -676,49 +774,60 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q1",
           "type": "mcq",
-          "prompt": "Que valent $\\lim_{x \\to -\\infty} e^x$ et $\\lim_{x \\to +\\infty} e^x$ ?",
+          "prompt": "Que vaut $\\lim_{x \\to +\\infty} (3 - 2e^{-x})$ ?",
           "options": [
-            "$0$ et $+\\infty$",
-            "$+\\infty$ et $0$",
-            "$1$ et $+\\infty$",
-            "$0$ et $1$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "$e^x \\to 0$ quand $x \\to -\\infty$ et $e^x \\to +\\infty$ quand $x \\to +\\infty$."
-        },
-        {
-          "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q2",
-          "type": "mcq",
-          "prompt": "Que vaut la dérivée de la fonction $x \\mapsto e^x$ ?",
-          "options": [
-            "$e^x$",
-            "$xe^x$",
-            "$\\frac{1}{x}e^x$",
-            "$\\ln x$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $e^x$ est $e^x$ elle-même."
-        },
-        {
-          "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q3",
-          "type": "fill_words",
-          "prompt": "La limite de $(x + 1)e^x$ quand $x$ tend vers $-\\infty$ vaut ___.",
-          "options": ["$0$","$-\\infty$","$+\\infty$","$1$"],
-          "correctAnswerIndex": 0,
-          "explanation": "$xe^x \\to 0$ et $e^x \\to 0$ en $-\\infty$ : l'exponentielle l'emporte."
-        },
-        {
-          "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} x(e^{-x} + 1)$ ?",
-          "options": [
-            "$0$",
+            "$3$",
             "$1$",
             "$+\\infty$",
             "$-\\infty$"
           ],
+          "correctAnswerIndex": 0,
+          "explanation": "Quand $x \\to +\\infty$, $-x \\to -\\infty$, donc $e^{-x} \\to 0$ et $3 - 2e^{-x} \\to 3$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q2",
+          "type": "mcq",
+          "prompt": "Que vaut la dérivée de la fonction $x \\mapsto 5e^x - x^2$ ?",
+          "options": [
+            "$5e^x - 2x$",
+            "$5xe^{x-1} - 2x$",
+            "$e^x - 2x$",
+            "$5e^x - 2$"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "$(e^x)' = e^x$, donc $(5e^x)' = 5e^x$, et $(x^2)' = 2x$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q3",
+          "type": "fill_words",
+          "prompt": "La limite de $(3x - 2)e^x + 4$ quand $x$ tend vers $-\\infty$ vaut ___.",
+          "options": [
+            "$4$",
+            "$0$",
+            "$-\\infty$",
+            "$2$"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "$(3x - 2)e^x = 3xe^x - 2e^x \\to 0$ en $-\\infty$ : il reste $4$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q4",
+          "type": "mcq",
+          "prompt": "Que vaut $\\lim_{x \\to +\\infty} (x^2 + 1)(e^{-x} - 3)$ ?",
+          "options": [
+            "$0$",
+            "$-3$",
+            "$-\\infty$",
+            "$+\\infty$"
+          ],
           "correctAnswerIndex": 2,
-          "explanation": "$x(e^{-x} + 1) = x\\left(\\frac{1}{e^x} + 1\\right) \\to +\\infty \\times 1 = +\\infty$."
+          "wrongHints": [
+            "$e^{-x}$ tend vers $0$, mais pas $e^{-x} - 3$. Vers quoi tend cette parenthèse ?",
+            "C'est la limite de la seconde parenthèse. Il reste à multiplier par $x^2 + 1$, qui devient très grand.",
+            null,
+            "La première parenthèse tend bien vers $+\\infty$. Mais quel est le signe de la limite de la seconde ?"
+          ],
+          "explanation": "$x^2 + 1 \\to +\\infty$ et $e^{-x} - 3 \\to -3$ : le produit tend vers $-\\infty$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q5",
@@ -726,15 +835,24 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "prompt": "Pour $f(x) = (2x + 3)e^x$, la dérivée $f'(x)$ vaut ___.",
           "options": ["$(2x + 5)e^x$","$(2x + 3)e^x$","$2e^x$","$(2x + 1)e^x$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Tu as gardé seulement le second morceau. Il manque la dérivée de $2x + 3$ multipliée par $e^x$.",
+            "Ici, c'est un produit : $(uv)' = u'v + uv'$. Il manque un morceau.",
+            "Vérifie le signe : on additionne $2$ et $2x + 3$."
+          ],
           "explanation": "$f'(x) = 2 \\times e^x + (2x + 3)e^x = (2x + 5)e^x$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q6",
           "type": "true_false",
-          "prompt": "La fonction $f(x) = (x - 2)e^x$ admet sur $\\mathbb{R}$ un minimum égal à $-e$, atteint en $x = 1$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : $f'(x) = (x - 1)e^x$ change de signe en $1$ (négatif puis positif) et $f(1) = -e$."
+          "prompt": "Sur $\\mathbb{R}$, la fonction $g(x) = (x - 3)e^x$ atteint son minimum en $x = 3$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $g'(x) = e^x + (x - 3)e^x = (x - 2)e^x$ change de signe en $2$ (négatif puis positif). Le minimum est atteint en $x = 2$ ; en $3$, la fonction s'annule."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_relier",
@@ -765,7 +883,7 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
     {
       "id": "terminale_c_maths_numerique_l07_exponentielle_p04",
       "order": 4,
-      "title": "Dérivées et primitives de e^u",
+      "title": "Dérivées et primitives de $e^u$",
       "summary": "(e^u)' = u'·e^u ; une primitive de u'·e^u est e^u.",
       "conceptExplanation": "Dérivée de $e^u$ : si $u$ est dérivable sur un intervalle $K$, alors la fonction $x \\mapsto e^{u(x)}$ est dérivable sur $K$ et $(e^u)'(x) = u'(x) \\times e^{u(x)}$.\nPrimitive de $u'e^u$ : si $u$ est dérivable sur un intervalle $K$, alors la fonction $x \\mapsto u'(x) \\times e^{u(x)}$ a pour primitives sur $K$ les fonctions $x \\mapsto e^{u(x)} + c$ avec $c \\in \\mathbb{R}$.",
       "keyRule": "(e^u)' = u'·e^u. Primitive de u'·e^u : e^u + c. On reconnaît u' devant e^u.",
@@ -801,15 +919,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q1",
             "type": "mcq",
-            "prompt": "Si $u$ est dérivable sur $K$, que vaut $(e^u)'$ ?",
+            "prompt": "Que vaut la dérivée de $x \\mapsto e^{-4x+1}$ ?",
             "options": [
-              "$u'e^u$",
-              "$e^{u'}$",
-              "$\\frac{e^u}{u'}$",
-              "$u e^u$"
+              "$-4e^{-4x+1}$",
+              "$e^{-4x+1}$",
+              "$(-4x + 1)e^{-4x}$",
+              "$e^{-4}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$(e^u)' = u' \\times e^u$ : on dérive l'exposant puis on multiplie par $e^u$."
+            "explanation": "$(e^u)' = u'e^u$ avec $u = -4x + 1$ et $u' = -4$."
           }
         },
         {
@@ -838,10 +956,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q3",
             "type": "fill_words",
-            "prompt": "Sur $\\mathbb{R}$, la dérivée de $g(x) = e^{x^3 - 4x - 1}$ est $g'(x)$ = ___.",
-            "options": ["$(3x^2 - 4)e^{x^3 - 4x - 1}$","$(3x^2 + 4)e^{x^3 - 4x - 1}$","$e^{x^3 - 4x - 1}$"],
+            "prompt": "Sur $\\mathbb{R}$, la dérivée de $g(x) = e^{x^2 - 5x + 2}$ est $g'(x)$ = ___.",
+            "options": [
+              "$(2x - 5)e^{x^2 - 5x + 2}$",
+              "$(2x + 2)e^{x^2 - 5x + 2}$",
+              "$e^{x^2 - 5x + 2}$",
+              "$e^{2x - 5}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$(e^u)' = u'e^u$ avec $u' = 3x^2 - 4$."
+            "explanation": "$(e^u)' = u'e^u$ avec $u = x^2 - 5x + 2$ et $u' = 2x - 5$."
           }
         },
         {
@@ -854,15 +977,21 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q4",
             "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = (\\sin 2x)e^{\\cos 2x}$ ?",
+            "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = (\\cos 3x)e^{\\sin 3x}$ ?",
             "options": [
-              "$F(x) = -\\frac{1}{2}e^{\\cos 2x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-              "$F(x) = e^{\\cos 2x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-              "$F(x) = \\frac{1}{2}e^{\\cos 2x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-              "$F(x) = -2e^{\\cos 2x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$"
+              "$F(x) = \\frac{1}{3}e^{\\sin 3x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
+              "$F(x) = e^{\\sin 3x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
+              "$F(x) = 3e^{\\sin 3x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
+              "$F(x) = -\\frac{1}{3}e^{\\sin 3x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = \\cos 2x$, $u'(x) = -2\\sin 2x$ : $f = -\\frac{1}{2}u'e^u$, une primitive est $-\\frac{1}{2}e^{\\cos 2x}$."
+            "wrongHints": [
+              null,
+              "Vérifie en dérivant : la dérivée de $\\sin 3x$ fait apparaître un facteur en plus. Lequel ?",
+              "Vérifie en dérivant : le facteur $3$ apparaît déjà tout seul. Faut-il multiplier ou diviser ?",
+              "Vérifie le signe : la dérivée de $\\sin 3x$ est $3\\cos 3x$, sans signe $-$."
+            ],
+            "explanation": "Avec $u(x) = \\sin 3x$, $u'(x) = 3\\cos 3x$ : $f = \\frac{1}{3}u'e^u$, une primitive est $\\frac{1}{3}e^{\\sin 3x}$."
           }
         },
         {
@@ -875,10 +1004,13 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q5",
             "type": "true_false",
-            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = xe^{x^2}$ sont les fonctions $F(x) = e^{x^2} + \\alpha$, $\\alpha \\in \\mathbb{R}$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : $(e^{x^2})' = 2xe^{x^2}$ ; il faut $F(x) = \\frac{1}{2}e^{x^2} + \\alpha$."
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = x^2e^{x^3}$ sont les fonctions $F(x) = \\frac{1}{3}e^{x^3} + \\alpha$, $\\alpha \\in \\mathbb{R}$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $(e^{x^3})' = 3x^2e^{x^3}$, donc $\\left(\\frac{1}{3}e^{x^3}\\right)' = x^2e^{x^3}$."
           }
         },
         {
@@ -891,15 +1023,21 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q6",
             "type": "mcq",
-            "prompt": "Quelle est la primitive sur $\\mathbb{R}$ de $f(x) = (x^2 - 4)e^{2x}$ qui s'annule en $0$ ?",
+            "prompt": "Quelle est la primitive sur $\\mathbb{R}$ de $f(x) = (2x + 1)e^x$ qui s'annule en $0$ ?",
             "options": [
-              "$F(x) = \\left(\\frac{1}{2}x^2 - \\frac{1}{2}x - \\frac{7}{4}\\right)e^{2x} + \\frac{7}{4}$",
-              "$F(x) = \\left(\\frac{1}{2}x^2 - \\frac{1}{2}x - \\frac{7}{4}\\right)e^{2x}$",
-              "$F(x) = \\left(x^2 - x - \\frac{7}{2}\\right)e^{2x} + \\frac{7}{4}$",
-              "$F(x) = \\left(\\frac{1}{2}x^2 + \\frac{1}{2}x - \\frac{7}{4}\\right)e^{2x} + \\frac{7}{4}$"
+              "$F(x) = (2x - 1)e^x + 1$",
+              "$F(x) = (2x - 1)e^x$",
+              "$F(x) = (x^2 + x)e^x$",
+              "$F(x) = (2x + 3)e^x - 3$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $\\alpha = \\frac{1}{2}$, $\\beta = -\\frac{1}{2}$, $\\gamma = -\\frac{7}{4}$, on a $F(0) = -\\frac{7}{4} + C = 0$ donc $C = \\frac{7}{4}$."
+            "wrongHints": [
+              null,
+              "C'est bien une primitive de $f$. Mais que vaut-elle en $0$ ?",
+              "On ne primitive pas un produit facteur par facteur. Dérive ta réponse pour vérifier.",
+              "Vérifie en dérivant : $(2x + 3)e^x$ donne $(2x + 5)e^x$. Cherche $F(x) = (\\alpha x + \\beta)e^x + c$."
+            ],
+            "explanation": "Avec $F(x) = (\\alpha x + \\beta)e^x + c$, $F'(x) = (\\alpha x + \\alpha + \\beta)e^x$ : $\\alpha = 2$ et $\\beta = -1$. Puis $F(0) = -1 + c = 0$ donne $c = 1$."
           }
         },
         {
@@ -939,15 +1077,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q1",
           "type": "mcq",
-          "prompt": "Si $u$ est dérivable sur $K$, que vaut $(e^u)'$ ?",
+          "prompt": "Que vaut la dérivée de $x \\mapsto e^{-4x+1}$ ?",
           "options": [
-            "$u'e^u$",
-            "$e^{u'}$",
-            "$\\frac{e^u}{u'}$",
-            "$u e^u$"
+            "$-4e^{-4x+1}$",
+            "$e^{-4x+1}$",
+            "$(-4x + 1)e^{-4x}$",
+            "$e^{-4}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$(e^u)' = u' \\times e^u$ : on dérive l'exposant puis on multiplie par $e^u$."
+          "explanation": "$(e^u)' = u'e^u$ avec $u = -4x + 1$ et $u' = -4$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q2",
@@ -960,44 +1098,64 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q3",
           "type": "fill_words",
-          "prompt": "Sur $\\mathbb{R}$, la dérivée de $g(x) = e^{x^3 - 4x - 1}$ est $g'(x)$ = ___.",
-          "options": ["$(3x^2 - 4)e^{x^3 - 4x - 1}$","$(3x^2 + 4)e^{x^3 - 4x - 1}$","$e^{x^3 - 4x - 1}$"],
+          "prompt": "Sur $\\mathbb{R}$, la dérivée de $g(x) = e^{x^2 - 5x + 2}$ est $g'(x)$ = ___.",
+          "options": [
+            "$(2x - 5)e^{x^2 - 5x + 2}$",
+            "$(2x + 2)e^{x^2 - 5x + 2}$",
+            "$e^{x^2 - 5x + 2}$",
+            "$e^{2x - 5}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$(e^u)' = u'e^u$ avec $u' = 3x^2 - 4$."
+          "explanation": "$(e^u)' = u'e^u$ avec $u = x^2 - 5x + 2$ et $u' = 2x - 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q4",
           "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = (\\sin 2x)e^{\\cos 2x}$ ?",
+          "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = (\\cos 3x)e^{\\sin 3x}$ ?",
           "options": [
-            "$F(x) = -\\frac{1}{2}e^{\\cos 2x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-            "$F(x) = e^{\\cos 2x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-            "$F(x) = \\frac{1}{2}e^{\\cos 2x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-            "$F(x) = -2e^{\\cos 2x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$"
+            "$F(x) = \\frac{1}{3}e^{\\sin 3x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
+            "$F(x) = e^{\\sin 3x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
+            "$F(x) = 3e^{\\sin 3x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
+            "$F(x) = -\\frac{1}{3}e^{\\sin 3x} + \\alpha$, où $\\alpha \\in \\mathbb{R}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = \\cos 2x$, $u'(x) = -2\\sin 2x$ : $f = -\\frac{1}{2}u'e^u$, une primitive est $-\\frac{1}{2}e^{\\cos 2x}$."
+          "wrongHints": [
+            null,
+            "Vérifie en dérivant : la dérivée de $\\sin 3x$ fait apparaître un facteur en plus. Lequel ?",
+            "Vérifie en dérivant : le facteur $3$ apparaît déjà tout seul. Faut-il multiplier ou diviser ?",
+            "Vérifie le signe : la dérivée de $\\sin 3x$ est $3\\cos 3x$, sans signe $-$."
+          ],
+          "explanation": "Avec $u(x) = \\sin 3x$, $u'(x) = 3\\cos 3x$ : $f = \\frac{1}{3}u'e^u$, une primitive est $\\frac{1}{3}e^{\\sin 3x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q5",
           "type": "true_false",
-          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = xe^{x^2}$ sont les fonctions $F(x) = e^{x^2} + \\alpha$, $\\alpha \\in \\mathbb{R}$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : $(e^{x^2})' = 2xe^{x^2}$ ; il faut $F(x) = \\frac{1}{2}e^{x^2} + \\alpha$."
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = x^2e^{x^3}$ sont les fonctions $F(x) = \\frac{1}{3}e^{x^3} + \\alpha$, $\\alpha \\in \\mathbb{R}$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $(e^{x^3})' = 3x^2e^{x^3}$, donc $\\left(\\frac{1}{3}e^{x^3}\\right)' = x^2e^{x^3}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q6",
           "type": "mcq",
-          "prompt": "Quelle est la primitive sur $\\mathbb{R}$ de $f(x) = (x^2 - 4)e^{2x}$ qui s'annule en $0$ ?",
+          "prompt": "Quelle est la primitive sur $\\mathbb{R}$ de $f(x) = (2x + 1)e^x$ qui s'annule en $0$ ?",
           "options": [
-            "$F(x) = \\left(\\frac{1}{2}x^2 - \\frac{1}{2}x - \\frac{7}{4}\\right)e^{2x} + \\frac{7}{4}$",
-            "$F(x) = \\left(\\frac{1}{2}x^2 - \\frac{1}{2}x - \\frac{7}{4}\\right)e^{2x}$",
-            "$F(x) = \\left(x^2 - x - \\frac{7}{2}\\right)e^{2x} + \\frac{7}{4}$",
-            "$F(x) = \\left(\\frac{1}{2}x^2 + \\frac{1}{2}x - \\frac{7}{4}\\right)e^{2x} + \\frac{7}{4}$"
+            "$F(x) = (2x - 1)e^x + 1$",
+            "$F(x) = (2x - 1)e^x$",
+            "$F(x) = (x^2 + x)e^x$",
+            "$F(x) = (2x + 3)e^x - 3$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $\\alpha = \\frac{1}{2}$, $\\beta = -\\frac{1}{2}$, $\\gamma = -\\frac{7}{4}$, on a $F(0) = -\\frac{7}{4} + C = 0$ donc $C = \\frac{7}{4}$."
+          "wrongHints": [
+            null,
+            "C'est bien une primitive de $f$. Mais que vaut-elle en $0$ ?",
+            "On ne primitive pas un produit facteur par facteur. Dérive ta réponse pour vérifier.",
+            "Vérifie en dérivant : $(2x + 3)e^x$ donne $(2x + 5)e^x$. Cherche $F(x) = (\\alpha x + \\beta)e^x + c$."
+          ],
+          "explanation": "Avec $F(x) = (\\alpha x + \\beta)e^x + c$, $F'(x) = (\\alpha x + \\alpha + \\beta)e^x$ : $\\alpha = 2$ et $\\beta = -1$. Puis $F(0) = -1 + c = 0$ donne $c = 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_relier",
@@ -1081,15 +1239,21 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q2",
             "type": "mcq",
-            "prompt": "Que vaut la dérivée de la fonction $x \\mapsto a^x$ (avec $a > 0$, $a \\neq 1$) ?",
+            "prompt": "Que vaut la dérivée de $x \\mapsto 5^x - x^5$ sur $]0 ; +\\infty[$ ?",
             "options": [
-              "$\\ln(a) \\times a^x$",
-              "$a \\times a^x$",
-              "$\\frac{a^x}{\\ln a}$",
-              "$x a^{x-1}$"
+              "$\\ln(5) \\times 5^x - 5x^4$",
+              "$x5^{x-1} - 5x^4$",
+              "$5^x - 5x^4$",
+              "$\\ln(5) \\times 5^x - \\ln(5) \\times x^5$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Comme $a^x = e^{x\\ln a}$, on a $(a^x)' = \\ln(a) \\times a^x$."
+            "wrongHints": [
+              null,
+              "La règle $nx^{n-1}$ marche quand la variable est en bas. Dans $5^x$, la variable est en exposant : écris $5^x = e^{x\\ln 5}$.",
+              "Seule $e^x$ est égale à sa dérivée. Écris $5^x = e^{x\\ln 5}$ et dérive l'exposant.",
+              "Le premier terme est bon. Dans $x^5$, la variable est en bas : quelle règle utilise-t-on ?"
+            ],
+            "explanation": "$(5^x)' = \\ln(5) \\times 5^x$ (variable en exposant) et $(x^5)' = 5x^4$ (variable en bas)."
           }
         },
         {
@@ -1121,6 +1285,12 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(0{,}4)^{2x} > (0{,}4)^{x+3}$ ?",
             "options": ["$]-\\infty ; 3[$","$]3 ; +\\infty[$","$]-\\infty ; 3]$","$]-3 ; +\\infty[$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "La base $0{,}4$ est plus petite que $1$ : la fonction $x \\mapsto (0{,}4)^x$ monte-t-elle ou descend-elle ?",
+              "L'inégalité de départ est stricte : la borne est-elle solution ?",
+              "Compare les exposants $2x$ et $x + 3$, en inversant le sens. Que vaut la borne ?"
+            ],
             "explanation": "Comme $0 < 0{,}4 < 1$, la fonction $x \\mapsto (0{,}4)^x$ est décroissante : l'inégalité s'inverse, $2x < x + 3$, soit $x < 3$."
           }
         },
@@ -1134,15 +1304,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q5",
             "type": "mcq",
-            "prompt": "Comment est définie la fonction puissance $x \\mapsto x^\\alpha$ (avec $\\alpha$ réel non nul) ?",
+            "prompt": "Pour $x > 0$, le nombre $e^{-2\\ln x}$ est égal à :",
             "options": [
-              "$x^\\alpha = e^{\\alpha\\ln x}$ sur $]0 ; +\\infty[$",
-              "$x^\\alpha = e^{x\\ln\\alpha}$ sur $\\mathbb{R}$",
-              "$x^\\alpha = \\alpha\\ln x$ sur $]0 ; +\\infty[$",
-              "$x^\\alpha = \\ln(\\alpha x)$ sur $\\mathbb{R}$"
+              "$\\frac{1}{x^2}$",
+              "$-2x$",
+              "$-x^2$",
+              "$\\frac{1}{2x}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, $x^\\alpha = e^{\\alpha\\ln x}$ pour $x > 0$."
+            "explanation": "$x^\\alpha = e^{\\alpha\\ln x}$ : avec $\\alpha = -2$, on obtient $x^{-2} = \\frac{1}{x^2}$."
           }
         },
         {
@@ -1155,10 +1325,13 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q6",
             "type": "true_false",
-            "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : en $+\\infty$, l'exponentielle l'emporte sur toute puissance de $x$."
+            "prompt": "On a $\\lim_{x \\to +\\infty} x^{10}e^{-x} = +\\infty$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : en $+\\infty$, l'exponentielle l'emporte sur toute puissance de $x$, même $x^{10}$. La limite est $0$."
           }
         },
         {
@@ -1206,15 +1379,21 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q2",
           "type": "mcq",
-          "prompt": "Que vaut la dérivée de la fonction $x \\mapsto a^x$ (avec $a > 0$, $a \\neq 1$) ?",
+          "prompt": "Que vaut la dérivée de $x \\mapsto 5^x - x^5$ sur $]0 ; +\\infty[$ ?",
           "options": [
-            "$\\ln(a) \\times a^x$",
-            "$a \\times a^x$",
-            "$\\frac{a^x}{\\ln a}$",
-            "$x a^{x-1}$"
+            "$\\ln(5) \\times 5^x - 5x^4$",
+            "$x5^{x-1} - 5x^4$",
+            "$5^x - 5x^4$",
+            "$\\ln(5) \\times 5^x - \\ln(5) \\times x^5$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Comme $a^x = e^{x\\ln a}$, on a $(a^x)' = \\ln(a) \\times a^x$."
+          "wrongHints": [
+            null,
+            "La règle $nx^{n-1}$ marche quand la variable est en bas. Dans $5^x$, la variable est en exposant : écris $5^x = e^{x\\ln 5}$.",
+            "Seule $e^x$ est égale à sa dérivée. Écris $5^x = e^{x\\ln 5}$ et dérive l'exposant.",
+            "Le premier terme est bon. Dans $x^5$, la variable est en bas : quelle règle utilise-t-on ?"
+          ],
+          "explanation": "$(5^x)' = \\ln(5) \\times 5^x$ (variable en exposant) et $(x^5)' = 5x^4$ (variable en bas)."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q3",
@@ -1230,28 +1409,37 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(0{,}4)^{2x} > (0{,}4)^{x+3}$ ?",
           "options": ["$]-\\infty ; 3[$","$]3 ; +\\infty[$","$]-\\infty ; 3]$","$]-3 ; +\\infty[$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "La base $0{,}4$ est plus petite que $1$ : la fonction $x \\mapsto (0{,}4)^x$ monte-t-elle ou descend-elle ?",
+            "L'inégalité de départ est stricte : la borne est-elle solution ?",
+            "Compare les exposants $2x$ et $x + 3$, en inversant le sens. Que vaut la borne ?"
+          ],
           "explanation": "Comme $0 < 0{,}4 < 1$, la fonction $x \\mapsto (0{,}4)^x$ est décroissante : l'inégalité s'inverse, $2x < x + 3$, soit $x < 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q5",
           "type": "mcq",
-          "prompt": "Comment est définie la fonction puissance $x \\mapsto x^\\alpha$ (avec $\\alpha$ réel non nul) ?",
+          "prompt": "Pour $x > 0$, le nombre $e^{-2\\ln x}$ est égal à :",
           "options": [
-            "$x^\\alpha = e^{\\alpha\\ln x}$ sur $]0 ; +\\infty[$",
-            "$x^\\alpha = e^{x\\ln\\alpha}$ sur $\\mathbb{R}$",
-            "$x^\\alpha = \\alpha\\ln x$ sur $]0 ; +\\infty[$",
-            "$x^\\alpha = \\ln(\\alpha x)$ sur $\\mathbb{R}$"
+            "$\\frac{1}{x^2}$",
+            "$-2x$",
+            "$-x^2$",
+            "$\\frac{1}{2x}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, $x^\\alpha = e^{\\alpha\\ln x}$ pour $x > 0$."
+          "explanation": "$x^\\alpha = e^{\\alpha\\ln x}$ : avec $\\alpha = -2$, on obtient $x^{-2} = \\frac{1}{x^2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q6",
           "type": "true_false",
-          "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : en $+\\infty$, l'exponentielle l'emporte sur toute puissance de $x$."
+          "prompt": "On a $\\lim_{x \\to +\\infty} x^{10}e^{-x} = +\\infty$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : en $+\\infty$, l'exponentielle l'emporte sur toute puissance de $x$, même $x^{10}$. La limite est $0$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_relier",
@@ -1309,10 +1497,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q1",
             "type": "fill_words",
-            "prompt": "Avec $M(t) = 50e^{-0{,}75t}$, la masse de médicament passe sous $10$ mg au bout d'environ ___ heures.",
-            "options": ["$2{,}15$","$0{,}75$","$20$","$1$"],
+            "prompt": "Avec $M(t) = 80e^{-0{,}5t}$, la masse de médicament (en mg) passe sous $20$ mg au bout d'environ ___ heures.",
+            "options": [
+              "$2{,}77$",
+              "$1{,}39$",
+              "$4$",
+              "$0{,}69$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{-0{,}75t} < 0{,}2$ donne $t > \\frac{\\ln 5}{0{,}75} \\approx 2{,}15$."
+            "explanation": "$e^{-0{,}5t} < \\frac{20}{80} = 0{,}25$ donne $t > \\frac{\\ln 4}{0{,}5} \\approx 2{,}77$."
           }
         },
         {
@@ -1328,6 +1521,12 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "prompt": "La proportion de la population au courant d'une offre après $t$ jours est $P(t) = 1 - e^{-0{,}3t}$. Pour que $95\\%$ de la population soit au courant, il faut ___ jours de publicité.",
             "options": ["$10$","$9$","$20$","$95$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie : $P(9) = 1 - e^{-2{,}7} \\approx 0{,}933$. Est-ce au moins $0{,}95$ ?",
+              "Tu as trouvé $e^{0{,}3t} \\geq 20$. Il reste à prendre le logarithme, puis à diviser par $0{,}3$.",
+              "$95$ est un pourcentage. Résous $1 - e^{-0{,}3t} \\geq 0{,}95$."
+            ],
             "explanation": "$P(t) \\geq 0{,}95$ donne $e^{-0{,}3t} \\leq 0{,}05$, soit $t \\geq \\frac{\\ln 20}{0{,}3} \\approx 9{,}99$ : il faut $10$ jours."
           }
         },
@@ -1341,10 +1540,13 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q3",
             "type": "true_false",
-            "prompt": "Avec $P(t) = 1 - e^{-0{,}21t}$, une semaine de publicité suffit pour que $90\\%$ de la population soit au courant.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : $P(7) = 1 - e^{-1{,}47} \\approx 0{,}77$ ; il faut $11$ jours."
+            "prompt": "La proportion de la population au courant d'une offre après $t$ jours est $P(t) = 1 - e^{-0{,}25t}$. Cinq jours suffisent pour que $70\\%$ de la population soit au courant.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $P(5) = 1 - e^{-1{,}25} \\approx 0{,}71$, ce qui dépasse $0{,}70$."
           }
         },
         {
@@ -1360,6 +1562,12 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "prompt": "Une population de $8000$ habitants évolue suivant $8000e^{0{,}2n}$, où $n$ est le nombre d'années. Au bout de combien d'années dépassera-t-elle $20000$ habitants ?",
             "options": ["Dès la $1$ère année","Dès la $3$ème année","Dès la $5$ème année","Dès la $10$ème année"],
             "correctAnswerIndex": 2,
+            "wrongHints": [
+              "Vérifie : au bout d'un an, $8000e^{0{,}2} \\approx 9771$ habitants.",
+              "Vérifie : au bout de $3$ ans, $8000e^{0{,}6} \\approx 14577$ habitants.",
+              null,
+              "Au bout de $10$ ans, c'est dépassé depuis longtemps. Résous $e^{0{,}2n} > 2{,}5$ avec le logarithme."
+            ],
             "explanation": "$8000e^{0{,}2n} > 20000$ donne $e^{0{,}2n} > 2{,}5$, soit $n > 5\\ln(2{,}5) \\approx 4{,}58$ : c'est dès la $5$ème année."
           }
         },
@@ -1373,15 +1581,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q5",
             "type": "mcq",
-            "prompt": "Dans combien d'années le pouvoir d'achat d'un dollar (modélisé par $A(t) = 0{,}95^t$) sera-t-il la moitié de ce qu'il est aujourd'hui ?",
+            "prompt": "La valeur d'une moto est multipliée par $0{,}8$ chaque année : après $t$ années, il en reste la fraction $V(t) = 0{,}8^t$. Au bout de combien de temps a-t-elle perdu la moitié de sa valeur ?",
             "options": [
+              "Environ $2{,}5$ ans",
+              "Environ $3{,}1$ ans",
               "Environ $5$ ans",
-              "Environ $10$ ans",
-              "Environ $13{,}5$ ans",
-              "Environ $20$ ans"
+              "Environ $1{,}6$ an"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$0{,}95^t = 0{,}5$ donne $t = \\frac{\\ln(0{,}5)}{\\ln(0{,}95)} \\approx 13{,}5$ années."
+            "correctAnswerIndex": 1,
+            "explanation": "$0{,}8^t = 0{,}5$ donne $t = \\frac{\\ln(0{,}5)}{\\ln(0{,}8)} \\approx 3{,}1$ années. (On ne divise pas $50\\%$ par $20\\%$ : la baisse se calcule chaque année sur une valeur plus petite.)"
           }
         },
         {
@@ -1394,15 +1602,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q6",
             "type": "mcq",
-            "prompt": "Pourquoi passe-t-on de $-0{,}21t \\leq \\ln(0{,}1)$ à $t \\geq \\frac{\\ln(0{,}1)}{-0{,}21}$ ?",
+            "prompt": "L'inégalité $-0{,}4t \\leq \\ln(0{,}05)$ équivaut à :",
             "options": [
-              "Parce qu'on divise par $-0{,}21 < 0$ : le sens de l'inégalité s'inverse",
-              "Parce que $\\ln$ est croissante",
-              "Parce que $t$ est un nombre de jours",
-              "Parce que $0{,}1 < 1$"
+              "$t \\geq \\frac{\\ln(0{,}05)}{-0{,}4}$",
+              "$t \\leq \\frac{\\ln(0{,}05)}{-0{,}4}$",
+              "$t \\geq \\frac{-0{,}4}{\\ln(0{,}05)}$",
+              "$t \\leq \\ln(0{,}05) + 0{,}4$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On divise par $-0{,}21$, un nombre négatif : le sens de l'inégalité s'inverse."
+            "explanation": "On divise par $-0{,}4$, un nombre négatif : le sens de l'inégalité s'inverse."
           }
         },
         {
@@ -1442,10 +1650,15 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q1",
           "type": "fill_words",
-          "prompt": "Avec $M(t) = 50e^{-0{,}75t}$, la masse de médicament passe sous $10$ mg au bout d'environ ___ heures.",
-          "options": ["$2{,}15$","$0{,}75$","$20$","$1$"],
+          "prompt": "Avec $M(t) = 80e^{-0{,}5t}$, la masse de médicament (en mg) passe sous $20$ mg au bout d'environ ___ heures.",
+          "options": [
+            "$2{,}77$",
+            "$1{,}39$",
+            "$4$",
+            "$0{,}69$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{-0{,}75t} < 0{,}2$ donne $t > \\frac{\\ln 5}{0{,}75} \\approx 2{,}15$."
+          "explanation": "$e^{-0{,}5t} < \\frac{20}{80} = 0{,}25$ donne $t > \\frac{\\ln 4}{0{,}5} \\approx 2{,}77$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q2",
@@ -1453,15 +1666,24 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "prompt": "La proportion de la population au courant d'une offre après $t$ jours est $P(t) = 1 - e^{-0{,}3t}$. Pour que $95\\%$ de la population soit au courant, il faut ___ jours de publicité.",
           "options": ["$10$","$9$","$20$","$95$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie : $P(9) = 1 - e^{-2{,}7} \\approx 0{,}933$. Est-ce au moins $0{,}95$ ?",
+            "Tu as trouvé $e^{0{,}3t} \\geq 20$. Il reste à prendre le logarithme, puis à diviser par $0{,}3$.",
+            "$95$ est un pourcentage. Résous $1 - e^{-0{,}3t} \\geq 0{,}95$."
+          ],
           "explanation": "$P(t) \\geq 0{,}95$ donne $e^{-0{,}3t} \\leq 0{,}05$, soit $t \\geq \\frac{\\ln 20}{0{,}3} \\approx 9{,}99$ : il faut $10$ jours."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q3",
           "type": "true_false",
-          "prompt": "Avec $P(t) = 1 - e^{-0{,}21t}$, une semaine de publicité suffit pour que $90\\%$ de la population soit au courant.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : $P(7) = 1 - e^{-1{,}47} \\approx 0{,}77$ ; il faut $11$ jours."
+          "prompt": "La proportion de la population au courant d'une offre après $t$ jours est $P(t) = 1 - e^{-0{,}25t}$. Cinq jours suffisent pour que $70\\%$ de la population soit au courant.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $P(5) = 1 - e^{-1{,}25} \\approx 0{,}71$, ce qui dépasse $0{,}70$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q4",
@@ -1469,33 +1691,39 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "prompt": "Une population de $8000$ habitants évolue suivant $8000e^{0{,}2n}$, où $n$ est le nombre d'années. Au bout de combien d'années dépassera-t-elle $20000$ habitants ?",
           "options": ["Dès la $1$ère année","Dès la $3$ème année","Dès la $5$ème année","Dès la $10$ème année"],
           "correctAnswerIndex": 2,
+          "wrongHints": [
+            "Vérifie : au bout d'un an, $8000e^{0{,}2} \\approx 9771$ habitants.",
+            "Vérifie : au bout de $3$ ans, $8000e^{0{,}6} \\approx 14577$ habitants.",
+            null,
+            "Au bout de $10$ ans, c'est dépassé depuis longtemps. Résous $e^{0{,}2n} > 2{,}5$ avec le logarithme."
+          ],
           "explanation": "$8000e^{0{,}2n} > 20000$ donne $e^{0{,}2n} > 2{,}5$, soit $n > 5\\ln(2{,}5) \\approx 4{,}58$ : c'est dès la $5$ème année."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q5",
           "type": "mcq",
-          "prompt": "Dans combien d'années le pouvoir d'achat d'un dollar (modélisé par $A(t) = 0{,}95^t$) sera-t-il la moitié de ce qu'il est aujourd'hui ?",
+          "prompt": "La valeur d'une moto est multipliée par $0{,}8$ chaque année : après $t$ années, il en reste la fraction $V(t) = 0{,}8^t$. Au bout de combien de temps a-t-elle perdu la moitié de sa valeur ?",
           "options": [
+            "Environ $2{,}5$ ans",
+            "Environ $3{,}1$ ans",
             "Environ $5$ ans",
-            "Environ $10$ ans",
-            "Environ $13{,}5$ ans",
-            "Environ $20$ ans"
+            "Environ $1{,}6$ an"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$0{,}95^t = 0{,}5$ donne $t = \\frac{\\ln(0{,}5)}{\\ln(0{,}95)} \\approx 13{,}5$ années."
+          "correctAnswerIndex": 1,
+          "explanation": "$0{,}8^t = 0{,}5$ donne $t = \\frac{\\ln(0{,}5)}{\\ln(0{,}8)} \\approx 3{,}1$ années. (On ne divise pas $50\\%$ par $20\\%$ : la baisse se calcule chaque année sur une valeur plus petite.)"
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q6",
           "type": "mcq",
-          "prompt": "Pourquoi passe-t-on de $-0{,}21t \\leq \\ln(0{,}1)$ à $t \\geq \\frac{\\ln(0{,}1)}{-0{,}21}$ ?",
+          "prompt": "L'inégalité $-0{,}4t \\leq \\ln(0{,}05)$ équivaut à :",
           "options": [
-            "Parce qu'on divise par $-0{,}21 < 0$ : le sens de l'inégalité s'inverse",
-            "Parce que $\\ln$ est croissante",
-            "Parce que $t$ est un nombre de jours",
-            "Parce que $0{,}1 < 1$"
+            "$t \\geq \\frac{\\ln(0{,}05)}{-0{,}4}$",
+            "$t \\leq \\frac{\\ln(0{,}05)}{-0{,}4}$",
+            "$t \\geq \\frac{-0{,}4}{\\ln(0{,}05)}$",
+            "$t \\leq \\ln(0{,}05) + 0{,}4$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On divise par $-0{,}21$, un nombre négatif : le sens de l'inégalité s'inverse."
+          "explanation": "On divise par $-0{,}4$, un nombre négatif : le sens de l'inégalité s'inverse."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_relier",

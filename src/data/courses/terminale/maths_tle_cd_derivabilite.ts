@@ -58,6 +58,12 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Pour $f(x) = |x - 3|$, que vaut le nombre dérivé à gauche $f_g'(3)$ ?",
             "options": ["$-1$","$1$","$0$","Il n'existe pas"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$1$, c'est le nombre dérivé à droite. À gauche de $3$, $x - 3$ est négatif : que devient alors $|x - 3|$ ?",
+              "$f(3) = 0$, mais on cherche la limite du taux $\\frac{f(x) - f(3)}{x - 3}$ à gauche de $3$. Écris d'abord $|x - 3|$ sans les barres, pour $x < 3$.",
+              "C'est $f'(3)$ qui n'existe pas. D'un seul côté, le taux d'accroissement a bien une limite : écris $|x - 3|$ sans les barres, pour $x < 3$."
+            ],
             "explanation": "À gauche de $3$, $f(x) = 3 - x$ : le taux d'accroissement vaut $\\frac{(3 - x) - 0}{x - 3} = -1$. Sa limite quand $x$ tend vers $3^-$ est finie et vaut $-1$."
           }
         },
@@ -92,10 +98,15 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q3",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = x^2$ si $x < 0$ et $f(x) = x^3$ si $x \\geq 0$, le nombre dérivé $f'(0)$ vaut ___.",
-            "options": ["$0$","$1$","$2$","$3$"],
+            "prompt": "Pour $f(x) = x^2 + 3x$ si $x < 0$ et $f(x) = 3x - x^3$ si $x \\geq 0$, le nombre dérivé $f'(0)$ vaut ___.",
+            "options": [
+              "$3$",
+              "$0$",
+              "$2$",
+              "$6$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "À gauche, la dérivée $2x$ tend vers $0$ ; à droite, $3x^2$ tend vers $0$ : $f_g'(0) = f_d'(0) = 0$."
+            "explanation": "À gauche, le taux vaut $\\frac{x^2 + 3x}{x} = x + 3$, qui tend vers $3$ ; à droite, il vaut $\\frac{3x - x^3}{x} = 3 - x^2$, qui tend aussi vers $3$. Donc $f'(0) = 3$."
           }
         },
         {
@@ -108,15 +119,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q4",
             "type": "mcq",
-            "prompt": "Pour $f(x) = \\sqrt{x} - x$, que vaut $\\lim_{x \\to 0^+} \\frac{f(x) - f(0)}{x - 0}$ et qu'en déduit-on graphiquement ?",
+            "prompt": "Pour $f(x) = 3x - 2\\sqrt{x}$, que vaut $\\lim_{x \\to 0^+} \\frac{f(x) - f(0)}{x - 0}$ et qu'en déduit-on graphiquement ?",
             "options": [
-              "$0$ : tangente horizontale",
-              "$1$ : tangente de coefficient directeur $1$",
-              "$+\\infty$ : demi-tangente verticale",
-              "$-\\infty$ : demi-tangente verticale"
+              "$0$ : demi-tangente horizontale",
+              "$3$ : demi-tangente de coefficient directeur $3$",
+              "$-\\infty$ : demi-tangente verticale",
+              "$+\\infty$ : demi-tangente verticale"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le taux tend vers $+\\infty$ : $f$ n'est pas dérivable à droite en $0$ et la courbe admet une demi-tangente verticale au point d'abscisse $0$."
+            "wrongHints": [
+              "Le taux vaut $\\frac{3x - 2\\sqrt{x}}{x} = 3 - \\frac{2}{\\sqrt{x}}$. Que devient $\\frac{2}{\\sqrt{x}}$ quand $x$ se rapproche de $0$ ?",
+              "$3$ vient du terme $3x$. Dans le taux, il reste aussi $-\\frac{2\\sqrt{x}}{x}$ : simplifie-le, puis regarde ce qu'il devient près de $0$.",
+              null,
+              "Oui, la demi-tangente est verticale. Regarde le signe : quand $x > 0$ est très petit, $3 - \\frac{2}{\\sqrt{x}}$ est-il positif ou négatif ?"
+            ],
+            "explanation": "Le taux vaut $3 - \\frac{2}{\\sqrt{x}}$ et tend vers $-\\infty$ : $f$ n'est pas dérivable à droite en $0$ et la courbe admet une demi-tangente verticale au point d'abscisse $0$."
           }
         },
         {
@@ -129,10 +146,15 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q5",
             "type": "fill_words",
-            "prompt": "La fonction $x \\mapsto \\sqrt{x}$ est dérivable sur ___.",
-            "options": ["$]0 ; +\\infty[$","$[0 ; +\\infty[$","$\\mathbb{R}$","$\\mathbb{R}^*$"],
+            "prompt": "La fonction $x \\mapsto \\sqrt{x - 2}$ est dérivable sur ___.",
+            "options": [
+              "$]2 ; +\\infty[$",
+              "$[2 ; +\\infty[$",
+              "$\\mathbb{R}$",
+              "$]0 ; +\\infty[$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "En $0$, le taux $\\frac{\\sqrt{x}}{x} = \\frac{1}{\\sqrt{x}}$ tend vers $+\\infty$ : pas de nombre dérivé."
+            "explanation": "Il faut $x - 2 > 0$. En $2$, le taux $\\frac{\\sqrt{x - 2}}{x - 2} = \\frac{1}{\\sqrt{x - 2}}$ tend vers $+\\infty$ : pas de nombre dérivé."
           }
         },
         {
@@ -145,10 +167,13 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q6",
             "type": "true_false",
-            "prompt": "Si une fonction $f$ vérifie $f_g'(-1) = 2$ et $f_d'(-1) = 2$, alors $f$ est dérivable en $-1$ et $f'(-1) = 2$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Si une fonction $f$ vérifie $f_g'(4) = -3$ et $f_d'(4) = -3$, alors $f$ est dérivable en $4$ et $f'(4) = -3$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : les dérivées à gauche et à droite existent et sont égales."
+            "explanation": "Vrai : les nombres dérivés à gauche et à droite en $4$ existent et sont égaux."
           }
         },
         {
@@ -191,6 +216,12 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Pour $f(x) = |x - 3|$, que vaut le nombre dérivé à gauche $f_g'(3)$ ?",
           "options": ["$-1$","$1$","$0$","Il n'existe pas"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$1$, c'est le nombre dérivé à droite. À gauche de $3$, $x - 3$ est négatif : que devient alors $|x - 3|$ ?",
+            "$f(3) = 0$, mais on cherche la limite du taux $\\frac{f(x) - f(3)}{x - 3}$ à gauche de $3$. Écris d'abord $|x - 3|$ sans les barres, pour $x < 3$.",
+            "C'est $f'(3)$ qui n'existe pas. D'un seul côté, le taux d'accroissement a bien une limite : écris $|x - 3|$ sans les barres, pour $x < 3$."
+          ],
           "explanation": "À gauche de $3$, $f(x) = 3 - x$ : le taux d'accroissement vaut $\\frac{(3 - x) - 0}{x - 3} = -1$. Sa limite quand $x$ tend vers $3^-$ est finie et vaut $-1$."
         },
         {
@@ -209,39 +240,58 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q3",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = x^2$ si $x < 0$ et $f(x) = x^3$ si $x \\geq 0$, le nombre dérivé $f'(0)$ vaut ___.",
-          "options": ["$0$","$1$","$2$","$3$"],
+          "prompt": "Pour $f(x) = x^2 + 3x$ si $x < 0$ et $f(x) = 3x - x^3$ si $x \\geq 0$, le nombre dérivé $f'(0)$ vaut ___.",
+          "options": [
+            "$3$",
+            "$0$",
+            "$2$",
+            "$6$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "À gauche, la dérivée $2x$ tend vers $0$ ; à droite, $3x^2$ tend vers $0$ : $f_g'(0) = f_d'(0) = 0$."
+          "explanation": "À gauche, le taux vaut $\\frac{x^2 + 3x}{x} = x + 3$, qui tend vers $3$ ; à droite, il vaut $\\frac{3x - x^3}{x} = 3 - x^2$, qui tend aussi vers $3$. Donc $f'(0) = 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q4",
           "type": "mcq",
-          "prompt": "Pour $f(x) = \\sqrt{x} - x$, que vaut $\\lim_{x \\to 0^+} \\frac{f(x) - f(0)}{x - 0}$ et qu'en déduit-on graphiquement ?",
+          "prompt": "Pour $f(x) = 3x - 2\\sqrt{x}$, que vaut $\\lim_{x \\to 0^+} \\frac{f(x) - f(0)}{x - 0}$ et qu'en déduit-on graphiquement ?",
           "options": [
-            "$0$ : tangente horizontale",
-            "$1$ : tangente de coefficient directeur $1$",
-            "$+\\infty$ : demi-tangente verticale",
-            "$-\\infty$ : demi-tangente verticale"
+            "$0$ : demi-tangente horizontale",
+            "$3$ : demi-tangente de coefficient directeur $3$",
+            "$-\\infty$ : demi-tangente verticale",
+            "$+\\infty$ : demi-tangente verticale"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le taux tend vers $+\\infty$ : $f$ n'est pas dérivable à droite en $0$ et la courbe admet une demi-tangente verticale au point d'abscisse $0$."
+          "wrongHints": [
+            "Le taux vaut $\\frac{3x - 2\\sqrt{x}}{x} = 3 - \\frac{2}{\\sqrt{x}}$. Que devient $\\frac{2}{\\sqrt{x}}$ quand $x$ se rapproche de $0$ ?",
+            "$3$ vient du terme $3x$. Dans le taux, il reste aussi $-\\frac{2\\sqrt{x}}{x}$ : simplifie-le, puis regarde ce qu'il devient près de $0$.",
+            null,
+            "Oui, la demi-tangente est verticale. Regarde le signe : quand $x > 0$ est très petit, $3 - \\frac{2}{\\sqrt{x}}$ est-il positif ou négatif ?"
+          ],
+          "explanation": "Le taux vaut $3 - \\frac{2}{\\sqrt{x}}$ et tend vers $-\\infty$ : $f$ n'est pas dérivable à droite en $0$ et la courbe admet une demi-tangente verticale au point d'abscisse $0$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q5",
           "type": "fill_words",
-          "prompt": "La fonction $x \\mapsto \\sqrt{x}$ est dérivable sur ___.",
-          "options": ["$]0 ; +\\infty[$","$[0 ; +\\infty[$","$\\mathbb{R}$","$\\mathbb{R}^*$"],
+          "prompt": "La fonction $x \\mapsto \\sqrt{x - 2}$ est dérivable sur ___.",
+          "options": [
+            "$]2 ; +\\infty[$",
+            "$[2 ; +\\infty[$",
+            "$\\mathbb{R}$",
+            "$]0 ; +\\infty[$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "En $0$, le taux $\\frac{\\sqrt{x}}{x} = \\frac{1}{\\sqrt{x}}$ tend vers $+\\infty$ : pas de nombre dérivé."
+          "explanation": "Il faut $x - 2 > 0$. En $2$, le taux $\\frac{\\sqrt{x - 2}}{x - 2} = \\frac{1}{\\sqrt{x - 2}}$ tend vers $+\\infty$ : pas de nombre dérivé."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q6",
           "type": "true_false",
-          "prompt": "Si une fonction $f$ vérifie $f_g'(-1) = 2$ et $f_d'(-1) = 2$, alors $f$ est dérivable en $-1$ et $f'(-1) = 2$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Si une fonction $f$ vérifie $f_g'(4) = -3$ et $f_d'(4) = -3$, alors $f$ est dérivable en $4$ et $f'(4) = -3$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : les dérivées à gauche et à droite existent et sont égales."
+          "explanation": "Vrai : les nombres dérivés à gauche et à droite en $4$ existent et sont égaux."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_relier",
@@ -326,10 +376,13 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q2",
             "type": "true_false",
-            "prompt": "La dérivée de $f(x) = (x^2 - 3x + 1)^5$ est $f'(x) = 5(x^2 - 3x + 1)^4$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "La dérivée de $f(x) = (x^2 + 4x)^3$ est $f'(x) = 3(x^2 + 4x)^2$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : il manque la dérivée de l'intérieur ; $f'(x) = 5(2x - 3)(x^2 - 3x + 1)^4$."
+            "explanation": "Faux : il manque la dérivée de l'intérieur, $2x + 4$ ; $f'(x) = 3(2x + 4)(x^2 + 4x)^2$."
           }
         },
         {
@@ -374,15 +427,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q5",
             "type": "mcq",
-            "prompt": "Que vaut la dérivée de $f(x) = \\frac{x}{\\sqrt{x^2+1}}$ ?",
+            "prompt": "Que vaut la dérivée de $f(x) = \\frac{x}{\\sqrt{x^2+4}}$ ?",
             "options": [
-              "$\\frac{1}{\\sqrt{x^2+1}}$",
-              "$\\frac{1}{(x^2+1)\\sqrt{x^2+1}}$",
-              "$\\frac{x}{(x^2+1)\\sqrt{x^2+1}}$",
-              "$\\frac{1}{x^2+1}$"
+              "$\\frac{1}{\\sqrt{x^2+4}}$",
+              "$\\frac{4}{(x^2+4)\\sqrt{x^2+4}}$",
+              "$\\frac{1}{(x^2+4)\\sqrt{x^2+4}}$",
+              "$\\frac{1}{x^2+4}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "En dérivant le quotient, le numérateur devient $(x^2+1) - x^2 = 1$ : $f'(x) = \\frac{1}{(x^2+1)\\sqrt{x^2+1}}$."
+            "wrongHints": [
+              "Tu as dérivé seulement le haut. C'est un quotient : utilise $\\left(\\frac{u}{v}\\right)' = \\frac{u' \\times v - u \\times v'}{v^2}$, avec $v = \\sqrt{x^2+4}$.",
+              null,
+              "Le dénominateur est juste. Refais le numérateur $u' \\times v - u \\times v'$ avec $u = x$ et $v = \\sqrt{x^2+4}$, puis réduis au même dénominateur.",
+              "$v^2$ vaut bien $x^2 + 4$. Mais le numérateur $u' \\times v - u \\times v'$ contient encore une racine : calcule-le avec $u = x$ et $v = \\sqrt{x^2+4}$."
+            ],
+            "explanation": "En dérivant le quotient et en réduisant au même dénominateur, le numérateur devient $(x^2+4) - x^2 = 4$ : $f'(x) = \\frac{4}{(x^2+4)\\sqrt{x^2+4}}$."
           }
         },
         {
@@ -395,10 +454,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q6",
             "type": "fill_words",
-            "prompt": "La dérivée de $f(x) = \\sin(\\sin x)$ est $f'(x)$ = ___.",
-            "options": ["$\\cos x \\times \\cos(\\sin x)$","$\\cos(\\sin x)$","$-\\sin x \\times \\cos(\\sin x)$","$\\cos x$"],
+            "prompt": "La dérivée de $f(x) = \\sin(\\cos x)$ est $f'(x)$ = ___.",
+            "options": [
+              "$-\\sin x \\times \\cos(\\cos x)$",
+              "$\\cos(\\cos x)$",
+              "$\\sin x \\times \\cos(\\cos x)$",
+              "$-\\sin x$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$(\\sin u)' = u' \\cos u$ avec $u = \\sin x$ et $u' = \\cos x$."
+            "wrongHints": [
+              null,
+              "Il manque un facteur. Dans $(\\sin u)' = u' \\cos u$, on a ici $u = \\cos x$ : que vaut $u'$ ?",
+              "Le facteur $\\cos(\\cos x)$ est juste. Revois $u'$ : quelle est la dérivée de $\\cos x$ ? Attention au signe.",
+              "C'est la dérivée de l'intérieur. Il manque la dérivée du sinus de l'extérieur, calculée en $\\cos x$."
+            ],
+            "explanation": "$(\\sin u)' = u' \\cos u$ avec $u = \\cos x$ et $u' = -\\sin x$."
           }
         },
         {
@@ -446,10 +516,13 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q2",
           "type": "true_false",
-          "prompt": "La dérivée de $f(x) = (x^2 - 3x + 1)^5$ est $f'(x) = 5(x^2 - 3x + 1)^4$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "La dérivée de $f(x) = (x^2 + 4x)^3$ est $f'(x) = 3(x^2 + 4x)^2$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : il manque la dérivée de l'intérieur ; $f'(x) = 5(2x - 3)(x^2 - 3x + 1)^4$."
+          "explanation": "Faux : il manque la dérivée de l'intérieur, $2x + 4$ ; $f'(x) = 3(2x + 4)(x^2 + 4x)^2$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q3",
@@ -470,23 +543,40 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q5",
           "type": "mcq",
-          "prompt": "Que vaut la dérivée de $f(x) = \\frac{x}{\\sqrt{x^2+1}}$ ?",
+          "prompt": "Que vaut la dérivée de $f(x) = \\frac{x}{\\sqrt{x^2+4}}$ ?",
           "options": [
-            "$\\frac{1}{\\sqrt{x^2+1}}$",
-            "$\\frac{1}{(x^2+1)\\sqrt{x^2+1}}$",
-            "$\\frac{x}{(x^2+1)\\sqrt{x^2+1}}$",
-            "$\\frac{1}{x^2+1}$"
+            "$\\frac{1}{\\sqrt{x^2+4}}$",
+            "$\\frac{4}{(x^2+4)\\sqrt{x^2+4}}$",
+            "$\\frac{1}{(x^2+4)\\sqrt{x^2+4}}$",
+            "$\\frac{1}{x^2+4}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "En dérivant le quotient, le numérateur devient $(x^2+1) - x^2 = 1$ : $f'(x) = \\frac{1}{(x^2+1)\\sqrt{x^2+1}}$."
+          "wrongHints": [
+            "Tu as dérivé seulement le haut. C'est un quotient : utilise $\\left(\\frac{u}{v}\\right)' = \\frac{u' \\times v - u \\times v'}{v^2}$, avec $v = \\sqrt{x^2+4}$.",
+            null,
+            "Le dénominateur est juste. Refais le numérateur $u' \\times v - u \\times v'$ avec $u = x$ et $v = \\sqrt{x^2+4}$, puis réduis au même dénominateur.",
+            "$v^2$ vaut bien $x^2 + 4$. Mais le numérateur $u' \\times v - u \\times v'$ contient encore une racine : calcule-le avec $u = x$ et $v = \\sqrt{x^2+4}$."
+          ],
+          "explanation": "En dérivant le quotient et en réduisant au même dénominateur, le numérateur devient $(x^2+4) - x^2 = 4$ : $f'(x) = \\frac{4}{(x^2+4)\\sqrt{x^2+4}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q6",
           "type": "fill_words",
-          "prompt": "La dérivée de $f(x) = \\sin(\\sin x)$ est $f'(x)$ = ___.",
-          "options": ["$\\cos x \\times \\cos(\\sin x)$","$\\cos(\\sin x)$","$-\\sin x \\times \\cos(\\sin x)$","$\\cos x$"],
+          "prompt": "La dérivée de $f(x) = \\sin(\\cos x)$ est $f'(x)$ = ___.",
+          "options": [
+            "$-\\sin x \\times \\cos(\\cos x)$",
+            "$\\cos(\\cos x)$",
+            "$\\sin x \\times \\cos(\\cos x)$",
+            "$-\\sin x$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$(\\sin u)' = u' \\cos u$ avec $u = \\sin x$ et $u' = \\cos x$."
+          "wrongHints": [
+            null,
+            "Il manque un facteur. Dans $(\\sin u)' = u' \\cos u$, on a ici $u = \\cos x$ : que vaut $u'$ ?",
+            "Le facteur $\\cos(\\cos x)$ est juste. Revois $u'$ : quelle est la dérivée de $\\cos x$ ? Attention au signe.",
+            "C'est la dérivée de l'intérieur. Il manque la dérivée du sinus de l'extérieur, calculée en $\\cos x$."
+          ],
+          "explanation": "$(\\sin u)' = u' \\cos u$ avec $u = \\cos x$ et $u' = -\\sin x$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_relier",
@@ -565,15 +655,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q2",
             "type": "mcq",
-            "prompt": "Pour $g(x) = x^2 - x$, on a $g(-1) = 2$ et $g'(-1) = -3$. Que vaut $(g^{-1})'(2)$ ?",
+            "prompt": "Pour $g(x) = x^2 - 4x$ sur $]-\\infty ; 2]$, on a $g(-1) = 5$ et $g'(-1) = -6$. Que vaut $(g^{-1})'(5)$ ?",
             "options": [
-              "$-3$",
-              "$-\\frac{1}{3}$",
-              "$\\frac{1}{3}$",
-              "$3$"
+              "$-6$",
+              "$-\\frac{1}{6}$",
+              "$\\frac{1}{6}$",
+              "$6$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$(g^{-1})'(2) = \\frac{1}{g'(-1)} = \\frac{1}{-3} = -\\frac{1}{3}$."
+            "wrongHints": [
+              "$-6$, c'est $g'(-1)$, la dérivée de $g$. Que faut-il faire de ce nombre pour obtenir la dérivée de $g^{-1}$ ?",
+              null,
+              "Tu as bien pris l'inverse. Regarde le signe de $g'(-1) = -6$ : l'inverse d'un nombre négatif est-il positif ?",
+              "Tu as pris l'opposé de $g'(-1) = -6$. La formule de la réciproque n'utilise pas l'opposé, mais une autre opération : laquelle ?"
+            ],
+            "explanation": "$(g^{-1})'(5) = \\frac{1}{g'(-1)} = \\frac{1}{-6} = -\\frac{1}{6}$."
           }
         },
         {
@@ -589,6 +685,12 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Soit $\\varphi$ la réciproque de $\\tan$ sur $]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}[$. Que vaut $\\varphi'(2)$ ?",
             "options": ["$\\frac{1}{5}$","$5$","$\\frac{1}{3}$","$-\\frac{1}{3}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$5 = 1 + 2^2$ : c'est la dérivée de $\\tan$ au bon endroit. Que faut-il faire de ce nombre pour la réciproque ?",
+              "Attention au carré : la dérivée de $\\tan$ est $1 + \\tan^2$, et ici $\\tan(\\varphi(2)) = 2$.",
+              "$\\varphi'(x) = \\frac{1}{1 + \\tan^2(\\varphi(x))}$ : un carré plus $1$ ne peut pas être négatif. Que vaut $\\tan(\\varphi(2))$ ?"
+            ],
             "explanation": "$\\varphi'(x) = \\frac{1}{1 + \\tan^2(\\varphi(x))} = \\frac{1}{1 + x^2}$, donc $\\varphi'(2) = \\frac{1}{1 + 4} = \\frac{1}{5}$."
           }
         },
@@ -602,10 +704,15 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q4",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = x^3 - 2x^2 + 3$, la dérivée seconde $f''(x)$ vaut ___.",
-            "options": ["$6x - 4$","$3x^2 - 4x$","$6$","$0$"],
+            "prompt": "Pour $f(x) = 2x^3 - 5x^2 + x$, la dérivée seconde $f''(x)$ vaut ___.",
+            "options": [
+              "$12x - 10$",
+              "$6x^2 - 10x + 1$",
+              "$12$",
+              "$0$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$f'(x) = 3x^2 - 4x$, puis $f''(x) = 6x - 4$."
+            "explanation": "$f'(x) = 6x^2 - 10x + 1$, puis $f''(x) = 12x - 10$."
           }
         },
         {
@@ -685,15 +792,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q2",
           "type": "mcq",
-          "prompt": "Pour $g(x) = x^2 - x$, on a $g(-1) = 2$ et $g'(-1) = -3$. Que vaut $(g^{-1})'(2)$ ?",
+          "prompt": "Pour $g(x) = x^2 - 4x$ sur $]-\\infty ; 2]$, on a $g(-1) = 5$ et $g'(-1) = -6$. Que vaut $(g^{-1})'(5)$ ?",
           "options": [
-            "$-3$",
-            "$-\\frac{1}{3}$",
-            "$\\frac{1}{3}$",
-            "$3$"
+            "$-6$",
+            "$-\\frac{1}{6}$",
+            "$\\frac{1}{6}$",
+            "$6$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$(g^{-1})'(2) = \\frac{1}{g'(-1)} = \\frac{1}{-3} = -\\frac{1}{3}$."
+          "wrongHints": [
+            "$-6$, c'est $g'(-1)$, la dérivée de $g$. Que faut-il faire de ce nombre pour obtenir la dérivée de $g^{-1}$ ?",
+            null,
+            "Tu as bien pris l'inverse. Regarde le signe de $g'(-1) = -6$ : l'inverse d'un nombre négatif est-il positif ?",
+            "Tu as pris l'opposé de $g'(-1) = -6$. La formule de la réciproque n'utilise pas l'opposé, mais une autre opération : laquelle ?"
+          ],
+          "explanation": "$(g^{-1})'(5) = \\frac{1}{g'(-1)} = \\frac{1}{-6} = -\\frac{1}{6}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q3",
@@ -701,15 +814,26 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Soit $\\varphi$ la réciproque de $\\tan$ sur $]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}[$. Que vaut $\\varphi'(2)$ ?",
           "options": ["$\\frac{1}{5}$","$5$","$\\frac{1}{3}$","$-\\frac{1}{3}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$5 = 1 + 2^2$ : c'est la dérivée de $\\tan$ au bon endroit. Que faut-il faire de ce nombre pour la réciproque ?",
+            "Attention au carré : la dérivée de $\\tan$ est $1 + \\tan^2$, et ici $\\tan(\\varphi(2)) = 2$.",
+            "$\\varphi'(x) = \\frac{1}{1 + \\tan^2(\\varphi(x))}$ : un carré plus $1$ ne peut pas être négatif. Que vaut $\\tan(\\varphi(2))$ ?"
+          ],
           "explanation": "$\\varphi'(x) = \\frac{1}{1 + \\tan^2(\\varphi(x))} = \\frac{1}{1 + x^2}$, donc $\\varphi'(2) = \\frac{1}{1 + 4} = \\frac{1}{5}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q4",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = x^3 - 2x^2 + 3$, la dérivée seconde $f''(x)$ vaut ___.",
-          "options": ["$6x - 4$","$3x^2 - 4x$","$6$","$0$"],
+          "prompt": "Pour $f(x) = 2x^3 - 5x^2 + x$, la dérivée seconde $f''(x)$ vaut ___.",
+          "options": [
+            "$12x - 10$",
+            "$6x^2 - 10x + 1$",
+            "$12$",
+            "$0$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$f'(x) = 3x^2 - 4x$, puis $f''(x) = 6x - 4$."
+          "explanation": "$f'(x) = 6x^2 - 10x + 1$, puis $f''(x) = 12x - 10$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q5",
@@ -810,15 +934,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q2",
             "type": "mcq",
-            "prompt": "Que vaut l'encadrement de $\\sqrt{19} - \\sqrt{17}$ obtenu par l'inégalité des accroissements finis ?",
+            "prompt": "En appliquant l'inégalité des accroissements finis à $f(x) = \\sqrt{x}$ sur $[29 ; 33]$, quel encadrement de $\\sqrt{33} - \\sqrt{29}$ obtient-on ?",
             "options": [
-              "$\\frac{1}{\\sqrt{19}} \\leq \\sqrt{19} - \\sqrt{17} \\leq \\frac{1}{\\sqrt{17}}$",
-              "$\\frac{1}{\\sqrt{17}} \\leq \\sqrt{19} - \\sqrt{17} \\leq \\frac{1}{\\sqrt{19}}$",
-              "$0 \\leq \\sqrt{19} - \\sqrt{17} \\leq 2$",
-              "$1 \\leq \\sqrt{19} - \\sqrt{17} \\leq 2$"
+              "$\\frac{2}{\\sqrt{33}} \\leq \\sqrt{33} - \\sqrt{29} \\leq \\frac{2}{\\sqrt{29}}$",
+              "$\\frac{2}{\\sqrt{29}} \\leq \\sqrt{33} - \\sqrt{29} \\leq \\frac{2}{\\sqrt{33}}$",
+              "$\\frac{1}{\\sqrt{33}} \\leq \\sqrt{33} - \\sqrt{29} \\leq \\frac{1}{\\sqrt{29}}$",
+              "$1 \\leq \\sqrt{33} - \\sqrt{29} \\leq 2$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $f(x) = \\sqrt{x}$ et $\\frac{1}{2\\sqrt{19}} \\leq f'(x) \\leq \\frac{1}{2\\sqrt{17}}$, on obtient $\\frac{1}{\\sqrt{19}} \\leq \\sqrt{19} - \\sqrt{17} \\leq \\frac{1}{\\sqrt{17}}$."
+            "wrongHints": [
+              null,
+              "Ce sont les bons nombres, mais dans quel ordre ? Compare $\\sqrt{29}$ et $\\sqrt{33}$, puis leurs inverses.",
+              "L'ordre est bon. Vérifie la longueur de l'intervalle $[29 ; 33]$ : par quel nombre faut-il multiplier $\\frac{1}{2\\sqrt{33}}$ et $\\frac{1}{2\\sqrt{29}}$ ?",
+              "$\\sqrt{29}$ et $\\sqrt{33}$ sont tous les deux entre $5$ et $6$ : leur différence est plus petite que $1$. Encadre $f'(x) = \\frac{1}{2\\sqrt{x}}$ sur $[29 ; 33]$."
+            ],
+            "explanation": "Sur $[29 ; 33]$, $\\frac{1}{2\\sqrt{33}} \\leq f'(x) \\leq \\frac{1}{2\\sqrt{29}}$. On multiplie par la longueur $33 - 29 = 4$ : $\\frac{2}{\\sqrt{33}} \\leq \\sqrt{33} - \\sqrt{29} \\leq \\frac{2}{\\sqrt{29}}$."
           }
         },
         {
@@ -847,15 +977,15 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q4",
             "type": "mcq",
-            "prompt": "Que vaut la majoration de $|\\cos x - \\cos y|$ par l'inégalité des accroissements finis ?",
+            "prompt": "En appliquant l'inégalité des accroissements finis à $f(t) = \\sin(3t)$, quelle majoration obtient-on pour $|\\sin(3x) - \\sin(3y)|$ ?",
             "options": [
-              "$|\\cos x - \\cos y| \\leq 2|x - y|$",
-              "$|\\cos x - \\cos y| \\leq |x - y|$",
-              "$|\\cos x - \\cos y| \\leq |x + y|$",
-              "$|\\cos x - \\cos y| \\leq 1$"
+              "$|\\sin(3x) - \\sin(3y)| \\leq |x - y|$",
+              "$|\\sin(3x) - \\sin(3y)| \\leq 3|x - y|$",
+              "$|\\sin(3x) - \\sin(3y)| \\leq 3|x + y|$",
+              "$|\\sin(3x) - \\sin(3y)| \\leq 1$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Comme $|(\\cos)'(t)| = |{-\\sin t}| \\leq 1$, on a $|\\cos x - \\cos y| \\leq 1 \\times |x - y| = |x - y|$."
+            "explanation": "$f'(t) = 3\\cos(3t)$, donc $|f'(t)| \\leq 3$ pour tout $t$. On en déduit $|\\sin(3x) - \\sin(3y)| \\leq 3|x - y|$."
           }
         },
         {
@@ -871,6 +1001,12 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "$k$ est dérivable sur $[1 ; 5]$, $|k'(x)| < 0{,}5$ pour tout $x$ de $[1 ; 5]$ et $k(1) = 3$. Dans quel intervalle se trouve $k(5)$ ?",
             "options": ["$]1 ; 5[$","$]2{,}5 ; 3{,}5[$","$]3 ; 5[$","$]-1 ; 7[$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Tu as ajouté et retiré $0{,}5$. Il faut d'abord multiplier $0{,}5$ par la longueur de l'intervalle $[1 ; 5]$.",
+              "On connaît $|k'(x)|$, pas le signe de $k'(x)$ : $k$ peut monter, mais elle peut aussi descendre.",
+              "Trop large : tu as pris un écart de $4$ autour de $3$. Recalcule $0{,}5 \\times (5 - 1)$."
+            ],
             "explanation": "Inégalité des accroissements finis : $|k(5) - k(1)| < 0{,}5 \\times (5 - 1) = 2$, donc $3 - 2 < k(5) < 3 + 2$."
           }
         },
@@ -935,15 +1071,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q2",
           "type": "mcq",
-          "prompt": "Que vaut l'encadrement de $\\sqrt{19} - \\sqrt{17}$ obtenu par l'inégalité des accroissements finis ?",
+          "prompt": "En appliquant l'inégalité des accroissements finis à $f(x) = \\sqrt{x}$ sur $[29 ; 33]$, quel encadrement de $\\sqrt{33} - \\sqrt{29}$ obtient-on ?",
           "options": [
-            "$\\frac{1}{\\sqrt{19}} \\leq \\sqrt{19} - \\sqrt{17} \\leq \\frac{1}{\\sqrt{17}}$",
-            "$\\frac{1}{\\sqrt{17}} \\leq \\sqrt{19} - \\sqrt{17} \\leq \\frac{1}{\\sqrt{19}}$",
-            "$0 \\leq \\sqrt{19} - \\sqrt{17} \\leq 2$",
-            "$1 \\leq \\sqrt{19} - \\sqrt{17} \\leq 2$"
+            "$\\frac{2}{\\sqrt{33}} \\leq \\sqrt{33} - \\sqrt{29} \\leq \\frac{2}{\\sqrt{29}}$",
+            "$\\frac{2}{\\sqrt{29}} \\leq \\sqrt{33} - \\sqrt{29} \\leq \\frac{2}{\\sqrt{33}}$",
+            "$\\frac{1}{\\sqrt{33}} \\leq \\sqrt{33} - \\sqrt{29} \\leq \\frac{1}{\\sqrt{29}}$",
+            "$1 \\leq \\sqrt{33} - \\sqrt{29} \\leq 2$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $f(x) = \\sqrt{x}$ et $\\frac{1}{2\\sqrt{19}} \\leq f'(x) \\leq \\frac{1}{2\\sqrt{17}}$, on obtient $\\frac{1}{\\sqrt{19}} \\leq \\sqrt{19} - \\sqrt{17} \\leq \\frac{1}{\\sqrt{17}}$."
+          "wrongHints": [
+            null,
+            "Ce sont les bons nombres, mais dans quel ordre ? Compare $\\sqrt{29}$ et $\\sqrt{33}$, puis leurs inverses.",
+            "L'ordre est bon. Vérifie la longueur de l'intervalle $[29 ; 33]$ : par quel nombre faut-il multiplier $\\frac{1}{2\\sqrt{33}}$ et $\\frac{1}{2\\sqrt{29}}$ ?",
+            "$\\sqrt{29}$ et $\\sqrt{33}$ sont tous les deux entre $5$ et $6$ : leur différence est plus petite que $1$. Encadre $f'(x) = \\frac{1}{2\\sqrt{x}}$ sur $[29 ; 33]$."
+          ],
+          "explanation": "Sur $[29 ; 33]$, $\\frac{1}{2\\sqrt{33}} \\leq f'(x) \\leq \\frac{1}{2\\sqrt{29}}$. On multiplie par la longueur $33 - 29 = 4$ : $\\frac{2}{\\sqrt{33}} \\leq \\sqrt{33} - \\sqrt{29} \\leq \\frac{2}{\\sqrt{29}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q3",
@@ -956,15 +1098,15 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q4",
           "type": "mcq",
-          "prompt": "Que vaut la majoration de $|\\cos x - \\cos y|$ par l'inégalité des accroissements finis ?",
+          "prompt": "En appliquant l'inégalité des accroissements finis à $f(t) = \\sin(3t)$, quelle majoration obtient-on pour $|\\sin(3x) - \\sin(3y)|$ ?",
           "options": [
-            "$|\\cos x - \\cos y| \\leq 2|x - y|$",
-            "$|\\cos x - \\cos y| \\leq |x - y|$",
-            "$|\\cos x - \\cos y| \\leq |x + y|$",
-            "$|\\cos x - \\cos y| \\leq 1$"
+            "$|\\sin(3x) - \\sin(3y)| \\leq |x - y|$",
+            "$|\\sin(3x) - \\sin(3y)| \\leq 3|x - y|$",
+            "$|\\sin(3x) - \\sin(3y)| \\leq 3|x + y|$",
+            "$|\\sin(3x) - \\sin(3y)| \\leq 1$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Comme $|(\\cos)'(t)| = |{-\\sin t}| \\leq 1$, on a $|\\cos x - \\cos y| \\leq 1 \\times |x - y| = |x - y|$."
+          "explanation": "$f'(t) = 3\\cos(3t)$, donc $|f'(t)| \\leq 3$ pour tout $t$. On en déduit $|\\sin(3x) - \\sin(3y)| \\leq 3|x - y|$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q5",
@@ -972,6 +1114,12 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "$k$ est dérivable sur $[1 ; 5]$, $|k'(x)| < 0{,}5$ pour tout $x$ de $[1 ; 5]$ et $k(1) = 3$. Dans quel intervalle se trouve $k(5)$ ?",
           "options": ["$]1 ; 5[$","$]2{,}5 ; 3{,}5[$","$]3 ; 5[$","$]-1 ; 7[$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Tu as ajouté et retiré $0{,}5$. Il faut d'abord multiplier $0{,}5$ par la longueur de l'intervalle $[1 ; 5]$.",
+            "On connaît $|k'(x)|$, pas le signe de $k'(x)$ : $k$ peut monter, mais elle peut aussi descendre.",
+            "Trop large : tu as pris un écart de $4$ autour de $3$. Recalcule $0{,}5 \\times (5 - 1)$."
+          ],
           "explanation": "Inégalité des accroissements finis : $|k(5) - k(1)| < 0{,}5 \\times (5 - 1) = 2$, donc $3 - 2 < k(5) < 3 + 2$."
         },
         {
@@ -1038,10 +1186,14 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q1",
             "type": "fill_words",
-            "prompt": "Dans une étude de fonction, le signe de la dérivée permet de déterminer ___ de la fonction.",
-            "options": ["les variations","les asymptotes","l'ensemble de définition"],
+            "prompt": "On sait que $f'(x) < 0$ pour tout $x$ de $]1 ; 4[$. Sur cet intervalle, la fonction $f$ est ___.",
+            "options": [
+              "strictement décroissante",
+              "strictement croissante",
+              "constante"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$f' > 0$ : $f$ croissante ; $f' < 0$ : $f$ décroissante."
+            "explanation": "Le signe de la dérivée donne les variations : $f' < 0$ sur $]1 ; 4[$, donc $f$ est strictement décroissante sur $]1 ; 4[$."
           }
         },
         {
@@ -1057,6 +1209,12 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Pour $h(x) = 3x + \\sqrt{x^2 + 1}$, la droite asymptote à la courbe en $+\\infty$ a pour équation ___.",
             "options": ["$y = 4x$","$y = 3x$","$y = 2x$","$y = x$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Le terme $\\sqrt{x^2 + 1}$ ne disparaît pas. Quand $x$ est très grand, de quelle expression simple est-il proche ?",
+              "$2x$, ce serait du côté de $-\\infty$, où $\\sqrt{x^2 + 1}$ est proche de $-x$. Et du côté de $+\\infty$ ?",
+              "$x$, c'est ce que donne $\\sqrt{x^2 + 1}$ toute seule en $+\\infty$. N'oublie pas le terme $3x$."
+            ],
             "explanation": "Pour $x > 0$ grand, $\\sqrt{x^2 + 1} - x = \\frac{1}{\\sqrt{x^2+1} + x} \\to 0$, donc $h(x) - 4x \\to 0$."
           }
         },
@@ -1070,10 +1228,13 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q3",
             "type": "true_false",
-            "prompt": "Pour $h(x) = x + \\sqrt{|x^2 - 1|}$, la courbe admet des demi-tangentes verticales aux points d'abscisses $-1$ et $1$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Pour $h(x) = x + \\sqrt{|x^2 - 4|}$, la courbe admet des demi-tangentes verticales aux points d'abscisses $-2$ et $2$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : la racine s'annule en $\\pm 1$ et son taux de variation y tend vers l'infini."
+            "explanation": "Vrai : $x^2 - 4$ s'annule en $-2$ et en $2$, et le taux d'accroissement de $h$ y tend vers l'infini."
           }
         },
         {
@@ -1102,15 +1263,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q5",
             "type": "mcq",
-            "prompt": "Pour $k$ la restriction de $h$ à $]-\\infty ; -1]$, on a $k(-\\sqrt{2}) = 1 - \\sqrt{2}$ et $k'(-\\sqrt{2}) = 1 - \\sqrt{2}$. Que vaut $(k^{-1})'(1 - \\sqrt{2})$ ?",
+            "prompt": "Une bijection dérivable $k$ vérifie $k(\\sqrt{3}) = 1$ et $k'(\\sqrt{3}) = \\sqrt{3} - 2$. Que vaut $(k^{-1})'(1)$ ?",
             "options": [
-              "$1 - \\sqrt{2}$",
-              "$-1 - \\sqrt{2}$",
-              "$1 + \\sqrt{2}$",
-              "$\\frac{1}{\\sqrt{2}}$"
+              "$\\sqrt{3} - 2$",
+              "$-2 - \\sqrt{3}$",
+              "$2 + \\sqrt{3}$",
+              "$\\frac{1}{\\sqrt{3}}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$(k^{-1})'(1 - \\sqrt{2}) = \\frac{1}{k'(-\\sqrt{2})} = \\frac{1}{1 - \\sqrt{2}} = -1 - \\sqrt{2}$."
+            "wrongHints": [
+              "$\\sqrt{3} - 2$, c'est $k'(\\sqrt{3})$, la dérivée de $k$. Que faut-il faire de ce nombre pour obtenir la dérivée de $k^{-1}$ ?",
+              null,
+              "Tu y es presque : vérifie le signe. $k'(\\sqrt{3}) = \\sqrt{3} - 2$ est négatif ; et son inverse ?",
+              "Calcule l'inverse de $k'(\\sqrt{3}) = \\sqrt{3} - 2$. Pour enlever la racine du bas, multiplie en haut et en bas par $\\sqrt{3} + 2$."
+            ],
+            "explanation": "$(k^{-1})'(1) = \\frac{1}{k'(\\sqrt{3})} = \\frac{1}{\\sqrt{3} - 2} = \\frac{\\sqrt{3} + 2}{3 - 4} = -2 - \\sqrt{3}$."
           }
         },
         {
@@ -1123,15 +1290,15 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q6",
             "type": "mcq",
-            "prompt": "La fonction $f(x) = x^2 + x$ ($x < 0$) et $\\sqrt{x} - x$ ($x \\geq 0$) est continue en $0$. Est-elle dérivable en $0$ ?",
+            "prompt": "La fonction $f$ définie par $f(x) = x^2 - 2x$ si $x < 0$ et $f(x) = x^3$ si $x \\geq 0$ est continue en $0$. Est-elle dérivable en $0$ ?",
             "options": [
               "Oui, car elle est continue",
-              "Non : $f_g'(0) = 1$ et elle n'est pas dérivable à droite en $0$",
-              "Oui, avec $f'(0) = 1$",
+              "Non, car $f_g'(0) = -2$ et $f_d'(0) = 0$",
+              "Oui, avec $f'(0) = 0$",
               "Non, car elle n'est pas continue"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La continuité n'implique pas la dérivabilité : ici $f_g'(0) = 1$ mais le taux à droite tend vers $+\\infty$ (demi-tangente verticale), donc $f$ n'est pas dérivable en $0$."
+            "explanation": "À gauche, le taux vaut $x - 2$ et tend vers $-2$ ; à droite, il vaut $x^2$ et tend vers $0$. Comme $-2 \\neq 0$, $f$ est continue en $0$ sans y être dérivable."
           }
         },
         {
@@ -1171,10 +1338,14 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q1",
           "type": "fill_words",
-          "prompt": "Dans une étude de fonction, le signe de la dérivée permet de déterminer ___ de la fonction.",
-          "options": ["les variations","les asymptotes","l'ensemble de définition"],
+          "prompt": "On sait que $f'(x) < 0$ pour tout $x$ de $]1 ; 4[$. Sur cet intervalle, la fonction $f$ est ___.",
+          "options": [
+            "strictement décroissante",
+            "strictement croissante",
+            "constante"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$f' > 0$ : $f$ croissante ; $f' < 0$ : $f$ décroissante."
+          "explanation": "Le signe de la dérivée donne les variations : $f' < 0$ sur $]1 ; 4[$, donc $f$ est strictement décroissante sur $]1 ; 4[$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q2",
@@ -1182,15 +1353,24 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Pour $h(x) = 3x + \\sqrt{x^2 + 1}$, la droite asymptote à la courbe en $+\\infty$ a pour équation ___.",
           "options": ["$y = 4x$","$y = 3x$","$y = 2x$","$y = x$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Le terme $\\sqrt{x^2 + 1}$ ne disparaît pas. Quand $x$ est très grand, de quelle expression simple est-il proche ?",
+            "$2x$, ce serait du côté de $-\\infty$, où $\\sqrt{x^2 + 1}$ est proche de $-x$. Et du côté de $+\\infty$ ?",
+            "$x$, c'est ce que donne $\\sqrt{x^2 + 1}$ toute seule en $+\\infty$. N'oublie pas le terme $3x$."
+          ],
           "explanation": "Pour $x > 0$ grand, $\\sqrt{x^2 + 1} - x = \\frac{1}{\\sqrt{x^2+1} + x} \\to 0$, donc $h(x) - 4x \\to 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q3",
           "type": "true_false",
-          "prompt": "Pour $h(x) = x + \\sqrt{|x^2 - 1|}$, la courbe admet des demi-tangentes verticales aux points d'abscisses $-1$ et $1$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Pour $h(x) = x + \\sqrt{|x^2 - 4|}$, la courbe admet des demi-tangentes verticales aux points d'abscisses $-2$ et $2$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : la racine s'annule en $\\pm 1$ et son taux de variation y tend vers l'infini."
+          "explanation": "Vrai : $x^2 - 4$ s'annule en $-2$ et en $2$, et le taux d'accroissement de $h$ y tend vers l'infini."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q4",
@@ -1203,28 +1383,34 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q5",
           "type": "mcq",
-          "prompt": "Pour $k$ la restriction de $h$ à $]-\\infty ; -1]$, on a $k(-\\sqrt{2}) = 1 - \\sqrt{2}$ et $k'(-\\sqrt{2}) = 1 - \\sqrt{2}$. Que vaut $(k^{-1})'(1 - \\sqrt{2})$ ?",
+          "prompt": "Une bijection dérivable $k$ vérifie $k(\\sqrt{3}) = 1$ et $k'(\\sqrt{3}) = \\sqrt{3} - 2$. Que vaut $(k^{-1})'(1)$ ?",
           "options": [
-            "$1 - \\sqrt{2}$",
-            "$-1 - \\sqrt{2}$",
-            "$1 + \\sqrt{2}$",
-            "$\\frac{1}{\\sqrt{2}}$"
+            "$\\sqrt{3} - 2$",
+            "$-2 - \\sqrt{3}$",
+            "$2 + \\sqrt{3}$",
+            "$\\frac{1}{\\sqrt{3}}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$(k^{-1})'(1 - \\sqrt{2}) = \\frac{1}{k'(-\\sqrt{2})} = \\frac{1}{1 - \\sqrt{2}} = -1 - \\sqrt{2}$."
+          "wrongHints": [
+            "$\\sqrt{3} - 2$, c'est $k'(\\sqrt{3})$, la dérivée de $k$. Que faut-il faire de ce nombre pour obtenir la dérivée de $k^{-1}$ ?",
+            null,
+            "Tu y es presque : vérifie le signe. $k'(\\sqrt{3}) = \\sqrt{3} - 2$ est négatif ; et son inverse ?",
+            "Calcule l'inverse de $k'(\\sqrt{3}) = \\sqrt{3} - 2$. Pour enlever la racine du bas, multiplie en haut et en bas par $\\sqrt{3} + 2$."
+          ],
+          "explanation": "$(k^{-1})'(1) = \\frac{1}{k'(\\sqrt{3})} = \\frac{1}{\\sqrt{3} - 2} = \\frac{\\sqrt{3} + 2}{3 - 4} = -2 - \\sqrt{3}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q6",
           "type": "mcq",
-          "prompt": "La fonction $f(x) = x^2 + x$ ($x < 0$) et $\\sqrt{x} - x$ ($x \\geq 0$) est continue en $0$. Est-elle dérivable en $0$ ?",
+          "prompt": "La fonction $f$ définie par $f(x) = x^2 - 2x$ si $x < 0$ et $f(x) = x^3$ si $x \\geq 0$ est continue en $0$. Est-elle dérivable en $0$ ?",
           "options": [
             "Oui, car elle est continue",
-            "Non : $f_g'(0) = 1$ et elle n'est pas dérivable à droite en $0$",
-            "Oui, avec $f'(0) = 1$",
+            "Non, car $f_g'(0) = -2$ et $f_d'(0) = 0$",
+            "Oui, avec $f'(0) = 0$",
             "Non, car elle n'est pas continue"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La continuité n'implique pas la dérivabilité : ici $f_g'(0) = 1$ mais le taux à droite tend vers $+\\infty$ (demi-tangente verticale), donc $f$ n'est pas dérivable en $0$."
+          "explanation": "À gauche, le taux vaut $x - 2$ et tend vers $-2$ ; à droite, il vaut $x^2$ et tend vers $0$. Comme $-2 \\neq 0$, $f$ est continue en $0$ sans y être dérivable."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_relier",
@@ -1282,10 +1468,15 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q1",
             "type": "fill_words",
-            "prompt": "Pour $B(x) = -\\frac{1}{3}x^3 + 9x + 2$, la dérivée $B'(x)$ vaut ___.",
-            "options": ["$-x^2 + 9$","$-x^2 - 9$","$-x^3 + 9$","$-\\frac{1}{3}x^2 + 9$"],
+            "prompt": "Pour $C(x) = -\\frac{2}{3}x^3 + 8x + 1$, la dérivée $C'(x)$ vaut ___.",
+            "options": [
+              "$-2x^2 + 8$",
+              "$-2x^2 - 8$",
+              "$-2x^3 + 8$",
+              "$-\\frac{2}{3}x^2 + 8$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\left(-\\frac{1}{3}x^3\\right)' = -x^2$, $(9x)' = 9$ et $(2)' = 0$."
+            "explanation": "$\\left(-\\frac{2}{3}x^3\\right)' = -2x^2$, $(8x)' = 8$ et $(1)' = 0$."
           }
         },
         {
@@ -1298,15 +1489,15 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q2",
             "type": "mcq",
-            "prompt": "Sur $[1 ; 5]$, quel est le signe de $B'(x) = -(x-3)(x+3)$ pour $x \\in [1 ; 3]$ ?",
+            "prompt": "Une fonction $C$ a pour dérivée $C'(x) = (x-2)(x+5)$ sur $[0 ; 6]$. Quel est le signe de $C'(x)$ pour $x \\in [0 ; 2]$ ?",
             "options": [
-              "Négatif",
               "Positif ou nul",
-              "Nul",
+              "Négatif ou nul",
+              "Toujours nul",
               "On ne peut pas savoir"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Pour $x \\in [1 ; 3]$, $-(x-3) \\geq 0$ et $x+3 > 0$ : $B'(x) \\geq 0$, donc $B$ est croissante sur $[1 ; 3]$."
+            "explanation": "Pour $x \\in [0 ; 2]$, $x - 2 \\leq 0$ et $x + 5 > 0$ : $C'(x) \\leq 0$, donc $C$ est décroissante sur $[0 ; 2]$."
           }
         },
         {
@@ -1319,15 +1510,21 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q3",
             "type": "mcq",
-            "prompt": "Combien de sachets faut-il produire par jour pour un bénéfice maximal, et quel est ce bénéfice ?",
+            "prompt": "Une savonnerie produit $x$ milliers de savons par jour, avec $1 \\leq x \\leq 3$. Son bénéfice, en millions de francs CFA, est $C(x) = -x^3 + 12x + 3$. Combien de savons faut-il produire par jour pour un bénéfice maximal, et quel est ce bénéfice ?",
             "options": [
-              "$1000$ sachets et $11$ millions",
-              "$3000$ sachets et $20$ millions",
-              "$5000$ sachets et $2$ millions",
-              "$2000$ sachets et $18$ millions"
+              "$1000$ savons et $14$ millions",
+              "$2000$ savons et $19$ millions",
+              "$3000$ savons et $12$ millions",
+              "$2000$ savons et $16$ millions"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le maximum de $B$ est atteint en $x = 3$ (3000 sachets) et vaut $B(3) = 20$ millions de francs CFA."
+            "wrongHints": [
+              "En $x = 1$, $C'(1) = 9$ est positif : le bénéfice augmente encore. Pour quelle valeur de $x$ la dérivée $C'(x) = -3x^2 + 12$ s'annule-t-elle ?",
+              null,
+              "En $x = 3$, $C'(3) = -15$ est négatif : le bénéfice baisse déjà. Pour quelle valeur de $x$ la dérivée $C'(x) = -3x^2 + 12$ s'annule-t-elle ?",
+              "Le nombre de savons est juste. Recalcule le bénéfice en $x = 2$, sans oublier le $+ 3$ à la fin."
+            ],
+            "explanation": "$C'(x) = -3x^2 + 12$ s'annule en $x = 2$ : $C$ est croissante sur $[1 ; 2]$, puis décroissante sur $[2 ; 3]$. Le maximum est $C(2) = -8 + 24 + 3 = 19$ millions de francs CFA, pour $2000$ savons."
           }
         },
         {
@@ -1343,6 +1540,12 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "L'ensemble de définition de $f(x) = \\sqrt{\\frac{2 - x}{x + 3}}$ est ___.",
             "options": ["$]-3 ; 2]$","$[-3 ; 2]$","$]-3 ; 2[$","$\\mathbb{R} \\setminus \\{-3\\}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie les bornes. Remplace $x$ par $-3$ dans la fraction : que vaut le bas ?",
+              "Vérifie les bornes. Remplace $x$ par $2$ : la racine carrée existe-t-elle ?",
+              "Tu as bien pensé au dénominateur. Mais il y a aussi une racine carrée : quel doit être le signe de la fraction ?"
+            ],
             "explanation": "Il faut $x \\neq -3$ et $\\frac{2 - x}{x + 3} \\geq 0$ : le quotient est positif ou nul pour $-3 < x \\leq 2$."
           }
         },
@@ -1372,10 +1575,13 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q6",
             "type": "true_false",
-            "prompt": "$B$ est croissante sur $[1 ; 3]$ et décroissante sur $[3 ; 5]$, avec $B(1) \\approx 10{,}67$, $B(3) = 20$ et $B(5) \\approx 5{,}33$. Son maximum sur $[1 ; 5]$ est atteint en $x = 5$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "$f$ est croissante sur $[0 ; 2]$, décroissante sur $[2 ; 4]$, puis croissante sur $[4 ; 6]$, avec $f(0) = 1$, $f(2) = 7$, $f(4) = 3$ et $f(6) = 9$. Son maximum sur $[0 ; 6]$ est atteint en $x = 2$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : le maximum est atteint en $x = 3$ et vaut $B(3) = 20$."
+            "explanation": "Faux : en $x = 2$, $f$ a seulement un maximum local, $7$. En comparant avec les bornes, le maximum sur $[0 ; 6]$ est $f(6) = 9$, atteint en $x = 6$."
           }
         },
         {
@@ -1415,36 +1621,47 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q1",
           "type": "fill_words",
-          "prompt": "Pour $B(x) = -\\frac{1}{3}x^3 + 9x + 2$, la dérivée $B'(x)$ vaut ___.",
-          "options": ["$-x^2 + 9$","$-x^2 - 9$","$-x^3 + 9$","$-\\frac{1}{3}x^2 + 9$"],
+          "prompt": "Pour $C(x) = -\\frac{2}{3}x^3 + 8x + 1$, la dérivée $C'(x)$ vaut ___.",
+          "options": [
+            "$-2x^2 + 8$",
+            "$-2x^2 - 8$",
+            "$-2x^3 + 8$",
+            "$-\\frac{2}{3}x^2 + 8$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\left(-\\frac{1}{3}x^3\\right)' = -x^2$, $(9x)' = 9$ et $(2)' = 0$."
+          "explanation": "$\\left(-\\frac{2}{3}x^3\\right)' = -2x^2$, $(8x)' = 8$ et $(1)' = 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q2",
           "type": "mcq",
-          "prompt": "Sur $[1 ; 5]$, quel est le signe de $B'(x) = -(x-3)(x+3)$ pour $x \\in [1 ; 3]$ ?",
+          "prompt": "Une fonction $C$ a pour dérivée $C'(x) = (x-2)(x+5)$ sur $[0 ; 6]$. Quel est le signe de $C'(x)$ pour $x \\in [0 ; 2]$ ?",
           "options": [
-            "Négatif",
             "Positif ou nul",
-            "Nul",
+            "Négatif ou nul",
+            "Toujours nul",
             "On ne peut pas savoir"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Pour $x \\in [1 ; 3]$, $-(x-3) \\geq 0$ et $x+3 > 0$ : $B'(x) \\geq 0$, donc $B$ est croissante sur $[1 ; 3]$."
+          "explanation": "Pour $x \\in [0 ; 2]$, $x - 2 \\leq 0$ et $x + 5 > 0$ : $C'(x) \\leq 0$, donc $C$ est décroissante sur $[0 ; 2]$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q3",
           "type": "mcq",
-          "prompt": "Combien de sachets faut-il produire par jour pour un bénéfice maximal, et quel est ce bénéfice ?",
+          "prompt": "Une savonnerie produit $x$ milliers de savons par jour, avec $1 \\leq x \\leq 3$. Son bénéfice, en millions de francs CFA, est $C(x) = -x^3 + 12x + 3$. Combien de savons faut-il produire par jour pour un bénéfice maximal, et quel est ce bénéfice ?",
           "options": [
-            "$1000$ sachets et $11$ millions",
-            "$3000$ sachets et $20$ millions",
-            "$5000$ sachets et $2$ millions",
-            "$2000$ sachets et $18$ millions"
+            "$1000$ savons et $14$ millions",
+            "$2000$ savons et $19$ millions",
+            "$3000$ savons et $12$ millions",
+            "$2000$ savons et $16$ millions"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le maximum de $B$ est atteint en $x = 3$ (3000 sachets) et vaut $B(3) = 20$ millions de francs CFA."
+          "wrongHints": [
+            "En $x = 1$, $C'(1) = 9$ est positif : le bénéfice augmente encore. Pour quelle valeur de $x$ la dérivée $C'(x) = -3x^2 + 12$ s'annule-t-elle ?",
+            null,
+            "En $x = 3$, $C'(3) = -15$ est négatif : le bénéfice baisse déjà. Pour quelle valeur de $x$ la dérivée $C'(x) = -3x^2 + 12$ s'annule-t-elle ?",
+            "Le nombre de savons est juste. Recalcule le bénéfice en $x = 2$, sans oublier le $+ 3$ à la fin."
+          ],
+          "explanation": "$C'(x) = -3x^2 + 12$ s'annule en $x = 2$ : $C$ est croissante sur $[1 ; 2]$, puis décroissante sur $[2 ; 3]$. Le maximum est $C(2) = -8 + 24 + 3 = 19$ millions de francs CFA, pour $2000$ savons."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q4",
@@ -1452,6 +1669,12 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "L'ensemble de définition de $f(x) = \\sqrt{\\frac{2 - x}{x + 3}}$ est ___.",
           "options": ["$]-3 ; 2]$","$[-3 ; 2]$","$]-3 ; 2[$","$\\mathbb{R} \\setminus \\{-3\\}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie les bornes. Remplace $x$ par $-3$ dans la fraction : que vaut le bas ?",
+            "Vérifie les bornes. Remplace $x$ par $2$ : la racine carrée existe-t-elle ?",
+            "Tu as bien pensé au dénominateur. Mais il y a aussi une racine carrée : quel doit être le signe de la fraction ?"
+          ],
           "explanation": "Il faut $x \\neq -3$ et $\\frac{2 - x}{x + 3} \\geq 0$ : le quotient est positif ou nul pour $-3 < x \\leq 2$."
         },
         {
@@ -1465,10 +1688,13 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q6",
           "type": "true_false",
-          "prompt": "$B$ est croissante sur $[1 ; 3]$ et décroissante sur $[3 ; 5]$, avec $B(1) \\approx 10{,}67$, $B(3) = 20$ et $B(5) \\approx 5{,}33$. Son maximum sur $[1 ; 5]$ est atteint en $x = 5$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "$f$ est croissante sur $[0 ; 2]$, décroissante sur $[2 ; 4]$, puis croissante sur $[4 ; 6]$, avec $f(0) = 1$, $f(2) = 7$, $f(4) = 3$ et $f(6) = 9$. Son maximum sur $[0 ; 6]$ est atteint en $x = 2$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : le maximum est atteint en $x = 3$ et vaut $B(3) = 20$."
+          "explanation": "Faux : en $x = 2$, $f$ a seulement un maximum local, $7$. En comparant avec les bornes, le maximum sur $[0 ; 6]$ est $f(6) = 9$, atteint en $x = 6$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_relier",

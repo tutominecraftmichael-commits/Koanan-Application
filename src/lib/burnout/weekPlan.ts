@@ -24,6 +24,7 @@ export function toBurnoutPlan(r: NegotiatedRhythm, now: Date = new Date()): Burn
     wake: r.wake,
     bedtime: r.bedtime,
     validatedAt: now.toISOString(),
+    follow: r.follow,
   };
 }
 

@@ -21,7 +21,7 @@ import { TONES, type Tone } from '../../onboarding/burnout/ui';
 import { FilmFeatures } from './FilmFeatures';
 
 export interface LandingFilmProps {
-  /** « Commencer » : le parcours d'accueil (emploi du temps, questions…) */
+  /** « Commencer » : le parcours d'accueil (classe, puis une vraie leçon avant l'inscription) */
   onStart: () => void;
   /** « J'ai déjà un compte » */
   onLogin: () => void;

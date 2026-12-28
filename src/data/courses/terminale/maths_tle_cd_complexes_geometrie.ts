@@ -55,15 +55,21 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q1",
             "type": "mcq",
-            "prompt": "Que mesure $\\arg\\left(\\frac{z_A - z_B}{z_C - z_D}\\right)$ ?",
+            "prompt": "Pour $A$ d'affixe $1 + i$ et $B$ d'affixe $-2 + 4i$, quelle est la mesure principale de l'angle $(\\vec{u} ; \\overrightarrow{AB})$ ?",
             "options": [
-              "L'angle orienté $(\\overrightarrow{DC} ; \\overrightarrow{BA})$",
-              "L'angle orienté $(\\overrightarrow{AB} ; \\overrightarrow{CD})$",
-              "Le rapport des distances $\\frac{AB}{CD}$",
-              "La distance $AB$"
+              "$\\frac{3\\pi}{4}$",
+              "$-\\frac{\\pi}{4}$",
+              "$\\frac{\\pi}{4}$",
+              "$-\\frac{3\\pi}{4}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\arg\\left(\\frac{z_A - z_B}{z_C - z_D}\\right)$ est une mesure de l'angle orienté $(\\overrightarrow{DC} ; \\overrightarrow{BA})$."
+            "wrongHints": [
+              null,
+              "Vérifie l'ordre : l'angle est l'argument de $z_B - z_A$, pas de $z_A - z_B$.",
+              "$z_B - z_A = -3 + 3i$ : sa partie réelle est négative. De quel côté pointe le vecteur ?",
+              "$z_B - z_A = -3 + 3i$ : sa partie imaginaire est positive. Le vecteur monte-t-il ou descend-il ?"
+            ],
+            "explanation": "$z_B - z_A = -3 + 3i = 3\\sqrt{2}e^{i\\frac{3\\pi}{4}}$, donc $(\\vec{u} ; \\overrightarrow{AB})$ mesure $\\frac{3\\pi}{4}$."
           }
         },
         {
@@ -79,6 +85,12 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "prompt": "Pour $A = 1 + 2i$, $B = 1$ et $C = 3$, la mesure principale de $(\\overrightarrow{BC} ; \\overrightarrow{BA})$ est ___.",
             "options": ["$\\frac{\\pi}{2}$","$-\\frac{\\pi}{2}$","$\\frac{\\pi}{4}$","$\\pi$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie l'ordre : le second vecteur, $\\overrightarrow{BA}$, donne le numérateur $z_A - z_B$.",
+              "Calcule le quotient : $\\frac{2i}{2} = i$. Dans quelle direction se trouve le nombre $i$ ?",
+              "Calcule le quotient : $\\frac{2i}{2} = i$. Un argument de $\\pi$ correspondrait à un réel négatif."
+            ],
             "explanation": "$\\frac{z_A - z_B}{z_C - z_B} = \\frac{2i}{2} = i = e^{i\\frac{\\pi}{2}}$ : la mesure principale est $\\frac{\\pi}{2}$."
           }
         },
@@ -92,10 +104,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q3",
             "type": "fill_words",
-            "prompt": "Pour $A = -1 + i\\sqrt{3}$, $B = 2$ et $C = -1 - i\\sqrt{3}$, le module $\\left|\\frac{z_A - z_B}{z_C - z_B}\\right|$ vaut ___.",
-            "options": ["$1$","$\\sqrt{3}$","$\\frac{1}{2}$","$2$"],
+            "prompt": "Pour $A = 1 + 4i$, $B = 1$ et $C = 3$, le module $\\left|\\frac{z_A - z_B}{z_C - z_B}\\right|$ vaut ___.",
+            "options": [
+              "$2$",
+              "$\\frac{1}{2}$",
+              "$4$",
+              "$8$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$|-3 + i\\sqrt{3}| = |-3 - i\\sqrt{3}| = \\sqrt{12}$, donc le quotient a pour module $1$ et $AB = BC$."
+            "explanation": "$\\left|\\frac{4i}{2}\\right| = |2i| = 2$, donc $AB = 2BC$."
           }
         },
         {
@@ -108,15 +125,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q4",
             "type": "mcq",
-            "prompt": "Pour $A = -1 + i\\sqrt{3}$, $B = 2$ et $C = -1 - i\\sqrt{3}$, pourquoi le triangle $ABC$ est-il équilatéral ?",
+            "prompt": "Pour un triangle $ABC$, on trouve $\\frac{z_A - z_B}{z_C - z_B} = 2i$. Que peut-on dire de ce triangle ?",
             "options": [
-              "Parce que $\\frac{z_A - z_B}{z_C - z_B} = e^{-i\\frac{\\pi}{3}}$ : $AB = BC$ et l'angle en $B$ vaut $\\frac{\\pi}{3}$",
-              "Parce que $AB = AC = 2$",
-              "Parce que les trois affixes ont le même module",
-              "Parce que $A$, $B$ et $C$ sont alignés"
+              "Il est rectangle en $B$ et $AB = 2BC$",
+              "Il est rectangle et isocèle en $B$",
+              "Il est rectangle en $A$ et $AB = 2AC$",
+              "Il est équilatéral"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le quotient vaut $e^{-i\\frac{\\pi}{3}}$ : son module $1$ donne $AB = BC$ et son argument $-\\frac{\\pi}{3}$ donne l'angle en $B$."
+            "explanation": "L'argument de $2i$ est $\\frac{\\pi}{2}$ : l'angle en $B$ est droit. Son module est $2$ : $\\frac{AB}{BC} = 2$."
           }
         },
         {
@@ -129,10 +146,13 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q5",
             "type": "true_false",
-            "prompt": "Le module de $\\frac{z_A - z_B}{z_C - z_B}$ donne le rapport $\\frac{AB}{BC}$, et son argument mesure l'angle $(\\overrightarrow{BC} ; \\overrightarrow{BA})$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Si $\\frac{z_A - z_B}{z_C - z_B} = 3$, alors les points $A$, $B$ et $C$ sont alignés.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : $\\left|\\frac{z_A - z_B}{z_C - z_B}\\right| = \\frac{BA}{BC}$ et $\\arg\\left(\\frac{z_A - z_B}{z_C - z_B}\\right) = (\\overrightarrow{BC} ; \\overrightarrow{BA})$."
+            "explanation": "Vrai : l'argument de $3$ est $0$, donc les vecteurs $\\overrightarrow{BC}$ et $\\overrightarrow{BA}$ ont la même direction (et $BA = 3BC$)."
           }
         },
         {
@@ -145,15 +165,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q6",
             "type": "mcq",
-            "prompt": "Que mesure $\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right)$ ?",
+            "prompt": "On sait que $\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right) = \\frac{\\pi}{5}$. Quelle est la mesure principale de $(\\overrightarrow{BC} ; \\overrightarrow{BA})$ ?",
             "options": [
-              "L'angle orienté $(\\overrightarrow{BA} ; \\overrightarrow{BC})$",
-              "L'angle orienté $(\\overrightarrow{BC} ; \\overrightarrow{BA})$",
-              "Le rapport $\\frac{BC}{BA}$",
-              "La distance $BC$"
+              "$-\\frac{\\pi}{5}$",
+              "$\\frac{\\pi}{5}$",
+              "$\\frac{4\\pi}{5}$",
+              "$-\\frac{4\\pi}{5}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le numérateur donne le second vecteur et le dénominateur le premier : $\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right)$ mesure $(\\overrightarrow{BA} ; \\overrightarrow{BC})$."
+            "explanation": "$\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right)$ mesure $(\\overrightarrow{BA} ; \\overrightarrow{BC})$. L'angle demandé est l'angle opposé : $-\\frac{\\pi}{5}$."
           }
         },
         {
@@ -193,15 +213,21 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q1",
           "type": "mcq",
-          "prompt": "Que mesure $\\arg\\left(\\frac{z_A - z_B}{z_C - z_D}\\right)$ ?",
+          "prompt": "Pour $A$ d'affixe $1 + i$ et $B$ d'affixe $-2 + 4i$, quelle est la mesure principale de l'angle $(\\vec{u} ; \\overrightarrow{AB})$ ?",
           "options": [
-            "L'angle orienté $(\\overrightarrow{DC} ; \\overrightarrow{BA})$",
-            "L'angle orienté $(\\overrightarrow{AB} ; \\overrightarrow{CD})$",
-            "Le rapport des distances $\\frac{AB}{CD}$",
-            "La distance $AB$"
+            "$\\frac{3\\pi}{4}$",
+            "$-\\frac{\\pi}{4}$",
+            "$\\frac{\\pi}{4}$",
+            "$-\\frac{3\\pi}{4}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\arg\\left(\\frac{z_A - z_B}{z_C - z_D}\\right)$ est une mesure de l'angle orienté $(\\overrightarrow{DC} ; \\overrightarrow{BA})$."
+          "wrongHints": [
+            null,
+            "Vérifie l'ordre : l'angle est l'argument de $z_B - z_A$, pas de $z_A - z_B$.",
+            "$z_B - z_A = -3 + 3i$ : sa partie réelle est négative. De quel côté pointe le vecteur ?",
+            "$z_B - z_A = -3 + 3i$ : sa partie imaginaire est positive. Le vecteur monte-t-il ou descend-il ?"
+          ],
+          "explanation": "$z_B - z_A = -3 + 3i = 3\\sqrt{2}e^{i\\frac{3\\pi}{4}}$, donc $(\\vec{u} ; \\overrightarrow{AB})$ mesure $\\frac{3\\pi}{4}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q2",
@@ -209,49 +235,63 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "prompt": "Pour $A = 1 + 2i$, $B = 1$ et $C = 3$, la mesure principale de $(\\overrightarrow{BC} ; \\overrightarrow{BA})$ est ___.",
           "options": ["$\\frac{\\pi}{2}$","$-\\frac{\\pi}{2}$","$\\frac{\\pi}{4}$","$\\pi$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie l'ordre : le second vecteur, $\\overrightarrow{BA}$, donne le numérateur $z_A - z_B$.",
+            "Calcule le quotient : $\\frac{2i}{2} = i$. Dans quelle direction se trouve le nombre $i$ ?",
+            "Calcule le quotient : $\\frac{2i}{2} = i$. Un argument de $\\pi$ correspondrait à un réel négatif."
+          ],
           "explanation": "$\\frac{z_A - z_B}{z_C - z_B} = \\frac{2i}{2} = i = e^{i\\frac{\\pi}{2}}$ : la mesure principale est $\\frac{\\pi}{2}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q3",
           "type": "fill_words",
-          "prompt": "Pour $A = -1 + i\\sqrt{3}$, $B = 2$ et $C = -1 - i\\sqrt{3}$, le module $\\left|\\frac{z_A - z_B}{z_C - z_B}\\right|$ vaut ___.",
-          "options": ["$1$","$\\sqrt{3}$","$\\frac{1}{2}$","$2$"],
+          "prompt": "Pour $A = 1 + 4i$, $B = 1$ et $C = 3$, le module $\\left|\\frac{z_A - z_B}{z_C - z_B}\\right|$ vaut ___.",
+          "options": [
+            "$2$",
+            "$\\frac{1}{2}$",
+            "$4$",
+            "$8$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$|-3 + i\\sqrt{3}| = |-3 - i\\sqrt{3}| = \\sqrt{12}$, donc le quotient a pour module $1$ et $AB = BC$."
+          "explanation": "$\\left|\\frac{4i}{2}\\right| = |2i| = 2$, donc $AB = 2BC$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q4",
           "type": "mcq",
-          "prompt": "Pour $A = -1 + i\\sqrt{3}$, $B = 2$ et $C = -1 - i\\sqrt{3}$, pourquoi le triangle $ABC$ est-il équilatéral ?",
+          "prompt": "Pour un triangle $ABC$, on trouve $\\frac{z_A - z_B}{z_C - z_B} = 2i$. Que peut-on dire de ce triangle ?",
           "options": [
-            "Parce que $\\frac{z_A - z_B}{z_C - z_B} = e^{-i\\frac{\\pi}{3}}$ : $AB = BC$ et l'angle en $B$ vaut $\\frac{\\pi}{3}$",
-            "Parce que $AB = AC = 2$",
-            "Parce que les trois affixes ont le même module",
-            "Parce que $A$, $B$ et $C$ sont alignés"
+            "Il est rectangle en $B$ et $AB = 2BC$",
+            "Il est rectangle et isocèle en $B$",
+            "Il est rectangle en $A$ et $AB = 2AC$",
+            "Il est équilatéral"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le quotient vaut $e^{-i\\frac{\\pi}{3}}$ : son module $1$ donne $AB = BC$ et son argument $-\\frac{\\pi}{3}$ donne l'angle en $B$."
+          "explanation": "L'argument de $2i$ est $\\frac{\\pi}{2}$ : l'angle en $B$ est droit. Son module est $2$ : $\\frac{AB}{BC} = 2$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q5",
           "type": "true_false",
-          "prompt": "Le module de $\\frac{z_A - z_B}{z_C - z_B}$ donne le rapport $\\frac{AB}{BC}$, et son argument mesure l'angle $(\\overrightarrow{BC} ; \\overrightarrow{BA})$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Si $\\frac{z_A - z_B}{z_C - z_B} = 3$, alors les points $A$, $B$ et $C$ sont alignés.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : $\\left|\\frac{z_A - z_B}{z_C - z_B}\\right| = \\frac{BA}{BC}$ et $\\arg\\left(\\frac{z_A - z_B}{z_C - z_B}\\right) = (\\overrightarrow{BC} ; \\overrightarrow{BA})$."
+          "explanation": "Vrai : l'argument de $3$ est $0$, donc les vecteurs $\\overrightarrow{BC}$ et $\\overrightarrow{BA}$ ont la même direction (et $BA = 3BC$)."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q6",
           "type": "mcq",
-          "prompt": "Que mesure $\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right)$ ?",
+          "prompt": "On sait que $\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right) = \\frac{\\pi}{5}$. Quelle est la mesure principale de $(\\overrightarrow{BC} ; \\overrightarrow{BA})$ ?",
           "options": [
-            "L'angle orienté $(\\overrightarrow{BA} ; \\overrightarrow{BC})$",
-            "L'angle orienté $(\\overrightarrow{BC} ; \\overrightarrow{BA})$",
-            "Le rapport $\\frac{BC}{BA}$",
-            "La distance $BC$"
+            "$-\\frac{\\pi}{5}$",
+            "$\\frac{\\pi}{5}$",
+            "$\\frac{4\\pi}{5}$",
+            "$-\\frac{4\\pi}{5}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le numérateur donne le second vecteur et le dénominateur le premier : $\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right)$ mesure $(\\overrightarrow{BA} ; \\overrightarrow{BC})$."
+          "explanation": "$\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right)$ mesure $(\\overrightarrow{BA} ; \\overrightarrow{BC})$. L'angle demandé est l'angle opposé : $-\\frac{\\pi}{5}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_relier",
@@ -320,10 +360,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q1",
             "type": "fill_words",
-            "prompt": "L'ensemble des points $M$ d'affixe $z$ tels que $|z - 2i| = 3$ est le cercle de centre le point d'affixe $2i$ et de rayon ___.",
-            "options": ["$3$","$9$","$2$","$\\sqrt{3}$"],
+            "prompt": "L'ensemble des points $M$ d'affixe $z$ tels que $|z + 4 - i| = 5$ est le cercle de rayon $5$ et de centre le point d'affixe ___.",
+            "options": [
+              "$-4 + i$",
+              "$4 - i$",
+              "$4 + i$",
+              "$-4 - i$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$|z - 2i|$ est la distance de $M$ au point d'affixe $2i$."
+            "explanation": "$|z + 4 - i| = |z - (-4 + i)|$ : c'est la distance de $M$ au point d'affixe $-4 + i$."
           }
         },
         {
@@ -336,10 +381,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q2",
             "type": "fill_words",
-            "prompt": "Avec $A \\neq B$, les points $M$ d'affixe $z$ tels que $|z - z_A| = |z - z_B|$ forment ___ du segment $[AB]$.",
-            "options": ["la médiatrice","le milieu","la longueur"],
+            "prompt": "Les points $M$ d'affixe $z = x + iy$ tels que $|z - 2| = |z - 6|$ forment la droite d'équation ___.",
+            "options": [
+              "$x = 4$",
+              "$y = 4$",
+              "$x = 2$",
+              "$x = 8$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$|z - z_A| = |z - z_B|$ signifie $MA = MB$."
+            "explanation": "$M$ est à égale distance des points d'affixes $2$ et $6$ : c'est la médiatrice de ce segment, la droite verticale qui passe par son milieu, d'affixe $4$."
           }
         },
         {
@@ -352,15 +402,21 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q3",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des points $M$ vérifiant $\\arg\\left(\\frac{z_B - z}{z_A - z}\\right) = \\frac{\\pi}{2} + k\\pi$ ?",
+            "prompt": "Quel est l'ensemble des points $M$ d'affixe $z$ tels que $\\arg\\left(\\frac{3 - z}{-3 - z}\\right) = \\frac{\\pi}{2} + k\\pi$ ?",
             "options": [
-              "Le cercle de diamètre $[AB]$ privé des points $A$ et $B$",
-              "La droite $(AB)$ privée des points $A$ et $B$",
-              "La médiatrice du segment $[AB]$",
-              "Le cercle de centre $A$ et de rayon $AB$"
+              "Le cercle de centre $O$ et de rayon $3$, privé des points d'affixes $3$ et $-3$",
+              "Le cercle de centre $O$ et de rayon $6$, privé des points d'affixes $3$ et $-3$",
+              "L'axe réel, privé des points d'affixes $3$ et $-3$",
+              "L'axe imaginaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'angle $(\\overrightarrow{MA} ; \\overrightarrow{MB})$ est droit : $M$ est sur le cercle de diamètre $[AB]$, privé de $A$ et $B$."
+            "wrongHints": [
+              null,
+              "L'angle droit est bien sur un cercle. Mais $6$ est la distance entre les points d'affixes $3$ et $-3$ : est-ce le rayon ou le diamètre ?",
+              "Ce serait le cas pour un argument $k\\pi$ (points alignés). Ici, l'angle est droit.",
+              "C'est la médiatrice : elle vient de $|z - 3| = |z + 3|$. Ici, on a un argument, donc un angle."
+            ],
+            "explanation": "Avec $A$ d'affixe $-3$ et $B$ d'affixe $3$, l'angle $(\\overrightarrow{MA} ; \\overrightarrow{MB})$ est droit : c'est le cercle de diamètre $[AB]$, donc de centre $O$ et de rayon $3$, privé de $A$ et $B$."
           }
         },
         {
@@ -373,10 +429,13 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q4",
             "type": "true_false",
-            "prompt": "L'ensemble des points $M$ d'affixe $z$ tels que $\\arg(z - 1 - i) \\equiv \\frac{\\pi}{6} \\ [2\\pi]$ est la droite entière passant par $A(1 + i)$, de direction d'angle $\\frac{\\pi}{6}$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Le point d'affixe $2 - 3i$ appartient à l'ensemble des points $M$ d'affixe $z$ tels que $\\arg(z - 2) \\equiv \\frac{\\pi}{2} \\ [2\\pi]$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : c'est seulement la demi-droite d'origine $A$, privée de $A$ ; l'autre moitié correspond à l'angle $\\frac{\\pi}{6} + \\pi$."
+            "explanation": "Faux : pour $z = 2 - 3i$, $z - 2 = -3i$, dont l'argument est $-\\frac{\\pi}{2}$. L'ensemble est seulement la demi-droite qui monte à partir du point d'affixe $2$."
           }
         },
         {
@@ -389,15 +448,21 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q5",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des points $M$ vérifiant $|2iz - 3 + 2i| = |z - 2|$ ?",
+            "prompt": "Quel est l'ensemble des points $M$ d'affixe $z$ vérifiant $|z - 3| = 2|z|$ ?",
             "options": [
-              "Le cercle de diamètre $[HK]$ avec $z_H = -i$ et $z_K = -4 - 3i$",
-              "La médiatrice du segment joignant les points d'affixes $2$ et $-1 - \\frac{3}{2}i$",
-              "Le cercle de centre le point d'affixe $2$ et de rayon $2$",
-              "La droite passant par les points d'affixes $2$ et $-1 - \\frac{3}{2}i$"
+              "Le cercle de diamètre $[HK]$ avec $z_H = 1$ et $z_K = -3$",
+              "La médiatrice du segment joignant les points d'affixes $0$ et $3$",
+              "Le cercle de centre le point d'affixe $3$ et de rayon $2$",
+              "Le cercle de diamètre $[HK]$ avec $z_H = 1$ et $z_K = 3$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'équation équivaut à $\\frac{MA}{MB} = 2$ : c'est le cercle de diamètre $[HK]$ avec $z_H = -i$ et $z_K = -4 - 3i$."
+            "wrongHints": [
+              null,
+              "Ce serait le cas pour $|z - 3| = |z|$. Ici, il y a un facteur $2$ : les deux distances ne sont pas égales.",
+              "Ce serait $|z - 3| = 2$. Ici, le second membre change avec $z$.",
+              "Vérifie avec $z = 3$ : à gauche on a $0$, à droite $6$. Ce point ne convient pas."
+            ],
+            "explanation": "Avec $A$ d'affixe $3$, l'équation s'écrit $AM = 2OM$ : c'est un cercle. Sur l'axe réel, $|x - 3| = 2|x|$ donne $x = 1$ ou $x = -3$ : ce sont les deux bouts d'un diamètre."
           }
         },
         {
@@ -410,15 +475,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q6",
             "type": "mcq",
-            "prompt": "Pourquoi le cercle de diamètre $[AB]$ défini par $\\arg\\left(\\frac{z_B - z}{z_A - z}\\right) = \\frac{\\pi}{2} + k\\pi$ est-il privé des points $A$ et $B$ ?",
+            "prompt": "Soient $A$ d'affixe $0$ et $B$ d'affixe $4$. Lequel de ces points appartient à l'ensemble défini par $\\arg\\left(\\frac{4 - z}{0 - z}\\right) = \\frac{\\pi}{2} + k\\pi$ ?",
             "options": [
-              "Parce que le quotient $\\frac{z_B - z}{z_A - z}$ n'existe pas en $z = z_A$ et l'angle n'est pas défini en $B$",
-              "Parce que $A$ et $B$ ne sont pas sur le cercle",
-              "Parce que l'angle droit n'existe pas en $A$ et $B$",
-              "Parce que le cercle est ouvert"
+              "Le point d'affixe $2 + 2i$",
+              "Le point d'affixe $0$",
+              "Le point d'affixe $4$",
+              "Le point d'affixe $2$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "En $z = z_A$, le dénominateur s'annule ; en $z = z_B$, le vecteur $\\overrightarrow{MB}$ est nul : l'angle n'est pas défini."
+            "explanation": "C'est le cercle de diamètre $[AB]$ (centre d'affixe $2$, rayon $2$) privé de $A$ et de $B$. Le point d'affixe $2 + 2i$ est dessus ; ceux d'affixes $0$ et $4$ sont interdits, et celui d'affixe $2$ est le centre."
           }
         },
         {
@@ -458,65 +523,90 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q1",
           "type": "fill_words",
-          "prompt": "L'ensemble des points $M$ d'affixe $z$ tels que $|z - 2i| = 3$ est le cercle de centre le point d'affixe $2i$ et de rayon ___.",
-          "options": ["$3$","$9$","$2$","$\\sqrt{3}$"],
+          "prompt": "L'ensemble des points $M$ d'affixe $z$ tels que $|z + 4 - i| = 5$ est le cercle de rayon $5$ et de centre le point d'affixe ___.",
+          "options": [
+            "$-4 + i$",
+            "$4 - i$",
+            "$4 + i$",
+            "$-4 - i$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$|z - 2i|$ est la distance de $M$ au point d'affixe $2i$."
+          "explanation": "$|z + 4 - i| = |z - (-4 + i)|$ : c'est la distance de $M$ au point d'affixe $-4 + i$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q2",
           "type": "fill_words",
-          "prompt": "Avec $A \\neq B$, les points $M$ d'affixe $z$ tels que $|z - z_A| = |z - z_B|$ forment ___ du segment $[AB]$.",
-          "options": ["la médiatrice","le milieu","la longueur"],
+          "prompt": "Les points $M$ d'affixe $z = x + iy$ tels que $|z - 2| = |z - 6|$ forment la droite d'équation ___.",
+          "options": [
+            "$x = 4$",
+            "$y = 4$",
+            "$x = 2$",
+            "$x = 8$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$|z - z_A| = |z - z_B|$ signifie $MA = MB$."
+          "explanation": "$M$ est à égale distance des points d'affixes $2$ et $6$ : c'est la médiatrice de ce segment, la droite verticale qui passe par son milieu, d'affixe $4$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q3",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des points $M$ vérifiant $\\arg\\left(\\frac{z_B - z}{z_A - z}\\right) = \\frac{\\pi}{2} + k\\pi$ ?",
+          "prompt": "Quel est l'ensemble des points $M$ d'affixe $z$ tels que $\\arg\\left(\\frac{3 - z}{-3 - z}\\right) = \\frac{\\pi}{2} + k\\pi$ ?",
           "options": [
-            "Le cercle de diamètre $[AB]$ privé des points $A$ et $B$",
-            "La droite $(AB)$ privée des points $A$ et $B$",
-            "La médiatrice du segment $[AB]$",
-            "Le cercle de centre $A$ et de rayon $AB$"
+            "Le cercle de centre $O$ et de rayon $3$, privé des points d'affixes $3$ et $-3$",
+            "Le cercle de centre $O$ et de rayon $6$, privé des points d'affixes $3$ et $-3$",
+            "L'axe réel, privé des points d'affixes $3$ et $-3$",
+            "L'axe imaginaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'angle $(\\overrightarrow{MA} ; \\overrightarrow{MB})$ est droit : $M$ est sur le cercle de diamètre $[AB]$, privé de $A$ et $B$."
+          "wrongHints": [
+            null,
+            "L'angle droit est bien sur un cercle. Mais $6$ est la distance entre les points d'affixes $3$ et $-3$ : est-ce le rayon ou le diamètre ?",
+            "Ce serait le cas pour un argument $k\\pi$ (points alignés). Ici, l'angle est droit.",
+            "C'est la médiatrice : elle vient de $|z - 3| = |z + 3|$. Ici, on a un argument, donc un angle."
+          ],
+          "explanation": "Avec $A$ d'affixe $-3$ et $B$ d'affixe $3$, l'angle $(\\overrightarrow{MA} ; \\overrightarrow{MB})$ est droit : c'est le cercle de diamètre $[AB]$, donc de centre $O$ et de rayon $3$, privé de $A$ et $B$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q4",
           "type": "true_false",
-          "prompt": "L'ensemble des points $M$ d'affixe $z$ tels que $\\arg(z - 1 - i) \\equiv \\frac{\\pi}{6} \\ [2\\pi]$ est la droite entière passant par $A(1 + i)$, de direction d'angle $\\frac{\\pi}{6}$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Le point d'affixe $2 - 3i$ appartient à l'ensemble des points $M$ d'affixe $z$ tels que $\\arg(z - 2) \\equiv \\frac{\\pi}{2} \\ [2\\pi]$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : c'est seulement la demi-droite d'origine $A$, privée de $A$ ; l'autre moitié correspond à l'angle $\\frac{\\pi}{6} + \\pi$."
+          "explanation": "Faux : pour $z = 2 - 3i$, $z - 2 = -3i$, dont l'argument est $-\\frac{\\pi}{2}$. L'ensemble est seulement la demi-droite qui monte à partir du point d'affixe $2$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q5",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des points $M$ vérifiant $|2iz - 3 + 2i| = |z - 2|$ ?",
+          "prompt": "Quel est l'ensemble des points $M$ d'affixe $z$ vérifiant $|z - 3| = 2|z|$ ?",
           "options": [
-            "Le cercle de diamètre $[HK]$ avec $z_H = -i$ et $z_K = -4 - 3i$",
-            "La médiatrice du segment joignant les points d'affixes $2$ et $-1 - \\frac{3}{2}i$",
-            "Le cercle de centre le point d'affixe $2$ et de rayon $2$",
-            "La droite passant par les points d'affixes $2$ et $-1 - \\frac{3}{2}i$"
+            "Le cercle de diamètre $[HK]$ avec $z_H = 1$ et $z_K = -3$",
+            "La médiatrice du segment joignant les points d'affixes $0$ et $3$",
+            "Le cercle de centre le point d'affixe $3$ et de rayon $2$",
+            "Le cercle de diamètre $[HK]$ avec $z_H = 1$ et $z_K = 3$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'équation équivaut à $\\frac{MA}{MB} = 2$ : c'est le cercle de diamètre $[HK]$ avec $z_H = -i$ et $z_K = -4 - 3i$."
+          "wrongHints": [
+            null,
+            "Ce serait le cas pour $|z - 3| = |z|$. Ici, il y a un facteur $2$ : les deux distances ne sont pas égales.",
+            "Ce serait $|z - 3| = 2$. Ici, le second membre change avec $z$.",
+            "Vérifie avec $z = 3$ : à gauche on a $0$, à droite $6$. Ce point ne convient pas."
+          ],
+          "explanation": "Avec $A$ d'affixe $3$, l'équation s'écrit $AM = 2OM$ : c'est un cercle. Sur l'axe réel, $|x - 3| = 2|x|$ donne $x = 1$ ou $x = -3$ : ce sont les deux bouts d'un diamètre."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_q6",
           "type": "mcq",
-          "prompt": "Pourquoi le cercle de diamètre $[AB]$ défini par $\\arg\\left(\\frac{z_B - z}{z_A - z}\\right) = \\frac{\\pi}{2} + k\\pi$ est-il privé des points $A$ et $B$ ?",
+          "prompt": "Soient $A$ d'affixe $0$ et $B$ d'affixe $4$. Lequel de ces points appartient à l'ensemble défini par $\\arg\\left(\\frac{4 - z}{0 - z}\\right) = \\frac{\\pi}{2} + k\\pi$ ?",
           "options": [
-            "Parce que le quotient $\\frac{z_B - z}{z_A - z}$ n'existe pas en $z = z_A$ et l'angle n'est pas défini en $B$",
-            "Parce que $A$ et $B$ ne sont pas sur le cercle",
-            "Parce que l'angle droit n'existe pas en $A$ et $B$",
-            "Parce que le cercle est ouvert"
+            "Le point d'affixe $2 + 2i$",
+            "Le point d'affixe $0$",
+            "Le point d'affixe $4$",
+            "Le point d'affixe $2$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "En $z = z_A$, le dénominateur s'annule ; en $z = z_B$, le vecteur $\\overrightarrow{MB}$ est nul : l'angle n'est pas défini."
+          "explanation": "C'est le cercle de diamètre $[AB]$ (centre d'affixe $2$, rayon $2$) privé de $A$ et de $B$. Le point d'affixe $2 + 2i$ est dessus ; ceux d'affixes $0$ et $4$ sont interdits, et celui d'affixe $2$ est le centre."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_relier",
@@ -600,10 +690,13 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q2",
             "type": "true_false",
-            "prompt": "Pour $A = 2 + i\\sqrt{3}$, $B = -1$ et $C = 11 + 4i\\sqrt{3}$, on a $\\frac{z_A - z_B}{z_C - z_B} = \\frac{1}{4}$, donc $A$, $B$ et $C$ sont alignés.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : $\\frac{3 + i\\sqrt{3}}{12 + 4i\\sqrt{3}} = \\frac{1}{4}$ est réel."
+            "prompt": "Les points $A = 1 + i$, $B = 3 + 2i$ et $C = 7 + 5i$ sont alignés.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $z_B - z_A = 2 + i$ et $z_C - z_A = 6 + 4i$. Le quotient $\\frac{6 + 4i}{2 + i} = \\frac{16 + 2i}{5}$ n'est pas réel."
           }
         },
         {
@@ -619,6 +712,12 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "prompt": "Pour $A = 1$, $B = 2 + 3i$, $C = 5 + i$ et $H = 3 + 3i$, le quotient $\\frac{z_B - z_C}{z_H - z_A}$ vaut ___.",
             "options": ["$i$","$1$","$-i$","$-3 + 2i$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Numérateur et dénominateur ont le même module, mais sont-ils égaux ? Multiplie en haut et en bas par $2 - 3i$.",
+              "Vérifie le signe en développant $(-3 + 2i)(2 - 3i)$ : combien valent les termes $9i$ et $4i$ ajoutés ?",
+              "C'est le numérateur. Il reste à le diviser par $z_H - z_A = 2 + 3i$."
+            ],
             "explanation": "$\\frac{-3 + 2i}{2 + 3i} = \\frac{(-3 + 2i)(2 - 3i)}{13} = \\frac{-6 + 9i + 4i + 6}{13} = i$ : imaginaire pur, donc $(AH) \\perp (BC)$."
           }
         },
@@ -632,15 +731,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q4",
             "type": "mcq",
-            "prompt": "Pour $A = 2 + i$, $B = 2 - i$, $C = 5 - 2i$, $D = 5 + 2i$ et $K = 4$, que vaut $\\frac{z_D - z_C}{z_K - z_O}$ et qu'en déduit-on ?",
+            "prompt": "Pour $A = 1 + 2i$, $B = 3 + i$, $C = 2$ et $D = 4 + 4i$, que vaut $\\frac{z_D - z_C}{z_B - z_A}$ et qu'en déduit-on ?",
             "options": [
-              "$i$ : les droites $(OK)$ et $(DC)$ sont perpendiculaires",
-              "$-2$ : les droites $(OK)$ et $(DC)$ sont parallèles",
-              "$1$ : les points sont alignés",
-              "$4i$ : les droites $(OK)$ et $(DC)$ sont parallèles"
+              "$2i$ : les droites $(AB)$ et $(CD)$ sont perpendiculaires",
+              "$2i$ : les droites $(AB)$ et $(CD)$ sont parallèles",
+              "$2$ : les droites $(AB)$ et $(CD)$ sont parallèles",
+              "$-2$ : les droites $(AB)$ et $(CD)$ sont parallèles"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{4i}{4} = i \\in i\\mathbb{R}^*$ : les droites $(OK)$ et $(DC)$ sont perpendiculaires."
+            "explanation": "$\\frac{2 + 4i}{2 - i} = \\frac{(2 + 4i)(2 + i)}{5} = \\frac{10i}{5} = 2i$ : imaginaire pur, donc $(AB) \\perp (CD)$."
           }
         },
         {
@@ -653,15 +752,21 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q5",
             "type": "mcq",
-            "prompt": "Pour $A = -2i$, $B = 7 - i$, $C = 8 + 2i$, $D = -1 + 5i$, que vaut le birapport $\\frac{z_D - z_A}{z_B - z_A} : \\frac{z_D - z_C}{z_B - z_C}$ et qu'en déduit-on ?",
+            "prompt": "Pour quatre points $A$, $B$, $C$, $D$, on trouve $\\frac{z_D - z_A}{z_B - z_A} = 2i$ et $\\frac{z_D - z_C}{z_B - z_C} = 1 + i$. Que vaut le birapport $\\frac{z_D - z_A}{z_B - z_A} : \\frac{z_D - z_C}{z_B - z_C}$ et qu'en déduit-on ?",
             "options": [
-              "$-\\frac{1}{3}$ : les points $A$, $B$, $C$ et $D$ sont cocycliques",
-              "$i$ : les points ne sont pas cocycliques",
-              "$-3$ : les points sont alignés",
-              "$\\frac{1}{3}$ : les droites sont parallèles"
+              "$1 + i$ : les points ne sont pas cocycliques",
+              "$1 + i$ : les points sont cocycliques",
+              "$2$ : les points sont cocycliques",
+              "$-2 + 2i$ : les points ne sont pas cocycliques"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{i}{-3i} = -\\frac{1}{3} \\in \\mathbb{R}^*$ : les points $A$, $B$, $C$ et $D$ sont cocycliques."
+            "wrongHints": [
+              null,
+              "Le calcul est juste. Mais quel type de nombre faut-il pour que les points soient cocycliques ?",
+              "Refais la division : multiplie $\\frac{2i}{1 + i}$ en haut et en bas par $1 - i$.",
+              "Tu as multiplié les deux quotients. Le signe $:$ veut dire diviser."
+            ],
+            "explanation": "$\\frac{2i}{1 + i} = \\frac{2i(1 - i)}{2} = 1 + i$ : ce n'est pas un réel, donc les quatre points ne sont pas cocycliques."
           }
         },
         {
@@ -725,10 +830,13 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q2",
           "type": "true_false",
-          "prompt": "Pour $A = 2 + i\\sqrt{3}$, $B = -1$ et $C = 11 + 4i\\sqrt{3}$, on a $\\frac{z_A - z_B}{z_C - z_B} = \\frac{1}{4}$, donc $A$, $B$ et $C$ sont alignés.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : $\\frac{3 + i\\sqrt{3}}{12 + 4i\\sqrt{3}} = \\frac{1}{4}$ est réel."
+          "prompt": "Les points $A = 1 + i$, $B = 3 + 2i$ et $C = 7 + 5i$ sont alignés.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $z_B - z_A = 2 + i$ et $z_C - z_A = 6 + 4i$. Le quotient $\\frac{6 + 4i}{2 + i} = \\frac{16 + 2i}{5}$ n'est pas réel."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q3",
@@ -736,33 +844,45 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "prompt": "Pour $A = 1$, $B = 2 + 3i$, $C = 5 + i$ et $H = 3 + 3i$, le quotient $\\frac{z_B - z_C}{z_H - z_A}$ vaut ___.",
           "options": ["$i$","$1$","$-i$","$-3 + 2i$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Numérateur et dénominateur ont le même module, mais sont-ils égaux ? Multiplie en haut et en bas par $2 - 3i$.",
+            "Vérifie le signe en développant $(-3 + 2i)(2 - 3i)$ : combien valent les termes $9i$ et $4i$ ajoutés ?",
+            "C'est le numérateur. Il reste à le diviser par $z_H - z_A = 2 + 3i$."
+          ],
           "explanation": "$\\frac{-3 + 2i}{2 + 3i} = \\frac{(-3 + 2i)(2 - 3i)}{13} = \\frac{-6 + 9i + 4i + 6}{13} = i$ : imaginaire pur, donc $(AH) \\perp (BC)$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q4",
           "type": "mcq",
-          "prompt": "Pour $A = 2 + i$, $B = 2 - i$, $C = 5 - 2i$, $D = 5 + 2i$ et $K = 4$, que vaut $\\frac{z_D - z_C}{z_K - z_O}$ et qu'en déduit-on ?",
+          "prompt": "Pour $A = 1 + 2i$, $B = 3 + i$, $C = 2$ et $D = 4 + 4i$, que vaut $\\frac{z_D - z_C}{z_B - z_A}$ et qu'en déduit-on ?",
           "options": [
-            "$i$ : les droites $(OK)$ et $(DC)$ sont perpendiculaires",
-            "$-2$ : les droites $(OK)$ et $(DC)$ sont parallèles",
-            "$1$ : les points sont alignés",
-            "$4i$ : les droites $(OK)$ et $(DC)$ sont parallèles"
+            "$2i$ : les droites $(AB)$ et $(CD)$ sont perpendiculaires",
+            "$2i$ : les droites $(AB)$ et $(CD)$ sont parallèles",
+            "$2$ : les droites $(AB)$ et $(CD)$ sont parallèles",
+            "$-2$ : les droites $(AB)$ et $(CD)$ sont parallèles"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{4i}{4} = i \\in i\\mathbb{R}^*$ : les droites $(OK)$ et $(DC)$ sont perpendiculaires."
+          "explanation": "$\\frac{2 + 4i}{2 - i} = \\frac{(2 + 4i)(2 + i)}{5} = \\frac{10i}{5} = 2i$ : imaginaire pur, donc $(AB) \\perp (CD)$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q5",
           "type": "mcq",
-          "prompt": "Pour $A = -2i$, $B = 7 - i$, $C = 8 + 2i$, $D = -1 + 5i$, que vaut le birapport $\\frac{z_D - z_A}{z_B - z_A} : \\frac{z_D - z_C}{z_B - z_C}$ et qu'en déduit-on ?",
+          "prompt": "Pour quatre points $A$, $B$, $C$, $D$, on trouve $\\frac{z_D - z_A}{z_B - z_A} = 2i$ et $\\frac{z_D - z_C}{z_B - z_C} = 1 + i$. Que vaut le birapport $\\frac{z_D - z_A}{z_B - z_A} : \\frac{z_D - z_C}{z_B - z_C}$ et qu'en déduit-on ?",
           "options": [
-            "$-\\frac{1}{3}$ : les points $A$, $B$, $C$ et $D$ sont cocycliques",
-            "$i$ : les points ne sont pas cocycliques",
-            "$-3$ : les points sont alignés",
-            "$\\frac{1}{3}$ : les droites sont parallèles"
+            "$1 + i$ : les points ne sont pas cocycliques",
+            "$1 + i$ : les points sont cocycliques",
+            "$2$ : les points sont cocycliques",
+            "$-2 + 2i$ : les points ne sont pas cocycliques"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{i}{-3i} = -\\frac{1}{3} \\in \\mathbb{R}^*$ : les points $A$, $B$, $C$ et $D$ sont cocycliques."
+          "wrongHints": [
+            null,
+            "Le calcul est juste. Mais quel type de nombre faut-il pour que les points soient cocycliques ?",
+            "Refais la division : multiplie $\\frac{2i}{1 + i}$ en haut et en bas par $1 - i$.",
+            "Tu as multiplié les deux quotients. Le signe $:$ veut dire diviser."
+          ],
+          "explanation": "$\\frac{2i}{1 + i} = \\frac{2i(1 - i)}{2} = 1 + i$ : ce n'est pas un réel, donc les quatre points ne sont pas cocycliques."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q6",
@@ -838,10 +958,13 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q1",
             "type": "true_false",
-            "prompt": "Pour $A = 1 + i$, $B = 3$ et $C = 3 + 5i$, le triangle $ABC$ est rectangle isocèle en $A$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : $\\frac{z_B - z_A}{z_C - z_A} = \\frac{2 - i}{2 + 4i} = -\\frac{1}{2}i$ ; il est rectangle en $A$, mais $AB = \\frac{1}{2}AC$."
+            "prompt": "Pour $A = 2$, $B = 5 + i$ et $C = 1 + 3i$, le triangle $ABC$ est rectangle isocèle en $A$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\frac{z_B - z_A}{z_C - z_A} = \\frac{3 + i}{-1 + 3i} = -i$."
           }
         },
         {
@@ -854,10 +977,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q2",
             "type": "fill_words",
-            "prompt": "Pour $A = -3 + 2i$, $B = -2 - 3i$ et $C = 3 - 2i$, le quotient $\\frac{z_A - z_B}{z_C - z_B}$ vaut ___.",
-            "options": ["$i$","$-i$","$\\frac{1}{2}i$","$1$"],
+            "prompt": "Pour $A = 5 - 2i$, $B = 1$ et $C = 3 + 4i$, le quotient $\\frac{z_A - z_B}{z_C - z_B}$ vaut ___.",
+            "options": [
+              "$-i$",
+              "$i$",
+              "$-1$",
+              "$2i$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{-1 + 5i}{5 + i} = i$ : le triangle $ABC$ est rectangle isocèle en $B$."
+            "explanation": "$\\frac{4 - 2i}{2 + 4i} = \\frac{(4 - 2i)(2 - 4i)}{20} = \\frac{-20i}{20} = -i$ : le triangle $ABC$ est rectangle isocèle en $B$."
           }
         },
         {
@@ -873,6 +1001,12 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "prompt": "Pour $A = 0$, $B = 2$, $C = 1 + i\\sqrt{3}$, que vaut $\\frac{z_C - z_A}{z_B - z_A}$ et qu'en déduit-on ?",
             "options": ["$e^{i\\frac{\\pi}{3}}$ : le triangle $ABC$ est équilatéral","$e^{i\\frac{\\pi}{2}}$ : le triangle $ABC$ est rectangle isocèle","$i$ : le triangle $ABC$ est rectangle en $B$","$1$ : les points sont alignés"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$e^{i\\frac{\\pi}{2}} = i$. Est-ce égal à $\\frac{1 + i\\sqrt{3}}{2}$ ?",
+              "Le quotient est $\\frac{1 + i\\sqrt{3}}{2}$. Cherche son module, puis un angle dont le cosinus est $\\frac{1}{2}$.",
+              "Le module vaut bien $1$, mais le quotient $\\frac{1 + i\\sqrt{3}}{2}$ n'est pas réel. Cherche son argument."
+            ],
             "explanation": "$\\frac{1 + i\\sqrt{3}}{2} = \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3} = e^{i\\frac{\\pi}{3}}$ : $AC = AB$ et l'angle en $A$ mesure $\\frac{\\pi}{3}$, le triangle est équilatéral."
           }
         },
@@ -886,15 +1020,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q4",
             "type": "mcq",
-            "prompt": "Pour $A = 1 + i$, $C = 2 - 2i$ et $I$ d'affixe $3$, que vaut $\\frac{z_C - 3}{z_A - 3}$ et qu'en déduit-on ?",
+            "prompt": "Pour $A = 3 + i$, $C = 2i$ et $I$ d'affixe $2$, que vaut $\\frac{z_C - 2}{z_A - 2}$ et qu'en déduit-on ?",
             "options": [
+              "$2i$ : le triangle $IAC$ est rectangle en $I$, mais pas isocèle",
               "$i$ : le triangle $IAC$ est rectangle isocèle en $I$",
-              "$-i$ : le triangle $IAC$ est rectangle isocèle en $A$",
-              "$1$ : le triangle $IAC$ est équilatéral",
-              "$\\frac{1}{2}i$ : le triangle $IAC$ est rectangle en $I$"
+              "$2$ : les points $I$, $A$ et $C$ sont alignés",
+              "$2i$ : le triangle $IAC$ est équilatéral"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{-1 - 2i}{-2 + i} = i$ : le triangle $IAC$ est rectangle et isocèle en $I$."
+            "explanation": "$\\frac{-2 + 2i}{1 + i} = \\frac{(-2 + 2i)(1 - i)}{2} = \\frac{4i}{2} = 2i$ : l'angle en $I$ est droit, et $IC = 2IA$."
           }
         },
         {
@@ -907,15 +1041,21 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q5",
             "type": "mcq",
-            "prompt": "Pour $A = -1 + 3i$, $B = -2$, $C = 1 - i$, $D = 2 + 2i$, pourquoi $ABCD$ est-il un carré ?",
+            "prompt": "Soient $A = 0$, $B = 2 + 4i$, $C = 5i$ et $D = -2 + i$. Quelle est la nature du quadrilatère $ABCD$ ?",
             "options": [
-              "Parce que $AB = BC = CD = DA = \\sqrt{10}$ et $\\frac{z_A - z_B}{z_C - z_B} = i$ (angle droit en $B$)",
-              "Parce que $AB = BC = \\sqrt{10}$ seulement",
-              "Parce que les quatre points sont cocycliques",
-              "Parce que $(AB)$ et $(CD)$ sont parallèles"
+              "Un rectangle qui n'est pas un carré",
+              "Un carré",
+              "Un losange qui n'est pas un carré",
+              "Un parallélogramme sans angle droit"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les quatre côtés sont égaux à $\\sqrt{10}$ (losange) et l'angle en $B$ est droit car le quotient vaut $i$ : c'est un carré."
+            "wrongHints": [
+              null,
+              "L'angle en $A$ est bien droit. Compare maintenant $AB = |2 + 4i|$ et $AD = |-2 + i|$.",
+              "Dans un losange, les quatre côtés sont égaux. Compare $AB = |2 + 4i|$ et $AD = |-2 + i|$.",
+              "Calcule $\\frac{z_D - z_A}{z_B - z_A} = \\frac{-2 + i}{2 + 4i}$ : est-ce un imaginaire pur ?"
+            ],
+            "explanation": "$z_B - z_A = z_C - z_D = 2 + 4i$ : c'est un parallélogramme. $\\frac{z_D - z_A}{z_B - z_A} = \\frac{-2 + i}{2 + 4i} = \\frac{1}{2}i$ : l'angle en $A$ est droit, mais $AD = \\frac{1}{2}AB$."
           }
         },
         {
@@ -928,10 +1068,14 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q6",
             "type": "fill_words",
-            "prompt": "Pour tester si le triangle $ABC$ est rectangle en $A$, on calcule le quotient ___.",
-            "options": ["$\\frac{z_B - z_A}{z_C - z_A}$","$\\frac{z_A - z_B}{z_C - z_B}$","$\\frac{z_B - z_C}{z_A - z_C}$"],
+            "prompt": "Pour tester si le triangle $ABC$ est rectangle en $C$, on calcule le quotient ___.",
+            "options": [
+              "$\\frac{z_A - z_C}{z_B - z_C}$",
+              "$\\frac{z_B - z_A}{z_C - z_A}$",
+              "$\\frac{z_A - z_B}{z_C - z_B}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Le sommet testé, ici $A$, est soustrait au numérateur et au dénominateur."
+            "explanation": "Le sommet testé, ici $C$, est soustrait au numérateur et au dénominateur."
           }
         },
         {
@@ -971,18 +1115,26 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q1",
           "type": "true_false",
-          "prompt": "Pour $A = 1 + i$, $B = 3$ et $C = 3 + 5i$, le triangle $ABC$ est rectangle isocèle en $A$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : $\\frac{z_B - z_A}{z_C - z_A} = \\frac{2 - i}{2 + 4i} = -\\frac{1}{2}i$ ; il est rectangle en $A$, mais $AB = \\frac{1}{2}AC$."
+          "prompt": "Pour $A = 2$, $B = 5 + i$ et $C = 1 + 3i$, le triangle $ABC$ est rectangle isocèle en $A$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\frac{z_B - z_A}{z_C - z_A} = \\frac{3 + i}{-1 + 3i} = -i$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q2",
           "type": "fill_words",
-          "prompt": "Pour $A = -3 + 2i$, $B = -2 - 3i$ et $C = 3 - 2i$, le quotient $\\frac{z_A - z_B}{z_C - z_B}$ vaut ___.",
-          "options": ["$i$","$-i$","$\\frac{1}{2}i$","$1$"],
+          "prompt": "Pour $A = 5 - 2i$, $B = 1$ et $C = 3 + 4i$, le quotient $\\frac{z_A - z_B}{z_C - z_B}$ vaut ___.",
+          "options": [
+            "$-i$",
+            "$i$",
+            "$-1$",
+            "$2i$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{-1 + 5i}{5 + i} = i$ : le triangle $ABC$ est rectangle isocèle en $B$."
+          "explanation": "$\\frac{4 - 2i}{2 + 4i} = \\frac{(4 - 2i)(2 - 4i)}{20} = \\frac{-20i}{20} = -i$ : le triangle $ABC$ est rectangle isocèle en $B$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q3",
@@ -990,41 +1142,57 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "prompt": "Pour $A = 0$, $B = 2$, $C = 1 + i\\sqrt{3}$, que vaut $\\frac{z_C - z_A}{z_B - z_A}$ et qu'en déduit-on ?",
           "options": ["$e^{i\\frac{\\pi}{3}}$ : le triangle $ABC$ est équilatéral","$e^{i\\frac{\\pi}{2}}$ : le triangle $ABC$ est rectangle isocèle","$i$ : le triangle $ABC$ est rectangle en $B$","$1$ : les points sont alignés"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$e^{i\\frac{\\pi}{2}} = i$. Est-ce égal à $\\frac{1 + i\\sqrt{3}}{2}$ ?",
+            "Le quotient est $\\frac{1 + i\\sqrt{3}}{2}$. Cherche son module, puis un angle dont le cosinus est $\\frac{1}{2}$.",
+            "Le module vaut bien $1$, mais le quotient $\\frac{1 + i\\sqrt{3}}{2}$ n'est pas réel. Cherche son argument."
+          ],
           "explanation": "$\\frac{1 + i\\sqrt{3}}{2} = \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3} = e^{i\\frac{\\pi}{3}}$ : $AC = AB$ et l'angle en $A$ mesure $\\frac{\\pi}{3}$, le triangle est équilatéral."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q4",
           "type": "mcq",
-          "prompt": "Pour $A = 1 + i$, $C = 2 - 2i$ et $I$ d'affixe $3$, que vaut $\\frac{z_C - 3}{z_A - 3}$ et qu'en déduit-on ?",
+          "prompt": "Pour $A = 3 + i$, $C = 2i$ et $I$ d'affixe $2$, que vaut $\\frac{z_C - 2}{z_A - 2}$ et qu'en déduit-on ?",
           "options": [
+            "$2i$ : le triangle $IAC$ est rectangle en $I$, mais pas isocèle",
             "$i$ : le triangle $IAC$ est rectangle isocèle en $I$",
-            "$-i$ : le triangle $IAC$ est rectangle isocèle en $A$",
-            "$1$ : le triangle $IAC$ est équilatéral",
-            "$\\frac{1}{2}i$ : le triangle $IAC$ est rectangle en $I$"
+            "$2$ : les points $I$, $A$ et $C$ sont alignés",
+            "$2i$ : le triangle $IAC$ est équilatéral"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{-1 - 2i}{-2 + i} = i$ : le triangle $IAC$ est rectangle et isocèle en $I$."
+          "explanation": "$\\frac{-2 + 2i}{1 + i} = \\frac{(-2 + 2i)(1 - i)}{2} = \\frac{4i}{2} = 2i$ : l'angle en $I$ est droit, et $IC = 2IA$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q5",
           "type": "mcq",
-          "prompt": "Pour $A = -1 + 3i$, $B = -2$, $C = 1 - i$, $D = 2 + 2i$, pourquoi $ABCD$ est-il un carré ?",
+          "prompt": "Soient $A = 0$, $B = 2 + 4i$, $C = 5i$ et $D = -2 + i$. Quelle est la nature du quadrilatère $ABCD$ ?",
           "options": [
-            "Parce que $AB = BC = CD = DA = \\sqrt{10}$ et $\\frac{z_A - z_B}{z_C - z_B} = i$ (angle droit en $B$)",
-            "Parce que $AB = BC = \\sqrt{10}$ seulement",
-            "Parce que les quatre points sont cocycliques",
-            "Parce que $(AB)$ et $(CD)$ sont parallèles"
+            "Un rectangle qui n'est pas un carré",
+            "Un carré",
+            "Un losange qui n'est pas un carré",
+            "Un parallélogramme sans angle droit"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les quatre côtés sont égaux à $\\sqrt{10}$ (losange) et l'angle en $B$ est droit car le quotient vaut $i$ : c'est un carré."
+          "wrongHints": [
+            null,
+            "L'angle en $A$ est bien droit. Compare maintenant $AB = |2 + 4i|$ et $AD = |-2 + i|$.",
+            "Dans un losange, les quatre côtés sont égaux. Compare $AB = |2 + 4i|$ et $AD = |-2 + i|$.",
+            "Calcule $\\frac{z_D - z_A}{z_B - z_A} = \\frac{-2 + i}{2 + 4i}$ : est-ce un imaginaire pur ?"
+          ],
+          "explanation": "$z_B - z_A = z_C - z_D = 2 + 4i$ : c'est un parallélogramme. $\\frac{z_D - z_A}{z_B - z_A} = \\frac{-2 + i}{2 + 4i} = \\frac{1}{2}i$ : l'angle en $A$ est droit, mais $AD = \\frac{1}{2}AB$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q6",
           "type": "fill_words",
-          "prompt": "Pour tester si le triangle $ABC$ est rectangle en $A$, on calcule le quotient ___.",
-          "options": ["$\\frac{z_B - z_A}{z_C - z_A}$","$\\frac{z_A - z_B}{z_C - z_B}$","$\\frac{z_B - z_C}{z_A - z_C}$"],
+          "prompt": "Pour tester si le triangle $ABC$ est rectangle en $C$, on calcule le quotient ___.",
+          "options": [
+            "$\\frac{z_A - z_C}{z_B - z_C}$",
+            "$\\frac{z_B - z_A}{z_C - z_A}$",
+            "$\\frac{z_A - z_B}{z_C - z_B}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Le sommet testé, ici $A$, est soustrait au numérateur et au dénominateur."
+          "explanation": "Le sommet testé, ici $C$, est soustrait au numérateur et au dénominateur."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_relier",
@@ -1097,10 +1265,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q1",
             "type": "fill_words",
-            "prompt": "La symétrie orthogonale d'axe $(OI)$ a pour écriture complexe ___.",
-            "options": ["$z' = \\bar{z}$","$z' = -z$","$z' = -\\bar{z}$","$z' = z$"],
+            "prompt": "Par la symétrie orthogonale d'axe $(OJ)$, le point d'affixe $3 - 2i$ a pour image le point d'affixe ___.",
+            "options": [
+              "$-3 - 2i$",
+              "$3 + 2i$",
+              "$-3 + 2i$",
+              "$-2 + 3i$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Le point $(x ; y)$ a pour image $(x ; -y)$."
+            "explanation": "$z' = -\\bar{z} = -(3 + 2i) = -3 - 2i$ : l'abscisse change de signe, pas l'ordonnée."
           }
         },
         {
@@ -1129,15 +1302,21 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q3",
             "type": "mcq",
-            "prompt": "Quelle est l'écriture complexe de l'homothétie de centre $\\Omega$ d'affixe $3 - i$ et de rapport $-2$ ?",
+            "prompt": "Quelle est l'écriture complexe de l'homothétie de centre $\\Omega$ d'affixe $1 + 2i$ et de rapport $4$ ?",
             "options": [
-              "$z' = -2z + 9 - 3i$",
-              "$z' = -2z + 3 - i$",
-              "$z' = 2z + 9 - 3i$",
-              "$z' = -2z - 9 + 3i$"
+              "$z' = 4z - 3 - 6i$",
+              "$z' = 4z + 1 + 2i$",
+              "$z' = 4z + 3 + 6i$",
+              "$z' = 4z - 4 - 8i$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$z' = -2(z - (3 - i)) + (3 - i) = -2z + 6 - 2i + 3 - i = -2z + 9 - 3i$."
+            "wrongHints": [
+              null,
+              "Vérifie avec le centre : il doit rester à sa place. Remplace $z$ par $1 + 2i$ : retrouves-tu $1 + 2i$ ?",
+              "Attention au signe : développe $4(z - (1 + 2i)) + (1 + 2i)$.",
+              "Il manque un morceau : après $4(z - \\omega)$, il faut encore ajouter $\\omega$."
+            ],
+            "explanation": "$z' = 4(z - (1 + 2i)) + (1 + 2i) = 4z - 4 - 8i + 1 + 2i = 4z - 3 - 6i$."
           }
         },
         {
@@ -1150,10 +1329,13 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q4",
             "type": "true_false",
-            "prompt": "La rotation de centre $J$ d'affixe $i$ et d'angle $\\frac{\\pi}{2}$ a pour écriture complexe $z' = iz + 1 + i$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : $z' - i = i(z - i)$ donne $z' = iz + 1 + i$."
+            "prompt": "La rotation de centre le point d'affixe $2$ et d'angle $\\frac{\\pi}{2}$ a pour écriture complexe $z' = iz + 2$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $z' = i(z - 2) + 2 = iz + 2 - 2i$. Vérification : le centre doit rester fixe, or $i \\times 2 + 2 \\neq 2$."
           }
         },
         {
@@ -1185,6 +1367,12 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "prompt": "Quelle est l'affixe du point $C$, image de $A = 2 - i$ par la symétrie centrale de centre $J$ d'affixe $1 + 2i$ ?",
             "options": ["$5i$","$-5i$","$3 + i$","$1 - 3i$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Attention au signe : dans $4i - (-i)$, que devient le second terme ?",
+              "Tu as additionné les affixes. $J$ est le milieu de $[AC]$, donc $z_A + z_C = 2z_J$.",
+              "Tu as calculé $z_A - z_J$. Écris plutôt $z_C = 2z_J - z_A$."
+            ],
             "explanation": "$J$ est le milieu de $[AC]$ : $z_C = 2z_J - z_A = 2 + 4i - (2 - i) = 5i$."
           }
         },
@@ -1225,10 +1413,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q1",
           "type": "fill_words",
-          "prompt": "La symétrie orthogonale d'axe $(OI)$ a pour écriture complexe ___.",
-          "options": ["$z' = \\bar{z}$","$z' = -z$","$z' = -\\bar{z}$","$z' = z$"],
+          "prompt": "Par la symétrie orthogonale d'axe $(OJ)$, le point d'affixe $3 - 2i$ a pour image le point d'affixe ___.",
+          "options": [
+            "$-3 - 2i$",
+            "$3 + 2i$",
+            "$-3 + 2i$",
+            "$-2 + 3i$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Le point $(x ; y)$ a pour image $(x ; -y)$."
+          "explanation": "$z' = -\\bar{z} = -(3 + 2i) = -3 - 2i$ : l'abscisse change de signe, pas l'ordonnée."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q2",
@@ -1241,23 +1434,32 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q3",
           "type": "mcq",
-          "prompt": "Quelle est l'écriture complexe de l'homothétie de centre $\\Omega$ d'affixe $3 - i$ et de rapport $-2$ ?",
+          "prompt": "Quelle est l'écriture complexe de l'homothétie de centre $\\Omega$ d'affixe $1 + 2i$ et de rapport $4$ ?",
           "options": [
-            "$z' = -2z + 9 - 3i$",
-            "$z' = -2z + 3 - i$",
-            "$z' = 2z + 9 - 3i$",
-            "$z' = -2z - 9 + 3i$"
+            "$z' = 4z - 3 - 6i$",
+            "$z' = 4z + 1 + 2i$",
+            "$z' = 4z + 3 + 6i$",
+            "$z' = 4z - 4 - 8i$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$z' = -2(z - (3 - i)) + (3 - i) = -2z + 6 - 2i + 3 - i = -2z + 9 - 3i$."
+          "wrongHints": [
+            null,
+            "Vérifie avec le centre : il doit rester à sa place. Remplace $z$ par $1 + 2i$ : retrouves-tu $1 + 2i$ ?",
+            "Attention au signe : développe $4(z - (1 + 2i)) + (1 + 2i)$.",
+            "Il manque un morceau : après $4(z - \\omega)$, il faut encore ajouter $\\omega$."
+          ],
+          "explanation": "$z' = 4(z - (1 + 2i)) + (1 + 2i) = 4z - 4 - 8i + 1 + 2i = 4z - 3 - 6i$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q4",
           "type": "true_false",
-          "prompt": "La rotation de centre $J$ d'affixe $i$ et d'angle $\\frac{\\pi}{2}$ a pour écriture complexe $z' = iz + 1 + i$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : $z' - i = i(z - i)$ donne $z' = iz + 1 + i$."
+          "prompt": "La rotation de centre le point d'affixe $2$ et d'angle $\\frac{\\pi}{2}$ a pour écriture complexe $z' = iz + 2$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $z' = i(z - 2) + 2 = iz + 2 - 2i$. Vérification : le centre doit rester fixe, or $i \\times 2 + 2 \\neq 2$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q5",
@@ -1273,6 +1475,12 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "prompt": "Quelle est l'affixe du point $C$, image de $A = 2 - i$ par la symétrie centrale de centre $J$ d'affixe $1 + 2i$ ?",
           "options": ["$5i$","$-5i$","$3 + i$","$1 - 3i$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Attention au signe : dans $4i - (-i)$, que devient le second terme ?",
+            "Tu as additionné les affixes. $J$ est le milieu de $[AC]$, donc $z_A + z_C = 2z_J$.",
+            "Tu as calculé $z_A - z_J$. Écris plutôt $z_C = 2z_J - z_A$."
+          ],
           "explanation": "$J$ est le milieu de $[AC]$ : $z_C = 2z_J - z_A = 2 + 4i - (2 - i) = 5i$."
         },
         {
@@ -1363,10 +1571,13 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q2",
             "type": "true_false",
-            "prompt": "La similitude directe $z' = (1 - i)z + i$ a pour centre le point d'affixe $i$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : $z = (1 - i)z + i$ donne $iz = i$, donc le centre a pour affixe $1$."
+            "prompt": "La similitude directe $z' = 2iz + 5$ a pour centre le point d'affixe $1 + 2i$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\frac{b}{1 - a} = \\frac{5}{1 - 2i} = \\frac{5(1 + 2i)}{5} = 1 + 2i$."
           }
         },
         {
@@ -1379,15 +1590,21 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q3",
             "type": "mcq",
-            "prompt": "Quelle est la nature de la similitude directe $z' = 5z + 2i$ ?",
+            "prompt": "Quelle est la nature de la similitude directe $z' = -3z + 8$ ?",
             "options": [
-              "L'homothétie de rapport $5$ et de centre le point d'affixe $-\\frac{1}{2}i$",
-              "La translation de vecteur d'affixe $2i$",
-              "La rotation d'angle $5$",
-              "La similitude de rapport $2$ et d'angle $\\frac{\\pi}{2}$"
+              "L'homothétie de rapport $-3$ et de centre le point d'affixe $2$",
+              "L'homothétie de rapport $-3$ et de centre le point d'affixe $8$",
+              "L'homothétie de rapport $3$ et de centre le point d'affixe $2$",
+              "La translation de vecteur d'affixe $8$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$a = 5 \\in \\mathbb{R}^* \\setminus \\{1\\}$ : c'est une homothétie de rapport $5$, de centre $\\frac{2i}{1-5} = -\\frac{1}{2}i$."
+            "wrongHints": [
+              null,
+              "Le rapport est bon. Le centre est le point qui ne bouge pas : résous $z = -3z + 8$.",
+              "Pour une homothétie, le rapport est le nombre $a$ lui-même, avec son signe.",
+              "Une translation a une écriture de la forme $z' = z + b$. Ici, que vaut $a$ ?"
+            ],
+            "explanation": "$a = -3$ est un réel différent de $0$ et de $1$ : c'est une homothétie de rapport $-3$, de centre $\\frac{8}{1 - (-3)} = 2$."
           }
         },
         {
@@ -1403,6 +1620,12 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "prompt": "Quelle est l'écriture complexe de la similitude directe $s$ telle que $s(A) = C$ et $s(B) = D$ avec $A = 1$, $B = 2 + i$, $C = 1 + i$, $D = 2i$ ?",
             "options": ["$z' = iz + 1$","$z' = -iz + 1$","$z' = iz - 1$","$z' = (1 + i)z$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie avec $A = 1$ : on obtient $-i + 1$. Est-ce bien $C = 1 + i$ ?",
+              "Vérifie avec $A = 1$ : on obtient $i - 1$. Est-ce bien $C = 1 + i$ ?",
+              "Cela marche pour $A$, mais vérifie avec $B$ : $(1 + i)(2 + i) = 1 + 3i$. Est-ce bien $D = 2i$ ?"
+            ],
             "explanation": "$a = \\frac{z_D - z_C}{z_B - z_A} = \\frac{-1 + i}{1 + i} = i$ et $b = z_C - a z_A = 1 + i - i = 1$ : $z' = iz + 1$."
           }
         },
@@ -1416,10 +1639,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q5",
             "type": "fill_words",
-            "prompt": "Une similitude directe de rapport $\\sqrt{2}$ transforme un triangle d'aire $\\frac{1}{2}$ en un triangle d'aire ___.",
-            "options": ["$1$","$\\frac{1}{2}$","$\\sqrt{2}$","$2$"],
+            "prompt": "Une similitude directe de rapport $3$ transforme un triangle d'aire $5$ en un triangle d'aire ___.",
+            "options": [
+              "$45$",
+              "$15$",
+              "$8$",
+              "$75$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Les aires sont multipliées par $k^2 = 2$ : $2 \\times \\frac{1}{2} = 1$."
+            "explanation": "Les aires sont multipliées par $k^2 = 9$ : $9 \\times 5 = 45$."
           }
         },
         {
@@ -1432,15 +1660,15 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q6",
             "type": "mcq",
-            "prompt": "Soit $a = -\\frac{1}{2} + \\frac{1}{2}i$ une solution de $2z^2 + 2z + 1 = 0$. Que vaut $\\frac{a^3 - a}{a^2 - a}$ et que conclut-on ?",
+            "prompt": "Soit $a = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$. Que vaut $\\frac{a^3 - a}{a^2 - a}$, et que conclut-on sur le triangle de sommets d'affixes $a$, $a^2$, $a^3$ ?",
             "options": [
-              "$\\frac{1}{2} + \\frac{1}{2}i$ : le triangle de sommets $a$, $a^2$, $a^3$ n'est pas équilatéral",
               "$\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ : le triangle est équilatéral",
+              "$\\frac{1}{2} + \\frac{1}{2}i$ : le triangle n'est pas équilatéral",
               "$i$ : le triangle est rectangle isocèle",
               "$1$ : les points sont alignés"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{a^3 - a}{a^2 - a} = a + 1 = \\frac{1}{2} + \\frac{1}{2}i$, différent de $e^{\\pm i\\frac{\\pi}{3}}$ : le triangle n'est pas équilatéral."
+            "explanation": "$\\frac{a^3 - a}{a^2 - a} = \\frac{a(a - 1)(a + 1)}{a(a - 1)} = a + 1 = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2} = e^{i\\frac{\\pi}{3}}$ : le triangle est équilatéral."
           }
         },
         {
@@ -1493,23 +1721,32 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q2",
           "type": "true_false",
-          "prompt": "La similitude directe $z' = (1 - i)z + i$ a pour centre le point d'affixe $i$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : $z = (1 - i)z + i$ donne $iz = i$, donc le centre a pour affixe $1$."
+          "prompt": "La similitude directe $z' = 2iz + 5$ a pour centre le point d'affixe $1 + 2i$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\frac{b}{1 - a} = \\frac{5}{1 - 2i} = \\frac{5(1 + 2i)}{5} = 1 + 2i$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q3",
           "type": "mcq",
-          "prompt": "Quelle est la nature de la similitude directe $z' = 5z + 2i$ ?",
+          "prompt": "Quelle est la nature de la similitude directe $z' = -3z + 8$ ?",
           "options": [
-            "L'homothétie de rapport $5$ et de centre le point d'affixe $-\\frac{1}{2}i$",
-            "La translation de vecteur d'affixe $2i$",
-            "La rotation d'angle $5$",
-            "La similitude de rapport $2$ et d'angle $\\frac{\\pi}{2}$"
+            "L'homothétie de rapport $-3$ et de centre le point d'affixe $2$",
+            "L'homothétie de rapport $-3$ et de centre le point d'affixe $8$",
+            "L'homothétie de rapport $3$ et de centre le point d'affixe $2$",
+            "La translation de vecteur d'affixe $8$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$a = 5 \\in \\mathbb{R}^* \\setminus \\{1\\}$ : c'est une homothétie de rapport $5$, de centre $\\frac{2i}{1-5} = -\\frac{1}{2}i$."
+          "wrongHints": [
+            null,
+            "Le rapport est bon. Le centre est le point qui ne bouge pas : résous $z = -3z + 8$.",
+            "Pour une homothétie, le rapport est le nombre $a$ lui-même, avec son signe.",
+            "Une translation a une écriture de la forme $z' = z + b$. Ici, que vaut $a$ ?"
+          ],
+          "explanation": "$a = -3$ est un réel différent de $0$ et de $1$ : c'est une homothétie de rapport $-3$, de centre $\\frac{8}{1 - (-3)} = 2$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q4",
@@ -1517,28 +1754,39 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "prompt": "Quelle est l'écriture complexe de la similitude directe $s$ telle que $s(A) = C$ et $s(B) = D$ avec $A = 1$, $B = 2 + i$, $C = 1 + i$, $D = 2i$ ?",
           "options": ["$z' = iz + 1$","$z' = -iz + 1$","$z' = iz - 1$","$z' = (1 + i)z$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie avec $A = 1$ : on obtient $-i + 1$. Est-ce bien $C = 1 + i$ ?",
+            "Vérifie avec $A = 1$ : on obtient $i - 1$. Est-ce bien $C = 1 + i$ ?",
+            "Cela marche pour $A$, mais vérifie avec $B$ : $(1 + i)(2 + i) = 1 + 3i$. Est-ce bien $D = 2i$ ?"
+          ],
           "explanation": "$a = \\frac{z_D - z_C}{z_B - z_A} = \\frac{-1 + i}{1 + i} = i$ et $b = z_C - a z_A = 1 + i - i = 1$ : $z' = iz + 1$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q5",
           "type": "fill_words",
-          "prompt": "Une similitude directe de rapport $\\sqrt{2}$ transforme un triangle d'aire $\\frac{1}{2}$ en un triangle d'aire ___.",
-          "options": ["$1$","$\\frac{1}{2}$","$\\sqrt{2}$","$2$"],
+          "prompt": "Une similitude directe de rapport $3$ transforme un triangle d'aire $5$ en un triangle d'aire ___.",
+          "options": [
+            "$45$",
+            "$15$",
+            "$8$",
+            "$75$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Les aires sont multipliées par $k^2 = 2$ : $2 \\times \\frac{1}{2} = 1$."
+          "explanation": "Les aires sont multipliées par $k^2 = 9$ : $9 \\times 5 = 45$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q6",
           "type": "mcq",
-          "prompt": "Soit $a = -\\frac{1}{2} + \\frac{1}{2}i$ une solution de $2z^2 + 2z + 1 = 0$. Que vaut $\\frac{a^3 - a}{a^2 - a}$ et que conclut-on ?",
+          "prompt": "Soit $a = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$. Que vaut $\\frac{a^3 - a}{a^2 - a}$, et que conclut-on sur le triangle de sommets d'affixes $a$, $a^2$, $a^3$ ?",
           "options": [
-            "$\\frac{1}{2} + \\frac{1}{2}i$ : le triangle de sommets $a$, $a^2$, $a^3$ n'est pas équilatéral",
             "$\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ : le triangle est équilatéral",
+            "$\\frac{1}{2} + \\frac{1}{2}i$ : le triangle n'est pas équilatéral",
             "$i$ : le triangle est rectangle isocèle",
             "$1$ : les points sont alignés"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{a^3 - a}{a^2 - a} = a + 1 = \\frac{1}{2} + \\frac{1}{2}i$, différent de $e^{\\pm i\\frac{\\pi}{3}}$ : le triangle n'est pas équilatéral."
+          "explanation": "$\\frac{a^3 - a}{a^2 - a} = \\frac{a(a - 1)(a + 1)}{a(a - 1)} = a + 1 = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2} = e^{i\\frac{\\pi}{3}}$ : le triangle est équilatéral."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_relier",

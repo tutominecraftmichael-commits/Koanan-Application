@@ -63,10 +63,13 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q1",
             "type": "true_false",
-            "prompt": "On appelle série statistique double de caractère $(X, Y)$ l'ensemble des triplets $(x_i ; y_j ; n_{ij})$, où $n_{ij}$ est l'effectif du couple $(x_i ; y_j)$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Dans une série statistique double, le couple $(x_1 ; y_2)$ a pour effectif $n_{12} = 5$. Cela veut dire que $5$ individus ont à la fois la valeur $x_1$ pour $X$ et la valeur $y_2$ pour $Y$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : chaque couple de valeurs est accompagné de son effectif."
+            "explanation": "Vrai : $n_{12}$ compte les individus qui ont les deux valeurs en même temps."
           }
         },
         {
@@ -95,15 +98,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q3",
             "type": "mcq",
-            "prompt": "Dans l'étude des 100 ménages, combien de ménages n'ont pas d'enfants ?",
+            "prompt": "Dans un tableau de contingence, $X$ est le nombre d'enfants (colonnes) et $Y$ le nombre de pièces (lignes). Dans la colonne $X = 0$, on lit : $4$, $2$, $5$ et $1$. Combien de ménages n'ont pas d'enfants ?",
             "options": [
-              "$10$ ménages",
-              "$6$ ménages",
-              "$19$ ménages",
-              "$11$ ménages"
+              "$12$ ménages",
+              "$4$ ménages",
+              "$5$ ménages",
+              "$3$ ménages"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On additionne la colonne X = 0 : 6 + 3 + 1 + 0 = 10 ménages n'ont pas d'enfants."
+            "explanation": "On additionne toute la colonne $X = 0$ : $4 + 2 + 5 + 1 = 12$."
           }
         },
         {
@@ -116,15 +119,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q4",
             "type": "mcq",
-            "prompt": "Dans l'étude des 100 ménages, combien de ménages ont quatre enfants ?",
+            "prompt": "Dans la colonne $X = 4$ d'un tableau de contingence, on lit $2$, $6$, $3$ et une case effacée. On sait que $15$ ménages en tout ont la valeur $X = 4$. Quel nombre était dans la case effacée ?",
             "options": [
-              "$13$ ménages",
-              "$8$ ménages",
-              "$4$ ménages",
-              "$21$ ménages"
+              "$4$",
+              "$11$",
+              "$15$",
+              "$26$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On additionne la colonne X = 4 : 0 + 1 + 4 + 8 = 13 ménages ont quatre enfants."
+            "explanation": "L'effectif marginal est la somme de la colonne : $2 + 6 + 3 + ? = 15$, donc la case vaut $15 - 11 = 4$."
           }
         },
         {
@@ -140,6 +143,12 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "prompt": "Un tableau de contingence a deux lignes ($Y = 1$ et $Y = 2$) et trois colonnes ($X = 0$, $1$, $2$). Ligne $Y = 1$ : $4$, $7$, $2$ ; ligne $Y = 2$ : $6$, $3$, $8$. Quelle est la série marginale du caractère $Y$ ?",
             "options": ["$13, 17$","$10, 10, 10$","$4, 7, 2$","$30, 30$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Tu as additionné les colonnes : c'est la série marginale de $X$. Pour $Y$, on additionne les lignes.",
+              "C'est la ligne $Y = 1$ telle quelle. Il faut additionner ses nombres, puis faire pareil pour $Y = 2$.",
+              "$30$ est l'effectif total. Il faut un total par ligne, et pas un seul pour tout le tableau."
+            ],
             "explanation": "On additionne chaque ligne : $4 + 7 + 2 = 13$ pour $Y = 1$ et $6 + 3 + 8 = 17$ pour $Y = 2$ (total $30$). $10, 10, 10$ est la série marginale de $X$."
           }
         },
@@ -153,15 +162,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q6",
             "type": "mcq",
-            "prompt": "Parmi ces tableaux, lesquels définissent une série statistique double ?",
+            "prompt": "Lequel de ces relevés définit une série statistique double ?",
             "options": [
-              "Les tableaux « poids / âge »",
-              "Les tableaux « notes / effectif »",
-              "Le tableau « notes / effectif » seulement",
-              "Tous les tableaux"
+              "Pour chaque voiture d'un parking, son âge et son prix",
+              "Pour chaque note de $0$ à $20$, le nombre d'élèves qui l'ont eue",
+              "Pour chaque pointure, le nombre de paires de chaussures vendues",
+              "La liste des masses de $30$ colis"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Une série double croise deux caractères : les tableaux « poids / âge » définissent une série double, alors que « notes / effectif » est une série simple."
+            "explanation": "Pour chaque voiture, on relève deux caractères : l'âge et le prix. Dans les autres relevés, il n'y a qu'un seul caractère (la note, la pointure, la masse), parfois avec son effectif."
           }
         },
         {
@@ -201,10 +210,13 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q1",
           "type": "true_false",
-          "prompt": "On appelle série statistique double de caractère $(X, Y)$ l'ensemble des triplets $(x_i ; y_j ; n_{ij})$, où $n_{ij}$ est l'effectif du couple $(x_i ; y_j)$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Dans une série statistique double, le couple $(x_1 ; y_2)$ a pour effectif $n_{12} = 5$. Cela veut dire que $5$ individus ont à la fois la valeur $x_1$ pour $X$ et la valeur $y_2$ pour $Y$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : chaque couple de valeurs est accompagné de son effectif."
+          "explanation": "Vrai : $n_{12}$ compte les individus qui ont les deux valeurs en même temps."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q2",
@@ -217,28 +229,28 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q3",
           "type": "mcq",
-          "prompt": "Dans l'étude des 100 ménages, combien de ménages n'ont pas d'enfants ?",
+          "prompt": "Dans un tableau de contingence, $X$ est le nombre d'enfants (colonnes) et $Y$ le nombre de pièces (lignes). Dans la colonne $X = 0$, on lit : $4$, $2$, $5$ et $1$. Combien de ménages n'ont pas d'enfants ?",
           "options": [
-            "$10$ ménages",
-            "$6$ ménages",
-            "$19$ ménages",
-            "$11$ ménages"
+            "$12$ ménages",
+            "$4$ ménages",
+            "$5$ ménages",
+            "$3$ ménages"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On additionne la colonne X = 0 : 6 + 3 + 1 + 0 = 10 ménages n'ont pas d'enfants."
+          "explanation": "On additionne toute la colonne $X = 0$ : $4 + 2 + 5 + 1 = 12$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q4",
           "type": "mcq",
-          "prompt": "Dans l'étude des 100 ménages, combien de ménages ont quatre enfants ?",
+          "prompt": "Dans la colonne $X = 4$ d'un tableau de contingence, on lit $2$, $6$, $3$ et une case effacée. On sait que $15$ ménages en tout ont la valeur $X = 4$. Quel nombre était dans la case effacée ?",
           "options": [
-            "$13$ ménages",
-            "$8$ ménages",
-            "$4$ ménages",
-            "$21$ ménages"
+            "$4$",
+            "$11$",
+            "$15$",
+            "$26$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On additionne la colonne X = 4 : 0 + 1 + 4 + 8 = 13 ménages ont quatre enfants."
+          "explanation": "L'effectif marginal est la somme de la colonne : $2 + 6 + 3 + ? = 15$, donc la case vaut $15 - 11 = 4$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q5",
@@ -246,20 +258,26 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "prompt": "Un tableau de contingence a deux lignes ($Y = 1$ et $Y = 2$) et trois colonnes ($X = 0$, $1$, $2$). Ligne $Y = 1$ : $4$, $7$, $2$ ; ligne $Y = 2$ : $6$, $3$, $8$. Quelle est la série marginale du caractère $Y$ ?",
           "options": ["$13, 17$","$10, 10, 10$","$4, 7, 2$","$30, 30$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Tu as additionné les colonnes : c'est la série marginale de $X$. Pour $Y$, on additionne les lignes.",
+            "C'est la ligne $Y = 1$ telle quelle. Il faut additionner ses nombres, puis faire pareil pour $Y = 2$.",
+            "$30$ est l'effectif total. Il faut un total par ligne, et pas un seul pour tout le tableau."
+          ],
           "explanation": "On additionne chaque ligne : $4 + 7 + 2 = 13$ pour $Y = 1$ et $6 + 3 + 8 = 17$ pour $Y = 2$ (total $30$). $10, 10, 10$ est la série marginale de $X$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q6",
           "type": "mcq",
-          "prompt": "Parmi ces tableaux, lesquels définissent une série statistique double ?",
+          "prompt": "Lequel de ces relevés définit une série statistique double ?",
           "options": [
-            "Les tableaux « poids / âge »",
-            "Les tableaux « notes / effectif »",
-            "Le tableau « notes / effectif » seulement",
-            "Tous les tableaux"
+            "Pour chaque voiture d'un parking, son âge et son prix",
+            "Pour chaque note de $0$ à $20$, le nombre d'élèves qui l'ont eue",
+            "Pour chaque pointure, le nombre de paires de chaussures vendues",
+            "La liste des masses de $30$ colis"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Une série double croise deux caractères : les tableaux « poids / âge » définissent une série double, alors que « notes / effectif » est une série simple."
+          "explanation": "Pour chaque voiture, on relève deux caractères : l'âge et le prix. Dans les autres relevés, il n'y a qu'un seul caractère (la note, la pointure, la masse), parfois avec son effectif."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_relier",
@@ -327,15 +345,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q1",
             "type": "mcq",
-            "prompt": "Qu'est-ce que le nuage de points associé à une série statistique double de caractère $(X, Y)$ ?",
+            "prompt": "Dans un tableau de contingence, le couple $(2 ; 5)$ a pour effectif $3$ et le couple $(4 ; 1)$ a pour effectif $0$. Lesquels de ces deux points sont dans le nuage de points ?",
             "options": [
-              "L'ensemble des points $(x_i ; y_j)$ d'effectifs non nuls",
-              "L'ensemble des points $(x_i ; x_i)$",
-              "Le tableau des fréquences marginales",
-              "La droite de régression du nuage"
+              "Seulement le point $(2 ; 5)$",
+              "Seulement le point $(4 ; 1)$",
+              "Les deux points",
+              "Aucun des deux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le nuage de points est l'ensemble des points de coordonnées (x_i ; y_j) dont l'effectif est non nul."
+            "explanation": "On ne place que les couples observés, donc d'effectif non nul : $(2 ; 5)$ est dans le nuage, $(4 ; 1)$ n'y est pas."
           }
         },
         {
@@ -351,15 +369,21 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "prompt": "Quel est le point moyen du nuage de la série $X = 1, 3, 4, 6, 6$ ; $Y = 10, 14, 20, 22, 24$ ?",
             "options": ["$G(4 ; 18)$","$G(18 ; 4)$","$G(4 ; 20)$","$G(5 ; 18)$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie l'ordre des coordonnées : l'abscisse de $G$ est la moyenne de $X$.",
+              "$20$ est la valeur du milieu de la série $Y$. Il faut la moyenne : additionne les cinq valeurs, puis divise par $5$.",
+              "Recompte les valeurs de $X$ : leur somme est $20$, et il y en a cinq."
+            ],
             "explanation": "$\\bar{X} = \\frac{1 + 3 + 4 + 6 + 6}{5} = \\frac{20}{5} = 4$ et $\\bar{Y} = \\frac{10 + 14 + 20 + 22 + 24}{5} = \\frac{90}{5} = 18$."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "Le point moyen de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
-          "stepTheme": "Le point moyen de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
-          "stepBadge": "Le point moyen de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+          "stepTitle": "Le point moyen de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
+          "stepTheme": "Le point moyen de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
+          "stepBadge": "Le point moyen de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
           "paragraphText": "• On a $x_G = \\bar{X} = \\frac{1 + 4 + 7 + 8 + 10}{5} = \\frac{30}{5} = 6$.\nEt $y_G = \\bar{Y} = \\frac{2 + 7 + 8 + 10 + 13}{5} = \\frac{40}{5} = 8$.\nDonc le point moyen est $G(6 ; 8)$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q3",
@@ -380,10 +404,13 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q4",
             "type": "true_false",
-            "prompt": "Si $\\bar{X} = 4$ et $\\bar{Y} = 6$, le point moyen du nuage est $G(6 ; 4)$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : l'abscisse est $\\bar{X}$ et l'ordonnée $\\bar{Y}$, donc $G(4 ; 6)$."
+            "prompt": "Pour la série $X$ : $2, 4, 9$ et $Y$ : $10, 20, 30$, le point moyen du nuage est $G(5 ; 20)$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\bar{X} = \\frac{2 + 4 + 9}{3} = 5$ et $\\bar{Y} = \\frac{10 + 20 + 30}{3} = 20$."
           }
         },
         {
@@ -396,10 +423,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q5",
             "type": "fill_words",
-            "prompt": "Pour la série $X$ : $7, 3, 12, 8$, la moyenne $\\bar{X}$ vaut ___.",
-            "options": ["$7{,}5$","$12$","$22{,}5$","$25$"],
+            "prompt": "Pour la série $X$ : $4, 9, 11, 16$, la moyenne $\\bar{X}$ vaut ___.",
+            "options": [
+              "$10$",
+              "$40$",
+              "$9$",
+              "$12$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{7 + 3 + 12 + 8}{4} = \\frac{30}{4} = 7{,}5$."
+            "explanation": "$\\frac{4 + 9 + 11 + 16}{4} = \\frac{40}{4} = 10$."
           }
         },
         {
@@ -435,7 +467,7 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
                 "right": "$(\\bar{X} ; \\bar{Y})$"
               },
               {
-                "left": "$(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+                "left": "$(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
                 "right": "$G(6 ; 8)$"
               },
               {
@@ -455,15 +487,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q1",
           "type": "mcq",
-          "prompt": "Qu'est-ce que le nuage de points associé à une série statistique double de caractère $(X, Y)$ ?",
+          "prompt": "Dans un tableau de contingence, le couple $(2 ; 5)$ a pour effectif $3$ et le couple $(4 ; 1)$ a pour effectif $0$. Lesquels de ces deux points sont dans le nuage de points ?",
           "options": [
-            "L'ensemble des points $(x_i ; y_j)$ d'effectifs non nuls",
-            "L'ensemble des points $(x_i ; x_i)$",
-            "Le tableau des fréquences marginales",
-            "La droite de régression du nuage"
+            "Seulement le point $(2 ; 5)$",
+            "Seulement le point $(4 ; 1)$",
+            "Les deux points",
+            "Aucun des deux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le nuage de points est l'ensemble des points de coordonnées (x_i ; y_j) dont l'effectif est non nul."
+          "explanation": "On ne place que les couples observés, donc d'effectif non nul : $(2 ; 5)$ est dans le nuage, $(4 ; 1)$ n'y est pas."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q2",
@@ -471,6 +503,12 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "prompt": "Quel est le point moyen du nuage de la série $X = 1, 3, 4, 6, 6$ ; $Y = 10, 14, 20, 22, 24$ ?",
           "options": ["$G(4 ; 18)$","$G(18 ; 4)$","$G(4 ; 20)$","$G(5 ; 18)$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie l'ordre des coordonnées : l'abscisse de $G$ est la moyenne de $X$.",
+            "$20$ est la valeur du milieu de la série $Y$. Il faut la moyenne : additionne les cinq valeurs, puis divise par $5$.",
+            "Recompte les valeurs de $X$ : leur somme est $20$, et il y en a cinq."
+          ],
           "explanation": "$\\bar{X} = \\frac{1 + 3 + 4 + 6 + 6}{5} = \\frac{20}{5} = 4$ et $\\bar{Y} = \\frac{10 + 14 + 20 + 22 + 24}{5} = \\frac{90}{5} = 18$."
         },
         {
@@ -484,18 +522,26 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q4",
           "type": "true_false",
-          "prompt": "Si $\\bar{X} = 4$ et $\\bar{Y} = 6$, le point moyen du nuage est $G(6 ; 4)$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : l'abscisse est $\\bar{X}$ et l'ordonnée $\\bar{Y}$, donc $G(4 ; 6)$."
+          "prompt": "Pour la série $X$ : $2, 4, 9$ et $Y$ : $10, 20, 30$, le point moyen du nuage est $G(5 ; 20)$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\bar{X} = \\frac{2 + 4 + 9}{3} = 5$ et $\\bar{Y} = \\frac{10 + 20 + 30}{3} = 20$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q5",
           "type": "fill_words",
-          "prompt": "Pour la série $X$ : $7, 3, 12, 8$, la moyenne $\\bar{X}$ vaut ___.",
-          "options": ["$7{,}5$","$12$","$22{,}5$","$25$"],
+          "prompt": "Pour la série $X$ : $4, 9, 11, 16$, la moyenne $\\bar{X}$ vaut ___.",
+          "options": [
+            "$10$",
+            "$40$",
+            "$9$",
+            "$12$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{7 + 3 + 12 + 8}{4} = \\frac{30}{4} = 7{,}5$."
+          "explanation": "$\\frac{4 + 9 + 11 + 16}{4} = \\frac{40}{4} = 10$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q6",
@@ -515,7 +561,7 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
               "right": "$(\\bar{X} ; \\bar{Y})$"
             },
             {
-              "left": "$(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+              "left": "$(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
               "right": "$G(6 ; 8)$"
             },
             {
@@ -576,15 +622,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q1",
             "type": "mcq",
-            "prompt": "Quelle est la formule de la covariance $COV(X, Y)$ ?",
+            "prompt": "Une série double est formée des deux points $(1 ; 2)$ et $(3 ; 6)$. Que vaut sa covariance $COV(X, Y)$ ?",
             "options": [
-              "$COV(X, Y) = \\frac{1}{n}\\sum n_{ij}(x_i - \\bar{X})(y_j - \\bar{Y})$",
-              "$COV(X, Y) = \\frac{1}{n}\\sum (x_i - \\bar{X})^2$",
-              "$COV(X, Y) = \\sqrt{V(X)V(Y)}$",
-              "$COV(X, Y) = V(X) + V(Y)$"
+              "$2$",
+              "$10$",
+              "$8$",
+              "$4$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "COV(X, Y) = (1/n)Σn_ij(x_i − X̄)(y_j − Ȳ), ce qui équivaut à Σn_ij·x_i·y_j/n − X̄·Ȳ."
+            "explanation": "$\\bar{X} = 2$ et $\\bar{Y} = 4$. $COV(X, Y) = \\frac{1 \\times 2 + 3 \\times 6}{2} - 2 \\times 4 = 10 - 8 = 2$."
           }
         },
         {
@@ -597,31 +643,42 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q2",
             "type": "mcq",
-            "prompt": "Pour la série des exploitations agricoles, $\\sum x_i y_i = 1507$, $n = 8$, $\\bar{X} = 4{,}575$ et $\\bar{Y} = 36$. Que vaut la covariance $COV(X, Y)$ ?",
+            "prompt": "Pour une série de $10$ couples, $\\sum x_i y_i = 900$, $\\bar{X} = 6$ et $\\bar{Y} = 13$. Que vaut la covariance $COV(X, Y)$ ?",
             "options": [
-              "$23{,}675$",
-              "$23{,}875$",
-              "$164{,}7$",
-              "$150{,}3$"
+              "$12$",
+              "$90$",
+              "$78$",
+              "$822$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "COV(X, Y) = 1507/8 − 4,575×36 = 188,375 − 164,7 = 23,675."
+            "wrongHints": [
+              null,
+              "C'est la moyenne des produits. Il reste à enlever $\\bar{X}\\bar{Y}$.",
+              "C'est $\\bar{X}\\bar{Y}$. Il faut l'enlever à la moyenne des produits $\\frac{\\sum x_i y_i}{n}$.",
+              "Tu as oublié de diviser $\\sum x_i y_i$ par le nombre de couples."
+            ],
+            "explanation": "$COV(X, Y) = \\frac{900}{10} - 6 \\times 13 = 90 - 78 = 12$."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La covariance de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
-          "stepTheme": "La covariance de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
-          "stepBadge": "La covariance de la série $(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+          "stepTitle": "La covariance de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
+          "stepTheme": "La covariance de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
+          "stepBadge": "La covariance de la série $(1 ; 2)$, $(4 ; 7)$, $(7 ; 8)$, $(8 ; 10)$, $(10 ; 13)$",
           "paragraphText": "• Pour cette série, $\\bar{X} = 6$ et $\\bar{Y} = 8$.\nLa somme des produits vaut $\\sum x_i y_i = 1 \\times 2 + 4 \\times 7 + 7 \\times 8 + 8 \\times 10 + 10 \\times 13 = 296$.\nDonc $COV(X, Y) = \\frac{296}{5} - 6 \\times 8 = 59{,}2 - 48 = 11{,}2$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q3",
             "type": "fill_words",
-            "prompt": "Pour la série $X$ : $1, 4, 7, 8, 10$ et $Y$ : $2, 7, 8, 10, 13$ (point moyen $G(6 ; 8)$), la covariance vaut ___.",
-            "options": ["$11{,}2$","$59{,}2$","$48$","$5$"],
+            "prompt": "Pour la série $X$ : $1, 2, 3, 6$ et $Y$ : $2, 3, 5, 10$ (point moyen $G(3 ; 5)$), la covariance vaut ___.",
+            "options": [
+              "$5{,}75$",
+              "$20{,}75$",
+              "$15$",
+              "$83$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{\\sum x_i y_i}{5} - \\bar{X}\\bar{Y} = \\frac{296}{5} - 48 = 59{,}2 - 48 = 11{,}2$."
+            "explanation": "$\\sum x_i y_i = 2 + 6 + 15 + 60 = 83$, donc $\\frac{83}{4} - 3 \\times 5 = 20{,}75 - 15 = 5{,}75$."
           }
         },
         {
@@ -634,15 +691,21 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q4",
             "type": "mcq",
-            "prompt": "Quelle est la formule du coefficient de corrélation linéaire $r$ ?",
+            "prompt": "On donne $COV(X, Y) = -12$, $V(X) = 9$ et $V(Y) = 25$. Que vaut le coefficient de corrélation linéaire $r$ ?",
             "options": [
-              "$r = \\frac{COV(X, Y)}{\\sqrt{V(X)}\\sqrt{V(Y)}}$",
-              "$r = \\frac{COV(X, Y)}{V(X) + V(Y)}$",
-              "$r = \\frac{\\sqrt{V(X)V(Y)}}{COV(X, Y)}$",
-              "$r = COV(X, Y) \\times \\sqrt{V(X)V(Y)}$"
+              "$-0{,}8$",
+              "$0{,}8$",
+              "$-\\frac{12}{225}$",
+              "$-\\frac{12}{34}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "r = COV(X, Y) / (√V(X)·√V(Y))."
+            "wrongHints": [
+              null,
+              "Le coefficient $r$ a toujours le même signe que la covariance.",
+              "Tu as divisé par $V(X) \\times V(Y)$. Il faut les racines carrées des variances.",
+              "Tu as additionné les variances. On multiplie leurs racines carrées."
+            ],
+            "explanation": "$r = \\frac{-12}{\\sqrt{9} \\times \\sqrt{25}} = \\frac{-12}{15} = -0{,}8$."
           }
         },
         {
@@ -655,10 +718,13 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q5",
             "type": "true_false",
-            "prompt": "Un coefficient de corrélation linéaire $r \\approx 0{,}92$ traduit une forte corrélation linéaire entre les deux caractères.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : $|r|$ est proche de $1$."
+            "prompt": "Un coefficient de corrélation linéaire $r \\approx -0{,}95$ traduit une corrélation linéaire faible, car il est négatif.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $|r| = 0{,}95$ est proche de $1$, la corrélation est forte. Le signe $-$ dit seulement que $Y$ baisse quand $X$ augmente."
           }
         },
         {
@@ -671,10 +737,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q6",
             "type": "fill_words",
-            "prompt": "Avec $COV(X, Y) = 120$, $V(X) = 109$ et $V(Y) = 225$, le coefficient de corrélation vaut environ ___.",
-            "options": ["$0{,}766$","$0{,}066$","$0{,}051$","$1{,}305$"],
+            "prompt": "Avec $COV(X, Y) = 45$, $V(X) = 100$ et $V(Y) = 36$, le coefficient de corrélation vaut ___.",
+            "options": [
+              "$0{,}75$",
+              "$0{,}0125$",
+              "$1{,}33$",
+              "$0{,}33$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$r = \\frac{120}{\\sqrt{109} \\times 15} \\approx \\frac{120}{156{,}6} \\approx 0{,}766$."
+            "explanation": "$r = \\frac{45}{\\sqrt{100} \\times \\sqrt{36}} = \\frac{45}{10 \\times 6} = 0{,}75$."
           }
         },
         {
@@ -714,65 +785,90 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q1",
           "type": "mcq",
-          "prompt": "Quelle est la formule de la covariance $COV(X, Y)$ ?",
+          "prompt": "Une série double est formée des deux points $(1 ; 2)$ et $(3 ; 6)$. Que vaut sa covariance $COV(X, Y)$ ?",
           "options": [
-            "$COV(X, Y) = \\frac{1}{n}\\sum n_{ij}(x_i - \\bar{X})(y_j - \\bar{Y})$",
-            "$COV(X, Y) = \\frac{1}{n}\\sum (x_i - \\bar{X})^2$",
-            "$COV(X, Y) = \\sqrt{V(X)V(Y)}$",
-            "$COV(X, Y) = V(X) + V(Y)$"
+            "$2$",
+            "$10$",
+            "$8$",
+            "$4$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "COV(X, Y) = (1/n)Σn_ij(x_i − X̄)(y_j − Ȳ), ce qui équivaut à Σn_ij·x_i·y_j/n − X̄·Ȳ."
+          "explanation": "$\\bar{X} = 2$ et $\\bar{Y} = 4$. $COV(X, Y) = \\frac{1 \\times 2 + 3 \\times 6}{2} - 2 \\times 4 = 10 - 8 = 2$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q2",
           "type": "mcq",
-          "prompt": "Pour la série des exploitations agricoles, $\\sum x_i y_i = 1507$, $n = 8$, $\\bar{X} = 4{,}575$ et $\\bar{Y} = 36$. Que vaut la covariance $COV(X, Y)$ ?",
+          "prompt": "Pour une série de $10$ couples, $\\sum x_i y_i = 900$, $\\bar{X} = 6$ et $\\bar{Y} = 13$. Que vaut la covariance $COV(X, Y)$ ?",
           "options": [
-            "$23{,}675$",
-            "$23{,}875$",
-            "$164{,}7$",
-            "$150{,}3$"
+            "$12$",
+            "$90$",
+            "$78$",
+            "$822$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "COV(X, Y) = 1507/8 − 4,575×36 = 188,375 − 164,7 = 23,675."
+          "wrongHints": [
+            null,
+            "C'est la moyenne des produits. Il reste à enlever $\\bar{X}\\bar{Y}$.",
+            "C'est $\\bar{X}\\bar{Y}$. Il faut l'enlever à la moyenne des produits $\\frac{\\sum x_i y_i}{n}$.",
+            "Tu as oublié de diviser $\\sum x_i y_i$ par le nombre de couples."
+          ],
+          "explanation": "$COV(X, Y) = \\frac{900}{10} - 6 \\times 13 = 90 - 78 = 12$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q3",
           "type": "fill_words",
-          "prompt": "Pour la série $X$ : $1, 4, 7, 8, 10$ et $Y$ : $2, 7, 8, 10, 13$ (point moyen $G(6 ; 8)$), la covariance vaut ___.",
-          "options": ["$11{,}2$","$59{,}2$","$48$","$5$"],
+          "prompt": "Pour la série $X$ : $1, 2, 3, 6$ et $Y$ : $2, 3, 5, 10$ (point moyen $G(3 ; 5)$), la covariance vaut ___.",
+          "options": [
+            "$5{,}75$",
+            "$20{,}75$",
+            "$15$",
+            "$83$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{\\sum x_i y_i}{5} - \\bar{X}\\bar{Y} = \\frac{296}{5} - 48 = 59{,}2 - 48 = 11{,}2$."
+          "explanation": "$\\sum x_i y_i = 2 + 6 + 15 + 60 = 83$, donc $\\frac{83}{4} - 3 \\times 5 = 20{,}75 - 15 = 5{,}75$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q4",
           "type": "mcq",
-          "prompt": "Quelle est la formule du coefficient de corrélation linéaire $r$ ?",
+          "prompt": "On donne $COV(X, Y) = -12$, $V(X) = 9$ et $V(Y) = 25$. Que vaut le coefficient de corrélation linéaire $r$ ?",
           "options": [
-            "$r = \\frac{COV(X, Y)}{\\sqrt{V(X)}\\sqrt{V(Y)}}$",
-            "$r = \\frac{COV(X, Y)}{V(X) + V(Y)}$",
-            "$r = \\frac{\\sqrt{V(X)V(Y)}}{COV(X, Y)}$",
-            "$r = COV(X, Y) \\times \\sqrt{V(X)V(Y)}$"
+            "$-0{,}8$",
+            "$0{,}8$",
+            "$-\\frac{12}{225}$",
+            "$-\\frac{12}{34}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "r = COV(X, Y) / (√V(X)·√V(Y))."
+          "wrongHints": [
+            null,
+            "Le coefficient $r$ a toujours le même signe que la covariance.",
+            "Tu as divisé par $V(X) \\times V(Y)$. Il faut les racines carrées des variances.",
+            "Tu as additionné les variances. On multiplie leurs racines carrées."
+          ],
+          "explanation": "$r = \\frac{-12}{\\sqrt{9} \\times \\sqrt{25}} = \\frac{-12}{15} = -0{,}8$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q5",
           "type": "true_false",
-          "prompt": "Un coefficient de corrélation linéaire $r \\approx 0{,}92$ traduit une forte corrélation linéaire entre les deux caractères.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : $|r|$ est proche de $1$."
+          "prompt": "Un coefficient de corrélation linéaire $r \\approx -0{,}95$ traduit une corrélation linéaire faible, car il est négatif.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $|r| = 0{,}95$ est proche de $1$, la corrélation est forte. Le signe $-$ dit seulement que $Y$ baisse quand $X$ augmente."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q6",
           "type": "fill_words",
-          "prompt": "Avec $COV(X, Y) = 120$, $V(X) = 109$ et $V(Y) = 225$, le coefficient de corrélation vaut environ ___.",
-          "options": ["$0{,}766$","$0{,}066$","$0{,}051$","$1{,}305$"],
+          "prompt": "Avec $COV(X, Y) = 45$, $V(X) = 100$ et $V(Y) = 36$, le coefficient de corrélation vaut ___.",
+          "options": [
+            "$0{,}75$",
+            "$0{,}0125$",
+            "$1{,}33$",
+            "$0{,}33$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$r = \\frac{120}{\\sqrt{109} \\times 15} \\approx \\frac{120}{156{,}6} \\approx 0{,}766$."
+          "explanation": "$r = \\frac{45}{\\sqrt{100} \\times \\sqrt{36}} = \\frac{45}{10 \\times 6} = 0{,}75$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_relier",
@@ -845,15 +941,21 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q1",
             "type": "mcq",
-            "prompt": "Quels sont les coefficients $a$ et $b$ de la droite de régression de $Y$ en $X$ ?",
+            "prompt": "On donne $COV(X, Y) = 12$, $V(X) = 4$, $\\bar{X} = 5$ et $\\bar{Y} = 20$. Quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
             "options": [
-              "$a = \\frac{COV(X, Y)}{V(X)}$ et $b = \\bar{Y} - a\\bar{X}$",
-              "$a = \\frac{COV(X, Y)}{V(Y)}$ et $b = \\bar{X} - a\\bar{Y}$",
-              "$a = \\frac{V(X)}{COV(X, Y)}$ et $b = \\bar{Y} + a\\bar{X}$",
-              "$a = r$ et $b = \\bar{Y}$"
+              "$y = 3x + 5$",
+              "$y = 3x + 20$",
+              "$y = 3x - 5$",
+              "$y = \\frac{1}{3}x + \\frac{55}{3}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pour (D) : y = ax + b avec a = COV(X, Y)/V(X) et b = Ȳ − aX̄."
+            "wrongHints": [
+              null,
+              "Le coefficient $3$ est bon. Mais la droite doit passer par $G(5 ; 20)$ : remplace $x$ par $5$ pour vérifier.",
+              "Vérifie avec le point moyen $G(5 ; 20)$ : pour $x = 5$, trouves-tu $20$ ?",
+              "Vérifie le sens de la division : $a$ est la covariance divisée par $V(X)$."
+            ],
+            "explanation": "$a = \\frac{12}{4} = 3$ et $b = 20 - 3 \\times 5 = 5$ : $y = 3x + 5$."
           }
         },
         {
@@ -866,15 +968,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q2",
             "type": "mcq",
-            "prompt": "Pour la série des exploitations agricoles, quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
+            "prompt": "On donne $COV(X, Y) = -6$, $V(X) = 2$, $V(Y) = 20$, $\\bar{X} = 4$ et $\\bar{Y} = 10$. Quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
             "options": [
-              "$y = 5{,}69x + 9{,}97$",
-              "$y = 5{,}69x - 9{,}97$",
-              "$y = 0{,}15x - 0{,}825$",
-              "$y = 9{,}97x + 5{,}69$"
+              "$y = -3x + 22$",
+              "$y = -3x - 2$",
+              "$y = 3x - 2$",
+              "$y = -0{,}3x + 11{,}2$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "a = 23,675/4,16 = 5,69 et b = 36 − 5,69×4,575 = 9,97 : (D) : y = 5,69x + 9,97."
+            "explanation": "$a = \\frac{COV(X, Y)}{V(X)} = \\frac{-6}{2} = -3$ et $b = 10 - (-3) \\times 4 = 22$ : $y = -3x + 22$."
           }
         },
         {
@@ -887,15 +989,21 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q3",
             "type": "mcq",
-            "prompt": "Pour la série des exploitations agricoles, quelle est l'équation de la droite de régression de $X$ en $Y$ ?",
+            "prompt": "On donne $COV(X, Y) = 8$, $V(X) = 2$, $V(Y) = 40$, $\\bar{X} = 3$ et $\\bar{Y} = 10$. Quelle est l'équation de la droite de régression de $X$ en $Y$ ?",
             "options": [
-              "$x = 0{,}15y - 0{,}825$",
-              "$x = 5{,}69y + 9{,}97$",
-              "$x = 0{,}15y + 0{,}825$",
-              "$y = 0{,}15x - 0{,}825$"
+              "$x = 0{,}2y + 1$",
+              "$x = 4y - 37$",
+              "$y = 0{,}2x + 1$",
+              "$x = 0{,}2y + 3$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "a' = 23,675/157,25 = 0,15 et b' = 4,575 − 0,15×36 = −0,825 : (D') : x = 0,15y − 0,825."
+            "wrongHints": [
+              null,
+              "Pour la droite de $X$ en $Y$, on divise la covariance par la variance de $Y$, pas par celle de $X$.",
+              "Les nombres sont bons. Mais la droite de $X$ en $Y$ donne $x$ en fonction de $y$.",
+              "Le coefficient $0{,}2$ est bon. Calcule $b' = \\bar{X} - a'\\bar{Y}$ jusqu'au bout."
+            ],
+            "explanation": "$a' = \\frac{8}{40} = 0{,}2$ et $b' = 3 - 0{,}2 \\times 10 = 1$ : $x = 0{,}2y + 1$."
           }
         },
         {
@@ -924,10 +1032,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q5",
             "type": "fill_words",
-            "prompt": "Les coefficients directeurs $a$ et $a'$ des deux droites de régression vérifient ___.",
-            "options": ["$aa' = r^2$","$aa' = r$","$a + a' = r$","$aa' = 1$"],
+            "prompt": "Les coefficients directeurs des deux droites de régression sont $a = -1{,}6$ et $a' = -0{,}4$. Le coefficient de corrélation $r$ vaut ___.",
+            "options": [
+              "$-0{,}8$",
+              "$0{,}8$",
+              "$0{,}64$",
+              "$-2$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$aa' = \\frac{COV}{V(X)} \\times \\frac{COV}{V(Y)} = r^2$."
+            "explanation": "$r^2 = aa' = (-1{,}6) \\times (-0{,}4) = 0{,}64$, et $r$ a le même signe que $a$ et $a'$ : $r = -\\sqrt{0{,}64} = -0{,}8$."
           }
         },
         {
@@ -984,41 +1097,53 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q1",
           "type": "mcq",
-          "prompt": "Quels sont les coefficients $a$ et $b$ de la droite de régression de $Y$ en $X$ ?",
+          "prompt": "On donne $COV(X, Y) = 12$, $V(X) = 4$, $\\bar{X} = 5$ et $\\bar{Y} = 20$. Quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
           "options": [
-            "$a = \\frac{COV(X, Y)}{V(X)}$ et $b = \\bar{Y} - a\\bar{X}$",
-            "$a = \\frac{COV(X, Y)}{V(Y)}$ et $b = \\bar{X} - a\\bar{Y}$",
-            "$a = \\frac{V(X)}{COV(X, Y)}$ et $b = \\bar{Y} + a\\bar{X}$",
-            "$a = r$ et $b = \\bar{Y}$"
+            "$y = 3x + 5$",
+            "$y = 3x + 20$",
+            "$y = 3x - 5$",
+            "$y = \\frac{1}{3}x + \\frac{55}{3}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pour (D) : y = ax + b avec a = COV(X, Y)/V(X) et b = Ȳ − aX̄."
+          "wrongHints": [
+            null,
+            "Le coefficient $3$ est bon. Mais la droite doit passer par $G(5 ; 20)$ : remplace $x$ par $5$ pour vérifier.",
+            "Vérifie avec le point moyen $G(5 ; 20)$ : pour $x = 5$, trouves-tu $20$ ?",
+            "Vérifie le sens de la division : $a$ est la covariance divisée par $V(X)$."
+          ],
+          "explanation": "$a = \\frac{12}{4} = 3$ et $b = 20 - 3 \\times 5 = 5$ : $y = 3x + 5$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q2",
           "type": "mcq",
-          "prompt": "Pour la série des exploitations agricoles, quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
+          "prompt": "On donne $COV(X, Y) = -6$, $V(X) = 2$, $V(Y) = 20$, $\\bar{X} = 4$ et $\\bar{Y} = 10$. Quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
           "options": [
-            "$y = 5{,}69x + 9{,}97$",
-            "$y = 5{,}69x - 9{,}97$",
-            "$y = 0{,}15x - 0{,}825$",
-            "$y = 9{,}97x + 5{,}69$"
+            "$y = -3x + 22$",
+            "$y = -3x - 2$",
+            "$y = 3x - 2$",
+            "$y = -0{,}3x + 11{,}2$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "a = 23,675/4,16 = 5,69 et b = 36 − 5,69×4,575 = 9,97 : (D) : y = 5,69x + 9,97."
+          "explanation": "$a = \\frac{COV(X, Y)}{V(X)} = \\frac{-6}{2} = -3$ et $b = 10 - (-3) \\times 4 = 22$ : $y = -3x + 22$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q3",
           "type": "mcq",
-          "prompt": "Pour la série des exploitations agricoles, quelle est l'équation de la droite de régression de $X$ en $Y$ ?",
+          "prompt": "On donne $COV(X, Y) = 8$, $V(X) = 2$, $V(Y) = 40$, $\\bar{X} = 3$ et $\\bar{Y} = 10$. Quelle est l'équation de la droite de régression de $X$ en $Y$ ?",
           "options": [
-            "$x = 0{,}15y - 0{,}825$",
-            "$x = 5{,}69y + 9{,}97$",
-            "$x = 0{,}15y + 0{,}825$",
-            "$y = 0{,}15x - 0{,}825$"
+            "$x = 0{,}2y + 1$",
+            "$x = 4y - 37$",
+            "$y = 0{,}2x + 1$",
+            "$x = 0{,}2y + 3$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "a' = 23,675/157,25 = 0,15 et b' = 4,575 − 0,15×36 = −0,825 : (D') : x = 0,15y − 0,825."
+          "wrongHints": [
+            null,
+            "Pour la droite de $X$ en $Y$, on divise la covariance par la variance de $Y$, pas par celle de $X$.",
+            "Les nombres sont bons. Mais la droite de $X$ en $Y$ donne $x$ en fonction de $y$.",
+            "Le coefficient $0{,}2$ est bon. Calcule $b' = \\bar{X} - a'\\bar{Y}$ jusqu'au bout."
+          ],
+          "explanation": "$a' = \\frac{8}{40} = 0{,}2$ et $b' = 3 - 0{,}2 \\times 10 = 1$ : $x = 0{,}2y + 1$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q4",
@@ -1031,10 +1156,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q5",
           "type": "fill_words",
-          "prompt": "Les coefficients directeurs $a$ et $a'$ des deux droites de régression vérifient ___.",
-          "options": ["$aa' = r^2$","$aa' = r$","$a + a' = r$","$aa' = 1$"],
+          "prompt": "Les coefficients directeurs des deux droites de régression sont $a = -1{,}6$ et $a' = -0{,}4$. Le coefficient de corrélation $r$ vaut ___.",
+          "options": [
+            "$-0{,}8$",
+            "$0{,}8$",
+            "$0{,}64$",
+            "$-2$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$aa' = \\frac{COV}{V(X)} \\times \\frac{COV}{V(Y)} = r^2$."
+          "explanation": "$r^2 = aa' = (-1{,}6) \\times (-0{,}4) = 0{,}64$, et $r$ a le même signe que $a$ et $a'$ : $r = -\\sqrt{0{,}64} = -0{,}8$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q6",
@@ -1127,15 +1257,21 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q2",
             "type": "mcq",
-            "prompt": "Pour le club littéraire, quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
+            "prompt": "Pour un club de sport, $\\bar{X} = 5$ (rang du mois), $\\bar{Y} = 300$ (adhérents), $V(X) = 8$ et $COV(X, Y) = 160$. Quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
             "options": [
-              "$y = 86{,}046x + 1014{,}868$",
-              "$y = 86{,}046x - 1014{,}868$",
-              "$y = 1014{,}868x + 86{,}046$",
-              "$y = 86{,}046x + 1574{,}167$"
+              "$y = 20x + 200$",
+              "$y = 20x + 300$",
+              "$y = 20x + 400$",
+              "$y = 200x + 20$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "a = 1025,4145/11,917 = 86,046 et b = 1574,167 − 86,046×6,5 = 1014,868 : (D) : y = 86,046x + 1014,868."
+            "wrongHints": [
+              null,
+              "Le coefficient $20$ est bon. Mais $300$ est $\\bar{Y}$ : il faut encore enlever $a\\bar{X}$.",
+              "Vérifie le signe : $b = \\bar{Y} - a\\bar{X}$. La droite doit donner $300$ pour $x = 5$.",
+              "Tu as échangé $a$ et $b$ : le coefficient de $x$ est $\\frac{COV(X, Y)}{V(X)}$."
+            ],
+            "explanation": "$a = \\frac{160}{8} = 20$ et $b = 300 - 20 \\times 5 = 200$ : $y = 20x + 200$."
           }
         },
         {
@@ -1148,10 +1284,13 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q3",
             "type": "true_false",
-            "prompt": "Avec $y = 86{,}046x + 1014{,}868$, le nombre d'adhérents dépasse $3000$ pour la première fois au rang entier $x = 24$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : $x > \\frac{3000 - 1014{,}868}{86{,}046} \\approx 23{,}07$."
+            "prompt": "Avec $y = 25x + 400$, le nombre d'adhérents $y$ dépasse $1000$ pour la première fois au rang entier $x = 24$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : pour $x = 24$, $y = 600 + 400 = 1000$ exactement. Il ne dépasse $1000$ qu'à partir de $x = 25$."
           }
         },
         {
@@ -1164,10 +1303,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q4",
             "type": "fill_words",
-            "prompt": "Le rang $1$ correspond à janvier 2020 et les adhérents dépassent $3000$ au rang $24$. La date probable du don est ___.",
-            "options": ["décembre 2021","décembre 2020","janvier 2022","juin 2021"],
+            "prompt": "Le rang $1$ correspond à mars 2023, le rang $2$ à avril 2023, et ainsi de suite. Le rang $15$ correspond à ___.",
+            "options": [
+              "mai 2024",
+              "avril 2024",
+              "juin 2024",
+              "mars 2024"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Le rang $12$ est décembre 2020, donc le rang $24$ est décembre 2021."
+            "explanation": "Douze mois après le rang $1$, le rang $13$ est mars 2024. Le rang $14$ est avril 2024 et le rang $15$ est mai 2024."
           }
         },
         {
@@ -1180,15 +1324,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q5",
             "type": "mcq",
-            "prompt": "Pour la série de la tension artérielle, quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
+            "prompt": "On suit la charge $Y$ (en $\\%$) d'une batterie selon la durée $X$ (en heures) : $\\bar{X} = 3$, $\\bar{Y} = 70$, $COV(X, Y) = -20$ et $V(X) = 2{,}5$. Quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
             "options": [
-              "$y = -18{,}84x + 135{,}36$",
-              "$y = 18{,}84x + 135{,}36$",
-              "$y = -18{,}84x - 135{,}36$",
-              "$x = -18{,}84y + 135{,}36$"
+              "$y = -8x + 94$",
+              "$y = 8x + 46$",
+              "$y = -8x + 46$",
+              "$y = -8x + 70$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "a = −125,67/6,67 = −18,84 et b = 60 + 18,84×4 = 135,36 : (D) : y = −18,84x + 135,36."
+            "explanation": "$a = \\frac{-20}{2{,}5} = -8$ et $b = 70 - (-8) \\times 3 = 70 + 24 = 94$ : $y = -8x + 94$."
           }
         },
         {
@@ -1201,15 +1345,21 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q6",
             "type": "mcq",
-            "prompt": "Pour la série de la tension artérielle, quelle est l'équation de la droite de régression de $X$ en $Y$ ?",
+            "prompt": "Pour une série, $\\bar{X} = 3$, $\\bar{Y} = 70$, $COV(X, Y) = -20$, $V(X) = 2{,}5$ et $V(Y) = 200$. Quelle est l'équation de la droite de régression de $X$ en $Y$ ?",
             "options": [
-              "$x = -0{,}049y + 6{,}94$",
-              "$x = 0{,}049y + 6{,}94$",
-              "$x = -0{,}049y - 6{,}94$",
-              "$y = -0{,}049x + 6{,}94$"
+              "$x = -0{,}1y + 10$",
+              "$x = -0{,}1y - 4$",
+              "$x = -8y + 563$",
+              "$y = -0{,}1x + 10$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "a' = −125,67/2570 = −0,049 et b' = 4 + 0,049×60 = 6,94 : (D') : x = −0,049y + 6,94."
+            "wrongHints": [
+              null,
+              "Attention au signe : $b' = \\bar{X} - a'\\bar{Y}$, et $a'$ est négatif. Que devient $-a'\\bar{Y}$ ?",
+              "Tu as divisé par $V(X)$. Pour la droite de $X$ en $Y$, on divise par l'autre variance.",
+              "Les nombres sont bons. Mais la droite de $X$ en $Y$ donne $x$ en fonction de $y$."
+            ],
+            "explanation": "$a' = \\frac{-20}{200} = -0{,}1$ et $b' = 3 + 0{,}1 \\times 70 = 10$ : $x = -0{,}1y + 10$."
           }
         },
         {
@@ -1257,57 +1407,77 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q2",
           "type": "mcq",
-          "prompt": "Pour le club littéraire, quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
+          "prompt": "Pour un club de sport, $\\bar{X} = 5$ (rang du mois), $\\bar{Y} = 300$ (adhérents), $V(X) = 8$ et $COV(X, Y) = 160$. Quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
           "options": [
-            "$y = 86{,}046x + 1014{,}868$",
-            "$y = 86{,}046x - 1014{,}868$",
-            "$y = 1014{,}868x + 86{,}046$",
-            "$y = 86{,}046x + 1574{,}167$"
+            "$y = 20x + 200$",
+            "$y = 20x + 300$",
+            "$y = 20x + 400$",
+            "$y = 200x + 20$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "a = 1025,4145/11,917 = 86,046 et b = 1574,167 − 86,046×6,5 = 1014,868 : (D) : y = 86,046x + 1014,868."
+          "wrongHints": [
+            null,
+            "Le coefficient $20$ est bon. Mais $300$ est $\\bar{Y}$ : il faut encore enlever $a\\bar{X}$.",
+            "Vérifie le signe : $b = \\bar{Y} - a\\bar{X}$. La droite doit donner $300$ pour $x = 5$.",
+            "Tu as échangé $a$ et $b$ : le coefficient de $x$ est $\\frac{COV(X, Y)}{V(X)}$."
+          ],
+          "explanation": "$a = \\frac{160}{8} = 20$ et $b = 300 - 20 \\times 5 = 200$ : $y = 20x + 200$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q3",
           "type": "true_false",
-          "prompt": "Avec $y = 86{,}046x + 1014{,}868$, le nombre d'adhérents dépasse $3000$ pour la première fois au rang entier $x = 24$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : $x > \\frac{3000 - 1014{,}868}{86{,}046} \\approx 23{,}07$."
+          "prompt": "Avec $y = 25x + 400$, le nombre d'adhérents $y$ dépasse $1000$ pour la première fois au rang entier $x = 24$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : pour $x = 24$, $y = 600 + 400 = 1000$ exactement. Il ne dépasse $1000$ qu'à partir de $x = 25$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q4",
           "type": "fill_words",
-          "prompt": "Le rang $1$ correspond à janvier 2020 et les adhérents dépassent $3000$ au rang $24$. La date probable du don est ___.",
-          "options": ["décembre 2021","décembre 2020","janvier 2022","juin 2021"],
+          "prompt": "Le rang $1$ correspond à mars 2023, le rang $2$ à avril 2023, et ainsi de suite. Le rang $15$ correspond à ___.",
+          "options": [
+            "mai 2024",
+            "avril 2024",
+            "juin 2024",
+            "mars 2024"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Le rang $12$ est décembre 2020, donc le rang $24$ est décembre 2021."
+          "explanation": "Douze mois après le rang $1$, le rang $13$ est mars 2024. Le rang $14$ est avril 2024 et le rang $15$ est mai 2024."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q5",
           "type": "mcq",
-          "prompt": "Pour la série de la tension artérielle, quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
+          "prompt": "On suit la charge $Y$ (en $\\%$) d'une batterie selon la durée $X$ (en heures) : $\\bar{X} = 3$, $\\bar{Y} = 70$, $COV(X, Y) = -20$ et $V(X) = 2{,}5$. Quelle est l'équation de la droite de régression de $Y$ en $X$ ?",
           "options": [
-            "$y = -18{,}84x + 135{,}36$",
-            "$y = 18{,}84x + 135{,}36$",
-            "$y = -18{,}84x - 135{,}36$",
-            "$x = -18{,}84y + 135{,}36$"
+            "$y = -8x + 94$",
+            "$y = 8x + 46$",
+            "$y = -8x + 46$",
+            "$y = -8x + 70$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "a = −125,67/6,67 = −18,84 et b = 60 + 18,84×4 = 135,36 : (D) : y = −18,84x + 135,36."
+          "explanation": "$a = \\frac{-20}{2{,}5} = -8$ et $b = 70 - (-8) \\times 3 = 70 + 24 = 94$ : $y = -8x + 94$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q6",
           "type": "mcq",
-          "prompt": "Pour la série de la tension artérielle, quelle est l'équation de la droite de régression de $X$ en $Y$ ?",
+          "prompt": "Pour une série, $\\bar{X} = 3$, $\\bar{Y} = 70$, $COV(X, Y) = -20$, $V(X) = 2{,}5$ et $V(Y) = 200$. Quelle est l'équation de la droite de régression de $X$ en $Y$ ?",
           "options": [
-            "$x = -0{,}049y + 6{,}94$",
-            "$x = 0{,}049y + 6{,}94$",
-            "$x = -0{,}049y - 6{,}94$",
-            "$y = -0{,}049x + 6{,}94$"
+            "$x = -0{,}1y + 10$",
+            "$x = -0{,}1y - 4$",
+            "$x = -8y + 563$",
+            "$y = -0{,}1x + 10$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "a' = −125,67/2570 = −0,049 et b' = 4 + 0,049×60 = 6,94 : (D') : x = −0,049y + 6,94."
+          "wrongHints": [
+            null,
+            "Attention au signe : $b' = \\bar{X} - a'\\bar{Y}$, et $a'$ est négatif. Que devient $-a'\\bar{Y}$ ?",
+            "Tu as divisé par $V(X)$. Pour la droite de $X$ en $Y$, on divise par l'autre variance.",
+            "Les nombres sont bons. Mais la droite de $X$ en $Y$ donne $x$ en fonction de $y$."
+          ],
+          "explanation": "$a' = \\frac{-20}{200} = -0{,}1$ et $b' = 3 + 0{,}1 \\times 70 = 10$ : $x = -0{,}1y + 10$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_relier",
@@ -1376,15 +1546,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q1",
             "type": "mcq",
-            "prompt": "Quelle est la formule de la variance $V(X)$ d'une série de $n$ valeurs $x_i$ de moyenne $\\bar{X}$ ?",
+            "prompt": "Pour une série de $5$ valeurs, $\\sum x_i^2 = 500$ et $\\bar{X} = 8$. Que vaut la variance $V(X)$ ?",
             "options": [
-              "$V(X) = \\frac{\\sum x_i^2}{n} - \\bar{X}^2$",
-              "$V(X) = \\frac{\\sum x_i}{n} - \\bar{X}$",
-              "$V(X) = \\sqrt{\\frac{\\sum x_i^2}{n}}$",
-              "$V(X) = \\bar{X}^2 - \\frac{\\sum x_i^2}{n}$"
+              "$36$",
+              "$100$",
+              "$92$",
+              "$6$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "V(X) = (Σx_i²/n) − X̄² : moyenne des carrés moins le carré de la moyenne."
+            "explanation": "$V(X) = \\frac{500}{5} - 8^2 = 100 - 64 = 36$. ($6$ est l'écart type, la racine carrée de la variance.)"
           }
         },
         {
@@ -1397,10 +1567,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q2",
             "type": "fill_words",
-            "prompt": "Pour la série $X$ : $7, 3, 12, 8$ (de moyenne $7{,}5$), la variance $V(X)$ vaut ___.",
-            "options": ["$10{,}25$","$22{,}5$","$25$","$31{,}25$"],
+            "prompt": "Pour la série $X$ : $2, 4, 6, 8$ (de moyenne $5$), la variance $V(X)$ vaut ___.",
+            "options": [
+              "$5$",
+              "$30$",
+              "$25$",
+              "$0$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{49 + 9 + 144 + 64}{4} - 7{,}5^2 = 66{,}5 - 56{,}25 = 10{,}25$."
+            "explanation": "$\\frac{4 + 16 + 36 + 64}{4} - 5^2 = 30 - 25 = 5$."
           }
         },
         {
@@ -1413,10 +1588,15 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q3",
             "type": "fill_words",
-            "prompt": "Pour la série $Y$ : $15, 20, 25, 30$ (de moyenne $22{,}5$), la variance $V(Y)$ vaut ___.",
-            "options": ["$31{,}25$","$22{,}5$","$25$","$10{,}25$"],
+            "prompt": "Pour la série $Y$ : $10, 10, 10, 10$, la variance $V(Y)$ vaut ___.",
+            "options": [
+              "$0$",
+              "$10$",
+              "$100$",
+              "$40$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{225 + 400 + 625 + 900}{4} - 22{,}5^2 = 537{,}5 - 506{,}25 = 31{,}25$."
+            "explanation": "$\\frac{4 \\times 100}{4} - 10^2 = 100 - 100 = 0$ : toutes les valeurs sont égales, il n'y a aucune dispersion."
           }
         },
         {
@@ -1433,6 +1613,12 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "prompt": "Pour cinq exploitations, on a $\\sum x_i y_i = 170$, $\\bar{X} = 4$ et $\\bar{Y} = 8$. Que vaut la covariance $COV(X, Y)$ ?",
             "options": ["$2$","$34$","$32$","$4$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "C'est la moyenne des produits, $\\frac{170}{5}$. Il reste à enlever $\\bar{X}\\bar{Y}$.",
+              "C'est $\\bar{X}\\bar{Y}$. Il faut l'enlever à la moyenne des produits, $\\frac{170}{5}$.",
+              "C'est la moyenne de $X$. Calcule d'abord $\\frac{170}{5}$, puis enlève $\\bar{X}\\bar{Y}$."
+            ],
             "explanation": "$COV(X, Y) = \\frac{1}{n}\\sum x_i y_i - \\bar{X}\\bar{Y} = \\frac{170}{5} - 4 \\times 8 = 34 - 32 = 2$."
           }
         },
@@ -1447,10 +1633,13 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q5",
             "type": "true_false",
-            "prompt": "Avec $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$ et $V(Y) = 8{,}44$, on a $r \\approx 0{,}5$ : la corrélation est faible.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : $r = \\frac{5{,}37}{\\sqrt{4{,}18 \\times 8{,}44}} \\approx 0{,}90$, une forte corrélation linéaire."
+            "prompt": "Avec $COV(X, Y) = 18$, $V(X) = 16$ et $V(Y) = 25$, on a $r = 0{,}9$ : la corrélation linéaire est forte.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $r = \\frac{18}{\\sqrt{16} \\times \\sqrt{25}} = \\frac{18}{20} = 0{,}9$, proche de $1$."
           }
         },
         {
@@ -1464,15 +1653,21 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q6",
             "type": "mcq",
-            "prompt": "Pour huit exploitations d'hévéa, $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$, $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$. Quelle est l'équation de la droite d'ajustement de $Y$ en $X$ ?",
+            "prompt": "Pour des exploitations, $COV(X, Y) = 6$, $V(X) = 4$, $\\bar{X} = 10$ et $\\bar{Y} = 17$. Avec la droite d'ajustement de $Y$ en $X$, quelle valeur de $Y$ estime-t-on pour $x = 20$ ?",
             "options": [
-              "$y = 1{,}28x + 0{,}54$",
-              "$y = 1{,}33x + 0{,}54$",
-              "$y = 1{,}28x - 0{,}54$",
-              "$x = 1{,}28y + 0{,}54$"
+              "$32$",
+              "$30$",
+              "$47$",
+              "$34$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "a = 5,37/4,18 = 1,28 et b = 7,75 − 1,28×5,63 = 0,54 : (D) : y = 1,28x + 0,54."
+            "wrongHints": [
+              null,
+              "Tu as calculé $a \\times 20$. Il manque l'ordonnée à l'origine $b = \\bar{Y} - a\\bar{X}$.",
+              "Tu as pris $b = \\bar{Y}$. Il faut encore enlever $a\\bar{X}$.",
+              "$x$ a doublé, mais $y$ ne double pas forcément. Trouve d'abord l'équation $y = ax + b$."
+            ],
+            "explanation": "$a = \\frac{6}{4} = 1{,}5$ et $b = 17 - 1{,}5 \\times 10 = 2$, donc $y = 1{,}5x + 2$. Pour $x = 20$ : $y = 30 + 2 = 32$."
           }
         },
         {
@@ -1512,31 +1707,41 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q1",
           "type": "mcq",
-          "prompt": "Quelle est la formule de la variance $V(X)$ d'une série de $n$ valeurs $x_i$ de moyenne $\\bar{X}$ ?",
+          "prompt": "Pour une série de $5$ valeurs, $\\sum x_i^2 = 500$ et $\\bar{X} = 8$. Que vaut la variance $V(X)$ ?",
           "options": [
-            "$V(X) = \\frac{\\sum x_i^2}{n} - \\bar{X}^2$",
-            "$V(X) = \\frac{\\sum x_i}{n} - \\bar{X}$",
-            "$V(X) = \\sqrt{\\frac{\\sum x_i^2}{n}}$",
-            "$V(X) = \\bar{X}^2 - \\frac{\\sum x_i^2}{n}$"
+            "$36$",
+            "$100$",
+            "$92$",
+            "$6$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "V(X) = (Σx_i²/n) − X̄² : moyenne des carrés moins le carré de la moyenne."
+          "explanation": "$V(X) = \\frac{500}{5} - 8^2 = 100 - 64 = 36$. ($6$ est l'écart type, la racine carrée de la variance.)"
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q2",
           "type": "fill_words",
-          "prompt": "Pour la série $X$ : $7, 3, 12, 8$ (de moyenne $7{,}5$), la variance $V(X)$ vaut ___.",
-          "options": ["$10{,}25$","$22{,}5$","$25$","$31{,}25$"],
+          "prompt": "Pour la série $X$ : $2, 4, 6, 8$ (de moyenne $5$), la variance $V(X)$ vaut ___.",
+          "options": [
+            "$5$",
+            "$30$",
+            "$25$",
+            "$0$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{49 + 9 + 144 + 64}{4} - 7{,}5^2 = 66{,}5 - 56{,}25 = 10{,}25$."
+          "explanation": "$\\frac{4 + 16 + 36 + 64}{4} - 5^2 = 30 - 25 = 5$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q3",
           "type": "fill_words",
-          "prompt": "Pour la série $Y$ : $15, 20, 25, 30$ (de moyenne $22{,}5$), la variance $V(Y)$ vaut ___.",
-          "options": ["$31{,}25$","$22{,}5$","$25$","$10{,}25$"],
+          "prompt": "Pour la série $Y$ : $10, 10, 10, 10$, la variance $V(Y)$ vaut ___.",
+          "options": [
+            "$0$",
+            "$10$",
+            "$100$",
+            "$40$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{225 + 400 + 625 + 900}{4} - 22{,}5^2 = 537{,}5 - 506{,}25 = 31{,}25$."
+          "explanation": "$\\frac{4 \\times 100}{4} - 10^2 = 100 - 100 = 0$ : toutes les valeurs sont égales, il n'y a aucune dispersion."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q4",
@@ -1544,28 +1749,43 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "prompt": "Pour cinq exploitations, on a $\\sum x_i y_i = 170$, $\\bar{X} = 4$ et $\\bar{Y} = 8$. Que vaut la covariance $COV(X, Y)$ ?",
           "options": ["$2$","$34$","$32$","$4$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "C'est la moyenne des produits, $\\frac{170}{5}$. Il reste à enlever $\\bar{X}\\bar{Y}$.",
+            "C'est $\\bar{X}\\bar{Y}$. Il faut l'enlever à la moyenne des produits, $\\frac{170}{5}$.",
+            "C'est la moyenne de $X$. Calcule d'abord $\\frac{170}{5}$, puis enlève $\\bar{X}\\bar{Y}$."
+          ],
           "explanation": "$COV(X, Y) = \\frac{1}{n}\\sum x_i y_i - \\bar{X}\\bar{Y} = \\frac{170}{5} - 4 \\times 8 = 34 - 32 = 2$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q5",
           "type": "true_false",
-          "prompt": "Avec $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$ et $V(Y) = 8{,}44$, on a $r \\approx 0{,}5$ : la corrélation est faible.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : $r = \\frac{5{,}37}{\\sqrt{4{,}18 \\times 8{,}44}} \\approx 0{,}90$, une forte corrélation linéaire."
+          "prompt": "Avec $COV(X, Y) = 18$, $V(X) = 16$ et $V(Y) = 25$, on a $r = 0{,}9$ : la corrélation linéaire est forte.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $r = \\frac{18}{\\sqrt{16} \\times \\sqrt{25}} = \\frac{18}{20} = 0{,}9$, proche de $1$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q6",
           "type": "mcq",
-          "prompt": "Pour huit exploitations d'hévéa, $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$, $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$. Quelle est l'équation de la droite d'ajustement de $Y$ en $X$ ?",
+          "prompt": "Pour des exploitations, $COV(X, Y) = 6$, $V(X) = 4$, $\\bar{X} = 10$ et $\\bar{Y} = 17$. Avec la droite d'ajustement de $Y$ en $X$, quelle valeur de $Y$ estime-t-on pour $x = 20$ ?",
           "options": [
-            "$y = 1{,}28x + 0{,}54$",
-            "$y = 1{,}33x + 0{,}54$",
-            "$y = 1{,}28x - 0{,}54$",
-            "$x = 1{,}28y + 0{,}54$"
+            "$32$",
+            "$30$",
+            "$47$",
+            "$34$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "a = 5,37/4,18 = 1,28 et b = 7,75 − 1,28×5,63 = 0,54 : (D) : y = 1,28x + 0,54."
+          "wrongHints": [
+            null,
+            "Tu as calculé $a \\times 20$. Il manque l'ordonnée à l'origine $b = \\bar{Y} - a\\bar{X}$.",
+            "Tu as pris $b = \\bar{Y}$. Il faut encore enlever $a\\bar{X}$.",
+            "$x$ a doublé, mais $y$ ne double pas forcément. Trouve d'abord l'équation $y = ax + b$."
+          ],
+          "explanation": "$a = \\frac{6}{4} = 1{,}5$ et $b = 17 - 1{,}5 \\times 10 = 2$, donc $y = 1{,}5x + 2$. Pour $x = 20$ : $y = 30 + 2 = 32$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_relier",

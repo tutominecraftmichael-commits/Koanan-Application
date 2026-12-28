@@ -159,8 +159,22 @@ for (const s of ENTD_L2_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'l
 for (const s of SRIT_L1_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'lmd_srit_l1')) seen.set(c.id, c);
 for (const s of SRIT_L2_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'lmd_srit_l2')) seen.set(c.id, c);
 for (const s of DROIT_RDC_L1_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'lmd_droit_l1')) seen.set(c.id, c);
+// Leçon d'essai de l'accueil (2026-12-28) : chaque sujet proposé avant l'inscription doit ouvrir une vraie mini-leçon
+const { getVoletChapters } = await import('../src/lib/curriculum/studentProgressService');
+const { TRIAL_TOPICS } = await import('../src/features/onboarding/burnout/trialTopics');
+let nTrial = 0;
+for (const [grade, topics] of Object.entries(TRIAL_TOPICS)) {
+  if (!topics?.length) problems.push(`LEÇON D'ESSAI : AUCUN SUJET : ${grade}`);
+  for (const t of topics || []) {
+    nTrial++;
+    const chapter = getCurriculumChapters(t.subjectId, grade as any).find((c: any) => c.points.some((p: any) => p.id === t.pointId));
+    if (!chapter) problems.push(`LEÇON D'ESSAI INTROUVABLE : ${grade} › ${t.pointId}`);
+    else if (!getVoletChapters(t.subjectId, grade as any, t.volet).some((c) => c.id === chapter.id)) problems.push(`LEÇON D'ESSAI DANS UN AUTRE VOLET : ${grade} › ${t.pointId}`);
+  }
+}
 let nEx = 0;
 let nMatch = 0;
+let nHints = 0;
 const norm = (o: string) => String(o).toLowerCase().replace(/\s+/g, ' ').trim();
 for (const c of seen.values()) {
   for (const p of c.points) {
@@ -170,6 +184,9 @@ for (const c of seen.values()) {
     const steps = p.structuredSteps || [];
     for (const st of steps) { checkMath(`${c.id}/${p.id} carte`, st.paragraphText); checkDisplay(`${c.id}/${p.id} carte`, st.paragraphText); }
     const exercises = steps.length ? steps.map((st: any) => st.exercise) : p.exercises || [];
+    // Fondateur 2026-12-28 : « c'est pas dans tout qu'on va donner indice » : 2 questions à pistes au maximum par mini-leçon
+    const withHints = exercises.filter((e: any) => e?.wrongHints).length;
+    if (withHints > 2) problems.push(`TROP DE PISTES (${withHints}, 2 au maximum) : ${c.id}/${p.id}`);
     for (const raw of exercises) {
       nEx++;
       const w = `${c.id} › ${raw?.id}`;
@@ -208,11 +225,27 @@ for (const c of seen.values()) {
         checkMath(`${w} ${label}`, txt); checkDisplay(`${w} ${label}`, txt);
       }
       checkComputedAnswer(w, raw.prompt, opts, raw.correctAnswerIndex);
+      // Pistes (2026-12-28) : une par réponse fausse, jamais la bonne réponse dedans, même texte dans les deux copies
+      const copy = (p.exercises || []).find((e: any) => e?.id === raw.id);
+      if (copy && JSON.stringify(copy.wrongHints ?? null) !== JSON.stringify(raw.wrongHints ?? null)) problems.push(`PISTES DIFFÉRENTES ENTRE LES DEUX COPIES : ${w}`);
+      if (raw.wrongHints) {
+        const hints: (string | null)[] = raw.wrongHints;
+        if (hints.length !== opts.length) problems.push(`PISTES : ${hints.length} POUR ${opts.length} PROPOSITIONS : ${w}`);
+        const answer = norm(opts[raw.correctAnswerIndex]);
+        hints.forEach((h, i) => {
+          if (i === raw.correctAnswerIndex) { if (h !== null) problems.push(`PISTE SUR LA BONNE RÉPONSE : ${w}`); return; }
+          if (!h?.trim()) { problems.push(`PISTE MANQUANTE : ${w} proposition ${i}`); return; }
+          nHints++;
+          if (norm(h).includes(answer)) problems.push(`LA PISTE DONNE LA RÉPONSE : ${w} proposition ${i}`);
+          checkMath(`${w} piste ${i}`, h); checkDisplay(`${w} piste ${i}`, h);
+          if (shown.wrongHints?.[shown.options!.indexOf(opts[i])] !== h) problems.push(`PISTE MÉLANGÉE AVEC UNE AUTRE PROPOSITION : ${w}`);
+        });
+      }
     }
   }
 }
 
-console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées.`);
+console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées, ${nTrial} sujets de leçon d'essai trouvés, ${nHints} pistes contrôlées.`);
 if (problems.length) {
   console.log(`\n${problems.length} problème(s) :\n` + problems.join('\n'));
   process.exit(1);

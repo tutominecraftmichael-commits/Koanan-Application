@@ -1,11 +1,10 @@
 /**
- * Étape 5a de l'accueil anti-burnout : la classe (et le pays, discret).
+ * Première page de l'accueil (fondateur, 2026-12-28 : « apprendre d'abord, le compte après ») : la classe (et le pays, discret).
  * Seconde, Première A/C/D, Terminale A/C/D, Université (seulement les filières qui ont des cours : ENTD et SRIT L1/L2 ;
  * pas d'« autre licence » ni de BTS : celui dont la filière ou le pays manque envoie une demande, onRequest).
- * La classe lue sur l'emploi du temps est proposée d'office.
  */
 import React, { useState } from 'react';
-import { ArrowLeft, Check, GraduationCap, Library, School, Sprout } from 'lucide-react';
+import { Check, GraduationCap, Library, School, Sprout } from 'lucide-react';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, type Tone } from './ui';
 import type { CurriculumGradeLevel } from '../../../lib/curriculum/types';
 import { AVAILABLE_COUNTRIES } from '../../../lib/country';
@@ -24,18 +23,17 @@ const UNIVERSITE: Array<{ id: CurriculumGradeLevel; label: string; hint: string 
 ];
 
 const isUniversity = (g: CurriculumGradeLevel | null) => Boolean(g && UNIVERSITE.some((u) => u.id === g));
-/** Seules les classes affichées peuvent être proposées d'office (l'emploi du temps peut lire « BTS » ou « licence » sans filière). */
-const isOffered = (g: CurriculumGradeLevel | null) => Boolean(g && (isUniversity(g) || LYCEE.some((row) => row.options.some((o) => o.id === g))));
 
 export const ClassStep: React.FC<{
   initialGrade: CurriculumGradeLevel | null;
   initialCountry: string;
-  onBack: () => void;
+  /** Élève qui a déjà un compte : page de connexion */
+  onLogin: () => void;
   onDone: (grade: CurriculumGradeLevel, country: string) => void;
   /** Pays ou filière absents : « Demander mes cours » */
   onRequest: () => void;
-}> = ({ initialGrade, initialCountry, onBack, onDone, onRequest }) => {
-  const [grade, setGrade] = useState<CurriculumGradeLevel | null>(isOffered(initialGrade) ? initialGrade : null);
+}> = ({ initialGrade, initialCountry, onLogin, onDone, onRequest }) => {
+  const [grade, setGrade] = useState<CurriculumGradeLevel | null>(initialGrade);
   const [uni, setUni] = useState(isUniversity(initialGrade));
   const [country, setCountry] = useState(initialCountry);
 
@@ -46,14 +44,14 @@ export const ClassStep: React.FC<{
 
   return (
     <div className={`flex min-h-[100dvh] flex-col ${KB_BG}`}>
-      <div className="flex items-center px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
-        <button type="button" onClick={onBack} aria-label="Retour" className="flex h-10 w-10 items-center justify-center rounded-xl text-[#64748B] hover:bg-slate-100 cursor-pointer">
-          <ArrowLeft className="h-5 w-5" />
+      <div className="flex items-center justify-end px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
+        <button type="button" onClick={onLogin} className="h-10 rounded-xl px-3 text-[14px] font-semibold text-blue-600 hover:bg-blue-50 cursor-pointer">
+          J’ai déjà un compte
         </button>
       </div>
       <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-32 pt-3">
         <h1 className="m-0 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Tu es en quelle classe ?</h1>
-        <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Pour te donner les bonnes matières et le programme de ta série.</p>
+        <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">On commence tout de suite par une vraie leçon de ta classe.</p>
 
         <div className="kb-stagger mt-6 space-y-4">
           {LYCEE.map((row) => (
@@ -116,9 +114,15 @@ export const ClassStep: React.FC<{
             <span className="text-[15px] font-semibold text-[#0F172A]">{AVAILABLE_COUNTRIES[0].name}</span>
           )}
         </label>
-        <button type="button" onClick={onRequest} className="mx-auto mt-2 min-h-11 rounded-xl px-3 text-[14.5px] font-semibold text-blue-600 hover:bg-blue-50 cursor-pointer">
+        {/* Dit dès la première page : un élève d'ailleurs ne doit pas faire tout le parcours pour rien */}
+        <p className="m-0 mt-4 text-center text-[13.5px] leading-snug text-[#475569]">Les cours suivent le programme de Côte d’Ivoire.</p>
+        <button type="button" onClick={onRequest} className="mx-auto min-h-11 rounded-xl px-3 text-[14.5px] font-semibold text-blue-600 hover:bg-blue-50 cursor-pointer">
           Mon pays ou ma filière n’est pas là
         </button>
+        <footer className="mt-5 space-y-0.5 border-t border-slate-200 pt-3 text-center text-[11.5px] text-[#64748B]">
+          <p className="m-0">KONAN - Anti-Burnout & Product Engineering d'Excellence</p>
+          <p className="m-0 font-medium">Conçu et développé par Christ Michaël Boni</p>
+        </footer>
       </div>
 
       <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
@@ -129,7 +133,7 @@ export const ClassStep: React.FC<{
             onClick={() => grade && onDone(grade, country)}
             className={KB_PRIMARY}
           >
-            Voir ma semaine
+            Continuer
           </button>
         </div>
       </div>

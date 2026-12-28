@@ -42,9 +42,10 @@ function containsAnswer(card: string, answer: string): boolean {
   let i = c.indexOf(a);
   while (i >= 0) {
     const before = c[i - 1] || '';
-    const after = c[i + a.length] || '';
+    // Un point ou une virgule de fin de phrase ne cache plus la réponse (2026-12-28 : 201 questions échappaient au contrôle)
+    const after = c.slice(i + a.length);
     const okBefore = !/\d/.test(a[0]) || !/[\d.\-]/.test(before);
-    const okAfter = !/\d/.test(a[a.length - 1]) || !/[\d.]/.test(after);
+    const okAfter = !/\d/.test(a[a.length - 1]) || !/^\.?\d/.test(after);
     if (okBefore && okAfter) return true;
     i = c.indexOf(a, i + 1);
   }

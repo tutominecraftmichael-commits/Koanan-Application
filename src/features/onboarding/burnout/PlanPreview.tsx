@@ -3,10 +3,9 @@
  * Un soir = un créneau, ses blocs de travail, et la matière à revoir (celle du prochain cours, ou la priorité de la série).
  */
 import React, { useMemo } from 'react';
-import { ArrowLeft, BookOpen, Moon, ShieldCheck, Timer } from 'lucide-react';
+import { ArrowLeft, BookOpen, Gauge, Moon, Target, Timer } from 'lucide-react';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY } from './ui';
 import { KonanMascot } from '../../../components/common/KonanMascot';
-import { AnimatedNumber } from './BurnoutRing';
 import { ZONE_STYLE, formatClock, formatHours, zoneOf } from '../../../lib/burnout/burnoutScore';
 import { windowLabel } from '../../../lib/burnout/negotiation';
 import { previewWeek, sessionSegments as segments } from '../../../lib/burnout/weekPlan';
@@ -29,7 +28,9 @@ export const PlanPreview: React.FC<{
   onContinue: () => void;
 }> = ({ plan, subjects, slots, grade, onBack, onContinue }) => {
   const days = useMemo(() => previewWeek(plan, subjects, slots, grade), [plan, subjects, slots, grade]);
-  const zone = ZONE_STYLE[zoneOf(plan.score)];
+  const zone = ZONE_STYLE[zoneOf(plan.initialScore)];
+  const goal = ZONE_STYLE[zoneOf(plan.score)];
+  const asked = Boolean(plan.follow && plan.follow.kind !== 'none');
   const longest = Math.max(60, ...days.map((d) => d.minutes));
 
   return (
@@ -45,9 +46,9 @@ export const PlanPreview: React.FC<{
 
         <div className="kb-stagger mt-5 grid grid-cols-3 gap-2">
           <div className={`px-3 py-2.5 ${KB_CARD}`}>
-            <IconTile tone="emerald" icon={ShieldCheck} size={30} />
-            <p className="m-0 mt-1.5 text-[12px] font-semibold text-[#64748B]">Risque</p>
-            <p className="m-0 text-[17px] font-semibold tabular-nums" style={{ color: zone.color }}><AnimatedNumber value={plan.score} startFrom={plan.initialScore} durationMs={1100} /> %</p>
+            <IconTile tone="amber" icon={Gauge} size={30} />
+            <p className="m-0 mt-1.5 text-[12px] font-semibold text-[#64748B]">Ton indice</p>
+            <p className="m-0 text-[17px] font-semibold tabular-nums" style={{ color: zone.color }}>{plan.initialScore} %</p>
           </div>
           <div className={`px-3 py-2.5 ${KB_CARD}`}>
             <IconTile tone="violet" icon={BookOpen} size={30} />
@@ -60,6 +61,19 @@ export const PlanPreview: React.FC<{
             <p className="m-0 text-[17px] font-semibold text-[#0F172A]">{formatClock(plan.bedtime)}</p>
           </div>
         </div>
+        {asked && (
+          <div className={`mt-2 flex items-center gap-2.5 px-3 py-2.5 text-[13.5px] leading-snug text-[#0F172A] ${KB_CARD}`}>
+            <IconTile tone="emerald" icon={Target} size={30} />
+            <span className="min-w-0 flex-1">
+              {plan.score < plan.initialScore ? (
+                <>Si tu tiens tes soirées, il descend vers <b className="font-extrabold tabular-nums" style={{ color: goal.color }}>{plan.score}&nbsp;%</b>. </>
+              ) : (
+                <><b className="font-extrabold">Premier pas.</b> Ton indice baissera quand on avancera encore un peu. </>
+              )}
+              Chaque matin, KONAN te demande si tu as tenu.
+            </span>
+          </div>
+        )}
         <p className={`m-0 mt-2 flex items-center gap-2.5 px-3 py-2.5 text-[13.5px] font-semibold text-[#0F172A] ${KB_CARD}`}><IconTile tone="rose" icon={Timer} size={30} />{METHOD[plan.pauseStyle]}</p>
 
         <ul className="kb-stagger m-0 mt-5 list-none space-y-2 p-0">
@@ -106,7 +120,7 @@ export const PlanPreview: React.FC<{
         <div className="mt-5 flex items-center gap-3">
           <span className="kb-mascot-in inline-flex" style={{ animationDelay: '500ms' }}><KonanMascot pose="cta" size={64} /></span>
           <p className={`m-0 flex-1 rounded-tl-sm px-3.5 py-2.5 text-[14.5px] font-semibold text-[#0F172A] ${KB_CARD}`}>
-            {plan.score <= 35 ? 'Ta semaine tient la route. On la garde ?' : 'C’est un bon début. Tu pourras l’alléger quand tu veux.'}
+            {!asked ? 'Voilà ta semaine. On la garde ?' : 'On commence doucement. Si tu tiens cette semaine, on avancera encore un peu.'}
           </p>
         </div>
       </div>

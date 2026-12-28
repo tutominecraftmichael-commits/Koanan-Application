@@ -863,6 +863,88 @@ export function markSessionAlternation(
 }
 
 /**
+ * Place l'élève exactement sur une mini-leçon (leçon d'essai avant l'inscription) : elle s'ouvre comme une leçon
+ * nouvelle, avec son explication animée si elle en a une. false : mini-leçon absente des cours chargés.
+ */
+export function placeAtPoint(
+  userId: string,
+  subjectId: StemSubjectId,
+  gradeLevel: CurriculumGradeLevel,
+  subCategory: StemSubCategory,
+  pointId: string
+): boolean {
+  const chapter = getVoletChapters(subjectId, gradeLevel, subCategory).find(c => c.points.some(p => p.id === pointId));
+  if (!chapter) return false;
+  const prog = initializeSubCategoryPosition(userId, subjectId, subCategory, gradeLevel, chapter.id);
+  const subProg = prog.subCategories?.[subCategory];
+  if (!subProg) return false;
+  const currentMap = getStudentProgressMap(userId);
+  writeSubjectProgress(currentMap, subjectId, gradeLevel, {
+    ...prog,
+    subCategories: {
+      ...prog.subCategories,
+      [subCategory]: { ...subProg, currentPointId: pointId, currentPointIndex: chapter.points.findIndex(p => p.id === pointId) },
+    },
+  });
+  saveStudentProgressMap(userId, currentMap);
+  return true;
+}
+
+/**
+ * Recopie dans le compte tout neuf la mini-leçon faite avant l'inscription (faite, avec son vrai score).
+ * L'élève n'a pas encore dit où en est son prof : le volet reste « pas positionné », la question sera posée
+ * normalement et sa réponse garde cette leçon (initializeSubCategoryPosition).
+ */
+export function adoptFinishedPoint(
+  fromUserId: string,
+  toUserId: string,
+  subjectId: StemSubjectId,
+  gradeLevel: CurriculumGradeLevel,
+  subCategory: StemSubCategory,
+  pointId: string
+): boolean {
+  const source = getVoletProgress(fromUserId, subjectId, gradeLevel, subCategory);
+  if (!source?.masteredPointIds.includes(pointId)) return false;
+  const targetMap = getStudentProgressMap(toUserId);
+  const prog = readSubjectProgress(targetMap, subjectId, gradeLevel);
+  const known = prog?.subCategories?.[subCategory];
+  const nowIso = new Date().toISOString();
+  const score = source.pointScores?.[pointId];
+  const subProg: SubCategoryStudentProgress = {
+    ...(known || {
+      subCategory,
+      gradeLevel,
+      positioningCompleted: false,
+      currentChapterId: '',
+      currentPointIndex: 0,
+      completedChapterIds: [],
+    }),
+    masteredPointIds: Array.from(new Set([...(known?.masteredPointIds || []), pointId])),
+    totalExercisesAnswered: (known?.totalExercisesAnswered || 0) + source.totalExercisesAnswered,
+    correctExercisesCount: (known?.correctExercisesCount || 0) + source.correctExercisesCount,
+    ...(typeof score === 'number' ? { pointScores: { ...(known?.pointScores || {}), [pointId]: score } } : {}),
+    lastSessionAt: nowIso,
+  };
+  writeSubjectProgress(targetMap, subjectId, gradeLevel, {
+    ...(prog || {
+      subjectId,
+      gradeLevel,
+      positioningCompleted: false,
+      currentChapterId: '',
+      currentPointIndex: 0,
+      masteredPointIds: [],
+      completedChapterIds: [],
+    }),
+    totalExercisesAnswered: (prog?.totalExercisesAnswered || 0) + source.totalExercisesAnswered,
+    correctExercisesCount: (prog?.correctExercisesCount || 0) + source.correctExercisesCount,
+    lastSessionAt: nowIso,
+    subCategories: { ...(prog?.subCategories || {}), [subCategory]: subProg },
+  });
+  saveStudentProgressMap(toUserId, targetMap);
+  return true;
+}
+
+/**
  * Enregistre une ou plusieurs mini-leçons validées (appelé après CHAQUE mini-leçon,
  * pour ne rien perdre si l'élève quitte en cours de séance), avec report exact de
  * la position et mémorisation de l'alternance pour la prochaine séance.

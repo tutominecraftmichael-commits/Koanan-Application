@@ -17,7 +17,7 @@ import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { formatClock } from '../../lib/burnout/burnoutScore';
 import { windowLabel } from '../../lib/burnout/negotiation';
 import { eveningSession, sessionSegments, subjectFamily } from '../../lib/burnout/weekPlan';
-import { RHYTHM_EVENT, readRebalance } from '../../lib/burnout/dailyRule';
+import { RHYTHM_EVENT, readRebalance, sessionDone } from '../../lib/burnout/dailyRule';
 import { CANDLE_EVENT, litDays } from '../../lib/candle';
 import { getDailyQuests, predictEveningQuests, QUEST_EVENT, type DailyQuest } from '../../lib/dailyQuests';
 import { HOMEWORK_EVENT } from '../../lib/homework';
@@ -147,7 +147,7 @@ export const WeekTable: React.FC<{
       const past = ymd < today || (ymd === today && nowMin >= s.end + 60);
       // Soirs d'avant la validation du rythme : rien à afficher (ils ne comptent pas)
       if (past && ymd <= validated) continue;
-      const status: Evening['status'] = past ? (lit.has(ymd) ? 'done' : 'missed') : ymd === today ? 'today' : 'future';
+      const status: Evening['status'] = past ? (sessionDone(plan, lit, ymd) ? 'done' : 'missed') : ymd === today ? 'today' : 'future';
       let quests: DailyQuest[] = [];
       if (cards?.length && !past) {
         quests = ymd === today ? getDailyQuests(userId, cards, timetable, today)?.quests || [] : predictEveningQuests(userId, cards, timetable, ymd);
@@ -170,7 +170,8 @@ export const WeekTable: React.FC<{
     for (const e of evenings) { starts.push(e.start); ends.push(e.end + e.catchUp); }
     if (!starts.length) return null;
     const from = Math.max(5 * 60, Math.floor(Math.min(...starts) / 60) * 60);
-    const to = Math.min(24 * 60, Math.ceil(Math.max(...ends) / 60) * 60);
+    // Une soirée peut finir après minuit (jusqu'à 4 h du matin)
+    const to = Math.min(28 * 60, Math.ceil(Math.max(...ends) / 60) * 60);
     return { from, to };
   }, [classSlots, evenings]);
 
@@ -221,7 +222,7 @@ export const WeekTable: React.FC<{
     <section className="overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 duo:rounded-[22px]" aria-label="Ta semaine : cours et révisions avec KONAN">
       <div className="flex items-baseline justify-between gap-3 px-4 pt-3.5">
         <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">Ta semaine</h2>
-        {plan && <span className="text-[12.5px] text-slate-600 dark:text-slate-400">Risque validé {plan.score} %</span>}
+        {plan && <span className="text-[12.5px] text-slate-600 dark:text-slate-400">{plan.follow ? (plan.score < plan.initialScore ? 'Objectif' : 'Indice') : 'Risque validé'} {plan.score} %</span>}
       </div>
       {/* Légende */}
       <div className="flex flex-wrap gap-x-3.5 gap-y-1 px-4 pb-2.5 pt-1.5 text-[11.5px] text-slate-600 dark:text-slate-400" aria-hidden="true">
@@ -262,21 +263,21 @@ export const WeekTable: React.FC<{
             <React.Fragment key={p.start}>
               <div className="pointer-events-none absolute inset-x-0" style={{ top: p.top }}>
                 <div className="border-t border-slate-100 dark:border-slate-800" style={{ marginLeft: gutter }} />
-                <span className="absolute -top-[7px] left-0 w-[26px] text-right text-[10px] tabular-nums text-slate-400 dark:text-slate-500 lg:-top-[9px] lg:w-[36px] lg:text-[12.5px] lg:text-slate-500 lg:dark:text-slate-400">{p.start / 60}h</span>
+                <span className="absolute -top-[7px] left-0 w-[26px] text-right text-[10px] tabular-nums text-slate-400 dark:text-slate-500 lg:-top-[9px] lg:w-[36px] lg:text-[12.5px] lg:text-slate-500 lg:dark:text-slate-400">{(p.start / 60) % 24}h</span>
               </div>
               {p.folded && (
                 <div
                   className="pointer-events-none absolute right-0 flex items-center justify-center rounded-md bg-slate-50 text-[10px] lg:text-[12px] text-slate-400 dark:bg-slate-800/40 dark:text-slate-500"
                   style={{ left: gutter, top: p.top + 3, height: p.height - 6, backgroundImage: 'repeating-linear-gradient(135deg, transparent 0 6px, rgba(148,163,184,0.14) 6px 8px)' }}
                 >
-                  {p.start / 60} h – {p.end / 60} h
+                  {(p.start / 60) % 24} h – {(p.end / 60) % 24} h
                 </div>
               )}
             </React.Fragment>
           ))}
           <div className="pointer-events-none absolute inset-x-0" style={{ top: height }}>
             <div className="border-t border-slate-100 dark:border-slate-800" style={{ marginLeft: gutter }} />
-            <span className="absolute -top-[7px] left-0 w-[26px] text-right text-[10px] tabular-nums text-slate-400 dark:text-slate-500 lg:-top-[9px] lg:w-[36px] lg:text-[12.5px] lg:text-slate-500 lg:dark:text-slate-400">{range.to / 60}h</span>
+            <span className="absolute -top-[7px] left-0 w-[26px] text-right text-[10px] tabular-nums text-slate-400 dark:text-slate-500 lg:-top-[9px] lg:w-[36px] lg:text-[12.5px] lg:text-slate-500 lg:dark:text-slate-400">{range.to === 1440 ? 24 : (range.to / 60) % 24}h</span>
           </div>
           <span />
           {days.map((d) => {
@@ -384,7 +385,7 @@ const EveningDetail: React.FC<{ evening: Evening; plan: BurnoutPlan; isToday: bo
         <span className="shrink-0 text-[13px] font-semibold tabular-nums text-slate-900 dark:text-white">{windowLabel(evening.start, evening.end + evening.catchUp)}</span>
       </div>
       {evening.status === 'done' && <p className="mt-1 text-[13.5px] font-medium text-emerald-700 dark:text-emerald-400">Séance faite : ta bougie était allumée.</p>}
-      {evening.status === 'missed' && <p className="mt-1 text-[13.5px] text-red-700 dark:text-red-300">Séance ratée : +4 % sur ton indice pendant 7 jours. « Rééquilibrer sans stress » sur l’accueil la répartit sur les soirs suivants.</p>}
+      {evening.status === 'missed' && <p className="mt-1 text-[13.5px] text-red-700 dark:text-red-300">{plan.follow ? 'Séance pas faite.' : 'Séance ratée : +4 % sur ton indice pendant 7 jours.'} « {plan.follow ? 'Rattraper sans stress' : 'Rééquilibrer sans stress'} » sur l’accueil la répartit sur les soirs suivants.</p>}
       {(evening.status === 'today' || evening.status === 'future') && (
         <>
           <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">

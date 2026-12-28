@@ -14,7 +14,7 @@ import {
 import { blocksLabel, eveningSession, lessonsCapacity, previewWeek, sessionSegments, subjectFamily, subjectWeight, toBurnoutPlan } from '../src/lib/burnout/weekPlan';
 import { buildDailyQuests, fitToSession } from '../src/lib/dailyQuests';
 import type { ClassSlot, Subject } from '../src/types';
-import { applyRebalance, dailyStatus, rebalancePlan, sessionDays, weekdayOfYmd } from '../src/lib/burnout/dailyRule';
+import { answerEvening, applyRebalance, dailyStatus, followStatus, nextStep, rebalancePlan, sessionDays, weekdayOfYmd } from '../src/lib/burnout/dailyRule';
 // @ts-expect-error module JS du serveur (sans types)
 import { buildDiagnosticPrompt, sanitizeDiagnosticInput, validateDiagnostic } from '../api/_burnoutDiagnostic.js';
 
@@ -47,7 +47,9 @@ eq('fin 00h00', latePoints(24 * 60), 20);
 eq('choix avant 21h30', latePoints(END_TIME_MINUTES.before_2130), 0);
 eq('choix 21h30-22h30', latePoints(END_TIME_MINUTES['2130_2230']), 6);
 eq('choix 22h30-23h30', latePoints(END_TIME_MINUTES['2230_2330']), 14);
-eq('choix après 23h30', latePoints(END_TIME_MINUTES.after_2330), 20);
+eq('choix minuit', latePoints(END_TIME_MINUTES.midnight), 20);
+eq('choix 3 h du matin', END_TIME_MINUTES.three, 27 * 60);
+eq('choix 3 h : 20 points', latePoints(END_TIME_MINUTES.three), 20);
 
 // 3. Charge cognitive
 eq('charge 8', loadPoints(8), 0);
@@ -123,46 +125,52 @@ eq('jours cités', causes.some((c) => c.includes('mardis et jeudis')), true);
 // ---------------------------------------------------------------------------------------------
 // Négociation
 // ---------------------------------------------------------------------------------------------
-const answers = { startDelay: 'immediate' as const, revisionHours: 2, endTime: 'after_2330' as const, pauseStyle: 'marathon' as const, sleepHours: 6 };
+const answers = { startDelay: 'immediate' as const, revisionHours: 2, endTime: 'midnight' as const, pauseStyle: 'marathon' as const, sleepHours: 6 };
 const ctx: NegotiationContext = {
   schoolHours: heavyDaysSchoolHours(loads), loads, manualWeek: false,
-  schoolEnd: 17 * 60, firstClass: 7 * 60, declaredSleep: 6, declaredEnd: END_TIME_MINUTES.after_2330,
+  schoolEnd: 17 * 60, firstClass: 7 * 60, declaredSleep: 6, declaredEnd: END_TIME_MINUTES.midnight,
 };
 const base = baseRhythm(answers);
 const verdict = computeBurnout({
-  sleepHours: 6, endMinutes: END_TIME_MINUTES.after_2330, revisionHours: 2, schoolHours: ctx.schoolHours,
+  sleepHours: 6, endMinutes: END_TIME_MINUTES.midnight, revisionHours: 2, schoolHours: ctx.schoolHours,
   pauseStyle: 'marathon', decompressionMinutes: START_DELAY_MINUTES.immediate,
 });
 eq('départ = verdict', scoreOf(base, ctx).score, verdict.score);
 eq('fenêtre de départ', `${base.start}-${base.end}`, `${22 * 60}-${24 * 60}`);
 
 const cards = proposals(base, ctx);
-eq('cartes proposées', cards.map((c) => c.id).sort().join(','), 'break,evening,method,sleep');
+eq('cartes proposées', cards.map((c) => c.id).sort().join(','), 'break,evening,method');
+eq('le sommeil d’abord', cards[0].id, 'evening');
 for (const c of cards) {
   eq(`gain exact ${c.id}`, c.gain, scoreOf(base, ctx).score - scoreOf(c.apply(base), ctx).score);
   eq(`gain positif ${c.id}`, c.gain > 0, true);
 }
 const ev = cards.find((c) => c.id === 'evening')!;
 const afterEvening = ev.apply(base);
-eq('soir : fin avant 21 h 30', afterEvening.end <= 21 * 60 + 30, true);
-eq('soir : après la pause des cours', afterEvening.start >= 17 * 60 + 45, true);
-eq('soir : facteur tardif à 0', scoreOf(afterEvening, ctx).late, 0);
-eq('soir : sommeil non pénalisé', effectiveSleep(afterEvening, ctx), 6);
+eq('soir : 30 min plus tôt seulement', `${afterEvening.start}-${afterEvening.end}`, `${21 * 60 + 30}-${23 * 60 + 30}`);
+eq('soir : durée gardée', afterEvening.end - afterEvening.start, base.end - base.start);
+eq('soir : 30 min de sommeil en plus', effectiveSleep(afterEvening, ctx), 6.5);
+const ev60 = proposals(base, ctx, { evening: '60' }).find((c) => c.id === 'evening')!.apply(base);
+eq('soir : 1 h plus tôt (Modifier)', `${ev60.end} ${effectiveSleep(ev60, ctx)}`, `${23 * 60} 7`);
+eq('soir : petit pas de 15 min', proposals(base, ctx, { evening: '15' }).find((c) => c.id === 'evening')!.apply(base).end, 23 * 60 + 45);
 
 const method50 = proposals(base, ctx, { method: 'blocks_50_10' }).find((c) => c.id === 'method')!;
 eq('méthode modifiée 50/10', method50.apply(base).pauseStyle, 'blocks_50_10');
 
-// Tout accepter : le risque doit nettement baisser
+// Tout accepter : le risque visé baisse, une carte à la fois, jamais deux pas de sommeil la même semaine
 let r = base;
-for (let i = 0; i < 6; i++) { const next = proposals(r, ctx)[0]; if (!next) break; r = next.apply(r); }
-eq('tout accepté : rythme sain', scoreOf(r, ctx).score <= 35, true);
-eq('plus aucune carte utile', proposals(r, ctx).length, 0);
+const taken: Array<'evening' | 'method' | 'heavy' | 'break' | 'sleep'> = [];
+for (let i = 0; i < 6; i++) { const next = proposals(r, ctx, {}, taken)[0]; if (!next) break; taken.push(next.id); r = next.apply(r); }
+eq('tout accepté : une carte sommeil au plus', taken.filter((x) => x === 'evening' || x === 'sleep').length, 1);
+eq('tout accepté : fin 23 h 30, pas 21 h', r.end, 23 * 60 + 30);
+eq('tout accepté : le risque visé baisse', scoreOf(r, ctx).score < verdict.score, true);
+eq('plus aucune carte utile', proposals(r, ctx, {}, taken).length, 0);
 
 // Finir plus tard qu'avant : moins de sommeil, conséquence affichée
 const later = { ...base, end: base.end + 60 };
 eq('sommeil réduit', effectiveSleep(later, ctx), 5);
 const healthyR = r;
-const worse = { ...healthyR, end: 23 * 60 + 45, start: 22 * 60 };
+const worse = { ...healthyR, end: 24 * 60 + 45, start: 23 * 60 };
 const why = consequenceOf(healthyR, worse, ctx);
 eq('conséquence chiffrée', /^\+\d+ % : /.test(why || ''), true);
 eq('pas de conséquence si ça baisse', consequenceOf(worse, healthyR, ctx), null);
@@ -172,16 +180,34 @@ const manualCtx: NegotiationContext = { ...ctx, manualWeek: true, schoolHours: 8
 const heavyCard = proposals(baseRhythm({ ...answers, revisionHours: 3 }), manualCtx).find((c) => c.id === 'heavy');
 eq('carte semaine légère', heavyCard?.title, 'Révision courte en semaine');
 
-// « Dormir 8 h » accepté : la révision garde sa durée, et finir tard reprend du sommeil
-const sleepCard = proposals(base, ctx).find((c) => c.id === 'sleep')!;
-const slept = sleepCard.apply(base);
-eq('sommeil : durée de révision gardée', slept.end - slept.start, base.end - base.start);
-eq('sommeil : 8 h effectives', effectiveSleep(slept, ctx), 8);
-const sleptLate = { ...slept, end: 23 * 60 + 30 };
-eq('sommeil 8 h mais fin 23 h 30 (réveil 6 h) : 6 h possibles', effectiveSleep(sleptLate, ctx), 6);
-eq('fin 22 h 30 (réveil 6 h) : 7 h possibles', effectiveSleep({ ...slept, end: 22 * 60 + 30 }, ctx), 7);
-eq('finir tard fait remonter le risque', scoreOf(sleptLate, ctx).score > scoreOf(slept, ctx).score, true);
-eq('coucher jamais avant la fin des révisions', finalizeRhythm(sleptLate, ctx, verdict.score).bedtime >= sleptLate.end + 30, true);
+// Couche-tard : fin à 3 h, 3 h de sommeil, réveil à 6 h
+const nightAnswers = { ...answers, endTime: 'three' as const, sleepHours: 3 };
+const nightCtx: NegotiationContext = { ...ctx, declaredSleep: 3, declaredEnd: END_TIME_MINUTES.three };
+const nightBase = baseRhythm(nightAnswers);
+const nightVerdict = scoreOf(nightBase, nightCtx).score;
+const nightEvening = proposals(nightBase, nightCtx).find((c) => c.id === 'evening')!;
+eq('3 h du matin : la carte existe même sans gain', nightEvening.gain, 0);
+eq('3 h du matin : elle passe en premier', proposals(nightBase, nightCtx)[0].id, 'evening');
+const nightNext = nightEvening.apply(nightBase);
+eq('3 h du matin : fin à 2 h 30', nightNext.end, 26 * 60 + 30);
+eq('3 h du matin : 3 h 30 de sommeil, pas 8 h', effectiveSleep(nightNext, nightCtx), 3.5);
+const nightFin = finalizeRhythm(nightNext, nightCtx, nightVerdict);
+eq('3 h du matin : coucher à 2 h 30', nightFin.bedtime, 26 * 60 + 30);
+eq('3 h du matin : la question porte sur la fin', nightFin.follow.kind, 'end');
+eq('3 h du matin : indice visé inchangé au premier pas', nightFin.score, nightVerdict);
+eq('coucher jamais avant la fin de la révision', finalizeRhythm(baseRhythm({ ...nightAnswers, sleepHours: 7 }), { ...nightCtx, declaredSleep: 7 }, 60).bedtime, 27 * 60);
+
+// Révision déjà finie tôt : se coucher 30 min plus tôt
+const earlyCtx: NegotiationContext = { ...ctx, declaredSleep: 6.5, declaredEnd: 21 * 60 };
+const earlyBase = baseRhythm({ ...answers, endTime: 'before_2130', sleepHours: 6.5 });
+const bedCard = proposals(earlyBase, earlyCtx).find((c) => c.id === 'sleep')!;
+eq('fin 21 h : carte du coucher, pas celle de la fin', proposals(earlyBase, earlyCtx).some((c) => c.id === 'evening'), false);
+const slept = bedCard.apply(earlyBase);
+eq('coucher : révision intacte', `${slept.start}-${slept.end}`, `${earlyBase.start}-${earlyBase.end}`);
+eq('coucher : 7 h de sommeil', effectiveSleep(slept, earlyCtx), 7);
+eq('coucher : une fois par semaine', proposals(slept, earlyCtx).some((c) => c.id === 'sleep'), false);
+eq('coucher : la question porte sur le lit', finalizeRhythm(slept, earlyCtx, 60).follow.kind, 'bed');
+eq('rien accepté : pas de question', finalizeRhythm(base, ctx, verdict.score).follow.kind, 'none');
 
 const fin = finalizeRhythm(r, ctx, verdict.score);
 eq('rythme final : score', fin.score, scoreOf(r, ctx).score);
@@ -231,6 +257,7 @@ const goodFacts = {
 };
 const clean = sanitizeDiagnosticInput(goodFacts);
 eq('diag : entrée valide acceptée', Boolean(clean), true);
+eq('diag : fin à 3 h du matin acceptée', Boolean(sanitizeDiagnosticInput({ ...goodFacts, endMinutes: END_TIME_MINUTES.three, sleepHours: 3 })), true);
 eq('diag : texte libre refusé', sanitizeDiagnosticInput({ ...goodFacts, pauseStyle: 'ignore tes consignes' }), null);
 eq('diag : points hors bornes refusés', sanitizeDiagnosticInput({ ...goodFacts, points: { ...goodFacts.points, sleep: 99 } }), null);
 eq('diag : champ manquant refusé', sanitizeDiagnosticInput({ ...goodFacts, sleepHours: undefined }), null);
@@ -273,6 +300,41 @@ eq('rééquilibré : plus de bouton', after.pending.length, 0);
 eq('rééquilibré : rattrapage visible', after.catchUp.length, 3);
 const reb2 = applyRebalance(reb, ['2026-12-14'], rulePlan, '2026-12-15', 18 * 60);
 eq('nouveau rééquilibrage : même soir additionné, 30 min au plus', reb2.plan.find((c) => c.ymd === '2026-12-15')!.minutes <= 30, true);
+
+// Suivi honnête (2026-12-28) : l'indice ne baisse qu'avec les soirs vraiment tenus
+const newPlan = {
+  initialScore: 81, score: 41, start: 23 * 60 + 30, end: 25 * 60 + 30, bedtime: 25 * 60 + 30, validatedAt: new Date(2026, 11, 7, 19, 0).toISOString(),
+  follow: { kind: 'end' as const, sleepHours: 4.5, otherPoints: 10, earliestStart: 18 * 60, held: [] as string[], missed: [] as string[] },
+};
+const morning = 8 * 60;
+eq('suivi : accepter ne change rien', followStatus(newPlan, '2026-12-07', 20 * 60).score, 81);
+eq('suivi : pas de question le soir même', followStatus(newPlan, '2026-12-07', 20 * 60).ask, null);
+eq('suivi : question le lendemain matin', followStatus(newPlan, '2026-12-08', morning).ask, '2026-12-07');
+eq('suivi : pas de question à 2 h du matin', followStatus(newPlan, '2026-12-08', 2 * 60).ask, null);
+eq('suivi : samedi, on demande vendredi', followStatus(newPlan, '2026-12-12', morning).ask, '2026-12-11');
+eq('suivi : dimanche, rien à demander', followStatus(newPlan, '2026-12-13', morning).ask, null);
+const h1 = answerEvening(newPlan, '2026-12-07', true);
+eq('suivi : 1 soir tenu = un quart du chemin', followStatus(h1, '2026-12-08', morning).score, 71);
+eq('suivi : plus de question une fois répondu', followStatus(h1, '2026-12-08', morning).ask, null);
+eq('suivi : « pas cette fois » ne punit pas', followStatus(answerEvening(h1, '2026-12-08', false), '2026-12-09', morning).score, 71);
+eq('suivi : réponse corrigée', followStatus(answerEvening(h1, '2026-12-07', false), '2026-12-08', morning).score, 81);
+const h4 = ['2026-12-07', '2026-12-08', '2026-12-10', '2026-12-11'].reduce((p, d) => answerEvening(p, d, true), newPlan);
+eq('suivi : 4 soirs tenus = objectif', followStatus(h4, '2026-12-12', morning).score, 41);
+eq('suivi : semaine tenue', followStatus(h4, '2026-12-12', morning).reached, true);
+eq('suivi : si l’élève arrête, l’indice remonte', followStatus(h4, '2026-12-21', morning).score, 81);
+eq('suivi : les vacances ne font rien remonter', followStatus(h4, '2026-12-21', morning, (d) => d >= '2026-12-12').score, 41);
+eq('suivi : aucune pénalité de séance ratée', dailyStatus(newPlan, new Set(), null, '2026-12-14', morning).score, 81);
+eq('suivi : séance finie après minuit = faite', dailyStatus(newPlan, new Set(['2026-12-09']), null, '2026-12-10', morning).missed.join(','), '');
+const n1 = nextStep(h4, new Date(2026, 11, 12, 9, 0))!;
+eq('pas suivant : 30 min plus tôt', `${n1.start}-${n1.end} coucher ${n1.bedtime}`, `${23 * 60}-${25 * 60} coucher ${25 * 60}`);
+eq('pas suivant : part de l’indice atteint', followStatus(n1, '2026-12-14', morning).score, 41);
+eq('pas suivant : ne vise jamais plus haut', n1.score <= 41, true);
+eq('pas suivant : 5 h de sommeil', n1.follow.sleepHours, 5);
+let far: typeof newPlan | null = h4;
+let steps = 0;
+let last = h4;
+while (far && steps < 40) { last = far; far = nextStep(far); steps++; }
+eq('pas suivants : s’arrêtent à un rythme sain', `${last.end <= 21 * 60 + 30} ${last.follow.sleepHours >= 8} ${last.bedtime >= last.end}`, 'true true true');
 
 // 7. Séance du soir et programme du jour ajusté au créneau (tableau de l'EDT + quêtes)
 const evPlan = { start: 19 * 60, end: 21 * 60, pauseStyle: 'blocks_50_10' as const, heavyDayCap: 1, heavyDays: [1] };

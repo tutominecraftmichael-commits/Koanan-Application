@@ -8,6 +8,9 @@
  *   - méthode (25/5, 50/10)           → structure et pauses
  *   - pause après les cours           → décompression
  *   - sommeil visé                    → dette de sommeil ; finir plus tard qu'avant retire autant de sommeil
+ * Sommeil (fondateur, 2026-12-28) : on part de l'heure où l'élève se couche VRAIMENT et on avance par petits pas
+ * (15 min, 30 min ou 1 h cette semaine), jamais d'un coup à 22 h. Accepter une carte ne fait pas baisser l'indice :
+ * il baisse avec les soirs vraiment tenus (lib/burnout/dailyRule).
  * Le rythme de départ redonne exactement le score du verdict.
  * KONAN n'impose rien : il propose des cartes (gain exact), l'élève accepte, refuse ou modifie.
  */
@@ -15,6 +18,7 @@ import {
   computeBurnout, formatClock, formatHours, START_DELAY_MINUTES, END_TIME_MINUTES,
   type BurnoutBreakdown, type BurnoutInputs, type EndTimeChoice, type PauseStyle, type SchoolDayLoad, type StartDelayChoice,
 } from './burnoutScore';
+import type { BurnoutFollow } from '../../types';
 
 export interface NegotiationContext {
   /** Heures de cours moyennes des jours chargés */
@@ -70,12 +74,12 @@ export const revisionHoursOf = (r: Rhythm) => Math.max(0, r.end - r.start) / 60;
 /** Sommeil estimé : le sommeil visé, moins le temps perdu si la révision finit plus tard qu'avant. */
 export function effectiveSleep(r: Rhythm, ctx: NegotiationContext): number {
   const fromDeclared = r.sleepTarget - Math.max(0, r.end - ctx.declaredEnd) / 60;
-  // Objectif de sommeil relevé (carte « Dormir 8 h ») : il faut aussi pouvoir se coucher
-  // 30 min après la fin des révisions et se lever à l'heure. Sans objectif relevé, on garde
-  // le sommeil déclaré pour que le point de départ égale le verdict.
+  // Sommeil relevé : il faut aussi pouvoir se coucher. Finir 30 min plus tôt = au plus 30 min de sommeil en
+  // plus, sauf s'il y a déjà la place entre la fin des révisions (+ 30 min) et le réveil.
   if (r.sleepTarget > ctx.declaredSleep) {
     const room = (wakeMinutes(ctx) + 1440 - (r.end + 30)) / 60;
-    return Math.max(0, Math.min(fromDeclared, Math.max(ctx.declaredSleep, room)));
+    const reachable = ctx.declaredSleep + Math.max(0, ctx.declaredEnd - r.end) / 60;
+    return Math.max(0, Math.min(fromDeclared, Math.max(ctx.declaredSleep, room, reachable)));
   }
   return Math.max(0, fromDeclared);
 }
@@ -106,8 +110,9 @@ export function bedtimeFor(hours: number, ctx: NegotiationContext): number {
   return wakeMinutes(ctx) + 1440 - Math.round(hours * 60);
 }
 
-const roundUp = (m: number, step = 15) => Math.ceil(m / step) * step;
-const roundDown = (m: number, step = 15) => Math.floor(m / step) * step;
+/** Pas proposés pour finir ou se coucher plus tôt cette semaine (minutes) */
+export const EARLIER_STEPS = [15, 30, 60];
+const stepOf = (choice: string | undefined) => (EARLIER_STEPS.includes(Number(choice)) ? Number(choice) : 30);
 
 // ---------------------------------------------------------------------------------------------
 // Cartes de proposition
@@ -123,12 +128,12 @@ export interface CardOption {
 export interface Proposal {
   id: CardId;
   title: string;
-  /** Ce qui change, en une ligne (« 22 h – 0 h → 19 h 30 – 21 h ») */
+  /** Ce qui change, en une ligne (« 1 h – 3 h → 0 h 30 – 2 h 30 ») */
   detail: string;
   why: string;
   options: CardOption[];
   option: string;
-  /** Points de risque gagnés (positif = le score baisse) */
+  /** Points de risque gagnés si l'élève tient ce changement (0 = premier pas : la formule ne bouge pas encore) */
   gain: number;
   apply: (r: Rhythm) => Rhythm;
 }
@@ -139,18 +144,16 @@ const joinFr = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, 
 
 export const windowLabel = (start: number, end: number) => `${formatClock(start)} – ${formatClock(end)}`;
 
-/** Fenêtre du soir proposée : finir vers 21 h (21 h 30 au plus tard), après une vraie pause. */
-export function proposedEvening(r: Rhythm, ctx: NegotiationContext): { start: number; end: number } {
-  const duration = Math.max(60, r.end - r.start);
-  const earliest = ctx.schoolEnd !== null ? roundUp(ctx.schoolEnd + Math.max(45, r.breakMinutes), 30) : 18 * 60 + 30;
-  let end = 21 * 60;
-  let start = end - duration;
-  if (start < earliest) {
-    start = earliest;
-    end = Math.min(21 * 60 + 30, start + duration);
-  }
-  if (end - start < 60) start = end - 60;
-  return { start: roundDown(start), end: roundDown(end) };
+/** Pas de révision avant cette heure : une pause après les cours (17 h 30 sans emploi du temps). */
+export function earliestStart(r: Rhythm, ctx: NegotiationContext): number {
+  return ctx.schoolEnd !== null ? ctx.schoolEnd + Math.max(30, r.breakMinutes) : 17 * 60 + 30;
+}
+
+/** Le même créneau, `step` minutes plus tôt (raccourci seulement s'il bute sur la fin des cours). */
+export function earlierEvening(r: Rhythm, step: number, ctx: NegotiationContext): { start: number; end: number } {
+  const end = r.end - step;
+  const floor = Math.min(r.start, earliestStart(r, ctx));
+  return { start: Math.min(end - 30, Math.max(floor, r.start - step)), end };
 }
 
 /** Jours chargés (2 plus longs) et jours plus légers (2 plus courts, ou samedi / dimanche sans cours). */
@@ -169,7 +172,8 @@ function gainOf(r: Rhythm, next: Rhythm, ctx: NegotiationContext): number {
 }
 
 /**
- * Cartes utiles pour le rythme actuel (gain > 0 seulement), les plus rentables d'abord.
+ * Cartes utiles pour le rythme actuel : le sommeil d'abord (même quand un premier petit pas ne change pas
+ * encore l'indice), puis celles qui font gagner des points, les plus rentables d'abord.
  * `choices` : option choisie par l'élève avec « Modifier », par carte.
  */
 export function proposals(r: Rhythm, ctx: NegotiationContext, choices: Partial<Record<CardId, string>> = {}, skip: CardId[] = [], opts: { all?: boolean } = {}): Proposal[] {
@@ -177,28 +181,22 @@ export function proposals(r: Rhythm, ctx: NegotiationContext, choices: Partial<R
   const b = scoreOf(r, ctx);
   const out: Proposal[] = [];
 
-  // 1. Révision du soir plus tôt
+  // 1. Finir un peu plus tôt cette semaine : le même travail, décalé, et autant de sommeil en plus
   if ((all || b.late > 0) && !skip.includes('evening')) {
-    const p = proposedEvening(r, ctx);
-    const opts: CardOption[] = [];
-    // Options : la proposition, ou une fin 30 min plus tôt / plus tard (jamais après 21 h 30)
-    for (const shift of [-30, 0, 30]) {
-      const e = p.end + shift;
-      const s = p.start + shift;
-      if (e > 21 * 60 + 30 || s < (ctx.schoolEnd ?? 0) + 30) continue;
-      opts.push({ key: `${s}-${e}`, label: windowLabel(s, e) });
-    }
-    if (!opts.length) opts.push({ key: `${p.start}-${p.end}`, label: windowLabel(p.start, p.end) });
-    const chosen = opts.find((o) => o.key === choices.evening) || opts.find((o) => o.key === `${p.start}-${p.end}`) || opts[0];
-    const [s, e] = chosen.key.split('-').map(Number);
-    const apply = (x: Rhythm): Rhythm => ({ ...x, start: s, end: e });
+    const step = stepOf(choices.evening);
+    const w = earlierEvening(r, step, ctx);
+    const apply = (x: Rhythm): Rhythm => {
+      const target = Math.max(x.sleepTarget, Math.min(9, effectiveSleep(x, ctx) + step / 60));
+      return { ...x, ...earlierEvening(x, step, ctx), sleepTarget: target };
+    };
+    const full = w.end - w.start >= r.end - r.start;
     out.push({
       id: 'evening',
-      title: 'Réviser plus tôt le soir',
-      detail: `${windowLabel(r.start, r.end)} → ${windowLabel(s, e)}`,
-      why: 'Avant 21 h 30, ta concentration est meilleure et ton sommeil n’est pas repoussé.',
-      options: opts,
-      option: chosen.key,
+      title: `Finir ${formatHours(step / 60)} plus tôt`,
+      detail: `${windowLabel(r.start, r.end)} → ${windowLabel(w.start, w.end)}`,
+      why: `${full ? 'Autant de travail' : 'Un peu moins de travail'}, ${formatHours(step / 60)} de sommeil en plus. Si tu tiens la semaine, on avancera encore un peu.`,
+      options: EARLIER_STEPS.map((m) => ({ key: String(m), label: `${formatHours(m / 60)} plus tôt` })),
+      option: String(step),
       gain: gainOf(r, apply(r), ctx),
       apply,
     });
@@ -266,32 +264,29 @@ export function proposals(r: Rhythm, ctx: NegotiationContext, choices: Partial<R
     });
   }
 
-  // 5. Dormir 8 h
-  if ((all || b.sleep > 0) && !skip.includes('sleep')) {
-    const opts: CardOption[] = [{ key: '8', label: '8 h' }, { key: '8.5', label: '8 h 30' }];
-    const hours = choices.sleep === '8.5' ? 8.5 : 8;
-    const bedtime = bedtimeFor(hours, ctx);
-    const apply = (x: Rhythm): Rhythm => {
-      // On avance le créneau sans raccourcir la révision (sauf s'il bute sur la fin des cours)
-      const end = Math.min(x.end, bedtime - 30);
-      const earliest = ctx.schoolEnd !== null ? ctx.schoolEnd + x.breakMinutes : 0;
-      const start = Math.min(end - 30, Math.max(earliest, Math.min(x.start, end - (x.end - x.start))));
-      return { ...x, sleepTarget: hours, end, start };
-    };
-    out.push({
-      id: 'sleep',
-      title: `Dormir ${formatHours(hours)}`,
-      detail: `Coucher à ${formatClock(bedtime)}, réveil à ${formatClock(wakeMinutes(ctx))} : arrêter de réviser à ${formatClock(Math.min(r.end, bedtime - 30))} au plus tard`,
-      why: 'C’est la nuit que ta mémoire range ce que tu as appris : moins de sommeil, moins de souvenirs.',
-      options: opts,
-      option: String(hours),
-      gain: gainOf(r, apply(r), ctx),
-      apply,
-    });
+  // 5. Se coucher un peu plus tôt : seulement si la révision finit déjà tôt (sinon, la carte 1 s'en charge)
+  if ((all || (b.late === 0 && b.sleep > 0 && r.sleepTarget <= ctx.declaredSleep)) && !skip.includes('sleep')) {
+    const step = stepOf(choices.sleep);
+    const now = effectiveSleep(r, ctx);
+    const apply = (x: Rhythm): Rhythm => ({ ...x, sleepTarget: Math.max(x.sleepTarget, Math.min(9, effectiveSleep(x, ctx) + step / 60)) });
+    const then = effectiveSleep(apply(r), ctx);
+    if (all || then > now) {
+      out.push({
+        id: 'sleep',
+        title: `Te coucher ${formatHours(step / 60)} plus tôt`,
+        detail: `Au lit vers ${formatClock(bedtimeFor(then, ctx))} au lieu de ${formatClock(bedtimeFor(now, ctx))}, réveil à ${formatClock(wakeMinutes(ctx))}`,
+        why: 'C’est la nuit que ta mémoire range ce que tu as appris : un peu plus de sommeil, un peu plus de souvenirs.',
+        options: EARLIER_STEPS.map((m) => ({ key: String(m), label: `${formatHours(m / 60)} plus tôt` })),
+        option: String(step),
+        gain: gainOf(r, apply(r), ctx),
+        apply,
+      });
+    }
   }
 
   if (all) return out;
-  return out.filter((p) => p.gain > 0).sort((a, b2) => b2.gain - a.gain);
+  const first = (id: CardId) => (id === 'evening' || id === 'sleep' ? 1 : 0);
+  return out.filter((p) => p.gain > 0 || first(p.id)).sort((a, b2) => first(b2.id) - first(a.id) || b2.gain - a.gain);
 }
 
 /** Applique une carte avec l'option choisie, même si elle ne rapporte plus rien (rejouer les choix de l'élève). */
@@ -332,16 +327,23 @@ export interface NegotiatedRhythm extends Rhythm {
   bedtime: number;
   heavyDays: number[];
   lightDays: number[];
+  /** Suivi des soirs tenus : l'indice part de initialScore et descend vers score avec les soirs tenus */
+  follow: BurnoutFollow;
 }
 
 export function finalizeRhythm(r: Rhythm, ctx: NegotiationContext, initialScore: number): NegotiatedRhythm {
   const { heavy, light } = heavyAndLightDays(ctx);
+  const b = scoreOf(r, ctx);
+  const sleepHours = effectiveSleep(r, ctx);
+  const kind: BurnoutFollow['kind'] = r.end < ctx.declaredEnd ? 'end' : sleepHours > ctx.declaredSleep ? 'bed' : b.score < initialScore ? 'rhythm' : 'none';
   return {
     ...r,
     initialScore,
-    score: scoreOf(r, ctx).score,
+    score: b.score,
     wake: wakeMinutes(ctx),
-    bedtime: bedtimeFor(effectiveSleep(r, ctx), ctx),
+    // Jamais un coucher avant la fin de la révision (réponses approximatives)
+    bedtime: Math.max(bedtimeFor(sleepHours, ctx), r.end),
+    follow: { kind, sleepHours, otherPoints: b.load + b.pauses + b.decompression, earliestStart: earliestStart(r, ctx), held: [], missed: [] },
     heavyDays: r.heavyDayCap !== null ? heavy : [],
     lightDays: r.heavyDayCap !== null ? light : [],
   };

@@ -45,6 +45,7 @@ import type {
   StudySession,
   StudyLog,
   StudyPreferences,
+  BurnoutPlan,
   UserAccount,
   Chronotype,
   AcademicGoal,
@@ -1818,6 +1819,8 @@ export function App() {
           userState.completedOnboarding = true;
           userState.pdfImportsCount = Math.max(1, userState.pdfImportsCount || 0);
           onboardingPlanTier = parsedOnboarding.planTier;
+          // Leçon d'essai faite avant l'inscription (2026-12-28) : ses XP comptent dans le nouveau compte
+          if (parsedOnboarding.trialAward) userState.gamification = awardMiniLesson(userState.gamification, parsedOnboarding.trialAward).gamification;
         }
         sessionStorage.removeItem('konan_pending_onboarding_payload');
       }
@@ -2584,6 +2587,15 @@ export function App() {
       return nextState;
     });
     showToast("Préférences d'étude enregistrées !");
+  };
+
+  /** « Ton rythme » (2026-12-28) : soir tenu ou non, ou 30 min plus tôt. Enregistré dans le compte, sans recalculer le planning. */
+  const handleRhythmChange = (burnoutPlan: BurnoutPlan) => {
+    setState(prev => {
+      const next: AppState = { ...prev, preferences: { ...prev.preferences, burnoutPlan } };
+      if (prev.userAccount?.googleId && !prev.isDemoMode) saveUserState(prev.userAccount.googleId, next);
+      return next;
+    });
   };
 
   // En quittant l'onglet EDT, il se rouvrira sur « Mes séances »
@@ -3435,6 +3447,7 @@ export function App() {
                 classLabel={effectiveClassLabel}
                 onOpenSchedule={() => setActiveView('schedule')}
                 rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
+                onRhythmChange={handleRhythmChange}
                 planTier={effectivePlanTier}
                 league={leagueBoard?.eligible ? (() => {
                   const me = leagueBoard.rows.find((r) => r.me);
