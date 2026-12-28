@@ -70,7 +70,6 @@ import { soundFX } from '../../lib/audioEffects';
 import { lessonXp, lessonXpAfterMistakes, type MiniLessonXp } from '../../lib/gamification/gamification';
 import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
 import { reportStudyAnswer, startStudyActivity, subjectCardKey } from '../../lib/studyChrono';
-import { DevoirExerciseView } from './DevoirExerciseView';
 import { ChaptersInProgressNote } from '../../components/common/ChaptersInProgressNote';
 import { EMPTY_SUBJECT_KONAN_MESSAGE } from '../../lib/contentNotices';
 import { findReviewExercise, forgetReview, getDueReviews, recordReviewAnswer } from '../../lib/curriculum/reviewMemory';
@@ -147,7 +146,6 @@ type LessonPhase =
   | 'explainer' // Explication animée plein écran (voix, dessins, manipulations, questions), au premier passage
   | 'learning' // Défilement continu : Cours progressif + Test de compréhension immédiat
   | 'catchup' // Boucle de rattrapage (Rappel du cours ciblé + Question manquée) pour atteindre 100%
-  | 'devoir' // « Exercice type devoir » sur papier puis correction pas à pas (2026-12-13), après les étapes
   | 'point_celebration' // Validation d'une mini-leçon
   | 'chapter_transition' // Chapitre fini : animation « on passe au chapitre suivant » (après la validation de la mini-leçon)
   | 'session_celebration'; // Victoire globale de la séance d'EDT
@@ -1020,7 +1018,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    */
   const finishMiniLesson = () => {
     if (isFeynman) {
-      if (startDevoirIfAny('feynman')) return;
       // La mini-leçon est acquise (enregistrée tout de suite), puis l'élève l'explique avec ses mots
       try { soundFX.playVictoryJingle(); } catch {}
       recordPointDone();
@@ -1033,33 +1030,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // Validation d'une mini-leçon à 8/8 : sauvegarde IMMÉDIATE de la progression
   // (rien n'est perdu si l'élève quitte avant la fin de la séance)
   const handleMiniLessonValidated = () => {
-    if (startDevoirIfAny('celebration')) return;
     // Le son de fin = la fanfare jouée quand la bougie s'allume (LessonFlame), plus un carillon en double ici
     recordPointDone();
     setPhase('point_celebration');
     cheerMascots();
-  };
-
-  /**
-   * « Exercice type devoir » de la mini-leçon (s'il existe et n'est pas encore fait dans cette séance) :
-   * la mini-leçon est enregistrée TOUT DE SUITE (rien n'est perdu si l'élève quitte pendant l'exercice),
-   * puis l'exercice sur papier, puis la validation (ou Feynman).
-   */
-  const devoirDoneRef = useRef<Set<string>>(new Set());
-  const afterDevoirRef = useRef<'celebration' | 'feynman'>('celebration');
-  const startDevoirIfAny = (after: 'celebration' | 'feynman'): boolean => {
-    const point = currentItem?.point;
-    if (!point?.devoir || devoirDoneRef.current.has(point.id)) return false;
-    recordPointDone();
-    afterDevoirRef.current = after;
-    setPhase('devoir');
-    return true;
-  };
-  const handleDevoirDone = () => {
-    const point = currentItem?.point;
-    if (point) devoirDoneRef.current.add(point.id);
-    try { soundFX.playVictoryJingle(); } catch {}
-    setPhase(afterDevoirRef.current === 'feynman' ? 'feynman' : 'point_celebration');
   };
 
   /** Enregistre la mini-leçon en cours comme validée (progression + fin du marque-page). */
@@ -1900,27 +1874,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // VUE 2 : CÉLÉBRATION GLOBALE DE FIN DE SÉANCE D'EDT
   // =========================================================================
   // =========================================================================
-  // EXERCICE TYPE DEVOIR : SUR PAPIER, PUIS CORRECTION PAS À PAS
-  // =========================================================================
-  if (phase === 'devoir' && currentItem?.point.devoir) {
-    return (
-      <>
-        <DevoirExerciseView
-          key={currentItem.point.devoir.id}
-          devoir={currentItem.point.devoir}
-          label={`${subjectTitle} · ${chapterPositionLabel(currentItem)}`}
-          subjectId={stemSubjectId}
-          subCategory={activeSubCategory}
-          subjectName={subjectTitle}
-          onDone={handleDevoirDone}
-          onExit={() => { try { soundFX.playClick(); } catch {} setShowQuitConfirm(true); }}
-        />
-        {quitConfirm}
-      </>
-    );
-  }
-
-  // =========================================================================
   // FEYNMAN : « EXPLIQUE-LE SIMPLEMENT » APRÈS LA MINI-LEÇON
   // =========================================================================
   if (phase === 'feynman' && currentPoint) {
@@ -2298,7 +2251,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               return;
             }
             // Fondateur 2026-12-23 : l'explication EST la mini-leçon (ses questions ont été posées pendant
-            // l'animation). On ne remontre ni fiche, ni questions, ni « Exercice type devoir » : validation directe.
+            // l'animation). On ne remontre ni fiche, ni questions : validation directe.
             markExplainerSeen(userId, currentPoint.id);
             explainerScoreRef.current = { pointId: currentPoint.id, firstTry: result.firstTry, total: result.total };
             // Toutes les erreurs de l'explication (rattrapage, chaque liaison fausse) : 1 XP chacune, comme dans la leçon
@@ -2307,7 +2260,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             setTotalFirstTryCorrect((n) => n + result.firstTry);
             if (misses > 0) setMistakeCount((n) => n + misses);
             if (result.bestStreak) setBestStreak((b) => Math.max(b, result.bestStreak ?? 0));
-            devoirDoneRef.current.add(currentPoint.id);
             finishMiniLesson();
           }}
         />

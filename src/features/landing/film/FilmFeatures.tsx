@@ -47,12 +47,12 @@ const STEPS: Array<{ icon: React.ElementType; tone: Tone; title: string; text: s
   { icon: Camera, tone: 'blue', title: 'Photographie ton emploi du temps', text: 'KONAN lit tes cours de la semaine, jour par jour et matière par matière.' },
   { icon: HeartPulse, tone: 'rose', title: 'Réponds à 5 questions', text: 'Sommeil, fin des cours, habitudes : KONAN mesure ton risque de surmenage avant de te faire travailler.' },
   { icon: CalendarCheck, tone: 'violet', title: 'Reçois ta semaine de révision', text: 'Des séances courtes, placées là où tu as vraiment du temps. Le rythme se négocie avec toi.' },
-  { icon: Flame, tone: 'sky', title: 'Révise chaque jour, allume ta bougie', text: 'Une mini-leçon, un exercice type devoir, une quête : ta bougie s’allume et ta série grandit.' },
+  { icon: Flame, tone: 'sky', title: 'Révise chaque jour, allume ta bougie', text: 'Une mini-leçon, une quête : ta bougie s’allume et ta série grandit.' },
 ];
 
 const FEATURES: Array<{ icon: React.ElementType; tone: Tone; title: string; text: string }> = [
   { icon: BookOpen, tone: 'blue', title: 'Des cours complets', text: 'Le programme de ta classe, découpé en mini-leçons claires, avec des schémas.' },
-  { icon: PenLine, tone: 'orange', title: 'Exercices type devoir', text: 'Tu cherches sur papier, puis la correction avance pas à pas pour vérifier chaque étape.' },
+  { icon: PenLine, tone: 'orange', title: 'Des questions variées', text: 'Relier, compléter, choisir : chaque réponse est expliquée, et tu as une deuxième chance si tu te trompes.' },
   { icon: Timer, tone: 'amber', title: 'Devoirs blancs', text: 'Avant un devoir, entraîne-toi sur un sujet complet et chronométré, comme le jour J.' },
   { icon: MessageCircleQuestion, tone: 'violet', title: '« Je ne comprends pas »', text: 'Ton tuteur t’explique autrement, à l’écrit ou à l’oral, jusqu’à ce que ce soit clair.' },
   { icon: Flame, tone: 'sky', title: 'Bougie et quêtes', text: 'Une série à garder allumée et des quêtes adaptées à ta semaine de cours.' },

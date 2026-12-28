@@ -1,6 +1,6 @@
 /**
- * « Exercice type devoir » (2026-12-13) : outils communs à l'écran (DevoirExerciseView) et au contrôle
- * des cours (scripts/checkDevoirs.ts).
+ * « Exercice type devoir » (2026-12-13) : outils du contrôle des textes (écran retiré le 2026-12-28) :
+ * (scripts/checkDevoirs.ts).
  */
 import type { DevoirExercise, DevoirQuestion } from './types';
 

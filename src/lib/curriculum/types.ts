@@ -1381,8 +1381,6 @@ export interface CurriculumPoint {
   exercise?: InteractiveExercise; // Rétrocompatibilité
   formula?: PointFormula; // Formule principale unique (ancien format des fichiers 2de C, conservé pour compatibilité)
   structuredSteps?: StructuredLessonStep[]; // 8 étapes séquentielles 1-pour-1 (cours dédié + formule dédiée + QCM dédié)
-  /** « Exercice type devoir » à la fin de la mini-leçon (rangé à part : src/data/devoirs/<paquet>.ts). */
-  devoir?: DevoirExercise;
 }
 
 /**
@@ -1391,6 +1389,7 @@ export interface CurriculumPoint {
  * papier, puis la correction pas à pas ; pour chaque question, l'élève dit d'abord ce qu'il a trouvé (vérification).
  * Règles : de NOUVELLES données (jamais les nombres de la fiche), énoncé autonome (toutes les données écrites,
  * aucune figure absente), chaque résultat recalculé.
+ * RETIRÉ de l'appli le 2026-12-28 (demande du fondateur) : seuls les textes sont gardés.
  */
 export interface DevoirExercise {
   /** Identifiant unique (« <id de la mini-leçon>_devoir »). */

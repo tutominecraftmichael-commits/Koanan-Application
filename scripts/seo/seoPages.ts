@@ -413,7 +413,7 @@ function chapterPage(e: ChapterEntry, siblings: ChapterEntry[]): string {
 
   body += `<div class="card more"><h2>La suite dans KONAN</h2><p>Les ${points.length} mini-leçons de ce chapitre ${
     points.length > 1 ? 'sont expliquées' : 'est expliquée'
-  } pas à pas, avec ${totalQuestions > 0 ? `${totalQuestions} questions corrigées, ` : ''}des exercices type devoir et un planning de révision fait pour toi.</p><a class="btn" href="/">Continuer la leçon dans l’application</a></div>`;
+  } pas à pas, avec ${totalQuestions > 0 ? `${totalQuestions} questions corrigées, ` : ''}des devoirs blancs et un planning de révision fait pour toi.</p><a class="btn" href="/">Continuer la leçon dans l’application</a></div>`;
 
   body += `<div class="nav">${prev ? `<a href="${prev.url}">← ${esc(chapterName(prev.ch.title))}</a>` : '<span></span>'}${
     next ? `<a href="${next.url}">${esc(chapterName(next.ch.title))} →</a>` : ''
@@ -450,7 +450,7 @@ function subjectPage(grade: CurriculumGradeLevel, sId: string, sSlug: string, li
   body += `<div class="card"><ul class="chapters">${list
     .map((e) => `<li><a href="${e.url}"><strong>${lessonLabel(e.ch, grade)} — ${esc(chapterName(e.ch.title))}</strong></a><br><small>${esc(clip(plain(e.ch.summary), 170))}</small></li>`)
     .join('')}</ul></div>`;
-  body += `<div class="card more"><h2>Révise avec KONAN</h2><p>Mini-leçons animées, questions corrigées, exercices type devoir et planning de révision.</p><a class="btn" href="/">Ouvrir l’application</a></div>`;
+  body += `<div class="card more"><h2>Révise avec KONAN</h2><p>Mini-leçons animées, questions corrigées, devoirs blancs et planning de révision.</p><a class="btn" href="/">Ouvrir l’application</a></div>`;
   return {
     path: p,
     html: layout({
@@ -500,7 +500,7 @@ function homePage(grades: { grade: CurriculumGradeLevel; count: number; subjects
       .join('')}</div>`;
   let body = crumbsHtml([{ name: 'Cours' }]);
   body += `<h1>Cours du lycée et de la licence, résumés et exercices corrigés</h1>`;
-  body += `<p class="lead">KONAN t’aide à réviser chaque leçon du programme : résumé du chapitre, règle à retenir, exemple corrigé pas à pas et questions pour te tester. Dans l’application, chaque mini-leçon est expliquée en animation, avec des exercices type devoir et un planning de révision.</p>`;
+  body += `<p class="lead">KONAN t’aide à réviser chaque leçon du programme : résumé du chapitre, règle à retenir, exemple corrigé pas à pas et questions pour te tester. Dans l’application, chaque mini-leçon est expliquée en animation, avec des devoirs blancs et un planning de révision.</p>`;
   body += `<h2>Lycée</h2>${tiles(lycee)}`;
   if (lmd.length) body += `<h2>Licence</h2>${tiles(lmd)}`;
   body += `<div class="card more" style="margin-top:24px"><h2>Commence gratuitement</h2><p>Crée ton compte, choisis ta classe et KONAN prépare tes révisions.</p><a class="btn" href="/">Ouvrir l’application</a></div>`;
