@@ -82,19 +82,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens toujours que le Silicium est tétravalent (4 électrons de valence) : c’est la base pour comprendre le dopage par les éléments des colonnes III et V.',
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p1_s1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Combien d’électrons de valence possède un atome de Silicium ($Z=14$) et quel type de liaison chimique assure la cohésion du cristal pur ?',
-              options: [
-                '4 électrons de valence engagés dans 4 liaisons covalentes tétraédriques',
-                '3 électrons de valence engagés dans des liaisons ioniques',
-                '5 électrons de valence engagés dans une liaison métallique délocalisée',
-                '8 électrons de valence libres dans un réseau hexagonal',
-              ],
-              correctAnswerIndex: 0,
+                'Un atome de Silicium ($Z = 14$) possède ___ électrons de valence.',
+              options: ['3', '4', '5', '8'],
+              correctAnswerIndex: 1,
               explanation:
                 'Le Silicium est un élément de la colonne IV : ses 4 électrons périphériques ($3s^2 3p^2$) forment 4 liaisons covalentes avec ses 4 plus proches voisins dans une géométrie tétraédrique.',
-              hint: 'Le Silicium appartient à la 4ème colonne de la classification périodique.',
             },
           },
           {
@@ -144,19 +138,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p1_s2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de la largeur de bande interdite $E_g$ du Silicium à température ambiante ($T = 300\\text{ K}$) ?',
-              options: [
-                '$E_g \\approx 1{,}12\\text{ eV}$',
-                '$E_g \\approx 0{,}12\\text{ eV}$',
-                '$E_g \\approx 5{,}50\\text{ eV}$',
-                '$E_g = 0\\text{ eV}$',
-              ],
-              correctAnswerIndex: 0,
+                'Un semi-conducteur a une bande interdite de $2{,}0\\text{ eV}$. Avec $1\\text{ eV} = 1{,}6\\times 10^{-19}\\text{ J}$, il faut au moins ___ pour faire passer un électron de la bande de valence à la bande de conduction.',
+              options: ['$1{,}6\\times 10^{-19}$ J', '$0{,}8\\times 10^{-19}$ J', '$6{,}4\\times 10^{-19}$ J', '$3{,}2\\times 10^{-19}$ J'],
+              correctAnswerIndex: 3,
               explanation:
-                'À $300\\text{ K}$, le Silicium possède un gap $E_g \\approx 1{,}12\\text{ eV}$ (contre $0{,}66\\text{ eV}$ pour le Germanium et plus de $5\\text{ eV}$ pour un isolant comme le diamant ou $\\text{SiO}_2$).',
-              hint: 'C’est légèrement supérieur à $1\\text{ eV}$.',
+                'Il faut fournir au moins l’énergie de la bande interdite : $E_g = 2{,}0 \\times 1{,}6\\times 10^{-19} = 3{,}2\\times 10^{-19}\\text{ J}$. Pour le Silicium, dont la bande interdite est plus petite, il en faut moins.',
             },
           },
           {
@@ -178,19 +166,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un QCM compare l’effet d’une hausse de température sur le cuivre et le silicium pur : la conductivité du silicium augmente très fortement par génération thermique de paires électron-trou.',
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p1_s3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Comment évolue la conductivité électrique d’un semi-conducteur intrinsèque lorsque sa température augmente ?',
-              options: [
-                'Elle augmente fortement car l’agitation thermique brise davantage de liaisons covalentes',
-                'Elle diminue linéairement comme dans un métal conducteur classique',
-                'Elle reste strictement nulle quelle que soit la température',
-                'Elle devient infinie dès que la température dépasse $10\\text{ K}$',
-              ],
+                'La conductivité d’un semi-conducteur intrinsèque augmente avec la température.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Lorsque $T$ croît, le nombre d’électrons franchissant le gap $E_g$ par agitation thermique augmente exponentiellement en $e^{-E_g/(2k_B T)}$, ce qui accroît fortement la conductivité.',
-              hint: 'Plus la température s’élève, plus les liaisons covalentes sont rompues.',
             },
           },
           {
@@ -295,6 +277,28 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               hint: 'Divise $1{,}24\\text{ eV}\\cdot\\mu\\text{m}$ par $0{,}66\\text{ eV}$.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les bandes d’énergie',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme à sa description.',
+              pairs: [
+                { left: 'Bande de valence', right: 'électrons engagés dans les liaisons' },
+                { left: 'Bande de conduction', right: 'électrons libres de se déplacer' },
+                { left: 'Bande interdite', right: 'énergies impossibles pour un électron' },
+                { left: 'Trou', right: 'place vide, de charge $+q$' },
+              ],
+              explanation:
+                'Un électron qui reçoit au moins l’énergie $E_g$ passe de la bande de valence à la bande de conduction et laisse un trou derrière lui.',
+            },
+          },
         ],
       }),
 
@@ -352,19 +356,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Au zéro absolu ($T \\to 0\\text{ K}$), $f(E)$ devient une fonction échelon : $f(E) = 1$ pour $E < E_F$ (tous les états sont pleins) et $f(E) = 0$ pour $E > E_F$ (tous les états sont vides).',
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p2_s1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de la fonction de Fermi-Dirac $f(E)$ pour un niveau d’énergie $E$ égal au niveau de Fermi $E_F$ à $T = 300\\text{ K}$ ?',
-              options: [
-                '$f(E_F) = \\frac{1}{2} = 0{,}5$',
-                '$f(E_F) = 1$',
-                '$f(E_F) = 0$',
-                '$f(E_F) = \\frac{1}{e} \\approx 0{,}37$',
-              ],
+                'À $T = 300\\text{ K}$, pour un niveau d’énergie égal au niveau de Fermi, la fonction de Fermi-Dirac vaut ___.',
+              options: ['$\\frac{1}{2}$', '$1$', '$0$', '$\\frac{1}{e}$'],
               correctAnswerIndex: 0,
               explanation:
                 'En remplaçant $E = E_F$ dans $f(E) = \\frac{1}{1 + e^{(E-E_F)/(k_B T)}}$, on obtient $e^0 = 1$, d’où $f(E_F) = \\frac{1}{1+1} = \\frac{1}{2}$.',
-              hint: 'Calcule $\\exp(0)$ au dénominateur de la fonction de Fermi-Dirac.',
             },
           },
           {
@@ -488,19 +486,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est la formule la plus utilisée en TD de PDE : si $n = 10^{16}\\text{ cm}^{-3}$ dans du Silicium ($n_i = 1{,}5\\times 10^{10}\\text{ cm}^{-3}$), alors $p = \\frac{n_i^2}{n} = \\frac{2{,}25\\times 10^{20}}{10^{16}} = 2{,}25\\times 10^4\\text{ cm}^{-3}$.',
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p2_s5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans un échantillon de Silicium à l’équilibre thermodynamique à $300\\text{ K}$ ($n_i = 1{,}5\\times 10^{10}\\text{ cm}^{-3}$), la concentration d’électrons vaut $n = 1{,}5\\times 10^{15}\\text{ cm}^{-3}$. Que vaut la concentration de trous $p$ ?',
-              options: [
-                '$p = 1{,}5 \\times 10^5\\text{ cm}^{-3}$',
-                '$p = 1{,}5 \\times 10^{15}\\text{ cm}^{-3}$',
-                '$p = 1{,}5 \\times 10^{10}\\text{ cm}^{-3}$',
-                '$p = 10^{-5}\\text{ cm}^{-3}$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans du Silicium à l’équilibre, avec $n_i = 1{,}5\\times 10^{10}\\text{ cm}^{-3}$ et $n = 1{,}5\\times 10^{15}\\text{ cm}^{-3}$, la concentration de trous vaut $1{,}5 \\times$ ___ $\\text{cm}^{-3}$.',
+              options: ['$10^{15}$', '$10^{10}$', '$10^{5}$', '$10^{20}$'],
+              correctAnswerIndex: 2,
               explanation:
                 'D’après la loi d’action de masse $n \\cdot p = n_i^2$, on a $p = \\frac{n_i^2}{n} = \\frac{(1{,}5\\times 10^{10})^2}{1{,}5\\times 10^{15}} = 1{,}5\\times 10^5\\text{ cm}^{-3}$.',
-              hint: 'Applique $p = n_i^2 / n$.',
             },
           },
           {
@@ -522,19 +514,35 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est parce que $n_i$ devient trop élevé à haute température que les puces en Germanium ($E_g = 0{,}66\\text{ eV}$) ne fonctionnent plus au-dessus de $70\\text{ }^\\circ\\text{C}$, alors que le Silicium ($E_g = 1{,}12\\text{ eV}$) supporte jusqu’à $150\\text{ }^\\circ\\text{C}$.',
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p2_s6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans laquelle des situations suivantes la loi d’action de masse $n \\cdot p = n_i^2$ N’EST-ELLE PAS applicable ?',
-              options: [
-                'Lorsqu’une jonction est fortement éclairée ou traversée par un courant d’injection hors équilibre thermodynamique',
-                'Lorsque le Silicium est dopé de type N à $N_D = 10^{16}\\text{ cm}^{-3}$ à l’équilibre thermodynamique',
-                'Lorsque le Silicium est dopé de type P à $N_A = 10^{15}\\text{ cm}^{-3}$ à l’équilibre thermodynamique',
-                'Lorsque le Silicium est intrinsèque à $T = 300\\text{ K}$ dans l’obscurité',
-              ],
-              correctAnswerIndex: 0,
+                'La loi d’action de masse $n \\cdot p = n_i^2$ reste valable dans une jonction fortement éclairée.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'La loi d’action de masse $n \\cdot p = n_i^2$ découle de l’unicité du niveau de Fermi $E_F$ à l’équilibre thermodynamique. Sous éclairement ou injection électrique (hors équilibre), $n \\cdot p > n_i^2$.',
-              hint: 'La loi d’action de masse exige l’équilibre thermodynamique.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : l’équilibre thermodynamique',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Fonction de Fermi-Dirac', right: '$\\frac{1}{1 + e^{(E - E_F)/k_B T}}$' },
+                { left: 'Concentration d’électrons', right: '$n = N_C\\, e^{-(E_C - E_F)/k_B T}$' },
+                { left: 'Concentration de trous', right: '$p = N_V\\, e^{-(E_F - E_V)/k_B T}$' },
+                { left: 'Loi d’action de masse', right: '$n \\cdot p = n_i^2$' },
+              ],
+              explanation:
+                'Plus $E_F$ est proche de la bande de conduction, plus il y a d’électrons ; plus il est proche de la bande de valence, plus il y a de trous. Le produit $np$ reste constant à l’équilibre.',
             },
           },
         ],
@@ -594,19 +602,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique infaillible : Type **N** = porteurs majoritaires **N**égatifs (électrons) = donneurs de la colonne V ($\\text{P, As, Sb}$).',
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p3_s1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Parmi les éléments chimiques suivants, lesquels sont des impuretés donatrices permettant de réaliser un dopage de type N dans le Silicium ?',
-              options: [
-                'Le Phosphore ($\\text{P}$), l’Arsenic ($\\text{As}$) et l’Antimoine ($\\text{Sb}$) de la colonne V',
-                'Le Bore ($\\text{B}$), le Gallium ($\\text{Ga}$) et l’Indium ($\\text{In}$) de la colonne III',
-                'Le Carbone ($\\text{C}$) et le Germanium ($\\text{Ge}$) de la colonne IV',
-                'L’Hélium ($\\text{He}$) et le Néon ($\\text{Ne}$) de la colonne VIII',
-              ],
-              correctAnswerIndex: 0,
+                'Pour doper le Silicium de type N, on ajoute des atomes de la colonne ___.',
+              options: ['III', 'V', 'IV', 'VIII'],
+              correctAnswerIndex: 1,
               explanation:
                 'Les éléments de la colonne V ($\\text{P, As, Sb}$) possèdent 5 électrons de valence : ils donnent leur 5ème électron à la bande de conduction, créant un semi-conducteur de type N.',
-              hint: 'Il faut un atome ayant 5 électrons de valence (colonne V).',
             },
           },
           {
@@ -673,19 +675,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p3_s2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un cristal de Silicium dopé au Bore ($\\text{B}$, colonne III), quels sont les porteurs majoritaires et quelle est la charge électrique des ions de Bore fixes dans le réseau après ionisation ?',
-              options: [
-                'Les porteurs majoritaires sont les trous ($+q$) et les ions de Bore fixes sont chargés négativement ($\\text{B}^-$)',
-                'Les porteurs majoritaires sont les trous ($+q$) et les ions de Bore fixes sont chargés positivement ($\\text{B}^+$)',
-                'Les porteurs majoritaires sont les électrons ($-q$) et les ions de Bore fixes sont chargés négativement ($\\text{B}^-$)',
-                'Les porteurs majoritaires sont les électrons ($-q$) et les ions de Bore fixes sont neutres',
-              ],
+                'Dans du silicium dopé au bore, les porteurs majoritaires sont les trous.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Le Bore (3 électrons de valence) est un accepteur : il capte un 4ème électron dans la bande de valence pour former ses 4 liaisons covalentes. Il devient donc un ion fixe négatif $\\text{B}^-$ tout en libérant un trou mobile $+q$ dans la bande de valence.',
-              hint: 'Un accepteur capte un électron supplémentaire : quelle devient sa charge ionique ?',
             },
           },
           {
@@ -707,19 +703,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $N_D = N_A$ exactement (compensation totale), l’équation donne $n^2 = n_i^2 \\implies n = p = n_i$ : le semi-conducteur retrouve les concentrations d’un matériau intrinsèque !',
             exercise: {
               id: 'lmd_srit_l1_pde_c1_p3_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un échantillon de Silicium à $300\\text{ K}$ ($n_i = 1{,}5\\times 10^{10}\\text{ cm}^{-3}$) contient simultanément $N_D = 5\\times 10^{16}\\text{ cm}^{-3}$ atomes de Phosphore et $N_A = 2\\times 10^{16}\\text{ cm}^{-3}$ atomes de Bore. Quels sont le type effectif et la concentration des porteurs majoritaires ?',
-              options: [
-                'Type N avec $n \\approx N_D - N_A = 3 \\times 10^{16}\\text{ cm}^{-3}$',
-                'Type P avec $p \\approx N_A = 2 \\times 10^{16}\\text{ cm}^{-3}$',
-                'Type N avec $n \\approx N_D + N_A = 7 \\times 10^{16}\\text{ cm}^{-3}$',
-                'Intrinsèque avec $n = p = 1{,}5 \\times 10^{10}\\text{ cm}^{-3}$',
-              ],
-              correctAnswerIndex: 0,
+                'Un échantillon de Silicium contient $5\\times 10^{16}$ donneurs et $2\\times 10^{16}$ accepteurs par $\\text{cm}^3$. La concentration d’électrons libres vaut environ ___ $\\text{cm}^{-3}$.',
+              options: ['$7 \\times 10^{16}$', '$2 \\times 10^{16}$', '$3 \\times 10^{16}$', '$5 \\times 10^{16}$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Comme $N_D > N_A$ et $N_D - N_A = 3\\times 10^{16}\\text{ cm}^{-3} \\gg n_i$, les accepteurs compensent une partie des donneurs et la concentration d’électrons majoritaires vaut $n \\approx N_D - N_A = 3\\times 10^{16}\\text{ cm}^{-3}$.',
-              hint: 'Calcule le dopage net effectif $N_D - N_A$.',
             },
           },
           {
@@ -822,6 +812,28 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Chaque atome de Bore introduit dans le cristal de Silicium est électriquement neutre (5 protons et 5 électrons). Lorsqu’il s’ionise en captant un électron de valence, il forme un couple (ion fixe $\\text{B}^-$ + trou mobile $h^+$) dont la somme des charges est nulle.',
               hint: 'Un cristal formé à partir d’atomes électriquement neutres conserve une charge totale nulle.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le dopage',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à ce qui le caractérise.',
+              pairs: [
+                { left: 'Donneur (Phosphore, Arsenic)', right: '5 électrons de valence, ion fixe positif' },
+                { left: 'Accepteur (Bore, Gallium)', right: '3 électrons de valence, ion fixe négatif' },
+                { left: 'Type N', right: '$E_F$ proche de la bande de conduction' },
+                { left: 'Type P', right: '$E_F$ proche de la bande de valence' },
+              ],
+              explanation:
+                'Le donneur cède un électron et devient positif ; l’accepteur en capte un et devient négatif. Dans les deux cas, le barreau reste neutre.',
             },
           },
         ],
@@ -967,19 +979,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Veille toujours à l’homogénéité des unités : en PDE, on travaille systématiquement en centimètres ($N_D$ en $\\text{cm}^{-3}$, $\\mu$ en $\\text{cm}^2/\\text{V}\\cdot\\text{s}$, donc $\\rho$ en $\\Omega\\cdot\\text{cm}$).',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p1_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un échantillon de Silicium de type P est dopé avec $N_A = 10^{15}\\text{ cm}^{-3}$. Sachant que $q = 1{,}6\\times 10^{-19}\\text{ C}$ et $\\mu_p = 500\\text{ cm}^2/(\\text{V}\\cdot\\text{s})$, quelle est sa résistivité $\\rho$ à $300\\text{ K}$ ?',
-              options: [
-                '$\\rho = 12{,}5\\text{ }\\Omega\\cdot\\text{cm}$',
-                '$\\rho = 0{,}08\\text{ }\\Omega\\cdot\\text{cm}$',
-                '$\\rho = 1{,}25\\text{ }\\Omega\\cdot\\text{cm}$',
-                '$\\rho = 125\\text{ }\\Omega\\cdot\\text{cm}$',
-              ],
-              correctAnswerIndex: 0,
+                'Du Silicium de type P a une conductivité de $0{,}08\\ (\\Omega\\cdot\\text{cm})^{-1}$. Sa résistivité vaut ___.',
+              options: ['0,08 Ω·cm', '1,25 Ω·cm', '125 Ω·cm', '12,5 Ω·cm'],
+              correctAnswerIndex: 3,
               explanation:
-                'On calcule d’abord la conductivité $\\sigma \\approx q N_A \\mu_p = 1{,}6\\times 10^{-19} \\times 10^{15} \\times 500 = 0{,}08\\text{ }(\\Omega\\cdot\\text{cm})^{-1}$. La résistivité vaut donc $\\rho = \\frac{1}{0{,}08} = 12{,}5\\text{ }\\Omega\\cdot\\text{cm}$.',
-              hint: 'Calcule $\\sigma = q N_A \\mu_p$ puis prends l’inverse $\\rho = 1/\\sigma$.',
+                'La résistivité est l’inverse de la conductivité : $\\rho = \\frac{1}{\\sigma} = \\frac{1}{0{,}08} = 12{,}5\\ \\Omega\\cdot\\text{cm}$.',
             },
           },
           {
@@ -1001,19 +1007,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au piège : quand on double le dopage $N_D$ à fort niveau ($> 10^{17}\\text{ cm}^{-3}$), la conductivité $\\sigma = q N_D \\mu_n$ augmente moins vite que prévu car $\\mu_n$ diminue simultanément à cause des chocs sur les ions dopants !',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p1_s4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À température ambiante ($300\\text{ K}$), quel est l’effet d’une forte augmentation de la concentration en impuretés dopantes sur la mobilité $\\mu$ des porteurs ?',
-              options: [
-                'La mobilité $\\mu$ diminue en raison de l’augmentation des collisions coulombiennes sur les ions dopants',
-                'La mobilité $\\mu$ augmente proportionnellement à la concentration de dopage',
-                'La mobilité $\\mu$ reste strictement constante quel que soit le dopage',
-                'La mobilité des électrons augmente tandis que celle des trous s’annule',
-              ],
-              correctAnswerIndex: 0,
+                'À température ambiante, quand on augmente fortement le dopage, la mobilité des porteurs ___.',
+              options: ['augmente', 'diminue', 'reste constante', 'devient nulle'],
+              correctAnswerIndex: 1,
               explanation:
                 'Plus la densité d’ions dopants ($N_D^+$ ou $N_A^-$) est grande, plus le temps libre moyen $\\tau$ entre deux collisions diminue (règle de Matthiessen), ce qui abaisse la mobilité $\\mu = q\\tau/m^*$.',
-              hint: 'Plus il y a d’impuretés ionisées sur le trajet des porteurs, plus il y a de collisions.',
             },
           },
           {
@@ -1035,19 +1035,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un exercice te fait calculer $v_d = \\mu_n E$ et que tu trouves $v_d > 10^7\\text{ cm/s}$, signale immédiatement que le régime ohmique linéaire est dépassé et que la vitesse sature à $10^7\\text{ cm/s}$ !',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p1_s5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que se passe-t-il pour la vitesse de dérive des électrons dans le Silicium lorsque le champ électrique appliqué devient très intense ($E > 5\\times 10^4\\text{ V/cm}$) ?',
-              options: [
-                'Elle cesse de croître linéairement avec $E$ et plafonne à une vitesse de saturation $v_{\\text{sat}} \\approx 10^7\\text{ cm/s}$',
-                'Elle continue de croître indéfiniment selon $v_n = \\mu_n E$ jusqu’à dépasser la vitesse de la lumière',
-                'Elle s’annule brusquement car le cristal devient isolant',
-                'Elle s’inverse et les électrons dérivent dans le même sens que $\\vec{E}$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans le Silicium, la vitesse de dérive des électrons croît sans limite avec le champ électrique.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'À fort champ électrique, l’émission intense de phonons optiques limite la vitesse maximale de dérive des porteurs à la vitesse thermique de saturation $v_{\\text{sat}} \\approx 10^7\\text{ cm/s}$ ($10^5\\text{ m/s}$).',
-              hint: 'À fort champ, la loi linéaire $v = \\mu E$ n’est plus respectée : la vitesse sature.',
             },
           },
           {
@@ -1082,6 +1076,28 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Comme $R_H > 0$, le semi-conducteur est de type P. On a $p = \\frac{1}{q R_H} = \\frac{1}{1{,}6\\times 10^{-19} \\times 625} = \\frac{1}{10^{-16}} = 10^{16}\\text{ cm}^{-3}$, et la mobilité vaut $\\mu_p = R_H \\sigma = 625 \\times 0{,}8 = 500\\text{ cm}^2/(\\text{V}\\cdot\\text{s})$.',
               hint: 'Le signe de $R_H$ donne le signe des porteurs majoritaires ; puis applique $p = 1/(q R_H)$ et $\\mu_p = R_H \\sigma$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la conduction',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Vitesse de dérive des trous', right: '$\\vec{v}_p = +\\mu_p \\vec{E}$' },
+                { left: 'Vitesse de dérive des électrons', right: '$\\vec{v}_n = -\\mu_n \\vec{E}$' },
+                { left: 'Conductivité', right: '$\\sigma = q(n\\mu_n + p\\mu_p)$' },
+                { left: 'Loi d’Ohm locale', right: '$\\vec{J} = \\sigma \\vec{E}$' },
+              ],
+              explanation:
+                'Les trous vont dans le sens du champ, les électrons en sens contraire, mais les deux courants s’ajoutent.',
             },
           },
         ],
@@ -1209,19 +1225,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Mémorise la valeur $U_T \\approx 26\\text{ mV} = 0{,}026\\text{ V}$ à $300\\text{ K}$ : tu la retrouveras dans toutes les formules de la jonction PN et du transistor bipolaire !',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p2_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À $T = 300\\text{ K}$ ($U_T = \\frac{k_B T}{q} \\approx 26\\text{ mV}$), la mobilité des trous dans un échantillon de Silicium vaut $\\mu_p = 500\\text{ cm}^2/(\\text{V}\\cdot\\text{s})$. Quelle est la valeur de leur constante de diffusion $D_p$ ?',
-              options: [
-                '$D_p = 13\\text{ cm}^2/\\text{s}$',
-                '$D_p = 19\\,230\\text{ cm}^2/\\text{s}$',
-                '$D_p = 35\\text{ cm}^2/\\text{s}$',
-                '$D_p = 1{,}3\\text{ cm}^2/\\text{s}$',
-              ],
-              correctAnswerIndex: 0,
+                'À $300\\text{ K}$, $U_T = 26\\text{ mV}$. Si la mobilité des trous vaut $500\\text{ cm}^2/(\\text{V}\\cdot\\text{s})$, leur constante de diffusion vaut ___ $\\text{cm}^2/\\text{s}$.',
+              options: ['$35$', '$13$', '$1{,}3$', '$130$'],
+              correctAnswerIndex: 1,
               explanation:
                 'D’après la relation d’Einstein $\\frac{D_p}{\\mu_p} = U_T$, on a $D_p = \\mu_p \\times U_T = 500 \\times 0{,}026 = 13\\text{ cm}^2/\\text{s}$.',
-              hint: 'Multiplie $\\mu_p = 500$ par $U_T = 0{,}026\\text{ V}$.',
             },
           },
           {
@@ -1315,19 +1325,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ce mécanisme d’équilibre entre diffusion et conduction sous champ interne est la clé absolue pour comprendre la formation de la Zone de Charge d’Espace (ZCE) de la jonction PN au Chapitre 3.',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p2_s5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un semi-conducteur à dopage non uniforme maintenu à l’équilibre thermodynamique, quelle relation lie le courant de conduction $J_{n,\\text{cond}}$ et le courant de diffusion $J_{n,\\text{diff}}$ des électrons en chaque point ?',
-              options: [
-                '$J_{n,\\text{cond}} + J_{n,\\text{diff}} = 0$ (ils sont égaux en module et de sens opposés)',
-                '$J_{n,\\text{cond}} = J_{n,\\text{diff}} > 0$ (ils s’additionnent pour créer un courant permanent)',
-                '$J_{n,\\text{cond}} = 0$ et $J_{n,\\text{diff}} > 0$',
-                '$J_{n,\\text{cond}} > 0$ et $J_{n,\\text{diff}} = 0$',
-              ],
+                'À l’équilibre thermodynamique, le courant de conduction et le courant de diffusion des électrons se compensent en chaque point.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'À l’équilibre thermodynamique, le principe du bilan détaillé impose $J_n = J_{n,\\text{cond}} + J_{n,\\text{diff}} = 0$ (et de même $J_p = 0$) : un champ électrique interne contrebalance exactement la diffusion.',
-              hint: 'Peut-il exister un courant électrique permanent dans un cristal isolé à l’équilibre thermodynamique ?',
             },
           },
           {
@@ -1349,19 +1353,35 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens cette loi fondamentale pour le Chapitre 3 : quand on met en contact une région P et une région N à l’équilibre, leurs niveaux de Fermi s’alignent pour former une seule droite horizontale $E_F = \\text{cste}$ !',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p2_s6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle propriété fondamentale vérifie le niveau de Fermi $E_F$ à travers tout système semi-conducteur (même hétérogène ou comportant une jonction PN) à l’équilibre thermodynamique ?',
-              options: [
-                'Le niveau de Fermi $E_F$ est constant (horizontal) en tout point du système',
-                'Le niveau de Fermi $E_F$ présente une discontinuité égale à $E_g$ à chaque interface',
-                'Le niveau de Fermi $E_F$ est toujours confondu avec $E_C$ en tout point',
-                'Le niveau de Fermi $E_F$ varie linéairement avec la coordonnée $x$',
-              ],
-              correctAnswerIndex: 0,
+                'À l’équilibre thermodynamique, le niveau de Fermi est ___ dans tout le système.',
+              options: ['croissant', 'constant', 'décroissant', 'nul'],
+              correctAnswerIndex: 1,
               explanation:
                 'Comme $\\vec{J}_n = n \\mu_n \\overrightarrow{\\text{grad}}\\,E_F = \\vec{0}$ à l’équilibre thermodynamique, on a nécessairement $\\overrightarrow{\\text{grad}}\\,E_F = \\vec{0}$, donc $E_F$ est constant dans tout le dispositif.',
-              hint: 'Si $\\vec{J}_n = n \\mu_n \\overrightarrow{\\text{grad}}\\,E_F = \\vec{0}$, que vaut le gradient de $E_F$ ?',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la diffusion',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque relation à son nom.',
+              pairs: [
+                { left: '$\\Phi = -D \\frac{dn}{dx}$', right: 'première loi de Fick' },
+                { left: '$\\frac{D}{\\mu} = U_T$', right: 'relation d’Einstein' },
+                { left: '$J = +q D_n \\frac{dn}{dx}$', right: 'courant de diffusion des électrons' },
+                { left: '$J = -q D_p \\frac{dp}{dx}$', right: 'courant de diffusion des trous' },
+              ],
+              explanation:
+                'Les porteurs vont toujours vers la zone où ils sont le moins nombreux ; le signe du courant dépend ensuite de leur charge.',
             },
           },
         ],
@@ -1421,19 +1441,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est parce que le Silicium est un semi-conducteur à gap indirect (recombinaison non radiative sous forme de chaleur) qu’on ne fabrique pas de LED classiques en Silicium massif, mais en arséniure ou nitrure de gallium ($\\text{GaAs}, \\text{GaN}$) à gap direct !',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p3_s1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que devient une paire électron-trou lors d’un événement de recombinaison bande à bande dans un semi-conducteur ?',
-              options: [
-                'L’électron de conduction retombe dans la bande de valence pour combler le trou, annihilant la paire et libérant une énergie $\\approx E_g$ (photon ou phonons)',
-                'L’électron et le trou fusionnent pour former un nouvel atome de Silicium supplémentaire',
-                'L’électron monte à un niveau d’énergie supérieur dans la bande de conduction en absorbant de la chaleur',
-                'Le trou quitte la bande de valence pour devenir un proton libre hors du cristal',
-              ],
+                'Lors d’une recombinaison, une paire électron-trou disparaît.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Lors d’une recombinaison, l’électron libre de la BC occupe la liaison covalente incomplète (trou) de la BV : les deux porteurs libres disparaissent et l’énergie $E_g = E_C - E_V$ est restituée sous forme lumineuse (photon) ou thermique (phonons).',
-              hint: 'La recombinaison est l’inverse exact de la génération d’une paire électron-trou.',
             },
           },
           {
@@ -1455,19 +1469,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En régime stationnaire sous un éclairement uniforme créant $G_{\\text{opt}}$ paires par $\\text{cm}^3$ et par seconde, on a $\\frac{d(\\Delta n)}{dt} = G_{\\text{opt}} - \\frac{\\Delta n}{\\tau_n} = 0$, soit immédiatement $\\Delta n = G_{\\text{opt}} \\cdot \\tau_n$ !',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p3_s2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un échantillon de Silicium de type P (où la durée de vie des électrons minoritaires vaut $\\tau_n = 2\\text{ }\\mu\\text{s}$) est soumis à un éclairement uniforme stationnaire qui génère $G_{\\text{opt}} = 5\\times 10^{18}\\text{ paires}/(\\text{cm}^3\\cdot\\text{s})$. Quelle est la concentration stationnaire d’électrons en excès $\\Delta n$ ?',
-              options: [
-                '$\\Delta n = 10^{13}\\text{ cm}^{-3}$',
-                '$\\Delta n = 2{,}5 \\times 10^{24}\\text{ cm}^{-3}$',
-                '$\\Delta n = 10^{19}\\text{ cm}^{-3}$',
-                '$\\Delta n = 2 \\times 10^{-6}\\text{ cm}^{-3}$',
-              ],
-              correctAnswerIndex: 0,
+                'Du Silicium est éclairé de façon uniforme : $G = 5\\times 10^{18}$ paires par $\\text{cm}^3$ et par seconde, durée de vie $2\\ \\mu\\text{s}$. L’excès d’électrons vaut ___ $\\text{cm}^{-3}$.',
+              options: ['$10^{19}$', '$10^{13}$', '$10^{12}$', '$2{,}5 \\times 10^{24}$'],
+              correctAnswerIndex: 1,
               explanation:
-                'En régime stationnaire uniforme, le taux de génération optique équilibre le taux de recombinaison : $G_{\\text{opt}} = \\frac{\\Delta n}{\\tau_n}$, d’où $\\Delta n = G_{\\text{opt}} \\tau_n = 5\\times 10^{18} \\times 2\\times 10^{-6} = 10^{13}\\text{ cm}^{-3}$.',
-              hint: 'En régime permanent, $\\Delta n = G_{\\text{opt}} \\times \\tau_n$.',
+                'En régime stationnaire, $\\Delta n = G \\times \\tau_n = 5\\times 10^{18} \\times 2\\times 10^{-6} = 10^{13}\\text{ cm}^{-3}$.',
             },
           },
           {
@@ -1557,14 +1565,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Cette formule $J_p(0) = \\frac{q D_p \\Delta p(0)}{L_p}$ est exactement celle qui permet d’établir la loi de Shockley de la jonction PN au Chapitre 3 !',
             exercise: {
               id: 'lmd_srit_l1_pde_c2_p3_s5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Dans un barreau de type N semi-infini, l’excès de trous injectés suit $\\Delta p(x) = \\Delta p(0)\\,\\exp\\left(-\\frac{x}{L_p}\\right)$. À quelle distance $x$ l’excès a-t-il diminué de moitié ?",
-              options: ["$x = L_p \\ln 2 \\approx 0{,}69\\,L_p$","$x = \\frac{L_p}{2}$","$x = L_p$","$x = 2L_p$"],
-              correctAnswerIndex: 0,
+                'Un excès de trous décroît selon $\\Delta p(0)\\, e^{-x/L_p}$. Il est divisé par deux à la distance $x =$ ___.',
+              options: ['$L_p / 2$', '$L_p \\ln 2$', '$L_p$', '$2 L_p$'],
+              correctAnswerIndex: 1,
               explanation:
-                "On veut $\\exp\\left(-\\frac{x}{L_p}\\right) = \\frac{1}{2}$, soit $\\frac{x}{L_p} = \\ln 2$, donc $x = L_p \\ln 2 \\approx 0{,}69\\,L_p$. En $x = L_p$, il ne reste qu’environ 37 %.",
-              hint: 'La concentration en excès doit rester bornée et tendre vers $0$ quand $x \\to +\\infty$.',
+                'On veut $\\exp\\left(-\\frac{x}{L_p}\\right) = \\frac{1}{2}$, soit $\\frac{x}{L_p} = \\ln 2$, donc $x = L_p \\ln 2 \\approx 0{,}69\\,L_p$. En $x = L_p$, il ne reste qu’environ 37 %.',
             },
           },
           {
@@ -1599,6 +1606,28 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Lorsque $W \\ll L_n$, le temps de transit par diffusion à travers l’épaisseur $W$ est très inférieur à la durée de vie $\\tau_n$ : presque aucune recombinaison n’a lieu, donc $\\frac{d^2(\\Delta n)}{dx^2} \\approx 0$, ce qui donne une droite entre $\\Delta n(0)$ et $\\Delta n(W)=0$.',
               hint: 'Si $\\frac{d^2(\\Delta n)}{dx^2} \\approx 0$, quelle est la forme mathématique de la fonction $\\Delta n(x)$ ?',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la génération et la recombinaison',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme à sa définition.',
+              pairs: [
+                { left: 'Génération', right: 'création d’une paire électron-trou' },
+                { left: 'Recombinaison', right: 'un électron libre comble un trou' },
+                { left: 'Durée de vie $\\tau$', right: 'temps moyen avant recombinaison' },
+                { left: 'Longueur de diffusion', right: '$L = \\sqrt{D \\tau}$' },
+              ],
+              explanation:
+                'La longueur de diffusion est la distance moyenne parcourue par un porteur minoritaire avant de se recombiner.',
             },
           },
         ],
@@ -1744,19 +1773,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Comme les lignes de champ électrique partent toujours des charges positives pour aller vers les charges négatives, et que la ZCE côté N est positive ($+q N_D$) tandis que la ZCE côté P est négative ($-q N_A$), $\\vec{E}$ va forcément de N vers P !',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p1_s2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans quel sens est orienté le champ électrique interne $\\vec{E}_0$ dans la Zone de Charge d’Espace d’une jonction PN et quelle région possède le potentiel électrostatique le plus élevé ?',
-              options: [
-                '$\\vec{E}_0$ est dirigé de la région N vers la région P, et le potentiel est plus élevé côté N ($V_N > V_P$)',
-                '$\\vec{E}_0$ est dirigé de la région P vers la région N, et le potentiel est plus élevé côté P ($V_P > V_N$)',
-                '$\\vec{E}_0$ est dirigé de N vers P, mais le potentiel est plus élevé côté P ($V_P > V_N$)',
-                '$\\vec{E}_0$ est nul en tout point de la ZCE à l’équilibre thermodynamique',
-              ],
-              correctAnswerIndex: 0,
+                'Dans la zone de charge d’espace d’une jonction PN, le champ électrique interne est dirigé de la région P vers la région N.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'La ZCE contient des ions positifs $+q N_D$ côté N et des ions négatifs $-q N_A$ côté P. Le champ $\\vec{E}_0 = -\\overrightarrow{\\text{grad}}\\,V$ pointe des charges $+$ vers les charges $-$ (de N vers P), et comme le champ descend les potentiels, on a $V_N > V_P$.',
-              hint: 'Le champ électrique va des charges positives (ZCE côté N) vers les charges négatives (ZCE côté P), dans le sens des potentiels décroissants.',
             },
           },
           {
@@ -1778,14 +1801,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un voltmètre branché aux bornes d’une diode à l’équilibre peut-il mesurer la tension $V_0 \\approx 0{,}7\\text{ V}$ ? Non, jamais ! Car aux contacts métalliques des fils du voltmètre se créent des potentiels de contact qui compensent exactement $V_0$ (le niveau de Fermi est plat sur toute la boucle).',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p1_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Pour une jonction PN à l’équilibre, on donne $U_T = 26\\text{ mV}$ et $\\frac{N_A N_D}{n_i^2} = 10^{12}$ (avec $\\ln 10 \\approx 2{,}3$). Que vaut la barrière de potentiel $V_0 = U_T \\ln\\left(\\frac{N_A N_D}{n_i^2}\\right)$ ?",
-              options: ["$0{,}72\\text{ V}$","$0{,}31\\text{ V}$","$0{,}026\\text{ V}$","$27{,}6\\text{ V}$"],
-              correctAnswerIndex: 0,
+                'Avec $U_T = 26\\text{ mV}$ et $\\ln\\left(\\frac{N_A N_D}{n_i^2}\\right) = 27{,}6$, la barrière de potentiel vaut environ ___.',
+              options: ['0,31 V', '0,026 V', '0,72 V', '27,6 V'],
+              correctAnswerIndex: 2,
               explanation:
-                "$\\ln(10^{12}) = 12 \\times 2{,}3 = 27{,}6$, donc $V_0 = 0{,}026 \\times 27{,}6 \\approx 0{,}72\\text{ V}$ (un ordre de grandeur typique du silicium).",
-              hint: 'C’est le produit du potentiel thermique $U_T$ par le logarithme népérien de $\\frac{N_A N_D}{n_i^2}$.',
+                '$V_0 = U_T \\ln\\left(\\frac{N_A N_D}{n_i^2}\\right) = 0{,}026 \\times 27{,}6 \\approx 0{,}72\\text{ V}$, un ordre de grandeur habituel pour le silicium.',
             },
           },
           {
@@ -1841,19 +1863,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est une propriété essentielle aux examens : dans une jonction dissymétrique $P^+N$ où $N_A \\gg N_D$ (par exemple $N_A = 10^{18}\\text{ cm}^{-3}$ et $N_D = 10^{15}\\text{ cm}^{-3}$), on a $\\frac{x_n}{x_p} = \\frac{N_A}{N_D} = 1000$, donc la ZCE s’étend à $99{,}9\\%$ dans la région N ($W \\approx x_n$) !',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p1_s5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une jonction PN abrupte où le côté P est dix fois plus dopé que le côté N ($N_A = 10\\,N_D$), quelle relation lie les extensions $x_p$ et $x_n$ de la Zone de Charge d’Espace ?',
-              options: [
-                '$x_n = 10\\,x_p$ (la ZCE s’étend dix fois plus profondément dans la région N moins dopée)',
-                '$x_p = 10\\,x_n$ (la ZCE s’étend dix fois plus profondément dans la région P plus dopée)',
-                '$x_p = x_n = \\frac{W}{2}$ quels que soient les dopages',
-                '$x_p = 100\\,x_n$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans une jonction PN où $N_A = 10\\,N_D$, l’extension $x_n$ de la zone de charge d’espace côté N vaut ___.',
+              options: ['$x_p$', '$x_p / 10$', '$100\\,x_p$', '$10\\,x_p$'],
+              correctAnswerIndex: 3,
               explanation:
                 'La neutralité électrique de la ZCE impose $N_A x_p = N_D x_n$. Si $N_A = 10\\,N_D$, alors $10\\,N_D x_p = N_D x_n$, d’où $x_n = 10\\,x_p$.',
-              hint: 'Utilise l’égalité de conservation de la charge $N_A x_p = N_D x_n$.',
             },
           },
           {
@@ -1888,6 +1904,28 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'À l’équilibre ($V = 0$), le profil triangulaire du champ électrique donne $|E_{\\max}| = \\frac{2 V_0}{W} = \\frac{2 \\times 0{,}72}{4\\times 10^{-5}} = \\frac{1{,}44}{4\\times 10^{-5}} = 0{,}36\\times 10^5 = 3{,}6\\times 10^4\\text{ V/cm}$.',
               hint: 'Utilise la relation de l’aire du triangle de champ électrique : $|E_{\\max}| = \\frac{2 V_0}{W}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la jonction PN',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément de la jonction à l’équilibre à sa description.',
+              pairs: [
+                { left: 'Côté P de la zone de charge d’espace', right: 'ions fixes négatifs' },
+                { left: 'Côté N de la zone de charge d’espace', right: 'ions fixes positifs' },
+                { left: 'Barrière de potentiel', right: '$V_0 = U_T \\ln\\left(\\frac{N_A N_D}{n_i^2}\\right)$' },
+                { left: 'Neutralité de la zone', right: '$N_A x_p = N_D x_n$' },
+              ],
+              explanation:
+                'Les porteurs mobiles ont quitté la zone : il ne reste que les ions fixes. La zone s’étend davantage du côté le moins dopé.',
             },
           },
         ],
@@ -1947,19 +1985,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur le diagramme des bandes hors équilibre, le niveau de Fermi se dédouble en deux quasi-niveaux de Fermi séparés de $E_{Fn} - E_{Fp} = q V$, et la hauteur de barrière entre les bandes des côtés P et N diminue à $q(V_0 - V)$.',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p2_s1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel est l’effet d’une tension de polarisation directe ($V = V_P - V_N > 0$) sur la barrière de potentiel interne et sur la largeur $W$ de la Zone de Charge d’Espace d’une jonction PN ?',
-              options: [
-                'La barrière de potentiel diminue à $(V_0 - V)$ et la largeur $W$ de la ZCE diminue',
-                'La barrière de potentiel augmente à $(V_0 + V)$ et la largeur $W$ de la ZCE augmente',
-                'La barrière de potentiel diminue à $(V_0 - V)$ mais la largeur $W$ de la ZCE augmente',
-                'La barrière de potentiel et la largeur $W$ de la ZCE restent toutes deux inchangées',
-              ],
+                'En polarisation directe, la zone de charge d’espace d’une jonction PN rétrécit.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'En polarisation directe ($V > 0$), le champ appliqué s’oppose au champ interne de la ZCE : la barrière de potentiel s’abaisse à $(V_0 - V)$ et la largeur de déplétion $W \\propto \\sqrt{V_0 - V}$ rétrécit.',
-              hint: 'Regarde le terme $(V_0 - V)$ sous la racine carrée de l’expression de $W$ lorsque $V > 0$.',
             },
           },
           {
@@ -1981,19 +2013,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En calcul numérique sous polarisation inverse (par exemple tension inverse de $5\\text{ V}$), remplace $V$ par $-5\\text{ V}$ dans $(V_0 - V)$, ce qui donne $V_0 - (-5) = V_0 + 5\\text{ V}$ !',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p2_s2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une jonction PN dont le potentiel de diffusion vaut $V_0 = 0{,}7\\text{ V}$ et dont la ZCE a une largeur $W_0 = 0{,}5\\text{ }\\mu\\text{m}$ à l’équilibre est soumise à une tension de polarisation inverse de $5{,}6\\text{ V}$ ($V = -5{,}6\\text{ V}$). Quelle devient la nouvelle largeur $W$ de sa ZCE ?',
-              options: [
-                '$W = 1{,}5\\text{ }\\mu\\text{m}$',
-                '$W = 0{,}167\\text{ }\\mu\\text{m}$',
-                '$W = 4{,}5\\text{ }\\mu\\text{m}$',
-                '$W = 0{,}5\\text{ }\\mu\\text{m}$',
-              ],
-              correctAnswerIndex: 0,
+                'À l’équilibre, une jonction a une barrière de $0{,}7\\text{ V}$ et une zone de charge d’espace de $0{,}5\\ \\mu\\text{m}$. Sous $-5{,}6\\text{ V}$, la zone mesure ___.',
+              options: ['0,167 µm', '4,5 µm', '0,5 µm', '1,5 µm'],
+              correctAnswerIndex: 3,
               explanation:
                 'La barrière de potentiel passe de $V_0 = 0{,}7\\text{ V}$ à $V_0 - V = 0{,}7 - (-5{,}6) = 6{,}3\\text{ V}$, soit $9$ fois $V_0$. Comme $W \\propto \\sqrt{V_0 - V}$, la largeur $W$ est multipliée par $\\sqrt{9} = 3$, soit $W = 3 \\times 0{,}5 = 1{,}5\\text{ }\\mu\\text{m}$.',
-              hint: 'Calcule le facteur $\\sqrt{\\frac{V_0 - V}{V_0}}$ avec $V = -5{,}6\\text{ V}$ et $V_0 = 0{,}7\\text{ V}$.',
             },
           },
           {
@@ -2113,19 +2139,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Cette formule $r_d = \\frac{U_T}{I_0}$ tombe constamment aux examens de PDE et d’Électronique Fondamentale : pour $I_0 = 2\\text{ mA}$, $r_d = 26/2 = 13\\text{ }\\Omega$ ; pour $I_0 = 10\\text{ mA}$, $r_d = 2{,}6\\text{ }\\Omega$.',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p2_s5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de la résistance dynamique (différentielle) $r_d$ d’une jonction PN idéale ($\\eta = 1$) à $T = 300\\text{ K}$ ($U_T = 26\\text{ mV}$) polarisée en direct par un courant continu $I_0 = 5{,}2\\text{ mA}$ ?',
-              options: [
-                '$r_d = 5\\text{ }\\Omega$',
-                '$r_d = 50\\text{ }\\Omega$',
-                '$r_d = 135{,}2\\text{ }\\Omega$',
-                '$r_d = 0{,}2\\text{ }\\Omega$',
-              ],
-              correctAnswerIndex: 0,
+                'Une jonction PN idéale est traversée par $5{,}2\\text{ mA}$, avec $U_T = 26\\text{ mV}$. Sa résistance dynamique vaut ___.',
+              options: ['50 Ω', '135 Ω', '5 Ω', '0,2 Ω'],
+              correctAnswerIndex: 2,
               explanation:
                 'En appliquant $r_d = \\frac{U_T}{I_0} = \\frac{26\\text{ mV}}{5{,}2\\text{ mA}} = 5\\text{ }\\Omega$.',
-              hint: 'Divise $U_T = 26\\text{ mV}$ par le courant de repos $I_0 = 5{,}2\\text{ mA}$.',
             },
           },
           {
@@ -2160,6 +2180,28 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'À faible tension directe dans le Silicium, le courant de recombinaison au sein de la ZCE (proportionnel à $n_i W e^{V/(2 U_T)}$) l’emporte sur le courant de diffusion dans les zones neutres (proportionnel à $n_i^2 e^{V/U_T}$), d’où $\\eta \\approx 2$.',
               hint: 'Le courant de recombinaison dans la ZCE varie en $\\exp(V / 2U_T)$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la jonction polarisée',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à ce qui lui correspond.',
+              pairs: [
+                { left: 'Polarisation directe', right: 'barrière $V_0 - V$ abaissée, fort courant' },
+                { left: 'Polarisation inverse', right: 'barrière plus haute, courant presque nul' },
+                { left: 'Loi de Shockley', right: '$I = I_s(e^{V/(\\eta U_T)} - 1)$' },
+                { left: 'Résistance dynamique', right: '$r_d = \\eta U_T / I_0$' },
+              ],
+              explanation:
+                'En direct, le courant croît de façon exponentielle avec la tension ; en inverse, il se limite au très faible courant de saturation $I_s$.',
             },
           },
         ],
@@ -2219,19 +2261,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Trace mentalement la droite $\\frac{1}{C_j^2}$ en fonction de la tension inverse $|V|$ : comme $\\frac{1}{C_j^2} = \\frac{2}{q\\varepsilon_s S^2}\\left(\\frac{1}{N_A} + \\frac{1}{N_D}\\right)(V_0 - V)$, c’est une droite affine dont l’ordonnée à l’origine à $\\frac{1}{C_j^2} = 0$ donne expérimentalement $V_0$ et la pente donne le dopage !',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p3_s1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Comment évolue la capacité de transition (de jonction) $C_j$ d’une jonction PN lorsque l’on augmente l’amplitude $|V|$ de la tension de polarisation inverse ?',
-              options: [
-                'Elle diminue en $\\frac{1}{\\sqrt{V_0 + |V|}}$ car la largeur $W$ de la ZCE augmente',
-                'Elle augmente proportionnellement à $|V|$ car la ZCE se rétrécit',
-                'Elle croît exponentiellement avec $|V|$',
-                'Elle reste strictement indépendante de la tension appliquée comme un condensateur céramique fixe',
-              ],
-              correctAnswerIndex: 0,
+                'La capacité de transition d’une jonction PN augmente quand on augmente la tension inverse.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'En polarisation inverse ($V = -|V| < 0$), la largeur de la ZCE augmente selon $W \\propto \\sqrt{V_0 + |V|}$. Comme $C_j = \\frac{\\varepsilon_s S}{W}$, la capacité $C_j$ diminue proportionnellement à $\\frac{1}{\\sqrt{V_0 + |V|}}$.',
-              hint: 'Dans un condensateur plan $C = \\varepsilon S / W$, que fait $C$ quand l’écartement $W$ des armatures augmente ?',
             },
           },
           {
@@ -2253,19 +2289,13 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour un étudiant en SRIT (Systèmes, Réseaux et Télécommunications), retiens que la diode Varicap polarisée en inverse est le composant clé des VCO (*Voltage-Controlled Oscillators*) dans tous les émetteurs-récepteurs radio !',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p3_s2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans quel mode de polarisation doit-on faire fonctionner une diode Varicap pour l’utiliser comme condensateur variable commandé en tension dans un oscillateur radiofréquence (VCO) ?',
-              options: [
-                'En polarisation inverse ($V < 0$, avant la tension de claquage) afin de moduler $C_j(V)$ avec un courant continu quasi nul',
-                'En polarisation directe à très fort courant ($I > 1\\text{ A}$) pour court-circuiter la bobine',
-                'En régime de claquage par avalanche permanent à haute puissance',
-                'Uniquement à tension strictement nulle ($V = 0\\text{ V}$) sans aucun signal de commande',
-              ],
-              correctAnswerIndex: 0,
+                'Une diode Varicap s’utilise en polarisation ___.',
+              options: ['directe', 'inverse', 'nulle'],
+              correctAnswerIndex: 1,
               explanation:
                 'En polarisation inverse, la résistance dynamique de la diode est quasi infinie ($I \\approx -I_s \\approx 0$) : la jonction se comporte comme un condensateur pur à très faible perte dont la capacité $C_j(V)$ est réglée par la tension inverse.',
-              hint: 'Un condensateur ne doit pas être court-circuité par un fort courant continu de conduction.',
             },
           },
           {
@@ -2389,19 +2419,35 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un QCM d’examen demande : « Le claquage d’une jonction PN est-il un phénomène irréversible ? », réponds **Non** : il est totalement réversible tant que la dissipation thermique $V_{BR}|I|$ est maintenue sous la limite maximale du composant.',
             exercise: {
               id: 'lmd_srit_l1_pde_c3_p3_s6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une diode Zener de tension de claquage $V_Z = 10\\text{ V}$ peut dissiper au maximum une puissance thermique $P_{\\max} = 500\\text{ mW}$ sans destruction. Quel est le courant inverse maximal $|I_{Z,\\max}|$ qu’elle peut supporter en régime de claquage ?',
-              options: [
-                '$|I_{Z,\\max}| = 50\\text{ mA}$ (le claquage est totalement réversible tant que $|I_Z| \\le 50\\text{ mA}$)',
-                '$|I_{Z,\\max}| = 5\\text{ A}$',
-                '$|I_{Z,\\max}| = 20\\text{ mA}$',
-                '$|I_{Z,\\max}| = 0\\text{ mA}$ car tout début de claquage détruit instantanément la jonction',
-              ],
+                'Une diode Zener de tension $V_Z = 10\\text{ V}$ supporte au plus $500\\text{ mW}$. Son courant inverse maximal vaut ___.',
+              options: ['50 mA', '5 A', '20 mA', '5 mA'],
               correctAnswerIndex: 0,
               explanation:
-                'La puissance dissipée en claquage inverse vaut $P = V_Z |I_Z|$. La condition $P \\le P_{\\max}$ donne $|I_{Z,\\max}| = \\frac{P_{\\max}}{V_Z} = \\frac{0{,}5\\text{ W}}{10\\text{ V}} = 0{,}05\\text{ A} = 50\\text{ mA}$.',
-              hint: 'Divise la puissance maximale $P_{\\max} = 500\\text{ mW}$ par la tension Zener $V_Z = 10\\text{ V}$.',
+                '$|I_{Z,\\max}| = \\frac{P_{\\max}}{V_Z} = \\frac{500\\text{ mW}}{10\\text{ V}} = 50\\text{ mA}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les capacités et le claquage',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_pde_c3_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque phénomène à son explication.',
+              pairs: [
+                { left: 'Capacité de transition', right: 'largeur variable de la zone, en inverse' },
+                { left: 'Capacité de diffusion', right: 'charges stockées, en direct' },
+                { left: 'Effet Zener', right: 'passage par effet tunnel, fort dopage' },
+                { left: 'Avalanche', right: 'ionisation par chocs en chaîne, faible dopage' },
+              ],
+              explanation:
+                'L’effet Zener domine pour les faibles tensions de claquage, l’avalanche pour les tensions plus élevées. Le claquage est réversible si la puissance reste limitée.',
             },
           },
         ],

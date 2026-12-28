@@ -97,18 +97,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En dissertation ou en QCM, rejette toujours l’affirmation selon laquelle « le droit du numérique remplace totalement le droit civil et le droit pénal » : il les complète et les adapte.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle affirmation caractérise le plus exactement la nature juridique du droit du numérique ?',
-              options: [
-                'C’est un droit totalement isolé qui ignore le droit civil et le droit pénal',
-                'C’est un droit transversal qui adapte et complète les règles juridiques classiques face aux mutations technologiques',
-                'C’est un simple manuel technique réservé aux ingénieurs réseau',
-                'C’est un droit non obligatoire fondé uniquement sur la politesse en ligne',
-              ],
-              correctAnswerIndex: 1,
+                'Le droit du numérique emprunte ses règles au droit civil, pénal et commercial : il est dit ___.',
+              options: ['facultatif', 'isolé', 'technique', 'transversal'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le droit du numérique est transversal : il combine les principes du droit civil, pénal, commercial et administratif avec des lois spéciales adaptées aux TIC.',
+                'Il ne remplace pas les autres droits : il les **adapte** aux nouvelles technologies et les complète par des lois spéciales.',
             },
           },
           {
@@ -157,18 +152,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Quatre sources du droit numérique : (1) Lois et règlements, (2) Normes techniques, (3) Jurisprudence, (4) Conventions internationales.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'À quelle source du droit du numérique appartient le protocole de chiffrement HTTPS ou une norme ISO de sécurité informatique ?',
-              options: [
-                'La jurisprudence',
-                'Les normes techniques',
-                'Les lois nationales votées par le Parlement',
-                'Les coutumes familiales',
-              ],
-              correctAnswerIndex: 1,
+                'L’ensemble des décisions des tribunaux s’appelle la jurisprudence.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le protocole HTTPS et les standards ISO sont des normes techniques qui concrétisent les exigences juridiques de sécurité et de confidentialité.',
+                'Attention à ne pas confondre avec une norme ISO, qui est une **norme technique**.',
             },
           },
           {
@@ -183,18 +173,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La jurisprudence adapte en permanence les textes généraux aux cas concrets posés par les plateformes et les nouvelles technologies.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment classe-t-on une décision de justice condamnant une grande plateforme sociale pour non-retrait d’un contenu manifestement illicite ?',
-              options: [
-                'Comme une norme technique ISO',
-                'Comme une source jurisprudentielle (jurisprudence)',
-                'Comme une convention internationale multilatérale',
-                'Comme un décret ministériel',
-              ],
+                'Les décisions des tribunaux, qui montrent comment appliquer la loi, forment la ___.',
+              options: ['coutume', 'jurisprudence', 'doctrine', 'norme'],
               correctAnswerIndex: 1,
               explanation:
-                'Toute décision rendue par un tribunal ou une cour interprétant le droit dans un litige concret relève de la jurisprudence.',
+                'Quand la loi ne dit pas tout, les juges l’interprètent, et leurs décisions guident les affaires suivantes.',
             },
           },
           {
@@ -251,6 +236,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Les normes techniques opérationnalisent les exigences juridiques : leur non-respect peut caractériser un manquement à l’obligation légale de sécurité.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Objet du droit du numérique',
+            stepTitle: 'Retenir : quatre sources du droit',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple à sa source.',
+              pairs: [
+                { left: 'Un texte voté par le Parlement', right: 'loi' },
+                { left: 'La Convention de Budapest', right: 'convention internationale' },
+                { left: 'Le protocole HTTPS', right: 'norme technique' },
+                { left: 'Le jugement d’un tribunal', right: 'jurisprudence' },
+              ],
+              explanation:
+                'Un même litige peut utiliser les quatre : la loi donne la règle, la norme dit comment la respecter, le juge tranche.',
+            },
+          },
         ],
       }),
 
@@ -297,18 +304,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dématérialisation = passage du papier au numérique ; elle exige des garanties juridiques d’identification et d’intégrité pour conserver sa valeur de preuve.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lequel de ces exemples illustre le mieux la spécificité de « dématérialisation » dans l’espace numérique ?',
-              options: [
-                'Un bulletin de salaire ou une facture transmis sous forme de fichier électronique plutôt que sur papier',
-                'Un litige opposant deux États frontaliers sur une rivière',
-                'La livraison d’un colis par camion',
-                'Une conversation orale dans un bureau',
-              ],
-              correctAnswerIndex: 0,
+                'Recevoir sa facture en PDF au lieu du papier est un exemple de ___.',
+              options: ['territorialité', 'modération', 'rétractation', 'dématérialisation'],
+              correctAnswerIndex: 3,
               explanation:
-                'La dématérialisation correspond à la substitution d’un support numérique au support matériel papier.',
+                'Le support papier disparaît. La question juridique devient : comment **prouver** que le document est authentique ?',
             },
           },
           {
@@ -394,18 +396,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Territorialité incertaine = décalage entre un réseau mondial sans frontières et des souverainetés nationales ; réponse = traités internationaux (Budapest, CEDEAO) et critères de rattachement (lieu de la victime/cible).',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle situation illustre précisément la « territorialité incertaine » propre à l’espace numérique ?',
-              options: [
-                'L’achat de pain dans une boulangerie de quartier payé en espèces',
-                'Un litige opposant un éditeur de site basé en Côte d’Ivoire à un hébergeur situé dans un autre pays pour un contenu consulté depuis un troisième État',
-                'La signature manuscrite d’un bail devant notaire local',
-                'L’impression d’un rapport sur une imprimante de bureau',
-              ],
-              correctAnswerIndex: 1,
+                'Le site est dans un pays, le serveur dans un autre et le client dans un troisième : la ___ est incertaine.',
+              options: ['territorialité', 'confidentialité', 'hybridité', 'gratuité'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’éclatement géographique entre éditeur, hébergeur et public dans plusieurs pays crée une incertitude sur la loi applicable et la juridiction compétente.',
+                'Il faut savoir quelle loi s’applique et quel juge est compétent.',
             },
           },
           {
@@ -448,18 +445,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En question de réflexion (« Les actes virtuels ont-ils les mêmes conséquences que dans le monde réel ? »), construis une réponse nuancée en 3 temps : Oui (réputation, cyberfraude) / Nuance (actes purement ludiques) / Synthèse (espace hybride aux frontières brouillées).',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un internaute affirme qu’une injure grave publiée sous pseudonyme sur un réseau social ne peut pas être sanctionnée car elle a lieu dans l’espace virtuel. Quelle est la réponse juridique exacte ?',
-              options: [
-                'Il a raison, les tribunaux ne jugent que les actes commis dans la rue',
-                'Il a tort : les actes posés en ligne produisent des conséquences réelles (atteinte à l’honneur et à la réputation) et engagent pleinement la responsabilité pénale et civile',
-                'Il a raison tant qu’il utilise un pseudonyme inventé',
-                'Seul l’éditeur du smartphone peut être poursuivi',
-              ],
+                'Une insulte publiée sous un faux nom ne peut pas être punie.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’espace numérique est un espace hybride où les atteintes à la réputation, à la vie privée ou au patrimoine produisent des préjudices concrets sanctionnés par la loi.',
+                'Ce qui se passe en ligne a des effets **réels**. Le pseudonyme n’empêche pas la justice de retrouver l’auteur et de le sanctionner.',
             },
           },
           {
@@ -486,6 +478,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Reçu électronique = dématérialisation ; confirmation temps réel = instantanéité ; serveur étranger = territorialité incertaine ; course physique commandée en ligne = hybridité.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'De l’écrit papier au flux numérique',
+            stepTitle: 'Retenir : spécificités du numérique',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la spécificité.',
+              pairs: [
+                { left: 'Une rumeur fait le tour du pays en une heure.', right: 'instantanéité' },
+                { left: 'Un contrat est signé sans papier.', right: 'dématérialisation' },
+                { left: 'On ne sait pas quel juge saisir.', right: 'territorialité incertaine' },
+                { left: 'On commande en ligne, un livreur sonne.', right: 'hybridité' },
+              ],
+              explanation:
+                'Une seule application peut réunir les quatre : c’est ce qui rend le droit du numérique particulier.',
             },
           },
         ],
@@ -533,18 +547,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '450 = Données personnelles ; 451 = Cybercriminalité ; 546 = Transactions électroniques. Retiens ces trois numéros par cœur pour tous les examens.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle association entre numéro de loi ivoirienne et domaine juridique est parfaitement exacte ?',
-              options: [
-                'Loi 2013-450 = Cybercriminalité ; Loi 2013-451 = Données personnelles ; Loi 2013-546 = Droit d’auteur',
-                'Loi 2013-450 = Données personnelles ; Loi 2013-451 = Cybercriminalité ; Loi 2013-546 = Transactions électroniques',
-                'Loi 2013-450 = Télécoms ; Loi 2013-451 = E-commerce ; Loi 2013-546 = Données personnelles',
-                'Les trois lois portent exactement sur le même sujet des fréquences radio',
-              ],
-              correctAnswerIndex: 1,
+                'Un fichier de clients est vendu sans leur accord. En Côte d’Ivoire, l’autorité qui protège les données personnelles est l’___.',
+              options: ['OAPI', 'OMPI', 'ONU', 'ARTCI'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le triptyque de 2013 associe exactement : 2013-450 (données personnelles), 2013-451 (cybercriminalité) et 2013-546 (transactions électroniques).',
+                'L’**ARTCI** applique la loi n° 2013-450 sur les données personnelles. L’OAPI et l’OMPI s’occupent de propriété intellectuelle.',
             },
           },
           {
@@ -587,18 +596,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un cas parle d’une revente illégale de base clients → ARTCI. Si un cas parle d’un piratage de compte ou d’escroquerie en ligne → PLCC. Si un cas parle de redevances musicales/artistiques → BURIDA.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle institution ivoirienne mène les enquêtes techniques de police judiciaire face à un piratage informatique, une usurpation d’identité ou une cyber-escroquerie ?',
-              options: [
-                'Le BURIDA',
-                'La PLCC (Plateforme de Lutte Contre la Cybercriminalité)',
-                'L’OAPI',
-                'La Chambre de Commerce',
-              ],
-              correctAnswerIndex: 1,
+                'Le BURIDA s’occupe du droit d’auteur.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La PLCC est l’organe opérationnel spécialisé dans les enquêtes et la lutte contre les infractions cybercriminelles en Côte d’Ivoire.',
+                'Il défend les auteurs et les artistes. Les enquêtes sur les piratages sont menées par la **PLCC**.',
             },
           },
           {
@@ -639,18 +643,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La donnée personnelle relève de la vie privée : la protéger, c’est défendre la liberté individuelle et la dignité du citoyen dans l’espace numérique.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch1_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quel droit fondamental classique la protection juridique des données à caractère personnel est-elle directement rattachée ?',
-              options: [
-                'Au droit au respect de la vie privée',
-                'Au droit de douane maritime',
-                'Au droit de chasse',
-                'Au droit d’expropriation foncière',
-              ],
-              correctAnswerIndex: 0,
+                'Protéger les données personnelles prolonge un droit plus ancien : le respect de la vie ___.',
+              options: ['publique', 'privée', 'économique', 'associative'],
+              correctAnswerIndex: 1,
               explanation:
-                'La protection des données personnelles constitue la traduction contemporaine du droit fondamental au respect de la vie privée face aux technologies de collecte automatisée.',
+                'Ton adresse, ta santé ou tes messages font partie de ta vie privée, sur papier comme en ligne.',
             },
           },
           {
@@ -677,6 +676,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le piratage de compte (accès frauduleux) et la falsification de données informatiques relèvent de la Loi n° 2013-451 et des enquêtes de la PLCC sous autorité du Procureur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Lois 450, 451 et 546',
+            stepTitle: 'Retenir : lois et institutions',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch1_p3_relier',
+              type: 'match',
+              prompt: 'En Côte d’Ivoire, associe chaque situation au bon texte ou au bon organisme.',
+              pairs: [
+                { left: 'Un compte est piraté.', right: 'loi 2013-451 et PLCC' },
+                { left: 'Un fichier de clients est vendu.', right: 'loi 2013-450 et ARTCI' },
+                { left: 'Une commande en ligne n’arrive pas.', right: 'loi 2013-546' },
+                { left: 'Une chanson est copiée sans accord.', right: 'loi 2016-555 et BURIDA' },
+              ],
+              explanation:
+                'Commence toujours par te demander ce qui est touché : le système, les données, le contrat ou l’œuvre.',
             },
           },
         ],
@@ -741,18 +762,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’usager bénéficie d’une forte protection en tant que consommateur et citoyen, mais répond personnellement des contenus illicites qu’il publie.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la situation où Marie poste une vidéo personnelle sur TikTok, à quelle catégorie d’acteur de l’espace numérique correspond-elle ?',
-              options: [
-                'Une autorité de régulation',
-                'Un usager (individu)',
-                'Un fournisseur d’accès Internet (FAI)',
-                'Un Prestataire de Services de Certification Électronique',
-              ],
-              correctAnswerIndex: 1,
+                'Un élève qui publie une vidéo sur un réseau social est un ___.',
+              options: ['usager', 'hébergeur', 'régulateur', 'fournisseur d’accès'],
+              correctAnswerIndex: 0,
               explanation:
-                'Marie est une personne physique utilisant le service pour publier du contenu : elle relève de la catégorie des usagers.',
+                'Il utilise le service, mais il reste **responsable** de ce qu’il publie.',
             },
           },
           {
@@ -819,18 +835,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'FAI = simple transporteur de trafic ; Hébergeur cloud = prestataire technique de stockage neutre ; aucun des deux n’est responsable a priori des contenus tiers.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le rôle principal d’un prestataire cloud comme Orange CI Cloud, OVH ou Microsoft Azure lorsqu’il loue des serveurs à des sites marchands ?',
-              options: [
-                'Choisir les prix des chaussures vendues sur les sites',
-                'Fournir un service technique de stockage et d’accès (hébergeur) sans intervenir sur le contenu éditorial',
-                'Rédiger les avis clients à la place des acheteurs',
-                'Remplacer la police judiciaire',
-              ],
-              correctAnswerIndex: 1,
+                'Une société qui loue des serveurs pour stocker les sites des autres est un ___.',
+              options: ['éditeur', 'usager', 'régulateur', 'hébergeur'],
+              correctAnswerIndex: 3,
               explanation:
-                'Un fournisseur de cloud ou un datacenter est un hébergeur technique qui met à disposition des ressources de stockage sans contrôle éditorial sur les contenus stockés.',
+                'Elle rend un service **technique** : elle ne choisit pas le contenu des sites.',
             },
           },
           {
@@ -871,18 +882,35 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La qualification juridique (hébergeur vs éditeur) s’apprécie concrètement activité par activité, selon le degré réel de contrôle exercé.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p1_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une plateforme e-commerce prétend dans ses CGU être un « simple hébergeur », mais sélectionne elle-même ses vendeurs, réécrit les fiches produits et fixe les règles de mise en avant. Que fera le juge ?',
-              options: [
-                'Il se contentera automatiquement du mot écrit dans les CGU',
-                'Il requalifiera son activité en rôle actif d’éditeur compte tenu de son contrôle concret sur les contenus et la présentation',
-                'Il déclarera le litige inexistant',
-                'Il condamnera uniquement l’acheteur',
-              ],
+                'Il suffit d’écrire « simple hébergeur » dans ses conditions pour être traité comme un hébergeur.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le juge n’est pas lié par l’étiquette auto-attribuée dans les CGU : il examine concrètement si la plateforme joue un rôle passif (hébergeur) ou actif (éditeur).',
+                'Le juge regarde ce que la plateforme fait **vraiment**. Si elle choisit et met en avant les contenus, elle joue un rôle actif.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Droits et devoirs de l’internaute',
+            stepTitle: 'Retenir : acteurs du numérique',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque acteur à son rôle.',
+              pairs: [
+                { left: 'Fournisseur d’accès', right: 'relier les gens à Internet' },
+                { left: 'Plateforme', right: 'mettre en relation et modérer les contenus' },
+                { left: 'ARTCI', right: 'contrôler, accompagner et sanctionner' },
+                { left: 'E-commerçant', right: 'vendre et livrer ses produits' },
+              ],
+              explanation:
+                'Un même acteur peut avoir deux rôles : une entreprise peut héberger des vendeurs et vendre aussi ses propres produits.',
             },
           },
         ],
@@ -930,18 +958,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’hébergeur n’est pas un censeur préalable : tant qu’il reste techniquement neutre, il n’a pas à contrôler a priori ce que ses clients mettent en ligne.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle proposition définit exactement le statut juridique d’un hébergeur sur Internet ?',
-              options: [
-                'L’acteur qui rédige tous les articles et choisit chaque produit vendu',
-                'L’acteur qui fournit un service technique de stockage ou d’accès à des contenus mis en ligne par des tiers, sans contrôle éditorial a priori',
-                'Le policier chargé d’arrêter les cybercriminels',
-                'Le consommateur qui achète un produit en ligne',
-              ],
-              correctAnswerIndex: 1,
+                'L’hébergeur doit retirer un contenu manifestement illicite dès qu’il en a ___.',
+              options: ['envie', 'besoin', 'connaissance', 'l’idée'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’hébergeur assure une prestation technique neutre de stockage et d’accès sans intervenir sur les contenus produits par des tiers.',
+                'Il n’a pas à tout surveiller à l’avance. Mais une fois **prévenu**, il doit agir vite.',
             },
           },
           {
@@ -1029,18 +1052,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le mot-clé légal exact : agir « PROMPTEMENT » (sans délai injustifié) dès la prise de connaissance.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un hébergeur reçoit une notification précise lui signalant un contenu manifestement illicite (escroquerie avérée) stocké sur ses serveurs, mais décide de ne rien faire. Quelle est la conséquence juridique ?',
-              options: [
-                'Il reste totalement irresponsable quoi qu’il arrive',
-                'Il manque à son obligation d’agir promptement après connaissance effective et engage sa propre responsabilité',
-                'Il devient propriétaire du site frauduleux',
-                'Seul l’acheteur du produit est sanctionné',
-              ],
-              correctAnswerIndex: 1,
+                'Un hébergeur prévenu d’une escroquerie doit agir rapidement.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le régime de responsabilité limitée de l’hébergeur tombe s’il n’agit pas promptement pour retirer ou bloquer un contenu manifestement illicite porté à sa connaissance.',
+                'S’il ne fait rien, il perd sa protection et devient **responsable** à son tour.',
             },
           },
           {
@@ -1055,18 +1073,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur un site marchand classique : le propriétaire de la boutique est l’ÉDITEUR ; la société qui loue les serveurs est l’HÉBERGEUR.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une librairie d’Abidjan exploite sa propre boutique en ligne hébergée sur Microsoft Azure et affiche par erreur un prix trompeur et une fausse description de livre. Qui est juridiquement responsable en tant qu’éditeur ?',
-              options: [
-                'Microsoft Azure uniquement',
-                'La librairie qui exploite la boutique en ligne et maîtrise son contenu éditorial',
-                'L’ARTCI',
-                'L’opérateur télécom du client',
-              ],
-              correctAnswerIndex: 1,
+                'Une boulangerie affiche un prix faux sur son propre site. Le responsable est ___.',
+              options: ['l’hébergeur du site', 'le client', 'l’opérateur mobile', 'la boulangerie'],
+              correctAnswerIndex: 3,
               explanation:
-                'La librairie détermine le contenu et les offres de sa boutique : elle est l’éditeur directement responsable, tandis que Microsoft Azure n’est que l’hébergeur technique.',
+                'Elle choisit ce qui est écrit sur son site : elle en est l’**éditeur**. L’hébergeur ne fait que stocker.',
             },
           },
           {
@@ -1121,6 +1134,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Le datacenter est un hébergeur technique à responsabilité limitée (sous réserve de retrait prompt), tandis que la boutique en ligne propre est un éditeur pleinement et directement responsable.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Stockage neutre et responsabilité limitée',
+            stepTitle: 'Retenir : hébergeur ou éditeur',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Choisir et corriger les textes publiés', right: 'rôle d’éditeur' },
+                { left: 'Stocker sans choisir le contenu', right: 'rôle d’hébergeur' },
+                { left: 'Donner l’adresse IP à la justice', right: 'devoir de coopération' },
+                { left: 'Supprimer vite un contenu signalé', right: 'retrait prompt' },
+              ],
+              explanation:
+                'La question à poser est toujours la même : qui **décide** du contenu ?',
+            },
+          },
         ],
       }),
 
@@ -1166,18 +1201,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Mentions légales obligatoires = Éditeur (raison sociale, adresse, contacts, RCCM) + Hébergeur + Autorité de contrôle (ARTCI).',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel ensemble d’informations doit obligatoirement figurer dans les mentions légales d’un site de vente en ligne en Côte d’Ivoire ?',
-              options: [
-                'Uniquement le prénom du développeur web',
-                'L’identité complète de l’éditeur (raison sociale, adresse, contacts, RCCM), l’identité de l’hébergeur et les coordonnées de l’autorité de contrôle (ex. ARTCI)',
-                'Uniquement le mot de passe administrateur du site',
-                'La liste complète des noms et téléphones de tous les clients',
-              ],
-              correctAnswerIndex: 1,
+                'Le nom de l’entreprise, son adresse et son hébergeur doivent figurer dans les ___.',
+              options: ['avis clients', 'codes sources', 'mentions légales', 'mots-clés'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les mentions légales assurent la transparence en identifiant clairement l’éditeur (avec RCCM), l’hébergeur technique et l’autorité de contrôle compétente.',
+                'Le client doit savoir **qui** est derrière le site. Un site sans mentions légales doit éveiller la méfiance.',
             },
           },
           {
@@ -1246,18 +1276,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le fait d’avoir cliqué sur « J’accepte les CGV » ne rend jamais valable une clause illégale ou abusive !',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un site marchand inscrit dans ses CGV : « En cas de colis perdu ou cassé pendant la livraison, le client ne pourra demander aucun remboursement ». Quelle est la valeur juridique de cette clause ?',
-              options: [
-                'Elle est pleinement valable dès que le client coche la case CGV',
-                'Elle est abusive et réputée non écrite car elle supprime la responsabilité légale impérative du vendeur envers le consommateur',
-                'Elle est valable uniquement les week-ends',
-                'Elle transfère la responsabilité à l’ARTCI',
-              ],
+                'Un vendeur peut écrire valablement : « Aucun remboursement, même si le colis est cassé ».',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une clause qui exonère totalement le e-commerçant de son obligation essentielle de livraison conforme crée un déséquilibre significatif et est nulle (réputée non écrite).',
+                'Cette clause est **abusive** : elle enlève au client un droit essentiel. Elle est considérée comme non écrite.',
             },
           },
           {
@@ -1272,18 +1297,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour être opposables, les CGU/CGV doivent être accessibles avant l’engagement et acceptées activement (case non précochée).',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch2_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle méthode permet à un e-commerçant de rendre ses CGV juridiquement opposables au consommateur ?',
-              options: [
-                'Les envoyer uniquement 6 mois après la livraison',
-                'Les rendre accessibles avant le paiement et recueillir une acceptation active via une case à cocher non précochée',
-                'Les cacher en texte blanc sur fond blanc',
-                'Précocher automatiquement la case à la place du client',
-              ],
-              correctAnswerIndex: 1,
+                'Pour prouver que le client accepte les CGV, la case à cocher doit être ___ au départ.',
+              options: ['déjà cochée', 'cachée', 'obligatoirement rouge', 'vide'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’opposabilité des CGV suppose une mise à disposition préalable claire et une manifestation positive de consentement (case non précochée).',
+                'Le client doit faire un **geste actif**. Une case déjà cochée ne prouve rien.',
             },
           },
           {
@@ -1310,6 +1330,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le principe du consentement libre, spécifique et éclairé (Loi 2013-450) interdit de forcer le partage commercial des données en le cachant dans l’acceptation des CGV.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Carte d’identité du site',
+            stepTitle: 'Retenir : documents d’un site',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque question au document qui y répond.',
+              pairs: [
+                { left: 'Qui a créé ce site ?', right: 'mentions légales' },
+                { left: 'Quel est le délai de livraison ?', right: 'CGV' },
+                { left: 'Peut-on suspendre mon compte ?', right: 'CGU' },
+                { left: 'Que fait-on de mes données ?', right: 'politique de confidentialité' },
+              ],
+              explanation:
+                'CGU : règles d’**utilisation**. CGV : règles de **vente**. L’accord sur les données se demande à part.',
             },
           },
         ],
@@ -1373,18 +1415,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une adresse IP, un numéro de téléphone ou des coordonnées GPS sont des données à caractère personnel dès qu’ils permettent d’identifier indirectement un individu.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les informations suivantes, laquelle constitue une donnée à caractère personnel au sens de la Loi n° 2013-450 ?',
-              options: [
-                'Le taux officiel de TVA en Côte d’Ivoire',
-                'Une adresse IP, une photo, un numéro de téléphone ou une empreinte digitale rattachable à un individu',
-                'La température moyenne annuelle de la ville de Bouaké',
-                'Le prix affiché d’un sac de riz au marché',
-              ],
-              correctAnswerIndex: 1,
+                'Une adresse IP peut être une donnée personnelle.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Toute information permettant d’identifier directement ou indirectement une personne physique (photo, téléphone, adresse IP, biométrie, GPS) est une donnée à caractère personnel.',
+                'Elle permet d’identifier **indirectement** une personne, comme un numéro de téléphone ou une plaque d’immatriculation.',
             },
           },
           {
@@ -1425,18 +1462,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Règle d’or : 1 collecte = 1 finalité précise, explicite et légitime annoncée d’avance ; tout détournement ultérieur est illicite.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une clinique collecte les numéros de téléphone de ses patients uniquement pour confirmer leurs rendez-vous médicaux, puis transmet la liste à une agence immobilière pour du démarchage. Quel principe clé est violé ?',
-              options: [
-                'Le principe de finalité déterminée et légitime (détournement de finalité)',
-                'Le principe de libre concurrence des fréquences',
-                'Le principe du double clic e-commerce',
-                'Le principe d’originalité du droit d’auteur',
-              ],
-              correctAnswerIndex: 0,
+                'Un numéro donné pour une livraison sert ensuite à envoyer des publicités. Le principe de ___ est violé.',
+              options: ['gratuité', 'portabilité', 'territorialité', 'finalité'],
+              correctAnswerIndex: 3,
               explanation:
-                'Réutiliser à des fins commerciales tierces des données collectées pour un suivi médical constitue un détournement manifeste du principe de finalité déterminée.',
+                'Une donnée sert seulement au but **annoncé**. Pour un autre but, il faut demander un nouvel accord.',
             },
           },
           {
@@ -1453,18 +1485,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour tester la proportionnalité d’un champ de formulaire, pose une seule question : « L’entreprise peut-elle rendre le service promis SANS cette information ? » Si oui, le champ ne doit pas être obligatoire.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une application mobile de livraison à Abidjan oblige l’utilisateur à indiquer son ethnie et à activer sa géolocalisation permanente même lorsque l’application est fermée. Quelle irrégularité commet-elle ?',
-              options: [
-                'Aucune, car une application mobile peut tout collecter librement',
-                'Une collecte excessive et disproportionnée portant notamment sur une donnée sensible (ethnie) sans lien avec la livraison',
-                'Une violation du droit des brevets OAPI',
-                'Uniquement un problème de design graphique',
-              ],
-              correctAnswerIndex: 1,
+                'Demander sa religion à un client qui commande une pizza est une collecte ___.',
+              options: ['nécessaire', 'anonyme', 'transparente', 'excessive'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’ethnie et le suivi GPS permanent ne sont aucunement nécessaires pour livrer une commande : cela viole le principe de proportionnalité et la protection des données sensibles.',
+                'C’est le principe de **proportionnalité** : on demande seulement ce qui est utile au service. La religion est, en plus, une donnée sensible.',
             },
           },
           {
@@ -1517,6 +1544,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le principe de transparence impose d’informer précisément l’usager sur les destinataires de ses données et les finalités de chaque transmission.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Identification directe et indirecte',
+            stepTitle: 'Retenir : principes de protection',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque règle au principe.',
+              pairs: [
+                { left: 'Dire clairement à qui vont les données', right: 'transparence' },
+                { left: 'Ne demander que le nécessaire', right: 'proportionnalité' },
+                { left: 'Obtenir un accord libre et actif', right: 'consentement' },
+                { left: 'Annoncer un but précis et s’y tenir', right: 'finalité' },
+              ],
+              explanation:
+                'Le cinquième grand principe est la **licéité** : la collecte doit être loyale et permise par la loi.',
             },
           },
         ],
@@ -1579,18 +1628,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Savoir nommer le droit exact (accès, rectification, effacement, opposition) fait toute la différence dans la rédaction d’une analyse juridique.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un client demande à une boutique en ligne de lui fournir la liste exacte des données personnelles qu’elle stocke dans son profil. Quel droit exerce-t-il ?',
-              options: [
-                'Le droit d’accès',
-                'Le droit au cybersquatting',
-                'Le droit de licence copyleft',
-                'Le droit d’interconnexion télécom',
-              ],
-              correctAnswerIndex: 0,
+                'Demander à une entreprise une copie de tout ce qu’elle sait sur soi, c’est exercer son droit ___.',
+              options: ['d’auteur', 'd’accès', 'de vote', 'de grève'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le droit d’accès permet à toute personne d’obtenir confirmation qu’un organisme traite ses données et d’en recevoir une copie compréhensible.',
+                'Ensuite seulement, on peut demander de corriger (rectification) ou de supprimer (effacement).',
             },
           },
           {
@@ -1631,18 +1675,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le droit à l’effacement s’applique dès que la finalité est atteinte ou le consentement retiré, sauf obligation légale expresse de conservation (fiscale/judiciaire).',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans quel cas un responsable de traitement peut-il légitimement refuser l’effacement immédiat d’une facture contenant le nom d’un ancien client ?',
-              options: [
-                'Parce qu’il aime conserver toutes ses données à vie',
-                'Parce qu’une obligation légale (comptable ou fiscale) lui impose de conserver les factures pendant une durée déterminée',
-                'Parce que le droit à l’effacement n’existe pas en Côte d’Ivoire',
-                'Parce qu’il souhaite revendre la facture à un courtier marketing',
-              ],
+                'Une entreprise doit toujours tout effacer dès qu’un client le demande.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une obligation légale impérative (conservation comptable/fiscale ou constatation de droits en justice) constitue une limite légitime à l’effacement immédiat.',
+                'Elle peut garder ce que la **loi** l’oblige à conserver, comme les factures pour la comptabilité.',
             },
           },
           {
@@ -1657,18 +1696,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Contre la prospection commerciale, le droit d’opposition s’exerce à tout moment, sans avoir à se justifier et sans frais.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un usager souhaite ne plus recevoir d’offres promotionnelles par SMS d’une enseigne chez qui il a acheté un produit. Doit-il fournir un motif grave pour exercer son droit d’opposition ?',
-              options: [
-                'Oui, il doit produire un certificat médical devant un juge',
-                'Non, en matière de prospection commerciale le droit d’opposition est absolu, gratuit et sans obligation de justification',
-                'Oui, il doit payer des frais de dossier à l’enseigne',
-                'Non, car il doit simplement changer de numéro de téléphone',
-              ],
-              correctAnswerIndex: 1,
+                'Pour ne plus recevoir de publicités par SMS, on utilise son droit d’ ___ , sans avoir à se justifier.',
+              options: ['accès', 'expropriation', 'édition', 'opposition'],
+              correctAnswerIndex: 3,
               explanation:
-                'La prospection commerciale fait l’objet d’un droit d’opposition absolu et gratuit qui s’impose immédiatement au professionnel.',
+                'C’est gratuit et immédiat : l’entreprise doit arrêter ses messages publicitaires.',
             },
           },
           {
@@ -1721,6 +1755,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Minimiser les champs, supprimer les cases précochées et informer clairement l’utilisateur met directement le formulaire en conformité avec les 5 principes de la Loi 2013-450.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Vue d’ensemble des droits DCP',
+            stepTitle: 'Retenir : droits sur ses données',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque demande au droit utilisé.',
+              pairs: [
+                { left: '« Montrez-moi mes données. »', right: 'droit d’accès' },
+                { left: '« Mon adresse est fausse, changez-la. »', right: 'droit de rectification' },
+                { left: '« Supprimez mon ancien compte. »', right: 'droit à l’effacement' },
+                { left: '« Arrêtez vos publicités. »', right: 'droit d’opposition' },
+              ],
+              explanation:
+                'Fais toujours ta demande par écrit. Sans réponse, tu peux saisir l’autorité de protection des données.',
             },
           },
         ],
@@ -1862,18 +1918,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Chaîne ARTCI : Plainte/Contrôle → Enquête technique → Mise en demeure → Sanction administrative (suspension/amende) → Procureur si infraction pénale.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle étape intermédiaire l’ARTCI utilise-t-elle généralement après constatation d’un manquement pour enjoindre une entreprise de corriger sa pratique dans un délai précis ?',
-              options: [
-                'La mise en demeure',
-                'La condamnation immédiate à la prison à vie',
-                'La confiscation du bâtiment par la mairie',
-                'La suppression de tous les comptes bancaires des clients',
-              ],
-              correctAnswerIndex: 0,
+                'Avant de sanctionner, l’ARTCI ordonne souvent à l’entreprise de se corriger dans un délai : c’est la mise en ___.',
+              options: ['vente', 'demeure', 'examen', 'page'],
+              correctAnswerIndex: 1,
               explanation:
-                'La mise en demeure est l’acte par lequel l’ARTCI ordonne formellement à un responsable de traitement de se mettre en conformité dans un délai déterminé avant sanctions plus lourdes.',
+                'Si l’entreprise obéit à temps, l’affaire peut s’arrêter là. Sinon, une sanction suit.',
             },
           },
           {
@@ -1888,18 +1939,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dissimuler une fuite de données est une faute aggravante : le responsable doit notifier l’ARTCI dans les plus brefs délais et sécuriser le système.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que doit faire un responsable de traitement lorsqu’il découvre qu’une intrusion informatique a entraîné la fuite de sa base de données clients ?',
-              options: [
-                'Cacher totalement l’incident pour protéger son image commerciale',
-                'Notifier la violation de données à l’ARTCI dans les plus brefs délais et déployer des mesures correctives de sécurité',
-                'Accuser publiquement ses clients sans vérifier ses serveurs',
-                'Attendre la fin de l’année fiscale pour en parler',
-              ],
-              correctAnswerIndex: 1,
+                'Après une fuite de données, l’entreprise doit ___ l’ARTCI dans les plus brefs délais.',
+              options: ['éviter', 'payer', 'remplacer', 'prévenir'],
+              correctAnswerIndex: 3,
               explanation:
-                'Les responsables de traitement ont l’obligation légale de notifier toute violation de données à l’ARTCI dans les plus brefs délais afin de limiter les dommages pour les citoyens.',
+                'C’est une obligation. Cacher la fuite aggrave la faute et empêche les victimes de se protéger.',
             },
           },
           {
@@ -1940,18 +1986,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'ARTCI = sanctions administratives (suspension, retrait, amende administrative) ; Tribunal = prison, amende pénale et dommages-intérêts aux victimes.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch3_p3_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi ces sanctions, laquelle l’ARTCI ne peut-elle JAMAIS prononcer elle-même directement ?',
-              options: [
-                'Une mise en demeure de mettre le traitement en conformité',
-                'La suspension d’un traitement illicite de données',
-                'Une peine d’emprisonnement ferme contre le dirigeant de l’entreprise',
-                'Un avertissement administratif',
-              ],
-              correctAnswerIndex: 2,
+                'L’ARTCI peut envoyer un dirigeant en prison.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’ARTCI est une autorité administrative indépendante : seule une juridiction pénale peut prononcer une peine privative de liberté (emprisonnement).',
+                'Seul un **tribunal** peut prononcer une peine de prison. L’ARTCI prononce des sanctions administratives : avertissement, amende, suspension.',
             },
           },
           {
@@ -1978,6 +2019,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Les coordonnées GPS sont des données personnelles protégées : leur collecte clandestine viole la Loi n° 2013-450 et autorise l’ARTCI à suspendre le traitement et sanctionner l’opérateur.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Autorité spécialisée',
+            stepTitle: 'Retenir : action de l’ARTCI',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque étape à ce qui se passe.',
+              pairs: [
+                { left: 'Plainte', right: 'une personne signale un problème' },
+                { left: 'Enquête', right: 'l’autorité vérifie les faits' },
+                { left: 'Mise en demeure', right: 'l’entreprise doit corriger dans un délai' },
+                { left: 'Sanction', right: 'amende ou suspension du traitement' },
+              ],
+              explanation:
+                'L’ARTCI a aussi un rôle d’information : elle aide les entreprises à respecter la loi avant qu’il y ait un problème.',
             },
           },
         ],
@@ -2041,18 +2104,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La cybersécurité est une obligation juridique (et pas uniquement un choix technique) : l’absence de pare-feu ou de sauvegardes constitue une négligence fautive.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un hôpital perd les dossiers médicaux de ses patients lors d’une attaque informatique parce qu’il n’avait mis en place ni pare-feu ni sauvegardes régulières. Quelle analyse juridique s’impose ?',
-              options: [
-                'Aucune responsabilité n’est engagée car la sécurité informatique est purement facultative',
-                'La responsabilité de l’établissement est engagée pour manquement à son obligation légale de sécurité des systèmes d’information et des données',
-                'Seuls les patients sont responsables de ne pas avoir gardé de copie papier',
-                'Le problème relève uniquement du droit d’auteur',
-              ],
+                'Un hôpital piraté n’est jamais responsable, puisqu’il est lui-même victime.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’absence de mesures élémentaires (pare-feu, sauvegardes) caractérise un manquement à l’obligation légale de sécurité prévue par la Loi n° 2013-450.',
+                'Il doit **protéger** ses données. Sans pare-feu ni sauvegarde, il a manqué à son obligation de sécurité.',
             },
           },
           {
@@ -2098,18 +2156,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'CIA = Confidentialité (accès réservé) + Intégrité (données non modifiées) + Disponibilité (accès maintenu face aux pannes et attaques).',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lorsqu’un rançongiciel chiffre les serveurs d’une entreprise et empêche tout le personnel d’accéder aux fichiers de travail pendant une semaine, quel pilier du triptyque CIA est le plus directement frappé ?',
-              options: [
-                'La Disponibilité (A — Availability)',
-                'Uniquement le droit de rétractation',
-                'La portabilité commerciale',
-                'L’originalité artistique',
-              ],
-              correctAnswerIndex: 0,
+                'Un pirate change le montant d’une facture enregistrée : il atteint l’ ___ des données.',
+              options: ['disponibilité', 'originalité', 'intégrité', 'interopérabilité'],
+              correctAnswerIndex: 2,
               explanation:
-                'Rendre les systèmes et données inaccessibles aux utilisateurs légitimes porte directement atteinte au pilier Disponibilité (A) du triptyque CIA.',
+                '**Confidentialité** : seules les bonnes personnes lisent. **Intégrité** : rien n’est modifié. **Disponibilité** : on y accède quand il faut.',
             },
           },
           {
@@ -2204,18 +2257,35 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une sauvegarde non testée n’est pas une sauvegarde : la résilience légale et technique repose sur des copies sécurisées, isolées et vérifiées, plus des audits périodiques.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi les bonnes pratiques de cybersécurité exigent-elles des sauvegardes régulières, isolées et testées couplées à un audit annuel ?',
-              options: [
-                'Pour augmenter artificiellement la consommation électrique des serveurs',
-                'Pour garantir concrètement la disponibilité et l’intégrité des données en cas de panne ou d’attaque (ex. rançongiciel) et détecter les failles en amont',
-                'Pour rendre les mots de passe publics',
-                'Pour éviter d’avoir à déclarer l’entreprise au RCCM',
-              ],
-              correctAnswerIndex: 1,
+                'Contre un rançongiciel, la meilleure protection est une ___ régulière, isolée et testée.',
+              options: ['publicité', 'facture', 'sauvegarde', 'traduction'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les sauvegardes testées garantissent la continuité d’activité (Disponibilité) et l’audit annuel permet de corriger proactivement les vulnérabilités avant un sinistre.',
+                'On peut alors retrouver ses fichiers sans payer. « Testée » veut dire qu’on a vérifié qu’elle fonctionne.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Obligation légale de cybersécurité',
+            stepTitle: 'Retenir : sécurité au quotidien',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque mesure à son but.',
+              pairs: [
+                { left: 'Double authentification', right: 'bloquer celui qui a volé le mot de passe' },
+                { left: 'Mises à jour', right: 'corriger les failles connues' },
+                { left: 'Sauvegardes', right: 'récupérer les données perdues' },
+                { left: 'Formation du personnel', right: 'reconnaître les messages piégés' },
+              ],
+              explanation:
+                'La technique ne suffit pas : beaucoup d’attaques commencent par une personne qui clique trop vite.',
             },
           },
         ],
@@ -2263,18 +2333,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens l’opposition en deux verbes : Civil = RÉPARER le préjudice (dommages-intérêts) ; Pénal = PUNIR l’infraction (prison/amende).',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la différence essentielle entre la responsabilité civile et la responsabilité pénale en droit du numérique ?',
-              options: [
-                'La responsabilité civile punit par la prison tandis que la responsabilité pénale verse des dommages-intérêts',
-                'La responsabilité civile vise à réparer un dommage subi par une victime (dommages-intérêts), tandis que la responsabilité pénale vise à punir l’auteur d’une infraction (amende, emprisonnement)',
-                'La responsabilité pénale s’applique uniquement aux entreprises et jamais aux individus',
-                'Il n’existe aucune différence entre les deux',
-              ],
-              correctAnswerIndex: 1,
+                'La responsabilité civile sert à ___ le dommage subi par la victime.',
+              options: ['cacher', 'punir', 'aggraver', 'réparer'],
+              correctAnswerIndex: 3,
               explanation:
-                'La responsabilité civile a une fonction réparatrice (indemniser la victime), alors que la responsabilité pénale a une fonction répressive et dissuasive (sanctionner l’infraction).',
+                'Elle donne lieu à des **dommages-intérêts**. La responsabilité **pénale**, elle, punit : amende ou prison.',
             },
           },
           {
@@ -2304,18 +2369,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Même le simple fait d’entrer sans autorisation dans un système informatique (Art. 25), sans rien modifier ni voler, est DÉJÀ une infraction pénale punie par la Loi n° 2013-451.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un curieux contourne le mot de passe du réseau privé d’une entreprise pour « regarder les fichiers par curiosité », sans rien supprimer ni copier. A-t-il commis une infraction ?',
-              options: [
-                'Non, car il n’a rien effacé ni volé',
-                'Oui, il a commis le délit d’accès frauduleux à un système d’information (Art. 25 de la Loi n° 2013-451)',
-                'Non, tant qu’il reste connecté moins de cinq minutes',
-                'Oui, uniquement s’il est majeur depuis plus de 10 ans',
-              ],
-              correctAnswerIndex: 1,
+                'Entrer sans autorisation dans un ordinateur est une infraction, même si l’on ne prend rien.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’article 25 de la Loi n° 2013-451 réprime le simple fait d’accéder ou de se maintenir frauduleusement dans un système d’information, indépendamment de toute destruction ultérieure.',
+                'L’**accès frauduleux** est puni à lui seul, même par simple curiosité et sans rien effacer.',
             },
           },
           {
@@ -2356,18 +2416,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’usurpation d’identité numérique (faux compte au nom d’autrui pour nuire ou escroquer) est un délit pénal sévèrement réprimé par la Loi n° 2013-451.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un individu crée un faux compte WhatsApp utilisant la photo et le nom d’un directeur d’entreprise pour demander à ses collaborateurs d’effectuer un transfert Mobile Money d’urgence. De quelles infractions s’agit-il ?',
-              options: [
-                'D’une simple plaisanterie protégée par la liberté d’expression',
-                'D’usurpation d’identité numérique et de tentative ou d’escroquerie informatique réprimées par la Loi n° 2013-451',
-                'D’un exercice légitime du droit à la portabilité',
-                'D’un litige relevant uniquement du BURIDA',
-              ],
-              correctAnswerIndex: 1,
+                'Créer un faux compte au nom d’une autre personne est une ___ d’identité.',
+              options: ['vérification', 'protection', 'usurpation', 'carte'],
+              correctAnswerIndex: 2,
               explanation:
-                'Utiliser l’identité et la photo d’autrui en ligne pour tromper ses proches et extorquer des fonds cumule usurpation d’identité numérique et escroquerie informatique.',
+                'Si le faux compte sert à demander de l’argent, une **escroquerie** s’ajoute à l’usurpation.',
             },
           },
           {
@@ -2448,6 +2503,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Il s’agit d’une tentative classique de phishing : ne jamais cliquer ni livrer ses codes secrets, vérifier directement sur les canaux officiels et signaler l’arnaque.',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Réparer vs Punir',
+            stepTitle: 'Retenir : responsabilités',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Un salarié vend le fichier des clients. Associe chaque conséquence à la responsabilité.',
+              pairs: [
+                { left: 'Il est licencié.', right: 'disciplinaire' },
+                { left: 'Il va devant le juge et reçoit une amende.', right: 'pénale' },
+                { left: 'Il indemnise les clients lésés.', right: 'civile' },
+                { left: 'L’entreprise est sanctionnée par l’ARTCI.', right: 'administrative' },
+              ],
+              explanation:
+                'Ces responsabilités peuvent se **cumuler** pour un même fait, car elles n’ont pas le même but.',
+            },
+          },
         ],
       }),
 
@@ -2493,18 +2570,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En vertu de la Loi n° 2013-546, un contrat conclu par voie électronique a exactement la même force obligatoire qu’un contrat signé sur papier.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle loi ivoirienne consacre la validité juridique des contrats conclus en ligne et l’équivalence entre écrit électronique et écrit papier ?',
-              options: [
-                'La Loi n° 2013-546 du 30 juillet 2013 relative aux transactions électroniques',
-                'La Loi n° 2013-451 sur la cybercriminalité uniquement',
-                'La Loi n° 2016-555 sur le droit d’auteur',
-                'Aucune loi, seuls les contrats papier sont valables',
-              ],
-              correctAnswerIndex: 0,
+                'Un contrat conclu sur Internet a moins de valeur qu’un contrat papier.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La Loi n° 2013-546 encadre les transactions électroniques, le commerce en ligne et l’équivalence probante de l’écrit et de la signature électroniques.',
+                'La loi n° 2013-546 donne à l’écrit électronique la **même valeur** que le papier, si l’on peut identifier l’auteur et garantir que le texte n’a pas changé.',
             },
           },
           {
@@ -2519,18 +2591,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le délai légal de rétractation en e-commerce est de 7 jours à compter de la réception du bien (ou de la conclusion du contrat de service).',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le délai légal de principe du droit de rétractation dont dispose un cyberconsommateur correctement informé en Côte d’Ivoire ?',
-              options: [
-                '24 heures uniquement',
-                '7 jours à compter de la réception du bien ou de la conclusion du contrat de service',
-                '6 mois systématiquement',
-                'Aucun délai de rétractation n’existe en ligne',
-              ],
-              correctAnswerIndex: 1,
+                'En Côte d’Ivoire, le client bien informé a ___ jours pour se rétracter après la réception de son achat en ligne.',
+              options: ['7', '1', '90', '365'],
+              correctAnswerIndex: 0,
               explanation:
-                'Lorsque le vendeur respecte son obligation d’information, le délai légal de rétractation est de 7 jours à compter de la réception du bien ou de la conclusion du contrat de service.',
+                'Il n’a pas à donner de raison. Si le vendeur a oublié de l’informer, le délai passe à 30 jours.',
             },
           },
           {
@@ -2599,18 +2666,13 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un contrat en ligne régulièrement formé comporte : information préalable → 1er clic → vérification/correction → 2nd clic → accusé de réception.',
             exercise: {
               id: 'lmd_entd_l1_intro_droit_num_ch4_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Après le second clic de confirmation définitive d’une commande par le consommateur, quelle obligation immédiate pèse sur le vendeur en ligne ?',
-              options: [
-                'Effacer toute trace de la commande',
-                'Adresser sans délai un accusé de réception électronique confirmant la commande',
-                'Doubler les frais de livraison sans prévenir',
-                'Publier le numéro bancaire du client sur la page d’accueil',
-              ],
-              correctAnswerIndex: 1,
+                'Après la commande, le vendeur doit envoyer sans délai un ___.',
+              options: ['nouveau contrat', 'questionnaire', 'code source', 'accusé de réception'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le vendeur doit accuser réception de la commande sans délai injustifié par voie électronique afin de fournir au consommateur la preuve de son engagement.',
+                'C’est la **preuve** de la commande. Garde-le jusqu’à la livraison, avec le reçu de paiement.',
             },
           },
           {
@@ -2639,6 +2701,28 @@ export const INTRO_DROIT_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Ce cas transversal mobilise simultanément les trois lois fondatrices de 2013 : transactions électroniques (546), protection des données personnelles (450) et cybercriminalité (451).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Force obligatoire du contrat en ligne',
+            stepTitle: 'Retenir : droit de rétractation',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_droit_num_ch4_p3_relier',
+              type: 'match',
+              prompt: 'En Côte d’Ivoire, associe chaque achat en ligne à la règle.',
+              pairs: [
+                { left: 'Des chaussures de série, client informé', right: '7 jours pour se rétracter' },
+                { left: 'Un sac, client non informé de son droit', right: '30 jours pour se rétracter' },
+                { left: 'Une robe cousue sur mesure', right: 'pas de rétractation : bien personnalisé' },
+                { left: 'Des yaourts frais', right: 'pas de rétractation : produit périssable' },
+              ],
+              explanation:
+                'Les contenus numériques déjà téléchargés sont la troisième exception : on ne peut pas les « rendre ».',
             },
           },
         ],

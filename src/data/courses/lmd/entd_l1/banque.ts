@@ -84,18 +84,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour ne jamais confondre : *bankiz* désignait la table en bois du changeur, d’où vient aussi « banqueroute » (table rompue en cas de faillite).',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En quelle année et dans quelle ville a été créée la première banque au sens moderne du terme, accompagnant l’essor des lettres de change ?',
-              options: [
-                'En 1151 à Venise',
-                'En 1789 à Paris',
-                'En 1492 à Londres',
-                'En 1929 à New York',
-              ],
-              correctAnswerIndex: 0,
+                'La première banque au sens moderne est née en 1151 à ___.',
+              options: ['New York', 'Venise', 'Londres', 'Paris'],
+              correctAnswerIndex: 1,
               explanation:
-                'À partir du XIe siècle, les banquiers italiens structurent le commerce européen et créent la première banque au sens moderne à Venise en 1151.',
+                'Les marchands italiens voulaient éviter de voyager avec de l’or : ils utilisaient des **lettres de change**.',
             },
           },
           {
@@ -211,18 +206,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens les 4 piliers de l’activité bancaire : (1) Création monétaire, (2) Moyens de paiement, (3) Gestion des risques, (4) Conseil.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment la diversification d’un portefeuille de crédits contribue-t-elle à la fonction bancaire de gestion des risques ?',
-              options: [
-                'Elle supprime l’obligation de vérifier la solvabilité des emprunteurs',
-                'Elle mutualise le risque de défaut sur de nombreux secteurs et emprunteurs plutôt que de tout concentrer sur un seul client',
-                'Elle permet à la banque de ne plus constituer de fonds propres',
-                'Elle garantit un taux d’intérêt nul sur tous les prêts accordés',
-              ],
-              correctAnswerIndex: 1,
+                'Prêter à beaucoup de clients différents permet de ___ les risques.',
+              options: ['mutualiser', 'cacher', 'doubler', 'facturer'],
+              correctAnswerIndex: 0,
               explanation:
-                'En diversifiant ses crédits entre ménages, PME et secteurs variés, la banque mutualise les risques et évite qu’une défaillance isolée ne la mette en péril.',
+                'Si un client ne rembourse pas, les autres compensent. Tout prêter à un seul client serait dangereux.',
             },
           },
           {
@@ -241,18 +231,35 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une fintech qui ne collecte pas de dépôts du public ou n’accorde pas de crédits en propre n’est pas juridiquement une banque dans l’UEMOA.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p1_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une start-up propose une application permettant d’acheter du crédit téléphonique et de payer des factures CIE/SODECI via un porte-monnaie électronique, sans accorder de prêts. Peut-elle être qualifiée de banque selon la loi UEMOA ?',
-              options: [
-                'Oui, dès qu’elle dépasse 10 000 téléchargements',
-                'Oui, car la facturation en ligne constitue une opération de crédit',
-                'Non, car elle n’effectue pas d’opérations de crédit ni de réception de dépôts bancaires classiques',
-                'Oui, à condition d’avoir un site web sécurisé en HTTPS',
-              ],
-              correctAnswerIndex: 2,
+                'Une application qui permet seulement de payer ses factures n’est pas une banque.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La qualification de banque requiert cumulativement réception de fonds du public, opérations de crédit et gestion de moyens de paiement.',
+                'Une banque fait habituellement **trois** choses : recevoir des fonds du public, accorder des crédits et gérer des moyens de paiement.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : fonctions de la banque',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la fonction.',
+              pairs: [
+                { left: 'Garder l’argent d’un commerçant', right: 'réception de fonds du public' },
+                { left: 'Prêter pour acheter une machine', right: 'opération de crédit' },
+                { left: 'Fournir une carte et exécuter un virement', right: 'gestion des moyens de paiement' },
+                { left: 'Étudier la capacité de remboursement', right: 'gestion des risques' },
+              ],
+              explanation:
+                'Après la crise de 1929, on a séparé banques de dépôts et banques d’affaires pour protéger l’épargne.',
             },
           },
         ],
@@ -310,18 +317,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la finance **indirecte**, l’épargnant détient une créance sur la banque, et non directement sur l’emprunteur final.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Qu’est-ce qui distingue fondamentalement l’intermédiation bancaire (finance indirecte) du marché financier (finance directe) ?',
-              options: [
-                'Sur le marché financier, seules les banques centrales peuvent emprunter',
-                'Dans l’intermédiation bancaire, la banque collecte les dépôts et assume à son propre bilan le risque des crédits accordés',
-                'L’intermédiation bancaire interdit toute rémunération des épargnants',
-                'Les marchés financiers sont réservés aux paiements en espèces',
-              ],
-              correctAnswerIndex: 1,
+                'Quand la banque se place entre l’épargnant et l’emprunteur, la finance est dite ___.',
+              options: ['indirecte', 'directe', 'gratuite', 'publique'],
+              correctAnswerIndex: 0,
               explanation:
-                'Contrairement aux marchés où prêteur et emprunteur traitent directement via des titres, la banque s’interpose en transformant les dépôts collectés en crédits portés à son bilan.',
+                'En finance **directe**, l’entreprise vend elle-même ses titres aux épargnants sur un marché.',
             },
           },
           {
@@ -370,18 +372,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La **sélection adverse** survient **avant** la signature du contrat (*ex ante*) : le prix élevé chasse les bons clients et attire les profils les plus risqués.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi une banque évite-t-elle souvent de monter indéfiniment son taux d’intérêt face à une forte demande de crédit, selon le phénomène de sélection adverse ?',
-              options: [
-                'Parce que la loi interdit tout taux d’intérêt supérieur à 1 %',
-                'Parce qu’un taux trop élevé décourage les emprunteurs fiables et n’attire plus que les projets très risqués',
-                'Parce que les intérêts perçus ne figurent jamais dans le PNB',
-                'Parce qu’une hausse de taux supprime automatiquement les dépôts à vue',
-              ],
+                'Plus une banque augmente son taux, plus elle attire de bons emprunteurs.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La sélection adverse (anti-sélection) explique qu’au-delà d’un certain seuil, hausser le taux chasse les bons emprunteurs et dégrade la qualité du portefeuille.',
+                'C’est l’inverse : les clients prudents renoncent, les plus **risqués** restent. C’est la sélection adverse.',
             },
           },
           {
@@ -443,18 +440,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce chronologique : **S**élection adverse = **S**ignature pas encore faite (*ex ante*) ; **A**léa moral = **A**rgent déjà versé (*ex post*).',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un entrepreneur obtient un prêt pour moderniser sa boulangerie, mais utilise la moitié des fonds pour spéculer sur des marchandises sans en informer sa banque. De quel phénomène s’agit-il ?',
-              options: [
-                'D’un effet multiplicateur monétaire',
-                'D’un aléa moral (asymétrie d’information ex post)',
-                'D’une politique monétaire restrictive',
-                'D’une transformation des échéances',
-              ],
-              correctAnswerIndex: 1,
+                'Un client utilise son prêt pour autre chose que le projet annoncé. C’est un ___ moral.',
+              options: ['aléa', 'contrat', 'soutien', 'dommage'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le détournement de l’usage des fonds après la signature et le déblocage du crédit caractérise l’aléa moral (*ex post*).',
+                'L’**aléa moral** arrive **après** la signature. La sélection adverse, elle, arrive **avant**.',
             },
           },
           {
@@ -518,6 +510,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Le décaissement direct au fournisseur empêche tout détournement des fonds après l’accord de prêt (lutte contre l’aléa moral).',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : se protéger des risques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque outil à son utilité.',
+              pairs: [
+                { left: 'Scoring', right: 'noter le risque d’un client avant le prêt' },
+                { left: 'BIC', right: 'voir ses dettes et ses incidents passés' },
+                { left: 'Hypothèque', right: 'récupérer de l’argent s’il ne paie pas' },
+                { left: 'Payer directement le fournisseur', right: 'empêcher de détourner le prêt' },
+              ],
+              explanation:
+                'La banque agit donc à deux moments : avant le prêt pour bien choisir, après le prêt pour bien suivre.',
+            },
+          },
         ],
       }),
 
@@ -575,18 +589,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La BCEAO ne reçoit pas les dépôts des particuliers : c’est la « banque des banques » chargée de la stabilité monétaire et financière de l’UEMOA.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle mission relève exclusivement de la Banque Centrale (BCEAO) et non des banques commerciales ?',
-              options: [
-                'Ouvrir des comptes chèques pour les étudiants et commerçants',
-                'Accorder des découverts aux PME locales',
-                'Détenir le monopole d’émission de la monnaie fiduciaire et fixer les taux directeurs',
-                'Commercialiser des cartes de débit Visa',
-              ],
-              correctAnswerIndex: 2,
+                'Dans l’UEMOA, seule la ___ peut émettre les billets.',
+              options: ['BCEAO', 'BOAD', 'BNI', 'SGCI'],
+              correctAnswerIndex: 0,
               explanation:
-                'La BCEAO détient le monopole d’émission du franc CFA, conduit la politique monétaire (taux directeurs, réserves obligatoires) et agit comme banque des banques.',
+                'C’est le monopole d’émission. Elle fixe aussi les **taux directeurs** et surveille la monnaie.',
             },
           },
           {
@@ -635,18 +644,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La **BOAD** (échelle UEMOA) et la **BAD** (échelle continentale) financent les infrastructures et projets structurants à long terme ; la **BNI** joue un rôle clé de banque d’investissement et de développement en Côte d’Ivoire.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la vocation principale d’une banque de développement telle que la BOAD ou la BAD ?',
-              options: [
-                'Gérer les découverts à court terme des cartes bancaires étudiantes',
-                'Financer à long terme les infrastructures et projets structurants stratégiques pour la croissance',
-                'Remplacer la BCEAO pour l’impression des billets de banque',
-                'Spéculer à très court terme sur les cryptomonnaies',
-              ],
-              correctAnswerIndex: 1,
+                'Construire un barrage se finance surtout auprès d’une banque de ___.',
+              options: ['détail', 'quartier', 'développement', 'dépôt'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les banques de développement (BOAD, BAD) apportent des financements longs et concessionnels aux projets d’infrastructure, d’énergie, d’agriculture et d’intégration économique.',
+                'La BOAD et la BAD prêtent sur une **longue durée** pour les routes, l’énergie ou l’agriculture.',
             },
           },
           {
@@ -665,18 +669,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les **SFD** complètent le secteur bancaire en offrant micro-épargne et microcrédits de proximité au secteur informel et rural.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch1_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel avantage majeur les Systèmes Financiers Décentralisés (SFD) apportent-ils par rapport aux banques commerciales traditionnelles ?',
-              options: [
-                'L’émission de monnaie fiduciaire nationale',
-                'Un accès de proximité au microcrédit et à la micro-épargne pour les travailleurs informels et ruraux sans garanties classiques',
-                'L’exemption totale de tout contrôle réglementaire dans l’UEMOA',
-                'La cotation directe des PME sur les marchés internationaux',
-              ],
-              correctAnswerIndex: 1,
+                'Un SFD prête surtout de petites sommes à des artisans ou à des commerçantes.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les SFD adaptent montants, garanties (caution solidaire) et proximité géographique pour inclure les populations non bancarisées.',
+                'Un SFD fait de la **microfinance** : petits crédits et petite épargne, souvent dans les zones rurales.',
             },
           },
           {
@@ -765,6 +764,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'La BCEAO est la banque centrale, la BOAD est la banque régionale de développement, la BNI est la Banque Nationale d’Investissement, la SGCI est une banque commerciale et Djamo une néobanque.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : à chaque besoin son établissement',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin à l’établissement adapté.',
+              pairs: [
+                { left: 'Ouvrir un compte pour son salaire', right: 'banque commerciale' },
+                { left: 'Entrer en bourse', right: 'banque d’investissement' },
+                { left: 'Emprunter 100 000 FCFA pour son étal', right: 'SFD' },
+                { left: 'Gérer sa carte depuis son téléphone', right: 'néobanque' },
+              ],
+              explanation:
+                'Au-dessus de tous, la banque centrale : elle est la banque des banques.',
+            },
+          },
         ],
       }),
     ],
@@ -839,18 +860,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Plus un dépôt est **bloqué dans le temps** (DAT), plus la banque dispose de visibilité et offre une **rémunération élevée**.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle caractéristique distingue principalement un Dépôt à Terme (DAT) d’un Dépôt à Vue (compte courant) ?',
-              options: [
-                'Le DAT permet d’émettre des chèques à tout moment sans pénalité',
-                'Le DAT bloque les fonds pendant une durée convenue en échange d’une rémunération plus élevée',
-                'Le dépôt à vue est interdit aux particuliers salariés',
-                'Le DAT ne figure jamais au passif du bilan de la banque',
-              ],
-              correctAnswerIndex: 1,
+                'Un compte où l’on peut retirer son argent à tout moment est un dépôt à ___.',
+              options: ['terme', 'crédit', 'bail', 'vue'],
+              correctAnswerIndex: 3,
               explanation:
-                'Contrairement au dépôt à vue immédiatement disponible, le DAT immobilise les fonds sur une durée définie et génère des intérêts créditeurs pour le client.',
+                'Le dépôt à **terme** bloque l’argent pendant une durée fixée, mais il rapporte davantage.',
             },
           },
           {
@@ -957,18 +973,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Critère absolu : **Stocks / cycle courant** = Crédit d’exploitation ; **Immobilisation durable** = Crédit d’investissement.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un commerçant emprunte 10 millions FCFA sur 2 ans à 6 % pour acheter des stocks de marchandises destinées à la revente. Pourquoi s’agit-il d’un crédit d’exploitation et non d’investissement ?',
-              options: [
-                'Parce que le taux de 6 % est inférieur à 10 %',
-                'Parce que les fonds financent le cycle courant (des stocks rapidement revendus) et non une immobilisation durable',
-                'Parce que tout prêt supérieur à 5 millions FCFA est un crédit d’exploitation',
-                'Parce qu’il est accordé par une banque centrale',
-              ],
+                'Acheter des marchandises à revendre se finance avec un crédit d’investissement.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La distinction repose sur l’objet financé : les stocks relèvent du cycle d’exploitation courant (actif circulant), contrairement aux machines ou locaux (immobilisations).',
+                'C’est un crédit d’**exploitation** : les marchandises sont vite revendues. Le crédit d’investissement finance un bien durable, comme une machine.',
             },
           },
           {
@@ -990,18 +1001,35 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour un crédit d’exploitation de 10 000 000 FCFA sur 2 ans à 6 % l’an (intérêts annuels constants sur le nominal), quel est le montant des intérêts annuels et le montant total remboursé au bout des 2 ans ?',
-              options: [
-                'Intérêts annuels = 300 000 FCFA ; Total remboursé = 10 600 000 FCFA',
-                'Intérêts annuels = 600 000 FCFA ; Total remboursé = 11 200 000 FCFA',
-                'Intérêts annuels = 1 200 000 FCFA ; Total remboursé = 12 400 000 FCFA',
-                'Intérêts annuels = 60 000 FCFA ; Total remboursé = 10 120 000 FCFA',
-              ],
+                'On emprunte 5 000 000 FCFA pendant 3 ans à 8 % par an, avec des intérêts fixes sur le capital. On paie en tout ___ FCFA d’intérêts.',
+              options: ['400 000', '1 200 000', '6 200 000', '120 000'],
               correctAnswerIndex: 1,
               explanation:
-                'Intérêt annuel = 10 000 000 × 6 % = 600 000 FCFA. Sur 2 ans : 1 200 000 FCFA d’intérêts + 10 000 000 FCFA de capital = 11 200 000 FCFA.',
+                'Par an : 5 000 000 × 8 % = 400 000. Sur 3 ans : 400 000 × 3 = **1 200 000** FCFA.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : opérations de banque',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque description à l’opération.',
+              pairs: [
+                { left: 'Le payeur donne l’ordre d’envoyer l’argent.', right: 'virement' },
+                { left: 'Le fournisseur prend l’argent avec mon accord.', right: 'prélèvement' },
+                { left: 'La banque avance le montant d’une traite.', right: 'escompte' },
+                { left: 'On loue une machine, puis on peut l’acheter.', right: 'crédit-bail' },
+              ],
+              explanation:
+                'Pour ne pas confondre virement et prélèvement, demande-toi **qui** lance l’opération.',
             },
           },
         ],
@@ -1075,13 +1103,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour une durée exprimée en jours $j$, divise toujours par **360** (année commerciale) dans les calculs d’agios et d’escompte bancaire.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise est à découvert de 6 000 000 FCFA pendant 45 jours au taux annuel de 12 % (base 360 jours). Quel est le montant des intérêts débiteurs ?',
-              options: ['45 000 FCFA', '90 000 FCFA', '180 000 FCFA', '720 000 FCFA'],
-              correctAnswerIndex: 1,
+                'Un découvert de 4 000 000 FCFA dure 90 jours à 9 % par an (année de 360 jours). Les intérêts sont de ___ FCFA.',
+              options: ['360 000', '40 000', '90 000', '9 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'I = 6 000 000 × 0,12 × (45 / 360) = 6 000 000 × 0,12 × 0,125 = 90 000 FCFA.',
+                '4 000 000 × 0,09 × 90/360 = 360 000 × 0,25 = **90 000** FCFA.',
             },
           },
           {
@@ -1163,18 +1191,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un prêt remboursé par annuités (ou mensualités) constantes, comment évoluent la part d’intérêts et la part d’amortissement du capital au fil du temps ?',
-              options: [
-                'Les intérêts augmentent et l’amortissement du capital diminue',
-                'Les intérêts restent identiques jusqu’à la dernière échéance',
-                'Les intérêts diminuent progressivement (car le capital restant dû baisse) tandis que la part d’amortissement augmente',
-                'L’amortissement du capital est nul jusqu’à la fin du prêt',
-              ],
-              correctAnswerIndex: 2,
+                'Avec des mensualités constantes, la part d’intérêts diminue de mois en mois.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Comme le capital restant dû diminue après chaque échéance, les intérêts baissent ; l’annuité totale étant constante, la fraction consacrée au remboursement du capital augmente mécaniquement.',
+                'On doit de moins en moins : les **intérêts baissent** et la part de capital augmente. Le total payé chaque mois, lui, ne change pas.',
             },
           },
           {
@@ -1233,18 +1256,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie systématiquement deux réflexes avant de cliquer sur la calculatrice : (1) même unité de temps entre $n$ et $i$, et (2) intérêts calculés sur le **capital restant dû**.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour calculer la mensualité d’un crédit auto de 3 ans au taux nominal annuel de 9 % (méthode proportionnelle), quelles valeurs de n et i faut-il utiliser ?',
-              options: [
-                'n = 3 et i = 0,09',
-                'n = 36 et i = 0,09',
-                'n = 36 et i = 0,0075 (soit 0,75 % par mois)',
-                'n = 12 et i = 0,03',
-              ],
-              correctAnswerIndex: 2,
+                'Pour un crédit de 5 ans au taux annuel de 6 %, le taux mensuel proportionnel est de ___ %.',
+              options: ['0,5', '6', '0,06', '1,2'],
+              correctAnswerIndex: 0,
               explanation:
-                '3 ans = 36 mensualités (n = 36) ; le taux mensuel proportionnel correspondant à 9 % annuel est 9 % / 12 = 0,75 % = 0,0075.',
+                '6 % ÷ 12 = **0,5 %** par mois, avec 60 mensualités. Taux et durée doivent toujours être dans la même unité.',
             },
           },
           {
@@ -1274,6 +1292,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'En amortissement constant (4 M/an), les intérêts valent 1,2 M + 0,8 M + 0,4 M = 2,4 M FCFA. In fine, le CRD reste 12 M pendant 3 ans : 3 × 1,2 M = 3,6 M FCFA.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : vocabulaire du crédit',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Intérêts composés', right: 'les intérêts rapportent eux aussi' },
+                { left: 'TAEG', right: 'le coût total, frais compris' },
+                { left: 'Amortissement', right: 'la part de capital remboursée' },
+                { left: 'In fine', right: 'tout le capital rendu à la fin' },
+              ],
+              explanation:
+                'Pour comparer deux banques, regarde le **TAEG** et non le taux nominal : les frais peuvent tout changer.',
             },
           },
         ],
@@ -1341,18 +1381,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une banque collecte 850 milliards FCFA de dépôts et distribue 680 milliards FCFA de crédits. Quel est son taux d’intermédiation et quel volume de crédits supplémentaires doit-elle octroyer pour atteindre 85 % à dépôts constants ?',
-              options: [
-                '75 % et +35 milliards FCFA',
-                '80 % et +42,5 milliards FCFA',
-                '85 % et +85 milliards FCFA',
-                '125 % et −42,5 milliards FCFA',
-              ],
+                'Une banque a 500 milliards de dépôts et 350 milliards de crédits. Son taux d’intermédiation est de ___ %.',
+              options: ['143', '70', '35', '150'],
               correctAnswerIndex: 1,
               explanation:
-                'TI = (680 / 850) × 100 = 80 %. Pour atteindre 85 % : 850 × 0,85 = 722,5 milliards, soit 722,5 − 680 = +42,5 milliards FCFA de crédits supplémentaires.',
+                '350 ÷ 500 × 100 = **70 %** : sur 100 FCFA déposés, la banque en prête 70.',
             },
           },
           {
@@ -1406,13 +1441,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fréquent : ne calcule jamais $(8\\% - 3\\%) \\times 200$ quand les montants de crédits (200 Md) et de dépôts (150 Md) sont différents ! Calcule d’abord chaque flux en FCFA.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Une banque accorde 300 milliards FCFA de crédits à 9 % et collecte 240 milliards FCFA de dépôts rémunérés à 2,5 %. Quelle est sa marge d’intermédiation ?",
-              options: ["19,5 milliards FCFA","21 milliards FCFA","27 milliards FCFA","33 milliards FCFA"],
+                'Une banque reçoit 18 milliards d’intérêts sur ses prêts et verse 5 milliards aux déposants. Sa marge d’intermédiation est de ___ milliards.',
+              options: ['23', '13', '90', '3,6'],
               correctAnswerIndex: 1,
               explanation:
-                "Produits d’intérêts = 300 × 9 % = 27 Md. Charges d’intérêts = 240 × 2,5 % = 6 Md. Marge = 27 − 6 = 21 milliards FCFA. (6,5 % × 300 = 19,5 serait faux : les volumes diffèrent.)",
+                'Marge = intérêts reçus − intérêts versés = 18 − 5 = **13** milliards FCFA.',
             },
           },
           {
@@ -1474,18 +1509,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : de nombreuses banques ouest-africaines développent des offres packagées (compte + carte + appli mobile + micro-assurance) pour stabiliser leurs revenus de commissions.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi les banques cherchent-elles à augmenter la part des commissions de services (paiements, change, bancassurance) dans leur PNB ?',
-              options: [
-                'Pour diversifier leurs revenus au-delà des intérêts sans alourdir proportionnellement leur risque de crédit',
-                'Parce que les commissions sont exclues du calcul du PNB',
-                'Pour réduire à zéro le nombre de clients utilisant les services digitaux',
-                'Pour remplacer les fonds propres réglementaires',
-              ],
-              correctAnswerIndex: 0,
+                'Une banque ne gagne de l’argent qu’avec les intérêts des prêts.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Les commissions stabilisent le PNB lorsque les marges d’intérêt se resserrent et génèrent du revenu hors risque de crédit direct.',
+                'Elle touche aussi des **commissions** (cartes, virements, change) et des gains sur les marchés. Ces revenus sont moins risqués.',
             },
           },
           {
@@ -1511,6 +1541,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 "Volume cible = 600 × 0,85 = 510 milliards FCFA. Supplément = 510 − 450 = 60 milliards FCFA (le taux actuel est 450/600 = 75 %).",
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : produit net bancaire',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Intérêts reçus moins intérêts versés', right: 'marge d’intermédiation' },
+                { left: 'Frais prélevés sur un virement', right: 'commission' },
+                { left: 'Total des revenus nets de la banque', right: 'produit net bancaire' },
+                { left: 'Crédits plus grands que les dépôts', right: 'besoin de refinancement' },
+              ],
+              explanation:
+                'Le PNB joue pour une banque le même rôle que la valeur ajoutée pour une entreprise.',
             },
           },
         ],
@@ -1576,13 +1628,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Une banque réalise un résultat net de 9 milliards FCFA avec un total d’actif de 450 milliards FCFA. Quel est son ROA ?",
-              options: ["0,50 %","2,00 %","5,00 %","20,00 %"],
-              correctAnswerIndex: 1,
+                'Un résultat net de 6 milliards pour un actif de 400 milliards donne un ROA de ___ %.',
+              options: ['1,5', '15', '66', '2,4'],
+              correctAnswerIndex: 0,
               explanation:
-                "ROA = (9 / 450) × 100 = 0,02 × 100 = 2,00 % : une rentabilité solide pour une banque.",
+                '6 ÷ 400 × 100 = **1,5 %**. Le **ROE** se calcule de la même façon, mais on divise par les fonds propres.',
             },
           },
           {
@@ -1636,18 +1688,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au sens d’interprétation : contrairement au ROA/ROE, un **petit** coefficient d’exploitation est une **bonne** nouvelle !',
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p4_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une banque affiche un PNB de 80 milliards FCFA et des charges d’exploitation de 20 milliards FCFA. Que vaut son coefficient d’exploitation et comment l’interpréter ?',
-              options: [
-                '400 % — la banque est en déficit grave',
-                '25 % — excellente efficacité opérationnelle (seulement 25 % du PNB est absorbé par les coûts de fonctionnement)',
-                '60 % — les charges dépassent le PNB',
-                '20 % — le PNB est inférieur aux charges',
-              ],
+                'Plus le coefficient d’exploitation est élevé, mieux la banque est gérée.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Coefficient d’exploitation = (20 / 80) × 100 = 25 %, signe d’une maîtrise remarquable des coûts de structure.',
+                'C’est l’inverse : il montre quelle part du PNB part en **frais**. Plus il est bas, mieux c’est.',
             },
           },
           {
@@ -1669,13 +1716,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_banque_ch2_p4_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une banque possède un encours total de crédits de 400 milliards FCFA, dont 20 milliards sont classés en créances douteuses. Quel est son NPL ratio ?',
-              options: ['2 %', '5 %', '10 %', '20 %'],
+                'Sur 250 milliards de crédits, 15 milliards sont douteux. Le NPL ratio est de ___ %.',
+              options: ['15', '6', '3,75', '16,7'],
               correctAnswerIndex: 1,
               explanation:
-                'NPL ratio = (20 / 400) × 100 = 5 %.',
+                '15 ÷ 250 × 100 = **6 %**. Les clients de ces crédits remboursent mal ou plus du tout.',
             },
           },
           {
@@ -1736,6 +1783,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un coefficient d’exploitation plus faible (42 % < 72 %) et un NPL plus bas (3 % < 16 %) démontrent une meilleure maîtrise opérationnelle et un moindre coût du risque pour la banque A.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : indicateurs d’une banque',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch2_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque indicateur à ce qu’il compare.',
+              pairs: [
+                { left: 'ROA', right: 'résultat net et total de l’actif' },
+                { left: 'ROE', right: 'résultat net et fonds propres' },
+                { left: 'Coefficient d’exploitation', right: 'charges et produit net bancaire' },
+                { left: 'NPL ratio', right: 'crédits douteux et total des crédits' },
+              ],
+              explanation:
+                'Quand les crédits douteux augmentent, la banque met de l’argent de côté (provisions), et son bénéfice baisse.',
             },
           },
         ],
@@ -1816,18 +1885,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Tout nouveau crédit accordé par une banque commerciale crée instantanément un **dépôt équivalent** et accroît la masse monétaire.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que signifie l’adage bancaire fondamental « les crédits font les dépôts » ?',
-              options: [
-                'Les banques ne peuvent prêter que les pièces d’or déposées dans leurs coffres',
-                'En accordant un crédit, la banque crée de la monnaie scripturale en créditant directement le compte de dépôt de l’emprunteur',
-                'Les clients doivent déposer le double du prêt souhaité avant toute demande',
-                'Les dépôts bancaires disparaissent dès qu’un crédit est accordé',
-              ],
+                'Une banque ne peut prêter que l’argent que ses clients ont déjà déposé.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Lors de l’octroi d’un prêt, la banque crée simultanément une créance à l’actif et un dépôt scriptural utilisable au passif : le crédit engendre le dépôt.',
+                'En accordant un crédit, elle **crée** de la monnaie : elle inscrit la somme sur le compte du client. « Les crédits font les dépôts. »',
             },
           },
           {
@@ -1910,13 +1974,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si le taux de réserves obligatoires imposé par la banque centrale est de r = 2 % (0,02), quelle est la valeur du multiplicateur monétaire m ?',
-              options: ['2', '20', '50', '100'],
-              correctAnswerIndex: 2,
+                'Si les réserves obligatoires sont de 4 %, le multiplicateur vaut ___.',
+              options: ['4', '25', '40', '96'],
+              correctAnswerIndex: 1,
               explanation:
-                'm = 1 / r = 1 / 0,02 = 50.',
+                'm = 1 ÷ 0,04 = **25**. Plus les réserves sont élevées, plus le multiplicateur est petit.',
             },
           },
           {
@@ -1970,18 +2034,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Octroi de crédit = **création monétaire** ; remboursement du principal = **destruction monétaire**.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que se passe-t-il sur le plan monétaire lorsqu’un emprunteur rembourse intégralement le capital de son crédit bancaire ?',
-              options: [
-                'Une nouvelle quantité équivalente de monnaie scripturale est créée',
-                'Une destruction monétaire équivalente s’opère car le dépôt et la créance s’annulent au bilan',
-                'La BCEAO imprime aussitôt le double en billets',
-                'Les fonds propres de la banque tombent à zéro',
-              ],
+                'Quand un client rembourse son crédit, la monnaie créée est ___.',
+              options: ['doublée', 'détruite', 'exportée', 'imprimée'],
               correctAnswerIndex: 1,
               explanation:
-                'Le remboursement du principal réduit simultanément les dépôts au passif et les crédits à l’actif : c’est une destruction de monnaie scripturale.',
+                'La créance et le dépôt disparaissent ensemble du bilan. Il reste seulement les intérêts gagnés par la banque.',
             },
           },
           {
@@ -2011,6 +2070,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Pour r = 2 %, m = 1/0,02 = 50. Pour r = 5 %, m = 1/0,05 = 20 : la hausse des réserves obligatoires contracte fortement le multiplicateur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : création monétaire',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à son effet.',
+              pairs: [
+                { left: 'La banque accorde un prêt.', right: 'création de monnaie' },
+                { left: 'Le client rembourse son prêt.', right: 'destruction de monnaie' },
+                { left: 'Le taux de réserves augmente.', right: 'moins de crédits possibles' },
+                { left: 'Le taux de réserves diminue.', right: 'plus de crédits possibles' },
+              ],
+              explanation:
+                'Le multiplicateur donne un **maximum** : dans la réalité, des clients gardent des billets et des banques prêtent moins.',
             },
           },
         ],
@@ -2073,18 +2154,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un **dépôt client** est une **dette** de la banque envers le client (donc au **Passif**) ; un **crédit accordé** est une **créance** détenue par la banque (donc à l’**Actif**).',
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le bilan d’une banque commerciale, pourquoi les dépôts de la clientèle figurent-ils au PASSIF et les crédits accordés à l’ACTIF ?',
-              options: [
-                'Parce que la banque devra restituer les dépôts aux clients (dette/ressource), tandis que les crédits sont des créances que les clients lui doivent (emploi/patrimoine)',
-                'Parce que les dépôts constituent une perte comptable immédiate',
-                'Par erreur historique depuis la banque de Venise',
-                'Parce que les crédits ne sont jamais remboursés',
-              ],
-              correctAnswerIndex: 0,
+                'Dans le bilan d’une banque, les dépôts des clients sont au ___.',
+              options: ['actif', 'hors-bilan', 'résultat', 'passif'],
+              correctAnswerIndex: 3,
               explanation:
-                'Au passif figurent les ressources dues aux déposants, créanciers et actionnaires ; à l’actif figurent les créances (crédits), liquidités, titres et immobilisations détenus par la banque.',
+                'La banque **doit** cet argent à ses clients. Les crédits, que les clients lui doivent, sont à l’**actif**.',
             },
           },
           {
@@ -2102,18 +2178,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : une banque détenant 10 M en liquidités, 10 M en crédits, 8 M en actions et 2 M en terrain totalise 30 M FCFA à l’Actif.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les éléments suivants d’une banque, lequel appartient exclusivement à l’ACTIF du bilan ?',
-              options: [
-                'Les dépôts à vue des particuliers',
-                'Le capital social apporté par les actionnaires',
-                'Les bons du Trésor et actions détenus par la banque ainsi que les crédits accordés aux clients',
-                'Les emprunts obligataires émis par la banque pour se financer',
-              ],
-              correctAnswerIndex: 2,
+                'Les bons du Trésor achetés par la banque figurent à l’actif de son bilan.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les titres acquis (bons du Trésor, actions) et les crédits accordés aux clients sont des emplois/avoirs de la banque, donc inscrits à l’Actif.',
+                'Ce sont des titres qu’elle **possède** : ils vont à l’actif, avec les liquidités, les crédits et les immeubles.',
             },
           },
           {
@@ -2145,13 +2216,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une banque possède à l’actif : Liquidités 10 M, Crédits 10 M, Actions 8 M, Terrain 2 M. Au passif : Dépôts 15 M, Emprunts interbancaires 5 M, Capitaux propres 5 M et un poste manquant de Dettes financières. Quel est le montant du poste manquant ?',
-              options: ['2 millions FCFA', '5 millions FCFA', '10 millions FCFA', '15 millions FCFA'],
-              correctAnswerIndex: 1,
+                'L’actif vaut 42 millions. Au passif : 25 de dépôts, 9 de capitaux propres et des emprunts. Les emprunts valent ___ millions.',
+              options: ['34', '76', '8', '16'],
+              correctAnswerIndex: 2,
               explanation:
-                'Total Actif = 10 + 10 + 8 + 2 = 30 M. Passif connu = 15 + 5 + 5 = 25 M. Par équilibre Actif = Passif, le poste manquant vaut 30 − 25 = 5 M FCFA.',
+                'Actif = passif, donc emprunts = 42 − 25 − 9 = **8** millions FCFA.',
             },
           },
           {
@@ -2236,6 +2307,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Sur 1 000 000 FCFA d’espèces reçues, 800 000 FCFA sont prêtés et sortent de caisse : il reste 200 000 FCFA de liquidités + 800 000 FCFA de créance crédit = 1 000 000 FCFA, égal aux dépôts au Passif.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : bilan bancaire',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa place ou à son effet.',
+              pairs: [
+                { left: 'Crédits aux clients', right: 'actif : ce que l’on doit à la banque' },
+                { left: 'Dépôts à vue', right: 'passif : ce que la banque doit aux clients' },
+                { left: 'Capital des actionnaires', right: 'passif : fonds propres' },
+                { left: 'Nouveau crédit versé sur le compte', right: 'l’actif et le passif augmentent autant' },
+              ],
+              explanation:
+                'Après chaque opération, vérifie l’égalité actif = passif : c’est le meilleur moyen de trouver une erreur.',
+            },
+          },
         ],
       }),
 
@@ -2295,18 +2388,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le **risque de crédit** menace la **solvabilité** (pertes définitives sur prêts) ; le **risque de liquidité** menace la **trésorerie immédiate** (incapacité de payer les retraits).',
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une banque possède des crédits sains remboursés normalement sur 10 ans, mais une vague de panique pousse 40 % de ses déposants à réclamer leurs fonds le même jour. À quel risque est-elle confrontée ?',
-              options: [
-                'Un risque de change',
-                'Un risque de liquidité',
-                'Un risque opérationnel de panne logicielle',
-                'Un excédent d’intermédiation',
-              ],
-              correctAnswerIndex: 1,
+                'Trop de clients veulent retirer leur argent le même jour : c’est un risque de ___.',
+              options: ['liquidité', 'change', 'taux', 'crédit'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’incapacité à convertir rapidement des actifs longs en monnaie liquide pour honorer des retraits massifs à court terme constitue le risque de liquidité.',
+                'La banque est peut-être riche, mais son argent est prêté pour longtemps : elle manque de monnaie **disponible**.',
             },
           },
           {
@@ -2398,13 +2486,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans l’espace UMOA (cadre Bâle II/III), le ratio global de solvabilité minimal est fixé à **11,5 %** des risques pondérés.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Une banque de l’UMOA affiche 340 milliards FCFA d’actifs pondérés par les risques (RWA). Quel est le montant minimal de fonds propres réglementaires qu’elle doit détenir pour respecter la norme de solvabilité de 11,5 % ?",
-              options: ["11,5 milliards FCFA","34 milliards FCFA","39,1 milliards FCFA","340 milliards FCFA"],
-              correctAnswerIndex: 2,
+                'Avec un ratio minimal de 11,5 %, une banque ayant 340 milliards d’actifs pondérés doit avoir au moins ___ milliards de fonds propres.',
+              options: ['11,5', '39,1', '29,6', '391'],
+              correctAnswerIndex: 1,
               explanation:
-                "340 milliards × 11,5 % = 340 × 0,115 = 39,1 milliards FCFA de fonds propres réglementaires minimums.",
+                '340 × 11,5 % = **39,1** milliards FCFA. Ce coussin absorbe les pertes en cas de crise.',
             },
           },
           {
@@ -2449,18 +2537,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Transmission aux variables économiques** : (1) **Crédits bancaires** : baisse de la demande et sélection plus stricte face à des taux plus chers ; (2) **Inflation** : baisse progressive des tensions sur les prix ; (3) **Croissance** : tassement à court terme du PIB en raison du coût accru du financement des entreprises.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'La BCEAO augmente son taux directeur de 2,75 % à 4 %. Quel triplet d’effets attendus est économiquement cohérent ?',
-              options: [
-                'Politique expansionniste → explosion du crédit, hausse de l’inflation, baisse du coût des emprunts',
-                'Politique restrictive → ralentissement des crédits bancaires, maîtrise de l’inflation, modération de la croissance à court terme',
-                'Politique neutre → aucun impact sur les banques ni sur les prix',
-                'Politique budgétaire → suppression de la TVA',
-              ],
+                'Quand la banque centrale augmente son taux directeur, les crédits deviennent moins chers.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le relèvement du taux directeur est une politique restrictive visant à contenir l’inflation en freinant le crédit, ce qui modère temporairement la croissance.',
+                'Ils deviennent plus **chers** : on emprunte moins et les prix se calment. C’est une politique restrictive.',
             },
           },
           {
@@ -2491,6 +2574,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Les pertes engendrées par les variations de devises (change), de taux d’intérêt ou de cours boursiers constituent le risque de marché.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : risques bancaires',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au risque.',
+              pairs: [
+                { left: 'Un client ne rembourse pas son prêt.', right: 'risque de crédit' },
+                { left: 'Le cours du dollar chute.', right: 'risque de marché' },
+                { left: 'Le système informatique tombe en panne.', right: 'risque opérationnel' },
+                { left: 'Les retraits dépassent la caisse disponible.', right: 'risque de liquidité' },
+              ],
+              explanation:
+                'Bâle III oblige les banques à garder assez de fonds propres et assez de liquidités pour résister à ces chocs.',
             },
           },
         ],
@@ -2605,18 +2710,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les **banques traditionnelles** dominent sur les **crédits complexes et gros dépôts** grâce à leur bilan, tandis que les **néobanques** excellent sur la **rapidité d’usage et les coûts fixes réduits**.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle limite structurelle caractérise généralement une néobanque pure par rapport à une grande banque commerciale traditionnelle ?',
-              options: [
-                'L’impossibilité de proposer une application mobile',
-                'Une offre plus restreinte en crédits longs complexes (immobilier, grands projets PME) et une dépendance fréquente à une banque partenaire',
-                'Des délais de plusieurs semaines pour ouvrir un simple compte',
-                'L’obligation d’entretenir des centaines d’agences en marbre',
-              ],
+                'Une néobanque a besoin d’un grand réseau d’agences dans chaque quartier.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Sans bilan massif ni réseau de chargés d’affaires, les néobanques excellent sur les paiements et la gestion quotidienne mais restent moins armées sur les financements longs complexes.',
+                'Tout se passe sur le **téléphone** : ses coûts sont donc faibles. En échange, elle propose moins de crédits longs et complexes.',
             },
           },
           {
@@ -2635,18 +2735,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En Open Banking, les **API** permettent d’échanger des données ou d’initier des paiements de manière chiffrée, normalisée et uniquement avec le **consentement du client**.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le cadre de l’Open Banking, quel outil technique permet à une application tierce autorisée par le client de consulter de façon sécurisée ses soldes bancaires ou d’initier un paiement ?',
-              options: [
-                'Un fax envoyé à l’agence',
-                'Une API (Application Programming Interface) sécurisée',
-                'La remise physique des billets au coursier',
-                'Le numéro imprimé au dos de la carte communiqué en clair par SMS',
-              ],
-              correctAnswerIndex: 1,
+                'L’outil qui relie en sécurité une application et une banque est une ___.',
+              options: ['API', 'agence', 'traite', 'caution'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les API standardisées et chiffrées constituent le pont technique de l’Open Banking, garantissant la sécurité et la maîtrise du consentement client.',
+                'C’est la base de l’**Open Banking** : avec l’accord du client, une application peut lire un solde ou lancer un paiement.',
             },
           },
           {
@@ -2666,18 +2761,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens que « Fintech » ne veut pas dire uniquement « néobanque » : cela englobe PayTech, Crowdfunding, Scoring alternatif, InsurTech et RegTech.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment une Fintech de crédit alternatif parvient-elle à évaluer la solvabilité d’un micro-entrepreneur qui ne possède aucun bilan comptable certifié ?',
-              options: [
-                'En tirant au sort les dossiers acceptés',
-                'En utilisant des algorithmes de scoring sur données alternatives (flux Mobile Money, historique de factures, régularité des encaissements)',
-                'En exigeant obligatoirement une hypothèque sur un immeuble de dix étages',
-                'En demandant l’accord unanime de tous les commerçants du quartier par écrit',
-              ],
+                'Pour prêter à un artisan sans comptabilité, une fintech peut étudier son historique de ___.',
+              options: ['vaccination', 'Mobile Money', 'navigation', 'voyages'],
               correctAnswerIndex: 1,
               explanation:
-                'Le scoring alternatif exploite des traces numériques fiables (historique de transactions mobiles, paiements de factures, flux de caisse) pour pallier l’absence de comptabilité formelle.',
+                'Des recettes régulières montrent qu’il peut rembourser : c’est le **scoring alternatif**.',
             },
           },
           {
@@ -2735,6 +2825,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'L’adoption du e-KYC, des passerelles API vers le Mobile Money et de la coopétition Fintech permet de capter une clientèle jeune et d’accroître les flux à faible coût marginal.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : banque digitale',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Coopétition', right: 'coopérer avec un concurrent' },
+                { left: 'BaaS', right: 'louer les services d’une banque agréée' },
+                { left: 'Omnicanal', right: 'commencer sur mobile et finir en agence' },
+                { left: 'e-KYC', right: 'ouvrir un compte à distance' },
+              ],
+              explanation:
+                'Banques et fintechs ont chacune leur force : la confiance et l’agrément d’un côté, la rapidité et la simplicité de l’autre.',
+            },
+          },
         ],
       }),
 
@@ -2788,18 +2900,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La monnaie électronique n’est **pas** une création monétaire ex nihilo : chaque unité émise est couverte à 100 % par des fonds déposés en banque.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle règle prudentielle stricte encadre l’émission de monnaie électronique (Mobile Money) dans l’espace UEMOA ?',
-              options: [
-                'Les émetteurs peuvent créer 50 fois plus de monnaie mobile que les espèces reçues',
-                'La monnaie électronique en circulation doit être adossée à 100 % à des fonds cantonnés auprès de banques agréées',
-                'Le Mobile Money fonctionne uniquement avec des cartes bancaires en or',
-                'Il est interdit d’utiliser le Mobile Money en zone rurale',
-              ],
-              correctAnswerIndex: 1,
+                'Pour 10 000 FCFA de Mobile Money en circulation, l’opérateur doit garder ___ FCFA en banque.',
+              options: ['10 000', '1 000', '200', '0'],
+              correctAnswerIndex: 0,
               explanation:
-                'Contrairement aux crédits bancaires soumis à des réserves fractionnaires, la monnaie électronique est une contrepartie à 100 % des fonds reçus et cantonnés en banque.',
+                'La règle est **100 %** : chaque franc électronique existe vraiment sur un compte protégé.',
             },
           },
           {
@@ -2846,18 +2953,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le système **PI-SPI de la BCEAO** unifie les paiements instantanés entre banques, institutions de microfinance (SFD) et acteurs Mobile Money dans toute l’UEMOA.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel problème majeur résout la plateforme interopérable PI-SPI pilotée par la BCEAO dans la zone UEMOA ?',
-              options: [
-                'Elle interdit les paiements par QR code chez les commerçants',
-                'Elle brise les silos en permettant des paiements instantanés 24h/24 entre banques, SFD et portefeuilles Mobile Money différents',
-                'Elle supprime l’usage du franc CFA au profit du troc',
-                'Elle réserve les virements aux seules grandes entreprises cotées',
-              ],
-              correctAnswerIndex: 1,
+                'Envoyer de l’argent d’un portefeuille mobile à une banque différente demande l’ ___ des systèmes.',
+              options: ['isolement', 'opposition', 'impression', 'interopérabilité'],
+              correctAnswerIndex: 3,
               explanation:
-                'PI-SPI permet à tout client d’une banque, d’un SFD ou d’un EME de payer ou transférer instantanément vers n’importe quel autre acteur raccordé dans l’UEMOA.',
+                'C’est le rôle de la plateforme de la BCEAO : relier banques, SFD et opérateurs, à toute heure.',
             },
           },
           {
@@ -2904,18 +3006,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une **CBDC (MNBC)** est une **monnaie légale garantie par la banque centrale** (stable à parité 1:1 avec la devise nationale), à l’opposé d’une cryptomonnaie privée volatile.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle différence fondamentale distingue une Monnaie Numérique de Banque Centrale (CBDC / MNBC) d’une cryptomonnaie privée comme le Bitcoin ?',
-              options: [
-                'La CBDC est plus volatile que le Bitcoin',
-                'La CBDC a cours légal, est émise et garantie à parité 1:1 par la banque centrale souveraine, contrairement au Bitcoin',
-                'Le Bitcoin est émis par la BCEAO',
-                'La CBDC ne peut fonctionner que sans informatique sur papier',
-              ],
+                'Le Bitcoin est émis et garanti par une banque centrale.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La CBDC est un passif direct de la banque centrale bénéficiant du cours légal et de la stabilité de la devise officielle, contrairement aux crypto-actifs privés non garantis.',
+                'Aucune autorité ne le garantit, et son cours varie beaucoup. Une monnaie numérique de banque centrale (**CBDC**) a, elle, un cours légal.',
             },
           },
           {
@@ -2945,6 +3042,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La traçabilité des transactions mobiles fournit aux établissements financiers une preuve objective de l’activité et de la capacité de remboursement.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : paiements modernes',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Bank-to-Wallet', right: 'de la banque vers le portefeuille mobile' },
+                { left: 'Smart contract', right: 'un contrat qui s’exécute automatiquement' },
+                { left: 'Blockchain', right: 'un registre partagé, très difficile à falsifier' },
+                { left: 'Inclusion financière', right: 'l’accès de tous aux services financiers' },
+              ],
+              explanation:
+                'Utiliser régulièrement le Mobile Money laisse des traces utiles : elles aident ensuite à obtenir un crédit.',
             },
           },
         ],
@@ -3002,18 +3121,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne jamais prévenir un client qu’il fait l’objet d’une déclaration de soupçon à la CENTIF (interdiction absolue du *tipping-off*).',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le processus de blanchiment de capitaux, à quoi correspond la phase dite d’« empilage » (ou dissimulation) ?',
-              options: [
-                'À déposer physiquement les billets pour la toute première fois au guichet',
-                'À multiplier les transferts complexes entre comptes et juridictions pour masquer l’origine illicite des fonds',
-                'À acheter un immeuble en fin de circuit comme investissement légal',
-                'À payer les impôts sur le revenu de la banque',
-              ],
-              correctAnswerIndex: 1,
+                'Déposer de l’argent sale sur un compte est la première phase du blanchiment, le ___.',
+              options: ['placement', 'empilage', 'partage', 'rendement'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les trois phases sont : Placement (entrée des fonds), Empilage (multiplication des mouvements pour brouiller la piste) et Intégration (réinvestissement apparent légitime).',
+                'Ensuite vient l’**empilage** (multiplier les virements), puis l’**intégration** (acheter un immeuble, par exemple).',
             },
           },
           {
@@ -3096,18 +3210,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La **BCEAO** gère la monnaie et le refinancement ; la **Commission Bancaire de l’UMOA** contrôle et sanctionne les banques et SFD.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel organe de l’UMOA est spécifiquement chargé d’inspecter les banques (sur pièces et sur place) et de prononcer des sanctions disciplinaires en cas de non-respect des normes prudentielles ?',
-              options: [
-                'La BOAD',
-                'La Commission Bancaire de l’UMOA',
-                'L’association des néobanques',
-                'Les agences de transfert d’argent',
-              ],
-              correctAnswerIndex: 1,
+                'La Commission Bancaire de l’UMOA peut sanctionner une banque.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La Commission Bancaire de l’UMOA assure la supervision prudentielle et disciplinaire des établissements de crédit de la zone.',
+                'Elle **contrôle** les banques, sur documents et sur place. Elle n’accorde pas de crédits aux particuliers.',
             },
           },
           {
@@ -3126,18 +3235,13 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Règle d’or de sécurité numérique : une banque ou un opérateur légitime ne demande **jamais** par téléphone ou SMS votre code PIN ou code OTP à usage unique.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch4_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un client reçoit un faux SMS imitant parfaitement sa banque et l’invitant à cliquer sur un lien pour « débloquer son compte » en saisissant son mot de passe et son code OTP. De quelle attaque s’agit-il ?',
-              options: [
-                'D’un contrôle de la Commission Bancaire',
-                'D’une attaque de phishing (hameçonnage / smishing)',
-                'D’une politique monétaire expansionniste',
-                'D’un calcul de TAEG',
-              ],
+                'Un faux message de la banque qui demande ton code est une tentative de ___.',
+              options: ['leasing', 'phishing', 'scoring', 'factoring'],
               correctAnswerIndex: 1,
               explanation:
-                'L’usurpation d’identité par message pour soutirer des identifiants bancaires et codes OTP est une attaque de phishing (ou smishing par SMS).',
+                'En français : **hameçonnage**. Une vraie banque ne demande jamais un code secret par message.',
             },
           },
           {
@@ -3196,6 +3300,28 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La conformité impose la conservation des traces, la restriction des flux frauduleux, la déclaration confidentielle à la CENTIF et la correction des failles e-KYC.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : conformité et sécurité',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_banque_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'KYC', right: 'vérifier l’identité du client' },
+                { left: 'Déclaration de soupçon', right: 'signaler une opération suspecte à la CENTIF' },
+                { left: 'MFA', right: 'demander deux preuves pour se connecter' },
+                { left: 'Chiffrement', right: 'rendre les données illisibles aux pirates' },
+              ],
+              explanation:
+                'Avec la MFA, voler le mot de passe ne suffit plus : il faut aussi le téléphone ou l’empreinte du client.',
             },
           },
         ],

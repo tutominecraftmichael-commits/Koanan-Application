@@ -230,7 +230,7 @@ const Keeper: React.FC<{ hx: number; phi: number }> = ({ hx, phi }) => {
       {leg(-6, '#5C3A1E')}
       <g transform={`rotate(${-phi * 0.12} ${hx} ${hipY})`}>
         <rect x={hx - 5.8} y={hipY - 17} width={11.6} height={18} rx={4.5} fill="#F59E0B" />
-        <text x={hx} y={hipY - 5.5} fontSize={7} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+        <text x={hx} y={hipY - 5.5} fontSize={9.3} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
           1
         </text>
         <rect x={hx - 6.4} y={hipY - 2} width={12.8} height={7.5} rx={3} fill="#1E3A8A" />
@@ -424,7 +424,7 @@ export const ProjectileStage: React.FC<StageProps<ProjectileState>> = ({ state, 
                 <circle key={t} cx={KICK.at(t).x} cy={OY} r={1.8} fill={BLUE} />
               ))}
               <Measure x1={KICK.at(TAU * 2).x} y1={OY + 10} x2={KICK.at(TAU * 3).x} y2={OY + 10} color={BLUE} />
-              <Label x={KICK.at(TAU * 2.5).x} y={OY - 6} text="même pas" color={BLUE} fs={9} />
+              <Label x={KICK.at(TAU * 2.5).x} y={OY - 6} text="même pas" color={BLUE} fs={9.2} />
             </g>
           )}
           {/* vitesses pendant la montée */}
@@ -457,7 +457,7 @@ export const ProjectileStage: React.FC<StageProps<ProjectileState>> = ({ state, 
           {state.impact && (
             <g className="sp2-fade">
               <line x1={S_PT.x} y1={S_PT.y + 8} x2={S_PT.x} y2={OY} stroke="#64748B" strokeWidth={1} strokeDasharray="4 4" />
-              <Label x={S_PT.x} y={OY - 30} text="symétrie" color="#475569" fs={8.5} />
+              <Label x={S_PT.x} y={OY - 30} text="symétrie" color="#475569" fs={9.2} />
               <VelArrow f={KICK} t={0} />
               <VelArrow f={KICK} t={KICK.T} />
               <VecName x={OX + 24} y={OY - 40} name="v" idx="0" color={GREEN} fs={12} />
@@ -475,8 +475,8 @@ export const ProjectileStage: React.FC<StageProps<ProjectileState>> = ({ state, 
                   <line x1={OX} y1={OY - KICK.vz0 * KV} x2={OX + KICK.vx * KV} y2={OY - KICK.vz0 * KV} stroke="#64748B" strokeWidth={1} strokeDasharray="3 3" />
                   <Arrow x={OX} y={OY} dx={KICK.vx * KV} dy={0} color={BLUE} w={2.6} />
                   <Arrow x={OX} y={OY} dx={0} dy={-KICK.vz0 * KV} color={ORANGE} w={2.6} />
-                  <Label x={OX + KICK.vx * KV + 4} y={OY + 16} text="v₀·cos α" color={BLUE} fs={9} anchor="start" />
-                  <Label x={OX - 6} y={OY - KICK.vz0 * KV - 10} text="v₀·sin α" color={ORANGE} fs={9} anchor="end" />
+                  <Label x={OX + KICK.vx * KV + 4} y={OY + 16} text="v₀·cos α" color={BLUE} fs={9.2} anchor="start" />
+                  <Label x={OX - 6} y={OY - KICK.vz0 * KV - 10} text="v₀·sin α" color={ORANGE} fs={9.2} anchor="end" />
                 </g>
               )}
               <path d={`M${OX + 20} ${OY} A20 20 0 0 0 ${OX + 20 * Math.cos(KICK.a)} ${OY - 20 * Math.sin(KICK.a)}`} fill="none" stroke={INK} strokeWidth={1.3} />
@@ -515,7 +515,7 @@ export const ProjectileStage: React.FC<StageProps<ProjectileState>> = ({ state, 
                 <g>
                   <Tag x={ANGLE_FLIGHTS[1].f.at(99).x - 20} y={OY - 22} text="45° : 40,8 m" color={GREEN} fs={9.5} />
                   <Tag x={ANGLE_FLIGHTS[0].f.at(99).x - 26} y={OY - 42} text="30° et 60° : 35,4 m" color={BLUE} fs={9.5} />
-                  <Tag x={ANGLE_FLIGHTS[1].f.at(ANGLE_FLIGHTS[1].f.tS).x} y={ANGLE_FLIGHTS[1].f.at(ANGLE_FLIGHTS[1].f.tS).y - 14} text="le plus loin" color={GREEN} fs={9} />
+                  <Tag x={ANGLE_FLIGHTS[1].f.at(ANGLE_FLIGHTS[1].f.tS).x} y={ANGLE_FLIGHTS[1].f.at(ANGLE_FLIGHTS[1].f.tS).y - 14} text="le plus loin" color={GREEN} fs={9.2} />
                 </g>
               )}
               {ANGLE_FLIGHTS.map(({ a, color }, k) => (
@@ -563,7 +563,7 @@ export const ProjectileStage: React.FC<StageProps<ProjectileState>> = ({ state, 
               {interactive && (dt >= HIT + (curF?.T ?? 0) || !lastShot) && (
                 <g>
                   <Arrow x={OX} y={OY} dx={aim.vx * KV} dy={-aim.vz0 * KV} color={GREEN} w={2.4} dash />
-                  <Label x={OX + aim.vx * KV + 8} y={OY - aim.vz0 * KV - 6} text={`${la}° · ${lv} m/s`} color={GREEN} fs={9} anchor="start" />
+                  <Label x={OX + aim.vx * KV + 8} y={OY - aim.vz0 * KV - 6} text={`${la}° · ${lv} m/s`} color={GREEN} fs={9.2} anchor="start" />
                 </g>
               )}
               <Shadow x={ball.x} y={ball.y} />

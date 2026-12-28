@@ -321,7 +321,7 @@ export const CircularStage: React.FC<StageProps<CircularState>> = ({ state, inte
                   <g className="sp2-fade">
                     <line x1={CX} y1={CY} x2={x} y2={y} stroke={PURPLE} strokeWidth={2} />
                     <path d={`M${x + rx * s} ${y + ry * s} L${x + rx * s + ux * s} ${y + ry * s + uy * s} L${x + ux * s} ${y + uy * s}`} fill="none" stroke={PURPLE} strokeWidth={1.6} />
-                    <Tag x={CX + 6} y={CY + 34} text="rayon R" color={PURPLE} fs={9} />
+                    <Tag x={CX + 6} y={CY + 34} text="rayon R" color={PURPLE} fs={9.2} />
                   </g>
                 );
               })()}
@@ -330,16 +330,16 @@ export const CircularStage: React.FC<StageProps<CircularState>> = ({ state, inte
                   <rect x={CX - 60} y={CY - 46} width={120} height={98} rx={12} fill="#FFFFFF" stroke="#CBD5E1" />
                   <Arrow x={CX + 16} y={CY + 8} dx={0} dy={-40} color={ORANGE} w={3.4} />
                   <Arrow x={CX + 16} y={CY + 8} dx={-40} dy={0} color={BLUE} w={3.4} />
-                  <text x={CX + 22} y={CY - 22} fontSize={9} fontWeight={900} fill={ORANGE}>
+                  <text x={CX + 22} y={CY - 22} fontSize={9.2} fontWeight={900} fill={ORANGE}>
                     en M₀
                   </text>
-                  <text x={CX - 8} y={CY + 21} fontSize={9} fontWeight={900} fill={BLUE} textAnchor="middle">
+                  <text x={CX - 8} y={CY + 21} fontSize={9.2} fontWeight={900} fill={BLUE} textAnchor="middle">
                     en M₂
                   </text>
-                  <text x={CX} y={CY + 34} fontSize={8.5} fontWeight={900} fill={GREEN} textAnchor="middle">
+                  <text x={CX} y={CY + 34} fontSize={8.7} fontWeight={900} fill={GREEN} textAnchor="middle">
                     même longueur
                   </text>
-                  <text x={CX} y={CY + 45} fontSize={8.5} fontWeight={900} fill={RED} textAnchor="middle">
+                  <text x={CX} y={CY + 45} fontSize={9.2} fontWeight={900} fill={RED} textAnchor="middle">
                     pas la même direction
                   </text>
                 </g>
@@ -358,13 +358,13 @@ export const CircularStage: React.FC<StageProps<CircularState>> = ({ state, inte
                 <circle cx={CX} cy={CY} r={R_PX} fill="none" stroke={pstep === 'length' ? BLUE : ORANGE} strokeWidth={4} opacity={0.85} />
               )}
               <circle cx={sx} cy={sy} r={4} fill={INK} stroke="#FFFFFF" strokeWidth={1.2} />
-              <Tag x={sx + 24} y={sy + 22} text="départ" color={INK} fs={8.5} />
+              <Tag x={sx + 24} y={sy + 22} text="départ" color={INK} fs={9.2} />
               <Kid a={lapA} />
               <Tag x={338} y={70} text={`t = ${fmt(10 * lapP, 1)} s`} color={ORANGE} fs={10.5} />
               {pstep !== 'lap' && (
                 <g className="sp2-fade">
                   <line x1={CX} y1={CY} x2={CX - R_PX * 0.707} y2={CY + R_PX * 0.707} stroke={PURPLE} strokeWidth={2} />
-                  <Tag x={CX - 30} y={CY + 22} text="R = 4,0 m" color={PURPLE} fs={8.5} />
+                  <Tag x={CX - 30} y={CY + 22} text="R = 4,0 m" color={PURPLE} fs={9.2} />
                 </g>
               )}
             </g>

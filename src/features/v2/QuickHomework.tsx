@@ -6,6 +6,7 @@ import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { addDays, answerWeekHomework, daysUntil, HOMEWORK_QUEST_DAYS, homeworkPhrase, saveHomework, type HomeworkItem } from '../../lib/homework';
 import { classDaysByCard } from '../../lib/dailyQuests';
+import { holidayOn } from '../../lib/schoolCalendar';
 import { BottomSheet, Layer } from './BottomSheet';
 
 /** L'éditeur de devoir n'est chargé qu'au moment où l'élève note un devoir (accueil léger sur petit téléphone). */
@@ -78,11 +79,12 @@ export const QuickHomeworkFlow: React.FC<{
   );
 };
 
-/** Prochain jour de cours de la matière (demain au plus tôt, dans les 14 jours) ; sans emploi du temps : rien. */
+/** Prochain jour de cours de la matière (demain au plus tôt, dans les 4 semaines, hors vacances) ; sans emploi du temps : rien. */
 function nextClassDate(days: number[] | undefined, today = localYmd()): string | undefined {
   if (!days?.length) return undefined;
-  for (let n = 1; n <= 14; n++) {
+  for (let n = 1; n <= 28; n++) {
     const ymd = addDays(today, n);
+    if (holidayOn(ymd)) continue;
     const [y, m, d] = ymd.split('-').map(Number);
     if (days.includes((new Date(y, m - 1, d).getDay() + 6) % 7)) return ymd;
   }

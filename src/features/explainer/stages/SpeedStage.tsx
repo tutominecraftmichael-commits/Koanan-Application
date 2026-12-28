@@ -207,7 +207,7 @@ export const Car: React.FC<{ x: number; bottom: number; ghost?: boolean }> = ({ 
           <path d="M14 5 H25 V13 H8 Z" fill="#BAE6FD" />
           <path d="M28 5 H35 Q37 5 38 7 L42 13 H28 Z" fill="#BAE6FD" />
           <rect x={17} y={-4} width={14} height={5} rx={1.5} fill={INK} />
-          <text x={24} y={0} fontSize={4} fontWeight={900} fill="#FACC15" textAnchor="middle">
+          <text x={24} y={0} fontSize={5} fontWeight={900} fill="#FACC15" textAnchor="middle">
             TAXI
           </text>
           <rect x={1} y={16} width={52} height={3} fill={INK} opacity={0.75} />
@@ -386,10 +386,10 @@ export const SpeedStage: React.FC<StageProps<SpeedState>> = ({ state, interactiv
               <rect x={-3000} y={146} width={6400} height={13} fill="#65A30D" />
               <Lane feet={KOFFI.feet} finishX={START_X + PX_M * KOFFI.d} name="Koffi" color={BLUE} />
               <rect x={-3000} y={211} width={6400} height={3000} fill="#0B2A1A" />
-              <text x={START_X + PX_M * AWA.d} y={AWA.feet - 50} fontSize={8.5} fontWeight={900} fill={INK} textAnchor="middle">
+              <text x={START_X + PX_M * AWA.d} y={AWA.feet - 50} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
                 100 m
               </text>
-              <text x={START_X + PX_M * KOFFI.d} y={KOFFI.feet - 50} fontSize={8.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+              <text x={START_X + PX_M * KOFFI.d} y={KOFFI.feet - 50} fontSize={9.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
                 60 m
               </text>
 
@@ -405,13 +405,13 @@ export const SpeedStage: React.FC<StageProps<SpeedState>> = ({ state, interactiv
                   {awaT >= 1 && (
                     <g>
                       <path d={`M${START_X} ${AWA.feet + 12} v4 H${START_X + 15} v-4`} fill="none" stroke="#FDE047" strokeWidth={1.6} />
-                      <Tag x={START_X + 30} y={AWA.feet + 30} text="1 s : 5 m" color={ORANGE} fs={9} />
+                      <Tag x={START_X + 30} y={AWA.feet + 30} text="1 s : 5 m" color={ORANGE} fs={9.2} />
                     </g>
                   )}
                   {koffiT >= 1 && (
                     <g>
                       <path d={`M${START_X} ${KOFFI.feet + 12} v4 H${START_X + 18} v-4`} fill="none" stroke="#FDE047" strokeWidth={1.6} />
-                      <Tag x={START_X + 32} y={KOFFI.feet + 30} text="1 s : 6 m" color={BLUE} fs={9} />
+                      <Tag x={START_X + 32} y={KOFFI.feet + 30} text="1 s : 6 m" color={BLUE} fs={9.2} />
                     </g>
                   )}
                 </g>
@@ -452,10 +452,10 @@ export const SpeedStage: React.FC<StageProps<SpeedState>> = ({ state, interactiv
               <TrafficLight x={TAXI_START + TAXI_PX * LIGHT_M} red={stopped} />
               <line x1={TAXI_START + TAXI_PX * LIGHT_M} y1={158} x2={TAXI_START + TAXI_PX * LIGHT_M} y2={192} stroke="#F8FAFC" strokeWidth={2.5} />
               {/* départ / arrivée */}
-              <text x={TAXI_START} y={244} fontSize={8.5} fontWeight={900} fill="#CBD5E1" textAnchor="middle">
+              <text x={TAXI_START} y={244} fontSize={9.2} fontWeight={900} fill="#CBD5E1" textAnchor="middle">
                 0 m
               </text>
-              <text x={TAXI_START + TAXI_PX * 400} y={244} fontSize={8.5} fontWeight={900} fill="#CBD5E1" textAnchor="middle">
+              <text x={TAXI_START + TAXI_PX * 400} y={244} fontSize={9.2} fontWeight={900} fill="#CBD5E1" textAnchor="middle">
                 400 m
               </text>
               <rect x={TAXI_START + TAXI_PX * 400 - 1.5} y={158} width={3} height={72} fill="#FFFFFF" opacity={0.8} />
@@ -527,7 +527,7 @@ export const SpeedStage: React.FC<StageProps<SpeedState>> = ({ state, interactiv
               <rect x={-3000} y={120} width={6400} height={40} fill="#94A3B8" />
               <Lane feet={LAB_FEET} finishX={START_X + LAB_PX * labD} name="Awa" color={ORANGE} />
               <rect x={-3000} y={211} width={6400} height={3000} fill="#0B2A1A" />
-              <text x={START_X + LAB_PX * labD} y={LAB_FEET - 50} fontSize={9} fontWeight={900} fill={INK} textAnchor="middle">
+              <text x={START_X + LAB_PX * labD} y={LAB_FEET - 50} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
                 {labD} m
               </text>
               <Runner x={labX} phase={labT * 7} running feetY={LAB_FEET} shirt={ORANGE} />

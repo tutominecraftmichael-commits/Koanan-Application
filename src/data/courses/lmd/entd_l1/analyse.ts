@@ -100,18 +100,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour encadrer $x - y$ connaissant $a \\leqslant x \\leqslant b$ et $c \\leqslant y \\leqslant d$, écris d’abord $-d \\leqslant -y \\leqslant -c$ puis additionne : $a - d \\leqslant x - y \\leqslant b - c$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sachant que $2 \\leqslant x \\leqslant 5$ et $1 \\leqslant y \\leqslant 4$, quel est l’encadrement exact de $x - y$ ?',
-              options: [
-                '$1 \\leqslant x - y \\leqslant 1$',
-                '$-2 \\leqslant x - y \\leqslant 4$',
-                '$-3 \\leqslant x - y \\leqslant 4$',
-                '$-2 \\leqslant x - y \\leqslant 3$',
-              ],
+                'Sachant que $3 \\leqslant x \\leqslant 7$ et $1 \\leqslant y \\leqslant 2$, on obtient l’encadrement ___.',
+              options: ['$2 \\leqslant x - y \\leqslant 5$', '$1 \\leqslant x - y \\leqslant 6$', '$1 \\leqslant x - y \\leqslant 5$', '$2 \\leqslant x - y \\leqslant 6$'],
               correctAnswerIndex: 1,
               explanation:
-                'De $1 \\leqslant y \\leqslant 4$, on tire en multipliant par $-1$ : $-4 \\leqslant -y \\leqslant -1$. En additionnant membre à membre avec $2 \\leqslant x \\leqslant 5$, on obtient $2 - 4 \\leqslant x - y \\leqslant 5 - 1$, soit $-2 \\leqslant x - y \\leqslant 4$.',
+                'On encadre d’abord $-y$ : $-2 \\leqslant -y \\leqslant -1$. On additionne ensuite membre à membre : $3 - 2 \\leqslant x - y \\leqslant 7 - 1$. On ne soustrait jamais deux encadrements.',
             },
           },
           {
@@ -172,18 +167,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pense à un voisinage de $a$ comme à une « bulle de rayon $\\varepsilon > 0$ » centrée en $a$ qui tient entièrement dans $V$. S’il manque un côté (comme pour $[0, 1]$ en $0$), ce n’est pas un voisinage de $0$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lequel des ensembles suivants est un **voisinage de $2$** dans $\\mathbb{R}$ ?',
-              options: [
-                '$[2, 5]$',
-                '$]1, 2[ \\cup ]2, 3[$',
-                '$[1, 3] \\cup \\{10\\}$',
-                '$\\{2\\}$',
-              ],
-              correctAnswerIndex: 2,
+                'L’intervalle $[2, 5]$ est un voisinage de $2$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Pour $V = [1, 3] \\cup \\{10\\}$, en choisissant $\\varepsilon = 0{,}5$, on a $[2 - 0{,}5, 2 + 0{,}5] = [1{,}5, 2{,}5] \\subset V$. En revanche, $[2, 5]$ ne contient rien à gauche de $2$, $]1,2[ \\cup ]2,3[$ ne contient même pas $2$, et $\\{2\\}$ ne contient aucun intervalle non trivial.',
+                'Un voisinage de $2$ doit contenir un intervalle ouvert centré en $2$. Ici, aucun nombre un peu plus petit que $2$ n’est dans $[2, 5]$.',
             },
           },
           {
@@ -280,13 +270,35 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans une hérédité avec des fractions, mets systématiquement le facteur commun en facteur avant de développer le numérateur : tu divises par trois le risque d’erreur de calcul.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de la somme $S = 1^2 + 2^2 + 3^2 + \\cdots + 6^2$ ?',
-              options: ['$70$', '$91$', '$105$', '$84$'],
-              correctAnswerIndex: 1,
+                'La somme $1^2 + 2^2 + \\cdots + 8^2$ vaut ___.',
+              options: ['$1\\,296$', '$36$', '$140$', '$204$'],
+              correctAnswerIndex: 3,
               explanation:
-                'Avec la formule $\\sum_{k=1}^{n} k^2 = \\frac{n(n+1)(2n+1)}{6}$ pour $n = 6$, on trouve $S = \\frac{6 \\times 7 \\times 13}{6} = 7 \\times 13 = 91$. Vérification : $1 + 4 + 9 + 16 + 25 + 36 = 91$.',
+                'Avec $\\sum_{k=1}^{n} k^2 = \\frac{n(n+1)(2n+1)}{6}$ et $n = 8$ : $\\frac{8 \\times 9 \\times 17}{6} = 204$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : calculs dans la droite réelle achevée',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque expression à son résultat.',
+              pairs: [
+                { left: '$(-3) \\times (+\\infty)$', right: '$-\\infty$' },
+                { left: '$(-3) \\times (-\\infty)$', right: '$+\\infty$' },
+                { left: '$\\frac{5}{+\\infty}$', right: '$0$' },
+                { left: '$(+\\infty) - (+\\infty)$', right: 'forme indéterminée' },
+              ],
+              explanation:
+                'La règle des signes s’applique avec l’infini. En revanche, $\\infty - \\infty$ et $0 \\times \\infty$ n’ont pas de valeur fixée d’avance.',
             },
           },
         ],
@@ -427,13 +439,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour trouver $x \\in B = \\{1/n \\mid n \\in \\mathbb{N}^*\\}$ tel que $1/n < \\varepsilon$, il suffit de choisir $n = E(1/\\varepsilon) + 1$ : c’est la technique standard de l’examen !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $A$ une partie non vide et majorée de $\\mathbb{R}$ telle que $\\sup(A) = 7$. On pose $B = \\{-x \\mid x \\in A\\}$. Que vaut $\\inf(B)$ ?',
-              options: ['$7$', '$-7$', '$0$', 'On ne peut pas savoir sans connaître $A$'],
-              correctAnswerIndex: 1,
+                'Soit $A$ une partie de $\\mathbb{R}$ avec $\\inf(A) = -4$. Pour $B = \\{-x \\mid x \\in A\\}$, on a $\\sup(B) =$ ___.',
+              options: ['$-4$', '$0$', '$4$', '$\\frac{1}{4}$'],
+              correctAnswerIndex: 2,
               explanation:
-                'La transformation $x \\mapsto -x$ renverse l’ordre : tout majorant $M$ de $A$ devient un minorant $-M$ de $B$, et le plus petit majorant $\\sup(A) = 7$ devient le plus grand minorant $\\inf(B) = -\\sup(A) = -7$.',
+                'Changer de signe renverse l’ordre : le plus grand minorant de $A$, qui est $-4$, devient le plus petit majorant de $B$, qui est $4$.',
             },
           },
           {
@@ -494,18 +506,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Calcule toujours les 4 ou 5 premiers termes ($n = 1, 2, 3, 4, 5$) au brouillon pour visualiser instantanément les candidats à $\\sup$ et $\\inf$ avant de rédiger la preuve.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour $C = \\left\\{(-1)^n + \\frac{1}{n} \\mid n \\in \\mathbb{N}^*\\right\\}$, que valent $\\sup(C)$ et $\\inf(C)$ ?',
-              options: [
-                '$\\sup(C) = 2$ et $\\inf(C) = -1$',
-                '$\\sup(C) = \\frac{3}{2}$ et $\\inf(C) = -1$',
-                '$\\sup(C) = 1$ et $\\inf(C) = 0$',
-                '$\\sup(C) = \\frac{3}{2}$ et $\\inf(C) = 0$',
-              ],
+                'Pour $n \\geqslant 1$, l’ensemble des nombres $3 - \\frac{2}{n}$ a pour borne inférieure $1$ et pour borne supérieure ___.',
+              options: ['$2$', '$3$', '$1$', '$\\frac{5}{2}$'],
               correctAnswerIndex: 1,
               explanation:
-                'Pour $n = 1$, $u_1 = -1 + 1 = 0$. Pour $n = 2$, $u_2 = 1 + \\frac{1}{2} = \\frac{3}{2}$ (et pour tout $n \\geqslant 2$ pair, $u_n \\leqslant \\frac{3}{2}$). Pour $n$ impair grand, $u_n = -1 + \\frac{1}{n} \\to -1^+$ en restant $> -1$. Donc $\\sup(C) = \\frac{3}{2}$ et $\\inf(C) = -1$.',
+                'Pour $n = 1$, on obtient $1$, la plus petite valeur. Ensuite les nombres augmentent et s’approchent de $3$ sans l’atteindre : $3$ est la borne supérieure, mais pas un maximum.',
             },
           },
           {
@@ -530,18 +537,35 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est exactement ce qui explique pourquoi une boucle `while` dont un invariant entier naturel décroît strictement à chaque itération finit forcément par s’arrêter !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces affirmations est **toujours vraie** ?',
-              options: [
-                'Toute partie non vide minorée de $\\mathbb{R}$ possède un minimum',
-                'Toute partie non vide de $\\mathbb{Z}$ possède un minimum',
-                'Toute partie non vide et majorée de $\\mathbb{N}$ possède un maximum',
-                'Toute partie non vide et majorée de $\\mathbb{Q}$ possède une borne supérieure dans $\\mathbb{Q}$',
-              ],
-              correctAnswerIndex: 2,
+                'Toute partie non vide et majorée de $\\mathbb{N}$ possède un maximum.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Une partie non vide majorée de $\\mathbb{N}$ est incluse dans $\\{0, 1, \\dots, M\\}$, donc finie et non vide : elle admet un plus grand élément. Les options A ($]0,1[$), B ($\\mathbb{Z}$) et D ($\\{x\\in\\mathbb{Q} \\mid x^2 \\leqslant 2\\}$) admettent toutes un contre-exemple.',
+                'Une telle partie n’a qu’un nombre fini d’éléments : elle a donc un plus grand élément. C’est faux dans $\\mathbb{R}$ : $[0, 1[$ est majoré mais n’a pas de maximum.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : bornes et extrema',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque ensemble à sa description.',
+              pairs: [
+                { left: '$[0, 1]$', right: 'un minimum et un maximum' },
+                { left: '$[0, 1[$', right: 'un minimum, mais pas de maximum' },
+                { left: '$]0, 1]$', right: 'un maximum, mais pas de minimum' },
+                { left: '$\\mathbb{Z}$', right: 'ni majorant ni minorant' },
+              ],
+              explanation:
+                'Une borne est un maximum ou un minimum seulement si elle appartient à l’ensemble.',
             },
           },
         ],
@@ -615,13 +639,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour transformer un intervalle $[a, b]$ en inégalité de valeur absolue, calcule le centre $c = \\frac{a+b}{2}$ et le rayon $r = \\frac{b-a}{2}$ : alors $x \\in [a, b] \\iff |x - c| \\leqslant r$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’ensemble des réels $x$ vérifiant l’inéquation $|2x - 6| \\leqslant 4$ ?',
-              options: ['$[-1, 5]$', '$[1, 5]$', '$[2, 10]$', '$[-5, -1]$'],
+                'L’ensemble des réels $x$ tels que $|3x - 6| \\leqslant 9$ est ___.',
+              options: ['$[1, 5]$', '$[-1, 5]$', '$[-5, 1]$', '$[-3, 15]$'],
               correctAnswerIndex: 1,
               explanation:
-                '$|2x - 6| \\leqslant 4 \\iff 2|x - 3| \\leqslant 4 \\iff |x - 3| \\leqslant 2 \\iff 3 - 2 \\leqslant x \\leqslant 3 + 2$, soit $x \\in [1, 5]$.',
+                '$|3x - 6| = 3|x - 2|$, donc $|x - 2| \\leqslant 3$ : $x$ est à une distance d’au plus $3$ de $2$, soit $-1 \\leqslant x \\leqslant 5$.',
             },
           },
           {
@@ -718,18 +742,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour comparer deux expressions positives contenant des racines carrées, compare leurs carrés : $A \\leqslant B \\iff A^2 \\leqslant B^2$ (valable uniquement lorsque $A \\geqslant 0$ et $B \\geqslant 0$ !).',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour quels réels positifs $a, b \\in \\mathbb{R}_+$ a-t-on l’égalité $\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}$ ?',
-              options: [
-                'Pour tous $a, b \\geqslant 0$',
-                'Si et seulement si $a = b$',
-                'Si et seulement si $a = 0$ ou $b = 0$',
-                'Si et seulement si $a = 0$ et $b = 0$',
-              ],
-              correctAnswerIndex: 2,
+                'Pour tous réels positifs $a$ et $b$, on a $\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'En élevant au carré, $\\sqrt{a+b} = \\sqrt{a} + \\sqrt{b} \\iff a + b = a + b + 2\\sqrt{ab} \\iff \\sqrt{ab} = 0 \\iff ab = 0 \\iff a = 0$ ou $b = 0$.',
+                'Avec $a = 9$ et $b = 16$ : $\\sqrt{25} = 5$, mais $\\sqrt{9} + \\sqrt{16} = 7$. L’égalité n’est vraie que si $a = 0$ ou $b = 0$ ; en général, $\\sqrt{a + b} \\leqslant \\sqrt{a} + \\sqrt{b}$.',
             },
           },
           {
@@ -823,13 +842,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En programmation (Python `math.floor`, Excel `ENT`), `floor(-2.3)` renvoie `-3` tandis que `int(-2.3)` renvoie `-2` (troncature vers zéro). En mathématiques, $E(x)$ est toujours `floor(x)` !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch1_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Que vaut $E(-7{,}25) + E(7{,}25) + E(-6)$ ?",
-              options: ["$-7$","$-6$","$-8$","$-1$"],
-              correctAnswerIndex: 0,
+                'La partie entière de $-4{,}3$ est $E(-4{,}3) =$ ___.',
+              options: ['$-4$', '$4$', '$-5$', '$5$'],
+              correctAnswerIndex: 2,
               explanation:
-                "$7{,}25 \\notin \\mathbb{Z}$ : $E(-7{,}25) = -8$ et $E(7{,}25) = 7$, leur somme vaut $-1$. Comme $-6 \\in \\mathbb{Z}$, $E(-6) = -6$. Total : $-1 - 6 = -7$.",
+                'La partie entière est le plus grand entier inférieur ou égal au nombre : $-5 \\leqslant -4{,}3 < -4$. Pour un négatif, ce n’est pas la partie avant la virgule.',
             },
           },
           {
@@ -866,6 +885,28 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Comme $-2 \\in \\mathbb{Z}$, $E(3x + 1) = -2 \\iff -2 \\leqslant 3x + 1 < -1 \\iff -3 \\leqslant 3x < -2 \\iff -1 \\leqslant x < -\\frac{2}{3}$, soit $x \\in \\left[-1, -\\frac{2}{3}\\right[$.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : valeur absolue et partie entière',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque expression à sa valeur.',
+              pairs: [
+                { left: '$|-3| + |2|$', right: '$5$' },
+                { left: '$|-3 + 2|$', right: '$1$' },
+                { left: '$E(2{,}9)$', right: '$2$' },
+                { left: '$E(-2{,}9)$', right: '$-3$' },
+              ],
+              explanation:
+                'Les deux premières lignes montrent l’inégalité triangulaire : $|x + y| \\leqslant |x| + |y|$.',
             },
           },
         ],
@@ -956,18 +997,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier qu’une formule explicite correspond bien à une relation de récurrence, vérifie toujours l’indice initial $n_0$ (souvent $0$ ou $1$) : un décalage d’un cran fausse tous les calculs !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un capital de $500\\,000\\ \\text{FCFA}$ est placé à intérêts composés au taux annuel de $10\\%$. Quelle est sa valeur acquise au bout de $2$ ans ?',
-              options: [
-                '$600\\,000\\ \\text{FCFA}$',
-                '$605\\,000\\ \\text{FCFA}$',
-                '$550\\,000\\ \\text{FCFA}$',
-                '$610\\,000\\ \\text{FCFA}$',
-              ],
-              correctAnswerIndex: 1,
+                'Un capital de $200\\,000$ FCFA placé à intérêts composés au taux annuel de $5\\,\\%$ vaut ___ FCFA au bout de $2$ ans.',
+              options: ['$220\\,000$', '$210\\,000$', '$225\\,000$', '$220\\,500$'],
+              correctAnswerIndex: 3,
               explanation:
-                'À intérêts composés, $x_2 = C(1 + i)^2 = 500\\,000 \\times (1{,}1)^2 = 500\\,000 \\times 1{,}21 = 605\\,000\\ \\text{FCFA}$ (soit $5\\,000\\ \\text{FCFA}$ de plus qu’à intérêts simples).',
+                '$200\\,000 \\times 1{,}05^2 = 200\\,000 \\times 1{,}1025 = 220\\,500$. À intérêts simples, on aurait seulement $220\\,000$ FCFA.',
             },
           },
           {
@@ -1096,18 +1132,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour tester instantanément une affirmation universelle sur les suites en QCM, garde toujours en poche tes trois contre-exemples magiques : $u_n = (-1)^n$, $u_n = \\frac{(-1)^n}{n}$ et $u_n = -1$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit $(u_n)$ une suite réelle et $l \\in \\mathbb{R}$. Laquelle des affirmations suivantes est **vraie** ?',
-              options: [
-                'Si $\\lim_{n \\to +\\infty} |u_n| = |l|$, alors $\\lim_{n \\to +\\infty} u_n = l$',
-                'Si $\\lim_{n \\to +\\infty} u_n^2 = l$, alors $\\lim_{n \\to +\\infty} u_n = \\sqrt{l}$',
-                'Toute suite convergente est bornée',
-                'Toute suite bornée est convergente',
-              ],
-              correctAnswerIndex: 2,
+                'Toute suite convergente est bornée.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Toute suite convergente est bornée (C est vraie). A et B sont réfutées par $u_n = (-1)^n$ (avec $l=1$), et D est également réfutée par $u_n = (-1)^n$, qui est bornée entre $-1$ et $1$ mais diverge.',
+                'À partir d’un certain rang, tous les termes sont proches de la limite. La réciproque est fausse : $u_n = (-1)^n$ est bornée, mais ne converge pas.',
             },
           },
           {
@@ -1132,13 +1163,35 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès que tu vois $\\sin(n)$, $\\cos(n)$ ou $(-1)^n$ divisé par un terme qui tend vers $+\\infty$, pense immédiatement au théorème des gendarmes avec l’encadrement $-1 \\leqslant \\sin(n) \\leqslant 1$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la limite quand $n \\to +\\infty$ de la suite $u_n = \\frac{4n^2 + \\cos(n)}{2n^2 - n + 1}$ ?',
-              options: ['$0$', '$2$', '$+\\infty$', 'Elle n’a pas de limite à cause de $\\cos(n)$'],
+                'Quand $n \\to +\\infty$, la suite $u_n = \\frac{6n^2 + \\sin(n)}{2n^2 + 5n}$ tend vers ___.',
+              options: ['$0$', '$3$', '$+\\infty$', '$\\frac{6}{7}$'],
               correctAnswerIndex: 1,
               explanation:
-                'On divise numérateur et dénominateur par $n^2$ : $u_n = \\frac{4 + \\frac{\\cos(n)}{n^2}}{2 - \\frac{1}{n} + \\frac{1}{n^2}}$. Comme $-\\frac{1}{n^2} \\leqslant \\frac{\\cos(n)}{n^2} \\leqslant \\frac{1}{n^2}$, le théorème des gendarmes donne $\\frac{\\cos(n)}{n^2} \\to 0$, donc $u_n \\to \\frac{4}{2} = 2$.',
+                'On divise en haut et en bas par $n^2$ : $\\frac{6 + \\sin(n)/n^2}{2 + 5/n}$. Comme $\\frac{\\sin(n)}{n^2} \\to 0$ et $\\frac{5}{n} \\to 0$, la limite est $\\frac{6}{2} = 3$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : comportement d’une suite',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque suite à son comportement.',
+              pairs: [
+                { left: '$u_n = 2 + \\frac{1}{n}$', right: 'converge vers $2$' },
+                { left: '$u_n = 5 - 8n$', right: 'diverge vers $-\\infty$' },
+                { left: '$u_n = 3^n$', right: 'diverge vers $+\\infty$' },
+                { left: '$u_n = (-1)^n$', right: 'n’a pas de limite' },
+              ],
+              explanation:
+                '« Diverger » veut dire « ne pas converger » : la suite peut tendre vers l’infini, ou n’avoir aucune limite.',
             },
           },
         ],
@@ -1207,18 +1260,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas majorant et limite : prouver $u_n \\leqslant 5$ prouve que la suite converge vers un $l \\leqslant 5$, pas que $l = 5$. Pour trouver $l$, il faut une seconde étape (comme $f(l) = l$).',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'On sait qu’une suite $(u_n)$ est décroissante et que pour tout $n \\in \\mathbb{N}$, $u_n \\geqslant -3$. Que peut-on conclure avec certitude ?',
-              options: [
-                '$(u_n)$ converge vers $-3$',
-                '$(u_n)$ converge vers une limite finie $l \\geqslant -3$',
-                '$(u_n)$ converge vers une limite finie $l \\leqslant -3$',
-                'On ne peut rien conclure sans savoir si $(u_n)$ est majorée',
-              ],
+                'Une suite décroissante et minorée par $-3$ converge forcément vers $-3$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une suite décroissante est automatiquement majorée par $u_0$. Comme elle est minorée par $-3$, le théorème de convergence monotone assure qu’elle converge vers $l = \\inf u_n \\geqslant -3$ (mais $l$ peut être strictement supérieur à $-3$, par exemple $u_n = \\frac{1}{n+1} \\to 0 \\geqslant -3$).',
+                'Elle converge, mais vers une limite $l \\geqslant -3$. Par exemple, $u_n = \\frac{1}{n}$ est décroissante et minorée par $-3$, et elle tend vers $0$.',
             },
           },
           {
@@ -1310,13 +1358,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès que tu rencontres une limite du type $(1 + u_n)^{v_n}$ avec $u_n \\to 0$ et $v_n \\to \\infty$, passe toujours à l’exponentielle : $\\exp(v_n \\ln(1 + u_n)) \\sim \\exp(v_n u_n)$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la limite quand $n \\to +\\infty$ de la suite $a_n = \\left(1 + \\frac{3}{n}\\right)^n$ ?',
-              options: ['$1$', '$+\\infty$', '$e^3$', '$3e$'],
-              correctAnswerIndex: 2,
+                'Quand $n \\to +\\infty$, la suite $\\left(1 + \\frac{5}{n}\\right)^n$ tend vers ___.',
+              options: ['$e^5$', '$1$', '$+\\infty$', '$5e$'],
+              correctAnswerIndex: 0,
               explanation:
-                'On écrit $a_n = \\exp\\left(n \\ln\\left(1 + \\frac{3}{n}\\right)\\right)$. Comme $\\ln\\left(1 + \\frac{3}{n}\\right) \\sim \\frac{3}{n}$ quand $n \\to +\\infty$, on a $n \\ln\\left(1 + \\frac{3}{n}\\right) \\to 3$, donc $a_n \\to e^3$.',
+                '$\\left(1 + \\frac{5}{n}\\right)^n = \\exp\\left(n \\ln\\left(1 + \\frac{5}{n}\\right)\\right)$ et $n \\ln\\left(1 + \\frac{5}{n}\\right) \\to 5$. Ce n’est pas $1$ : « $1^\\infty$ » est une forme indéterminée.',
             },
           },
           {
@@ -1376,13 +1424,35 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour $\\sqrt{n^2 + 4n} - n$, la quantité conjuguée donne $\\frac{4n}{\\sqrt{n^2+4n} + n} = \\frac{4}{\\sqrt{1 + 4/n} + 1} \\to \\frac{4}{2} = 2$ (ne pas oublier le $2$ au dénominateur !).',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la limite quand $n \\to +\\infty$ de $u_n = \\sqrt{n^2 + 6n} - n$ ?',
-              options: ['$0$', '$3$', '$6$', '$+\\infty$'],
-              correctAnswerIndex: 1,
+                'Quand $n \\to +\\infty$, la suite $\\sqrt{n^2 + 10n} - n$ tend vers ___.',
+              options: ['$0$', '$10$', '$+\\infty$', '$5$'],
+              correctAnswerIndex: 3,
               explanation:
-                'Par l’expression conjuguée, $u_n = \\frac{(n^2 + 6n) - n^2}{\\sqrt{n^2 + 6n} + n} = \\frac{6n}{n\\left(\\sqrt{1 + 6/n} + 1\\right)} = \\frac{6}{\\sqrt{1 + 6/n} + 1} \\xrightarrow[n\\to+\\infty]{} \\frac{6}{1 + 1} = 3$.',
+                'On multiplie par l’expression conjuguée : $\\frac{10n}{\\sqrt{n^2 + 10n} + n} = \\frac{10}{\\sqrt{1 + 10/n} + 1} \\to \\frac{10}{2} = 5$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : théorèmes de convergence',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à sa conclusion.',
+              pairs: [
+                { left: 'Suite croissante et majorée', right: 'elle converge' },
+                { left: 'Suite croissante et non majorée', right: 'elle tend vers $+\\infty$' },
+                { left: 'Deux suites adjacentes', right: 'elles ont la même limite' },
+                { left: '$\\sum \\frac{1}{k}$ (série harmonique)', right: 'elle diverge, même si $\\frac{1}{k}$ tend vers $0$' },
+              ],
+              explanation:
+                'Attention : $\\frac{1}{k} \\to 0$, et pourtant la somme $1 + \\frac{1}{2} + \\frac{1}{3} + \\cdots$ dépasse tous les nombres.',
             },
           },
         ],
@@ -1456,13 +1526,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour reconnaître si une suite est arithmétique, calcule $u_{n+1} - u_n$ : si le résultat est une constante indépendante de $n$, c’est gagné !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $(u_n)$ la suite arithmétique de premier terme $u_0 = 5$ et de raison $r = 3$. Quelle est la valeur de la somme $S = u_0 + u_1 + \\cdots + u_{10}$ ?',
-              options: ['$200$', '$220$', '$185$', '$210$'],
-              correctAnswerIndex: 1,
+                'Pour la suite arithmétique de premier terme $u_0 = 2$ et de raison $4$, la somme $u_0 + u_1 + \\cdots + u_{10}$ vaut ___.',
+              options: ['$242$', '$220$', '$200$', '$264$'],
+              correctAnswerIndex: 0,
               explanation:
-                'On a $u_{10} = 5 + 10 \\times 3 = 35$, et il y a $10 - 0 + 1 = 11$ termes. Donc $S = 11 \\times \\frac{5 + 35}{2} = 11 \\times 20 = 220$.',
+                '$u_{10} = 2 + 10 \\times 4 = 42$ et il y a $11$ termes : $11 \\times \\frac{2 + 42}{2} = 11 \\times 22 = 242$. L’erreur courante est de compter $10$ termes.',
             },
           },
           {
@@ -1518,18 +1588,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens ce lien direct entre Analyse et Macroéconomie : la formule $\\Delta Y = \\frac{1}{1-c}\\Delta G$ n’est rien d’autre que la somme d’une série géométrique de raison $c$ !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie où la propension marginale à consommer vaut $c = 0{,}75$, l’État injecte $20$ milliards de FCFA. Quel est l’impact économique total (limite des dépenses cumulées) ?',
-              options: [
-                '$26{,}67$ milliards de FCFA',
-                '$35$ milliards de FCFA',
-                '$80$ milliards de FCFA',
-                '$15$ milliards de FCFA',
-              ],
-              correctAnswerIndex: 2,
+                'Si la propension marginale à consommer vaut $0{,}8$, une injection de $10$ milliards de FCFA a un effet total de ___ milliards.',
+              options: ['$50$', '$12{,}5$', '$18$', '$8$'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le multiplicateur keynésien vaut $k = \\frac{1}{1 - c} = \\frac{1}{1 - 0{,}75} = \\frac{1}{0{,}25} = 4$. L’impact total est donc $4 \\times 20 = 80$ milliards de FCFA.',
+                'Le multiplicateur vaut $\\frac{1}{1 - 0{,}8} = 5$, donc l’effet total est $5 \\times 10 = 50$ milliards de FCFA.',
             },
           },
           {
@@ -1555,18 +1620,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $f$ est croissante, il suffit de comparer $u_1$ et $u_0$ : si $u_1 \\geqslant u_0$, la suite est croissante ; si $u_1 \\leqslant u_0$, elle est décroissante !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch2_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit $u_{n+1} = f(u_n)$ où $f$ est **croissante** sur un intervalle stable $I$. On observe $u_0 = 5$ et $u_1 = 3{,}2$. Que peut-on dire de la suite $(u_n)$ ?',
-              options: [
-                'Elle est croissante car $f$ est croissante',
-                'Elle est décroissante car $f$ est croissante et $u_1 < u_0$',
-                'Elle oscille entre $3{,}2$ et $5$',
-                'Elle diverge vers $+\\infty$',
-              ],
-              correctAnswerIndex: 1,
+                'Si $f$ est croissante et si $u_{n+1} = f(u_n)$ avec $u_1 < u_0$, alors la suite $(u_n)$ est décroissante.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Comme $u_1 \\leqslant u_0$ et $f$ est croissante, on obtient $f(u_1) \\leqslant f(u_0)$, soit $u_2 \\leqslant u_1$, et par récurrence $u_{n+1} \\leqslant u_n$ pour tout $n$ : la suite est décroissante.',
+                'Comme $f$ garde l’ordre, $u_1 \\leqslant u_0$ donne $u_2 \\leqslant u_1$, puis $u_3 \\leqslant u_2$, et ainsi de suite par récurrence.',
             },
           },
           {
@@ -1664,6 +1724,28 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La suite est croissante et majorée par $1$, donc converge vers un réel $l \\in [0, 1]$. La fonction $f(x) = \\frac{1}{2}(x^2 + 1)$ est polynomiale donc continue : $l = \\frac{1}{2}(l^2 + 1) \\iff l^2 - 2l + 1 = 0 \\iff (l - 1)^2 = 0 \\iff l = 1$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : suites arithmétiques et géométriques',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa formule.',
+              pairs: [
+                { left: 'Terme général arithmétique', right: '$u_n = u_0 + nr$' },
+                { left: 'Terme général géométrique', right: '$u_n = u_0\\, q^n$' },
+                { left: 'Somme $1 + q + \\cdots + q^n$ (si $q \\neq 1$)', right: '$\\frac{1 - q^{n+1}}{1 - q}$' },
+                { left: 'Limite de cette somme si $|q| < 1$', right: '$\\frac{1}{1 - q}$' },
+              ],
+              explanation:
+                'Dans la somme, l’exposant est $n + 1$ : c’est le nombre de termes.',
             },
           },
         ],
@@ -1809,18 +1891,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit $f(x) = \\frac{|x - 3|}{x - 3}$ pour $x \\neq 3$. Que valent $\\lim_{x \\to 3^-} f(x)$, $\\lim_{x \\to 3^+} f(x)$ et $\\lim_{x \\to 3} f(x)$ ?',
-              options: [
-                '$-1$, $+1$, et la limite en $3$ vaut $0$',
-                '$-1$, $+1$, et la limite en $3$ n’existe pas',
-                '$+1$, $+1$, et la limite en $3$ vaut $1$',
-                '$-\\infty$, $+\\infty$, et la limite en $3$ n’existe pas',
-              ],
-              correctAnswerIndex: 1,
+                'La fonction $f(x) = \\frac{|x - 3|}{x - 3}$ n’a pas de limite en $3$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour $x < 3$, $x - 3 < 0$ donc $|x - 3| = -(x - 3)$ et $f(x) = -1 \\to -1$. Pour $x > 3$, $|x - 3| = x - 3$ donc $f(x) = 1 \\to 1$. Comme $-1 \\neq 1$, la limite en $3$ n’existe pas.',
+                'Pour $x < 3$, $f(x) = -1$ ; pour $x > 3$, $f(x) = 1$. Les limites à gauche et à droite sont différentes : la limite en $3$ n’existe pas.',
             },
           },
           {
@@ -1845,13 +1922,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour $\\frac{x^3 - 5x^2}{2x^4 - 7x^2}$ en $+\\infty$, le degré du dénominateur ($4$) dépasse celui du numérateur ($3$), donc la limite vaut immédiatement $0$ !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de $\\lim_{x \\to +\\infty} \\frac{x^3 - 5x^2}{2x^4 - 7x^2}$ ?',
-              options: ['$+\\infty$', '$\\frac{1}{2}$', '$0$', 'La limite n’existe pas'],
+                'Quand $x \\to +\\infty$, $\\frac{3x^3 - 5x^2}{6x^3 + 7x}$ tend vers ___.',
+              options: ['$0$', '$+\\infty$', '$\\frac{1}{2}$', '$-\\frac{5}{7}$'],
               correctAnswerIndex: 2,
               explanation:
-                'En $+\\infty$, on factorise les termes dominants : $\\frac{x^3(1 - 5/x)}{2x^4(1 - 7/(2x^2))} = \\frac{1}{2x} \\cdot \\frac{1 - 5/x}{1 - 7/(2x^2)} \\xrightarrow[x\\to+\\infty]{} 0 \\times 1 = 0$.',
+                'En l’infini, seuls comptent les termes de plus haut degré : $\\frac{3x^3}{6x^3} = \\frac{1}{2}$.',
             },
           },
           {
@@ -1912,13 +1989,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour $\\frac{x + 2 - \\sqrt{4 - x^2}}{x}$, couper la fraction en $\\frac{x}{x} + \\frac{2 - \\sqrt{4-x^2}}{x} = 1 + \\frac{2 - \\sqrt{4-x^2}}{x}$ rend le conjugué deux fois plus simple !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de $\\lim_{x \\to -\\infty} \\frac{\\sqrt{4x^2 + 3x}}{x}$ ?',
-              options: ['$2$', '$-2$', '$0$', '$-\\infty$'],
-              correctAnswerIndex: 1,
+                'Quand $x \\to -\\infty$, $\\frac{\\sqrt{9x^2 + x}}{x}$ tend vers ___.',
+              options: ['$3$', '$0$', '$-\\infty$', '$-3$'],
+              correctAnswerIndex: 3,
               explanation:
-                'Pour $x < 0$, $\\sqrt{4x^2 + 3x} = |x|\\sqrt{4 + 3/x} = -x\\sqrt{4 + 3/x}$. Donc $\\frac{\\sqrt{4x^2 + 3x}}{x} = -\\sqrt{4 + 3/x} \\xrightarrow[x\\to -\\infty]{} -\\sqrt{4} = -2$.',
+                'Pour $x < 0$, $\\sqrt{9x^2 + x} = |x| \\sqrt{9 + \\frac{1}{x}} = -x\\sqrt{9 + \\frac{1}{x}}$. Le quotient vaut $-\\sqrt{9 + \\frac{1}{x}}$, qui tend vers $-3$.',
             },
           },
           {
@@ -1950,6 +2027,28 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 "Si $0 < x < \\varepsilon^3$, la racine cubique étant strictement croissante, $\\sqrt[3]{x} < \\sqrt[3]{\\varepsilon^3} = \\varepsilon$. Avec $\\eta = \\varepsilon$ et $\\varepsilon = 0{,}001$, on aurait $\\sqrt[3]{0{,}0009} \\approx 0{,}097 > 0{,}001$.",
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : lever une indétermination',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque limite à la bonne méthode.',
+              pairs: [
+                { left: 'Polynôme sur polynôme en $+\\infty$', right: 'factoriser les termes de plus haut degré' },
+                { left: 'Différence de racines en $+\\infty$', right: 'multiplier par l’expression conjuguée' },
+                { left: '$x^2 \\cos\\frac{1}{x}$ en $0$', right: 'théorème des gendarmes' },
+                { left: 'Valeur absolue autour du point', right: 'étudier la gauche et la droite séparément' },
+              ],
+              explanation:
+                'Pour montrer qu’une fonction n’a pas de limite, on peut aussi trouver deux suites qui donnent deux limites différentes.',
             },
           },
         ],
@@ -2054,13 +2153,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un polynôme a un terme constant non nul (ex : $P(x) = 5 + 2x + x^2$), son monôme de plus bas degré est la constante $5$ (degré $0$), donc $P(x) \\sim_0 5$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle fonction est équivalente à $f(x) = 4x^3 + 2x^2 - x$ au voisinage de $0$ ?',
-              options: ['$4x^3$', '$2x^2$', '$-x$', '$4x^3 + 2x^2$'],
-              correctAnswerIndex: 2,
+                'Au voisinage de $0$, le polynôme $5x^4 - 3x^2 + 7x$ est équivalent à ___.',
+              options: ['$5x^4$', '$7x$', '$-3x^2$', '$4x^2$'],
+              correctAnswerIndex: 1,
               explanation:
-                'Au voisinage de $0$, un polynôme est équivalent à son monôme de plus bas degré : $\\frac{4x^3 + 2x^2 - x}{-x} = -4x^2 - 2x + 1 \\xrightarrow[x\\to 0]{} 1$, donc $f(x) \\sim_0 -x$.',
+                'Près de $0$, c’est le terme de plus **bas** degré qui domine : $\\frac{5x^4 - 3x^2 + 7x}{7x} \\to 1$. À l’infini, ce serait $5x^4$.',
             },
           },
           {
@@ -2121,13 +2220,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour $\\lim_{x \\to 0} \\frac{\\ln(1 + 5x)}{\\sin(2x)}$, utilise les équivalents : $\\ln(1+5x) \\sim_0 5x$ et $\\sin(2x) \\sim_0 2x$, donc le quotient équivaut à $\\frac{5x}{2x} = \\frac{5}{2}$ en deux secondes !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la limite quand $x \\to 0$ de $\\frac{1 - \\cos(2x)}{x \\ln(1 + 3x)}$ ?',
-              options: ['$\\frac{2}{3}$', '$\\frac{1}{3}$', '$\\frac{4}{3}$', '$0$'],
-              correctAnswerIndex: 0,
+                'Quand $x \\to 0$, $\\frac{1 - \\cos(4x)}{x \\sin(2x)}$ tend vers ___.',
+              options: ['$2$', '$8$', '$4$', '$0$'],
+              correctAnswerIndex: 2,
               explanation:
-                'En $0$, $1 - \\cos(2x) \\sim_0 \\frac{(2x)^2}{2} = 2x^2$, et $x\\ln(1 + 3x) \\sim_0 x(3x) = 3x^2$. Par quotient, l’expression est équivalente en $0$ à $\\frac{2x^2}{3x^2} = \\frac{2}{3}$, qui est donc la limite.',
+                'En $0$ : $1 - \\cos(4x) \\sim \\frac{(4x)^2}{2} = 8x^2$ et $x \\sin(2x) \\sim 2x^2$. Le quotient tend vers $\\frac{8}{2} = 4$.',
             },
           },
           {
@@ -2152,18 +2251,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un excellent réflexe : ne remplace JAMAIS un morceau d’une somme par son équivalent ; remplace uniquement des **facteurs** entiers d’un produit ou d’un quotient.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'On considère $f_1(x) = x + x^2$ et $f_2(x) = -x + x^3$ au voisinage de $0$. On a $f_1 \\sim_0 x$ et $f_2 \\sim_0 -x$. Que peut-on conclure en général sur l’équivalent de $f_1 + f_2$ ?',
-              options: [
-                '$f_1 + f_2 \\sim_0 x + (-x) = 0$',
-                '$f_1 + f_2 \\sim_0 x^3$',
-                'On ne peut rien conclure en général par addition d’équivalents (ici $f_1 + f_2 \\sim_0 x^2$)',
-                '$f_1 + f_2$ n’admet aucun équivalent en $0$',
-              ],
-              correctAnswerIndex: 2,
+                'Si $f_1 \\sim_0 x$ et $f_2 \\sim_0 -x$, alors on peut additionner : $f_1 + f_2 \\sim_0 0$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’addition n’est pas compatible avec la relation d’équivalence car les termes principaux $x$ et $-x$ s’annulent. En calculant directement la somme, $f_1(x) + f_2(x) = x^2 + x^3 \\sim_0 x^2$.',
+                'On n’additionne pas des équivalents. Avec $f_1(x) = x + x^2$ et $f_2(x) = -x + x^3$, la somme vaut $x^2 + x^3$, équivalente à $x^2$. Aucune fonction utile n’est équivalente à $0$.',
             },
           },
           {
@@ -2195,6 +2289,28 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'En posant $h = x - 1 \\to 0$, $\\ln(x) = \\ln(1+h) \\sim_0 h = x - 1$. Au dénominateur, $x^2 - 1 = (x - 1)(x + 1) \\sim_1 2(x - 1)$. Donc $\\frac{\\ln(x)}{x^2 - 1} \\sim_1 \\frac{x - 1}{2(x - 1)} = \\frac{1}{2}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : équivalents usuels en $0$',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque fonction à son équivalent quand $x$ tend vers $0$.',
+              pairs: [
+                { left: '$\\sin x$', right: '$x$' },
+                { left: '$1 - \\cos x$', right: '$\\frac{x^2}{2}$' },
+                { left: '$\\sqrt{1 + x} - 1$', right: '$\\frac{x}{2}$' },
+                { left: '$\\ln(1 + 3x)$', right: '$3x$' },
+              ],
+              explanation:
+                'On peut multiplier, diviser et élever des équivalents à une puissance, mais pas les additionner.',
             },
           },
         ],
@@ -2263,18 +2379,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour rendre continue en $a$ une fonction définie par morceaux avec un paramètre $m$, écris l’équation $\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x) = f(a)$ et résous en $m$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour qu’une fonction $f$ soit continue en un point $a$, laquelle de ces conditions **N’EST PAS** nécessaire ?',
-              options: [
-                '$f$ doit être définie en $a$',
-                'La limite $\\lim_{x \\to a} f(x)$ doit exister et être finie',
-                '$f$ doit être dérivable en $a$',
-                '$\\lim_{x \\to a} f(x)$ doit être égale à $f(a)$',
-              ],
-              correctAnswerIndex: 2,
+                'Une fonction peut être continue en $a$ sans être dérivable en $a$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La dérivabilité est une propriété strictement plus forte que la continuité : la fonction $x \\mapsto |x|$ est continue en $0$ bien qu’elle n’y soit pas dérivable.',
+                '$x \\mapsto |x|$ est continue en $0$, mais n’y est pas dérivable : la courbe fait un angle. La continuité ne demande que $\\lim_{x \\to a} f(x) = f(a)$.',
             },
           },
           {
@@ -2299,13 +2410,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais de justifier la continuité **en dehors** des points de raccord en une phrase courte (« sur $]a, b[$, $F$ est affine donc continue ») : cela rapporte des points faciles en copie.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $f$ définie sur $\\mathbb{R}$ par $f(x) = 2x + 3$ si $x \\leqslant 1$, et $f(x) = x^2 + m$ si $x > 1$. Quelle valeur de $m$ rend $f$ continue en $x = 1$ ?',
-              options: ['$m = 3$', '$m = 4$', '$m = 5$', '$m = 2$'],
-              correctAnswerIndex: 1,
+                'Soit $f(x) = 3x + 1$ si $x \\leqslant 2$ et $f(x) = x^2 + m$ si $x > 2$. La fonction $f$ est continue en $2$ si $m =$ ___.',
+              options: ['$7$', '$4$', '$3$', '$1$'],
+              correctAnswerIndex: 2,
               explanation:
-                'On a $f(1) = \\lim_{x \\to 1^-} f(x) = 2(1) + 3 = 5$, et $\\lim_{x \\to 1^+} f(x) = 1^2 + m = 1 + m$. Pour la continuité en $1$, il faut $1 + m = 5$, soit $m = 4$.',
+                'À gauche, $f(2) = 3 \\times 2 + 1 = 7$. À droite, la limite vaut $4 + m$. Il faut $4 + m = 7$, donc $m = 3$.',
             },
           },
           {
@@ -2392,18 +2503,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_analyse_ch3_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une fonction $f$ est continue sur $[0, 2]$ avec $f(0) = -1$ et $f(2) = 5$. Lequel de ces énoncés est **garanti** par le TVI seul ?',
-              options: [
-                'Il existe au moins un $c \\in [0, 2]$ tel que $f(c) = 0$',
-                '$f$ est croissante sur $[0, 2]$',
-                '$f$ admet un maximum en $x = 2$',
-                'Il existe un unique $c \\in [0, 2]$ tel que $f(c) = 0$',
-              ],
+                'Une fonction continue sur $[0, 2]$ avec $f(0) = -1$ et $f(2) = 5$ s’annule ___ sur cet intervalle.',
+              options: ['au moins une fois', 'exactement une fois', 'au plus une fois', 'peut-être jamais'],
               correctAnswerIndex: 0,
               explanation:
-                '$0$ est compris entre $f(0) = -1$ et $f(2) = 5$, donc le TVI garantit l’existence d’au moins un $c \\in [0, 2]$ tel que $f(c) = 0$. Sans information sur la monotonie, $f$ peut osciller, couper l’axe plusieurs fois et atteindre un maximum supérieur à $5$ à l’intérieur de $[0, 2]$.',
+                '$0$ est compris entre $-1$ et $5$ : le théorème des valeurs intermédiaires garantit **au moins** une solution. Pour en avoir une seule, il faudrait aussi savoir que $f$ est strictement monotone.',
             },
           },
           {
@@ -2476,6 +2582,28 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Comme $f([0, 1]) \\subset [0, 1]$, on a $0 \\leqslant f(0)$ donc $g(0) = f(0) - 0 \\geqslant 0$, et $f(1) \\leqslant 1$ donc $g(1) = f(1) - 1 \\leqslant 0$. Comme $g$ est continue sur $[0, 1]$, le TVI assure l’existence d’un $c \\in [0, 1]$ tel que $g(c) = 0$, soit $f(c) = c$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : continuité et grands théorèmes',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque théorème à ce qu’il garantit.',
+              pairs: [
+                { left: 'Valeurs intermédiaires', right: 'toute valeur entre $f(a)$ et $f(b)$ est atteinte' },
+                { left: 'Weierstrass', right: 'un maximum et un minimum sur $[a, b]$' },
+                { left: 'Point fixe (continue de $[0,1]$ dans $[0,1]$)', right: 'il existe $c$ tel que $f(c) = c$' },
+                { left: 'Prolongement par continuité', right: 'on pose $f(a) = \\lim_{x \\to a} f(x)$' },
+              ],
+              explanation:
+                'Les trois premiers demandent la continuité sur un intervalle **fermé et borné**.',
             },
           },
         ],
@@ -2602,18 +2730,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le $\\text{DL}_1$ est une machine à calculer des limites $\\frac{0}{0}$ : $\\lim_{x\\to a} \\frac{f(x) - f(a)}{x - a} = f’(a)$ permet d’évaluer instantanément $\\lim_{x\\to 0} \\frac{\\sin x}{x} = \\cos(0) = 1$ ou $\\lim_{x\\to 1} \\frac{\\ln x}{x - 1} = \\frac{1}{1} = 1$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’équation de la tangente à la courbe de $f(x) = \\ln(x) + 2x$ au point d’abscisse $a = 1$ ?',
-              options: [
-                '$y = 3x - 1$',
-                '$y = 2x + 1$',
-                '$y = 3x + 2$',
-                '$y = x + 1$',
-              ],
-              correctAnswerIndex: 0,
+                'La tangente à la courbe de $f(x) = \\ln(x) + 4x$ au point d’abscisse $1$ a pour équation $y =$ ___.',
+              options: ['$4x + 1$', '$5x + 4$', '$5x - 1$', '$x + 3$'],
+              correctAnswerIndex: 2,
               explanation:
-                'On a $f(1) = \\ln(1) + 2(1) = 2$ et $f’(x) = \\frac{1}{x} + 2$, donc $f’(1) = 1 + 2 = 3$. La tangente a pour équation $y = f(1) + f’(1)(x - 1) = 2 + 3(x - 1) = 3x - 1$.',
+                '$f(1) = 4$ et $f\'(x) = \\frac{1}{x} + 4$, donc $f\'(1) = 5$. La tangente est $y = 4 + 5(x - 1) = 5x - 1$.',
             },
           },
           {
@@ -2638,16 +2761,11 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les fonctions continues partout mais dérivables nulle part existent aussi (fonction de Weierstrass, trajectoires du mouvement brownien en finance quantitative) !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces affirmations sur la continuité et la dérivabilité en un point $a$ est **exacte** ?',
-              options: [
-                'Si $f$ est continue en $a$, alors $f$ est dérivable en $a$',
-                'Si $f$ n’est pas dérivable en $a$, alors $f$ n’est pas continue en $a$',
-                'Si $f$ n’est pas continue en $a$, alors $f$ n’est pas dérivable en $a$',
-                'Une fonction ne peut être dérivable en $a$ que si sa dérivée $f’$ est continue en $a$',
-              ],
-              correctAnswerIndex: 2,
+                'Si $f$ n’est pas continue en $a$, alors $f$ n’est pas dérivable en $a$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
                 'C’est la contraposée du théorème « dérivable $\\implies$ continue ». Les options A et B sont réfutées par $x \\mapsto |x|$ en $0$, et l’option D est réfutée par $x^2 \\sin(1/x)$ en $0$.',
             },
@@ -2710,13 +2828,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne retiens pas la formule par cœur de façon mécanique : écris $f(f^{-1}(y)) = y$, dérive les deux membres par rapport à $y$, et divise par $f’(f^{-1}(y))$. Zéro oubli possible !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $f(x) = x^3 + x + 1$ (bijection strictement croissante de $\\mathbb{R}$ sur $\\mathbb{R}$). Sachant que $f(1) = 3$, que vaut $(f^{-1})’(3)$ ?',
-              options: ['$\\frac{1}{4}$', '$4$', '$\\frac{1}{28}$', '$\\frac{1}{3}$'],
-              correctAnswerIndex: 0,
+                'Soit $f(x) = x^3 + 2x$, bijection de $\\mathbb{R}$ sur $\\mathbb{R}$, avec $f(1) = 3$. On a $(f^{-1})\'(3) =$ ___.',
+              options: ['$5$', '$\\frac{1}{5}$', '$\\frac{1}{29}$', '$\\frac{1}{3}$'],
+              correctAnswerIndex: 1,
               explanation:
-                'Puisque $f(1) = 3$, on a $f^{-1}(3) = 1$. De plus $f’(x) = 3x^2 + 1$, donc $f’(1) = 3(1)^2 + 1 = 4 \\neq 0$. Ainsi $(f^{-1})’(3) = \\frac{1}{f’(f^{-1}(3))} = \\frac{1}{f’(1)} = \\frac{1}{4}$.',
+                '$(f^{-1})\'(3) = \\frac{1}{f\'(1)}$, car $f^{-1}(3) = 1$. Or $f\'(x) = 3x^2 + 2$, donc $f\'(1) = 5$. Le piège est de calculer $f\'(3) = 29$.',
             },
           },
           {
@@ -2791,6 +2909,28 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Le taux d’accroissement $x\\sin(1/x)$ tend vers $0$ en $0$, donc $f$ est dérivable en $0$ avec $f’(0) = 0$. En revanche, $f’(x) = 2x\\sin(1/x) - \\cos(1/x)$ n’a pas de limite en $0$, donc $f’$ est discontinue en $0$.',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : règles de dérivation',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque fonction à sa dérivée.',
+              pairs: [
+                { left: '$uv$', right: '$u\'v + uv\'$' },
+                { left: '$\\frac{u}{v}$', right: '$\\frac{u\'v - uv\'}{v^2}$' },
+                { left: '$e^{u}$', right: '$u\' e^{u}$' },
+                { left: '$\\ln(u)$', right: '$\\frac{u\'}{u}$' },
+              ],
+              explanation:
+                'Pour une fonction composée, on n’oublie jamais le facteur $u\'$.',
+            },
+          },
         ],
       }),
 
@@ -2863,18 +3003,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En microéconomie, maximiser le profit $\\pi(q) = R(q) - C(q)$ à l’intérieur du domaine impose $\\pi’(q) = 0 \\iff R’(q) = C’(q)$ : à l’optimum, la recette marginale égale le coût marginal !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour la fonction $f(x) = x^3$ sur $[-1, 2]$, que peut-on dire du point $x = 0$ où $f’(0) = 0$ ?',
-              options: [
-                '$0$ est un minimum local de $f$',
-                '$0$ est un maximum local de $f$',
-                '$0$ n’est ni un minimum ni un maximum local, car $f’(x) = 3x^2 \\geqslant 0$ ne change pas de signe',
-                'Cela contredit le théorème de Fermat',
-              ],
-              correctAnswerIndex: 2,
+                'Pour $f(x) = x^3$, on a $f\'(0) = 0$, donc $f$ admet un extremum en $0$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le théorème de Fermat est une condition nécessaire, pas suffisante : $f’(0) = 0$, mais pour $x < 0$, $f(x) < 0 = f(0)$ et pour $x > 0$, $f(x) > 0 = f(0)$. Donc $0$ n’est pas un extremum local (les extrema sur $[-1, 2]$ sont atteints aux bornes $-1$ et $2$).',
+                '$f\'(x) = 3x^2$ s’annule en $0$ sans changer de signe : la fonction continue de monter. $f\'(a) = 0$ est nécessaire pour un extremum à l’intérieur de l’intervalle, mais pas suffisant.',
             },
           },
           {
@@ -2935,13 +3070,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour démontrer une inégalité impliquant une différence $f(b) - f(a)$ (ex : $\\sin b - \\sin a$ ou $\\arctan b - \\arctan a$), le TAF est presque toujours la clé en trois lignes !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On applique le Théorème des Accroissements Finis à $f(x) = x^3$ sur l’intervalle $[0, 3]$. Quelle est la valeur exacte du point $c \\in ]0, 3[$ tel que $f(3) - f(0) = f’(c)(3 - 0)$ ?',
-              options: ['$c = 1{,}5$', '$c = \\sqrt{3}$', '$c = 3$', '$c = \\sqrt{2}$'],
-              correctAnswerIndex: 1,
+                'Pour $f(x) = x^2$ sur $[1, 5]$, le point $c$ du théorème des accroissements finis vaut ___.',
+              options: ['$3$', '$6$', '$\\sqrt{5}$', '$2$'],
+              correctAnswerIndex: 0,
               explanation:
-                'On a $\\frac{f(3) - f(0)}{3 - 0} = \\frac{27 - 0}{3} = 9$, et $f’(c) = 3c^2$. On résout $3c^2 = 9 \\iff c^2 = 3$. Comme $c \\in ]0, 3[$, on obtient $c = \\sqrt{3} \\approx 1{,}732$.',
+                '$\\frac{f(5) - f(1)}{5 - 1} = \\frac{25 - 1}{4} = 6$ et $f\'(c) = 2c$. Donc $2c = 6$ et $c = 3$, qui est bien entre $1$ et $5$.',
             },
           },
           {
@@ -3052,13 +3187,35 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne l’utilise pas en boucle sur $\\lim_{x\\to 0} \\frac{\\sin x}{x}$ si tu veux prouver $\\sin’(0) = 1$, car ce serait un raisonnement circulaire ! En revanche, pour $\\frac{e^x - 1 - x}{x^2}$ ou $\\frac{\\ln x}{x - 1}$, elle est parfaitement valide.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En appliquant la règle de l’Hôpital, quelle est la valeur de $\\lim_{x \\to 0} \\frac{\\ln(1 + x) - x}{x^2}$ ?',
-              options: ['$0$', '$-1$', '$-\\frac{1}{2}$', '$\\frac{1}{2}$'],
+                'Avec la règle de l’Hôpital, $\\frac{e^x - 1 - x}{x^2}$ tend vers ___ quand $x \\to 0$.',
+              options: ['$0$', '$1$', '$\\frac{1}{2}$', '$+\\infty$'],
               correctAnswerIndex: 2,
               explanation:
-                'C’est une FI $\\frac{0}{0}$ en $0$. On dérive numérateur et dénominateur : $\\frac{\\frac{1}{1+x} - 1}{2x} = \\frac{-x}{2x(1+x)} = \\frac{-1}{2(1+x)} \\xrightarrow[x\\to 0]{} -\\frac{1}{2}$. Par la règle de l’Hôpital, la limite vaut $-\\frac{1}{2}$.',
+                'On dérive en haut et en bas, deux fois : $\\frac{e^x - 1}{2x}$ (encore $\\frac{0}{0}$), puis $\\frac{e^x}{2}$, qui tend vers $\\frac{1}{2}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : Rolle, accroissements finis et l’Hôpital',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque théorème à ce qu’il dit.',
+              pairs: [
+                { left: 'Rolle, si $f(a) = f(b)$', right: 'il existe $c$ avec $f\'(c) = 0$' },
+                { left: 'Accroissements finis', right: 'il existe $c$ avec $f\'(c) = \\frac{f(b) - f(a)}{b - a}$' },
+                { left: 'Inégalité des accroissements finis', right: 'si $|f\'| \\leqslant K$, $f$ est $K$-lipschitzienne' },
+                { left: 'Règle de l’Hôpital', right: 'pour $\\frac{0}{0}$, on dérive en haut et en bas' },
+              ],
+              explanation:
+                'Rolle est le cas particulier des accroissements finis où $f(a) = f(b)$.',
             },
           },
         ],
@@ -3132,18 +3289,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour conjecturer une dérivée $n$-ième en exercice, calcule les 3 premières dérivées ($f’, f’’, f’’’$) sans simplifier les factorielles (écris $2 \\times 3$, pas $6$) pour voir apparaître $n!$ et $(-1)^n$ !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la dérivée $4$-ième de la fonction $f(x) = \\ln(x)$ sur $]0, +\\infty[$ ?',
-              options: [
-                '$\\frac{6}{x^4}$',
-                '$-\\frac{6}{x^4}$',
-                '$-\\frac{24}{x^4}$',
-                '$\\frac{24}{x^4}$',
-              ],
-              correctAnswerIndex: 1,
+                'La dérivée troisième de $f(x) = \\ln(x)$ sur $]0, +\\infty[$ est ___.',
+              options: ['$-\\frac{2}{x^3}$', '$\\frac{6}{x^3}$', '$-\\frac{1}{x^3}$', '$\\frac{2}{x^3}$'],
+              correctAnswerIndex: 3,
               explanation:
-                'On dérive pas à pas : $f’(x) = x^{-1}$, $f’’(x) = -x^{-2}$, $f^{(3)}(x) = 2x^{-3}$, $f^{(4)}(x) = -6x^{-4} = -\\frac{6}{x^4}$. La formule générale $\\frac{(-1)^{n-1}(n-1)!}{x^n}$ donne bien $\\frac{(-1)^3 3!}{x^4} = -\\frac{6}{x^4}$.',
+                '$f\'(x) = x^{-1}$, $f\'\'(x) = -x^{-2}$, puis $f^{(3)}(x) = 2x^{-3} = \\frac{2}{x^3}$.',
             },
           },
           {
@@ -3204,18 +3356,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour ne jamais inverser convexe et concave : une fonction **conVexe** a la forme d’un **V** (ou d’un bol $\\cup$ qui retient l’eau), tandis qu’une fonction **conCave** a la forme d’une **Cave** (une voûte $\\cap$ qui rejette l’eau) !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Géométriquement, qu’est-ce qui caractérise une fonction **concave** $f$ sur un intervalle $I$ ?',
-              options: [
-                'Son graphe est situé en dessous de toutes ses cordes',
-                'Son graphe est situé au-dessus de toutes ses cordes (et en dessous de ses tangentes si elle est dérivable)',
-                'Elle est nécessairement décroissante sur $I$',
-                'Elle est toujours négative sur $I$',
-              ],
-              correctAnswerIndex: 1,
+                'Le graphe d’une fonction concave est au-dessus de ses cordes.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour une fonction concave ($-f$ convexe), $f(\\lambda x + (1-\\lambda)y) \\geqslant \\lambda f(x) + (1-\\lambda)f(y)$ : le graphe passe au-dessus de chaque corde, et si $f$ est dérivable, en dessous de chacune de ses tangentes (comme $x \\mapsto \\ln x$).',
+                'Une corde relie deux points de la courbe. Pour une fonction **concave** (en forme de dôme), la courbe passe au-dessus de la corde et en dessous de ses tangentes. Pour une fonction convexe, c’est l’inverse.',
             },
           },
           {
@@ -3344,18 +3491,35 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un exercice d’optimisation économique te demande de vérifier que le niveau de production $q^*$ trouvé par $\\pi’(q^*) = 0$ maximise bien le profit, calcule $\\pi’’(q)$ et montre que $\\pi’’(q) \\leqslant 0$ (concavité) !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch4_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise vend son service cloud au prix unitaire fixe $p = 50$ et supporte un coût total $C(q) = 100 + 10q + 2q^2$ ($q \\geqslant 0$). Quelle quantité $q^*$ maximise le profit $\\pi(q) = 50q - C(q)$ et pourquoi s’agit-il d’un maximum global ?',
-              options: [
-                '$q^* = 10$, car $\\pi’(10) = 0$ et $\\pi’’(q) = -4 < 0$ ($\\pi$ est concave)',
-                '$q^* = 20$, car $\\pi’(20) = 0$ et $\\pi’’(q) = 4 > 0$',
-                '$q^* = 10$, car $\\pi’’(q) = 4 > 0$ ($\\pi$ est convexe)',
-                '$q^* = 5$, car $C’(5) = 50$',
-              ],
-              correctAnswerIndex: 0,
+                'Une entreprise a pour profit $\\pi(q) = -3q^2 + 60q - 100$. Son profit est maximal pour $q =$ ___.',
+              options: ['$20$', '$60$', '$30$', '$10$'],
+              correctAnswerIndex: 3,
               explanation:
-                'On a $\\pi(q) = 50q - (100 + 10q + 2q^2) = -2q^2 + 40q - 100$. Alors $\\pi’(q) = -4q + 40 = 0 \\iff q^* = 10$. De plus $\\pi’’(q) = -4 < 0$ sur $[0, +\\infty[$, donc $\\pi$ est concave et $q^* = 10$ réalise son maximum global ($\\pi(10) = 100$).',
+                '$\\pi\'(q) = -6q + 60 = 0$ donne $q = 10$. Comme $\\pi\'\'(q) = -6 < 0$, $\\pi$ est concave : c’est bien un maximum global.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : convexité et dérivées successives',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à ce qui lui correspond.',
+              pairs: [
+                { left: '$f\'\' \\geqslant 0$ sur $I$', right: '$f$ est convexe' },
+                { left: '$f\'\' \\leqslant 0$ sur $I$', right: '$f$ est concave' },
+                { left: '$f\'\'$ change de signe en $a$', right: 'point d’inflexion en $a$' },
+                { left: 'Leibniz', right: '$(fg)^{(n)} = \\sum_{k=0}^{n} \\binom{n}{k} f^{(k)} g^{(n-k)}$' },
+              ],
+              explanation:
+                'La formule de Leibniz ressemble au binôme de Newton : les puissances sont remplacées par des ordres de dérivation.',
             },
           },
         ],
@@ -3441,18 +3605,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En économie, la dérivée de $\\ln(Y(t))$ par rapport au temps $t$ vaut $\\frac{Y’(t)}{Y(t)}$, c’est-à-dire exactement le taux de croissance instantané du PIB $Y(t)$ !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces affirmations concernant la fonction $\\ln$ sur $]0, +\\infty[$ est **exacte** ?',
-              options: [
-                '$\\ln$ est convexe car sa dérivée $1/x$ est positive',
-                '$\\ln$ est strictement croissante et concave, car $\\ln’(x) = \\frac{1}{x} > 0$ et $\\ln’’(x) = -\\frac{1}{x^2} < 0$',
-                '$\\ln(a + b) = \\ln(a) + \\ln(b)$ pour tous $a, b > 0$',
-                '$\\ln(e^2) = e$',
-              ],
-              correctAnswerIndex: 1,
+                'Pour tous réels $a > 0$ et $b > 0$, on a $\\ln(ab) = \\ln(a) + \\ln(b)$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '$\\ln’(x) = \\frac{1}{x} > 0$ donc $\\ln$ est strictement croissante ; $\\ln’’(x) = -\\frac{1}{x^2} < 0$ donc $\\ln$ est strictement concave. $\\ln(e^2) = 2$, et $\\ln$ transforme un produit (pas une somme) en somme.',
+                'Le logarithme transforme un **produit** en somme. Attention : $\\ln(a + b)$, lui, ne se sépare pas.',
             },
           },
           {
@@ -3513,18 +3672,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour résoudre une équation de la forme $e^{2x} - 5e^x + 6 = 0$, pose le changement de variable $X = e^x > 0$ : tu obtiens $X^2 - 5X + 6 = 0 \\implies X = 2$ ou $X = 3$, donc $x = \\ln 2$ ou $x = \\ln 3$.',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelles sont les solutions réelles de l’équation $e^{2x} - e^x - 6 = 0$ ?',
-              options: [
-                '$x = \\ln 3$ et $x = \\ln(-2)$',
-                'Uniquement $x = \\ln 3$',
-                '$x = 3$ et $x = -2$',
-                'Aucune solution réelle',
-              ],
-              correctAnswerIndex: 1,
+                'L’équation $e^{2x} - 3e^x - 10 = 0$ a pour seule solution réelle $x =$ ___.',
+              options: ['$\\ln 5$', '$5$', '$\\ln 2$', '$\\ln 10$'],
+              correctAnswerIndex: 0,
               explanation:
-                'Posons $X = e^x > 0$. L’équation devient $X^2 - X - 6 = 0 \\iff (X - 3)(X + 2) = 0$, d’où $X = 3$ ou $X = -2$. Comme $e^x > 0$, la racine $X = -2$ est à rejeter ; il reste $e^x = 3 \\iff x = \\ln 3$.',
+                'On pose $X = e^x > 0$ : $X^2 - 3X - 10 = (X - 5)(X + 2) = 0$. On garde $X = 5$, car $X = -2$ est impossible, donc $x = \\ln 5$.',
             },
           },
           {
@@ -3655,13 +3809,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours le **signe** de $\\alpha$ dans $e^{\\alpha x}$ : si $\\alpha < 0$, alors $e^{\\alpha x} \\to 0$ en $+\\infty$ (et NON $+\\infty$) !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de $\\lim_{x \\to +\\infty} \\frac{e^{0{,}1 x}}{x^{50} + (\\ln x)^{100}}$ ?',
-              options: ['$0$', '$1$', '$+\\infty$', '$0{,}1$'],
-              correctAnswerIndex: 2,
+                'Quand $x \\to +\\infty$, $\\frac{x^{20} + \\ln x}{e^{0{,}5x}}$ tend vers ___.',
+              options: ['$+\\infty$', '$1$', '$\\frac{1}{2}$', '$0$'],
+              correctAnswerIndex: 3,
               explanation:
-                'En $+\\infty$, $x^{50} + (\\ln x)^{100} \\sim x^{50}$ (la puissance l’emporte sur le logarithme), puis $\\frac{e^{0{,}1x}}{x^{50}} \\to +\\infty$ car l’exponentielle avec $\\alpha = 0{,}1 > 0$ l’emporte sur toute puissance $x^\\gamma$.',
+                'L’exponentielle l’emporte sur toute puissance de $x$, même avec un petit coefficient, et la puissance l’emporte sur le logarithme.',
             },
           },
           {
@@ -3713,6 +3867,28 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Comme $e \\approx 2{,}718 < 4$, on a $0 < \\frac{1}{4} < \\frac{1}{e}$. Par le TVI + stricte monotonie, $g$ prend exactement une fois la valeur $\\frac{1}{4}$ sur $]0, e[$ (en fait dans $]1, e[$ car $g(1)=0$) et exactement une fois sur $]e, +\\infty[$. Il y a donc exactement $2$ solutions.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : logarithmes, exponentielles et puissances',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch5_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque expression à son équivalent.',
+              pairs: [
+                { left: '$\\log_{10}(x)$', right: '$\\frac{\\ln x}{\\ln 10}$' },
+                { left: '$a^x$ (avec $a > 0$)', right: '$e^{x \\ln a}$' },
+                { left: '$\\ln(x^n)$ (avec $x > 0$)', right: '$n \\ln x$' },
+                { left: '$e^{x + y}$', right: '$e^x \\times e^y$' },
+              ],
+              explanation:
+                'Tout se ramène à $\\ln$ et à $\\exp$ : c’est utile pour dériver $a^x$ ou $\\log_{10}(x)$.',
             },
           },
         ],
@@ -3780,13 +3956,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Visualise le cercle trigonométrique : $\\arcsin$ et $\\arctan$ vivent dans le **demi-cercle droit** (où $\\cos \\geqslant 0$), tandis que $\\arccos$ vit dans le **demi-cercle supérieur** (où $\\sin \\geqslant 0$) !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Que vaut $\\arccos\\left(-\\frac{1}{2}\\right)$ ?",
-              options: ["$-\\frac{\\pi}{3}$","$\\frac{2\\pi}{3}$","$\\frac{\\pi}{3}$","$-\\frac{2\\pi}{3}$"],
-              correctAnswerIndex: 1,
+                'La valeur de $\\arccos\\left(-\\frac{\\sqrt{3}}{2}\\right)$ est ___.',
+              options: ['$-\\frac{\\pi}{6}$', '$\\frac{\\pi}{6}$', '$\\frac{7\\pi}{6}$', '$\\frac{5\\pi}{6}$'],
+              correctAnswerIndex: 3,
               explanation:
-                "$\\arccos$ prend ses valeurs dans $[0, \\pi]$ : on cherche $\\theta \\in [0, \\pi]$ avec $\\cos\\theta = -\\frac{1}{2}$, soit $\\theta = \\frac{2\\pi}{3}$. Les valeurs négatives sont exclues.",
+                '$\\arccos$ prend ses valeurs dans $[0, \\pi]$. L’angle de cet intervalle dont le cosinus vaut $-\\frac{\\sqrt{3}}{2}$ est $\\frac{5\\pi}{6}$.',
             },
           },
           {
@@ -3919,13 +4095,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce du triangle rectangle : pour $\\theta = \\arctan(x)$ ($x > 0$), dessine un triangle rectangle de côté opposé $x$, côté adjacent $1$, donc hypoténuse $\\sqrt{1 + x^2}$ : tu lis immédiatement $\\cos\\theta = \\frac{1}{\\sqrt{1+x^2}}$ et $\\sin\\theta = \\frac{x}{\\sqrt{1+x^2}}$ !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Quelle est la valeur exacte de $\\sin\\left(\\arccos \\frac{3}{5}\\right)$ ?",
-              options: ["$\\frac{4}{5}$","$-\\frac{4}{5}$","$\\frac{3}{5}$","$\\frac{16}{25}$"],
-              correctAnswerIndex: 0,
+                'La valeur exacte de $\\cos\\left(\\arcsin \\frac{5}{13}\\right)$ est ___.',
+              options: ['$-\\frac{12}{13}$', '$\\frac{12}{13}$', '$\\frac{8}{13}$', '$\\frac{5}{12}$'],
+              correctAnswerIndex: 1,
               explanation:
-                "$\\arccos \\frac{3}{5} \\in [0, \\pi]$, où $\\sin \\geqslant 0$ : $\\sin(\\arccos x) = \\sqrt{1 - x^2} = \\sqrt{1 - \\frac{9}{25}} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$.",
+                '$\\cos(\\arcsin x) = \\sqrt{1 - x^2}$, donc $\\sqrt{1 - \\frac{25}{169}} = \\sqrt{\\frac{144}{169}} = \\frac{12}{13}$. Le résultat est positif, car $\\arcsin$ donne un angle entre $-\\frac{\\pi}{2}$ et $\\frac{\\pi}{2}$.',
             },
           },
           {
@@ -3950,18 +4126,35 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La fonction $x \\mapsto \\arcsin(\\sin x)$ est $2\\pi$-périodique en dents de scie : elle vaut $x$ sur $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, puis $\\pi - x$ sur $[\\frac{\\pi}{2}, \\frac{3\\pi}{2}]$ !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la valeur exacte de $\\arccos\\left(\\cos\\left(\\frac{5\\pi}{4}\\right)\\right)$ ?',
-              options: [
-                '$\\frac{5\\pi}{4}$',
-                '$-\\frac{3\\pi}{4}$',
-                '$\\frac{3\\pi}{4}$',
-                '$\\frac{\\pi}{4}$',
-              ],
-              correctAnswerIndex: 2,
+                'On a $\\arccos\\left(\\cos\\frac{5\\pi}{4}\\right) = \\frac{5\\pi}{4}$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                '$\\frac{5\\pi}{4} \\notin [0, \\pi]$. On utilise $\\cos(2\\pi - \\theta) = \\cos(\\theta)$ : $\\cos\\left(\\frac{5\\pi}{4}\\right) = \\cos\\left(2\\pi - \\frac{5\\pi}{4}\\right) = \\cos\\left(\\frac{3\\pi}{4}\\right)$. Comme $\\frac{3\\pi}{4} \\in [0, \\pi]$, on conclut $\\arccos\\left(\\cos\\left(\\frac{5\\pi}{4}\\right)\\right) = \\frac{3\\pi}{4}$.',
+                '$\\frac{5\\pi}{4}$ n’est pas dans $[0, \\pi]$. Comme $\\cos(2\\pi - \\theta) = \\cos\\theta$, on se ramène à $2\\pi - \\frac{5\\pi}{4} = \\frac{3\\pi}{4}$ : c’est la bonne valeur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : fonctions circulaires réciproques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch5_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à ce qui lui correspond.',
+              pairs: [
+                { left: 'Valeurs de $\\arcsin$', right: '$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$' },
+                { left: 'Valeurs de $\\arccos$', right: '$[0, \\pi]$' },
+                { left: 'Dérivée de $\\arcsin x$', right: '$\\frac{1}{\\sqrt{1 - x^2}}$' },
+                { left: 'Dérivée de $\\arctan x$', right: '$\\frac{1}{1 + x^2}$' },
+              ],
+              explanation:
+                'On a aussi $\\arcsin x + \\arccos x = \\frac{\\pi}{2}$ : la dérivée de $\\arccos$ est donc l’opposée de celle de $\\arcsin$.',
             },
           },
         ],
@@ -4035,13 +4228,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour résoudre n’importe quelle équation en $\\cosh x$ et $\\sinh x$, reviens toujours aux définitions en $e^x$ et $e^{-x}$, puis pose $X = e^x > 0$ pour obtenir une équation du second degré !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que vaut la somme $\\cosh(\\ln 2) + \\sinh(\\ln 2)$ ?',
-              options: ['$1$', '$2$', '$\\frac{5}{2}$', '$\\frac{3}{2}$'],
-              correctAnswerIndex: 1,
+                'La somme $\\cosh(\\ln 7) + \\sinh(\\ln 7)$ vaut ___.',
+              options: ['$7$', '$1$', '$\\frac{1}{7}$', '$\\frac{50}{7}$'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour tout réel $x$, $\\cosh x + \\sinh x = e^x$. En appliquant à $x = \\ln 2$, on obtient directement $e^{\\ln 2} = 2$ (vérification : $\\cosh(\\ln 2) = \\frac{2 + 1/2}{2} = \\frac{5}{4}$ et $\\sinh(\\ln 2) = \\frac{2 - 1/2}{2} = \\frac{3}{4}$, somme $\\frac{8}{4} = 2$).',
+                'Pour tout réel $x$, $\\cosh x + \\sinh x = e^x$. Ici, $e^{\\ln 7} = 7$.',
             },
           },
           {
@@ -4066,18 +4259,13 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En posant $X = \\cosh t$ et $Y = \\sinh t$, le point $(X, Y)$ parcourt la branche droite ($X \\geqslant 1$) de l’hyperbole équilatère $X^2 - Y^2 = 1$ — d’où le nom de « fonctions hyperboliques » !',
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sachant que $\\sinh(x) = \\frac{3}{4}$, quelle est la valeur exacte de $\\cosh(x)$ ?',
-              options: [
-                '$\\frac{\\sqrt{7}}{4}$',
-                '$\\frac{5}{4}$',
-                '$-\\frac{5}{4}$',
-                '$\\frac{7}{4}$',
-              ],
-              correctAnswerIndex: 1,
+                'Sachant que $\\sinh(x) = \\frac{5}{12}$, on obtient $\\cosh(x) =$ ___.',
+              options: ['$\\frac{13}{12}$', '$\\frac{7}{12}$', '$-\\frac{13}{12}$', '$\\frac{12}{13}$'],
+              correctAnswerIndex: 0,
               explanation:
-                'De $\\cosh^2 x - \\sinh^2 x = 1$, on tire $\\cosh^2 x = 1 + \\sinh^2 x = 1 + \\frac{9}{16} = \\frac{25}{16}$. Comme $\\cosh x \\geqslant 1 > 0$ pour tout réel $x$, on obtient $\\cosh x = +\\frac{5}{4}$.',
+                '$\\cosh^2 x = 1 + \\sinh^2 x = 1 + \\frac{25}{144} = \\frac{169}{144}$. Un cosinus hyperbolique est toujours supérieur ou égal à $1$ : $\\cosh x = \\frac{13}{12}$.',
             },
           },
           {
@@ -4176,11 +4364,11 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_analyse_ch5_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la limite de $\\cosh(x) - \\sinh(x)$ lorsque $x \\to +\\infty$ ?',
-              options: ['$+\\infty$', '$1$', '$0$', '$-\\infty$'],
-              correctAnswerIndex: 2,
+                'Quand $x \\to +\\infty$, la différence $\\cosh(x) - \\sinh(x)$ tend vers $0$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
                 'Pour tout réel $x$, $\\cosh(x) - \\sinh(x) = \\frac{e^x + e^{-x}}{2} - \\frac{e^x - e^{-x}}{2} = e^{-x}$. Lorsque $x \\to +\\infty$, $e^{-x} \\to 0$ : les deux courbes se rapprochent asymptotiquement.',
             },
@@ -4246,6 +4434,28 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 "$(\\operatorname{argth} u)' = \\frac{u'}{1 - u^2}$ avec $u = 2x$, $u' = 2$ : $f'(x) = \\frac{2}{1 - (2x)^2} = \\frac{2}{1 - 4x^2}$.",
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : fonctions hyperboliques',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_analyse_ch5_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son expression.',
+              pairs: [
+                { left: '$\\cosh x$', right: '$\\frac{e^x + e^{-x}}{2}$' },
+                { left: '$\\sinh x$', right: '$\\frac{e^x - e^{-x}}{2}$' },
+                { left: '$\\cosh^2 x - \\sinh^2 x$', right: '$1$' },
+                { left: 'Dérivée de $\\tanh x$', right: '$\\frac{1}{\\cosh^2 x}$' },
+              ],
+              explanation:
+                'Attention au signe : $\\cos^2 x + \\sin^2 x = 1$, mais $\\cosh^2 x - \\sinh^2 x = 1$. Et la dérivée de $\\cosh$ est $\\sinh$, sans signe moins.',
             },
           },
         ],

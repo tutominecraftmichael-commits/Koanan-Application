@@ -84,18 +84,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’**inversion du cycle de production** oblige l’assureur à évaluer statistiquement ses risques à l’avance et à constituer des provisions techniques.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que signifie l’expression « inversion du cycle de production » dans le secteur de l’assurance ?',
-              options: [
-                'L’assureur indemnise d’abord tous les clients avant de fixer le tarif de la prime',
-                'L’assureur encaisse les primes avant de connaître le coût réel des sinistres qu’il devra indemniser',
-                'Les assurés fabriquent eux-mêmes leurs contrats sans passer par un assureur',
-                'Les compagnies d’assurance ne payent les sinistres qu’après 50 ans',
-              ],
-              correctAnswerIndex: 1,
+                'L’assureur encaisse la prime avant de savoir combien coûteront les sinistres.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Contrairement à un fabricant qui connaît son coût de revient avant de vendre, l’assureur vend sa couverture et encaisse la prime avant de connaître la charge finale des sinistres.',
+                'C’est l’**inversion du cycle de production**. Un fabricant de meubles, lui, connaît ses coûts avant de vendre.',
             },
           },
           {
@@ -115,18 +110,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pose toujours 3 questions simples sur un énoncé : Qui paie ? (**Souscripteur**) ; Qui subit le risque ? (**Assuré**) ; Qui touche l’argent ? (**Bénéficiaire**).',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une mère souscrit et paie un contrat d’assurance décès sur sa propre vie afin qu’un capital soit versé à son fils en cas de décès. Quel est le rôle exact du fils ?',
-              options: [
-                'Souscripteur',
-                'Assureur',
-                'Bénéficiaire',
-                'Réassureur',
-              ],
-              correctAnswerIndex: 2,
+                'Un père paie une assurance décès sur sa vie. S’il meurt, sa fille reçoit l’argent : elle est la ___.',
+              options: ['bénéficiaire', 'souscriptrice', 'assureuse', 'réassureuse'],
+              correctAnswerIndex: 0,
               explanation:
-                'La mère est à la fois souscriptrice (elle signe et paie) et assurée (le risque porte sur sa vie) ; son fils qui recevra le capital est le bénéficiaire.',
+                'Le père est à la fois **souscripteur** (il signe et paie) et **assuré** (le risque porte sur lui).',
             },
           },
           {
@@ -174,18 +164,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens les 3 fonctions : **Prévoyance sociale** (protection), **Outil de crédit** (garantie bancaire) et **Dispositif d’épargne** (capitalisation).',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Laquelle de ces situations illustre directement la fonction de l’assurance comme « outil de crédit » ?',
-              options: [
-                'Un particulier ouvre un contrat d’épargne retraite sur 20 ans',
-                'Une banque accepte d’accorder un prêt immobilier de 25 millions FCFA grâce à la souscription d’une assurance décès emprunteur',
-                'Un automobiliste paie un constat amiable après un accrochage',
-                'Un commerçant place sa trésorerie dans un coffre-fort physique',
-              ],
-              correctAnswerIndex: 1,
+                'Grâce à une assurance décès, une banque accorde plus facilement un prêt : l’assurance sert ici d’outil de ___.',
+              options: ['crédit', 'publicité', 'production', 'loisir'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’assurance emprunteur rassure la banque sur le remboursement en cas de décès ou d’invalidité de l’emprunteur, facilitant l’accès au crédit.',
+                'Si l’emprunteur meurt, l’assurance rembourse la banque. La famille ne garde pas la dette.',
             },
           },
           {
@@ -246,6 +231,28 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'L’assurance vie combine constitution/valorisation d’un capital à long terme et protection financière des bénéficiaires désignés.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : rôles de l’assurance',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque rôle à son exemple.',
+              pairs: [
+                { left: 'Protéger le patrimoine', right: 'rembourser une maison brûlée' },
+                { left: 'Encourager à entreprendre', right: 'oser ouvrir un atelier, car il est couvert' },
+                { left: 'Financer l’économie', right: 'placer les primes en obligations d’État' },
+                { left: 'Protéger la famille', right: 'verser un capital après un décès' },
+              ],
+              explanation:
+                'Un contrat d’assurance est **aléatoire** : au moment de signer, personne ne sait si le sinistre arrivera.',
+            },
+          },
         ],
       }),
 
@@ -303,18 +310,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si la population de la Côte d’Ivoire est estimée à 29 millions d’habitants et que 2 % seulement sont assurés (OHCA, 2024), combien de personnes sont couvertes ?',
-              options: [
-                '58 000 personnes',
-                '580 000 personnes',
-                '2 900 000 personnes',
-                '5 800 000 personnes',
-              ],
-              correctAnswerIndex: 1,
+                'Dans une ville de 800 000 habitants, 3 % sont assurés. Cela fait ___ personnes.',
+              options: ['2 400', '240 000', '266 667', '24 000'],
+              correctAnswerIndex: 3,
               explanation:
-                '29 000 000 × (2 / 100) = 580 000 personnes assurées.',
+                '800 000 × 3 ÷ 100 = **24 000** personnes. Ce pourcentage s’appelle ici le taux de pénétration.',
             },
           },
           {
@@ -331,18 +333,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : un artisan gagne 5 000 FCFA par jour ; il ne peut pas payer 120 000 FCFA d’un coup en janvier, mais peut payer 500 FCFA par semaine via son téléphone.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel facteur freine le plus directement l’adoption des assurances classiques par les travailleurs du secteur informel ?',
-              options: [
-                'Des primes annuelles élevées exigées en un seul versement et un manque de confiance ou de lisibilité des contrats',
-                'L’interdiction légale faite aux commerçants de s’assurer',
-                'Un excès de remboursements trop rapides',
-                'L’absence totale de téléphones mobiles dans le pays',
-              ],
-              correctAnswerIndex: 0,
+                'Payer toute l’année d’un seul coup convient bien aux revenus irréguliers.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Les revenus irréguliers du secteur informel s’accommodent mal de primes annuelles forfaitaires lourdes et de démarches papier complexes.',
+                'Une grosse somme à la fois **décourage**. De petites primes, chaque semaine ou chaque mois, sont plus faciles à payer.',
             },
           },
           {
@@ -462,18 +459,35 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En micro-assurance digitale, le volume compense la faible prime unitaire — à condition que les frais de gestion par contrat soient quasi nuls grâce à l’automatisation mobile.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si une offre digitale à 1 000 FCFA/mois convainc 500 000 nouveaux assurés issus du secteur informel pendant un an complet, quel volume annuel total de primes génère-t-elle ?',
-              options: [
-                '500 millions FCFA',
-                '1,5 milliard FCFA',
-                '6 milliards FCFA',
-                '12 milliards FCFA',
-              ],
-              correctAnswerIndex: 2,
+                'Une offre à 500 FCFA par mois attire 200 000 assurés pendant un an. Elle rapporte ___ FCFA de primes.',
+              options: ['100 millions', '12 milliards', '600 millions', '1,2 milliard'],
+              correctAnswerIndex: 3,
               explanation:
-                '500 000 assurés × 1 000 FCFA/mois × 12 mois = 6 000 000 000 FCFA (6 milliards FCFA).',
+                '200 000 × 500 × 12 = **1 200 000 000** FCFA, soit 1,2 milliard.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : développer l’assurance',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque frein au remède.',
+              pairs: [
+                { left: '« C’est trop cher. »', right: 'microassurance et petites primes' },
+                { left: '« Ils ne remboursent jamais. »', right: 'indemnisation rapide et visible' },
+                { left: '« Je n’y comprends rien. »', right: 'éducation financière' },
+                { left: '« L’agence est trop loin. »', right: 'souscription par téléphone' },
+              ],
+              explanation:
+                'La confiance vient surtout de l’expérience : un voisin bien remboursé convainc mieux qu’une affiche.',
             },
           },
         ],
@@ -533,18 +547,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les 3 critères cumulatifs du risque assurable sont : **Incertitude**, **Aléa** (indépendant de la volonté) et **Indépendance** (mutualisable).',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel ensemble rassemble exactement les trois caractéristiques techniques d’un risque assurable ?',
-              options: [
-                'Certitude absolue, rentabilité garantie et contrôle par l’assuré',
-                'Incertitude, aléa (indépendance vis-à-vis de la volonté de l’assuré) et indépendance relative des sinistres',
-                'Gratuité, absence de prime et simultanéité pour tous les clients',
-                'Faute intentionnelle, fraude fiscale et incompétence commerciale',
-              ],
-              correctAnswerIndex: 1,
+                'Un risque est assurable s’il est incertain, s’il ne dépend pas de la volonté de l’assuré et si les sinistres sont assez ___ entre eux.',
+              options: ['nombreux', 'chers', 'indépendants', 'rapides'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’assurance exige un événement futur incertain, aléatoire (hors volonté de l’assuré) et suffisamment indépendant pour permettre la mutualisation.',
+                'Si tous les sinistres arrivent en même temps, la mutualisation ne marche plus.',
             },
           },
           {
@@ -561,18 +570,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : un restaurateur ne peut pas s’assurer contre une baisse de clientèle due à une mauvaise cuisine, mais peut s’assurer contre la fermeture temporaire causée par un incendie accidentel.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les situations suivantes, laquelle ne peut PAS faire l’objet d’un contrat d’assurance ?',
-              options: [
-                'Un accident de la circulation causé involontairement',
-                'L’incendie accidentel d’un magasin',
-                'La perte de clients d’un commerçant due à sa propre incompétence de gestion',
-                'Le décès prématuré d’un chef de famille',
-              ],
-              correctAnswerIndex: 2,
+                'Un commerçant peut s’assurer contre la perte de clients due à son mauvais accueil.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’incompétence ou la mauvaise gestion relève du comportement interne de l’assuré et non d’un aléa externe indépendant : c’est un risque entrepreneurial non assurable.',
+                'Ce risque dépend de **lui**. L’assurance couvre des événements extérieurs, comme un incendie ou un accident.',
             },
           },
           {
@@ -651,18 +655,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la symétrie parfaite avec la banque : **Anti-sélection** = avant signature (*ex ante* → segmentation, carence) ; **Aléa moral** = après signature (*ex post* → franchise, bonus-malus).',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch1_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quoi servent principalement la franchise et le système de bonus-malus dans un contrat d’assurance automobile ?',
-              options: [
-                'À encourager les assurés à provoquer davantage de petits accidents',
-                'À réduire l’aléa moral en laissant une part de responsabilité financière à l’assuré pour l’inciter à la prudence',
-                'À calculer le taux de réserves obligatoires de la BCEAO',
-                'À remplacer la garantie Responsabilité Civile obligatoire',
-              ],
-              correctAnswerIndex: 1,
+                'Un conducteur bien assuré devient moins prudent : c’est l’ ___ moral.',
+              options: ['accord', 'ordre', 'appui', 'aléa'],
+              correctAnswerIndex: 3,
               explanation:
-                'En laissant une fraction du sinistre (franchise) ou une évolution du tarif (malus) à la charge de l’assuré, l’assureur responsabilise son comportement après souscription.',
+                'La franchise et le bonus-malus le combattent : une partie du coût reste à la charge de l’assuré.',
             },
           },
           {
@@ -691,6 +690,28 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Les accidents de circulation sont incertains, aléatoires et mutualisables ; la motivation interne des salariés relève du management et n’est pas assurable.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : asymétries d’information',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque outil ou situation au terme qui convient.',
+              pairs: [
+                { left: 'Les malades s’assurent plus que les autres.', right: 'anti-sélection' },
+                { left: 'L’assuré fait moins attention.', right: 'aléa moral' },
+                { left: 'On attend trois mois avant d’être couvert.', right: 'délai de carence' },
+                { left: 'Une partie des dégâts reste à payer par l’assuré.', right: 'franchise' },
+              ],
+              explanation:
+                'L’anti-sélection se combat **avant** la signature, l’aléa moral **après**.',
             },
           },
         ],
@@ -803,18 +824,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une compagnie couvre 5 000 automobilistes contre un sinistre de coût moyen 1 200 000 FCFA dont la probabilité annuelle est de 3 %. Quel est le coût total attendu E(S) des sinistres ?',
-              options: [
-                '18 000 000 FCFA',
-                '60 000 000 FCFA',
-                '180 000 000 FCFA',
-                '360 000 000 FCFA',
-              ],
-              correctAnswerIndex: 2,
+                'Une compagnie couvre 2 000 personnes. Le risque est de 4 % et un sinistre coûte 500 000 FCFA. Elle attend ___ millions FCFA de sinistres.',
+              options: ['80', '40', '4', '100'],
+              correctAnswerIndex: 1,
               explanation:
-                'Nombre attendu de sinistres = 5 000 × 0,03 = 150 sinistres. E(S) = 150 × 1 200 000 = 180 000 000 FCFA.',
+                'Nombre attendu : 2 000 × 0,04 = 80 sinistres. Coût : 80 × 500 000 = **40 millions** FCFA.',
             },
           },
           {
@@ -900,18 +916,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Doubler $n$ réduit le risque relatif d’un facteur $\\sqrt{2}$ ; **centupler $n$ divise la dispersion relative par $10$**.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si une compagnie multiplie par 100 le nombre n d’assurés indépendants et homogènes dans son portefeuille, comment évolue son taux de dispersion relatif TS = σ / E(S) ?',
-              options: [
-                'Il est multiplié par 100',
-                'Il reste strictement identique',
-                'Il est divisé par 10 (facteur √100)',
-                'Il est divisé par 100',
-              ],
-              correctAnswerIndex: 2,
+                'Si le nombre d’assurés est multiplié par 9, la dispersion relative est divisée par ___.',
+              options: ['9', '3', '81', '18'],
+              correctAnswerIndex: 1,
               explanation:
-                'Comme E(S) est proportionnel à n et σ(S) à √n, le rapport σ/E(S) varie comme 1/√n : multiplier n par 100 divise TS par √100 = 10.',
+                'Elle varie comme $1/\\sqrt{n}$, et $\\sqrt{9} = 3$.',
             },
           },
           {
@@ -927,18 +938,35 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **À $n_2 = 10\\,000$** : $TS_2 = 7\\,\\% < 50\\,\\%$, démontrant mathématiquement que la taille critique est la condition vitale de l’assureur.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p1_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour le même risque (p = 2 %, C = 100 000 FCFA), si la mutuelle ne compte que 100 assurés (E(S) = 200 000 FCFA et σ(S) = 140 000 FCFA), que vaut TS et que conclure ?',
-              options: [
-                'TS = 7 % — le risque est parfaitement stabilisé',
-                'TS = 70 % (≥ 50 %) — la taille du portefeuille est insuffisante et la volatilité est trop élevée',
-                'TS = 2 % — il n’y a aucun risque de perte',
-                'TS = 14 % — la mutuelle peut supprimer ses réserves',
-              ],
+                'Plus une compagnie a d’assurés, plus il est difficile de prévoir ses dépenses.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'TS = (140 000 / 200 000) × 100 = 70 % ≥ 50 % : avec seulement 100 assurés, la loi des grands nombres ne joue pas encore assez.',
+                'C’est le contraire : grâce à la **loi des grands nombres**, le résultat se rapproche de la moyenne prévue.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : mesurer le risque',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Espérance', right: 'le coût moyen attendu' },
+                { left: 'Écart-type', right: 'l’écart habituel autour de la moyenne' },
+                { left: 'Taux de dispersion', right: 'écart-type divisé par l’espérance' },
+                { left: 'Mutualisation', right: 'tous paient un peu pour ceux qui ont un sinistre' },
+              ],
+              explanation:
+                'Un taux de dispersion faible veut dire que les dépenses sont prévisibles : la compagnie risque moins d’être surprise.',
             },
           },
         ],
@@ -1051,18 +1079,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si le nombre annuel de sinistres majeurs suit une loi de Poisson de paramètre λ = 2, quelles sont respectivement son espérance et sa variance ?',
-              options: [
-                'Espérance = 2 et Variance = 4',
-                'Espérance = 2 et Variance = 2',
-                'Espérance = 4 et Variance = 2',
-                'Espérance = 1 et Variance = 0,5',
-              ],
-              correctAnswerIndex: 1,
+                'Pour une loi de Poisson de paramètre 5, la variance est égale à ___.',
+              options: ['5', '25', '2,24', '10'],
+              correctAnswerIndex: 0,
               explanation:
-                'Propriété fondamentale de la loi de Poisson P(λ) : E(K) = λ et Var(K) = λ. Ici les deux valent exactement 2.',
+                'Avec la loi de Poisson, l’espérance et la variance ont la **même valeur** : le paramètre.',
             },
           },
           {
@@ -1116,13 +1139,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Face à « **au moins $k$ sinistres** » ($K \\ge k$), passe **toujours** par $1 - P(K \\le k-1)$.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Pour K ~ Poisson(λ = 1) modélisant des sinistres annuels (e⁻¹ ≈ 0,3679), quelle est la probabilité qu’au moins 2 sinistres surviennent dans l’année ?",
-              options: ["36,79 %","73,58 %","26,42 %","8,03 %"],
-              correctAnswerIndex: 2,
+                'La probabilité d’avoir 0 ou 1 sinistre est de 0,81. Celle d’en avoir au moins 2 est de ___.',
+              options: ['0,81', '0,19', '1,81', '0,40'],
+              correctAnswerIndex: 1,
               explanation:
-                "P(K ≤ 1) = P(0) + P(1) = e⁻¹ + 1 × e⁻¹ = 2e⁻¹ ≈ 0,7358. Donc P(K ≥ 2) = 1 − 0,7358 = 0,2642, soit 26,42 %.",
+                'On utilise l’événement contraire : 1 − 0,81 = **0,19**. C’est bien plus rapide que d’additionner tous les cas.',
             },
           },
           {
@@ -1139,18 +1162,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : 2 catastrophes naturelles en moyenne par an s’accordent parfaitement avec $\\mathcal{P}(2)$ car ce sont des événements rares, ponctuels et comptables sur une année.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi la loi de Poisson est-elle particulièrement pertinente pour modéliser le nombre annuel de glissements de terrain ou d’inondations majeures dans une région ?',
-              options: [
-                'Parce qu’elle prédit toujours des montants négatifs',
-                'Parce qu’elle modélise fidèlement le comptage d’événements rares, discrets et indépendants survenant sur une période fixe à un taux moyen λ',
-                'Parce que sa variance est toujours égale à zéro',
-                'Parce qu’elle s’applique uniquement aux variables continues comme la taille',
-              ],
-              correctAnswerIndex: 1,
+                'La loi de Poisson convient aux événements rares, comme les gros incendies d’une année.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La loi de Poisson est la loi canonique des comptages d’événements rares et indépendants sur un intervalle temporel donné.',
+                'Elle compte le nombre d’événements **rares et indépendants** pendant une période donnée.',
             },
           },
           {
@@ -1173,6 +1191,28 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'P(K = 1) = λ · e⁻λ = 0,03 × 0,9704 = 0,029112 ≈ 2,91 %.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : modèles de sinistres',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: 'Loi binomiale', right: 'n assurés, chacun a un sinistre ou non' },
+                { left: 'Loi de Poisson', right: 'un comptage d’événements rares' },
+                { left: 'Segmentation', right: 'séparer novices et conducteurs expérimentés' },
+                { left: '$e^{-\\lambda}$', right: 'probabilité de n’avoir aucun sinistre' },
+              ],
+              explanation:
+                'Quand n est grand et la probabilité petite, la loi de Poisson remplace la loi binomiale, avec des calculs plus simples.',
             },
           },
         ],
@@ -1233,13 +1273,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une police d’assurance maladie prévoit un coût moyen de sinistre de 300 000 FCFA avec une probabilité annuelle de 8 %. Quelle est la prime pure par assuré ?',
-              options: ['12 000 FCFA', '24 000 FCFA', '30 000 FCFA', '37 500 FCFA'],
-              correctAnswerIndex: 1,
+                'Un sinistre coûte en moyenne 250 000 FCFA et sa probabilité est de 6 %. La prime pure est de ___ FCFA.',
+              options: ['41 667', '1 500', '15 000', '150 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'Prime pure = p × C = 0,08 × 300 000 = 24 000 FCFA.',
+                'Prime pure = probabilité × coût moyen = 0,06 × 250 000 = **15 000** FCFA.',
             },
           },
           {
@@ -1257,13 +1297,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : avec $P_{\\text{pure}} = 36\\,000\\text{ FCFA}$ en auto et $20\\,\\%$ de frais et marge, $P_{\\text{HT}} = 36\\,000 \\times 1{,}20 = 43\\,200\\text{ FCFA}$.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En assurance automobile, la prime pure vaut 36 000 FCFA et les frais de gestion + marge représentent 20 % de la prime pure. Quel est le montant de la prime commerciale HT ?',
-              options: ['38 000 FCFA', '40 000 FCFA', '43 200 FCFA', '45 000 FCFA'],
+                'La prime pure vaut 20 000 FCFA et les chargements 30 %. La prime commerciale hors taxes est de ___ FCFA.',
+              options: ['6 000', '20 030', '26 000', '14 000'],
               correctAnswerIndex: 2,
               explanation:
-                'Prime commerciale HT = 36 000 × (1 + 0,20) = 36 000 × 1,20 = 43 200 FCFA.',
+                '20 000 × 1,30 = **26 000** FCFA. La taxe s’ajoute ensuite pour obtenir la prime TTC.',
             },
           },
           {
@@ -1338,18 +1378,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : accepter une franchise plus élevée en dommages collision abaisse immédiatement la prime pure attendue et donc la prime TTC.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel choix contractuel de l’assuré permet directement de diminuer le montant de sa prime annuelle ?',
-              options: [
-                'Supprimer toute franchise et doubler tous les plafonds de garantie',
-                'Accepter une franchise plus élevée (laissant les petits dommages à sa charge) ou installer des dispositifs de prévention (alarme, traceur GPS)',
-                'Déclarer une fausse adresse lors de la souscription',
-                'Payer la prime uniquement après la survenance du sinistre',
-              ],
+                'Accepter une franchise plus élevée fait augmenter la prime.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une franchise plus élevée réduit la charge espérée de l’assureur (surtout sur les petits sinistres fréquents) et les équipements de prévention baissent la probabilité de sinistre.',
+                'L’assuré garde les petits dommages à sa charge : l’assureur paie moins, donc la prime **baisse**.',
             },
           },
           {
@@ -1403,6 +1438,28 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Prime commerciale HT (43 200) − Prime pure (36 000) = 7 200 FCFA (= 20 % × 36 000).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : composition de la prime',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à ce qu’il paie.',
+              pairs: [
+                { left: 'Prime pure', right: 'les sinistres attendus' },
+                { left: 'Chargement de sécurité', right: 'une année pire que prévu' },
+                { left: 'Chargement de gestion', right: 'les salaires et les frais de vente' },
+                { left: 'Taxe sur les contrats', right: 'l’État' },
+              ],
+              explanation:
+                'Dans l’ordre : prime pure, plus chargements = prime hors taxes, plus taxe = prime TTC.',
             },
           },
         ],
@@ -1469,18 +1526,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’utilité principale du taux technique i dans la tarification actuarielle des contrats à long terme ?',
-              options: [
-                'Multiplier artificiellement les frais de gestion de la compagnie',
-                'Actualiser les flux futurs (sinistres ou rentes) en tenant compte du rendement financier des primes placées',
-                'Remplacer la taxe sur les conventions d’assurance (TCA)',
-                'Calculer le nombre d’accidents de la route dans une ville',
-              ],
+                'Ramener une somme future à sa valeur d’aujourd’hui s’appelle ___.',
+              options: ['capitaliser', 'actualiser', 'mutualiser', 'subroger'],
               correctAnswerIndex: 1,
               explanation:
-                'L’assureur place les primes en attente de règlement : le taux technique actualise les engagements futurs pour déterminer la valeur présente exacte nécessaire.',
+                'L’assureur place les primes en attendant de payer : 1 000 FCFA dans cinq ans valent donc **moins** que 1 000 FCFA aujourd’hui.',
             },
           },
           {
@@ -1534,18 +1586,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p4_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un risque annuel constant a une perte espérée p · c = 50 000 FCFA/an pendant 3 ans (taux technique 5 %, facteur d’actualisation (1 − 1,05⁻³)/0,05 ≈ 2,7232). Que vaut la prime pure actualisée sur les 3 ans ?',
-              options: [
-                '50 000 FCFA',
-                '136 160 FCFA',
-                '150 000 FCFA',
-                '165 000 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'La perte espérée est de 40 000 FCFA par an. Avec un facteur d’actualisation de 2,72 sur trois ans, la prime pure est de ___ FCFA.',
+              options: ['120 000', '14 706', '326 400', '108 800'],
+              correctAnswerIndex: 3,
               explanation:
-                'P = 50 000 × 2,7232 ≈ 136 160 FCFA (inférieure à 3 × 50 000 = 150 000 FCFA grâce à l’actualisation).',
+                '40 000 × 2,72 = **108 800** FCFA. C’est moins que 3 × 40 000, grâce aux intérêts des primes placées.',
             },
           },
           {
@@ -1593,18 +1640,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Toujours accorder la périodicité de la rente ($n = 120$ mois) et celle du taux ($i_m$ mensuel) ; le résultat reste inférieur au total nominal $120 \\times 200\\,000 = 24\\,000\\,000\\text{ FCFA}$.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch2_p4_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour calculer la valeur actuelle d’une rente de conjoint survivant de 200 000 FCFA/mois pendant 10 ans au taux technique annuel de 2 %, quel ordre de grandeur et quels paramètres sont cohérents ?',
-              options: [
-                'n = 10 et i = 2 % → VA ≈ 1,8 million FCFA',
-                'n = 120 mois et taux mensuel équivalent ≈ 0,165 % → VA ≈ 21,75 millions FCFA (inférieur aux 24 M nominaux)',
-                'n = 120 mois et i = 2 % par mois → VA ≈ 2,4 millions FCFA',
-                'VA = 24 millions FCFA exactement quelle que soit la valeur du taux',
-              ],
+                'Pour une rente mensuelle, on peut utiliser directement le taux annuel.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Sur 120 mensualités de 200 000 FCFA (total nominal = 24 M), l’actualisation à 2 % l’an ramène le capital constitutif autour de 21,75 millions FCFA.',
+                'Taux et durée doivent être dans la **même unité** : un taux mensuel avec un nombre de mois.',
             },
           },
           {
@@ -1630,6 +1672,28 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 '300 000 × (1,04³ + 1,04² + 1,04) = 337 459 + 324 480 + 312 000 = 973 939 FCFA.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : calculs dans le temps',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch2_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque question au calcul.',
+              pairs: [
+                { left: 'Combien faut-il aujourd’hui pour verser une rente ?', right: 'valeur actuelle' },
+                { left: 'Combien aura-t-on après des versements ?', right: 'valeur acquise' },
+                { left: 'Quel rendement utilise l’assureur ?', right: 'taux technique' },
+                { left: 'Verser une somme chaque année à un enfant', right: 'rente éducation' },
+              ],
+              explanation:
+                '**Actuelle** : on revient vers aujourd’hui, on divise par $(1+i)^t$. **Acquise** : on avance dans le temps, on multiplie.',
             },
           },
         ],
@@ -1786,18 +1850,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En temporaire décès pure, si l’assuré est toujours en vie au terme des 15 ans, les primes restent acquises à la mutualité (« fonds perdus »), ce qui explique pourquoi la prime est très abordable !',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un emprunteur a contracté un prêt immobilier de 25 000 000 FCFA et a déjà remboursé 5 000 000 FCFA. Quel capital doit-il assurer en temporaire décès pour solder exactement sa dette en cas de décès ?',
-              options: [
-                '5 000 000 FCFA',
-                '20 000 000 FCFA (le capital restant dû)',
-                '25 000 000 FCFA obligatoirement',
-                '30 000 000 FCFA',
-              ],
+                'Un prêt de 18 millions FCFA est déjà remboursé pour 7 millions. Pour couvrir la dette, il faut assurer ___ millions FCFA.',
+              options: ['18', '11', '25', '7'],
               correctAnswerIndex: 1,
               explanation:
-                'Le risque financier à couvrir correspond uniquement au capital restant dû : 25 000 000 − 5 000 000 = 20 000 000 FCFA. Assurer davantage génère un surcoût de prime inutile.',
+                'On assure le capital **restant dû** : 18 − 7 = 11 millions FCFA.',
             },
           },
           {
@@ -1849,18 +1908,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas le taux garanti seul (2,5 %) avec le rendement global servi : additionne toujours **taux garanti + participation aux bénéfices** avant de capitaliser !',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un contrat d’assurance vie reçoit 2 000 000 FCFA et sert 2,5 % de taux garanti + 1,5 % de participation aux bénéfices pendant 6 ans ((1,04)⁶ ≈ 1,26532). Avec 3 % de frais de rachat avant 8 ans, quelle est la valeur de rachat nette ?',
-              options: [
-                '2 000 000 FCFA',
-                '2 454 719 FCFA',
-                '2 530 638 FCFA',
-                '2 606 557 FCFA',
-              ],
+                'Reprendre son épargne avant la fin du contrat s’appelle un ___.',
+              options: ['sinistre', 'rachat', 'malus', 'recours'],
               correctAnswerIndex: 1,
               explanation:
-                'Taux global = 4 %. Valeur acquise = 2 000 000 × 1,265319 = 2 530 638 FCFA. Après 3 % de frais de rachat (75 919 FCFA), la valeur de rachat nette vaut 2 454 719 FCFA.',
+                'Des frais de rachat peuvent être retirés, surtout si l’on reprend l’argent trop tôt.',
             },
           },
           {
@@ -1908,18 +1962,35 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Idée reçue n° 1 à déconstruire en entretien : « L’assurance vie ne sert que quand on meurt ! » Faux : c’est avant tout un placement dont l’assuré profite **de son vivant** grâce aux rachats ou au terme du contrat.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p1_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle affirmation corrige le mieux l’idée reçue selon laquelle « l’assurance vie ne profite jamais au souscripteur de son vivant » ?',
-              options: [
-                'L’assurance vie interdit tout retrait avant 90 ans',
-                'Un contrat d’assurance vie épargne permet de récupérer son capital et ses gains de son vivant (au terme ou par rachat), tout en protégeant des bénéficiaires en cas de décès',
-                'L’assurance vie rembourse uniquement les réparations automobiles',
-                'Les primes versées sont automatiquement confisquées par la banque',
-              ],
+                'L’assurance vie ne sert qu’après la mort de l’assuré.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’assurance vie épargne est un contrat de placement dont le souscripteur profite directement de son vivant (rachat ou échéance), tout en assurant la transmission en cas de décès.',
+                'Un contrat d’épargne permet aussi de récupérer son argent **de son vivant**, à la fin du contrat ou par un rachat.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : produits d’assurance vie',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin au produit.',
+              pairs: [
+                { left: 'Protéger sa famille pendant 10 ans', right: 'temporaire décès' },
+                { left: 'Préparer sa retraite', right: 'épargne-capitalisation' },
+                { left: 'Garantir les études d’un enfant', right: 'rente éducation' },
+                { left: 'Rembourser un prêt en cas de décès', right: 'assurance emprunteur' },
+              ],
+              explanation:
+                'L’épargne simple grandit lentement. Une garantie décès protège tout de suite, dès les premières primes.',
             },
           },
         ],
@@ -1979,18 +2050,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En Non-Vie, demande-toi toujours **qui subit la perte** : le bien de l’assuré (assurance de choses) ou un tiers lésé par l’assuré (assurance de responsabilité civile).',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un commerçant souhaite se couvrir contre les dommages corporels qu’un client pourrait subir en glissant dans son magasin. De quelle garantie s’agit-il ?',
-              options: [
-                'Assurance vie épargne-retraite',
-                'Assurance de Responsabilité Civile (exploitation / professionnelle)',
-                'Assurance temporaire décès',
-                'Assurance bris de machine',
-              ],
-              correctAnswerIndex: 1,
+                'Un client glisse et se blesse dans une boutique. C’est la garantie de responsabilité ___ du commerçant qui paie.',
+              options: ['civile', 'pénale', 'fiscale', 'limitée'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le dommage est subi par un tiers (le client) dans le magasin du commerçant : c’est la garantie Responsabilité Civile qui intervient pour indemniser la victime.',
+                'Elle répare les dommages causés à **un tiers**, c’est-à-dire une autre personne que l’assuré.',
             },
           },
           {
@@ -2008,18 +2074,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avec la seule **RC obligatoire**, l’assureur indemnise **100 % des dommages corporels et matériels des tiers** ($770\\,000\\text{ FCFA}$ ici), mais **0 FCFA** pour le propre véhicule de l’assuré responsable.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un conducteur assuré uniquement en RC obligatoire percute un motocycliste (moto : 350 000 FCFA ; soins du motocycliste : 420 000 FCFA ; voiture du conducteur : 500 000 FCFA). Quel montant verse la RC et la voiture du conducteur est-elle prise en charge ?',
-              options: [
-                'RC = 770 000 FCFA ; la voiture de l’assuré n’est pas indemnisée',
-                'RC = 1 270 000 FCFA ; tout est pris en charge',
-                'RC = 350 000 FCFA ; seuls les dégâts matériels sont couverts',
-                'RC = 500 000 FCFA ; seule la voiture du conducteur est réparée',
-              ],
-              correctAnswerIndex: 0,
+                'Un conducteur assuré en RC seule blesse un cycliste : 180 000 FCFA de soins, 90 000 FCFA de vélo, 300 000 FCFA sur sa propre voiture. L’assureur verse ___ FCFA.',
+              options: ['570 000', '180 000', '270 000', '300 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'La RC couvre tous les dommages corporels et matériels causés au tiers (350 000 + 420 000 = 770 000 FCFA), jamais le véhicule du conducteur responsable.',
+                'La RC paie les dommages du tiers : 180 000 + 90 000 = **270 000** FCFA. La voiture du responsable n’est pas couverte.',
             },
           },
           {
@@ -2131,18 +2192,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique : Dommages **COLLISION** exige un choc avec un **tiers identifié** ; **TOUS RISQUES** couvre même si tu heurtes un poteau tout seul !',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle différence essentielle sépare une garantie « Dommages collision » d’une garantie « Tous risques » ?',
-              options: [
-                'La Dommages collision indemnise uniquement les piétons',
-                'La Dommages collision exige une collision avec un tiers identifié, alors que la Tous risques couvre aussi les chocs seuls contre un obstacle fixe (arbre, mur)',
-                'La Tous risques est gratuite et obligatoire pour tous les véhicules',
-                'La Dommages collision relève de l’assurance vie',
-              ],
-              correctAnswerIndex: 1,
+                'Avec une garantie « Dommages collision », on n’est pas remboursé si l’on heurte un arbre tout seul.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La garantie Dommages collision ne s’active que face à un tiers identifié (véhicule, piéton), contrairement à la garantie Tous accidents (Tous risques).',
+                'Il faut une collision avec un **tiers identifié**. L’arbre est couvert seulement par une garantie « Tous risques ».',
             },
           },
           {
@@ -2172,6 +2228,28 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Incendie maison (2), RC magasin (3) et dommages véhicule (4) sont des assurances Non-Vie (3 besoins). Retraite (1) et rente éducation décès (5) sont des assurances Vie.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : garanties non-vie',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la garantie.',
+              pairs: [
+                { left: 'Réparer ma voiture après un choc avec un autre véhicule', right: 'dommages collision' },
+                { left: 'Payer un client blessé dans mon magasin', right: 'RC exploitation' },
+                { left: 'Payer un patient après une erreur médicale', right: 'RC professionnelle' },
+                { left: 'Reconstruire la maison après le feu', right: 'assurance incendie' },
+              ],
+              explanation:
+                'Demande-toi toujours **qui** reçoit l’argent : l’assuré lui-même, ou une autre personne ?',
             },
           },
         ],
@@ -2228,18 +2306,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le principe indemnitaire limite strictement la prestation au **préjudice réel**, interdisant tout enrichissement à l’occasion d’un sinistre et empêchant le cumul d’indemnisations.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un véhicule dont la valeur réelle est de 8 000 000 FCFA est assuré par erreur pour 12 000 000 FCFA et subit une perte totale. En vertu du principe indemnitaire, quel montant maximal l’assureur versera-t-il ?',
-              options: [
-                '12 000 000 FCFA (le capital déclaré)',
-                '8 000 000 FCFA (la valeur réelle du préjudice)',
-                '20 000 000 FCFA (la somme des deux)',
-                '4 000 000 FCFA (la différence)',
-              ],
+                'Assurer sa voiture au-dessus de sa valeur permet de gagner de l’argent en cas de vol.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'En vertu du principe indemnitaire, l’assuré ne peut jamais s’enrichir grâce à un sinistre : l’indemnisation maximale est la valeur réelle du bien détruit (8 000 000 FCFA).',
+                'Le **principe indemnitaire** l’interdit : l’assurance répare la perte réelle, elle n’enrichit jamais l’assuré.',
             },
           },
           {
@@ -2275,18 +2348,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise assure un bâtiment de valeur réelle 200 millions FCFA pour seulement 100 millions FCFA. Un incendie cause 40 millions FCFA de dégâts. Quelle indemnité l’assureur verse-t-il ?',
-              options: [
-                '40 millions FCFA',
-                '20 millions FCFA',
-                '100 millions FCFA',
-                '10 millions FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Un bâtiment de 60 millions FCFA est assuré pour 45 millions. Pour 20 millions de dégâts, l’assureur verse ___ millions FCFA.',
+              options: ['15', '20', '45', '26,7'],
+              correctAnswerIndex: 0,
               explanation:
-                'Par application de la règle proportionnelle de capitaux : I = 40 M × (100 M / 200 M) = 20 millions FCFA.',
+                'Règle proportionnelle : 20 × 45 ÷ 60 = **15** millions FCFA. L’assuré garde 5 millions à sa charge.',
             },
           },
           {
@@ -2304,18 +2372,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique : franchise **ABSOLUE** = déduite **absolument tout le temps** ; franchise **RELATIVE** = simple seuil de déclenchement (0 si dessous, 100 % si dessus).',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch3_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un contrat comporte une franchise absolue de 100 000 FCFA. Si l’assuré subit un dommage garanti de 280 000 FCFA, quel montant reçoit-il ?',
-              options: [
-                '280 000 FCFA',
-                '180 000 FCFA',
-                '100 000 FCFA',
-                '0 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Avec une franchise absolue de 50 000 FCFA, un dommage de 170 000 FCFA est remboursé à hauteur de ___ FCFA.',
+              options: ['120 000', '170 000', '50 000', '220 000'],
+              correctAnswerIndex: 0,
               explanation:
-                'Avec une franchise absolue (déductible), on retranche toujours la franchise du dommage : 280 000 − 100 000 = 180 000 FCFA.',
+                'On retire toujours la franchise **absolue** : 170 000 − 50 000 = 120 000 FCFA.',
             },
           },
           {
@@ -2401,6 +2464,28 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La cédante supporte la tranche jusqu’à sa priorité de 200 millions FCFA, et le réassureur rembourse l’excédent au-delà : 500 − 200 = 300 millions FCFA.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : partage du risque',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Coassurance', right: 'plusieurs assureurs pour un même contrat' },
+                { left: 'Réassurance', right: 'l’assurance des assureurs' },
+                { left: 'Apériteur', right: 'l’assureur chef de file' },
+                { left: 'Priorité', right: 'la part que la compagnie garde avant le réassureur' },
+              ],
+              explanation:
+                'En réassurance, le client ne traite qu’avec sa compagnie : c’est elle qui lui doit toute l’indemnité.',
             },
           },
         ],
@@ -2535,18 +2620,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La **vision par ordinateur** automatise l’estimation des dommages sur photo, tandis que les **drones** sécurisent et accélèrent l’expertise dans les zones dangereuses ou vastes.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle technologie permet à un assureur d’estimer automatiquement le coût de réparation d’un véhicule accidenté à partir de simples photos envoyées sur smartphone ?',
-              options: [
-                'La vision par ordinateur (Computer Vision)',
-                'La règle proportionnelle de capitaux',
-                'La réassurance en quote-part',
-                'Le télégramme postal',
-              ],
-              correctAnswerIndex: 0,
+                'Estimer les dégâts d’une voiture à partir de photos utilise la vision par ___.',
+              options: ['satellite', 'téléphone fixe', 'ordinateur', 'expert'],
+              correctAnswerIndex: 2,
               explanation:
-                'La vision par ordinateur analyse automatiquement les clichés pris par l’assuré pour reconnaître les dommages et chiffrer la réparation.',
+                'L’assuré envoie ses photos et reçoit une estimation rapide. Un expert humain garde les cas difficiles.',
             },
           },
           {
@@ -2591,18 +2671,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Smart contracts (contrats intelligents)** : programmes auto-exécutables qui déclenchent automatiquement le virement de l’indemnité dès qu’une condition externe vérifiée (ex. vol retardé de plus de 2 h, indice météo) est remplie.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel rôle joue un « smart contract » sur Blockchain dans une police d’assurance digitale ?',
-              options: [
-                'Il déclenche automatiquement le versement de l’indemnité dès qu’une condition objective prédéfinie est vérifiée, sans intervention manuelle',
-                'Il augmente artificiellement les frais de dossier de l’assureur',
-                'Il supprime toute traçabilité des transactions',
-                'Il remplace le Code CIMA par une loi privée',
-              ],
+                'Un smart contract peut payer l’assuré sans qu’un employé donne son accord.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Un smart contract exécute automatiquement les clauses d’indemnisation dès que les données certifiées (oracle) confirment la réalisation de l’événement garanti.',
+                'Il paie **automatiquement** dès que la condition prévue est vérifiée, par exemple un vol retardé de trois heures.',
             },
           },
           {
@@ -2654,18 +2729,35 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Repère la lettre clé : PAY**D** = Pay **As** You Drive (distance/km) vs PH**Y**D = Pay **How** You Drive (manière de conduire).',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle formule d’assurance automobile basée sur l’usage (UBI) ajuste la prime en fonction du style de conduite mesuré par capteur (freinages, accélérations, vitesse) ?',
-              options: [
-                'PAYD (Pay As You Drive)',
-                'PHYD (Pay How You Drive)',
-                'La temporaire décès',
-                'La coassurance apéritrice',
-              ],
-              correctAnswerIndex: 1,
+                'Payer son assurance auto selon les kilomètres parcourus, c’est la formule ___.',
+              options: ['PAYD', 'PHYD', 'RPA', 'TCA'],
+              correctAnswerIndex: 0,
               explanation:
-                'PHYD (Pay How You Drive) module la prime selon la qualité de conduite, tandis que PAYD (Pay As You Drive) la base sur le kilométrage parcouru.',
+                '**PAYD** : *Pay As You Drive*, selon la distance. **PHYD** : *Pay How You Drive*, selon la façon de conduire.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : technologies de l’assurance',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque technologie à son usage.',
+              pairs: [
+                { left: 'Objets connectés', right: 'détecter une fuite d’eau avant les dégâts' },
+                { left: 'RPA', right: 'envoyer automatiquement les relances' },
+                { left: 'Intelligence artificielle', right: 'repérer une déclaration suspecte' },
+                { left: 'Signature électronique', right: 'souscrire depuis son téléphone' },
+              ],
+              explanation:
+                'L’assureur ne se contente plus de rembourser : il aide aussi à **éviter** le sinistre.',
             },
           },
         ],
@@ -2724,18 +2816,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En assurance paramétrique, on n’indemnise pas la perte constatée par un expert, mais le **franchissement d’un indice mesurable indépendant**.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Qu’est-ce qui déclenche le versement de l’indemnité dans un contrat d’assurance paramétrique (indicielle) ?',
-              options: [
-                'La visite obligatoire de trois experts judiciaires sur place',
-                'Le franchissement automatique d’un seuil prédéfini sur un indice objectif mesurable (pluie, vent, température, retard)',
-                'Un vote majoritaire des actionnaires de la compagnie',
-                'La présentation de factures papier originales uniquement',
-              ],
+                'Dans une assurance paramétrique, on est payé quand un ___ dépasse un seuil, sans visite d’expert.',
+              options: ['employé', 'indice', 'prix d’achat', 'âge'],
               correctAnswerIndex: 1,
               explanation:
-                'L’assurance paramétrique déclenche automatiquement une indemnité prédéfinie dès qu’un indice externe mesurable franchit le seuil contractuel.',
+                'Exemple : moins de 50 mm de pluie en un mois. L’indice est mesuré par satellite ou par une station météo.',
             },
           },
           {
@@ -2782,18 +2869,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le **risque de base (basis risk)** est la principale limite de l’assurance indicielle : un écart possible entre l’indice régional mesuré et le dommage effectivement subi par l’assuré.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'En assurance paramétrique agricole, qu’appelle-t-on le « risque de base » (basis risk) ?',
-              options: [
-                'Le risque que l’assureur oublie son mot de passe',
-                'Le décalage possible entre l’indice météo mesuré dans la zone et la perte réelle subie sur la parcelle individuelle d’un agriculteur',
-                'Le risque de fraude volontaire de l’agriculteur sur la météo',
-                'Le montant de la taxe sur les conventions d’assurance',
-              ],
+                'Avec l’assurance indicielle, l’agriculteur est toujours remboursé exactement de sa perte.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le basis risk désigne l’imparfaite corrélation entre l’indice déclencheur (mesuré sur une maille géographique) et le sinistre réel vécu sur une parcelle donnée.',
+                'L’indice peut dire « il a plu » alors que son champ est sec : c’est le **risque de base**, la principale limite.',
             },
           },
           {
@@ -2811,18 +2893,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La **microassurance mobile** lève simultanément trois barrières à l’inclusion : le **prix** (micro-primes), la **distance** (souscription USSD/appli) et la **non-bancarisation** (Mobile Money).',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel trio de caractéristiques définit le mieux un produit de microassurance mobile adapté au secteur informel en Afrique de l’Ouest ?',
-              options: [
-                'Prime annuelle unique élevée, signature chez notaire et virement SWIFT',
-                'Micro-primes fractionnées abordables, souscription simplifiée par mobile/USSD et paiement/indemnisation via Mobile Money',
-                'Couverture réservée aux multinationales cotées en bourse',
-                'Contrat de 80 pages en latin sans possibilité de rachat',
-              ],
+                'La microassurance convient aux petits revenus, car ses primes sont ___.',
+              options: ['annuelles et élevées', 'petites et fractionnées', 'payées en devises', 'toujours gratuites'],
               correctAnswerIndex: 1,
               explanation:
-                'La microassurance mobile adapte le prix (fractionnement), le canal (USSD/smartphone) et le paiement (Mobile Money) aux revenus irréguliers des ménages non bancarisés.',
+                'On paie quelques centaines de francs par semaine avec son téléphone, et l’indemnité arrive de la même façon.',
             },
           },
           {
@@ -2892,6 +2969,28 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Les deux modèles sont complémentaires : le paramétrique est idéal pour les risques standardisés liés à un indice externe, tandis que l’indemnitaire reste indispensable pour les sinistres complexes sur mesure.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : paramétrique ou classique',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Sécheresse sur toute une région', right: 'assurance paramétrique' },
+                { left: 'Incendie d’une usine complexe', right: 'assurance indemnitaire' },
+                { left: 'Écart entre l’indice et la perte réelle', right: 'risque de base' },
+                { left: 'Payer par USSD avec un téléphone simple', right: 'microassurance mobile' },
+              ],
+              explanation:
+                'Les deux modèles se complètent : l’un est rapide et peu coûteux, l’autre calcule la perte exacte.',
             },
           },
         ],
@@ -3016,18 +3115,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le rôle exact de chaque sigle : **CMA** = adopte la loi ; **Code CIMA** = la loi ; **CRCA** = contrôle et sanctionne ; **CICA-RE** = réassure les compagnies.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Au sein de l’architecture CIMA, quel organe est spécifiquement chargé de la régulation, du contrôle de la solvabilité des compagnies et du prononcé des sanctions ?',
-              options: [
-                'La CICA-RE',
-                'La Commission Régionale de Contrôle des Assurances (CRCA)',
-                'L’Organisation Mondiale du Commerce',
-                'Le Tribunal de commerce municipal',
-              ],
+                'Dans la zone CIMA, l’organe qui contrôle et sanctionne les compagnies est la ___.',
+              options: ['BCEAO', 'CRCA', 'OAPI', 'ARTCI'],
               correctAnswerIndex: 1,
               explanation:
-                'La CRCA (Commission Régionale de Contrôle des Assurances) est l’organe régulateur qui surveille la santé financière des compagnies et prononce les sanctions éventuelles.',
+                'CRCA : Commission Régionale de Contrôle des Assurances. La **CICA-RE**, elle, réassure les compagnies.',
             },
           },
           {
@@ -3048,18 +3142,13 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'À quoi correspond la « marge de solvabilité » exigée par la réglementation CIMA ?',
-              options: [
-                'À la commission versée aux agents commerciaux',
-                'Au coussin supplémentaire de fonds propres libres dont doit disposer l’assureur au-delà de ses provisions techniques pour absorber les aléas imprévus',
-                'Au montant total de la TCA payée à l’État',
-                'À la remise commerciale accordée aux bons conducteurs',
-              ],
+                'La marge de solvabilité est l’argent mis de côté pour payer les sinistres déjà prévus.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La marge de solvabilité constitue un matelas de fonds propres supplémentaires destiné à absorber les chocs exceptionnels au-delà des provisions techniques normales.',
+                'Les sinistres prévus sont couverts par les **provisions techniques**. La marge de solvabilité est un coussin **en plus**, pour les imprévus.',
             },
           },
           {
@@ -3104,18 +3193,35 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En zone CIMA, la règle du paiement comptant (**article 13 du Code CIMA** : prise d’effet conditionnée au paiement de la prime) s’harmonise parfaitement avec le paiement instantané par **Mobile Money**.',
             exercise: {
               id: 'lmd_entd_l1_assurance_ch4_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment le paiement par Mobile Money facilite-t-il le respect de la règle CIMA du paiement comptant de la prime (article 13) ?',
-              options: [
-                'En permettant de payer la prime cinq ans après le sinistre',
-                'En permettant un encaissement instantané et traçable de la prime au moment de la souscription, conditionnant immédiatement la prise d’effet de la garantie',
-                'En supprimant toute trace comptable de la transaction',
-                'En dispensant la compagnie de constituer des provisions techniques',
-              ],
-              correctAnswerIndex: 1,
+                'Dans la zone CIMA, la garantie commence seulement quand la ___ est payée.',
+              options: ['franchise', 'indemnité', 'taxe foncière', 'prime'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le Mobile Money garantit un règlement immédiat, sécurisé et traçable dès la souscription, assurant la conformité stricte avec le principe CIMA de prise d’effet après encaissement de la prime.',
+                'C’est la règle du paiement comptant. Le Mobile Money la rend facile à respecter : on paie et on est couvert aussitôt.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : institutions et règles',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_assurance_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'Traité de Yaoundé (1992)', right: 'créer la CIMA' },
+                { left: 'CRCA', right: 'contrôler et sanctionner' },
+                { left: 'CICA-RE', right: 'réassurer les compagnies de la région' },
+                { left: 'Provisions techniques', right: 'payer les engagements envers les assurés' },
+              ],
+              explanation:
+                'Tout cela a un seul but : que la compagnie puisse encore payer dans dix ans.',
             },
           },
         ],

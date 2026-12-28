@@ -196,7 +196,7 @@ const Tube: React.FC<{ names?: boolean }> = ({ names }) => (
     <rect x={52} y={137} width={30} height={9} rx={2} fill="#94A3B8" />
     {names && (
       <g className="sp2-fade">
-        <Label x={50} y={102} text="canon à électrons" color={INK} fs={9} />
+        <Label x={50} y={102} text="canon à électrons" color={INK} fs={9.2} />
         <Label x={343} y={50} text="écran" color={GREEN} fs={9.5} />
       </g>
     )}
@@ -330,10 +330,10 @@ export const ElectronStage: React.FC<StageProps<ElectronState>> = ({ state, inte
             <line x1={180} y1={158} x2={180} y2={174} stroke="#475569" strokeWidth={1.4} />
             <circle cx={180} cy={94} r={4} fill={topPlus ? RED : BLUE} stroke="#FFFFFF" strokeWidth={1} />
             <circle cx={180} cy={176} r={4} fill={topPlus ? BLUE : RED} stroke="#FFFFFF" strokeWidth={1} />
-            <Plate x0={TB.a} x1={TB.b} y={111} h={6} plus={topPlus} signs={6} fs={7.5} />
-            <Plate x0={TB.a} x1={TB.b} y={153} h={6} plus={!topPlus} signs={6} fs={7.5} />
+            <Plate x0={TB.a} x1={TB.b} y={111} h={6} plus={topPlus} signs={6} fs={9.2} />
+            <Plate x0={TB.a} x1={TB.b} y={153} h={6} plus={!topPlus} signs={6} fs={9.2} />
             <Label x={192} y={98} text={`U = ${fmt(Math.abs(u), 0)} V`} color={PURPLE} fs={9.5} anchor="start" />
-            {state.names && <Label x={180} y={200} text="plaques de déviation" color={INK} fs={9} />}
+            {state.names && <Label x={180} y={200} text="plaques de déviation" color={INK} fs={9.2} />}
           </g>
         )}
         <Beam d={bm.d} e={e} still={still} />
@@ -410,9 +410,9 @@ export const ElectronStage: React.FC<StageProps<ElectronState>> = ({ state, inte
           {state.values && (
             <g className="sp2-fade">
               <Measure x1={36} y1={ZM.top} x2={36} y2={ZM.bot} color="#FDE68A" />
-              <Label x={30} y={ZM.bot + 26} text="d = 2 cm" color={INK} fs={9} />
+              <Label x={30} y={ZM.bot + 26} text="d = 2 cm" color={INK} fs={9.2} />
               <Measure x1={ZM.a} y1={ZM.bot + 20} x2={ZM.b} y2={ZM.bot + 20} color="#FDE68A" />
-              <Label x={200} y={ZM.bot + 38} text="ℓ = 5 cm" color={INK} fs={9} />
+              <Label x={200} y={ZM.bot + 38} text="ℓ = 5 cm" color={INK} fs={9.2} />
               <Measure x1={352} y1={ZM.cy} x2={352} y2={ZM.cy - zYm} color={ORANGE} />
               <Label x={358} y={ZM.cy - zYm / 2 + 4} text="yM" color={ORANGE} fs={9.5} anchor="start" />
             </g>
@@ -450,8 +450,8 @@ export const ElectronStage: React.FC<StageProps<ElectronState>> = ({ state, inte
           <text x={297} y={74} fontSize={12} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
             l’électron
           </text>
-          <Plate x0={236} x1={376} y={92} h={7} plus signs={6} fs={8} />
-          <Plate x0={236} x1={376} y={204} h={7} plus={false} signs={6} fs={8} />
+          <Plate x0={236} x1={376} y={92} h={7} plus signs={6} fs={8.7} />
+          <Plate x0={236} x1={376} y={204} h={7} plus={false} signs={6} fs={8.7} />
           <g opacity={0.5}>
             {[252, 290, 364].map((x) => (
               <Arrow key={x} x={x} y={104} dx={0} dy={94} color={FIELD} w={1.3} />

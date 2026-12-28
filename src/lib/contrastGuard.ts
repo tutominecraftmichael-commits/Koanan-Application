@@ -174,6 +174,19 @@ function fixColor(text: RGBA, bg: RGBA): string {
   return towardDark ? '#0F172A' : '#FFFFFF';
 }
 
+/** La couleur (texte ou fond) est-elle en plein fondu, sur l'élément ou un proche parent ? */
+function colorInTransition(el: Element): boolean {
+  let node: Element | null = el;
+  for (let i = 0; i < 4 && node; i++) {
+    for (const a of node.getAnimations?.() || []) {
+      const prop = (a as CSSTransition).transitionProperty;
+      if (a.playState === 'running' && prop && /color|background|opacity/.test(prop)) return true;
+    }
+    node = node.parentElement;
+  }
+  return false;
+}
+
 /** Éléments qui portent directement du texte (ou une saisie), dans `root`. */
 function textHosts(root: Element): Set<HTMLElement> {
   const hosts = new Set<HTMLElement>();
@@ -200,7 +213,8 @@ function restore(el: HTMLElement): void {
   el.removeAttribute(FLAG);
 }
 
-function checkElement(el: HTMLElement, memo: Map<Element, Layer>): void {
+/** Vrai si l'élément est à revoir après un fondu (couleur mesurée au milieu du changement). */
+function checkElement(el: HTMLElement, memo: Map<Element, Layer>): boolean | void {
   if (!el.isConnected || el.closest('[data-contrast-skip], .katex-mathml, svg')) return;
   restore(el); // on repart toujours de la couleur d'origine (le fond a pu changer)
   const cs = getComputedStyle(el);
@@ -226,6 +240,8 @@ function checkElement(el: HTMLElement, memo: Map<Element, Layer>): void {
     }
   }
   if (cur >= MIN_RATIO) return;
+  // Bouton qui passe de gris à bleu : à mi-chemin le texte paraît illisible, on attend la fin du fondu
+  if (colorInTransition(el)) return true;
   el.setAttribute(FLAG, el.style.getPropertyValue('color') || '');
   el.style.setProperty('color', fixColor(text, bg), 'important');
 }
@@ -252,6 +268,19 @@ let observer: MutationObserver | null = null;
 let pending = new Set<Element>();
 let timer = 0;
 let fullScan = false;
+/** Éléments à revoir après leur fondu. */
+const retry = new Set<Element>();
+let retryTimer = 0;
+function retryLater(el: Element): void {
+  retry.add(el);
+  if (retryTimer) return;
+  retryTimer = window.setTimeout(() => {
+    retryTimer = 0;
+    retry.forEach((e) => pending.add(e));
+    retry.clear();
+    schedule();
+  }, 250);
+}
 
 function scan(): void {
   timer = 0;
@@ -271,7 +300,7 @@ function scan(): void {
       for (const h of hosts) {
         if (seen.has(h)) continue;
         seen.add(h);
-        checkElement(h, memo);
+        if (checkElement(h, memo)) retryLater(h);
       }
     }
   } catch (e) {
@@ -307,8 +336,10 @@ function watch(): void {
       schedule(full);
     });
   }
-  // Pas d'observation des styles : les animations les changent à chaque image
-  observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'], childList: true, subtree: true, characterData: true });
+  // Pas d'observation des styles : les animations les changent à chaque image.
+  // Les états (désactivé, choisi…) changent les couleurs SANS changer la classe : un bouton « Continuer » qui
+  // devenait bleu gardait le texte gris de son état désactivé (2026-12-28).
+  observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'disabled', 'aria-disabled', 'aria-pressed', 'aria-selected', 'aria-checked', 'aria-current', 'data-state'], childList: true, subtree: true, characterData: true });
 }
 
 /** Démarre la garde (une seule fois). `?contraste=off` la coupe (pour comparer en développement). */

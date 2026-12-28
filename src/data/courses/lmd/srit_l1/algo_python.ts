@@ -64,15 +64,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention à la casse des booléens et de la valeur nulle en Python : True, False et None prennent toujours une majuscule initiale.',
             exercise: {
               id: 'srit_py_c1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que produit l\'exécution de l\'expression `"5" + 3` dans l\'interpréteur Python 3 ?',
-              options: [
-                'Une exception TypeError car Python est à typage fort',
-                'La chaîne de caractères "53" par conversion implicite',
-                'L\'entier 8 par conversion implicite',
-                'La valeur None sans erreur',
-              ],
+                'En Python 3, l’expression `"5" + 3` lève une exception ___.',
+              options: ['TypeError', 'ValueError', 'SyntaxError', 'NameError'],
               correctAnswerIndex: 0,
               explanation:
                 'Python possède un typage dynamique mais fort : l\'opérateur + entre une chaîne str et un entier int n\'effectue aucune coercition implicite et lève une exception TypeError.',
@@ -125,15 +120,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C\'est un immense avantage en informatique (notamment pour les indices circulaires et le chiffrement de César) : (-1) % 26 renvoie directement 25.',
             exercise: {
               id: 'srit_py_c1_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que renvoient respectivement les expressions `-7 // 2` et `-7 % 2` en Python 3 ?',
-              options: [
-                '-4 et 1',
-                '-3 et -1',
-                '-3.5 et 1',
-                '-4 et -1',
-              ],
+                'En Python 3, l’expression `-7 // 2` vaut -4.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Python arrondit le quotient entier vers moins l\'infini : floor(-3.5) = -4. Le reste vaut alors -7 - (-4 × 2) = -7 + 8 = 1.',
@@ -209,18 +199,35 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour convertir une adresse IP ou un masque binaire "11111111" en décimal, int("11111111", 2) donne instantanément 255.',
             exercise: {
               id: 'srit_py_c1_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que renvoie l\'appel `int("1011", 2)` en Python 3 ?',
-              options: [
-                'L\'entier 11',
-                'L\'entier 1011',
-                'La chaîne "0b1011"',
-                'L\'entier 13',
-              ],
-              correctAnswerIndex: 0,
+                'En Python 3, l’appel `int("1011", 2)` renvoie l’entier ___.',
+              options: ['1011', '13', '11', '2'],
+              correctAnswerIndex: 2,
               explanation:
                 'int("1011", 2) interprète la chaîne "1011" en base 2 : 1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8 + 0 + 2 + 1 = 11.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les opérateurs de Python',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque expression Python à sa valeur.',
+              pairs: [
+                { left: '`8 / 2`', right: '4.0' },
+                { left: '`17 // 5`', right: '3' },
+                { left: '`17 % 5`', right: '2' },
+                { left: '`2 ** 5`', right: '32' },
+              ],
+              explanation:
+                '`/` donne toujours un flottant, `//` le quotient entier, `%` le reste et `**` la puissance.',
             },
           },
         ],
@@ -294,15 +301,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour extraire un caractère sur deux à partir du début, utilisez s[::2]. Pour inverser une chaîne, utilisez s[::-1].',
             exercise: {
               id: 'srit_py_c1_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit `s = "ABCDEFGH"`. Que renvoie l\'expression `s[1:6:2]` ?',
-              options: [
-                '"BDF"',
-                '"BCE"',
-                '"BDFH"',
-                '"ACE"',
-              ],
+                'Pour `s = "ABCDEFGH"`, l’expression `s[1:6:2]` renvoie ___.',
+              options: ['"BDF"', '"BCE"', '"BDFH"', '"ACE"'],
               correctAnswerIndex: 0,
               explanation:
                 'On part de l\'indice 1 ("B"), jusqu\'à l\'indice 6 exclu ("G"), avec un pas de 2 : on sélectionne les indices 1 ("B"), 3 ("D") et 5 ("F"), soit "BDF".',
@@ -363,15 +365,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Mélanger des tabulations et des espaces ou oublier le caractère `:` en fin de ligne `if` / `elif` / `else` provoque IndentationError ou SyntaxError.',
             exercise: {
               id: 'srit_py_c1_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit `x = 15`. Si l\'on exécute `if x > 10: res = "A"` suivi de `elif x > 12: res = "B"` suivi de `else: res = "C"`, quelle est la valeur finale de `res` ?',
-              options: [
-                '"A"',
-                '"B"',
-                '"AB"',
-                '"C"',
-              ],
+                'Pour `x = 15`, on exécute `if x > 10: res = "A"`, puis `elif x > 12: res = "B"`, puis `else: res = "C"`. À la fin, `res` vaut ___.',
+              options: ['"A"', '"B"', '"C"', '"AB"'],
               correctAnswerIndex: 0,
               explanation:
                 'Bien que x > 12 soit aussi vrai pour x = 15, la première condition x > 10 est satisfaite : le bloc du if est exécuté (res = "A") et le elif suivant est court-circuité.',
@@ -419,18 +416,35 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La recommandation officielle PEP 8 impose d\'écrire `if resultat is None:` plutôt que `if resultat == None:`.',
             exercise: {
               id: 'srit_py_c1_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soient `L1 = [10, 20]` et `L2 = [10, 20]`. Que valent respectivement `L1 == L2` et `L1 is L2` ?',
-              options: [
-                'True et False',
-                'True et True',
-                'False et False',
-                'False et True',
-              ],
-              correctAnswerIndex: 0,
+                'Pour `L1 = [10, 20]` et `L2 = [10, 20]`, le test `L1 is L2` vaut `True`.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'L1 et L2 contiennent les mêmes valeurs dans le même ordre, donc L1 == L2 vaut True. En revanche, ce sont deux listes distinctes en mémoire (id(L1) != id(L2)), donc L1 is L2 vaut False.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les chaînes de caractères',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Soit `s = "TELECOM"`. Relie chaque expression à son résultat.',
+              pairs: [
+                { left: '`s[0]`', right: '"T"' },
+                { left: '`s[-1]`', right: '"M"' },
+                { left: '`s[0:4]`', right: '"TELE"' },
+                { left: '`len(s)`', right: '7' },
+              ],
+              explanation:
+                'L’indice 0 est le premier caractère, −1 le dernier ; `s[0:4]` prend les indices 0 à 3 ; la chaîne a 7 caractères.',
             },
           },
         ],
@@ -504,15 +518,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'enumerate(L, start=1) permet de numéroter un affichage à partir de 1 au lieu de 0 tout en parcourant L dès son premier élément.',
             exercise: {
               id: 'srit_py_c1_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que produit `list(enumerate(["A", "B"]))` en Python ?',
-              options: [
-                '[(0, "A"), (1, "B")]',
-                '[("A", 0), ("B", 1)]',
-                '[(1, "A"), (2, "B")]',
-                '[0, 1]',
-              ],
+                'En Python, `enumerate(["A", "B"])` commence par défaut la numérotation à 0.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Par défaut, enumerate() génère des tuples (indice, élément) en commençant l\'indexation à 0.',
@@ -532,16 +541,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'L\'algorithme d\'Euclide en Python s\'écrit en deux lignes : `while b != 0: a, b = b, a % b` (le PGCD est alors `a`).',
             exercise: {
               id: 'srit_py_c1_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Combien de fois le corps de la boucle est-il exécuté dans : `n = 16` suivi de `while n > 1: n = n // 2` ?',
-              options: [
-                '4 fois',
-                '5 fois',
-                '8 fois',
-                '16 fois',
-              ],
-              correctAnswerIndex: 0,
+                'Avec `n = 16`, le corps de `while n > 1: n = n // 2` est exécuté ___ fois.',
+              options: ['5', '8', '16', '4'],
+              correctAnswerIndex: 3,
               explanation:
                 'n prend successivement les valeurs 16 → 8 (tour 1) → 4 (tour 2) → 2 (tour 3) → 1 (tour 4). Lorsque n vaut 1, la condition n > 1 devient fausse et la boucle s\'arrête après 4 tours.',
             },
@@ -616,18 +620,35 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour n = 10, `for i in range(10): for j in range(i):` exécute 10 × 9 / 2 = 45 fois le corps interne.',
             exercise: {
               id: 'srit_py_c1_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Combien de fois l\'instruction `cpt += 1` est-elle exécutée dans :\n`cpt = 0`\n`for i in range(6):`\n`    for j in range(i):`\n`        cpt += 1` ?',
-              options: [
-                '15 fois',
-                '36 fois',
-                '21 fois',
-                '12 fois',
-              ],
+                'Dans `for i in range(6):` contenant `for j in range(i): cpt += 1`, l’instruction `cpt += 1` est exécutée ___ fois.',
+              options: ['15', '36', '21', '12'],
               correctAnswerIndex: 0,
               explanation:
                 'Pour i allant de 0 à 5, la boucle interne range(i) s\'exécute 0 + 1 + 2 + 3 + 4 + 5 = 6 × 5 / 2 = 15 fois.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les boucles',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément de Python à son effet.',
+              pairs: [
+                { left: '`break`', right: 'Arrête aussitôt la boucle' },
+                { left: '`continue`', right: 'Passe au tour suivant' },
+                { left: '`range(2, 9)`', right: 'Produit les entiers de 2 à 8' },
+                { left: '`enumerate(L)`', right: 'Donne les couples (indice, élément)' },
+              ],
+              explanation:
+                '`break` sort de la boucle, `continue` saute la fin du tour, et la borne de fin de `range` n’est jamais atteinte.',
             },
           },
         ],
@@ -687,16 +708,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention : `L.sort()` et `L.reverse()` modifient la liste en place et renvoient `None` ! Pour obtenir une nouvelle liste triée sans toucher à `L`, utilisez `sorted(L)`.',
             exercise: {
               id: 'srit_py_c2_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit `L = [3, 1, 2]`. Quelle est la valeur de `X` après l\'exécution de `X = L.sort()` ?',
-              options: [
-                'None (car L.sort() trie la liste L en place et renvoie None)',
-                '[1, 2, 3]',
-                '[3, 2, 1]',
-                'Une exception TypeError',
-              ],
-              correctAnswerIndex: 0,
+                'Pour `L = [3, 1, 2]`, après `X = L.sort()`, la variable `X` vaut ___.',
+              options: ['[1, 2, 3]', '[3, 2, 1]', 'None', '[3, 1, 2]'],
+              correctAnswerIndex: 2,
               explanation:
                 'La méthode L.sort() opère une modification en place (in-place) sur L et retourne None. Pour récupérer une nouvelle liste triée dans X, il faut écrire X = sorted(L).',
             },
@@ -715,18 +731,13 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour créer une matrice de n lignes et p colonnes de zéros sans aliasing, écrivez toujours `M = [[0] * p for _ in range(n)]`.',
             exercise: {
               id: 'srit_py_c2_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit `A = [10, 20]`, puis `B = A`, puis `C = A[:]`, et enfin `B.append(30)`. Que valent `A` et `C` ?',
-              options: [
-                'A vaut [10, 20, 30] et C vaut [10, 20]',
-                'A vaut [10, 20] et C vaut [10, 20]',
-                'A vaut [10, 20, 30] et C vaut [10, 20, 30]',
-                'A vaut [10, 20] et C vaut [10, 20, 30]',
-              ],
+                'Pour `A = [10, 20]`, puis `B = A` et `B.append(30)`, la liste `A` vaut aussi `[10, 20, 30]`.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'B = A crée un alias vers la même liste que A, donc B.append(30) modifie A en [10, 20, 30]. En revanche, C = A[:] a créé une copie superficielle indépendante avant l\'ajout, donc C reste [10, 20].',
+                'Vrai : `B = A` ne copie rien. `A` et `B` désignent la même liste, donc un ajout par `B` se voit dans `A`. Pour une copie, il faut écrire `A[:]`.',
             },
           },
           {
@@ -804,15 +815,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Le test `if x in d:` sur un dictionnaire vérifie toujours si `x` appartient aux **clés** de `d` (en temps O(1)), et non aux valeurs !',
             exercise: {
               id: 'srit_py_c2_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit `d = {"a": 1, "b": 2}`. Que renvoie l\'appel `d.get("c", 0)` ?',
-              options: [
-                '0',
-                'None',
-                'Une exception KeyError',
-                'False',
-              ],
+                'Pour `d = {"a": 1, "b": 2}`, l’appel `d.get("c", 0)` renvoie ___.',
+              options: ['0', 'None', 'False', '"c"'],
               correctAnswerIndex: 0,
               explanation:
                 'La méthode d.get(cle, valeur_defaut) renvoie la valeur associée à cle si elle existe dans le dictionnaire, et renvoie valeur_defaut (ici 0) sans lever KeyError si la clé est absente.',
@@ -844,6 +850,28 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Sur des objets de type set, A & B calcule l\'intersection {3, 4} et A - B calcule la différence ensembliste (éléments de A qui ne sont pas dans B), soit {1, 2}.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les collections de Python',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque collection à sa particularité.',
+              pairs: [
+                { left: '`list`', right: 'Ordonnée et modifiable' },
+                { left: '`tuple`', right: 'Ordonnée et non modifiable' },
+                { left: '`dict`', right: 'Associe des clés uniques à des valeurs' },
+                { left: '`set`', right: 'Sans ordre et sans doublon' },
+              ],
+              explanation:
+                'On choisit la liste pour modifier, le tuple pour figer, le dictionnaire pour chercher par clé et l’ensemble pour enlever les doublons.',
             },
           },
         ],
@@ -926,18 +954,13 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention dans une boucle de recherche : ne mettez jamais `else: return False` à l\'intérieur du `for` ! Le `return False` doit être placé APRÈS la fin complète de la boucle `for`.',
             exercise: {
               id: 'srit_py_c2_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la complexité temporelle dans le pire des cas du test `x in L` lorsque `L` est une `list` Python de $n$ éléments et lorsque `S` est un `set` de $n$ éléments ?',
-              options: [
-                'O(n) pour la list L et O(1) en moyenne pour le set S',
-                'O(1) pour la list L et O(n) pour le set S',
-                'O(log n) pour la list L et O(1) pour le set S',
-                'O(n) pour les deux structures',
-              ],
-              correctAnswerIndex: 0,
+                'Dans une `list` Python de $n$ éléments, le test `x in L` se fait en O(1).',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Une list est parcourue séquentiellement élément par élément en O(n), tandis qu\'un set utilise une table de hachage permettant un accès direct en O(1) en moyenne.',
+                'Faux : une liste est parcourue élément par élément, donc en O(n) dans le pire des cas. C’est dans un `set` que le test se fait en O(1) en moyenne.',
             },
           },
           {
@@ -987,16 +1010,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans une version récursive de la dichotomie, passer une tranche `dichotomie(L[:m], x)` copie la sous-liste en O(n) et dégrade la complexité totale en O(n) ! Il faut passer les indices `(L, x, g, d)`.',
             exercise: {
               id: 'srit_py_c2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la complexité temporelle de la boucle `while L: L.pop(0)` sur une liste Python `L` de taille $n$ ?',
-              options: [
-                'O(n²) car chaque pop(0) décale tous les éléments restants de la liste',
-                'O(n) car pop(0) s\'exécute en temps constant O(1)',
-                'O(n log n)',
-                'O(1)',
-              ],
-              correctAnswerIndex: 0,
+                'Sur une liste de $n$ éléments, la boucle `while L: L.pop(0)` a une complexité en ___.',
+              options: ['O(n)', 'O(log n)', 'O(1)', 'O(n²)'],
+              correctAnswerIndex: 3,
               explanation:
                 'Retirer le premier élément d\'une list Python avec L.pop(0) oblige à décaler les k-1 éléments suivants en mémoire. Répété n fois, cela coûte (n-1) + (n-2) + ... + 1 = n(n-1)/2 = O(n²). (Pour une file en O(1), on utilise collections.deque et popleft()).',
             },
@@ -1015,16 +1033,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au cas `j = 1; while j < n: j *= 2` suivie (et non imbriquée) d\'une boucle `for i in range(n):` : là on additionne $\\mathcal{O}(\\log n) + \\mathcal{O}(n) = \\mathcal{O}(n)$.',
             exercise: {
               id: 'srit_py_c2_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la complexité temporelle du fragment suivant :\n`for i in range(n):`\n`    k = n`\n`    while k > 1:`\n`        k = k // 3` ?',
-              options: [
-                'O(n log n)',
-                'O(n²)',
-                'O(log n)',
-                'O(n)',
-              ],
-              correctAnswerIndex: 0,
+                'Une boucle de $n$ tours contient une boucle qui divise $k = n$ par 3 à chaque tour, jusqu’à 1. Le tout est en ___.',
+              options: ['O(n²)', 'O(n log n)', 'O(log n)', 'O(n)'],
+              correctAnswerIndex: 1,
               explanation:
                 'La boucle interne divise k par 3 à chaque pas, elle s\'exécute donc en log₃(n) = O(log n) tours. Comme elle est imbriquée dans une boucle for de n tours, la complexité totale est O(n log n).',
             },
@@ -1055,6 +1068,28 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La construction de set(L) insère les n éléments un par un dans une table de hachage en O(1) moyen par élément, soit O(n) au total, puis len() s\'exécute en O(1).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la complexité des algorithmes',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque opération, sur $n$ éléments, à sa complexité.',
+              pairs: [
+                { left: 'Lire `L[i]` dans une liste', right: 'O(1)' },
+                { left: 'Recherche dichotomique (liste triée)', right: 'O(log n)' },
+                { left: 'Recherche séquentielle', right: 'O(n)' },
+                { left: 'Comparer toutes les paires d’éléments', right: 'O(n²)' },
+              ],
+              explanation:
+                'L’accès par indice est direct, la dichotomie divise par 2 à chaque étape, la recherche séquentielle lit tout, et il y a environ $n^2/2$ paires.',
             },
           },
         ],
@@ -1095,16 +1130,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Même si la liste fournie est déjà parfaitement triée, le tri par sélection effectue quand même n(n-1)/2 comparaisons !',
             exercise: {
               id: 'srit_py_c2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la complexité temporelle du tri par sélection dans le **meilleur des cas** (lorsque le tableau est déjà trié) ?',
-              options: [
-                'O(n²) car il parcourt toujours tout le reste du tableau pour chercher le minimum',
-                'O(n) car il s\'arrête dès le premier parcours',
-                'O(n log n)',
-                'O(log n)',
-              ],
-              correctAnswerIndex: 0,
+                'Même sur un tableau déjà trié, le tri par sélection reste en ___.',
+              options: ['O(n)', 'O(n log n)', 'O(n²)', 'O(log n)'],
+              correctAnswerIndex: 2,
               explanation:
                 'Pour chaque position i, la boucle interne du tri par sélection compare tous les éléments de i+1 à n-1 pour vérifier où est le minimum, effectuant toujours n(n-1)/2 comparaisons, soit O(n²).',
             },
@@ -1184,16 +1214,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour éviter le pire cas O(n²) sur un tableau déjà trié, on choisit un pivot aléatoire ou la médiane de trois éléments (premier, milieu, dernier).',
             exercise: {
               id: 'srit_py_c2_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans quel cas le tri rapide (QuickSort) choisissant toujours le premier élément comme pivot tombe-t-il dans sa complexité du pire des cas $\\mathcal{O}(n^2)$ ?',
-              options: [
-                'Lorsque le tableau d\'entrée est déjà trié (croissant ou décroissant)',
-                'Lorsque chaque partition coupe exactement le tableau en deux moitiés égales',
-                'Jamais, QuickSort est toujours en O(n log n)',
-                'Uniquement lorsque la taille n est une puissance de 2',
-              ],
-              correctAnswerIndex: 0,
+                'Le tri rapide qui prend toujours le premier élément comme pivot est très efficace sur un tableau déjà trié.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'Si le tableau est déjà trié et que l\'on choisit le premier élément comme pivot, celui-ci est le minimum : la partition produit un sous-tableau vide (taille 0) et un sous-tableau de taille n-1, d\'où n + (n-1) + ... + 1 = O(n²).',
             },
@@ -1268,18 +1293,35 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour inverser un critère numérique à l\'intérieur d\'une clé tuple tout en gardant l\'ordre alphabétique croissant sur le second critère, utilisez le signe moins `-x[1]`.',
             exercise: {
               id: 'srit_py_c2_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que renvoie `sorted([" reseau", "ip", "fibre"], key=len)` ?',
-              options: [
-                '["ip", "fibre", " reseau"]',
-                '[" fibre", "ip", "reseau"]',
-                '[" reseau", "fibre", "ip"]',
-                '[2, 5, 7]',
-              ],
-              correctAnswerIndex: 0,
+                'L’appel `sorted(["reseau", "ip", "fibre"], key=len)` place en premier ___.',
+              options: ['"fibre"', '"reseau"', '"ip"'],
+              correctAnswerIndex: 2,
               explanation:
-                'Avec key=len, Python trie les chaînes selon leur longueur len(s) croissante (2 pour "ip", 5 pour "fibre", 7 pour " reseau"), tout en renvoyant les chaînes originales.',
+                'Avec `key=len`, Python trie selon la longueur : "ip" (2 lettres), puis "fibre" (5), puis "reseau" (6).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : les algorithmes de tri',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque tri à son principe.',
+              pairs: [
+                { left: 'Tri par sélection', right: 'Cherche le minimum de la partie non triée' },
+                { left: 'Tri par insertion', right: 'Glisse chaque élément à sa place dans le début' },
+                { left: 'Tri fusion', right: 'Coupe en deux, trie, puis réunit les moitiés' },
+                { left: 'Tri rapide', right: 'Sépare les éléments autour d’un pivot' },
+              ],
+              explanation:
+                'Sélection et insertion sont en O(n²) au pire ; le tri fusion est toujours en O(n log n) ; le tri rapide dépend du choix du pivot.',
             },
           },
         ],
@@ -1367,16 +1409,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Les noms `args` et `kwargs` sont des conventions universelles : ce sont les opérateurs `*` (tuple) et `**` (dict) qui définissent le comportement.',
             exercise: {
               id: 'srit_py_c3_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans `def f(a, *args, **kwargs):`, quels sont les types respectifs de `args` et de `kwargs` à l\'intérieur de la fonction ?',
-              options: [
-                'args est un tuple et kwargs est un dict',
-                'args est une list et kwargs est un dict',
-                'args est un tuple et kwargs est un set',
-                'args et kwargs sont deux listes',
-              ],
-              correctAnswerIndex: 0,
+                'Dans `def f(a, *args, **kwargs):`, la variable `args` est de type ___.',
+              options: ['list', 'dict', 'set', 'tuple'],
+              correctAnswerIndex: 3,
               explanation:
                 'En Python, l\'opérateur * dans une signature empaquette les arguments positionnels excédentaires dans un tuple, et ** empaquette les arguments nommés excédentaires dans un dict.',
             },
@@ -1395,16 +1432,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ce piège tombe très régulièrement aux examens de Python L1/L2 : la liste par défaut garde en mémoire les `.append()` des appels précédents !',
             exercise: {
               id: 'srit_py_c3_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit `def f(x, L=[]): L.append(x); return L`. Qu\'affichent deux appels successifs `print(f(10))` puis `print(f(20))` ?',
-              options: [
-                '[10] puis [10, 20]',
-                '[10] puis [20]',
-                '[10, 20] puis [10, 20]',
-                'Une erreur UnboundLocalError',
-              ],
-              correctAnswerIndex: 0,
+                'Avec `def f(x, L=[]): L.append(x); return L`, l’appel `f(10)` puis l’appel `f(20)` renvoient `[10]` puis `[20]`.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'La liste par défaut L=[] est créée une seule fois à la définition de f. Le premier appel f(10) la modifie en [10], et le second appel f(20) réutilise cette même liste et y ajoute 20, renvoyant [10, 20].',
             },
@@ -1479,18 +1511,35 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               '`list(map(lambda x: x**2, L))` est strictement équivalent à la compréhension `[x**2 for x in L]`.',
             exercise: {
               id: 'srit_py_c3_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que renvoie l\'expression `list(filter(lambda x: x > 0, [-3, 0, 4, -1, 7]))` ?',
-              options: [
-                '[4, 7]',
-                '[False, False, True, False, True]',
-                '[0, 4, 7]',
-                '[-3, -1]',
-              ],
-              correctAnswerIndex: 0,
+                'L’expression `list(filter(lambda x: x > 0, [-3, 0, 4, -1, 7]))` renvoie ___.',
+              options: ['[0, 4, 7]', '[-3, -1]', '[-3, 0, 4, -1, 7]', '[4, 7]'],
+              correctAnswerIndex: 3,
               explanation:
                 'filter(predicat, iterable) ne conserve que les éléments de l\'itérable pour lesquels la fonction prédicat renvoie True (ici les nombres strictement positifs 4 et 7).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les fonctions en Python',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque mot à son rôle.',
+              pairs: [
+                { left: '`return`', right: 'Renvoie une valeur et termine la fonction' },
+                { left: '`lambda`', right: 'Crée une petite fonction sans nom' },
+                { left: '`global`', right: 'Permet de modifier une variable globale' },
+                { left: '`**kwargs`', right: 'Range les arguments nommés dans un dict' },
+              ],
+              explanation:
+                '`return` renvoie (alors que `print` affiche seulement), `lambda` crée une fonction d’une expression, `global` évite UnboundLocalError.',
             },
           },
         ],
@@ -1536,16 +1585,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si vous appelez `fact(-1)` sur une fonction dont le cas de base est `if n == 0:` au lieu de `if n <= 0:`, `n - 1` s\'éloigne de 0 indéfiniment et provoque `RecursionError` !',
             exercise: {
               id: 'srit_py_c3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit la fonction récursive :\n`def mystere(n):`\n`    if n == 0: return 0`\n`    return n + mystere(n - 1)`\nQue renvoie `mystere(5)` ?',
-              options: [
-                '15',
-                '120',
-                '5',
-                'RecursionError',
-              ],
-              correctAnswerIndex: 0,
+                'Pour `def mystere(n):` avec `if n == 0: return 0` puis `return n + mystere(n - 1)`, l’appel `mystere(5)` renvoie ___.',
+              options: ['120', '5', '15', '0'],
+              correctAnswerIndex: 2,
               explanation:
                 'mystere(5) calcule la somme des entiers de 5 jusqu\'à 0 : 5 + 4 + 3 + 2 + 1 + 0 = 15.',
             },
@@ -1577,16 +1621,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'On peut consulter ou modifier la limite de récursion en Python via le module `sys` : `sys.getrecursionlimit()` et `sys.setrecursionlimit(5000)`.',
             exercise: {
               id: 'srit_py_c3_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle exception Python est levée lorsqu\'une fonction récursive oublie son cas de base ou dépasse la profondeur maximale de la pile d\'appels (environ 1000 appels) ?',
-              options: [
-                'RecursionError',
-                'OverflowError',
-                'MemoryError',
-                'IndexError',
-              ],
-              correctAnswerIndex: 0,
+                'Une fonction récursive sans cas de base finit par lever l’exception ___.',
+              options: ['OverflowError', 'MemoryError', 'RecursionError', 'IndexError'],
+              correctAnswerIndex: 2,
               explanation:
                 'Depuis Python 3.5, le dépassement de la profondeur maximale de la pile d\'appels lève spécifiquement l\'exception RecursionError (sous-classe de RuntimeError).',
             },
@@ -1605,15 +1644,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En Python, ajouter simplement le décorateur `@functools.lru_cache(None)` au-dessus d\'une fonction récursive active automatiquement la mémoïsation en O(n) !',
             exercise: {
               id: 'srit_py_c3_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la complexité temporelle de la fonction récursive naïve `fib(n)` qui calcule `fib(n-1) + fib(n-2)` sans cache (mémoïsation) ?',
-              options: [
-                'Exponentielle O(2^n) en raison de la duplication massive des sous-appels',
-                'Linéaire O(n)',
-                'Logarithmique O(log n)',
-                'Quadratique O(n²)',
-              ],
+                'Sans mémoïsation, le calcul récursif naïf `fib(n-1) + fib(n-2)` a une complexité exponentielle.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'L\'arbre binaire d\'appels de fib(n) double presque de taille à chaque niveau de profondeur, conduisant à une complexité temporelle exponentielle O(φ^n) ⊂ O(2^n).',
@@ -1703,6 +1737,28 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
                 'Dans somme(n, acc=0), l\'addition acc + n est effectuée AVANT l\'appel récursif dans le passage d\'arguments, et l\'appel somme(n - 1, acc + n) est retourné directement sans aucune opération restante au dépilement.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la récursivité',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque notion à sa définition.',
+              pairs: [
+                { left: 'Cas de base', right: 'Condition qui arrête les appels' },
+                { left: 'Pile d’appels', right: 'Garde les appels en attente' },
+                { left: 'Mémoïsation', right: 'Garde les résultats déjà calculés' },
+                { left: 'Récursivité terminale', right: 'L’appel récursif est la dernière opération' },
+              ],
+              explanation:
+                'Le cas de base arrête, la pile mémorise les appels en attente, la mémoïsation évite de recalculer, et la récursivité terminale ne laisse rien à faire après l’appel.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -1741,16 +1797,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Les modules incontournables de la bibliothèque standard en SRIT : `math`, `random`, `sys`, `os`, `json`, `csv`, `time` et `collections`.',
             exercise: {
               id: 'srit_py_c3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de la variable spéciale `__name__` à l\'intérieur d\'un fichier `outils.py` lorsqu\'un autre script exécute `import outils` ?',
-              options: [
-                '"outils"',
-                '"__main__"',
-                'None',
-                '"outils.py"',
-              ],
-              correctAnswerIndex: 0,
+                'Quand un autre script exécute `import outils`, la variable `__name__` du fichier `outils.py` vaut ___.',
+              options: ['"__main__"', 'None', '"outils.py"', '"outils"'],
+              correctAnswerIndex: 3,
               explanation:
                 'Lorsqu\'un module est importé, sa variable __name__ prend le nom du module ("outils"). Elle ne vaut "__main__" que lorsque le fichier est exécuté directement comme script principal.',
             },
@@ -1769,15 +1820,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En écriture `f.write(texte)`, Python n\'ajoute PAS de retour à la ligne automatiquement (contrairement à `print`) : il faut inclure `"\\n"` à la fin de la chaîne.',
             exercise: {
               id: 'srit_py_c3_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que se passe-t-il si l\'on ouvre un fichier existant non vide `"notes.txt"` avec `with open("notes.txt", "w", encoding="utf-8") as f:` ?',
-              options: [
-                'Le contenu précédent du fichier est immédiatement effacé (tronqué à 0 octet) avant toute écriture',
-                'Les nouvelles écritures s\'ajoutent à la fin du fichier après le contenu existant',
-                'Python lève une exception FileExistsError',
-                'Le fichier est ouvert en lecture et écriture sans effacer son contenu',
-              ],
+                'Ouvrir un fichier existant en mode `"w"` efface son contenu.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Le mode "w" (write) écrase systématiquement le fichier s\'il existe déjà. Pour conserver le contenu existant et écrire à la suite, il faut utiliser le mode "a" (append).',
@@ -1866,15 +1912,10 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Évitez le `except:` nu (sans type d\'exception) car il intercepte même `KeyboardInterrupt` (Ctrl+C) et masque les erreurs de frappe (`NameError`) !',
             exercise: {
               id: 'srit_py_c3_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelles exceptions sont respectivement levées par `int("SRIT")` et par `{"ip": "10.0.0.1"}["port"]` ?',
-              options: [
-                'ValueError puis KeyError',
-                'TypeError puis IndexError',
-                'TypeError puis KeyError',
-                'ValueError puis AttributeError',
-              ],
+                'L’appel `int("SRIT")` lève une exception ___.',
+              options: ['ValueError', 'TypeError', 'KeyError', 'IndexError'],
               correctAnswerIndex: 0,
               explanation:
                 'int() accepte bien un argument de type str, mais le contenu "SRIT" n\'est pas un entier valide → ValueError. Accéder à une clé inexistante "port" dans un dict lève KeyError.',
@@ -1906,6 +1947,28 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'En Python, le mot-clé pour déclencher (lever) une exception est raise suivi d\'une instance d\'exception comme ValueError("...").',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : gérer les erreurs',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_python_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque mot-clé à son rôle.',
+              pairs: [
+                { left: '`try`', right: 'Contient le code qui peut échouer' },
+                { left: '`except`', right: 'Traite l’erreur qui s’est produite' },
+                { left: '`finally`', right: 'S’exécute toujours, erreur ou non' },
+                { left: '`raise`', right: 'Déclenche volontairement une erreur' },
+              ],
+              explanation:
+                'On essaie (`try`), on traite (`except`), on termine proprement (`finally`), et on peut lever soi-même une erreur (`raise`).',
             },
           },
         ],

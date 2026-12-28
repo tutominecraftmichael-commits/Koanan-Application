@@ -162,13 +162,13 @@ const Stand: React.FC = () => (
       <g key={k}>
         <line x1={208} y1={SUP_Y + k * PX_CM} x2={208 + (k % 5 ? 5 : 10)} y2={SUP_Y + k * PX_CM} stroke={INK} strokeWidth={0.8} />
         {k % 5 === 0 && (
-          <text x={227} y={SUP_Y + k * PX_CM + 3} fontSize={7} fontWeight={800} fill={INK} textAnchor="end">
+          <text x={227} y={SUP_Y + k * PX_CM + 3} fontSize={8.9} fontWeight={800} fill={INK} textAnchor="end">
             {k}
           </text>
         )}
       </g>
     ))}
-    <text x={219} y={SUP_Y + 162} fontSize={7.5} fontWeight={900} fill={COL.muted} textAnchor="middle">
+    <text x={219} y={SUP_Y + 162} fontSize={8.8} fontWeight={900} fill={COL.muted} textAnchor="middle">
       cm
     </text>
   </g>
@@ -309,7 +309,7 @@ export const ForceStage: React.FC<StageProps<ForceState>> = ({ state, interactiv
         <g>
           <Field />
           <line x1={HIT} y1={176} x2={360} y2={176} stroke="#FFFFFF" strokeWidth={2} strokeDasharray="6 5" opacity={0.9} />
-          <Label x={330} y={196} text="sans le pied" color={COL.muted} fs={8.5} />
+          <Label x={330} y={196} text="sans le pied" color={COL.muted} fs={9.2} />
           <path d={`M${DX0} 176 L${Math.min(dvx, HIT)} 176`} stroke={INK} strokeWidth={2} opacity={0.5} />
           {dvAfter > 0 && <path d={`M${HIT} 176 L${dvx} ${dvy}`} stroke={RED} strokeWidth={2.4} />}
           <Shoe x={HIT + 4} y={196} flip />
@@ -394,7 +394,7 @@ export const ForceStage: React.FC<StageProps<ForceState>> = ({ state, interactiv
               {ch >= 4 && (
                 <g className="sp2-fade">
                   <line x1={292} y1={230} x2={322} y2={230} stroke={INK} strokeWidth={2.4} />
-                  <Label x={307} y={222} text="1 cm pour 20 N" color={INK} fs={8.5} />
+                  <Label x={307} y={222} text="1 cm pour 20 N" color={INK} fs={9.2} />
                 </g>
               )}
             </g>
@@ -416,7 +416,7 @@ export const ForceStage: React.FC<StageProps<ForceState>> = ({ state, interactiv
             <g key={k}>
               <line x1={190 + k * 10} y1={152} x2={190 + k * 10} y2={k % 5 ? 157 : 160} stroke={INK} strokeWidth={0.9} />
               {k % 2 === 0 && (
-                <text x={190 + k * 10} y={147} fontSize={7.5} fontWeight={800} fill={INK} textAnchor="middle">
+                <text x={190 + k * 10} y={147} fontSize={9.2} fontWeight={800} fill={INK} textAnchor="middle">
                   {k}
                 </text>
               )}
@@ -427,7 +427,7 @@ export const ForceStage: React.FC<StageProps<ForceState>> = ({ state, interactiv
           <circle cx={322} cy={164} r={7} fill="none" stroke="#475569" strokeWidth={2.4} />
           <rect x={326} y={150} width={40} height={28} rx={12} fill={SKIN} />
           <Tag x={238} y={128} text={`F = ${fmt(dynN, 1)} N`} color={PURPLE} fs={10.5} />
-          <Label x={238} y={212} text="dynamomètre (en newtons)" color={COL.sky} fs={9} />
+          <Label x={238} y={212} text="dynamomètre (en newtons)" color={COL.sky} fs={9.2} />
         </g>
       )}
 
@@ -456,7 +456,7 @@ export const ForceStage: React.FC<StageProps<ForceState>> = ({ state, interactiv
               <Arrow x={SX} y={springBot + 27} dx={0} dy={36} color={RED} w={3.4} />
               <VecName x={SX - 14} y={springBot + 58} name="P" color={RED} />
               <circle cx={SX} cy={springBot + 4} r={3} fill={GREEN} />
-              <Label x={SX - 22} y={springBot + 8} text="crochet" color={GREEN} fs={8} anchor="end" />
+              <Label x={SX - 22} y={springBot + 8} text="crochet" color={GREEN} fs={9.2} anchor="end" />
             </g>
           )}
           {mode === 'lab' && (
@@ -502,12 +502,12 @@ export const ForceStage: React.FC<StageProps<ForceState>> = ({ state, interactiv
             T (N)
           </text>
           {[2.5, 5, 7.5].map((c) => (
-            <text key={c} x={gx(c)} y={GY + 13} fontSize={8} fontWeight={800} fill={COL.muted} textAnchor="middle">
+            <text key={c} x={gx(c)} y={GY + 13} fontSize={9.2} fontWeight={800} fill={COL.muted} textAnchor="middle">
               {fmt(c, 1)}
             </text>
           ))}
           {[1, 2, 3].map((n) => (
-            <text key={n} x={GX - 5} y={gy(n) + 3} fontSize={8} fontWeight={800} fill={COL.muted} textAnchor="end">
+            <text key={n} x={GX - 5} y={gy(n) + 3} fontSize={9.2} fontWeight={800} fill={COL.muted} textAnchor="end">
               {n}
             </text>
           ))}
@@ -515,15 +515,15 @@ export const ForceStage: React.FC<StageProps<ForceState>> = ({ state, interactiv
           {gstep === 'k' && (
             <g className="sp2-fade">
               <path d={`M${gx(2.5)} ${gy(1)} L${gx(5)} ${gy(1)} L${gx(5)} ${gy(2)}`} fill="none" stroke={INK} strokeWidth={1.4} strokeDasharray="3 3" />
-              <Label x={gx(3.75)} y={gy(1) + 14} text="Δx = 2,5 cm" color={ORANGE} fs={8} />
-              <Label x={gx(5) + 6} y={gy(1.5) + 4} text="ΔT = 1 N" color={GREEN} fs={8} anchor="start" />
+              <Label x={gx(3.75)} y={gy(1) + 14} text="Δx = 2,5 cm" color={ORANGE} fs={9.2} />
+              <Label x={gx(5) + 6} y={gy(1.5) + 4} text="ΔT = 1 N" color={GREEN} fs={9.2} anchor="start" />
             </g>
           )}
           {rows.slice(0, shown).map(([m, n, x]) => (
             <circle key={m} cx={gx(x)} cy={gy(n)} r={4.5} fill={ORANGE} stroke="#FFFFFF" strokeWidth={1.4} className="sp2-pop" />
           ))}
           <circle cx={GX} cy={GY} r={3} fill={INK} />
-          {gstep !== 'points' && <Label x={gx(6)} y={gy(3.5)} text="une droite par l’origine" color={PURPLE} fs={8.5} />}
+          {gstep !== 'points' && <Label x={gx(6)} y={gy(3.5)} text="une droite par l’origine" color={PURPLE} fs={9.2} />}
         </g>
       )}
 

@@ -21,7 +21,8 @@ import { localYmd } from './curriculum/reviewMemory';
 import { getMinutesBySubject } from './studyChrono';
 import { GOLD_EVENT, QUEST_EVENT, questLessons, tomorrowPlanMode } from './questTime';
 import { buildRevisionPlan, pruneHomeworkOutsideTimetable, questHomework, type HomeworkKind } from './homework';
-import { buildTomorrowPlan, classLoad, isHeavyDay, tomorrowAlertTime, type TomorrowInput } from './tomorrowPlan';
+import { buildTomorrowPlan, classLoad, DEFAULT_ALERT_TIME, isHeavyDay, preparedYmd, tomorrowAlertTime, type TomorrowInput } from './tomorrowPlan';
+import { holidayOn, type SchoolHoliday } from './schoolCalendar';
 
 export { addQuestLesson, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT, setTomorrowPlanMode, tomorrowPlanMode } from './questTime';
 
@@ -120,6 +121,11 @@ export function targetClassDay(today: string): number {
   return dow >= 4 && dow <= 5 ? 0 : (dow + 1) % 7;
 }
 
+/** Vacances ce soir : le jour de classe qu'on préparerait n'a pas cours (dès le vendredi soir du départ, jusqu'à l'avant-veille de la reprise). */
+export function holidayEvening(today: string): SchoolHoliday | null {
+  return holidayOn(preparedYmd(today));
+}
+
 function hash(text: string): number {
   let h = 2166136261;
   for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619) >>> 0;
@@ -140,6 +146,8 @@ export interface QuestInput {
   homework?: { id: string; subjectKey: string; kind: HomeworkKind; date: string; readiness: number }[];
   /** Priorité de la matière dans la série (C : maths/physique…), par carte : départage à travail égal, comme l'aperçu de l'accueil. */
   weights?: Record<string, number>;
+  /** Vacances : pas de cours à préparer, seulement les matières les moins travaillées (et les devoirs). */
+  holiday?: boolean;
   /** Soir de semaine avec le rythme validé à l'accueil : temps de travail du créneau et rattrapage du soir. */
   session?: { workMinutes: number; catchUpMinutes: number } | null;
 }
@@ -209,7 +217,7 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
   const chosen: { card: (typeof pool)[number]; reason: DailyQuest['reason'] }[] = [];
   const revisionCount = count - hwQuests.length;
   const taken = (key: string) => hwQuests.some((q) => q.subjectKey === key) || chosen.some((c) => c.card.key === key);
-  if (hasTimetable) {
+  if (hasTimetable && !input.holiday) {
     const day = targetClassDay(today);
     for (const card of pool.filter((c) => classDays[c.key]?.includes(day)).sort(leastWorked(input.minutes7))) {
       if (chosen.length < revisionCount && !taken(card.key)) chosen.push({ card, reason: 'cours' });
@@ -321,6 +329,7 @@ export function predictEveningQuests(uid: string, cards: SubjectCardModel[], tim
     seed: uid,
     homework: homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, ymd),
     weights: weightsOf(cards, timetable.grade),
+    holiday: Boolean(holidayEvening(ymd)),
     session: sessionInput(uid, timetable.rhythm, ymd),
   }).quests;
 }
@@ -342,7 +351,8 @@ export function getDailyQuests(
   if (tomorrowPlanMode()) return getTomorrowQuests(uid, cards, timetable, today, classDays, homework);
   const session = sessionInput(uid, timetable.rhythm, today);
   // Rythme modifié ou rattrapage ajouté : le programme du soir est recalculé
-  const context = `${questContext(cards, classDays, timetable.grade)}|${rhythmContext(timetable.rhythm, session)}`;
+  const holiday = Boolean(holidayEvening(today));
+  const context = `${questContext(cards, classDays, timetable.grade)}|${rhythmContext(timetable.rhythm, session)}${holiday ? '|vacances' : ''}`;
   const saved = readJson<QuestDay>(DAY_KEY(uid));
   const savedToday = saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length ? saved : null;
   // Fondateur, 2026-12-12 : nouvel emploi du temps, matière ajoutée ou retirée, autre classe (lycée → LMD) :
@@ -364,6 +374,7 @@ export function getDailyQuests(
       seed: uid,
       homework,
       weights: weightsOf(cards, timetable.grade),
+      holiday,
       session,
     }),
     context,
@@ -387,11 +398,11 @@ export interface TomorrowAlertItem {
   n: number;
   devoir?: HomeworkKind;
 }
-/** Notification « Pour demain » d'un soir : heure d'envoi, « demain » ou « lundi », et quoi faire. */
+/** Notification « Pour demain » d'un soir : heure d'envoi, « demain », « lundi » ou « soir » (vacances), et quoi faire. */
 export interface TomorrowAlertDay {
   ymd: string;
   time: string;
-  pour: 'demain' | 'lundi';
+  pour: 'demain' | 'lundi' | 'soir';
   items: TomorrowAlertItem[];
 }
 
@@ -407,8 +418,8 @@ export function tomorrowAlertDays(uid: string, cards: SubjectCardModel[], timeta
     const quests = !cards.length ? [] : d === 0 ? getDailyQuests(uid, cards, timetable, ymd)?.quests || [] : predictEveningQuests(uid, cards, timetable, ymd);
     out.push({
       ymd,
-      time: tomorrowAlertTime(timetable.classSlots, ymd),
-      pour: targetClassDay(ymd) === 0 && weekdayOf(ymd) !== 6 ? 'lundi' : 'demain',
+      time: holidayOn(ymd) ? DEFAULT_ALERT_TIME : tomorrowAlertTime(timetable.classSlots, ymd),
+      pour: holidayEvening(ymd) ? 'soir' : targetClassDay(ymd) === 0 && weekdayOf(ymd) !== 6 ? 'lundi' : 'demain',
       items: quests.slice(0, 6).map((q) => ({
         key: q.subjectKey,
         matiere: q.title,
@@ -434,7 +445,8 @@ function tomorrowInput(
     today: ymd,
     cards,
     classDays,
-    heavy: isHeavyDay(classLoad(timetable.classSlots, ymd), timetable.rhythm?.heavyDays, ymd),
+    holiday: Boolean(holidayEvening(ymd)),
+    heavy: !holidayOn(ymd) && isHeavyDay(classLoad(timetable.classSlots, ymd), timetable.rhythm?.heavyDays, ymd),
     weights: weightsOf(cards, timetable.grade),
     homework,
     minutes14: getMinutesBySubject(uid, 14, now),
@@ -456,7 +468,7 @@ function getTomorrowQuests(
   homework: NonNullable<QuestInput['homework']>,
 ): QuestDay | null {
   const input = tomorrowInput(uid, cards, timetable, today, classDays, homework, today);
-  const context = `${questContext(cards, classDays, timetable.grade)}|${input.heavy ? 'lourd' : 'leger'}|${homework.map((h) => `${h.id}@${h.date}`).join(',')}`;
+  const context = `${questContext(cards, classDays, timetable.grade)}|${input.heavy ? 'lourd' : 'leger'}${input.holiday ? '-vacances' : ''}|${homework.map((h) => `${h.id}@${h.date}`).join(',')}`;
   const saved = readJson<QuestDay>(DAY_KEY(uid));
   const savedToday = saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length ? saved : null;
   if (savedToday && (savedToday.context === context || !cards.length)) return savedToday;

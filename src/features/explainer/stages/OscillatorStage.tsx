@@ -218,13 +218,13 @@ const Ruler: React.FC = () => (
       <g key={c}>
         <line x1={BX + c * KPX} y1={228} x2={BX + c * KPX} y2={c === 0 ? 236 : 233} stroke="#6B4F2E" strokeWidth={1} />
         {Math.abs(c) <= 4 && (
-          <text x={BX + c * KPX} y={243} fontSize={7.5} fontWeight={800} fill="#5B4126" textAnchor="middle">
+          <text x={BX + c * KPX} y={243} fontSize={9.2} fontWeight={800} fill="#5B4126" textAnchor="middle">
             {c === 0 ? 'O' : `${c < 0 ? '−' : ''}${Math.abs(c)}`}
           </text>
         )}
       </g>
     ))}
-    <text x={392} y={243} fontSize={7.5} fontWeight={800} fill="#5B4126" textAnchor="end">
+    <text x={392} y={243} fontSize={9.2} fontWeight={800} fill="#5B4126" textAnchor="end">
       x (cm)
     </text>
   </g>
@@ -256,7 +256,7 @@ const Paper: React.FC<{ t: number; xAt: (t: number) => number }> = ({ t, xAt }) 
       <path d={d.join(' ')} fill="none" stroke={PEN_INK} strokeWidth={1.9} strokeLinejoin="round" />
       <rect x={x1 - 6} y={PT - 9} width={x2 - x1 + 12} height={11} rx={5.5} fill="#94A3B8" stroke="#64748B" strokeWidth={1} />
       <Arrow x={x2 + 14} y={150} dx={0} dy={-36} color="#64748B" w={1.6} />
-      <Label x={x2 + 14} y={166} text="défile" color="#475569" fs={8} />
+      <Label x={x2 + 14} y={166} text="défile" color="#475569" fs={9.2} />
     </g>
   );
 };
@@ -269,10 +269,10 @@ const Chrono: React.FC<{ x: number; y: number; time: number; count: number; done
     <text x={x} y={y + 4} fontSize={11.5} fontWeight={900} fill={INK} textAnchor="middle">
       {fmt(time, 2)} s
     </text>
-    <text x={x} y={y + 16} fontSize={7} fontWeight={800} fill="#64748B" textAnchor="middle">
+    <text x={x} y={y + 16} fontSize={9.3} fontWeight={800} fill="#64748B" textAnchor="middle">
       chrono
     </text>
-    <Label x={x} y={y + 41} text={`${count} / 10 oscillations`} color={done ? GREEN : INK} fs={8.5} />
+    <Label x={x} y={y + 41} text={`${count} / 10 oscillations`} color={done ? GREEN : INK} fs={9.2} />
   </g>
 );
 
@@ -316,13 +316,13 @@ const Axes: React.FC<{ cfg: GraphCfg; hideTickNear?: number }> = ({ cfg, hideTic
       <text x={394} y={G.y0 - 7} fontSize={9} fontWeight={900} fill="#334155" textAnchor="end">
         t (s)
       </text>
-      <text x={G.x0 + 7} y={G.y0 - G.amp - 8} fontSize={9} fontWeight={900} fill="#334155">
+      <text x={G.x0 + 7} y={G.y0 - G.amp - 8} fontSize={9.2} fontWeight={900} fill="#334155">
         x (cm)
       </text>
       {ticks.map((t) => (
         <g key={t}>
           <line x1={gx(cfg, t)} y1={G.y0 - 3} x2={gx(cfg, t)} y2={G.y0 + 3} stroke="#334155" strokeWidth={1} />
-          <text x={gx(cfg, t)} y={G.y0 + 13} fontSize={8} fontWeight={800} fill="#475569" textAnchor="middle">
+          <text x={gx(cfg, t)} y={G.y0 + 13} fontSize={9.2} fontWeight={800} fill="#475569" textAnchor="middle">
             {fmt(t, cfg.digits)}
           </text>
         </g>
@@ -331,7 +331,7 @@ const Axes: React.FC<{ cfg: GraphCfg; hideTickNear?: number }> = ({ cfg, hideTic
         <g key={c}>
           <line x1={G.x0 - 3} y1={gy(cfg, c)} x2={G.x0 + 3} y2={gy(cfg, c)} stroke="#334155" strokeWidth={1} />
           {(hideTickNear === undefined || Math.abs(gy(cfg, c) - hideTickNear) > 9) && (
-            <text x={G.x0 - 6} y={gy(cfg, c) + 3} fontSize={8} fontWeight={800} fill="#475569" textAnchor="end">
+            <text x={G.x0 - 6} y={gy(cfg, c) + 3} fontSize={8.7} fontWeight={800} fill="#475569" textAnchor="end">
               {c < 0 ? `−${-c}` : c}
             </text>
           )}
@@ -423,7 +423,7 @@ export const OscillatorStage: React.FC<StageProps<OscillatorState>> = ({ state, 
             {[-1, 1].map((s) => (
               <g key={s}>
                 <line x1={BX + s * XM_MAIN * KPX} y1={MT - 8} x2={BX + s * XM_MAIN * KPX} y2={RAIL} stroke={ORANGE} strokeWidth={1.2} strokeDasharray="4 3" />
-                <Label x={BX + s * XM_MAIN * KPX} y={MT - 12} text={s > 0 ? '+Xm' : '−Xm'} color={ORANGE} fs={9} />
+                <Label x={BX + s * XM_MAIN * KPX} y={MT - 12} text={s > 0 ? '+Xm' : '−Xm'} color={ORANGE} fs={9.2} />
               </g>
             ))}
           </g>
@@ -438,9 +438,9 @@ export const OscillatorStage: React.FC<StageProps<OscillatorState>> = ({ state, 
         )}
         {state.names && (
           <g className="sp2-fade">
-            <Label x={105} y={MT - 14} text="ressort (raideur k)" color={INK} fs={9} />
-            <Label x={BX} y={MT - 14} text="O : équilibre" color={INK} fs={9} />
-            <Label x={330} y={RAIL - 8} text="banc sans frottement" color="#475569" fs={8.5} />
+            <Label x={105} y={MT - 14} text="ressort (raideur k)" color={INK} fs={9.2} />
+            <Label x={BX} y={MT - 14} text="O : équilibre" color={INK} fs={9.2} />
+            <Label x={330} y={RAIL - 8} text="banc sans frottement" color="#475569" fs={9.2} />
           </g>
         )}
         {pulling && (
@@ -453,9 +453,9 @@ export const OscillatorStage: React.FC<StageProps<OscillatorState>> = ({ state, 
         {state.ci && ciHold && (
           <g className="sp2-fade">
             <Arrow x={cx - w / 2 + 4} y={MT - 6} dx={-40} dy={0} color={RED} w={3} />
-            <Label x={cx - w / 2 - 40} y={MT - 2} text="v₀ = −0,2 m/s" color={RED} fs={9} anchor="end" />
+            <Label x={cx - w / 2 - 40} y={MT - 2} text="v₀ = −0,2 m/s" color={RED} fs={9.2} anchor="end" />
             <Arrow x={BX} y={MT - 22} dx={CI.x0 * KPX} dy={0} color={PURPLE} w={1.6} />
-            <Label x={BX + CI.x0 * KPX + 6} y={MT - 18} text="x₀ = 2 cm" color={PURPLE} fs={9} anchor="start" />
+            <Label x={BX + CI.x0 * KPX + 6} y={MT - 18} text="x₀ = 2 cm" color={PURPLE} fs={9.2} anchor="start" />
             <Tag x={BX + 20} y={MT - 40} text="t = 0" color={INK} fs={9.5} />
           </g>
         )}
@@ -502,7 +502,7 @@ export const OscillatorStage: React.FC<StageProps<OscillatorState>> = ({ state, 
           <path d={springD(26, cx - w / 2, rail - 12, 6, 20)} fill="none" stroke={SPRING} strokeWidth={p.k > 20 ? 3.4 : 1.8} strokeLinejoin="round" />
           <Solid cx={cx} y={rail - 24} w={w} h={24} />
           <Label x={360} y={rail - 22} text={p.label} color={INK} fs={9.5} />
-          <Tag x={360} y={rail - 2} text={`${n} oscillation${n > 1 ? 's' : ''}`} color={BLUE} fs={9} />
+          <Tag x={360} y={rail - 2} text={`${n} oscillation${n > 1 ? 's' : ''}`} color={BLUE} fs={9.2} />
         </g>
       );
     };
@@ -510,7 +510,7 @@ export const OscillatorStage: React.FC<StageProps<OscillatorState>> = ({ state, 
       <g>
         <Room />
         <line x1={X0} y1={62} x2={X0} y2={214} stroke="#64748B" strokeWidth={1} strokeDasharray="3 3" />
-        <Label x={X0} y={70} text="O" color={INK} fs={9} />
+        <Label x={X0} y={70} text="O" color={INK} fs={9.2} />
         {one(A, 116, 'a')}
         {one(B, 206, 'b')}
       </g>
@@ -587,8 +587,8 @@ export const OscillatorStage: React.FC<StageProps<OscillatorState>> = ({ state, 
         )}
         {state.ghost && (
           <g className="sp2-fade">
-            <Tag x={118} y={G.y0 - G.amp - 8} text="φ = 0" color="#64748B" fs={9} />
-            <Tag x={186} y={G.y0 - G.amp - 8} text="φ = π/4" color={PURPLE} fs={9} />
+            <Tag x={118} y={G.y0 - G.amp - 8} text="φ = 0" color="#64748B" fs={9.2} />
+            <Tag x={186} y={G.y0 - G.amp - 8} text="φ = π/4" color={PURPLE} fs={9.2} />
           </g>
         )}
         {!state.turn && drawP < 1 && (

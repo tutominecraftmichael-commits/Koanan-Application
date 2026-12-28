@@ -137,11 +137,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Quadripôle', 'Un circuit à deux accès',
             r`Un quadripôle a une paire de bornes d’**entrée** (tension $v_1$, courant $i_1$) et une paire de **sortie** ($v_2$, $i_2$). Par convention, les deux courants sont orientés **entrants** dans le quadripôle. On distingue les quadripôles **passifs** (résistances, condensateurs, bobines, transformateurs) et **actifs** (contenant une source commandée, comme un amplificateur à transistor).`,
-            qcm('lmd_srit_l1_elnf_ch1_p1_ex1',
-              'Lequel de ces circuits est un quadripôle ACTIF ?',
-              ['Un filtre RC passe-bas', 'Un amplificateur à transistor alimenté', 'Un transformateur', 'Un pont diviseur de tension à deux résistances'],
-              1, 'Un amplificateur à transistor contient une source commandée (il fournit de la puissance au signal) : c’est un quadripôle actif. Les trois autres ne contiennent que des éléments passifs.',
-              'Lequel peut fournir plus de puissance en sortie qu’il n’en reçoit à l’entrée ?')),
+            {
+              id: 'lmd_srit_l1_elnf_ch1_p1_ex1',
+              type: 'true_false',
+              prompt:
+                'Un filtre RC passe-bas est un quadripôle passif.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Il ne contient que des composants passifs, une résistance et un condensateur : il ne fournit aucune puissance au signal. Un amplificateur à transistor alimenté est, lui, un quadripôle actif.',
+            }),
           step(2, 'methode', 'Paramètres z', 'Les paramètres impédance (sorties en circuit ouvert)',
             r`$z_{11} = \frac{v_1}{i_1}\Big|_{i_2=0}$ est l’impédance d’entrée **sortie ouverte**, $z_{21} = \frac{v_2}{i_1}\Big|_{i_2=0}$ l’impédance de transfert, $z_{22} = \frac{v_2}{i_2}\Big|_{i_1=0}$ l’impédance de sortie **entrée ouverte**. Méthode : ouvre l’accès dont le courant doit être nul, puis applique les lois de Kirchhoff.`,
             qcm('lmd_srit_l1_elnf_ch1_p1_ex2',
@@ -158,19 +163,29 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Une admittance est l’inverse d’une impédance.')),
           step(4, 'propriete', 'Paramètres h', 'Les paramètres hybrides du transistor',
             r`Les paramètres **hybrides** mélangent les grandeurs : $v_1 = h_{11}i_1 + h_{12}v_2$ et $i_2 = h_{21}i_1 + h_{22}v_2$. $h_{11}$ est une impédance (Ω), $h_{22}$ une admittance (S), $h_{12}$ (rapport de tensions) et $h_{21}$ (**gain en courant**, sortie en court-circuit) sont sans unité. Ce sont les paramètres donnés par les fabricants de transistors.`,
-            qcm('lmd_srit_l1_elnf_ch1_p1_ex4',
-              r`Un transistor a pour gain en courant $h_{21} = 150$. Sortie en court-circuit ($v_2 = 0$), on lui applique $i_1 = 20\ \mu\text{A}$. Que vaut $i_2$ ?`,
-              [r`$3\text{ mA}$`, r`$150\ \mu\text{A}$`, r`$0{,}13\ \mu\text{A}$`, r`$7{,}5\text{ mA}$`],
-              0, r`Avec $v_2 = 0$, l’équation $i_2 = h_{21}i_1 + h_{22}v_2$ se réduit à $i_2 = h_{21}i_1 = 150 \times 20\ \mu\text{A} = 3\,000\ \mu\text{A} = 3\text{ mA}$.`,
-              'Avec la sortie en court-circuit, le terme en $v_2$ disparaît.'),
+            {
+              id: 'lmd_srit_l1_elnf_ch1_p1_ex4',
+              type: 'fill_words',
+              prompt:
+                'Un transistor a un gain en courant $h_{21} = 150$. Sortie en court-circuit, avec $i_1 = 20\\ \\mu\\text{A}$, le courant $i_2$ vaut ___.',
+              options: ['150 µA', '3 mA', '0,13 µA', '7,5 mA'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Avec $v_2 = 0$, l’équation $i_2 = h_{21}i_1 + h_{22}v_2$ se réduit à $i_2 = h_{21}i_1 = 150 \\times 20\\ \\mu\\text{A} = 3\\,000\\ \\mu\\text{A} = 3\\text{ mA}$.',
+            },
             { formula: { name: 'Gain en courant', formula: r`h_{21} = \frac{i_2}{i_1}\Big|_{v_2 = 0}` } }),
           step(5, 'propriete', 'Réciprocité', 'Les quadripôles passifs sont réciproques',
             r`Pour un quadripôle **passif** (sans source commandée), l’effet de l’entrée sur la sortie est le même que celui de la sortie sur l’entrée : $z_{12} = z_{21}$ et $y_{12} = y_{21}$ (et $h_{12} = -h_{21}$). Pour un quadripôle actif comme un amplificateur, ces égalités sont fausses.`,
-            qcm('lmd_srit_l1_elnf_ch1_p1_ex5',
-              r`Un quadripôle passif a les paramètres $z_{11} = 40\,\Omega$, $z_{21} = 30\,\Omega$ et $z_{22} = 50\,\Omega$. Que vaut $z_{12}$ ?`,
-              [r`$30\,\Omega$`, r`$40\,\Omega$`, r`$50\,\Omega$`, r`$-30\,\Omega$`],
-              0, r`Un quadripôle passif est réciproque : $z_{12} = z_{21} = 30\,\Omega$.`,
-              'Passif rime avec réciproque.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch1_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un quadripôle passif a $z_{11} = 40\\,\\Omega$, $z_{21} = 30\\,\\Omega$ et $z_{22} = 50\\,\\Omega$. Alors $z_{12}$ vaut ___.',
+              options: ['30 Ω', '40 Ω', '50 Ω', '−30 Ω'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Un quadripôle passif est réciproque : $z_{12} = z_{21} = 30\\,\\Omega$.',
+            }),
           step(6, 'piege', 'Sens des courants', 'Attention au sens de i₂',
             r`Piège : $i_2$ est compté **entrant** dans le quadripôle par sa borne de sortie. Si le quadripôle débite dans une charge, le courant qui sort vers la charge vaut $-i_2$. Une erreur de signe sur $i_2$ fausse toutes les équations. Toujours écrire : $v_2 = z_{21}i_1 + z_{22}i_2$ avec les signes donnés.`,
             qcm('lmd_srit_l1_elnf_ch1_p1_ex6',
@@ -178,6 +193,28 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$5{,}5\text{ V}$`, r`$0{,}5\text{ V}$`, r`$3\text{ V}$`, r`$-2{,}5\text{ V}$`],
               1, r`$v_2 = 30\times0{,}1 + 50\times(-0{,}05) = 3 - 2{,}5 = 0{,}5\text{ V}$.`,
               r`Garde le signe moins de $i_2$.`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les paramètres d’un quadripôle',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque paramètre à sa définition.',
+              pairs: [
+                { left: '$z_{11}$', right: '$v_1 / i_1$, sortie ouverte ($i_2 = 0$)' },
+                { left: '$y_{11}$', right: '$i_1 / v_1$, sortie en court-circuit ($v_2 = 0$)' },
+                { left: '$h_{21}$', right: '$i_2 / i_1$, sortie en court-circuit ($v_2 = 0$)' },
+                { left: '$h_{12}$', right: '$v_1 / v_2$, entrée ouverte ($i_1 = 0$)' },
+              ],
+              explanation:
+                'L’indice 1 désigne l’entrée, l’indice 2 la sortie. Les $z$ sont des ohms, les $y$ des siemens, et $h_{21}$ est le gain en courant.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -212,25 +249,40 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Association série : somme des matrices impédance.')),
           step(2, 'propriete', 'Parallèle', 'Association en parallèle',
             r`En **parallèle**, les entrées sont reliées entre elles, ainsi que les sorties : les tensions sont communes et les courants s’ajoutent. Ce sont alors les matrices **admittance** qui s’additionnent : $[y] = [y'] + [y'']$.`,
-            qcm('lmd_srit_l1_elnf_ch1_p2_ex2',
-              r`Deux quadripôles associés en parallèle ont $y'_{11} = 0{,}02\text{ S}$ et $y''_{11} = 0{,}03\text{ S}$. Que vaut $y_{11}$ de l’ensemble ?`,
-              [r`$0{,}05\text{ S}$`, r`$0{,}012\text{ S}$`, r`$0{,}0006\text{ S}$`, r`$0{,}01\text{ S}$`],
-              0, r`En parallèle, les matrices $[y]$ s’additionnent : $y_{11} = 0{,}02 + 0{,}03 = 0{,}05\text{ S}$.`,
-              'Parallèle : on additionne les admittances.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch1_p2_ex2',
+              type: 'fill_words',
+              prompt:
+                'Deux quadripôles en parallèle ont $y\'_{11} = 0{,}02\\text{ S}$ et $y\'\'_{11} = 0{,}03\\text{ S}$. L’ensemble a $y_{11} =$ ___.',
+              options: ['0,012 S', '0,0006 S', '0,01 S', '0,05 S'],
+              correctAnswerIndex: 3,
+              explanation:
+                'En parallèle, les matrices $[y]$ s’additionnent : $y_{11} = 0{,}02 + 0{,}03 = 0{,}05\\text{ S}$.',
+            }),
           step(3, 'piege', 'Cascade', 'En cascade, l’ordre compte',
             r`En **cascade** (la sortie du premier attaque l’entrée du second), on utilise les **matrices de transfert** qui relient $(v_1, i_1)$ à $(v_2, -i_2)$ : la matrice de l’ensemble est le **produit** $[T] = [T_1]\times[T_2]$. Piège : le produit de matrices n’est pas commutatif, $[T_1][T_2] \ne [T_2][T_1]$ en général : l’ordre des étages compte.`,
-            qcm('lmd_srit_l1_elnf_ch1_p2_ex3',
-              'Deux quadripôles Q₁ puis Q₂ sont branchés en cascade (Q₁ côté entrée). Comment obtient-on la matrice de transfert de l’ensemble ?',
-              ['[T] = [T₁] + [T₂]', '[T] = [T₂] × [T₁]', '[T] = [T₁] × [T₂]', 'Par la somme des matrices impédance'],
-              2, 'En cascade, les matrices de transfert se multiplient dans l’ordre des étages : [T] = [T₁] × [T₂]. Inverser l’ordre donne en général un autre résultat.',
-              'Le premier étage est à gauche du produit.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch1_p2_ex3',
+              type: 'true_false',
+              prompt:
+                'En cascade, on peut échanger l’ordre des deux quadripôles sans changer la matrice de transfert.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Les matrices de transfert se multiplient dans l’ordre des étages : $[T] = [T_1] \\times [T_2]$. Un produit de matrices n’est pas commutatif en général.',
+            }),
           step(4, 'methode', 'Z d’entrée', 'L’impédance d’entrée d’un quadripôle chargé',
             r`Branché sur une charge $Z_L$ (donc $v_2 = -Z_L i_2$), le quadripôle présente à l’entrée l’impédance $Z_e = z_{11} - \frac{z_{12}z_{21}}{z_{22}+Z_L}$. C’est la résistance « vue » par le générateur : elle dépend de la charge.`,
-            qcm('lmd_srit_l1_elnf_ch1_p2_ex4',
-              r`Un quadripôle a $z_{11} = 40\,\Omega$, $z_{12} = z_{21} = 30\,\Omega$, $z_{22} = 50\,\Omega$. Il est chargé par $Z_L = 40\,\Omega$. Que vaut son impédance d’entrée $Z_e = z_{11} - \frac{z_{12}z_{21}}{z_{22}+Z_L}$ ?`,
-              [r`$40\,\Omega$`, r`$30\,\Omega$`, r`$10\,\Omega$`, r`$22{,}5\,\Omega$`],
-              1, r`$Z_e = 40 - \frac{30\times30}{50+40} = 40 - \frac{900}{90} = 40 - 10 = 30\,\Omega$.`,
-              r`Calcule d’abord $z_{12}z_{21} = 900$.`),
+            {
+              id: 'lmd_srit_l1_elnf_ch1_p2_ex4',
+              type: 'fill_words',
+              prompt:
+                'Un quadripôle a $z_{11} = 40\\,\\Omega$, $z_{12} = z_{21} = 30\\,\\Omega$, $z_{22} = 50\\,\\Omega$ et une charge de $40\\,\\Omega$. Avec $Z_e = z_{11} - \\frac{z_{12}z_{21}}{z_{22}+Z_L}$, on trouve $Z_e =$ ___.',
+              options: ['40 Ω', '10 Ω', '22,5 Ω', '30 Ω'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$Z_e = 40 - \\frac{30\\times30}{50+40} = 40 - \\frac{900}{90} = 40 - 10 = 30\\,\\Omega$.',
+            },
             { formula: { name: 'Impédance d’entrée', formula: r`Z_e = z_{11} - \frac{z_{12}z_{21}}{z_{22}+Z_L}` } }),
           step(5, 'exemple', 'Gain', 'Le gain en tension',
             r`Le gain en tension $A_v = \frac{v_2}{v_1}$ d’un quadripôle chargé par $Z_L$ vaut $A_v = \frac{z_{21}Z_L}{z_{11}(z_{22}+Z_L) - z_{12}z_{21}}$. Pour un quadripôle passif, $|A_v| < 1$ (atténuation) ; un amplificateur a $|A_v| > 1$. En décibels : $G = 20\log|A_v|$.`,
@@ -246,6 +298,28 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$27{,}5\,\Omega$`, r`$50\,\Omega$`, r`$40\,\Omega$`, r`$72{,}5\,\Omega$`],
               0, r`$Z_s = 50 - \frac{900}{40} = 50 - 22{,}5 = 27{,}5\,\Omega$. Pour le T ($R_1 = 10$, $R_2 = 20$, $R_3 = 30\,\Omega$), on retrouve $R_2 + (R_1 \parallel R_3) = 20 + 7{,}5$.`,
               r`$\frac{900}{40} = 22{,}5$.`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : les associations de quadripôles',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque association à la règle de calcul.',
+              pairs: [
+                { left: 'En série', right: 'on additionne les matrices $[z]$' },
+                { left: 'En parallèle', right: 'on additionne les matrices $[y]$' },
+                { left: 'En cascade', right: 'on multiplie les matrices de transfert' },
+                { left: 'Impédance de sortie', right: 'on la calcule source éteinte' },
+              ],
+              explanation:
+                'On choisit la matrice qui rend le calcul simple : $[z]$ pour les tensions qui s’ajoutent, $[y]$ pour les courants qui s’ajoutent.',
+            },
+          },
         ],
       }),
     ],
@@ -292,11 +366,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Diode', 'Une porte à sens unique',
             r`La diode a deux bornes : l’**anode** (côté P) et la **cathode** (côté N, marquée d’un trait). Elle est **passante** quand l’anode est plus positive que la cathode d’au moins le seuil $V_0$ (polarisation **directe**), et **bloquée** sinon (polarisation **inverse**).`,
-            qcm('lmd_srit_l1_elnf_ch2_p1_ex1',
-              r`Une diode au silicium (seuil $V_0 = 0{,}7\text{ V}$) a son anode à $3\text{ V}$ et sa cathode à $5\text{ V}$. Dans quel état est-elle ?`,
-              ['Passante, car la tension est supérieure à 0,7 V', 'Bloquée, car elle est polarisée en inverse', 'Passante en inverse', 'En avalanche'],
-              1, r`$V_{AK} = 3 - 5 = -2\text{ V} < 0$ : la diode est polarisée en inverse, elle est bloquée.`,
-              r`Calcule $V_{AK} = V_A - V_K$.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p1_ex1',
+              type: 'true_false',
+              prompt:
+                'Une diode au silicium, avec l’anode à $3\\text{ V}$ et la cathode à $5\\text{ V}$, est bloquée.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$V_{AK} = 3 - 5 = -2\\text{ V} < 0$ : la diode est polarisée en inverse.',
+            }),
           step(2, 'propriete', 'Shockley', 'La loi exponentielle de la diode',
             r`Le courant réel suit la loi de Shockley : $I = I_s\left(e^{V/(nV_T)} - 1\right)$, avec $I_s$ (courant de saturation, très petit), $n$ entre 1 et 2, et $V_T \approx 26\text{ mV}$ à température ambiante. Le courant reste minuscule jusqu’à environ $0{,}5\text{ V}$ puis grimpe très vite : d’où la notion de seuil.`,
             qcm('lmd_srit_l1_elnf_ch2_p1_ex2',
@@ -306,11 +385,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Multiplie $10^{-14}$ par $10^{10}$.`)),
           step(3, 'methode', 'Modèle à seuil', 'Calculer avec le modèle à seuil',
             r`Méthode : (1) suppose la diode passante et remplace-la par une source $V_0$ ; (2) écris la loi des mailles ; (3) vérifie que le courant trouvé est positif. Si $I < 0$, l’hypothèse est fausse : la diode est bloquée et $I = 0$.`,
-            qcm('lmd_srit_l1_elnf_ch2_p1_ex3',
-              r`Un générateur $E = 5\text{ V}$ alimente, en série, une diode passante de seuil $V_0 = 0{,}7\text{ V}$ et une résistance $R = 1\text{ k}\Omega$. Quel est le courant ?`,
-              [r`$5\text{ mA}$`, r`$5{,}7\text{ mA}$`, r`$0{,}7\text{ mA}$`, r`$4{,}3\text{ mA}$`],
-              3, r`$I = \frac{E - V_0}{R} = \frac{5 - 0{,}7}{1000} = 4{,}3\times10^{-3}\text{ A} = 4{,}3\text{ mA}$ ($I > 0$ : hypothèse vérifiée).`,
-              'Soustrais le seuil de la tension du générateur.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un générateur de $5\\text{ V}$ alimente en série une diode passante de seuil $0{,}7\\text{ V}$ et une résistance de $1\\text{ k}\\Omega$. Le courant vaut ___.',
+              options: ['5 mA', '5,7 mA', '0,7 mA', '4,3 mA'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$I = \\frac{E - V_0}{R} = \\frac{5 - 0{,}7}{1000} = 4{,}3\\times10^{-3}\\text{ A} = 4{,}3\\text{ mA}$ ($I > 0$ : hypothèse vérifiée).',
+            }),
           step(4, 'methode', 'Seuil + résistance', 'Le modèle à seuil avec résistance interne',
             r`Modèle plus fin : en direct, la diode équivaut à une source $V_0$ en série avec une petite résistance $r_d$ (pente de la caractéristique). Dans la maille : $E = V_0 + (R + r_d)I$.`,
             qcm('lmd_srit_l1_elnf_ch2_p1_ex4',
@@ -320,11 +404,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`La résistance totale vaut $1010\,\Omega$.`)),
           step(5, 'propriete', 'Dynamique', 'La résistance dynamique',
             r`Pour de petites variations autour d’un point de fonctionnement $I_0$, la diode se comporte comme une résistance $r_d = \frac{V_T}{I_0}$ (pente de la loi exponentielle). Plus le courant de repos est grand, plus $r_d$ est petite. C’est ce modèle qu’on utilise pour les petits signaux.`,
-            qcm('lmd_srit_l1_elnf_ch2_p1_ex5',
-              r`Une diode est polarisée au courant de repos $I_0 = 2\text{ mA}$. Avec $V_T = 26\text{ mV}$, que vaut sa résistance dynamique $r_d = \frac{V_T}{I_0}$ ?`,
-              [r`$52\,\Omega$`, r`$0{,}013\,\Omega$`, r`$13\,\Omega$`, r`$130\,\Omega$`],
-              2, r`$r_d = \frac{26\times10^{-3}}{2\times10^{-3}} = 13\,\Omega$.`,
-              'Les « milli » se simplifient.'),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Une diode est traversée par un courant de repos de $2\\text{ mA}$. Avec $V_T = 26\\text{ mV}$, sa résistance dynamique vaut ___.',
+              options: ['13 Ω', '52 Ω', '0,013 Ω', '130 Ω'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$r_d = \\frac{26\\times10^{-3}}{2\\times10^{-3}} = 13\\,\\Omega$.',
+            },
             { formula: { name: 'Résistance dynamique', formula: r`r_d = \frac{V_T}{I_0}` } }),
           step(6, 'piege', 'Inverse', 'Diode bloquée : toute la tension est à ses bornes',
             r`Piège : quand la diode est **bloquée**, le courant est nul, donc la tension aux bornes de la résistance en série est nulle : **toute la tension** du générateur se retrouve aux bornes de la diode. Il faut vérifier que cette tension inverse reste inférieure à la tension inverse maximale ($V_{RRM}$) indiquée par le fabricant.`,
@@ -333,6 +422,28 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$I = 5\text{ mA}$, $V_D = 0\text{ V}$`, r`$I = 4{,}3\text{ mA}$, $V_D = 0{,}7\text{ V}$`, r`$I = 0$, $V_D = 0\text{ V}$`, r`$I = 0$, tension inverse de $5\text{ V}$ aux bornes de la diode`],
               3, r`Diode bloquée : $I = 0$, donc $U_R = RI = 0$ et toute la tension du générateur ($5\text{ V}$) est appliquée en inverse sur la diode.`,
               'Sans courant, la résistance n’a aucune tension à ses bornes.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les modèles de la diode',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque modèle ou état à sa description.',
+              pairs: [
+                { left: 'Diode bloquée', right: 'interrupteur ouvert, courant nul' },
+                { left: 'Modèle à seuil', right: 'tension fixe $V_0$ quand la diode conduit' },
+                { left: 'Modèle avec résistance interne', right: '$V = V_0 + r_d I$' },
+                { left: 'Résistance dynamique', right: '$r_d = V_T / I_0$, pour les petits signaux' },
+              ],
+              explanation:
+                'On suppose un état, on calcule, puis on vérifie : le courant d’une diode passante doit être positif.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -368,18 +479,28 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Son intérêt apparaît au-delà de la tension Zener, en inverse.')),
           step(2, 'propriete', 'Modèle', 'Le modèle réel de la Zener',
             r`En conduction inverse, la Zener se modélise par une source $V_{Z0}$ en série avec une petite résistance $r_Z$ : $V_Z = V_{Z0} + r_Z I_Z$. Plus $r_Z$ est petite, meilleure est la stabilisation (la tension varie peu avec le courant).`,
-            qcm('lmd_srit_l1_elnf_ch2_p2_ex2',
-              r`Une Zener a $V_{Z0} = 5{,}6\text{ V}$ et $r_Z = 10\,\Omega$. Quelle est sa tension quand elle est traversée par $I_Z = 20\text{ mA}$ ?`,
-              [r`$5{,}6\text{ V}$`, r`$5{,}62\text{ V}$`, r`$5{,}8\text{ V}$`, r`$7{,}6\text{ V}$`],
-              2, r`$V_Z = 5{,}6 + 10\times0{,}02 = 5{,}6 + 0{,}2 = 5{,}8\text{ V}$.`,
-              r`$10\,\Omega\times20\text{ mA} = 0{,}2\text{ V}$.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p2_ex2',
+              type: 'fill_words',
+              prompt:
+                'Une Zener a $V_{Z0} = 5{,}6\\text{ V}$ et $r_Z = 10\\,\\Omega$. Traversée par $20\\text{ mA}$, sa tension vaut ___.',
+              options: ['5,6 V', '5,62 V', '7,6 V', '5,8 V'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$V_Z = 5{,}6 + 10\\times0{,}02 = 5{,}6 + 0{,}2 = 5{,}8\\text{ V}$.',
+            }),
           step(3, 'methode', 'Stabilisateur', 'Calculer les courants d’un stabilisateur',
             r`Méthode : (1) la tension de sortie vaut $V_Z$ ; (2) courant dans la résistance série : $I = \frac{E - V_Z}{R}$ ; (3) courant de charge $I_L = \frac{V_Z}{R_L}$ ; (4) la Zener prend le reste : $I_Z = I - I_L$.`,
-            qcm('lmd_srit_l1_elnf_ch2_p2_ex3',
-              r`Un stabilisateur a $E = 12\text{ V}$, une résistance série $R = 200\,\Omega$, une Zener $V_Z = 6\text{ V}$ et une charge $R_L = 600\,\Omega$. Quel courant traverse la Zener ?`,
-              [r`$30\text{ mA}$`, r`$10\text{ mA}$`, r`$40\text{ mA}$`, r`$20\text{ mA}$`],
-              3, r`$I = \frac{12-6}{200} = 30\text{ mA}$, $I_L = \frac{6}{600} = 10\text{ mA}$, donc $I_Z = 30 - 10 = 20\text{ mA}$.`,
-              'Le courant de R se partage entre la Zener et la charge.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p2_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un stabilisateur a $E = 12\\text{ V}$, $R = 200\\,\\Omega$, une Zener de $6\\text{ V}$ et une charge de $600\\,\\Omega$. La Zener est traversée par ___.',
+              options: ['30 mA', '10 mA', '40 mA', '20 mA'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$I = \\frac{12-6}{200} = 30\\text{ mA}$, $I_L = \\frac{6}{600} = 10\\text{ mA}$, donc $I_Z = 30 - 10 = 20\\text{ mA}$.',
+            }),
           step(4, 'methode', 'Charge minimale', 'La charge la plus faible acceptable',
             r`Si la charge demande trop de courant, il n’en reste plus assez pour la Zener : quand $I_Z < I_{Z\min}$, elle se bloque et la tension n’est plus stabilisée. Courant de charge maximal : $I_{L\max} = I - I_{Z\min}$, d’où la résistance de charge minimale $R_{L\min} = \frac{V_Z}{I_{L\max}}$.`,
             qcm('lmd_srit_l1_elnf_ch2_p2_ex4',
@@ -396,11 +517,38 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Sans charge, la Zener reçoit tout le courant.')),
           step(6, 'piege', 'Zener en direct', 'Une Zener montée à l’envers ne régule pas',
             r`Piège : montée en **direct** (anode vers le +), une Zener se comporte comme une diode ordinaire et impose environ $0{,}7\text{ V}$, pas $V_Z$. Vérifie toujours le sens : cathode (trait) vers le potentiel le plus élevé.`,
-            qcm('lmd_srit_l1_elnf_ch2_p2_ex6',
-              r`Une Zener de tension $V_Z = 9\text{ V}$ est montée par erreur en DIRECT dans un stabilisateur alimenté sous $15\text{ V}$ (avec résistance série). Quelle tension obtient-on à ses bornes ?`,
-              [r`$9\text{ V}$`, r`environ $0{,}7\text{ V}$`, r`$15\text{ V}$`, r`$6\text{ V}$`],
-              1, r`En direct, la Zener conduit comme une diode ordinaire : sa tension vaut environ $0{,}7\text{ V}$. La régulation à $9\text{ V}$ n’a lieu qu’en inverse.`,
-              'En direct, une Zener est une diode comme les autres.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'Une Zener de $9\\text{ V}$ montée en direct stabilise la tension à $9\\text{ V}$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'En direct, la Zener conduit comme une diode ordinaire : sa tension vaut environ $0{,}7\\text{ V}$. La régulation à $9\\text{ V}$ n’a lieu qu’en inverse.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la diode Zener',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Dans un stabilisateur (source $E$, résistance $R$, Zener $V_Z$, charge $R_L$), relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Courant dans $R$', right: '$I = (E - V_Z)/R$' },
+                { left: 'Courant dans la charge', right: '$I_L = V_Z / R_L$' },
+                { left: 'Courant dans la Zener', right: '$I_Z = I - I_L$' },
+                { left: 'Puissance dissipée par la Zener', right: '$P_Z = V_Z \\times I_Z$' },
+              ],
+              explanation:
+                'La Zener absorbe ce que la charge ne prend pas. Sans charge, elle reçoit tout le courant : c’est le cas le plus chaud pour elle.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -427,11 +575,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'propriete', 'Mono-alternance', 'Le redressement simple alternance',
             r`Avec une seule diode en série avec la charge, seules les alternances positives passent ; pendant les alternances négatives, la diode est bloquée et la sortie est nulle. Avec le modèle à seuil, la tension crête de sortie vaut $V_m - V_0$.`,
-            qcm('lmd_srit_l1_elnf_ch2_p3_ex1',
-              r`Un redresseur simple alternance (une diode de seuil $0{,}7\text{ V}$) reçoit une tension sinusoïdale d’amplitude $V_m = 12\text{ V}$. Quelle est la tension crête aux bornes de la charge ?`,
-              [r`$12\text{ V}$`, r`$11{,}3\text{ V}$`, r`$10{,}6\text{ V}$`, r`$12{,}7\text{ V}$`],
-              1, r`Au sommet de l’alternance positive, la diode prend son seuil : $V_{\max} = 12 - 0{,}7 = 11{,}3\text{ V}$.`,
-              'Une seule diode conduit : un seul seuil à retirer.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p3_ex1',
+              type: 'fill_words',
+              prompt:
+                'Un redresseur simple alternance, avec une diode de seuil $0{,}7\\text{ V}$, reçoit une sinusoïde d’amplitude $12\\text{ V}$. La tension crête en sortie vaut ___.',
+              options: ['12 V', '10,6 V', '12,7 V', '11,3 V'],
+              correctAnswerIndex: 3,
+              explanation:
+                'Au sommet de l’alternance positive, la diode prend son seuil : $V_{\\max} = 12 - 0{,}7 = 11{,}3\\text{ V}$.',
+            }),
           step(2, 'methode', 'Valeur moyenne', 'La valeur moyenne en simple alternance',
             r`La moyenne d’une alternance sinusoïdale sur une période complète (alternance + zéro) vaut $\frac{V_m}{\pi}$ (diode idéale). C’est la tension que mesure un voltmètre en position continue (DC).`,
             qcm('lmd_srit_l1_elnf_ch2_p3_ex2',
@@ -448,11 +601,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Deux fois la valeur de la simple alternance.')),
           step(4, 'exemple', 'Fréquence', 'La fréquence de la tension redressée',
             r`En double alternance, chaque période du secteur donne **deux** arches positives : la tension redressée a une fréquence **double** de celle du secteur. En simple alternance, elle garde la fréquence du secteur. Cette fréquence $f_r$ intervient dans le calcul du filtrage.`,
-            qcm('lmd_srit_l1_elnf_ch2_p3_ex4',
-              r`Le secteur a une fréquence de $50\text{ Hz}$. Quelle est la fréquence de la tension en sortie d’un pont de Graetz (double alternance) ?`,
-              [r`$25\text{ Hz}$`, r`$50\text{ Hz}$`, r`$100\text{ Hz}$`, r`$200\text{ Hz}$`],
-              2, r`Chaque période du secteur donne deux arches : la fréquence est doublée, $f_r = 100\text{ Hz}$.`,
-              'Compte les arches par période du secteur.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p3_ex4',
+              type: 'fill_words',
+              prompt:
+                'Le secteur est à $50\\text{ Hz}$. À la sortie d’un pont de Graetz, la tension redressée a une fréquence de ___.',
+              options: ['25 Hz', '50 Hz', '200 Hz', '100 Hz'],
+              correctAnswerIndex: 3,
+              explanation:
+                'Chaque période du secteur donne deux arches : la fréquence est doublée, $f_r = 100\\text{ Hz}$.',
+            }),
           step(5, 'methode', 'Filtrage', 'Le filtrage par condensateur',
             r`Un condensateur placé en parallèle sur la charge se charge à la crête puis se décharge lentement dans la charge entre deux crêtes. L’**ondulation** résiduelle vaut environ $\Delta V \approx \frac{I}{f_r C}$ : plus $C$ est grand, plus la tension est lisse.`,
             qcm('lmd_srit_l1_elnf_ch2_p3_ex5',
@@ -463,11 +621,38 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Ondulation', formula: r`\Delta V \approx \frac{I}{f_r\,C}` } }),
           step(6, 'piege', 'Deux seuils', 'Dans un pont, on perd deux seuils',
             r`Piège : dans un pont de Graetz, le courant traverse **deux** diodes à chaque alternance. Avec le modèle à seuil, la tension crête de sortie vaut donc $V_m - 2V_0$, et non $V_m - V_0$ comme en simple alternance.`,
-            qcm('lmd_srit_l1_elnf_ch2_p3_ex6',
-              r`Un pont de Graetz (diodes de seuil $0{,}7\text{ V}$) reçoit une sinusoïde d’amplitude $V_m = 12\text{ V}$. Quelle est la tension crête aux bornes de la charge ?`,
-              [r`$10{,}6\text{ V}$`, r`$11{,}3\text{ V}$`, r`$12\text{ V}$`, r`$9{,}2\text{ V}$`],
-              0, r`Deux diodes conduisent en série à chaque alternance : $V_{\max} = 12 - 2\times0{,}7 = 10{,}6\text{ V}$.`,
-              'Combien de diodes le courant traverse-t-il ?')),
+            {
+              id: 'lmd_srit_l1_elnf_ch2_p3_ex6',
+              type: 'true_false',
+              prompt:
+                'Dans un pont de Graetz, deux diodes conduisent à chaque alternance.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Elles conduisent en série : on perd donc deux seuils, soit environ $1{,}4\\text{ V}$ avec des diodes au silicium.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : le redressement',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à ce qui le décrit ($V_m$ : amplitude d’entrée, diodes idéales).',
+              pairs: [
+                { left: 'Simple alternance', right: 'valeur moyenne $V_m / \\pi$' },
+                { left: 'Double alternance', right: 'valeur moyenne $2V_m / \\pi$' },
+                { left: 'Condensateur de filtrage', right: 'réduit l’ondulation' },
+                { left: 'Ondulation', right: '$\\Delta V \\approx \\dfrac{I}{f_r C}$' },
+              ],
+              explanation:
+                'La double alternance donne deux fois plus de tension moyenne et une fréquence doublée, donc une ondulation plus facile à filtrer.',
+            },
+          },
         ],
       }),
     ],
@@ -521,18 +706,28 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$20\,\mu\text{A} = 0{,}02\text{ mA}$.`)),
           step(2, 'propriete', 'Gain', 'Le gain en courant β',
             r`En régime linéaire, le courant de collecteur est proportionnel au courant de base : $I_C = \beta I_B$, où $\beta$ (noté aussi $h_{21e}$ ou $h_{FE}$) vaut typiquement de 50 à 300. Un petit courant commande donc un grand courant : c’est l’effet transistor.`,
-            qcm('lmd_srit_l1_elnf_ch3_p1_ex2',
-              r`Un transistor de gain $\beta = 150$ fonctionne en régime linéaire avec $I_B = 30\,\mu\text{A}$. Que vaut $I_C$ ?`,
-              [r`$4{,}5\text{ mA}$`, r`$0{,}45\text{ mA}$`, r`$45\text{ mA}$`, r`$5\,\mu\text{A}$`],
-              0, r`$I_C = \beta I_B = 150\times30\,\mu\text{A} = 4500\,\mu\text{A} = 4{,}5\text{ mA}$.`,
-              r`$150\times30 = 4500$.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch3_p1_ex2',
+              type: 'fill_words',
+              prompt:
+                'Un transistor de gain $\\beta = 150$ est en régime linéaire avec $I_B = 30\\,\\mu\\text{A}$. Son courant de collecteur vaut ___.',
+              options: ['4,5 mA', '0,45 mA', '45 mA', '5 µA'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$I_C = \\beta I_B = 150\\times30\\,\\mu\\text{A} = 4500\\,\\mu\\text{A} = 4{,}5\\text{ mA}$.',
+            }),
           step(3, 'definition', 'Régimes', 'Bloqué, linéaire ou saturé',
             r`Trois régimes : **bloqué** ($I_B = 0$, donc $I_C = 0$ et $V_{CE} = V_{CC}$, interrupteur ouvert) ; **linéaire** ($I_C = \beta I_B$, utilisé en amplification) ; **saturé** ($V_{CE} \approx 0{,}2\text{ V}$, interrupteur fermé, utilisé en logique et en commutation).`,
-            qcm('lmd_srit_l1_elnf_ch3_p1_ex3',
-              r`Un transistor alimenté sous $V_{CC} = 12\text{ V}$ présente $V_{CE} = 0{,}2\text{ V}$ avec un courant de base important. Dans quel régime est-il ?`,
-              ['Bloqué', 'Linéaire', 'Saturé', 'En avalanche'],
-              2, r`$V_{CE} \approx 0{,}2\text{ V}$ : le transistor se comporte comme un interrupteur fermé, il est saturé.`,
-              'Un transistor bloqué aurait V_CE ≈ V_CC.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch3_p1_ex3',
+              type: 'true_false',
+              prompt:
+                'Un transistor dont la tension $V_{CE}$ vaut $0{,}2\\text{ V}$, avec un fort courant de base, est bloqué.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$V_{CE} \\approx 0{,}2\\text{ V}$ : le transistor se comporte comme un interrupteur fermé, il est saturé.',
+            }),
           step(4, 'methode', 'Polarisation', 'Calculer le point de repos',
             r`Polarisation par résistance de base : (1) maille d’entrée $V_{CC} = R_B I_B + V_{BE}$ donne $I_B$ ; (2) $I_C = \beta I_B$ ; (3) maille de sortie $V_{CE} = V_{CC} - R_C I_C$ ; (4) vérifie que $V_{CE}$ est bien supérieur à $0{,}2\text{ V}$ (sinon saturé).`,
             qcm('lmd_srit_l1_elnf_ch3_p1_ex4',
@@ -550,11 +745,38 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Courant de saturation', formula: r`I_{C\,\text{sat}} \approx \frac{V_{CC}}{R_C}` } }),
           step(6, 'piege', 'Saturation', 'I_C ne peut pas dépasser I_C sat',
             r`Piège classique : calculer $I_C = \beta I_B$ sans vérifier. Si ce résultat dépasse $I_{C\,\text{sat}}$, le transistor est **saturé** : le vrai courant est $I_C \approx I_{C\,\text{sat}}$ et $V_{CE} \approx 0{,}2\text{ V}$. La relation $I_C = \beta I_B$ ne vaut qu’en régime linéaire.`,
-            qcm('lmd_srit_l1_elnf_ch3_p1_ex6',
-              r`Un transistor ($\beta = 100$) est monté avec $V_{CC} = 10\text{ V}$ et $R_C = 1\text{ k}\Omega$. On lui impose $I_B = 0{,}2\text{ mA}$. Quel est le courant de collecteur réel ?`,
-              [r`$20\text{ mA}$`, r`environ $10\text{ mA}$ (saturé)`, r`$0{,}2\text{ mA}$`, r`$2\text{ mA}$`],
-              1, r`$\beta I_B = 20\text{ mA}$, mais $I_{C\,\text{sat}} = \frac{10}{1000} = 10\text{ mA}$ : le transistor est saturé et $I_C \approx 10\text{ mA}$.`,
-              r`Compare $\beta I_B$ au courant de saturation.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch3_p1_ex6',
+              type: 'fill_words',
+              prompt:
+                'Un transistor ($\\beta = 100$) est monté avec $V_{CC} = 10\\text{ V}$ et $R_C = 1\\text{ k}\\Omega$. On impose $I_B = 0{,}2\\text{ mA}$. Le courant de collecteur réel vaut environ ___.',
+              options: ['20 mA', '10 mA', '0,2 mA', '2 mA'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\beta I_B = 20\\text{ mA}$, mais $I_{C\\,\\text{sat}} = \\frac{10}{1000} = 10\\text{ mA}$ : le transistor est saturé et $I_C \\approx 10\\text{ mA}$.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le transistor bipolaire',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque situation à ce qui la caractérise.',
+              pairs: [
+                { left: 'Transistor bloqué', right: '$I_C = 0$ et $V_{CE} = V_{CC}$' },
+                { left: 'Régime linéaire', right: '$I_C = \\beta I_B$' },
+                { left: 'Transistor saturé', right: '$V_{CE} \\approx 0{,}2\\text{ V}$' },
+                { left: 'Droite de charge', right: '$V_{CE} = V_{CC} - R_C I_C$' },
+              ],
+              explanation:
+                'Bloqué, le transistor est un interrupteur ouvert ; saturé, un interrupteur fermé. Pour amplifier, on le place en régime linéaire.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -581,11 +803,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'methode', 'Superposition', 'Séparer le continu et le signal',
             r`Grâce à la linéarité autour du point de repos, on étudie deux circuits : le **schéma statique** (seules les sources continues ; condensateurs = circuits ouverts) qui donne le point de repos, et le **schéma dynamique** (seul le signal ; condensateurs = courts-circuits, $V_{CC}$ relié à la masse) qui donne le gain.`,
-            qcm('lmd_srit_l1_elnf_ch3_p2_ex1',
-              'Pour tracer le schéma DYNAMIQUE (petits signaux) d’un amplificateur à transistor, que fait-on de l’alimentation continue V_CC et des condensateurs de liaison ?',
-              ['V_CC reste, les condensateurs sont ouverts', 'V_CC est reliée à la masse, les condensateurs sont des courts-circuits', 'V_CC est doublée, les condensateurs sont supprimés', 'On garde tout tel quel'],
-              1, 'En dynamique, une source continue n’a pas de variation : on l’éteint (masse). Les condensateurs, choisis grands, ont une impédance négligeable à la fréquence du signal : ce sont des courts-circuits.',
-              'Une source continue ne varie pas.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch3_p2_ex1',
+              type: 'true_false',
+              prompt:
+                'Pour tracer le schéma dynamique d’un amplificateur, on relie l’alimentation continue à la masse.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'En dynamique, une source continue n’a pas de variation : on l’éteint (masse). Les condensateurs, choisis grands, ont une impédance négligeable à la fréquence du signal : ce sont des courts-circuits.',
+            }),
           step(2, 'propriete', 'Modèle h', 'Le transistor en petits signaux',
             r`En petits signaux, l’entrée base-émetteur se comporte comme une résistance $h_{11e} = \frac{\beta V_T}{I_{C0}}$, et la sortie comme une source de courant $\beta\,i_b$ (on néglige souvent $h_{12e}$ et $h_{22e}$). La valeur de $h_{11e}$ dépend donc du point de repos.`,
             qcm('lmd_srit_l1_elnf_ch3_p2_ex2',
@@ -596,11 +823,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Résistance d’entrée', formula: r`h_{11e} = \frac{\beta V_T}{I_{C0}}` } }),
           step(3, 'methode', 'Émetteur commun', 'Le gain de l’amplificateur émetteur commun',
             r`Avec l’émetteur découplé (relié à la masse en dynamique) : $v_e = h_{11e}i_b$ et $v_s = -\beta i_b R_C$. D’où $A_v = \frac{v_s}{v_e} = -\frac{\beta R_C}{h_{11e}}$. Le gain est grand (souvent plusieurs dizaines ou centaines) et **négatif**.`,
-            qcm('lmd_srit_l1_elnf_ch3_p2_ex3',
-              r`Un amplificateur émetteur commun (émetteur découplé, sans charge) a $\beta = 100$, $R_C = 2{,}5\text{ k}\Omega$ et $h_{11e} = 2{,}5\text{ k}\Omega$. Quel est son gain en tension $A_v = -\frac{\beta R_C}{h_{11e}}$ ?`,
-              [r`$-100$`, r`$+100$`, r`$-1$`, r`$-250$`],
-              0, r`$A_v = -\frac{100\times2500}{2500} = -100$.`,
-              r`$R_C$ et $h_{11e}$ sont égales ici.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch3_p2_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un amplificateur émetteur commun a $\\beta = 100$, $R_C = 2{,}5\\text{ k}\\Omega$ et $h_{11e} = 2{,}5\\text{ k}\\Omega$. Son gain $A_v = -\\frac{\\beta R_C}{h_{11e}}$ vaut ___.',
+              options: ['+100', '−1', '−100', '−250'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$A_v = -\\frac{100\\times2500}{2500} = -100$.',
+            }),
           step(4, 'exemple', 'Charge', 'La charge réduit le gain',
             r`Quand on branche une charge $R_L$ en sortie (via un condensateur), elle se met en parallèle sur $R_C$ en dynamique : $A_v = -\frac{\beta (R_C \parallel R_L)}{h_{11e}}$. Une charge faible fait chuter le gain : on intercale parfois un étage adaptateur (collecteur commun).`,
             qcm('lmd_srit_l1_elnf_ch3_p2_ex4',
@@ -610,11 +842,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Deux résistances égales en parallèle : la moitié.')),
           step(5, 'propriete', 'FET', 'Le transistor à effet de champ',
             r`Un **FET** (JFET ou MOSFET) a trois bornes : grille (G), drain (D), source (S). Il est commandé par la **tension** $V_{GS}$ et ne consomme pratiquement aucun courant de grille (impédance d’entrée énorme). Pour un JFET : $I_D = I_{DSS}\left(1 - \frac{V_{GS}}{V_P}\right)^2$, où $V_P$ est la tension de pincement.`,
-            qcm('lmd_srit_l1_elnf_ch3_p2_ex5',
-              r`Un JFET a $I_{DSS} = 10\text{ mA}$ et $V_P = -4\text{ V}$. Quel est son courant de drain pour $V_{GS} = -2\text{ V}$, avec $I_D = I_{DSS}\left(1 - \frac{V_{GS}}{V_P}\right)^2$ ?`,
-              [r`$5\text{ mA}$`, r`$2{,}5\text{ mA}$`, r`$7{,}5\text{ mA}$`, r`$10\text{ mA}$`],
-              1, r`$\frac{V_{GS}}{V_P} = \frac{-2}{-4} = 0{,}5$, donc $I_D = 10\times(1 - 0{,}5)^2 = 10\times0{,}25 = 2{,}5\text{ mA}$.`,
-              r`Attention aux deux signes moins : $\frac{-2}{-4} = +0{,}5$.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch3_p2_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un JFET a $I_{DSS} = 10\\text{ mA}$ et $V_P = -4\\text{ V}$. Pour $V_{GS} = -2\\text{ V}$, avec $I_D = I_{DSS}\\left(1 - \\frac{V_{GS}}{V_P}\\right)^2$, on trouve $I_D =$ ___.',
+              options: ['5 mA', '7,5 mA', '10 mA', '2,5 mA'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$\\frac{V_{GS}}{V_P} = \\frac{-2}{-4} = 0{,}5$, donc $I_D = 10\\times(1 - 0{,}5)^2 = 10\\times0{,}25 = 2{,}5\\text{ mA}$.',
+            }),
           step(6, 'piege', 'Signe du gain', 'Le signe moins veut dire « inversion »',
             r`Piège : le signe moins du gain de l’émetteur commun n’est pas une erreur. Il signifie que la sortie est **en opposition de phase** avec l’entrée (déphasage de $180°$) : quand la tension d’entrée monte, celle de sortie descend.`,
             qcm('lmd_srit_l1_elnf_ch3_p2_ex6',
@@ -622,6 +859,28 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`Une sinusoïde de $80\text{ mV}$ en phase`, r`Une sinusoïde de $0{,}8\text{ V}$ déphasée de $180°$`, r`Une tension continue de $-0{,}8\text{ V}$`, r`Une sinusoïde de $0{,}8\text{ V}$ en phase`],
               1, r`$|A_v| \times 10\text{ mV} = 800\text{ mV} = 0{,}8\text{ V}$, et le signe moins indique une opposition de phase ($180°$).`,
               r`Le module donne l’amplitude, le signe donne la phase.`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : l’amplificateur à transistor',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément du régime dynamique à son rôle.',
+              pairs: [
+                { left: 'Condensateur de liaison', right: 'court-circuit pour le signal' },
+                { left: 'Résistance d’entrée du transistor', right: '$h_{11e} = \\beta V_T / I_{C0}$' },
+                { left: 'Signe moins du gain', right: 'sortie en opposition de phase' },
+                { left: 'Charge $R_L$ ajoutée en sortie', right: 'le gain diminue' },
+              ],
+              explanation:
+                'On sépare le continu, qui fixe le point de repos, et le signal, qui est amplifié. La charge se met en parallèle avec $R_C$.',
+            },
+          },
         ],
       }),
     ],
@@ -675,11 +934,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En régime linéaire, les deux entrées sont au même potentiel.')),
           step(2, 'propriete', 'Inverseur', 'Le montage inverseur',
             r`Le signal attaque l’entrée $-$ par $R_1$, $R_2$ relie la sortie à l’entrée $-$, l’entrée $+$ est à la masse. L’entrée $-$ est une **masse virtuelle** ($V_- = 0$) et : $V_s = -\frac{R_2}{R_1}V_e$. Le gain peut être supérieur ou inférieur à 1 en valeur absolue.`,
-            qcm('lmd_srit_l1_elnf_ch4_p1_ex2',
-              r`Un montage inverseur a $R_1 = 10\text{ k}\Omega$ et $R_2 = 47\text{ k}\Omega$. La tension d’entrée vaut $V_e = 0{,}2\text{ V}$. Que vaut $V_s = -\frac{R_2}{R_1}V_e$ ?`,
-              [r`$-0{,}94\text{ V}$`, r`$0{,}94\text{ V}$`, r`$-9{,}4\text{ V}$`, r`$-1{,}14\text{ V}$`],
-              0, r`$V_s = -\frac{47}{10}\times0{,}2 = -4{,}7\times0{,}2 = -0{,}94\text{ V}$.`,
-              r`Le gain vaut $-4{,}7$.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch4_p1_ex2',
+              type: 'fill_words',
+              prompt:
+                'Un montage inverseur a $R_1 = 10\\text{ k}\\Omega$ et $R_2 = 47\\text{ k}\\Omega$. Avec $V_e = 0{,}2\\text{ V}$, la sortie vaut ___.',
+              options: ['0,94 V', '−9,4 V', '−1,14 V', '−0,94 V'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$V_s = -\\frac{47}{10}\\times0{,}2 = -4{,}7\\times0{,}2 = -0{,}94\\text{ V}$.',
+            }),
           step(3, 'propriete', 'Non inverseur', 'Le montage non inverseur',
             r`Le signal attaque directement l’entrée $+$ ; la sortie est ramenée sur l’entrée $-$ par le pont diviseur $R_2$ (vers la sortie) et $R_1$ (vers la masse). On obtient $V_s = \left(1 + \frac{R_2}{R_1}\right)V_e$ : gain positif, toujours au moins égal à 1.`,
             qcm('lmd_srit_l1_elnf_ch4_p1_ex3',
@@ -696,18 +960,50 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Que se passe-t-il pour le courant prélevé à la source ?')),
           step(5, 'methode', 'Impédance d’entrée', 'L’impédance d’entrée de l’inverseur',
             r`L’entrée $-$ étant une masse virtuelle, la source qui attaque l’inverseur « voit » seulement $R_1$ : $Z_e = \frac{V_e}{i} = R_1$. Pour ne pas charger la source, il faut donc choisir $R_1$ assez grande, ou utiliser un non inverseur (impédance d’entrée quasi infinie).`,
-            qcm('lmd_srit_l1_elnf_ch4_p1_ex5',
-              r`Un montage inverseur a $R_1 = 10\text{ k}\Omega$ et $R_2 = 100\text{ k}\Omega$. Quelle est son impédance d’entrée ?`,
-              [r`$100\text{ k}\Omega$`, r`infinie`, r`$110\text{ k}\Omega$`, r`$10\text{ k}\Omega$`],
-              3, r`L’entrée $-$ est à $0\text{ V}$ (masse virtuelle) : la source voit seulement $R_1$, donc $Z_e = R_1 = 10\text{ k}\Omega$.`,
-              'Pense à la masse virtuelle.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch4_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un montage inverseur a $R_1 = 10\\text{ k}\\Omega$ et $R_2 = 100\\text{ k}\\Omega$. Son impédance d’entrée vaut ___.',
+              options: ['100 kΩ', '10 kΩ', '110 kΩ', 'l’infini'],
+              correctAnswerIndex: 1,
+              explanation:
+                'L’entrée $-$ est à $0\\text{ V}$ (masse virtuelle) : la source voit seulement $R_1$, donc $Z_e = R_1 = 10\\text{ k}\\Omega$.',
+            }),
           step(6, 'piege', 'Saturation', 'La sortie est limitée par l’alimentation',
             r`Piège : les formules ne valent que si le résultat reste entre $-V_{\text{sat}}$ et $+V_{\text{sat}}$ (environ $1$ à $1{,}5\text{ V}$ sous les tensions d’alimentation). Si le calcul donne plus, la sortie est **saturée** et reste bloquée à $\pm V_{\text{sat}}$.`,
-            qcm('lmd_srit_l1_elnf_ch4_p1_ex6',
-              r`Un non inverseur de gain $11$ est alimenté en $\pm15\text{ V}$ ($V_{\text{sat}} = 14\text{ V}$). On applique $V_e = 2\text{ V}$ continu. Quelle est la tension de sortie ?`,
-              [r`$22\text{ V}$`, r`$-14\text{ V}$`, r`$2\text{ V}$`, r`$14\text{ V}$`],
-              3, r`Le calcul donne $11\times2 = 22\text{ V}$, impossible : la sortie sature à $+V_{\text{sat}} = 14\text{ V}$.`,
-              'La sortie ne peut pas dépasser l’alimentation.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch4_p1_ex6',
+              type: 'true_false',
+              prompt:
+                'Un amplificateur non inverseur de gain $11$, alimenté en $\\pm15\\text{ V}$, donne $22\\text{ V}$ en sortie quand on lui applique $2\\text{ V}$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Le calcul donne $11\\times2 = 22\\text{ V}$, impossible : la sortie sature à $+V_{\\text{sat}} = 14\\text{ V}$.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les montages à AOP',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque montage à sa relation entre $V_s$ et $V_e$.',
+              pairs: [
+                { left: 'Inverseur', right: '$V_s = -\\dfrac{R_2}{R_1} V_e$' },
+                { left: 'Non inverseur', right: '$V_s = \\left(1 + \\dfrac{R_2}{R_1}\\right) V_e$' },
+                { left: 'Suiveur', right: '$V_s = V_e$' },
+                { left: 'Boucle ouverte, $V_+ > V_-$', right: '$V_s = +V_{\\text{sat}}$' },
+              ],
+              explanation:
+                'En régime linéaire, $V_+ = V_-$ et aucun courant n’entre dans l’AOP : ces deux règles donnent toutes les formules.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -735,11 +1031,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'propriete', 'Sommateur', 'Le sommateur inverseur',
             r`Plusieurs tensions attaquent l’entrée $-$ (masse virtuelle) à travers des résistances $R_1$, $R_2$… Leurs courants s’additionnent et traversent la résistance de contre-réaction $R$ : $V_s = -R\left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$. Avec toutes les résistances égales : $V_s = -(V_1 + V_2)$. C’est le principe de la table de mixage.`,
-            qcm('lmd_srit_l1_elnf_ch4_p2_ex1',
-              r`Un sommateur inverseur a $R = R_1 = R_2 = 10\text{ k}\Omega$. On applique $V_1 = 1\text{ V}$ et $V_2 = 2\text{ V}$. Que vaut la sortie ?`,
-              [r`$3\text{ V}$`, r`$-1\text{ V}$`, r`$-3\text{ V}$`, r`$-1{,}5\text{ V}$`],
-              2, r`$V_s = -10\text{ k}\left(\frac{1}{10\text{ k}} + \frac{2}{10\text{ k}}\right) = -(1 + 2) = -3\text{ V}$.`,
-              'Résistances égales : somme des tensions, changée de signe.')),
+            {
+              id: 'lmd_srit_l1_elnf_ch4_p2_ex1',
+              type: 'fill_words',
+              prompt:
+                'Un sommateur inverseur a trois résistances égales. Avec $V_1 = 1\\text{ V}$ et $V_2 = 2\\text{ V}$, la sortie vaut ___.',
+              options: ['3 V', '−3 V', '−1 V', '−1,5 V'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Quand toutes les résistances sont égales, $V_s = -(V_1 + V_2) = -(1 + 2) = -3\\text{ V}$.',
+            }),
           step(2, 'propriete', 'Soustracteur', 'Le soustracteur (amplificateur de différence)',
             r`Avec quatre résistances appariées (rapport $\frac{R_2}{R_1}$ sur chaque entrée), l’AOP amplifie la différence des deux tensions : $V_s = \frac{R_2}{R_1}(V_2 - V_1)$, où $V_2$ arrive sur l’entrée $+$ et $V_1$ sur l’entrée $-$. Utile pour mesurer l’écart entre deux capteurs.`,
             qcm('lmd_srit_l1_elnf_ch4_p2_ex2',
@@ -756,11 +1057,16 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$\frac{1}{RC} = 100\text{ s}^{-1}$.`)),
           step(4, 'exemple', 'Dérivateur', 'Le dérivateur',
             r`En échangeant $R$ et $C$ (condensateur à l’entrée, résistance en contre-réaction), on obtient $V_s = -RC\frac{dV_e}{dt}$ : la sortie est proportionnelle à la **vitesse de variation** de l’entrée. Une rampe donne une tension constante ; ce montage amplifie aussi le bruit haute fréquence.`,
-            qcm('lmd_srit_l1_elnf_ch4_p2_ex4',
-              r`Un dérivateur a $RC = 1\text{ ms}$. Son entrée est une rampe qui monte de $500\text{ V}$ par seconde. Que vaut la sortie $V_s = -RC\frac{dV_e}{dt}$ ?`,
-              [r`$-0{,}5\text{ V}$`, r`$-500\text{ V}$`, r`$+0{,}5\text{ V}$`, r`$-5\text{ V}$`],
-              0, r`$V_s = -10^{-3}\times500 = -0{,}5\text{ V}$, constante tant que la rampe dure.`,
-              r`$1\text{ ms} = 10^{-3}\text{ s}$.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch4_p2_ex4',
+              type: 'true_false',
+              prompt:
+                'Un dérivateur à AOP reçoit une rampe régulière : sa sortie est aussi une rampe.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$V_s = -RC\\frac{dV_e}{dt}$. La pente d’une rampe est constante, donc la sortie est une tension constante.',
+            }),
           step(5, 'propriete', 'Différentiel', 'L’amplificateur différentiel et le TRMC',
             r`Un amplificateur différentiel fournit $V_s = A_d(V_+ - V_-) + A_{mc}V_{mc}$, où $V_{mc} = \frac{V_+ + V_-}{2}$ est la tension de mode commun. Idéalement $A_{mc} = 0$. Le **TRMC** $= \frac{A_d}{A_{mc}}$, exprimé en décibels par $20\log\frac{A_d}{A_{mc}}$, mesure sa capacité à rejeter le bruit commun aux deux entrées.`,
             qcm('lmd_srit_l1_elnf_ch4_p2_ex5',
@@ -770,11 +1076,38 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$\log 10^{4} = 4$.`)),
           step(6, 'piege', 'Comparateur', 'Sans contre-réaction : un comparateur',
             r`Piège : sans contre-réaction (ou avec une réaction sur l’entrée $+$), on ne peut plus écrire $V_+ = V_-$. L’AOP amplifie $\varepsilon$ avec son énorme gain et **sature** : $V_s = +V_{\text{sat}}$ si $V_+ > V_-$, $V_s = -V_{\text{sat}}$ sinon. C’est un **comparateur**, base des circuits de détection de seuil.`,
-            qcm('lmd_srit_l1_elnf_ch4_p2_ex6',
-              r`Un AOP est utilisé SANS contre-réaction (en boucle ouverte), avec $\pm V_{\text{sat}} = \pm13\text{ V}$. On applique $V_+ = 2\text{ V}$ et $V_- = 1{,}9\text{ V}$. Quelle est la tension de sortie ?`,
-              [r`$0{,}1\text{ V}$`, r`$+13\text{ V}$`, r`$-13\text{ V}$`, r`$0\text{ V}$`],
-              1, r`$\varepsilon = 2 - 1{,}9 = +0{,}1\text{ V} > 0$ ; multiplié par un gain énorme, la sortie sature à $+V_{\text{sat}} = +13\text{ V}$.`,
-              r`Regarde seulement le signe de $V_+ - V_-$.`)),
+            {
+              id: 'lmd_srit_l1_elnf_ch4_p2_ex6',
+              type: 'fill_words',
+              prompt:
+                'Un AOP sans contre-réaction sature à $\\pm13\\text{ V}$. Avec $V_+ = 2\\text{ V}$ et $V_- = 1{,}9\\text{ V}$, la sortie vaut ___.',
+              options: ['0,1 V', '−13 V', '0 V', '+13 V'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$\\varepsilon = 2 - 1{,}9 = +0{,}1\\text{ V} > 0$ ; multiplié par un gain énorme, la sortie sature à $+V_{\\text{sat}} = +13\\text{ V}$.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : les montages de calcul',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_elnf_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque montage à AOP à ce qu’il réalise.',
+              pairs: [
+                { left: 'Sommateur inverseur', right: 'l’opposé d’une somme de tensions' },
+                { left: 'Soustracteur', right: 'la différence de deux tensions amplifiée' },
+                { left: 'Intégrateur', right: '$-\\dfrac{1}{RC}\\displaystyle\\int V_e\\,dt$' },
+                { left: 'Comparateur', right: 'une sortie égale à $\\pm V_{\\text{sat}}$' },
+              ],
+              explanation:
+                'L’intégrateur a un condensateur dans la boucle de retour ; le comparateur n’a pas de contre-réaction, donc il sature toujours.',
+            },
+          },
         ],
       }),
     ],

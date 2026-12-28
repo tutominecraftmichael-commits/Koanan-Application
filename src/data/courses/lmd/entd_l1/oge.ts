@@ -71,18 +71,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas entreprise et administration : une mairie fournit des services non marchands financés par l’impôt, alors qu’une entreprise vend ses prestations sur un marché.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel critère permet de distinguer fondamentalement une entreprise d’une administration publique ?',
-              options: [
-                'L’utilisation d’ordinateurs et de logiciels de gestion',
-                'L’emploi de personnel salarié soumis à une hiérarchie',
-                'La production de biens ou services marchands vendus sur un marché pour réaliser un profit',
-                'L’existence d’un bâtiment administratif et d’un organigramme',
-              ],
-              correctAnswerIndex: 2,
+                'Une entreprise vend ses produits sur un marché : sa production est dite ___.',
+              options: ['marchande', 'gratuite', 'publique', 'bénévole'],
+              correctAnswerIndex: 0,
               explanation:
-                'Administrations et entreprises emploient du personnel et utilisent des équipements, mais seule l’entreprise produit des biens ou services marchands destinés à être vendus sur un marché dans un but lucratif.',
+                'Une administration rend surtout des services gratuits ou presque. L’entreprise vend pour couvrir ses coûts et faire un profit.',
             },
           },
           {
@@ -97,18 +92,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La rentabilité financière est le carburant de l’entreprise, mais la satisfaction client et la cohésion sociale garantissent sa survie durable.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lorsqu’une entreprise industrielle finance des équipements moins polluants et soutient l’insertion professionnelle des jeunes de sa commune, quelle finalité illustre-t-elle prioritairement ?',
-              options: [
-                'La finalité purement spéculative',
-                'La finalité sociétale',
-                'La finalité comptable de court terme',
-                'La finalité fiscale obligatoire',
-              ],
-              correctAnswerIndex: 1,
+                'Former ses salariés et améliorer leur sécurité répond surtout à la finalité ___ de l’entreprise.',
+              options: ['économique', 'fiscale', 'sociale', 'publicitaire'],
+              correctAnswerIndex: 2,
               explanation:
-                'Au-delà du profit (économique) et de la gestion de son personnel (sociale), l’engagement volontaire pour l’environnement et la communauté locale relève de la finalité sociétale.',
+                '**Sociale** : le personnel. **Économique** : le profit et la survie. **Sociétale** : l’environnement et la communauté.',
             },
           },
           {
@@ -149,18 +139,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les parties prenantes externes (clients, fournisseurs, banques, État, syndicats) influencent directement les décisions et la marge de manœuvre de l’entreprise.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les couples suivants, lequel ne regroupe QUE des parties prenantes externes de l’entreprise ?',
-              options: [
-                'Les cadres et les clients',
-                'Les fournisseurs et les banquiers',
-                'Les actionnaires et les syndicats',
-                'La direction générale et les pouvoirs publics',
-              ],
-              correctAnswerIndex: 1,
+                'Les banques sont des parties prenantes externes de l’entreprise.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Fournisseurs et banquiers sont externes à l’entreprise. Les cadres, les actionnaires et la direction générale sont des parties prenantes internes.',
+                'Comme les clients, les fournisseurs et l’État. Les parties **internes** sont les actionnaires, la direction, les cadres et les salariés.',
             },
           },
           {
@@ -220,6 +205,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Comprimer abusivement les salaires démotive le personnel, augmenter excessivement les prix fait fuir les clients, et supprimer toute rentabilité décourage les investisseurs. L’arbitrage équilibré assure la survie.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Identité économique',
+            stepTitle: 'Retenir : attentes des parties prenantes',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque acteur à ce qu’il attend surtout.',
+              pairs: [
+                { left: 'Actionnaires', right: 'des dividendes' },
+                { left: 'Salariés', right: 'un bon salaire et un emploi stable' },
+                { left: 'Clients', right: 'un produit de qualité au juste prix' },
+                { left: 'État', right: 'le paiement des impôts' },
+              ],
+              explanation:
+                'Le dirigeant doit trouver un équilibre : contenter un seul acteur finit par mettre l’entreprise en danger.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -269,18 +276,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Distingue bien capital fixe (durable, amortissable sur plusieurs années) et capital circulant (consommé en un seul cycle de production).',
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour une société de transport urbain, comment classe-t-on le carburant consommé par les bus et les bus eux-mêmes ?',
-              options: [
-                'Tous deux sont du capital fixe durable',
-                'Le carburant est du capital circulant (consommation intermédiaire) et les bus sont du capital fixe',
-                'Les bus sont du capital circulant et le carburant est du capital humain',
-                'Tous deux sont des extrants finis',
-              ],
-              correctAnswerIndex: 1,
+                'Pour une boulangerie, la farine est du capital ___.',
+              options: ['fixe', 'humain', 'social', 'circulant'],
+              correctAnswerIndex: 3,
               explanation:
-                'Les bus servent durablement sur plusieurs années (capital fixe), alors que le carburant est détruit au cours du trajet (capital circulant / consommation intermédiaire).',
+                'La farine disparaît dans le pain : c’est du capital **circulant**. Le four sert plusieurs années : c’est du capital **fixe**.',
             },
           },
           {
@@ -300,18 +302,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fréquent d’examen : les salaires et les machines neuves ne sont PAS des consommations intermédiaires ! Seuls les biens et services consommés immédiatement (matières, énergie, sous-traitance, transport) sont déduits.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise textile réalise une production de 65 000 000 FCFA. Elle achète du tissu, des colorants et de l’électricité pour 28 000 000 FCFA, verse 15 000 000 FCFA de salaires et achète une machine durable de 10 000 000 FCFA. Quelle est sa Valeur Ajoutée ?',
-              options: [
-                '22 000 000 FCFA',
-                '12 000 000 FCFA',
-                '37 000 000 FCFA',
-                '50 000 000 FCFA',
-              ],
-              correctAnswerIndex: 2,
+                'Une entreprise produit pour 48 millions FCFA et consomme 19 millions FCFA de matières et d’énergie. Sa valeur ajoutée est de ___ millions FCFA.',
+              options: ['29', '67', '19', '48'],
+              correctAnswerIndex: 0,
               explanation:
-                'VA = Production (65 000 000) − Consommations intermédiaires (28 000 000) = 37 000 000 FCFA. Les salaires sont une répartition de la VA et la machine est un investissement (capital fixe), non une consommation intermédiaire.',
+                'VA = production − consommations intermédiaires = 48 − 19 = **29** millions FCFA. On n’enlève pas les salaires : ils sont payés avec la VA.',
             },
           },
           {
@@ -396,18 +393,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un chiffre d’affaires élevé ne garantit jamais la rentabilité : vérifie toujours la marge dégagée après déduction des achats et des frais fixes.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les situations suivantes, laquelle traduit le mieux une entreprise qui vend beaucoup mais perd de l’argent ?',
-              options: [
-                'Chiffre d’affaires de 80 M FCFA, consommations intermédiaires de 30 M FCFA et charges totales de 55 M FCFA',
-                'Chiffre d’affaires de 120 M FCFA, consommations intermédiaires de 95 M FCFA et salaires + frais fixes de 32 M FCFA',
-                'Valeur Ajoutée de 40 M FCFA et charges de personnel de 15 M FCFA',
-                'Production vendue de 50 M FCFA et coût total de 38 M FCFA',
-              ],
+                'Une entreprise dont le chiffre d’affaires est élevé fait forcément un bénéfice.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Dans le second cas, le total des charges vaut 95 + 32 = 127 M FCFA pour 120 M FCFA de ventes, soit une perte nette de 7 M FCFA malgré un CA important.',
+                'Le chiffre d’affaires est l’argent des **ventes**, avant les charges. Si les charges sont plus grandes que les ventes, l’entreprise perd de l’argent.',
             },
           },
           {
@@ -437,6 +429,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'VA = 60 000 000 − 9 000 000 = 51 000 000 FCFA. Taux de VA = (51 / 60) × 100 = 85 %.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Facteurs de production',
+            stepTitle: 'Retenir : partage de la valeur ajoutée',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque bénéficiaire à ce qu’il reçoit.',
+              pairs: [
+                { left: 'Salariés', right: 'salaires' },
+                { left: 'État', right: 'impôts et taxes' },
+                { left: 'Banques', right: 'intérêts' },
+                { left: 'Actionnaires', right: 'dividendes' },
+              ],
+              explanation:
+                'L’entreprise garde aussi une part : c’est l’autofinancement, qui servira à investir.',
             },
           },
         ],
@@ -509,18 +523,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans une copie d’examen, cite toujours les 4 adjectifs du système entreprise : ouvert, finalisé, organisé (structuré) et régulé.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lorsqu’une direction commerciale constate une baisse des ventes de 12 % au trimestre et lance aussitôt une offre promotionnelle ciblée pour corriger l’écart, quel caractère du système illustre-t-elle ?',
-              options: [
-                'Le caractère fermé et statique',
-                'La régulation par boucle de rétroaction',
-                'La dissolution juridique',
-                'L’absence de centre de commande',
-              ],
-              correctAnswerIndex: 1,
+                'L’entreprise mesure un écart et le corrige aussitôt : c’est la ___.',
+              options: ['dissolution', 'spéculation', 'répartition', 'régulation'],
+              correctAnswerIndex: 3,
               explanation:
-                'Détecter un écart par rapport à l’objectif et ajuster l’action pour rétablir l’équilibre définit exactement la régulation d’un système.',
+                'L’information revient vers ceux qui décident : c’est la boucle de rétroaction, comme un climatiseur qui se règle selon la température.',
             },
           },
           {
@@ -564,18 +573,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans quel ordre logique se succèdent les phases fondamentales du cycle d’exploitation d’une entreprise industrielle ?',
-              options: [
-                'Vente → Encaissement → Approvisionnement → Destruction des stocks',
-                'Approvisionnement → Stockage/Production → Commercialisation → Encaissement',
-                'Encaissement → Répartition des dividendes → Achat de machines → Production',
-                'Recrutement → Dissolution → Approvisionnement → Audit',
-              ],
-              correctAnswerIndex: 1,
+                'Dans le cycle d’exploitation, après l’approvisionnement et la production vient la ___.',
+              options: ['dissolution', 'création', 'formation', 'commercialisation'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le cycle d’exploitation suit l’enchaînement : achats d’intrants (approvisionnement), transformation (production/stockage), vente aux clients (commercialisation) et règlement (encaissement).',
+                'On achète, on produit, on **vend**, on encaisse. Puis l’argent encaissé permet d’acheter de nouveau.',
             },
           },
           {
@@ -642,18 +646,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La culture d’entreprise est ambivalente : ciment de cohésion et de performance en période stable, mais source potentielle d’inertie face aux innovations.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch1_p3_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans quelle situation la culture d’entreprise devient-elle un handicap pour l’organisation ?',
-              options: [
-                'Lorsqu’elle favorise la solidarité entre services',
-                'Lorsqu’elle facilite l’accueil des nouveaux recrutés',
-                'Lorsqu’elle crée une inertie et un rejet face à une transformation numérique ou organisationnelle nécessaire',
-                'Lorsqu’elle renforce la fierté d’appartenance des équipes',
-              ],
-              correctAnswerIndex: 2,
+                'Une culture d’entreprise forte peut freiner le changement.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Une culture figée sur des habitudes anciennes génère une résistance au changement qui freine l’adaptation stratégique de l’entreprise.',
+                'Elle unit le personnel, mais on entend parfois : « on a toujours fait comme ça ».',
             },
           },
           {
@@ -683,6 +682,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le projet d’entreprise articule la mission (cap stratégique), les valeurs (repères comportementaux) et les plans d’actions concrets qui traduisent ces ambitions.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Système ouvert et finalisé',
+            stepTitle: 'Retenir : culture d’entreprise',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple à l’élément de culture.',
+              pairs: [
+                { left: 'Le récit du tout premier client', right: 'mythe' },
+                { left: 'Le petit déjeuner du lundi, tous ensemble', right: 'rite' },
+                { left: '« Le client d’abord »', right: 'valeur' },
+                { left: 'Le logo et l’uniforme', right: 'symbole' },
+              ],
+              explanation:
+                'On y ajoute souvent les héros, comme le fondateur, ou les tabous : ce dont on ne parle pas.',
             },
           },
         ],
@@ -759,18 +780,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment classe-t-on une entreprise ivoirienne employant 85 salariés permanents déclarés à la CNPS et réalisant un chiffre d’affaires annuel de 620 millions FCFA ?',
-              options: [
-                'Une micro-entreprise',
-                'Une petite entreprise',
-                'Une moyenne entreprise',
-                'Une grande entreprise',
-              ],
-              correctAnswerIndex: 2,
+                'Dans ce classement, une entreprise de 120 salariés, dont le chiffre d’affaires est de 700 millions FCFA, est une ___ entreprise.',
+              options: ['moyenne', 'petite', 'grande', 'micro-'],
+              correctAnswerIndex: 0,
               explanation:
-                '85 salariés se situe entre 50 et 200 salariés, et 620 M FCFA se situe entre 150 M et 1 milliard FCFA : il s’agit donc d’une moyenne entreprise (ME).',
+                'Une **moyenne** entreprise compte de 50 à 200 salariés et réalise entre 150 millions et 1 milliard FCFA de chiffre d’affaires.',
             },
           },
           {
@@ -813,18 +829,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’effectif est le critère le plus courant, mais la Valeur Ajoutée et le CA corrigent les biais liés à l’automatisation ou au négoce.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi le seul critère du chiffre d’affaires peut-il être trompeur pour comparer la taille réelle d’un grossiste et d’un éditeur de logiciels ?',
-              options: [
-                'Parce que les éditeurs de logiciels ne paient jamais d’impôts',
-                'Parce que le grossiste a un CA gonflé par la revente de marchandises alors que sa Valeur Ajoutée peut être plus faible que celle du logiciel',
-                'Parce que le chiffre d’affaires ne s’exprime jamais en monnaie',
-                'Parce que seul le nombre de bureaux loués mesure la taille économique',
-              ],
+                'Pour comparer la richesse créée par deux entreprises, le chiffre d’affaires suffit.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le négoce génère un CA élevé avec une faible marge de transformation, tandis que le logiciel crée une très forte Valeur Ajoutée avec moins d’achats intermédiaires.',
+                'Un grossiste vend beaucoup, mais il a aussi acheté très cher ce qu’il revend. La **valeur ajoutée** montre mieux la richesse vraiment créée.',
             },
           },
           {
@@ -839,18 +850,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Raisonnement simple : « Extraire/Cultiver » = Primaire ; « Transformer/Construire » = Secondaire ; « Vendre/Servir » = Tertiaire ; « Innover/Digitaliser » = Quaternaire.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quel secteur économique appartient principalement une entreprise spécialisée dans le raffinage du pétrole brut et la fabrication de plastiques ?',
-              options: [
-                'Le secteur primaire',
-                'Le secteur secondaire',
-                'Le secteur tertiaire traditionnel',
-                'Le secteur associatif non marchand',
-              ],
-              correctAnswerIndex: 1,
+                'Une ferme qui élève des poulets appartient au secteur ___.',
+              options: ['primaire', 'secondaire', 'tertiaire', 'associatif'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’extraction du pétrole brut relève du secteur primaire, mais son raffinage et sa transformation industrielle en plastiques relèvent du secteur secondaire.',
+                '**Primaire** : tirer ses produits de la nature. **Secondaire** : transformer. **Tertiaire** : rendre des services.',
             },
           },
           {
@@ -905,6 +911,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Une filière rassemble l’ensemble des maillons successifs et complémentaires (de la matière première brute jusqu’au produit fini distribué) autour d’un même produit.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Micro, PE, ME et GE',
+            stepTitle: 'Retenir : secteurs et filière',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'La pêche au thon', right: 'secteur primaire' },
+                { left: 'La mise en boîte du thon', right: 'secteur secondaire' },
+                { left: 'La vente en supermarché', right: 'secteur tertiaire' },
+                { left: 'De la pêche jusqu’au supermarché', right: 'filière' },
+              ],
+              explanation:
+                'La filière suit un produit du début à la fin : elle traverse donc plusieurs secteurs.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -949,18 +977,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La société crée une personne morale autonome qui sépare (en SARL, SA, SAS) le patrimoine de l’entreprise du patrimoine privé des fondateurs.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le principal risque juridique de l’Entreprise Individuelle (EI) par rapport à une SARL unipersonnelle ?',
-              options: [
-                'L’EI est interdite dans le secteur du commerce',
-                'L’absence de séparation juridique des patrimoines expose les biens personnels de l’entrepreneur aux créanciers professionnels',
-                'L’EI oblige à nommer au moins sept administrateurs',
-                'L’EI interdit d’embaucher des salariés',
-              ],
-              correctAnswerIndex: 1,
+                'Dans une entreprise individuelle, les biens personnels de l’entrepreneur ___ être saisis pour payer les dettes de l’activité.',
+              options: ['ne peuvent jamais', 'doivent toujours', 'peuvent'],
+              correctAnswerIndex: 2,
               explanation:
-                'En Entreprise Individuelle classique, il n’y a pas de personne morale distincte : les patrimoines personnel et professionnel sont confondus (responsabilité illimitée).',
+                'Il n’y a pas de personne morale séparée : les deux patrimoines sont confondus. Une société à responsabilité limitée protège mieux.',
             },
           },
           {
@@ -1014,18 +1037,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds jamais SARL (responsabilité limitée aux apports) et SNC (responsabilité indéfinie et solidaire) : c’est un classique des QCM de droit/OGE !',
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que signifie la responsabilité « indéfinie et solidaire » des associés dans une Société en Nom Collectif (SNC) ?',
-              options: [
-                'Chaque associé ne risque que le montant initial de son apport',
-                'L’État garantit personnellement toutes les pertes de l’entreprise',
-                'Chaque associé répond des dettes de la société sur l’ensemble de son patrimoine personnel et peut être poursuivi pour la totalité',
-                'Les associés n’ont pas le droit de voter en assemblée',
-              ],
-              correctAnswerIndex: 2,
+                'Dans une ___ , chaque associé est responsable de toutes les dettes, même avec ses biens personnels.',
+              options: ['SNC', 'SARL', 'SA', 'SAS'],
+              correctAnswerIndex: 0,
               explanation:
-                'Dans une SNC, l’écran de la personnalité morale ne protège pas le patrimoine privé des associés : ils sont indéfiniment et solidairement responsables du passif.',
+                'C’est la responsabilité **indéfinie et solidaire** de la Société en Nom Collectif. Dans les trois autres, on risque seulement son apport.',
             },
           },
           {
@@ -1040,18 +1058,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Société de capitaux = « 1 action = 1 voix » ; Coopérative = « 1 membre = 1 voix ».',
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle règle de gouvernance caractérise spécifiquement une société coopérative par rapport à une Société Anonyme (SA) ?',
-              options: [
-                'Le droit de vote proportionnel au nombre d’actions détenues',
-                'Le principe démocratique « une personne = une voix » lors des assemblées',
-                'L’obligation d’être cotée à la bourse régionale (BRVM)',
-                'L’interdiction d’avoir plus de deux membres',
-              ],
-              correctAnswerIndex: 1,
+                'Dans une coopérative, chaque membre a une voix, quel que soit l’argent apporté.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Dans une coopérative, le pouvoir est attaché à la personne du coopérateur (« 1 homme = 1 voix ») et non à l’importance du capital détenu.',
+                'La règle est « **une personne = une voix** ». C’est dans une société anonyme que le vote dépend du nombre d’actions.',
             },
           },
           {
@@ -1132,6 +1145,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Sans immatriculation officielle (RCCM, numéro de compte contribuable), une entreprise ne peut ni émettre de factures conformes aux grands groupes/État, ni obtenir facilement un prêt bancaire.',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Personnalité morale',
+            stepTitle: 'Retenir : formes juridiques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque description à la forme qui convient.',
+              pairs: [
+                { left: 'Une seule personne, sans société séparée', right: 'entreprise individuelle' },
+                { left: 'Grande liberté pour rédiger les statuts', right: 'SAS' },
+                { left: 'Capital partagé entre l’État et des privés', right: 'société d’économie mixte' },
+                { left: 'Un Conseil d’Administration représente les actionnaires', right: 'société anonyme' },
+              ],
+              explanation:
+                'On choisit selon le nombre d’associés, le risque accepté et l’argent à réunir.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -1177,18 +1212,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le modèle PESTEL porte exclusivement sur le macro-environnement global, et non sur l’organisation interne de l’entreprise.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quel niveau d’analyse correspond l’outil PESTEL (Politique, Économique, Socioculturel, Technologique, Écologique, Légal) ?',
-              options: [
-                'À l’analyse des compétences internes de chaque salarié',
-                'À l’analyse du macro-environnement global de l’entreprise',
-                'À la répartition comptable de la Valeur Ajoutée',
-                'Au calcul du Besoin en Fonds de Roulement (BFR)',
-              ],
+                'PESTEL étudie le ___ de l’entreprise.',
+              options: ['personnel', 'macro-environnement', 'organigramme', 'service comptable'],
               correctAnswerIndex: 1,
               explanation:
-                'PESTEL recense les six grandes dimensions du macro-environnement global qui génèrent des opportunités ou des menaces externes.',
+                'C’est l’environnement **global** : lois, économie, technologie… Une entreprise seule ne peut pas le changer, elle doit s’y adapter.',
             },
           },
           {
@@ -1203,18 +1233,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Test simple pour ne pas confondre : si l’entreprise peut négocier directement avec l’acteur (client, fournisseur, distributeur), c’est du micro-environnement !',
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les éléments suivants, lesquels composent le micro-environnement immédiat de l’entreprise ?',
-              options: [
-                'Le taux d’inflation national et la démographie du pays',
-                'Les clients, les fournisseurs, les concurrents et les intermédiaires commerciaux',
-                'Les réformes fiscales votées par le Parlement',
-                'Le réchauffement climatique mondial',
-              ],
+                'Le taux d’inflation du pays fait partie du micro-environnement.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le micro-environnement rassemble les acteurs proches (clients, fournisseurs, concurrents, intermédiaires) en interaction directe et quotidienne avec l’entreprise.',
+                'L’inflation appartient au **macro**-environnement. Le micro-environnement, ce sont les acteurs proches : clients, fournisseurs, concurrents, intermédiaires.',
             },
           },
           {
@@ -1281,18 +1306,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Franchise = collaboration entre deux entreprises juridiquement indépendantes : transfert de marque et de savoir-faire contre redevances et respect des normes.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch2_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel avantage stratégique majeur la franchise procure-t-elle au franchiseur ?',
-              options: [
-                'Supprimer toute exigence de qualité sur les produits vendus',
-                'Étendre rapidement son réseau commercial avec les capitaux des franchisés tout en percevant des redevances',
-                'Devenir propriétaire du patrimoine personnel de chaque franchisé',
-                'Éviter de créer une marque ou un savoir-faire reproductible',
-              ],
-              correctAnswerIndex: 1,
+                'Dans une franchise, le franchisé verse au franchiseur des ___ pour utiliser sa marque et son savoir-faire.',
+              options: ['redevances', 'salaires', 'dividendes', 'subventions'],
+              correctAnswerIndex: 0,
               explanation:
-                'La franchise permet au franchiseur d’accélérer son maillage territorial sans financer lui-même chaque nouveau local ni supporter le risque d’exploitation directe.',
+                'Le franchiseur grandit vite sans payer chaque local ; le franchisé profite d’une marque déjà connue.',
             },
           },
           {
@@ -1319,6 +1339,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'L’externalisation (outsourcing) du cloud permet d’éviter d’acheter et maintenir des serveurs coûteux tout en profitant de l’expertise et de la flexibilité du prestataire.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Modèle PESTEL',
+            stepTitle: 'Retenir : stratégies d’entreprise',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la stratégie.',
+              pairs: [
+                { left: 'Ne vendre que des chaussures de sport', right: 'spécialisation' },
+                { left: 'Ajouter un hôtel à une activité de transport', right: 'diversification' },
+                { left: 'Confier son ménage à une autre société', right: 'externalisation' },
+                { left: 'Ouvrir des magasins à sa marque tenus par d’autres', right: 'franchise' },
+              ],
+              explanation:
+                'Se spécialiser rend expert, mais dépendant d’un seul marché. Se diversifier partage le risque, mais disperse les efforts.',
             },
           },
         ],
@@ -1382,18 +1424,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Division horizontale = spécialisation par métier ou tâche ; Division verticale = hiérarchie entre conception/contrôle et exécution.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quoi correspond la « division verticale » du travail dans une organisation ?',
-              options: [
-                'À la séparation entre les tâches de conception/décision au sommet et les tâches d’exécution à la base',
-                'À la création de deux succursales dans deux villes différentes',
-                'Au partage des tâches entre le service marketing et le service informatique au même niveau',
-                'À la pause déjeuner prise simultanément par tous les salariés',
-              ],
-              correctAnswerIndex: 0,
+                'Un ouvrier coupe, un autre coud, un troisième emballe : c’est la division ___ du travail.',
+              options: ['verticale', 'horizontale', 'familiale', 'juridique'],
+              correctAnswerIndex: 1,
               explanation:
-                'La division verticale instaure la ligne hiérarchique en distinguant ceux qui décident et supervisent de ceux qui exécutent.',
+                '**Horizontale** : on partage les tâches d’un même niveau. **Verticale** : certains décident, d’autres exécutent.',
             },
           },
           {
@@ -1408,18 +1445,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un bon organigramme montre la structure formelle officielle, mais n’oublie jamais qu’il existe aussi des relations informelles (affinités, leadership naturel) invisibles sur le schéma !',
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que représente généralement un trait plein reliant verticalement deux postes sur un organigramme ?',
-              options: [
-                'Une simple amitié informelle hors de l’entreprise',
-                'Un lien d’autorité hiérarchique directe entre supérieur et subordonné',
-                'Une relation commerciale avec un client externe',
-                'Un contrat de location de matériel informatique',
-              ],
+                'Dans un organigramme, un trait plein vertical signale deux personnes qui s’entendent bien.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le trait plein vertical symbolise la voie hiérarchique formelle (transmission des ordres du supérieur vers le subordonné et remontée du reporting).',
+                'Il représente un **lien hiérarchique** : l’un donne les instructions, l’autre rend compte.',
             },
           },
           {
@@ -1460,18 +1492,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Procédés = on prescrit le « comment » ; Résultats = on fixe le « quoi/combien » ; Qualifications = on s’appuie sur l’expertise acquise ; Normes = culture partagée.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une direction fixe à ses chefs d’agences commerciales un objectif de 50 nouveaux clients par trimestre en leur laissant toute liberté sur les méthodes de prospection. De quel mécanisme de Mintzberg s’agit-il ?',
-              options: [
-                'Standardisation des procédés de travail',
-                'Standardisation des résultats',
-                'Ajustement mutuel informel',
-                'Supervision directe pas à pas',
-              ],
-              correctAnswerIndex: 1,
+                'Une chaîne de restaurants impose les mêmes gestes, écrits dans un guide, à tous ses cuisiniers. C’est la standardisation des ___.',
+              options: ['résultats', 'qualifications', 'normes', 'procédés'],
+              correctAnswerIndex: 3,
               explanation:
-                'Lorsqu’on impose la performance finale attendue sans dicter la procédure détaillée pour y parvenir, on pratique la standardisation des résultats.',
+                'On fixe **comment** faire. Quand on fixe seulement le résultat à atteindre, c’est la standardisation des résultats.',
             },
           },
           {
@@ -1526,6 +1553,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Si chaque chef n’encadre que très peu de personnes, il faut multiplier les échelons intermédiaires, ce qui allonge la pyramide et ralentit la circulation de l’information.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Spécialisation horizontale et verticale',
+            stepTitle: 'Retenir : mécanismes de Mintzberg',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au mécanisme de coordination.',
+              pairs: [
+                { left: 'Deux collègues s’arrangent en discutant.', right: 'ajustement mutuel' },
+                { left: 'Un chef surveille et corrige le travail.', right: 'supervision directe' },
+                { left: '« Vingt ventes par mois, à ta façon. »', right: 'standardisation des résultats' },
+                { left: 'On recrute des chirurgiens diplômés.', right: 'standardisation des qualifications' },
+              ],
+              explanation:
+                'Plus l’entreprise grandit, moins l’ajustement mutuel suffit : on ajoute des chefs, puis des règles.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -1570,18 +1619,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Structure hiérarchique (Fayol) = un seul chef par subordonné (unité de commandement), garantissant clarté mais risquant la rigidité.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel principe fondamental caractérise la structure hiérarchique théorisée par Henri Fayol ?',
-              options: [
-                'La multiplicité des chefs spécialisés pour chaque ouvrier',
-                'L’unité de commandement : chaque subordonné ne dépend que d’un seul supérieur',
-                'L’absence totale de direction générale',
-                'La rotation aléatoire des postes chaque matin',
-              ],
-              correctAnswerIndex: 1,
+                '« Un seul chef par salarié » est le principe de l’unité de ___.',
+              options: ['production', 'mesure', 'compte', 'commandement'],
+              correctAnswerIndex: 3,
               explanation:
-                'La structure hiérarchique garantit qu’aucun salarié ne reçoive d’instructions contradictoires grâce à l’unité de commandement.',
+                'C’est la règle de Fayol, base de la structure **hiérarchique**. Elle évite les ordres contraires.',
             },
           },
           {
@@ -1622,18 +1666,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique : « Line » = pouvoir de commander en ligne directe ; « Staff » = conseil d’état-major sans ordre direct sur les opérateurs.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans une structure hiérarchico-fonctionnelle (Staff & Line), quel est le rôle exact d’un service « Staff » comme le service juridique rattaché à la direction générale ?',
-              options: [
-                'Donner directement des ordres disciplinaires aux ouvriers de production',
-                'Conseiller, étudier et éclairer les décideurs hiérarchiques sans exercer d’autorité de commandement direct',
-                'Remplacer les clients dans l’acte d’achat',
-                'Supprimer les chefs d’équipe opérationnels',
-              ],
+                'Dans une structure « Staff and Line », le service juridique (Staff) donne des ordres aux ouvriers.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le Staff apporte une expertise de conseil et d’aide à la décision, tandis que le pouvoir de commandement reste exclusivement entre les mains de la ligne hiérarchique (Line).',
+                'Le **Staff** conseille et étudie. Seule la **ligne hiérarchique** (Line) commande.',
             },
           },
           {
@@ -1701,18 +1740,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Structure matricielle = croisement d’une ligne fonctionnelle (métier) et d’une ligne opérationnelle (projet/produit) ; puissante mais génératrice de conflits de priorités si mal arbitrée.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le principal point de vigilance managérial d’une structure matricielle ?',
-              options: [
-                'L’impossibilité de travailler en équipe pluridisciplinaire',
-                'La rupture de l’unité de commandement (double subordination pouvant créer des conflits de priorités)',
-                'L’absence de tout responsable fonctionnel',
-                'L’obligation de vendre un seul produit identique pendant 50 ans',
-              ],
-              correctAnswerIndex: 1,
+                'Un ingénieur dépend à la fois du chef informatique et du chef de projet. Il travaille dans une structure ___.',
+              options: ['hiérarchique', 'divisionnelle', 'matricielle', 'artisanale'],
+              correctAnswerIndex: 2,
               explanation:
-                'Chaque salarié répondant à la fois à son chef métier et à son chef de projet, la structure matricielle exige une excellente communication pour éviter les conflits d’autorité.',
+                'Son avantage : partager les compétences entre les projets. Son risque : deux chefs, donc des priorités qui se heurtent.',
             },
           },
           {
@@ -1765,6 +1799,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'L’entreprise en réseau combine une structure centrale agile et des partenariats externes durables pour produire, livrer ou innover rapidement.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Structure hiérarchique',
+            stepTitle: 'Retenir : types de structures',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque description à la structure.',
+              pairs: [
+                { left: 'Un service par métier : finance, production, ventes', right: 'fonctionnelle' },
+                { left: 'Une division par produit ou par région', right: 'divisionnelle' },
+                { left: 'Un centre léger entouré de partenaires', right: 'en réseau' },
+                { left: 'Un seul chef à chaque niveau', right: 'hiérarchique' },
+              ],
+              explanation:
+                'Pour Chandler, la structure suit la stratégie : si l’entreprise se diversifie, elle doit changer d’organisation.',
             },
           },
         ],
@@ -1837,18 +1893,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Parmi les décisions suivantes prises dans une entreprise de télécoms, laquelle est une décision STRATÉGIQUE ?',
-              options: [
-                'Accorder trois jours de congé exceptionnel à un technicien',
-                'Commander 200 ramettes de papier pour le siège',
-                'Investir plusieurs milliards FCFA pour acquérir une licence 5G et entrer sur le marché d’un pays voisin',
-                'Fixer les horaires de pause de l’équipe d’accueil pour la semaine',
-              ],
-              correctAnswerIndex: 2,
+                'Choisir le fournisseur de papier de la semaine est une décision ___.',
+              options: ['opérationnelle', 'stratégique', 'tactique', 'irréversible'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’acquisition d’une licence 5G et l’expansion internationale engagent l’entreprise à long terme avec un risque financier majeur et difficilement réversible : c’est une décision stratégique.',
+                '**Stratégique** : long terme et risque élevé. **Tactique** : moyen terme. **Opérationnelle** : tous les jours et facile à corriger.',
             },
           },
           {
@@ -1863,18 +1914,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Centralisation = cohérence maximale mais risque de lenteur ; Décentralisation = réactivité et responsabilisation mais nécessité d’un contrôle de gestion solide.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’avantage principal de la décentralisation des décisions dans un réseau multi-sites ?',
-              options: [
-                'Supprimer tout besoin de reporting financier',
-                'Accélérer la réactivité face aux spécificités locales et responsabiliser les équipes de terrain',
-                'Empêcher les directeurs d’agence de prendre la moindre initiative',
-                'Réduire l’entreprise à un seul dirigeant qui signe chaque facture',
-              ],
+                'Une entreprise laisse chaque agence fixer ses horaires et ses promotions : elle est ___.',
+              options: ['centralisée', 'décentralisée', 'individuelle', 'dissoute'],
               correctAnswerIndex: 1,
               explanation:
-                'La décentralisation rapproche la décision du terrain, ce qui améliore la rapidité de réponse aux clients et renforce la motivation des responsables locaux.',
+                'La décision se prend près du terrain, donc plus vite. Il faut en échange un bon suivi, pour garder une ligne commune.',
             },
           },
           {
@@ -1889,18 +1935,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : déléguer une tâche sans donner les moyens ni l’autorité de décider voue le collaborateur à l’échec (et reste une faute du manager) !',
             exercise: {
               id: 'lmd_entd_l1_oge_ch3_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lorsqu’un directeur délègue une mission importante à un cadre de son équipe, qui demeure responsable en dernier ressort du résultat vis-à-vis de la direction générale ?',
-              options: [
-                'Uniquement les clients externes',
-                'Le directeur qui a délégué reste responsable en dernier ressort, même s’il doit suivre et accompagner son cadre',
-                'Aucun des deux : la responsabilité disparaît par la délégation',
-                'Le service comptable exclusivement',
-              ],
-              correctAnswerIndex: 1,
+                'Un directeur qui délègue une mission reste responsable de son résultat.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'On peut déléguer l’exécution et une autorité d’action, mais le supérieur conserve toujours la responsabilité ultime du résultat global et du contrôle.',
+                'Il délègue l’**exécution** et une partie du pouvoir, mais il rend toujours des comptes à la direction générale.',
             },
           },
           {
@@ -1979,6 +2020,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La DPPO associe les collaborateurs à la fixation de leurs objectifs mesurables, leur accorde l’autonomie d’exécution et fonde le suivi sur les résultats.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Typologie d’Igor Ansoff',
+            stepTitle: 'Retenir : styles de Likert',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque comportement au style de direction.',
+              pairs: [
+                { left: 'Il ordonne et menace.', right: 'autoritaire exploiteur' },
+                { left: 'Il ordonne, mais avec bienveillance.', right: 'autoritaire paternaliste' },
+                { left: 'Il écoute les avis, puis décide seul.', right: 'consultatif' },
+                { left: 'Il décide avec son équipe.', right: 'participatif' },
+              ],
+              explanation:
+                'Aucun style ne convient à toutes les situations : dans l’urgence, on décide vite ; pour innover, on associe l’équipe.',
             },
           },
         ],
@@ -2069,18 +2132,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne réduis pas la fonction Production aux seules usines : dans une société de services numériques, « produire » consiste à développer, tester et héberger les logiciels !',
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quels sont les trois impératifs permanents que cherche à concilier la fonction Production ?',
-              options: [
-                'Publicité, fiscalité et dividendes',
-                'Qualité, maîtrise des coûts et respect des délais',
-                'Recrutement, syndicats et bilans juridiques',
-                'Emprunt bancaire, leasing et bourse',
-              ],
-              correctAnswerIndex: 1,
+                'La fonction production cherche un équilibre entre la qualité, le coût et le ___.',
+              options: ['délai', 'logo', 'capital', 'syndicat'],
+              correctAnswerIndex: 0,
               explanation:
-                'La performance productive repose sur le triptyque Qualité – Coût – Délai (QCD) : livrer un produit conforme, au coût le plus compétitif et dans les temps promis.',
+                'On retient les lettres **QCD** : qualité, coût, délai. Aller trop vite peut nuire à la qualité ; trop de qualité peut coûter trop cher.',
             },
           },
           {
@@ -2095,18 +2153,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La bonne gestion des stocks maintient un niveau juste suffisant pour éviter les ruptures tout en libérant un maximum de trésorerie.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi le surstockage excessif constitue-t-il un danger financier pour une entreprise de distribution informatique ?',
-              options: [
-                'Parce qu’il augmente les ventes trop rapidement',
-                'Parce qu’il immobilise la trésorerie et expose les produits à l’obsolescence technologique et aux coûts de stockage',
-                'Parce qu’il supprime automatiquement les impôts',
-                'Parce qu’il oblige les clients à payer plus cher',
-              ],
+                'Plus une boutique d’ordinateurs a de stock, plus elle est en bonne santé.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Un stock dormant consomme du cash (augmente le BFR), coûte cher en entreposage et perd rapidement de la valeur (obsolescence ou péremption).',
+                'Trop de stock **bloque de l’argent**, coûte en stockage, et les appareils vieillissent. Trop peu de stock fait perdre des ventes.',
             },
           },
           {
@@ -2147,18 +2200,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La GPEC permet d’anticiper les écarts entre les compétences actuelles de l’entreprise et ses besoins stratégiques futurs.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’objectif principal de la GPEC (Gestion Prévisionnelle des Emplois et des Compétences) ?',
-              options: [
-                'Calculer uniquement les intérêts bancaires sur 10 ans',
-                'Anticiper l’évolution des métiers et adapter les compétences du personnel aux besoins futurs de l’entreprise',
-                'Remplacer tous les salariés par des prestataires externes chaque mois',
-                'Supprimer les entretiens annuels et la formation continue',
-              ],
+                'Prévoir les métiers et les compétences dont l’entreprise aura besoin dans quelques années s’appelle la ___.',
+              options: ['BFR', 'GPEC', 'TVA', 'CAF'],
               correctAnswerIndex: 1,
               explanation:
-                'La GPEC aligne à moyen terme le capital humain sur la stratégie (plans de formation, reconversion, recrutements ciblés) face aux mutations technologiques et de marché.',
+                'GPEC : gestion prévisionnelle des emplois et des compétences. Elle évite de devoir licencier ou recruter dans l’urgence.',
             },
           },
           {
@@ -2185,6 +2233,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Dans le modèle de Porter, l’infrastructure, les RH, le développement technologique et les approvisionnements sont des fonctions de soutien transversales.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Pilotage global',
+            stepTitle: 'Retenir : fonctions de l’entreprise',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque tâche à la fonction qui s’en occupe.',
+              pairs: [
+                { left: 'Fixer la stratégie globale', right: 'direction générale' },
+                { left: 'Fabriquer les produits à temps', right: 'production' },
+                { left: 'Négocier avec les clients', right: 'commerciale' },
+                { left: 'Organiser les formations', right: 'ressources humaines' },
+              ],
+              explanation:
+                'Dans la chaîne de valeur de Porter, les ressources humaines sont une activité de **soutien** ; la production et la vente sont des activités principales.',
             },
           },
         ],
@@ -2231,18 +2301,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'On peut être rentable comptablement mais illiquide en trésorerie : la liquidité assure la survie à court terme, la solvabilité et la rentabilité assurent la solidité à long terme.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle notion financière désigne précisément la capacité de l’entreprise à faire face à ses dépenses et dettes exigibles immédiatement grâce à ses disponibilités ?',
-              options: [
-                'La liquidité',
-                'La notoriété de marque',
-                'L’organigramme matriciel',
-                'La segmentation marketing',
-              ],
-              correctAnswerIndex: 0,
+                'Pouvoir payer dès aujourd’hui ce que l’on doit aujourd’hui, c’est la ___.',
+              options: ['rentabilité', 'liquidité', 'notoriété', 'productivité'],
+              correctAnswerIndex: 1,
               explanation:
-                'La liquidité mesure la capacité à honorer les engagements financiers à très court terme (trésorerie disponible). La solvabilité porte sur l’ensemble du passif à terme.',
+                '**Liquidité** : payer tout de suite. **Solvabilité** : pouvoir rembourser toutes ses dettes. **Rentabilité** : gagner de l’argent avec ses capitaux.',
             },
           },
           {
@@ -2260,18 +2325,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une PME affiche un Fonds de Roulement Net Global (FRNG) de 15 000 000 FCFA et un Besoin en Fonds de Roulement (BFR) de 21 000 000 FCFA. Quelle est sa Trésorerie Nette ?',
-              options: [
-                '+36 000 000 FCFA (excédent large)',
-                '+6 000 000 FCFA',
-                '−6 000 000 FCFA (déficit de trésorerie)',
-                '0 FCFA',
-              ],
-              correctAnswerIndex: 2,
+                'Le fonds de roulement est de 18 millions FCFA et le besoin en fonds de roulement de 11 millions FCFA. La trésorerie nette est de ___ millions FCFA.',
+              options: ['7', '29', '−7', '11'],
+              correctAnswerIndex: 0,
               explanation:
-                'TN = FRNG − BFR = 15 000 000 − 21 000 000 = −6 000 000 FCFA. Le BFR excédant le FRNG, l’entreprise doit recourir à des concours bancaires courants (découvert).',
+                'Trésorerie nette = FRNG − BFR = 18 − 11 = **7** millions FCFA. Elle est positive : l’entreprise a de l’argent disponible.',
             },
           },
           {
@@ -2324,18 +2384,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel mode de financement est le PLUS risqué et inadapté pour financer la construction d’un entrepôt amortissable sur 15 ans ?',
-              options: [
-                'Un emprunt bancaire à long terme',
-                'Un découvert bancaire à très court terme',
-                'Une augmentation de capital',
-                'Un crédit-bail immobilier',
-              ],
+                'Un découvert bancaire est un bon moyen de financer un bâtiment qui servira vingt ans.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Financer un actif immobilier durable (15 ans) par un découvert bancaire révocable à tout moment et très coûteux viole la règle d’équilibre financier.',
+                'Un bien durable se finance avec de l’argent **durable** : emprunt long, capital ou crédit-bail. La banque peut couper un découvert à tout moment.',
             },
           },
           {
@@ -2445,6 +2500,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'L’affacturage (factoring) transforme immédiatement des créances clients à terme en trésorerie disponible tout en externalisant leur gestion et parfois la garantie contre l’impayé.',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Rentabilité, Solvabilité, Liquidité',
+            stepTitle: 'Retenir : modes de financement',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque description au financement.',
+              pairs: [
+                { left: 'Louer une machine, avec option d’achat', right: 'crédit-bail' },
+                { left: 'Vendre ses factures pour être payé tout de suite', right: 'affacturage' },
+                { left: 'Utiliser ses propres bénéfices', right: 'autofinancement' },
+                { left: 'Faire entrer de nouveaux associés', right: 'augmentation de capital' },
+              ],
+              explanation:
+                'L’autofinancement garde l’indépendance. L’augmentation de capital apporte de l’argent sans dette, mais on partage le pouvoir.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -2489,18 +2566,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un SI performant transforme la donnée brute en information décisionnelle fiable grâce au cycle : Collecter → Stocker → Traiter → Diffuser.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle affirmation décrit le plus exactement un Système d’Information (SI) d’entreprise ?',
-              options: [
-                'Uniquement le parc physique d’imprimantes et de câbles réseau',
-                'L’ensemble organisé des ressources humaines, matérielles, logicielles et des données permettant de collecter, stocker, traiter et diffuser l’information',
-                'Une simple page publicitaire sur un réseau social',
-                'Le règlement disciplinaire des pauses déjeuner',
-              ],
-              correctAnswerIndex: 1,
+                'Collecter, stocker, traiter et ___ l’information : ce sont les quatre fonctions d’un système d’information.',
+              options: ['vendre', 'détruire', 'imprimer', 'diffuser'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le SI englobe technologie, données, procédures et acteurs humains pour capter, mémoriser, traiter et distribuer l’information utile au pilotage.',
+                'Le système d’information comprend aussi les **personnes** et les procédures, pas seulement les ordinateurs.',
             },
           },
           {
@@ -2515,18 +2587,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention à l’échec classique des projets ERP : déployer un ERP sans former les équipes ni adapter les procédures métier provoque rejet et contournements sur Excel !',
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel est le principal bénéfice de la mise en place d’un ERP (Progiciel de Gestion Intégré) dans une entreprise ?',
-              options: [
-                'Isoler totalement la comptabilité du service commercial',
-                'Unifier les différentes fonctions autour d’une base de données unique en temps réel, en supprimant les doubles saisies',
-                'Remplacer tous les clients par des robots automatiques',
-                'Empêcher la direction de consulter les stocks',
-              ],
+                'Avec un ERP, chaque service garde son propre fichier séparé des autres.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’ERP intègre l’ensemble des processus de gestion sur une base de données commune, assurant cohérence, rapidité d’information et élimination des ressaisies manuelles.',
+                'Un ERP relie tous les services à **une seule base de données** : une vente met à jour le stock et la comptabilité, sans double saisie.',
             },
           },
           {
@@ -2541,18 +2608,13 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'E-commerce = transaction commerciale en ligne ; E-business = digitalisation globale des processus internes et externes de l’entreprise.',
             exercise: {
               id: 'lmd_entd_l1_oge_ch4_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une plateforme numérique qui permet exclusivement à des grossistes et fabricants de vendre leurs stocks en gros à des supermarchés et hôtels relève de quel modèle ?',
-              options: [
-                'C2C (Consumer to Consumer)',
-                'B2B (Business to Business)',
-                'Administration non marchande',
-                'Coopérative fermée sans facturation',
-              ],
+                'Un étudiant revend son ancien téléphone à un autre étudiant sur une application : c’est du ___.',
+              options: ['B2B', 'C2C', 'B2C', 'B2A'],
               correctAnswerIndex: 1,
               explanation:
-                'Les échanges commerciaux numériques réalisés entre entreprises professionnelles (fournisseurs, grossistes, distributeurs) relèvent du modèle B2B.',
+                'C = consommateur, B = entreprise. **B2B** : entre entreprises. **B2C** : d’une entreprise vers un particulier.',
             },
           },
           {
@@ -2631,6 +2693,28 @@ export const OGE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Les outils décisionnels (BI) consolident les données issues de l’ERP et des canaux digitaux en indicateurs clairs pour piloter la performance et corriger les écarts.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Collecte, stockage, traitement, diffusion',
+            stepTitle: 'Retenir : sécurité et contrôle',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_oge_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au principe concerné.',
+              pairs: [
+                { left: 'Un inconnu lit les salaires de tous.', right: 'confidentialité atteinte' },
+                { left: 'Un pirate modifie le montant d’un virement.', right: 'intégrité atteinte' },
+                { left: 'Le site est en panne toute la journée.', right: 'disponibilité atteinte' },
+                { left: 'L’un valide la facture, l’autre la paie.', right: 'séparation des tâches' },
+              ],
+              explanation:
+                'Confidentialité, intégrité, disponibilité : les trois piliers de la sécurité. La séparation des tâches évite les fraudes.',
             },
           },
         ],

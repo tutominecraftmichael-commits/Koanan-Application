@@ -146,11 +146,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`La dérivée de $\frac{t^2}{2}$ est $t$.`)),
           step(2, 'propriete', 'Régulier', 'Points réguliers et points singuliers',
             r`Un point $M(t_0)$ est **régulier** si $\gamma'(t_0) \ne \vec 0$ ; la tangente est alors dirigée par $\gamma'(t_0)$. Si $\gamma'(t_0) = \vec 0$, le point est **singulier** (il peut y avoir un rebroussement). Un arc est régulier si tous ses points le sont.`,
-            qcm('lmd_srit_l1_geod_ch1_p1_ex2',
-              r`On considère l’arc $\gamma(t) = (t^2, t^3)$ pour $t \in \mathbb R$. Pour quelle valeur de $t$ le point $M(t)$ est-il singulier ?`,
-              [r`$t = 1$`, r`$t = -1$`, r`$t = 0$`, 'Aucune, l’arc est régulier'],
-              2, r`$\gamma'(t) = (2t, 3t^2)$ s’annule seulement pour $t = 0$ : le point $M(0) = (0, 0)$ est singulier (c’est un point de rebroussement).`,
-              r`Cherche quand les deux coordonnées de $\gamma'(t)$ sont nulles en même temps.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p1_ex2',
+              type: 'true_false',
+              prompt:
+                'L’arc $\\gamma(t) = (t^2, t^3)$, pour $t \\in \\mathbb R$, a un seul point singulier.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$\\gamma\'(t) = (2t, 3t^2)$ s’annule seulement pour $t = 0$ : le point $M(0) = (0, 0)$ est singulier (c’est un point de rebroussement).',
+            }),
           step(3, 'methode', 'Vitesse', 'La vitesse de parcours',
             r`La **vitesse** est la norme du vecteur dérivé : $v(t) = \sqrt{x'(t)^2 + y'(t)^2}$. Pour un cercle $\gamma(t) = (R\cos t, R\sin t)$, on trouve $v(t) = R$ : le cercle est parcouru à vitesse constante.`,
             qcm('lmd_srit_l1_geod_ch1_p1_ex3',
@@ -160,19 +165,29 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Utilise $\sin^2 t + \cos^2 t = 1$.`)),
           step(4, 'methode', 'Longueur', 'Calculer la longueur d’un arc',
             r`La longueur de l’arc entre $t = a$ et $t = b$ vaut $L = \int_a^b \|\gamma'(t)\|\,dt$. Méthode : (1) dérive ; (2) calcule la norme et simplifie ; (3) intègre.`,
-            qcm('lmd_srit_l1_geod_ch1_p1_ex4',
-              r`Quelle est la longueur de l’arc $\gamma(t) = (4\cos t, 4\sin t)$ pour $t \in \left[0, \frac{\pi}{2}\right]$ ?`,
-              [r`$2\pi$`, r`$4\pi$`, r`$8\pi$`, r`$\frac{\pi}{2}$`],
-              0, r`La vitesse vaut $4$, donc $L = \int_0^{\pi/2} 4\,dt = 4\times\frac{\pi}{2} = 2\pi$ (un quart du périmètre $8\pi$).`,
-              'La vitesse est constante : longueur = vitesse × durée.'),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p1_ex4',
+              type: 'fill_words',
+              prompt:
+                'L’arc $\\gamma(t) = (4\\cos t, 4\\sin t)$, pour $t \\in \\left[0, \\frac{\\pi}{2}\\right]$, a pour longueur ___.',
+              options: ['$4\\pi$', '$2\\pi$', '$8\\pi$', '$\\frac{\\pi}{2}$'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La vitesse vaut $4$, donc $L = \\int_0^{\\pi/2} 4\\,dt = 4\\times\\frac{\\pi}{2} = 2\\pi$ (un quart du périmètre $8\\pi$).',
+            },
             { formula: { name: 'Longueur', formula: r`L = \int_a^b \|\gamma'(t)\|\,dt` } }),
           step(5, 'exemple', 'Segment', 'La longueur d’un segment paramétré',
             r`La droite $\gamma(t) = (1 + 2t, -1 + t)$ a pour vecteur dérivé $(2, 1)$, constant : elle est parcourue à la vitesse $\sqrt{2^2 + 1^2} = \sqrt5$. Sur $[0, T]$, la longueur parcourue est $\sqrt5\,T$.`,
-            qcm('lmd_srit_l1_geod_ch1_p1_ex5',
-              r`Quelle est la longueur de l’arc $\gamma(t) = (1 + 2t, -1 + t)$ pour $t \in [0, 3]$ ?`,
-              [r`$3$`, r`$9$`, r`$3\sqrt5$`, r`$\sqrt{15}$`],
-              2, r`$\|\gamma'(t)\| = \|(2, 1)\| = \sqrt5$, donc $L = \int_0^3\sqrt5\,dt = 3\sqrt5$.`,
-              'La vitesse est constante.')),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'L’arc $\\gamma(t) = (1 + 2t, -1 + t)$, pour $t \\in [0, 3]$, a pour longueur ___.',
+              options: ['$3$', '$3\\sqrt5$', '$9$', '$\\sqrt{15}$'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\|\\gamma\'(t)\\| = \\|(2, 1)\\| = \\sqrt5$, donc $L = \\int_0^3\\sqrt5\\,dt = 3\\sqrt5$.',
+            }),
           step(6, 'piege', 'Graphe', 'Ne pas oublier le 1 sous la racine',
             r`Piège : pour une courbe $y = f(x)$, on prend $\gamma(x) = (x, f(x))$ et $\|\gamma'(x)\| = \sqrt{1 + f'(x)^2}$. Le « $1$ » vient de la dérivée de $x$ ; l’oublier donne un résultat faux.`,
             qcm('lmd_srit_l1_geod_ch1_p1_ex6',
@@ -180,6 +195,28 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$\frac{14}{3}$`, r`$3$`, r`$2\sqrt3$`, r`$\frac{16}{3}$`],
               0, r`$f'(x) = \sqrt x$, donc $\sqrt{1 + f'(x)^2} = \sqrt{1 + x}$ et $L = \left[\frac23(1 + x)^{3/2}\right]_0^3 = \frac23(8 - 1) = \frac{14}{3}$.`,
               r`$(1 + 3)^{3/2} = 4^{3/2} = 8$.`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les arcs paramétrés',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_geod_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque notion sur un arc $\\gamma$ à sa définition.',
+              pairs: [
+                { left: 'Vitesse', right: '$\\|\\gamma\'(t)\\|$' },
+                { left: 'Point régulier', right: '$\\gamma\'(t) \\neq \\vec 0$' },
+                { left: 'Longueur entre $a$ et $b$', right: '$\\int_a^b \\|\\gamma\'(t)\\|\\,dt$' },
+                { left: 'Longueur de $y = f(x)$', right: '$\\int_a^b \\sqrt{1 + f\'(x)^2}\\,dx$' },
+              ],
+              explanation:
+                'La longueur est l’intégrale de la vitesse. Pour $y = f(x)$, on prend $\\gamma(x) = (x, f(x))$, dont la vitesse vaut $\\sqrt{1 + f\'(x)^2}$.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -220,11 +257,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Regarde le signe de la dérivée.')),
           step(3, 'methode', 'Droite', 'Abscisse curviligne d’une droite',
             r`Pour la droite $\gamma(t) = (1 + 2t, -1 + t)$, la vitesse est constante, égale à $\sqrt5$. Avec l’origine en $t = 0$ : $s(t) = \sqrt5\,t$, donc $t = \frac{s}{\sqrt5}$ et $\tilde\gamma(s) = \left(1 + \frac{2s}{\sqrt5}, -1 + \frac{s}{\sqrt5}\right)$.`,
-            qcm('lmd_srit_l1_geod_ch1_p2_ex3',
-              r`Quelle est l’abscisse curviligne $s(t)$ de la droite $\gamma(t) = (3 - 4t, 2 + 3t)$, avec l’origine en $t = 0$ ?`,
-              [r`$s(t) = 7t$`, r`$s(t) = 5t$`, r`$s(t) = -t$`, r`$s(t) = \sqrt7\,t$`],
-              1, r`$\|\gamma'(t)\| = \|(-4, 3)\| = \sqrt{16 + 9} = 5$, donc $s(t) = \int_0^t 5\,du = 5t$.`,
-              r`Calcule $\sqrt{(-4)^2 + 3^2}$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p2_ex3',
+              type: 'fill_words',
+              prompt:
+                'La droite $\\gamma(t) = (3 - 4t, 2 + 3t)$, avec l’origine en $t = 0$, a pour abscisse curviligne $s(t) =$ ___.',
+              options: ['$7t$', '$5t$', '$-t$', '$\\sqrt7\\,t$'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\|\\gamma\'(t)\\| = \\|(-4, 3)\\| = \\sqrt{16 + 9} = 5$, donc $s(t) = \\int_0^t 5\\,du = 5t$.',
+            }),
           step(4, 'exemple', 'Cercle', 'Le cercle paramétré par s',
             r`Pour le cercle de rayon $R$ : $s(t) = Rt$, donc $t = \frac{s}{R}$ et $\tilde\gamma(s) = \left(R\cos\frac{s}{R}, R\sin\frac{s}{R}\right)$. La valeur $s(2\pi) = 2\pi R$ est le périmètre du cercle.`,
             qcm('lmd_srit_l1_geod_ch1_p2_ex4',
@@ -234,18 +276,50 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Exprime $t$ en fonction de $s$.`)),
           step(5, 'methode', 'Hélice', 'Abscisse curviligne d’une hélice',
             r`Pour l’hélice $\gamma(t) = (a\cos t, a\sin t, bt)$ : $\gamma'(t) = (-a\sin t, a\cos t, b)$, de norme constante $\sqrt{a^2 + b^2}$. D’où $s(t) = \sqrt{a^2 + b^2}\;t$.`,
-            qcm('lmd_srit_l1_geod_ch1_p2_ex5',
-              r`On considère l’hélice $\gamma(t) = (3\cos t, 3\sin t, 4t)$. Quelle est son abscisse curviligne, avec l’origine en $t = 0$ ?`,
-              [r`$s(t) = 7t$`, r`$s(t) = 5t$`, r`$s(t) = 25t$`, r`$s(t) = 3t$`],
-              1, r`$\|\gamma'(t)\| = \sqrt{9\sin^2 t + 9\cos^2 t + 16} = \sqrt{25} = 5$, donc $s(t) = 5t$.`,
-              r`$\sqrt{a^2 + b^2}$ avec $a = 3$ et $b = 4$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p2_ex5',
+              type: 'fill_words',
+              prompt:
+                'L’hélice $\\gamma(t) = (3\\cos t, 3\\sin t, 4t)$, avec l’origine en $t = 0$, a pour abscisse curviligne $s(t) =$ ___.',
+              options: ['$7t$', '$25t$', '$3t$', '$5t$'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$\\|\\gamma\'(t)\\| = \\sqrt{9\\sin^2 t + 9\\cos^2 t + 16} = \\sqrt{25} = 5$, donc $s(t) = 5t$.',
+            }),
           step(6, 'piege', 'Paramétrage normal', 'Paramétrage normal = vitesse 1',
             r`Piège : un paramétrage n’est **normal** que si sa vitesse vaut exactement 1 en tout point. Le cercle unité $(\cos 2t, \sin 2t)$ décrit bien le cercle de rayon 1, mais il est parcouru à la vitesse 2 : ce n’est pas un paramétrage normal.`,
-            qcm('lmd_srit_l1_geod_ch1_p2_ex6',
-              r`Le paramétrage $\gamma(t) = (\cos 2t, \sin 2t)$ du cercle unité est-il un paramétrage normal ?`,
-              ['Oui, car c’est le cercle de rayon 1', 'Non, car sa vitesse vaut 2', 'Oui, car sa vitesse est constante', 'Non, car il a des points singuliers'],
-              1, r`$\gamma'(t) = (-2\sin 2t, 2\cos 2t)$ a pour norme $2$, pas $1$ : ce paramétrage n’est pas normal (le paramétrage normal est $(\cos s, \sin s)$).`,
-              'Calcule la norme de la dérivée.')),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'Le paramétrage $\\gamma(t) = (\\cos 2t, \\sin 2t)$ du cercle unité est normal, car sa vitesse est constante.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\gamma\'(t) = (-2\\sin 2t, 2\\cos 2t)$ a pour norme $2$, pas $1$ : ce paramétrage n’est pas normal (le paramétrage normal est $(\\cos s, \\sin s)$).',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : l’abscisse curviligne',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_geod_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque notion à ce qui la décrit.',
+              pairs: [
+                { left: 'Abscisse curviligne $s(t)$', right: '$\\int_{t_0}^{t} \\|\\gamma\'(u)\\|\\,du$' },
+                { left: 'Dérivée $s\'(t)$', right: 'la vitesse $\\|\\gamma\'(t)\\|$' },
+                { left: 'Paramétrage normal', right: 'vitesse égale à $1$ partout' },
+                { left: 'Cercle de rayon $R$, origine en $t = 0$', right: '$s(t) = Rt$' },
+              ],
+              explanation:
+                '$s$ mesure la distance parcourue le long de la courbe ; quand on prend $s$ comme paramètre, on parcourt une unité de longueur par unité de paramètre.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -282,11 +356,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La tangente d’une droite tourne-t-elle ?')),
           step(2, 'propriete', 'Cercle', 'La courbure d’un cercle',
             r`Un cercle de rayon $R$ a une courbure constante $\kappa = \frac1R$ : un petit cercle tourne plus serré qu’un grand. Le rayon de courbure $R_c = \frac1\kappa$ redonne le rayon $R$.`,
-            qcm('lmd_srit_l1_geod_ch1_p3_ex2',
-              r`Quelle est la courbure d’un cercle de rayon $R = 5$ ?`,
-              [r`$5$`, r`$25$`, r`$0{,}2$`, r`$10\pi$`],
-              2, r`$\kappa = \frac{1}{R} = \frac15 = 0{,}2$.`,
-              'La courbure est l’inverse du rayon.')),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p3_ex2',
+              type: 'fill_words',
+              prompt:
+                'Un cercle de rayon $R = 5$ a pour courbure ___.',
+              options: ['$5$', '$25$', '$10\\pi$', '$0{,}2$'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$\\kappa = \\frac{1}{R} = \\frac15 = 0{,}2$.',
+            }),
           step(3, 'methode', 'Formule paramétrique', 'Calculer la courbure d’un arc paramétré',
             r`Sans reparamétrer par $s$ : $\kappa(t) = \frac{|x'(t)y''(t) - y'(t)x''(t)|}{\left(x'(t)^2 + y'(t)^2\right)^{3/2}}$. Méthode : calcule $x'$, $y'$, $x''$, $y''$ au point voulu, puis applique la formule.`,
             qcm('lmd_srit_l1_geod_ch1_p3_ex3',
@@ -297,11 +376,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Courbure paramétrique', formula: r`\kappa = \frac{|x'y'' - y'x''|}{(x'^2 + y'^2)^{3/2}}` } }),
           step(4, 'methode', 'Graphe', 'Courbure d’une courbe y = f(x)',
             r`En prenant $x$ comme paramètre ($x' = 1$, $x'' = 0$), la formule devient $\kappa(x) = \frac{|f''(x)|}{\left(1 + f'(x)^2\right)^{3/2}}$, et $R_c(x) = \frac{1}{\kappa(x)}$.`,
-            qcm('lmd_srit_l1_geod_ch1_p3_ex4',
-              r`On considère la parabole $y = \frac{x^2}{2a}$ avec $a = 2$. Quel est son rayon de courbure en $x = 0$, sachant que $\kappa(x) = \frac{|f''(x)|}{(1 + f'(x)^2)^{3/2}}$ ?`,
-              [r`$2$`, r`$\frac12$`, r`$4$`, r`$1$`],
-              0, r`$f'(x) = \frac{x}{2}$, $f''(x) = \frac12$. En $0$ : $\kappa = \frac{1/2}{1} = \frac12$, donc $R_c = 2 = a$.`,
-              r`$f''(x) = \frac1a$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p3_ex4',
+              type: 'fill_words',
+              prompt:
+                'On rappelle que $\\kappa(x) = \\dfrac{|f\'\'(x)|}{(1 + f\'(x)^2)^{3/2}}$. Au point $x = 0$ de la parabole $y = \\dfrac{x^2}{4}$, le rayon de courbure vaut ___.',
+              options: ['$\\frac12$', '$4$', '$2$', '$1$'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$f\'(x) = \\frac{x}{2}$ et $f\'\'(x) = \\frac12$. En $0$, $\\kappa = \\frac12$, donc $R_c = \\frac{1}{\\kappa} = 2$.',
+            }),
           step(5, 'exemple', 'Frenet', 'Formules de Frenet et centre de courbure',
             r`Le repère de Frenet $(\vec T, \vec N)$ vérifie $\frac{d\vec T}{ds} = \kappa\vec N$ et $\frac{d\vec N}{ds} = -\kappa\vec T$. Le **centre de courbure** est $C = M + R_c\vec N$, du côté où la courbe tourne. Pour un graphe : $C = \left(x - \frac{f'(1 + f'^2)}{f''},\; y + \frac{1 + f'^2}{f''}\right)$.`,
             qcm('lmd_srit_l1_geod_ch1_p3_ex5',
@@ -311,11 +395,38 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`En $x = 0$, $f'(0) = 0$.`)),
           step(6, 'piege', 'Inflexion', 'Courbure nulle ne veut pas dire droite',
             r`Piège : la courbure peut s’annuler en un point isolé sans que la courbe soit une droite. C’est le cas d’un **point d’inflexion**, où la concavité change : $f''$ change de signe et $\kappa = 0$ en ce point.`,
-            qcm('lmd_srit_l1_geod_ch1_p3_ex6',
-              r`On considère la courbe $y = \frac{x^3}{3}$. Que vaut sa courbure en $x = 0$, et que se passe-t-il en ce point ?`,
-              [r`$\kappa(0) = 1$ : c’est un sommet`, r`$\kappa(0) = 0$ : c’est un point d’inflexion`, r`$\kappa(0)$ est infinie : c’est un point singulier`, r`$\kappa(0) = \frac13$ : rien de particulier`],
-              1, r`$f''(x) = 2x$ s’annule en $0$ en changeant de signe : $\kappa(0) = 0$ et la concavité change, c’est un point d’inflexion (la courbe n’est pas une droite pour autant).`,
-              r`Calcule $f''(0)$ et regarde son signe autour de 0.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch1_p3_ex6',
+              type: 'true_false',
+              prompt:
+                'La courbe $y = \\dfrac{x^3}{3}$ a une courbure nulle en $x = 0$, et pourtant ce n’est pas une droite.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$f\'\'(x) = 2x$ s’annule en $0$ en changeant de signe : $\\kappa(0) = 0$ et la concavité change. C’est un point d’inflexion.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la courbure',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_geod_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à sa description.',
+              pairs: [
+                { left: 'Courbure d’une droite', right: '$0$' },
+                { left: 'Courbure d’un cercle de rayon $R$', right: '$\\frac{1}{R}$' },
+                { left: 'Rayon de courbure', right: '$\\frac{1}{\\kappa}$' },
+                { left: 'Centre de courbure', right: 'point sur la normale, à la distance $R_c$' },
+              ],
+              explanation:
+                'Plus la courbe tourne vite, plus la courbure est grande et plus le rayon de courbure est petit.',
+            },
+          },
         ],
       }),
     ],
@@ -369,11 +480,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Remplace $x$ par 1 et $y$ par 2.`)),
           step(2, 'methode', 'Gradient', 'Le gradient d’une fonction',
             r`Le gradient de $f(x, y, z)$ est le vecteur de ses dérivées partielles : $\nabla f = \left(\frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}, \frac{\partial f}{\partial z}\right)$. Il pointe dans la direction où $f$ augmente le plus vite et il est perpendiculaire aux lignes de niveau.`,
-            qcm('lmd_srit_l1_geod_ch2_p1_ex2',
-              r`Soit $f(x, y, z) = x^2y + z$. Que vaut $\nabla f$ au point $(1, 2, 0)$ ?`,
-              [r`$(2, 1, 0)$`, r`$(4, 1, 1)$`, r`$(4, 2, 1)$`, r`$(2, 2, 1)$`],
-              1, r`$\nabla f = (2xy,\; x^2,\; 1)$. Au point $(1, 2, 0)$ : $(2\times1\times2,\; 1,\; 1) = (4, 1, 1)$.`,
-              r`$\frac{\partial}{\partial x}(x^2y) = 2xy$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch2_p1_ex2',
+              type: 'fill_words',
+              prompt:
+                'Soit $f(x, y, z) = x^2y + z$. Au point $(1, 2, 0)$, le gradient de $f$ est ___.',
+              options: ['$(2, 1, 0)$', '$(4, 2, 1)$', '$(2, 2, 1)$', '$(4, 1, 1)$'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$\\nabla f = (2xy,\\; x^2,\\; 1)$. Au point $(1, 2, 0)$ : $(2\\times1\\times2,\\; 1,\\; 1) = (4, 1, 1)$.',
+            }),
           step(3, 'methode', 'Divergence', 'La divergence d’un champ',
             r`La divergence est une **fonction** (un nombre en chaque point) : $\text{div}\,\vec V = \frac{\partial V_1}{\partial x} + \frac{\partial V_2}{\partial y} + \frac{\partial V_3}{\partial z}$. Positive : le champ « sort » du point (source) ; négative : il y « rentre » (puits).`,
             qcm('lmd_srit_l1_geod_ch2_p1_ex3',
@@ -384,18 +500,28 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Divergence', formula: r`\text{div}\,\vec V = \partial_x V_1 + \partial_y V_2 + \partial_z V_3` } }),
           step(4, 'methode', 'Rotationnel', 'Le rotationnel d’un champ',
             r`Le rotationnel est un **vecteur** : $\overrightarrow{\text{rot}}\,\vec V = \left(\partial_y V_3 - \partial_z V_2,\; \partial_z V_1 - \partial_x V_3,\; \partial_x V_2 - \partial_y V_1\right)$. Il mesure la tendance du champ à tourner : un petit moulin placé dans un fluide tourne si le rotationnel est non nul.`,
-            qcm('lmd_srit_l1_geod_ch2_p1_ex4',
-              r`Que vaut le rotationnel du champ $\vec V(x, y, z) = (-y, x, 0)$ ?`,
-              [r`$(0, 0, 0)$`, r`$(0, 0, 2)$`, r`$(0, 0, -2)$`, r`$(1, 1, 0)$`],
-              1, r`Les deux premières composantes sont nulles ($V_3 = 0$ et rien ne dépend de $z$). Troisième : $\partial_x V_2 - \partial_y V_1 = 1 - (-1) = 2$. Donc $(0, 0, 2)$.`,
-              r`Troisième composante : $\partial_x V_2 - \partial_y V_1$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch2_p1_ex4',
+              type: 'true_false',
+              prompt:
+                'Le rotationnel du champ $\\vec V(x, y, z) = (-y, x, 0)$ est nul.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Les deux premières composantes sont nulles ($V_3 = 0$ et rien ne dépend de $z$). Troisième : $\\partial_x V_2 - \\partial_y V_1 = 1 - (-1) = 2$. Donc $(0, 0, 2)$.',
+            }),
           step(5, 'exemple', 'Laplacien', 'Le laplacien',
             r`Le **laplacien** d’une fonction est la divergence de son gradient : $\Delta f = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} + \frac{\partial^2 f}{\partial z^2}$. Il apparaît dans l’équation de la chaleur et en électrostatique (équation de Poisson).`,
-            qcm('lmd_srit_l1_geod_ch2_p1_ex5',
-              r`Que vaut le laplacien de $f(x, y, z) = x^2 + y^2 + z^2$ ?`,
-              [r`$2$`, r`$(2x, 2y, 2z)$`, r`$0$`, r`$6$`],
-              3, r`$\frac{\partial^2 f}{\partial x^2} = 2$, de même pour $y$ et $z$ : $\Delta f = 2 + 2 + 2 = 6$.`,
-              'Dérive deux fois chaque terme.')),
+            {
+              id: 'lmd_srit_l1_geod_ch2_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Le laplacien de $f(x, y, z) = x^2 + y^2 + z^2$ vaut ___.',
+              options: ['$2$', '$(2x, 2y, 2z)$', '$6$', '$0$'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$\\frac{\\partial^2 f}{\\partial x^2} = 2$, de même pour $y$ et $z$ : $\\Delta f = 2 + 2 + 2 = 6$.',
+            }),
           step(6, 'piege', 'Identités', 'Deux identités à connaître',
             r`Piège de calcul évité avec deux identités, vraies pour des fonctions $C^2$ : $\overrightarrow{\text{rot}}(\overrightarrow{\text{grad}}\,f) = \vec 0$ (un gradient ne tourne jamais) et $\text{div}(\overrightarrow{\text{rot}}\,\vec V) = 0$. Inutile de refaire le calcul !`,
             qcm('lmd_srit_l1_geod_ch2_p1_ex6',
@@ -403,6 +529,28 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$(3x^2y^2e^z, 2x^3ye^z, x^3y^2e^z)$`, r`$\vec 0$`, r`$\Delta f$`, 'Il faut calculer les dérivées secondes pour le savoir'],
               1, r`Pour toute fonction de classe $C^2$, $\overrightarrow{\text{rot}}(\overrightarrow{\text{grad}}\,f) = \vec 0$ (les dérivées croisées sont égales, théorème de Schwarz).`,
               'Un gradient ne tourne pas.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les opérateurs',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_geod_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque opérateur à ce qu’il fait.',
+              pairs: [
+                { left: 'Gradient', right: 'transforme une fonction en champ de vecteurs' },
+                { left: 'Divergence', right: 'transforme un champ de vecteurs en fonction' },
+                { left: 'Rotationnel', right: 'transforme un champ de vecteurs en un autre champ' },
+                { left: 'Laplacien', right: 'ajoute les dérivées secondes d’une fonction' },
+              ],
+              explanation:
+                'Le gradient part d’un nombre et donne un vecteur, la divergence fait l’inverse, et $\\Delta f = \\text{div}(\\overrightarrow{\\text{grad}}\\,f)$.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -430,11 +578,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Potentiel', 'Champ de gradients et potentiel',
             r`Un champ $\vec V$ est **conservatif** s’il existe une fonction $f$ (un **potentiel**) telle que $\vec V = \nabla f$. Le potentiel est défini à une constante près. En physique, on écrit souvent $\vec F = -\nabla E_p$.`,
-            qcm('lmd_srit_l1_geod_ch2_p2_ex1',
-              r`Le champ $\vec V(x, y) = (2x, 2y)$ dérive d’un potentiel. Lequel ?`,
-              [r`$f(x, y) = x^2 + y^2$`, r`$f(x, y) = 2x + 2y$`, r`$f(x, y) = 2xy$`, r`$f(x, y) = x^2y^2$`],
-              0, r`$\nabla(x^2 + y^2) = (2x, 2y) = \vec V$. (Le gradient de $2xy$ serait $(2y, 2x)$.)`,
-              'Calcule le gradient de chaque proposition.')),
+            {
+              id: 'lmd_srit_l1_geod_ch2_p2_ex1',
+              type: 'fill_words',
+              prompt:
+                'Le champ $\\vec V(x, y) = (2x, 2y)$ dérive du potentiel $f(x, y) =$ ___.',
+              options: ['$2x + 2y$', '$2xy$', '$x^2y^2$', '$x^2 + y^2$'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$\\nabla(x^2 + y^2) = (2x, 2y) = \\vec V$. (Le gradient de $2xy$ serait $(2y, 2x)$.)',
+            }),
           step(2, 'propriete', 'Schwarz', 'Le critère des dérivées croisées',
             r`Si $\vec V = \nabla f$ avec $f$ de classe $C^2$, alors $\frac{\partial V_1}{\partial y} = \frac{\partial^2 f}{\partial y\,\partial x} = \frac{\partial^2 f}{\partial x\,\partial y} = \frac{\partial V_2}{\partial x}$ (théorème de Schwarz). Si ces dérivées croisées sont différentes, le champ n’est **pas** conservatif.`,
             qcm('lmd_srit_l1_geod_ch2_p2_ex2',
@@ -459,18 +612,50 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Circulation', formula: r`\int_\Gamma \vec V\cdot d\vec r = \int_a^b \vec V(\gamma(t))\cdot\gamma'(t)\,dt` } }),
           step(5, 'exemple', 'Indépendance du chemin', 'Circulation d’un champ de gradients',
             r`Si $\vec V = \nabla f$, la circulation de A à B vaut $f(B) - f(A)$, **quel que soit le chemin** suivi. En particulier, sur un chemin fermé, elle est nulle. Inutile de paramétrer la courbe.`,
-            qcm('lmd_srit_l1_geod_ch2_p2_ex5',
-              r`Le champ $\vec V$ est le gradient de $f(x, y) = x^2y$. Quelle est sa circulation de $A(0, 0)$ à $B(1, 2)$, le long d’une courbe quelconque ?`,
-              [r`$2$`, r`$1$`, r`$4$`, 'Elle dépend de la courbe choisie'],
-              0, r`Circulation $= f(B) - f(A) = 1^2\times2 - 0 = 2$, quel que soit le chemin.`,
-              r`Calcule $f(1, 2) - f(0, 0)$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch2_p2_ex5',
+              type: 'fill_words',
+              prompt:
+                'Le champ $\\vec V$ est le gradient de $f(x, y) = x^2y$. De $A(0, 0)$ à $B(1, 2)$, sa circulation vaut ___.',
+              options: ['$1$', '$4$', '$2$', '$0$'],
+              correctAnswerIndex: 2,
+              explanation:
+                'Circulation $= f(B) - f(A) = 1^2\\times2 - 0 = 2$, quel que soit le chemin.',
+            }),
           step(6, 'piege', 'Domaine troué', 'Le théorème de Poincaré exige un domaine sans trou',
             r`Piège : le champ $\vec V = \left(\frac{-y}{x^2 + y^2}, \frac{x}{x^2 + y^2}\right)$, défini sur le plan **privé de l’origine**, vérifie le critère des dérivées croisées, mais sa circulation sur le cercle unité vaut $2\pi \ne 0$. Il n’est donc pas conservatif : le domaine a un trou, Poincaré ne s’applique pas.`,
-            qcm('lmd_srit_l1_geod_ch2_p2_ex6',
-              r`Le champ $\vec V = \left(\frac{-y}{x^2 + y^2}, \frac{x}{x^2 + y^2}\right)$ est défini sur $\mathbb R^2$ privé de l’origine ; ses dérivées croisées sont égales, mais sa circulation sur le cercle unité vaut $2\pi$. Est-il conservatif sur ce domaine ?`,
-              ['Oui, car les dérivées croisées sont égales', 'Non : sa circulation sur une courbe fermée n’est pas nulle (le domaine a un trou en O)', 'Oui, car il est défini presque partout', 'On ne peut pas conclure'],
-              1, r`Un champ conservatif aurait une circulation nulle sur toute courbe fermée. Ici elle vaut $2\pi$ : le champ n’est pas conservatif. Le critère de Schwarz ne suffit pas car le domaine n’est pas étoilé.`,
-              'Que vaut la circulation d’un champ de gradients sur une courbe fermée ?')),
+            {
+              id: 'lmd_srit_l1_geod_ch2_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'Un champ défini sur $\\mathbb R^2$ privé de l’origine, dont les dérivées croisées sont égales, est toujours conservatif.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Le domaine a un trou en O, donc le théorème de Poincaré ne s’applique pas. Par exemple, $\\left(\\frac{-y}{x^2 + y^2}, \\frac{x}{x^2 + y^2}\\right)$ a des dérivées croisées égales, mais sa circulation sur le cercle unité vaut $2\\pi$ : il n’est pas conservatif.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les champs conservatifs',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_geod_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque début à la bonne suite.',
+              pairs: [
+                { left: 'Un champ conservatif', right: 'est le gradient d’un potentiel' },
+                { left: 'Sa circulation de $A$ à $B$', right: 'vaut $f(B) - f(A)$' },
+                { left: 'Sa circulation sur une courbe fermée', right: 'est nulle' },
+                { left: 'Le critère des dérivées croisées', right: 'suffit sur un domaine étoilé' },
+              ],
+              explanation:
+                'Quand le champ dérive d’un potentiel, seuls comptent le départ et l’arrivée ; si l’on revient au départ, la circulation est nulle.',
+            },
+          },
         ],
       }),
     ],
@@ -524,11 +709,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Intégrer 1 donne une aire.')),
           step(2, 'methode', 'Rectangle', 'Fubini sur un rectangle',
             r`Sur un rectangle, les bornes sont constantes et l’ordre importe peu. Si de plus $f(x, y) = g(x)\,h(y)$, l’intégrale se sépare : $\iint g(x)h(y)\,dx\,dy = \left(\int g\right)\left(\int h\right)$.`,
-            qcm('lmd_srit_l1_geod_ch3_p1_ex2',
-              r`Que vaut $\iint_{[0,1]\times[0,2]} xy\,dx\,dy$ ?`,
-              [r`$2$`, r`$\frac12$`, r`$1$`, r`$4$`],
-              2, r`$\left(\int_0^1 x\,dx\right)\left(\int_0^2 y\,dy\right) = \frac12\times\frac{4}{2} = \frac12\times2 = 1$.`,
-              'Les variables se séparent.')),
+            {
+              id: 'lmd_srit_l1_geod_ch3_p1_ex2',
+              type: 'fill_words',
+              prompt:
+                'L’intégrale $\\iint_{[0,1]\\times[0,2]} xy\\,dx\\,dy$ est égale à ___.',
+              options: ['$2$', '$\\frac12$', '$1$', '$4$'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$\\left(\\int_0^1 x\\,dx\\right)\\left(\\int_0^2 y\\,dy\\right) = \\frac12\\times\\frac{4}{2} = \\frac12\\times2 = 1$.',
+            }),
           step(3, 'methode', 'Entre deux courbes', 'Domaine compris entre deux courbes',
             r`Méthode : (1) trouve les points d’intersection des courbes ; (2) repère la courbe du bas $\varphi_1$ et celle du haut $\varphi_2$ ; (3) écris $D = \{a \le x \le b,\; \varphi_1(x) \le y \le \varphi_2(x)\}$ ; (4) intègre d’abord en $y$.`,
             qcm('lmd_srit_l1_geod_ch3_p1_ex3',
@@ -539,11 +729,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Domaine vertical', formula: r`\iint_D f = \int_a^b\int_{\varphi_1(x)}^{\varphi_2(x)} f(x, y)\,dy\,dx` } }),
           step(4, 'methode', 'Triangle', 'Intégrer sur un triangle',
             r`Le triangle de sommets $(0, 0)$, $(1, 0)$ et $(1, 1)$ s’écrit $D = \{0 \le x \le 1,\; 0 \le y \le x\}$. On intègre d’abord en $y$ (de $0$ à $x$), puis en $x$.`,
-            qcm('lmd_srit_l1_geod_ch3_p1_ex4',
-              r`Que vaut $\iint_D x\,dx\,dy$ sur le triangle $D = \{0 \le x \le 1,\; 0 \le y \le x\}$ ?`,
-              [r`$\frac12$`, r`$\frac16$`, r`$1$`, r`$\frac13$`],
-              3, r`$\int_0^1\left(\int_0^x x\,dy\right)dx = \int_0^1 x\cdot x\,dx = \int_0^1 x^2\,dx = \frac13$.`,
-              r`À $x$ fixé, $\int_0^x x\,dy = x^2$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch3_p1_ex4',
+              type: 'fill_words',
+              prompt:
+                'Sur le triangle $D = \\{0 \\le x \\le 1,\\; 0 \\le y \\le x\\}$, l’intégrale $\\iint_D x\\,dx\\,dy$ vaut ___.',
+              options: ['$\\frac13$', '$\\frac12$', '$\\frac16$', '$1$'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$\\int_0^1\\left(\\int_0^x x\\,dy\\right)dx = \\int_0^1 x\\cdot x\\,dx = \\int_0^1 x^2\\,dx = \\frac13$.',
+            }),
           step(5, 'exemple', 'Entre deux puissances', 'Un calcul complet',
             r`Sur $[0, 1]$, on a $x^3 \le x^2$. Le domaine délimité par $y = x^2$ et $y = x^3$ est donc $D = \{0 \le x \le 1,\; x^3 \le y \le x^2\}$.`,
             qcm('lmd_srit_l1_geod_ch3_p1_ex5',
@@ -553,11 +748,38 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$\frac16 - \frac18 = \frac{1}{24}$.`)),
           step(6, 'piege', 'Ordre', 'Inverser l’ordre d’intégration change les bornes',
             r`Piège : sur un domaine non rectangulaire, on ne peut pas simplement échanger $dx$ et $dy$. Il faut **redécrire** le domaine : pour $D = \{0 \le x \le 1,\; 0 \le y \le x\}$, à $y$ fixé entre 0 et 1, $x$ varie de $y$ à $1$.`,
-            qcm('lmd_srit_l1_geod_ch3_p1_ex6',
-              r`Le domaine $D = \{0 \le x \le 1,\; 0 \le y \le x\}$ est décrit en intégrant d’abord en $y$. Comment le décrire si l’on intègre d’abord en $x$ ?`,
-              [r`$\{0 \le y \le 1,\; 0 \le x \le y\}$`, r`$\{0 \le y \le x,\; 0 \le x \le 1\}$`, r`$\{0 \le y \le 1,\; y \le x \le 1\}$`, r`$\{0 \le y \le 1,\; 0 \le x \le 1\}$`],
-              2, r`À $y$ fixé dans $[0, 1]$, la condition $y \le x \le 1$ décrit le triangle. Les bornes extérieures doivent être des constantes.`,
-              'Fais un dessin du triangle et trace une ligne horizontale.')),
+            {
+              id: 'lmd_srit_l1_geod_ch3_p1_ex6',
+              type: 'true_false',
+              prompt:
+                'Le triangle $\\{0 \\le x \\le 1,\\; 0 \\le y \\le x\\}$ peut aussi s’écrire $\\{0 \\le y \\le 1,\\; y \\le x \\le 1\\}$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'À $y$ fixé dans $[0, 1]$, la condition $y \\le x \\le 1$ décrit le triangle. Les bornes extérieures doivent être des constantes.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les intégrales doubles',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_geod_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque intégrale à sa valeur.',
+              pairs: [
+                { left: '$\\iint_{[0,4]\\times[0,2]} dx\\,dy$', right: '$8$' },
+                { left: '$\\iint_{[0,1]\\times[0,1]} x\\,dx\\,dy$', right: '$\\frac12$' },
+                { left: '$\\iint_{[0,1]\\times[0,1]} xy\\,dx\\,dy$', right: '$\\frac14$' },
+                { left: '$\\int_0^1 (x - x^2)\\,dx$', right: '$\\frac16$' },
+              ],
+              explanation:
+                'La première est l’aire du rectangle. Sur le carré, on sépare les variables : $\\frac12 \\times 1$, puis $\\frac12 \\times \\frac12$. La dernière est l’aire entre $y = x^2$ et $y = x$ : $\\frac12 - \\frac13$.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -586,11 +808,16 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Jacobien', 'Le jacobien des coordonnées polaires',
             r`Le jacobien est le déterminant des dérivées partielles du changement de variables. Pour $x = \rho\cos\theta$, $y = \rho\sin\theta$ : $J = \begin{vmatrix}\cos\theta & -\rho\sin\theta \\ \sin\theta & \rho\cos\theta\end{vmatrix} = \rho$. D’où $dx\,dy = \rho\,d\rho\,d\theta$.`,
-            qcm('lmd_srit_l1_geod_ch3_p2_ex1',
-              r`Quel est le jacobien du passage en coordonnées polaires $x = \rho\cos\theta$, $y = \rho\sin\theta$ ?`,
-              [r`$1$`, r`$\rho^2$`, r`$\rho$`, r`$\cos\theta\sin\theta$`],
-              2, r`$J = \cos\theta\times\rho\cos\theta - (-\rho\sin\theta)\times\sin\theta = \rho(\cos^2\theta + \sin^2\theta) = \rho$.`,
-              r`Calcule le déterminant et utilise $\cos^2 + \sin^2 = 1$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch3_p2_ex1',
+              type: 'fill_words',
+              prompt:
+                'Le jacobien du passage en coordonnées polaires $x = \\rho\\cos\\theta$, $y = \\rho\\sin\\theta$ est ___.',
+              options: ['$1$', '$\\rho^2$', '$\\rho$', '$\\cos\\theta$'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$J = \\cos\\theta\\times\\rho\\cos\\theta - (-\\rho\\sin\\theta)\\times\\sin\\theta = \\rho(\\cos^2\\theta + \\sin^2\\theta) = \\rho$.',
+            }),
           step(2, 'methode', 'Disque', 'L’aire d’un disque en polaires',
             r`Le disque de rayon $R$ centré en O devient le rectangle $0 \le \rho \le R$, $0 \le \theta \le 2\pi$. Son aire vaut $\int_0^{2\pi}\int_0^R\rho\,d\rho\,d\theta = 2\pi\times\frac{R^2}{2} = \pi R^2$.`,
             qcm('lmd_srit_l1_geod_ch3_p2_ex2',
@@ -615,18 +842,50 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Multiplie par $\int_0^{2\pi}d\theta = 2\pi$.`)),
           step(5, 'propriete', 'Gauss', 'L’intégrale de Gauss',
             r`En faisant tendre $R$ vers l’infini sur le quart de plan, on obtient $\iint_{x, y \ge 0} e^{-(x^2 + y^2)}\,dx\,dy = \frac\pi4$. Or cette intégrale vaut aussi $\left(\int_0^{+\infty}e^{-x^2}dx\right)^2$ (Fubini). D’où $\int_0^{+\infty}e^{-x^2}dx = \frac{\sqrt\pi}{2}$, résultat clé en probabilités (loi normale).`,
-            qcm('lmd_srit_l1_geod_ch3_p2_ex5',
-              r`On sait que $\left(\int_0^{+\infty}e^{-x^2}dx\right)^2 = \frac\pi4$. Que vaut $\int_0^{+\infty}e^{-x^2}dx$ ?`,
-              [r`$\frac\pi4$`, r`$\frac{\sqrt\pi}{2}$`, r`$\frac\pi2$`, r`$\sqrt\pi$`],
-              1, r`L’intégrale est positive, donc elle vaut $\sqrt{\frac\pi4} = \frac{\sqrt\pi}{2} \approx 0{,}886$.`,
-              'Prends la racine carrée positive.')),
+            {
+              id: 'lmd_srit_l1_geod_ch3_p2_ex5',
+              type: 'fill_words',
+              prompt:
+                'L’intégrale de Gauss $\\int_0^{+\\infty}e^{-x^2}dx$ est égale à ___.',
+              options: ['$\\frac\\pi4$', '$\\frac\\pi2$', '$\\sqrt\\pi$', '$\\frac{\\sqrt\\pi}{2}$'],
+              correctAnswerIndex: 3,
+              explanation:
+                'Le passage en polaires donne $\\left(\\int_0^{+\\infty}e^{-x^2}dx\\right)^2 = \\frac\\pi4$. L’intégrale est positive, donc elle vaut $\\frac{\\sqrt\\pi}{2} \\approx 0{,}886$.',
+            }),
           step(6, 'piege', 'Facteur ρ', 'L’oubli du facteur ρ',
             r`Piège classique : écrire $dx\,dy = d\rho\,d\theta$. Sans le facteur $\rho$, les résultats sont faux (et les dimensions incohérentes : une aire doit être en unités de longueur au carré).`,
-            qcm('lmd_srit_l1_geod_ch3_p2_ex6',
-              r`Un étudiant calcule l’aire du disque de rayon 3 par $\int_0^{2\pi}\int_0^3 d\rho\,d\theta$ et trouve $6\pi$. Quelle est la bonne aire, et quelle est son erreur ?`,
-              [r`$6\pi$, il n’y a pas d’erreur`, r`$9\pi$ : il a oublié le facteur $\rho$ du jacobien`, r`$3\pi$ : il aurait dû intégrer de 0 à $\pi$`, r`$36\pi$ : il a oublié le carré`],
-              1, r`La bonne intégrale est $\int_0^{2\pi}\int_0^3\rho\,d\rho\,d\theta = 9\pi$. Sans $\rho$, on obtient $6\pi$ : ce serait le périmètre du cercle, pas l’aire du disque.`,
-              r`L’aire d’un disque vaut $\pi R^2$.`)),
+            {
+              id: 'lmd_srit_l1_geod_ch3_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'En coordonnées polaires, l’aire du disque de rayon $3$ se calcule par $\\int_0^{2\\pi}\\int_0^3 d\\rho\\,d\\theta$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La bonne intégrale est $\\int_0^{2\\pi}\\int_0^3\\rho\\,d\\rho\\,d\\theta = 9\\pi$. Sans $\\rho$, on obtient $6\\pi$ : ce serait le périmètre du cercle, pas l’aire du disque.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les coordonnées polaires',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_geod_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à son écriture en polaires.',
+              pairs: [
+                { left: '$x^2 + y^2$', right: '$\\rho^2$' },
+                { left: '$dx\\,dy$', right: '$\\rho\\,d\\rho\\,d\\theta$' },
+                { left: 'Disque de centre O et de rayon $R$', right: '$0 \\le \\rho \\le R$ et $0 \\le \\theta \\le 2\\pi$' },
+                { left: 'Quart de disque ($x \\ge 0$, $y \\ge 0$)', right: '$0 \\le \\rho \\le R$ et $0 \\le \\theta \\le \\frac\\pi2$' },
+              ],
+              explanation:
+                'Le facteur $\\rho$ vient du jacobien : sans lui, l’aire est fausse. L’angle $\\theta$ dit quelle part du disque on parcourt.',
+            },
+          },
         ],
       }),
     ],

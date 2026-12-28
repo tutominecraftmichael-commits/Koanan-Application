@@ -2290,6 +2290,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <LessonExplainer
           key={`explainer-${currentPoint.id}`}
           pointId={currentPoint.id}
+          calculator={{ subjectId: stemSubjectId, subCategory: activeSubCategory, subjectName: subjectTitle, chapterTitle: currentItem?.chapterTitle }}
           onFinish={(result) => {
             if (!result) {
               // Explication introuvable (réseau) : la leçon classique prend le relais

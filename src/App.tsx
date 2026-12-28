@@ -176,7 +176,8 @@ const MatieresV2 = lazyView(loadMatieresV2);
 const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
-import { addQuestLesson, GOLD_EVENT, setTomorrowPlanMode } from './lib/questTime';
+import { addQuestLesson, GOLD_EVENT, QUEST_EVENT, setTomorrowPlanMode } from './lib/questTime';
+import { schoolCalendarFor, setSchoolCalendar } from './lib/schoolCalendar';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
@@ -1406,6 +1407,9 @@ export function App() {
   // « Pour demain » (2026-12-25) : essai sur le compte administrateur (et sur l'ordinateur de développement)
   // avant de l'allumer pour tout le monde
   useEffect(() => { setTomorrowPlanMode(isAdminAccount || import.meta.env.DEV); }, [isAdminAccount]);
+  // Vacances scolaires : le programme et les notifications ne parlent plus de « cours demain »
+  const calendarId = schoolCalendarFor(studentCountry, canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)));
+  useEffect(() => { if (setSchoolCalendar(calendarId)) window.dispatchEvent(new Event(QUEST_EVENT)); }, [calendarId]);
   // Notification « Pour demain » touchée : on va sur l'accueil, qui ouvre la mini-leçon (jamais en pleine leçon)
   useEffect(() => {
     if (!pourDemainKey || !state.userAccount?.isLoggedIn) return;

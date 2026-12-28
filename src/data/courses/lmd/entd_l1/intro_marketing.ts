@@ -75,17 +75,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne réduis jamais le marketing à la seule vente ou publicité : c’est d’abord une posture d’écoute du marché.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p1_q1',
-              type: 'mcq',
-              prompt: 'Quel terme français est officiellement recommandé pour traduire le mot « marketing » et quelle en est la définition financière concise ?',
-              options: [
-                'La bureautique — la gestion des archives commerciales',
-                'La mercatique — la conquête profitable des marchés',
-                'La logistique — le transport physique des marchandises',
-                'La mercuriale — le contrôle administratif des prix',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'L’équivalent français officiel du mot « marketing » est la ___.',
+              options: ['logistique', 'mercuriale', 'bureautique', 'mercatique'],
+              correctAnswerIndex: 3,
               explanation:
-                '« Mercatique » est l’équivalent français officiel issu du latin mercari, et sa formule financière synthétique est « la conquête profitable des marchés ».',
+                'Le mot vient du latin *mercari*, « faire du commerce ». On résume souvent la mercatique par « la conquête profitable des marchés ».',
             },
           },
           {
@@ -140,17 +136,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En question d’examen, associe toujours la crise de 1929 au basculement d’une économie dominée par la production vers une économie tirée par la demande.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p1_q3',
-              type: 'mcq',
-              prompt: 'Quel événement économique du XXe siècle a provoqué une crise de surproduction qui a accéléré l’essor du marketing moderne ?',
-              options: [
-                'La crise économique de 1929',
-                'La création de la zone euro en 1999',
-                'L’invention de l’imprimerie au XVe siècle',
-                'L’adoption du système métrique décimal',
-              ],
+              type: 'true_false',
+              prompt:
+                'Après la crise de 1929, les entreprises produisaient plus qu’elles ne pouvaient vendre.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'La crise de 1929 a brisé l’illusion qu’il suffisait de produire pour écouler la marchandise, obligeant les firmes à analyser et conquérir la demande.',
+                'Il a donc fallu étudier les **clients** : c’est ainsi que le marketing moderne s’est développé.',
             },
           },
           {
@@ -175,17 +167,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Méfie-toi des faux amis anglais : « Place » recouvre toute la distribution, et « Promotion » désigne l’ensemble de la communication marketing.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p1_q4',
-              type: 'mcq',
-              prompt: 'Dans le modèle des 4P de McCarthy, à quel levier opérationnel correspond exactement le terme « Place » ?',
-              options: [
-                'Le classement de la marque sur les moteurs de recherche',
-                'Les réductions promotionnelles de fin d’année',
-                'La politique de distribution (canaux et points d’accès pour le client)',
-                'La conception esthétique de l’emballage du produit',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Dans les 4P, choisir les boutiques où le client trouvera le produit relève de ___.',
+              options: ['Promotion', 'Product', 'Price', 'Place'],
+              correctAnswerIndex: 3,
               explanation:
-                'En anglais marketing, « Place » signifie la distribution (rendre l’offre accessible au bon endroit et au bon moment), tandis que « Promotion » recouvre la communication.',
+                '**Place** veut dire distribution. **Promotion** veut dire communication, et pas seulement « réduction de prix ».',
             },
           },
           {
@@ -244,6 +232,28 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Stephen Brown souligne que la soumission aveugle aux études de marché bride l’audace créative et les innovations véritablement originales.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Mercatique et conquête profitable',
+            stepTitle: 'Retenir : auteurs du marketing',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque nom à son apport.',
+              pairs: [
+                { left: 'McCarthy', right: 'les 4P du marketing mix' },
+                { left: 'Prahalad', right: 'les compétences clés de l’entreprise' },
+                { left: 'Stephen Brown', right: 'la critique des études de marché' },
+                { left: 'Le Mercator', right: 'l’idée de valeur perçue supérieure' },
+              ],
+              explanation:
+                'Ces idées se complètent : écouter le marché, bien utiliser ses propres forces, et garder de la créativité.',
             },
           },
         ],
@@ -305,17 +315,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le marketing ne crée pas les besoins fondamentaux ; il révèle des besoins latents et oriente les désirs vers une offre solvable.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p2_q1',
-              type: 'mcq',
-              prompt: 'Quelle condition précise transforme un simple désir de consommation en une « demande » exploitable sur le marché ?',
-              options: [
-                'Une campagne d’affichage urbain à grande échelle',
-                'Un pouvoir d’achat et une volonté effective d’acheter le produit',
-                'La fabrication du bien en très grande série industrielle',
-                'L’absence totale d’entreprises concurrentes',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '« J’ai soif » exprime un ___ ; « je veux un jus d’ananas » exprime un désir.',
+              options: ['besoin', 'marché', 'prix', 'segment'],
+              correctAnswerIndex: 0,
               explanation:
-                'Un désir sans capacité financière ni intention d’achat reste un vœu ; la demande suppose désir, pouvoir d’achat et volonté d’acquérir.',
+                'Le besoin est un manque. Le désir est la forme précise que prend ce besoin. La demande ajoute le **pouvoir d’achat**.',
             },
           },
           {
@@ -446,17 +452,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p2_q5',
-              type: 'mcq',
-              prompt: 'Un abonné à une plateforme de streaming dépense 5 000 FCFA par mois. Quel chiffre d’affaires brut génère-t-il sur 2 ans s’il reste fidèle grâce à une bonne expérience utilisateur ?',
-              options: [
-                '60 000 FCFA',
-                '120 000 FCFA',
-                '24 000 FCFA',
-                '10 000 FCFA',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Un client paie 8 000 FCFA par mois pour un abonnement. S’il reste fidèle 3 ans, il rapporte ___ FCFA de chiffre d’affaires.',
+              options: ['96 000', '288 000', '24 000', '240 000'],
               correctAnswerIndex: 1,
               explanation:
-                'Sur 2 ans = 24 mois, le revenu cumulé est de 5 000 × 24 = 120 000 FCFA. La fidélisation démultiplie la rentabilité par rapport à un achat unique.',
+                '3 ans = 36 mois, et 8 000 × 36 = **288 000** FCFA. Garder un client vaut souvent mieux qu’en chercher un nouveau.',
             },
           },
           {
@@ -475,17 +477,35 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La satisfaction ne suffit plus face à des concurrents agiles : il faut viser l’attachement émotionnel, la commodité continue et l’innovation d’usage.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p2_q6',
-              type: 'mcq',
-              prompt: 'Pourquoi un client qui se déclare « satisfait » d’une marque peut-il néanmoins passer à un concurrent ?',
-              options: [
-                'Parce que la satisfaction est interdite par les règles de la concurrence',
-                'Parce qu’un concurrent peut proposer une meilleure valeur perçue, plus de praticité ou une offre promotionnelle attractive',
-                'Parce qu’un client satisfait n’a plus le droit de racheter le même produit',
-                'Parce que la fidélisation ne fonctionne qu’en situation de monopole',
-              ],
+              type: 'true_false',
+              prompt:
+                'Un client satisfait ne change jamais de marque.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La satisfaction évite l’insatisfaction mais n’immunise pas contre une proposition de valeur encore supérieure ou plus fluide chez un concurrent.',
+                'Il peut partir si un concurrent propose **mieux** : plus pratique, plus de valeur ou moins cher. La satisfaction aide, mais ne garantit pas la fidélité.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Besoin, désir et demande',
+            stepTitle: 'Retenir : valeur et satisfaction',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Je reçois mieux que ce que j’attendais.', right: 'satisfaction' },
+                { left: 'On m’avait promis plus que ce que je reçois.', right: 'insatisfaction' },
+                { left: 'Je compare les avantages aux coûts.', right: 'valeur perçue' },
+                { left: 'Je rachète toujours la même marque.', right: 'fidélité' },
+              ],
+              explanation:
+                'Satisfaction = ce que je reçois comparé à ce que j’attendais. Une promesse exagérée fabrique donc des clients déçus.',
             },
           },
         ],
@@ -543,17 +563,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’optique Production convient quand la demande dépasse l’offre ou que les coûts doivent chuter vite ; l’optique Produit expose à la myopie marketing si l’on ignore l’évolution des usages.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p3_q1',
-              type: 'mcq',
-              prompt: 'Une entreprise investit massivement pour rendre son logiciel techniquement parfait aux yeux de ses ingénieurs, sans vérifier si les utilisateurs comprennent son utilité. À quel biais de l’optique Produit succombe-t-elle ?',
-              options: [
-                'L’élasticité croisée positive',
-                'La myopie marketing',
-                'Le ciblage indifférencié sociétal',
-                'L’effet de pénétration commerciale',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Admirer la technique de son produit et oublier le client, c’est la ___ marketing.',
+              options: ['veille', 'myopie', 'segmentation', 'notoriété'],
               correctAnswerIndex: 1,
               explanation:
-                'La « myopie marketing » (théorisée par Levitt) consiste à se focaliser sur les caractéristiques techniques de son produit en perdant de vue le besoin réel du client.',
+                'L’entreprise « voit de près » son produit et ne voit plus le besoin. Un client n’achète pas une perceuse, il veut un trou dans le mur.',
             },
           },
           {
@@ -632,17 +648,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La communication est une composante (un outil) du marketing mix ; le marketing représente tout le travail stratégique et opérationnel en amont et autour de la vente.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p3_q4',
-              type: 'mcq',
-              prompt: 'Quelle proposition traduit exactement la relation hiérarchique entre marketing et communication ?',
-              options: [
-                'La communication englobe le marketing, la finance et la logistique',
-                'Le marketing et la communication sont deux mots identiques pour désigner la publicité',
-                'La communication est l’un des outils du marketing mix (Promotion), alors que le marketing couvre l’ensemble de l’analyse et des 4P',
-                'La communication précède toujours l’analyse des besoins et la création du produit',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'La communication est seulement une partie du marketing.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La communication sert à exécuter le volet visibilité/message d’une stratégie marketing plus large incluant produit, prix et distribution.',
+                'C’est **un seul** des 4P. Le marketing comprend aussi l’étude du marché, le produit, le prix et la distribution.',
             },
           },
           {
@@ -690,17 +702,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Stratégie sans opérationnel = plan théorique sans ventes ; Opérationnel sans stratégie = agitation coûteuse sans cohérence.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch1_p3_q6',
-              type: 'mcq',
-              prompt: 'Parmi les décisions suivantes prises par une banque digitale, laquelle relève du « marketing stratégique » plutôt que du marketing opérationnel ?',
-              options: [
-                'Publier un carrousel Instagram pour la promotion de fin de mois',
-                'Imprimer 5 000 flyers pour un stand dans un centre commercial',
-                'Analyser le marché ouest-africain et décider de se positionner sur le segment des travailleurs indépendants sur 5 ans',
-                'Envoyer un SMS de rappel pour un code promo expirant dans 48 heures',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Choisir les clients que l’on veut servir dans les cinq prochaines années relève du marketing ___.',
+              options: ['opérationnel', 'direct', 'viral', 'stratégique'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’analyse de marché, le choix des cibles et le positionnement à long terme définissent le marketing stratégique ; les actions ponctuelles de communication/promo relèvent de l’opérationnel.',
+                '**Stratégique** : analyser, choisir une cible et une position. **Opérationnel** : agir avec les 4P (affiches, promotions, prix…).',
             },
           },
           {
@@ -730,6 +738,28 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le marketing pilote l’adéquation offre-demande dès l’amont (création/design) jusqu’au suivi de satisfaction et au renouvellement.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Optique Production vs Produit',
+            stepTitle: 'Retenir : optiques de l’entreprise',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque phrase à l’optique qu’elle montre.',
+              pairs: [
+                { left: '« Produisons beaucoup et pas cher. »', right: 'optique production' },
+                { left: '« Poussons les clients à acheter notre stock. »', right: 'optique vente' },
+                { left: '« Partons des besoins des clients. »', right: 'optique marketing' },
+                { left: '« Servons le client sans nuire à la société. »', right: 'marketing sociétal' },
+              ],
+              explanation:
+                'La cinquième est l’optique produit : « faisons le meilleur produit possible ». Elle risque de tomber dans la myopie marketing.',
             },
           },
         ],
@@ -874,17 +904,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le marketing interne (motiver et informer ses propres collaborateurs) précède la réussite du marketing externe.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p1_q3',
-              type: 'mcq',
-              prompt: 'Une association nationale de défense des consommateurs critique publiquement les frais cachés d’une application financière. À quelle catégorie des 7 publics appartient-elle ?',
-              options: [
-                'Le public financier',
-                'Le public interne',
-                'Le public d’action citoyenne',
-                'Le marché des revendeurs',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Une banque qui prête de l’argent à l’entreprise fait partie de son public ___.',
+              options: ['interne', 'des médias', 'financier', 'local'],
               correctAnswerIndex: 2,
               explanation:
-                'Les associations de consommateurs, ONG environnementales et groupes de pression civiques composent le public d’action citoyenne.',
+                'Le public financier regroupe les banques, les investisseurs et les actionnaires : ils décident d’apporter de l’argent ou non.',
             },
           },
           {
@@ -903,17 +929,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Toujours distinguer le « public interne » (les collaborateurs de l’entreprise) du « public local » (les habitants du quartier autour du site).',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p1_q4',
-              type: 'mcq',
-              prompt: 'Quel rôle marketing spécifique joue le « public interne » d’une organisation ?',
-              options: [
-                'Il vote les lois sur la concurrence au Parlement',
-                'Des salariés satisfaits et impliqués améliorent l’expérience client et diffusent une image positive à l’extérieur',
-                'Il fixe le taux de TVA applicable aux ventes en ligne',
-                'Il achète exclusivement les matières premières agricoles',
-              ],
+              type: 'true_false',
+              prompt:
+                'La satisfaction des employés n’a aucun effet sur les clients.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Les employés constituent le public interne : leur satisfaction et leur adhésion rejaillissent directement sur la qualité de service et la réputation externe.',
+                'Les employés forment le **public interne**. Bien traités et bien informés, ils accueillent mieux les clients et parlent bien de l’entreprise.',
             },
           },
           {
@@ -933,17 +955,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas marché des entreprises (achat pour transformer ou fonctionner) et marché des revendeurs (achat pour revendre en l’état avec bénéfice).',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p1_q5',
-              type: 'mcq',
-              prompt: 'Un grossiste abidjanais achète 2 000 smartphones auprès d’un importateur uniquement pour les revendre aux boutiques des quartiers avec une marge. À quel type de marché client appartient-il ?',
-              options: [
-                'Le marché des consommateurs finals (B2C)',
-                'Le marché public gouvernemental',
-                'Le marché des revendeurs',
-                'Le public financier',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Une couturière achète du tissu pour fabriquer des robes à vendre. Le vendeur de tissu travaille ici sur le marché ___.',
+              options: ['industriel', 'des consommateurs', 'des revendeurs', 'public'],
+              correctAnswerIndex: 0,
               explanation:
-                'Acheter des biens sans les transformer dans le seul but de les revendre à un prix supérieur pour réaliser un profit définit le marché des revendeurs.',
+                'Sur le marché **industriel**, on achète pour transformer. Sur le marché **des revendeurs**, on achète pour revendre sans transformer.',
             },
           },
           {
@@ -971,6 +989,28 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Les achats réalisés par les administrations, ministères et organismes publics pour assurer des services publics constituent les marchés publics (B2G).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Fournisseurs et intermédiaires',
+            stepTitle: 'Retenir : marchés clients',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque achat au type de marché.',
+              pairs: [
+                { left: 'Une famille achète du riz pour le repas.', right: 'marché des consommateurs' },
+                { left: 'Un grossiste achète des téléphones à revendre.', right: 'marché des revendeurs' },
+                { left: 'Un ministère équipe ses hôpitaux.', right: 'marché public' },
+                { left: 'Une entreprise vend à des clients étrangers.', right: 'marché international' },
+              ],
+              explanation:
+                'Le même produit peut se vendre sur plusieurs marchés, mais avec un prix, un message et un vendeur différents.',
             },
           },
         ],
@@ -1057,17 +1097,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans les pays à fort pouvoir d’achat fractionné, les « formats mini » et micro-paiements transforment une contrainte économique en succès commercial.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p2_q2',
-              type: 'mcq',
-              prompt: 'Lors d’une période d’inflation réduisant le pouvoir d’achat des ménages, quelle adaptation marketing relève d’une réponse pertinente à l’environnement économique ?',
-              options: [
-                'Supprimer toute information sur les prix',
-                'Proposer des formats fractionnés plus accessibles et renforcer le rapport qualité-prix perçu',
-                'Doubler les prix des produits de première nécessité sans valeur ajoutée',
-                'Fermer les canaux de distribution grand public',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Quand les prix montent et que le pouvoir d’achat baisse, vendre de petits formats répond à l’environnement ___.',
+              options: ['démographique', 'légal', 'écologique', 'économique'],
+              correctAnswerIndex: 3,
               explanation:
-                'Face à une baisse du pouvoir d’achat réel, fractionner les offres (micro-formats) et valoriser l’économie réalisée préserve l’accessibilité.',
+                'Le client dépense moins à chaque achat, et il peut donc rester fidèle à la marque.',
             },
           },
           {
@@ -1086,17 +1122,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Toute rupture technologique est simultanément une menace pour les acteurs figés et une opportunité pour les innovateurs agiles.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p2_q3',
-              type: 'mcq',
-              prompt: 'Pourquoi l’environnement technologique est-il qualifié de « force à double visage » pour les entreprises ?',
-              options: [
-                'Parce qu’il est entièrement gratuit et sans investissement',
-                'Parce qu’il ouvre de nouveaux marchés et gains d’efficacité tout en rendant obsolètes les technologies et modèles anciens',
-                'Parce qu’il ne touche que le secteur agricole',
-                'Parce qu’il supprime le besoin de clients',
-              ],
+              type: 'true_false',
+              prompt:
+                'Pour une entreprise, une nouvelle technologie est toujours une bonne nouvelle.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Selon le principe de destruction créatrice, la technologie génère de nouvelles offres rentables tout en menaçant de disparition les activités dépassées.',
+                'Elle a **deux visages** : elle ouvre de nouveaux marchés et fait disparaître d’anciens produits, comme les cassettes vidéo.',
             },
           },
           {
@@ -1147,17 +1179,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Force/Faiblesse = Interne. Opportunité/Menace = Externe. Une croissance du marché n’est jamais une « Force » de l’entreprise !',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p2_q5',
-              type: 'mcq',
-              prompt: 'Dans le diagnostic SWOT d’une agence digitale abidjanaise, où classer « l’augmentation de 30 % des budgets publicitaires numériques des PME ivoiriennes » ?',
-              options: [
-                'Une Force interne',
-                'Une Faiblesse interne',
-                'Une Opportunité externe',
-                'Un coût fixe comptable',
-              ],
+              type: 'fill_words',
+              prompt:
+                '« Notre équipe parle quatre langues » se classe dans les ___ de la matrice SWOT.',
+              options: ['opportunités', 'menaces', 'forces', 'faiblesses'],
               correctAnswerIndex: 2,
               explanation:
-                'Cette hausse des budgets provient de l’évolution externe du marché (toutes les agences peuvent en bénéficier) : c’est donc une Opportunité externe.',
+                'C’est un atout **interne**. Une opportunité vient de l’extérieur : tous les concurrents pourraient en profiter.',
             },
           },
           {
@@ -1187,6 +1215,28 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le modèle PESTEL explore les 6 forces externes du macroenvironnement afin d’identifier les Opportunités et Menaces intégrées ensuite dans le SWOT.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Poids de la population',
+            stepTitle: 'Retenir : PESTEL',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la dimension concernée.',
+              pairs: [
+                { left: 'La population devient plus jeune.', right: 'socioculturelle' },
+                { left: 'Une loi interdit les sachets en plastique.', right: 'légale' },
+                { left: 'La 5G arrive dans la capitale.', right: 'technologique' },
+                { left: 'Les pluies deviennent plus rares.', right: 'écologique' },
+              ],
+              explanation:
+                'Il manque deux dimensions : politique (stabilité, choix du gouvernement) et économique (revenus, prix, emploi).',
             },
           },
         ],
@@ -1267,17 +1317,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la pratique professionnelle, on commence toujours par les données secondaires (documentaires) avant de financer des données primaires (terrain).',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p3_q2',
-              type: 'mcq',
-              prompt: 'Quel type de données exploite-t-on lorsqu’on analyse les statistiques publiques de l’ARTCI ou de l’INS avant de lancer un sondage terrain ?',
-              options: [
-                'Des données primaires qualitatives',
-                'Des données secondaires (étude documentaire)',
-                'Un focus group expérimental',
-                'Une enquête par quotas probabilistes',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Des données recueillies spécialement par l’entreprise, pour sa propre étude, sont des données ___.',
+              options: ['secondaires', 'publiques', 'primaires', 'anciennes'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les statistiques et rapports déjà publiés par des organismes tiers constituent des données secondaires relevant de l’étude documentaire.',
+                'Les données **secondaires** existaient déjà : rapports, statistiques officielles. On les consulte d’abord, car elles coûtent moins cher.',
             },
           },
           {
@@ -1357,17 +1403,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Toujours pré-tester un questionnaire auprès de 10 à 15 personnes avant le lancement massif pour repérer les ambiguïtés.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p3_q5',
-              type: 'mcq',
-              prompt: 'Parmi ces formulations destinées à un sondage, laquelle respecte les règles méthodologiques d’un questionnaire sans biais ?',
-              options: [
-                '« Comme tout client moderne, préférez-vous notre application ultra-rapide ? »',
-                '« Combien de fois par mois utilisez-vous un service de paiement mobile ? (0, 1–3, 4–10, plus de 10) »',
-                '« Utilisez-vous notre application souvent et la trouvez-vous chère ? »',
-                '« Quel est votre taux d’amortissement fiscal marginal net ? »',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '« Trouvez-vous notre service rapide et bon marché ? » est une mauvaise question, car elle ___.',
+              options: ['pose deux questions à la fois', 'est trop courte', 'est trop neutre', 'demande un nombre'],
+              correctAnswerIndex: 0,
               explanation:
-                'La deuxième option est neutre, ne pose qu’une seule question précise à la fois et propose des tranches chiffrées objectives.',
+                'Un client peut trouver le service rapide mais cher : il ne sait plus quoi répondre. On sépare les deux questions.',
             },
           },
           {
@@ -1384,17 +1426,35 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : savoir « combien d’étudiants sont prêts à payer 3 000 FCFA/mois » exige un questionnaire quantitatif, jamais un simple entretien de 5 personnes.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch2_p3_q6',
-              type: 'mcq',
-              prompt: 'Une marque veut mesurer précisément quel pourcentage des habitants de Cocody connaît son nouveau slogan publicitaire. Quelle approche doit-elle retenir ?',
-              options: [
-                'Une étude qualitative par 4 entretiens individuels',
-                'Une étude quantitative par sondage sur un échantillon représentatif',
-                'Une observation silencieuse sans poser de questions',
-                'Uniquement l’analyse de ses factures fournisseurs',
-              ],
+              type: 'true_false',
+              prompt:
+                'Pour connaître le pourcentage d’habitants qui connaissent une marque, il suffit d’interroger huit personnes en profondeur.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Mesurer un pourcentage (taux de notoriété) sur une population donnée exige une étude quantitative représentative.',
+                'Un pourcentage demande une étude **quantitative**, sur un échantillon assez grand et représentatif. Huit entretiens servent plutôt à comprendre les raisons.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Système d’Information Marketing',
+            stepTitle: 'Retenir : méthodes d’étude',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin à la méthode adaptée.',
+              pairs: [
+                { left: 'Connaître les chiffres déjà publiés', right: 'étude documentaire' },
+                { left: 'Comprendre pourquoi les clients partent', right: 'entretiens ou focus group' },
+                { left: 'Mesurer un pourcentage dans la population', right: 'sondage représentatif' },
+                { left: 'Voir comment on circule en magasin', right: 'observation' },
+              ],
+              explanation:
+                'On commence souvent par le documentaire, puis on comprend (qualitatif), puis on mesure (quantitatif).',
             },
           },
         ],
@@ -1481,17 +1541,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’intervention marketing varie selon l’étape : visibilité en étape 1–2, preuves et comparatifs en étape 3, fluidité de paiement en étape 4, suivi SAV en étape 5.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p1_q1',
-              type: 'mcq',
-              prompt: 'Un consommateur compare l’autonomie, le prix et la garantie de trois smartphones avant de se décider. À quelle étape du processus d’achat se situe-t-il ?',
-              options: [
-                'La reconnaissance du besoin',
-                'L’évaluation des alternatives',
-                'Le comportement post-achat',
-                'La dissonance cognitive',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '« Mon téléphone ne tient plus la charge, il m’en faut un autre. » C’est l’étape de ___.',
+              options: ['la décision d’achat', 'la recherche d’informations', 'l’évaluation des choix', 'la reconnaissance du besoin'],
+              correctAnswerIndex: 3,
               explanation:
-                'Comparer plusieurs marques candidates sur des critères précis (prix, autonomie, garantie) correspond exactement à la 3e étape : l’évaluation des alternatives.',
+                'Les cinq étapes : reconnaître le besoin, chercher des informations, évaluer, décider, puis réagir après l’achat.',
             },
           },
           {
@@ -1595,17 +1651,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le réflexe : plus le prix et le risque perçu sont élevés, plus l’implication est forte et plus le client exige des preuves techniques et des avis fiables.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p1_q5',
-              type: 'mcq',
-              prompt: 'L’achat hebdomadaire d’une bouteille d’eau minérale ou d’un paquet de sucre par habitude relève de quel type de comportement d’achat ?',
-              options: [
-                'Un achat complexe à très forte implication',
-                'Un achat routinier (faible implication et faibles différences perçues)',
-                'Un achat industriel B2B sur appel d’offres',
-                'Un achat réduisant une dissonance majeure',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Acheter un paquet de sucre est un achat routinier.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Un bien peu coûteux, fréquemment acheté par habitude sans longue comparaison entre marques correspond à un comportement d’achat routinier.',
+                'Il est peu cher et fait par habitude. Acheter une voiture est un achat **complexe** : cher, risqué, longuement comparé.',
             },
           },
           {
@@ -1624,17 +1676,35 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La communication post-achat rassure le client sur la justesse de sa décision et transforme l’acheteur ponctuel en ambassadeur fidèle.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p1_q6',
-              type: 'mcq',
-              prompt: 'Quelle action marketing permet le plus efficacement de réduire la dissonance cognitive juste après l’achat d’un équipement coûteux ?',
-              options: [
-                'Couper tout contact avec le client dès l’encaissement',
-                'Envoyer un message de confirmation rassurant, un guide d’utilisation clair et assurer un SAV réactif',
-                'Supprimer la facture et les conditions de garantie',
-                'Augmenter immédiatement le prix pour les futurs acheteurs',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Après un achat cher, le client se demande s’il a bien fait. Ce doute s’appelle la ___.',
+              options: ['dissonance cognitive', 'perception sélective', 'notoriété assistée', 'valeur faciale'],
+              correctAnswerIndex: 0,
               explanation:
-                'Accompagner l’acheteur après la vente (onboarding, garantie, SAV) confirme la pertinence de son choix et élimine l’anxiété post-achat.',
+                'L’entreprise le rassure avec un message clair, un guide d’utilisation et un bon service après-vente.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Les 5 étapes de la décision',
+            stepTitle: 'Retenir : facteurs d’influence',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple au type de facteur.',
+              pairs: [
+                { left: 'Porter un pagne pour une cérémonie', right: 'facteur culturel' },
+                { left: 'Suivre l’avis de ses amis', right: 'facteur social' },
+                { left: 'Avoir 20 ans et un petit budget', right: 'facteur personnel' },
+                { left: 'Ne voir que les publicités de motos', right: 'facteur psychologique' },
+              ],
+              explanation:
+                'La perception sélective est psychologique : on remarque surtout ce qui répond à un projet du moment.',
             },
           },
         ],
@@ -1686,17 +1756,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Segmenter ne divise pas l’entreprise : cela lui permet de concentrer ses ressources là où son offre crée le maximum de valeur.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p2_q1',
-              type: 'mcq',
-              prompt: 'Quelle propriété caractérise deux segments de marché correctement construits ?',
-              options: [
-                'Les consommateurs d’un même segment ont des comportements totalement opposés',
-                'Forte homogénéité à l’intérieur de chaque segment et forte hétérogénéité entre segments distincts',
-                'Tous les segments doivent avoir exactement la même taille et le même prix',
-                'Les segments ne tiennent jamais compte des besoins clients',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Dans un bon segment, les clients ont des besoins ___ entre eux.',
+              options: ['opposés', 'inconnus', 'très différents', 'proches'],
+              correctAnswerIndex: 3,
               explanation:
-                'Une bonne segmentation regroupe ensemble les clients aux attentes similaires (homogénéité intra-segment) et sépare nettement les groupes aux réponses marketing différentes (hétérogénéité inter-segments).',
+                'À l’intérieur d’un segment, les clients se ressemblent. D’un segment à l’autre, ils sont différents.',
             },
           },
           {
@@ -1806,17 +1872,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pose toujours la question : « Est-ce que ce segment justifie réellement un produit, un prix ou un message différent ? » Si non, fusionne !',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p2_q5',
-              type: 'mcq',
-              prompt: 'Quel risque financier majeur court une PME qui pratique une « sur-segmentation » excessive de son marché ?',
-              options: [
-                'L’explosion des coûts de conception, de logistique et de communication pour des segments trop étroits pour être rentables',
-                'La disparition totale de ses concurrents en 24 heures',
-                'Une réduction automatique de ses coûts fixes à zéro',
-                'L’impossibilité légale de fixer un prix de vente',
-              ],
-              correctAnswerIndex: 0,
+              type: 'true_false',
+              prompt:
+                'Plus une petite entreprise crée de segments, plus elle gagne d’argent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Trop fragmenter le marché détruit les économies d’échelle et alourdit les coûts opérationnels sans garantir une rentabilité suffisante par segment.',
+                'Trop de segments, c’est la **sur-segmentation** : chaque groupe est trop petit et demande un produit et un message à part. Les coûts explosent.',
             },
           },
           {
@@ -1833,17 +1895,35 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : un éditeur de logiciel de facturation segmente en « Auto-entrepreneurs », « PME 10–100 salariés » et « Grands comptes multi-filiales ».',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p2_q6',
-              type: 'mcq',
-              prompt: 'Un fournisseur de solutions cloud B2B divise ses prospects selon leur secteur d’activité, leur effectif salarié et leur chiffre d’affaires annuel. Quels critères mobilise-t-il ?',
-              options: [
-                'Des critères de cycle de vie familial',
-                'Des critères firmographiques adaptés au B2B',
-                'Des critères purement psychologiques individuels',
-                'Des critères climatiques',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'En B2B, classer ses clients selon leur nombre de salariés utilise un critère ___.',
+              options: ['psychographique', 'comportemental', 'climatique', 'firmographique'],
+              correctAnswerIndex: 3,
               explanation:
-                'En B2B, le secteur, la taille (effectif) et le chiffre d’affaires sont les variables firmographiques équivalentes aux critères sociodémographiques du B2C.',
+                'Pour les entreprises, on regarde le secteur, la taille et le chiffre d’affaires : c’est l’équivalent de l’âge et du revenu pour les personnes.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Pourquoi segmenter ?',
+            stepTitle: 'Retenir : critères de segmentation',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple au type de critère.',
+              pairs: [
+                { left: 'Habiter en ville ou au village', right: 'géographique' },
+                { left: 'Avoir entre 15 et 20 ans', right: 'sociodémographique' },
+                { left: 'Aimer l’aventure et la nature', right: 'psychographique' },
+                { left: 'Acheter trois fois par semaine', right: 'comportemental' },
+              ],
+              explanation:
+                'On croise souvent plusieurs critères : « 15 à 20 ans, en ville, achète chaque semaine ».',
             },
           },
         ],
@@ -1909,17 +1989,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'On ne fixe jamais un prix ou une campagne publicitaire avant d’avoir validé la triade Segmentation → Ciblage → Positionnement.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p3_q1',
-              type: 'mcq',
-              prompt: 'Dans quel ordre logique s’enchaînent les étapes de la démarche stratégique STP ?',
-              options: [
-                'Positionnement → Segmentation → Ciblage',
-                'Segmentation → Ciblage → Positionnement',
-                'Ciblage → Mix 4P → Segmentation',
-                'Publicité → Positionnement → Étude de marché',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Dans la démarche STP, on segmente, on ___ , puis on se positionne.',
+              options: ['communique', 'vend', 'cible', 'distribue'],
+              correctAnswerIndex: 2,
               explanation:
-                'On découpe d’abord le marché (Segmentation), on sélectionne ensuite les segments visés (Ciblage), puis on définit l’image distinctive de l’offre (Positionnement).',
+                'S : segmentation. **T : ciblage** (*targeting*). P : positionnement. Les 4P viennent ensuite.',
             },
           },
           {
@@ -1965,17 +2041,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : un petit torréfacteur artisanal renonce au segment hyper-concurrentiel du café premier prix pour cibler les hôtels 4–5 étoiles à forte marge.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p3_q3',
-              type: 'mcq',
-              prompt: 'Pourquoi une PME peut-elle rationnellement écarter le segment le plus volumineux d’un marché lors de son ciblage ?',
-              options: [
-                'Parce que les gros segments sont interdits aux PME',
-                'Parce que ce segment peut être dominé par de puissants concurrents à faibles marges, hors de portée de ses ressources',
-                'Parce que la taille d’un segment n’a jamais d’intérêt',
-                'Parce que le ciblage se fait toujours par tirage au sort',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Une petite entreprise peut gagner plus en visant un segment étroit.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’attractivité d’un segment s’évalue en croisant volume, croissance, intensité concurrentielle et adéquation avec les ressources internes de l’entreprise.',
+                'Le plus grand segment attire aussi les concurrents les plus **puissants**.',
             },
           },
           {
@@ -2053,17 +2125,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un positionnement doit rester cohérent dans la durée ; s’il devient obsolète face au marché, l’entreprise engage un « repositionnement » planifié.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch3_p3_q6',
-              type: 'mcq',
-              prompt: 'Une marque de smartphones promet en même temps d’être « le téléphone le moins cher du marché » et « le symbole ultime du luxe prestigieux », puis change de slogan chaque trimestre. Quelle erreur de positionnement commet-elle ?',
-              options: [
-                'Un positionnement confus',
-                'Un ciblage concentré parfait',
-                'Une segmentation comportementale réussie',
-                'Un avantage concurrentiel durable',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'Une marque se présente comme « la moins chère » puis comme « la plus luxueuse ». Son positionnement est ___.',
+              options: ['concentré', 'étroit', 'confus', 'crédible'],
+              correctAnswerIndex: 2,
               explanation:
-                'Additionner des promesses contradictoires et modifier sans cesse son discours crée un positionnement confus : le client ne sait plus ce que représente la marque.',
+                'Le client ne sait plus ce que la marque représente. Il faut une seule promesse, répétée dans le temps.',
             },
           },
           {
@@ -2095,6 +2163,28 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'L’énoncé de positionnement situe d’abord l’offre dans une catégorie compréhensible (identification) puis précise la promesse distinctive et sa preuve (différenciation).',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'De l’analyse au mix',
+            stepTitle: 'Retenir : ciblage et positionnement',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Ciblage indifférencié', right: 'la même offre pour tout le marché' },
+                { left: 'Ciblage différencié', right: 'une offre par segment choisi' },
+                { left: 'Ciblage concentré', right: 'un seul segment, une niche' },
+                { left: 'Carte perceptuelle', right: 'voir la place des marques dans l’esprit des clients' },
+              ],
+              explanation:
+                'Un bon positionnement croise trois choses : ce que veut la cible, ce que la marque sait vraiment faire, et ce que les concurrents ne disent pas.',
             },
           },
         ],
@@ -2170,17 +2260,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La concurrence de base porte sur le produit tangible, mais la fidélisation durable se gagne sur le produit augmenté.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p1_q1',
-              type: 'mcq',
-              prompt: 'Une boutique informatique inclut gratuitement l’installation des logiciels, une garantie pièces et main-d’œuvre de 2 ans et une assistance WhatsApp 7j/7. À quel niveau du produit ces éléments appartiennent-ils ?',
-              options: [
-                'Le produit central uniquement',
-                'Le produit augmenté',
-                'Le macroenvironnement légal',
-                'Le poids mort BCG',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Pour un téléphone, la garantie de deux ans appartient au produit ___.',
+              options: ['central', 'générique', 'tangible', 'augmenté'],
+              correctAnswerIndex: 3,
               explanation:
-                'La garantie, l’installation offerte et le support après-vente constituent les services périphériques du produit augmenté.',
+                'Central : le besoin (communiquer). Tangible : l’appareil, l’écran, la marque. **Augmenté** : les services en plus.',
             },
           },
           {
@@ -2202,17 +2288,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p1_q2',
-              type: 'mcq',
-              prompt: 'Une marque de cosmétiques naturels propose 4 lignes de produits (savons, huiles, crèmes, shampoings), avec 5 variantes dans chaque ligne. Quelles sont la largeur et la longueur de sa gamme ?',
-              options: [
-                'Largeur = 5 ; Longueur = 9',
-                'Largeur = 4 ; Longueur = 20',
-                'Largeur = 20 ; Longueur = 4',
-                'Largeur = 4 ; Longueur = 5',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Une marque a 3 lignes de produits et 6 articles dans chaque ligne. La longueur de sa gamme est ___.',
+              options: ['3', '9', '6', '18'],
+              correctAnswerIndex: 3,
               explanation:
-                'La largeur correspond au nombre de lignes (4) et la longueur au nombre total de références : 4 × 5 = 20 articles.',
+                '**Largeur** = nombre de lignes = 3. **Longueur** = nombre total d’articles = 3 × 6 = 18.',
             },
           },
           {
@@ -2246,17 +2328,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un produit ne reste jamais éternellement en maturité : anticiper le déclin par l’innovation ou la relance (re-design, nouveaux usages) est vital.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p1_q3',
-              type: 'mcq',
-              prompt: 'Durant quelle phase du cycle de vie du produit les ventes atteignent-elles leur niveau maximal tandis que la concurrence devient la plus intense ?',
-              options: [
-                'La phase de lancement',
-                'La phase de maturité',
-                'La phase de recherche en laboratoire',
-                'La phase de déclin avancé',
-              ],
+              type: 'true_false',
+              prompt:
+                'Dans le cycle de vie d’un produit, les ventes sont les plus élevées pendant le lancement.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La phase de maturité correspond au plafond des ventes (marché équipé) et à une vive bataille concurrentielle pour défendre les parts de marché.',
+                'Au lancement, peu de gens connaissent le produit. Le maximum est atteint à la **maturité**, quand la concurrence est la plus forte.',
             },
           },
           {
@@ -2401,6 +2479,28 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'En libre-service comme en e-commerce, le packaging remplit une double mission : technique (protection) et commerciale (visibilité, information, séduction).',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Anatomie du produit',
+            stepTitle: 'Retenir : matrice BCG',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque produit à sa case.',
+              pairs: [
+                { left: 'Forte part de marché, marché en forte croissance', right: 'Vedette' },
+                { left: 'Forte part de marché, marché en faible croissance', right: 'Vache à lait' },
+                { left: 'Faible part de marché, marché en forte croissance', right: 'Dilemme' },
+                { left: 'Faible part de marché, marché en faible croissance', right: 'Poids mort' },
+              ],
+              explanation:
+                'L’argent des Vaches à lait sert à financer les Dilemmes, pour en faire des Vedettes.',
+            },
+          },
         ],
       }),
 
@@ -2490,17 +2590,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce infaillible : « MarGe » divise par le coût d’achat (G comme dépense engagée) ; « MarQue » divise par le prix de vente (étiquette de la marque).',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p2_q2',
-              type: 'mcq',
-              prompt: 'Un commerçant achète un routeur Wi-Fi à 30 000 FCFA HT et le revend à 40 000 FCFA HT. Quel est son taux de marque ?',
-              options: [
-                '33,3 %',
-                '25 %',
-                '40 %',
-                '10 %',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un article acheté 21 000 FCFA est revendu 28 000 FCFA. Son taux de marque est ___ %.',
+              options: ['25', '33', '70', '75'],
+              correctAnswerIndex: 0,
               explanation:
-                'Marge = 40 000 − 30 000 = 10 000 FCFA. Taux de marque = Marge / Prix de vente HT = 10 000 / 40 000 = 0,25 soit 25 % (le taux de marge serait 10 000 / 30 000 = 33,3 %).',
+                'Marge = 7 000. Taux de **marque** = 7 000 ÷ 28 000 (prix de vente) = 25 %. Le taux de **marge** se calcule sur le prix d’achat : 33 %.',
             },
           },
           {
@@ -2522,17 +2618,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p2_q3',
-              type: 'mcq',
-              prompt: 'Une plateforme de streaming augmente son abonnement mensuel de 20 % et constate une baisse de 5 % seulement du nombre d’abonnés. Quelle est son élasticité-prix et que signifie-t-elle ?',
-              options: [
-                'e_p = −4 : demande très élastique',
-                'e_p = −0,25 : demande inélastique (peu sensible à la hausse de prix)',
-                'e_p = +0,25 : effet Veblen de luxe pur',
-                'e_p = −1 : élasticité parfaitement unitaire',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un prix monte de 10 % et les ventes baissent de 30 %. L’élasticité-prix vaut ___.',
+              options: ['−0,3', '3', '−3', '−20'],
+              correctAnswerIndex: 2,
               explanation:
-                'e_p = (−5 %) / (+20 %) = −0,25. Comme |−0,25| < 1, la demande est inélastique : les abonnés restent fidèles malgré la hausse tarifaire.',
+                '−30 % ÷ +10 % = −3. Comme 3 est plus grand que 1, la demande est **élastique** : les clients réagissent beaucoup au prix.',
             },
           },
           {
@@ -2608,17 +2700,35 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une baisse de prix est copiée en 24 heures ; une différenciation par la qualité, la marque ou le service protège durablement la marge.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p2_q6',
-              type: 'mcq',
-              prompt: 'Pourquoi les stratèges marketing déconseillent-ils généralement de déclencher une « guerre des prix » frontale contre un concurrent de taille équivalente ?',
-              options: [
-                'Parce que les baisses de prix sont interdites par la loi en toute circonstance',
-                'Parce que le concurrent peut répliquer immédiatement, détruisant les marges de tout le secteur sans gain durable de part de marché',
-                'Parce qu’une baisse de prix augmente toujours automatiquement les coûts fixes',
-                'Parce que les clients n’aiment jamais payer moins cher',
-              ],
+              type: 'true_false',
+              prompt:
+                'Baisser fortement ses prix fait toujours gagner des parts de marché durables.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La réplique immédiate des concurrents annule l’avantage volume tout en érodant durablement la rentabilité et la valeur perçue de l’ensemble du marché.',
+                'Les concurrents peuvent baisser leurs prix aussitôt. Tout le monde perd alors sa marge : c’est la **guerre des prix**.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Revenu et signal de valeur',
+            stepTitle: 'Retenir : stratégies de prix',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la stratégie.',
+              pairs: [
+                { left: 'Prix élevé au lancement, pour les premiers acheteurs', right: 'écrémage' },
+                { left: 'Prix bas au lancement, pour attirer beaucoup de monde', right: 'pénétration' },
+                { left: 'Même prix que les concurrents', right: 'alignement' },
+                { left: 'Version de base gratuite, options payantes', right: 'freemium' },
+              ],
+              explanation:
+                'Le prix est le seul des 4P qui rapporte directement de l’argent ; les trois autres en coûtent.',
             },
           },
         ],
@@ -2671,17 +2781,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Plus un canal est long, plus la couverture géographique s’élargit — mais plus le producteur partage sa marge et s’éloigne du client final.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p3_q1',
-              type: 'mcq',
-              prompt: 'Une marque ivoirienne de vêtements vend exclusivement sur son propre site web et dans son showroom de Cocody, sans aucun revendeur externe. Quel type de canal utilise-t-elle ?',
-              options: [
-                'Un canal long',
-                'Un canal direct (ultra-court)',
-                'Un canal de grossistes multiples',
-                'Une distribution intensive de masse',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Producteur → grossiste → détaillant → client : c’est un canal ___.',
+              options: ['direct', 'court', 'long', 'exclusif'],
+              correctAnswerIndex: 2,
               explanation:
-                'Lorsqu’il n’existe aucun intermédiaire indépendant entre le producteur et le consommateur final, il s’agit d’un canal direct.',
+                'Direct : aucun intermédiaire. Court : un seul. **Long** : au moins deux.',
             },
           },
           {
@@ -2729,17 +2835,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans le multicanal, les canaux coexistent (et parfois se concurrencent) ; dans l’omnicanal, ils coopèrent pour offrir une expérience client unifiée.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p3_q3',
-              type: 'mcq',
-              prompt: 'Qu’est-ce qui différencie fondamentalement une stratégie « omnicanale » d’une simple stratégie « multicanale » ?',
-              options: [
-                'L’omnicanal supprime tous les magasins physiques',
-                'L’omnicanal interconnecte tous les canaux (web, mobile, magasin) avec données et stocks unifiés pour un parcours client sans couture',
-                'Le multicanal est réservé exclusivement aux administrations publiques',
-                'L’omnicanal interdit les paiements mobiles',
-              ],
+              type: 'true_false',
+              prompt:
+                '« Multicanal » et « omnicanal » veulent dire la même chose.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’omnicanal brise les silos entre canaux physiques et numériques afin que le client puisse passer librement de l’un à l’autre avec le même historique et le même service.',
+                'En multicanal, le site et le magasin existent **côte à côte**. En omnicanal, ils sont **reliés** : on commande en ligne et on retire en boutique, avec le même stock.',
             },
           },
           {
@@ -2774,17 +2876,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour un service immatériel, le client juge la qualité à travers les 3P visibles : l’attitude humaine (People), la fluidité (Process) et les signes tangibles (Physical Evidence).',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p3_q4',
-              type: 'mcq',
-              prompt: 'Quels sont les trois « P » ajoutés au modèle classique des 4P pour constituer les 7P du marketing des services ?',
-              options: [
-                'Profit, Production et Partenariat',
-                'People (Personnel), Process (Processus) et Physical Evidence (Preuves matérielles)',
-                'Publicité, Packaging et Psychologie',
-                'Politique, Population et Patrimoine',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Pour un salon de coiffure, l’accueil et le savoir-faire des coiffeurs correspondent au P « ___ ».',
+              options: ['Price', 'Place', 'Process', 'People'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’extension aux services ajoute People (facteur humain), Process (déroulement du service) et Physical Evidence (supports matériels/visuels tangibilisant le service).',
+                'Les services ajoutent trois P : **People** (les personnes), **Process** (le déroulement) et **Physical Evidence** (les preuves visibles).',
             },
           },
           {
@@ -2842,6 +2940,28 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Un parcours d’inscription papier lourd contredit frontalement le positionnement de rapidité : c’est une défaillance du 6e P (Process).',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Direct, court et long',
+            stepTitle: 'Retenir : caractéristiques des services',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple à la caractéristique.',
+              pairs: [
+                { left: 'Une place vide dans un car est perdue.', right: 'périssabilité' },
+                { left: 'On ne peut pas toucher un conseil.', right: 'intangibilité' },
+                { left: 'La coupe se fait en présence du client.', right: 'inséparabilité' },
+                { left: 'La qualité change selon l’employé.', right: 'variabilité' },
+              ],
+              explanation:
+                'Pour rassurer malgré tout, une entreprise de services montre des preuves : locaux propres, avis de clients, démonstrations.',
+            },
+          },
         ],
       }),
 
@@ -2897,17 +3017,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'AIDA relie les trois niveaux d’objectifs de communication : Cognitif (Attention/Intérêt = faire savoir), Affectif (Désir = faire aimer) et Conatif (Action = faire agir).',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p4_q1',
-              type: 'mcq',
-              prompt: 'Dans le modèle AIDA, à quelle étape correspond l’insertion d’un bouton visible « Télécharger l’application maintenant » à la fin d’une vidéo promotionnelle ?',
-              options: [
-                'Attention',
-                'Intérêt',
-                'Action (objectif conatif)',
-                'Dissonance cognitive',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Dans le modèle AIDA, après l’attention et l’intérêt vient le ___.',
+              options: ['prix', 'désir', 'budget', 'doute'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’appel à l’action (CTA) vise à déclencher le passage à l’acte concret du prospect : c’est le stade « Action » (dimension conative).',
+                'Attention, intérêt, **désir**, action. On n’affiche le bouton « Acheter » qu’une fois l’envie créée.',
             },
           },
           {
@@ -2955,17 +3071,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'SEA = résultats immédiats qui s’arrêtent dès qu’on coupe le budget ; SEO = investissement progressif qui génère un trafic durable à coût marginal nul.',
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p4_q3',
-              type: 'mcq',
-              prompt: 'Quelle différence essentielle oppose le SEO au SEA dans une stratégie d’acquisition sur moteur de recherche ?',
-              options: [
-                'Le SEO est interdit aux PME alors que le SEA est obligatoire',
-                'Le SEO optimise le positionnement naturel (gratuit au clic, effet moyen/long terme) tandis que le SEA achète des emplacements sponsorisés (payant au clic, effet immédiat)',
-                'Le SEA sert uniquement à envoyer des courriers papier',
-                'Le SEO et le SEA désignent exactement la même régie publicitaire',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Le SEO améliore le site pour qu’il monte naturellement dans les résultats de recherche.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le SEO (référencement naturel) bâtit une visibilité organique durable ; le SEA (liens sponsorisés) achète une visibilité instantanée facturée au clic (CPC).',
+                'C’est plus lent, mais plus durable. Payer pour apparaître en haut, c’est le **SEA**.',
             },
           },
           {
@@ -3018,17 +3130,13 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_marketing_ch4_p4_q5',
-              type: 'mcq',
-              prompt: 'Une startup dépense 500 000 FCFA en campagnes digitales et acquiert 100 nouveaux clients payants. Quel est son Coût d’Acquisition Client (CAC) ?',
-              options: [
-                '500 FCFA',
-                '5 000 FCFA',
-                '50 000 FCFA',
-                '100 FCFA',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Une campagne coûte 360 000 FCFA et apporte 45 nouveaux clients. Le coût d’acquisition d’un client (CAC) est de ___ FCFA.',
+              options: ['800', '4 500', '8 000', '16 200'],
+              correctAnswerIndex: 2,
               explanation:
-                'CAC = Budget d’acquisition / Nombre de nouveaux clients = 500 000 / 100 = 5 000 FCFA par client.',
+                'CAC = 360 000 ÷ 45 = **8 000** FCFA par client. Il doit rester plus petit que ce que le client rapporte.',
             },
           },
           {
@@ -3058,6 +3166,28 @@ export const INTRO_MARKETING_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'LinkedIn concentre les décideurs professionnels (DRH, DAF, dirigeants) et permet un ciblage précis par fonction, secteur et taille d’entreprise.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Objectifs de communication',
+            stepTitle: 'Retenir : modèle AARRR',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_marketing_ch4_p4_relier',
+              type: 'match',
+              prompt: 'Pour une application de cuisine, associe chaque étape à ce qui se passe.',
+              pairs: [
+                { left: 'Acquisition', right: 'un visiteur télécharge l’application' },
+                { left: 'Activation', right: 'il réussit sa première recette' },
+                { left: 'Rétention', right: 'il revient chaque semaine' },
+                { left: 'Recommandation', right: 'il invite ses amis' },
+              ],
+              explanation:
+                'La cinquième étape est le revenu. Si beaucoup de gens téléchargent mais ne reviennent pas, le problème est la rétention.',
             },
           },
         ],

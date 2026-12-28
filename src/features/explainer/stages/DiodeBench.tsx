@@ -162,11 +162,11 @@ const Characteristic: React.FC<{
       <text x={x0 + 6} y={y - 1} fontSize={fs + 1} fontWeight={800} fill="#0F172A" fontStyle="italic" fontFamily="Georgia, serif">I (mA)</text>
       {!small &&
         ax.uTicks.map((u) => (
-          <text key={`tu${u}`} x={X(u)} y={y0 + 13} fontSize={8.5} fontWeight={600} fill="#64748B" textAnchor="middle">{fmt(u, Number.isInteger(u) ? 0 : 1)}</text>
+          <text key={`tu${u}`} x={X(u)} y={y0 + 13} fontSize={9.2} fontWeight={600} fill="#64748B" textAnchor="middle">{fmt(u, Number.isInteger(u) ? 0 : 1)}</text>
         ))}
       {!small &&
         ax.iTicks.map((i) => (
-          <text key={`ti${i}`} x={x0 - 5} y={Y(i) + 3} fontSize={8.5} fontWeight={600} fill="#64748B" textAnchor="end">{fmt(i, 0)}</text>
+          <text key={`ti${i}`} x={x0 - 5} y={Y(i) + 3} fontSize={8.7} fontWeight={600} fill="#64748B" textAnchor="end">{fmt(i, 0)}</text>
         ))}
       {/* diode idéale (pointillés) */}
       {marks.includes('ideal') && (
@@ -234,7 +234,7 @@ const Characteristic: React.FC<{
           {['R = 1,5 ÷ 0,05 = 30 Ω', 'R = 6 ÷ 0,1 = 60 Ω'].map((t, k) => (
             <g key={t}>
               <circle cx={x - 18} cy={y + 13 + k * 18} r={6.5} fill={ORANGE} />
-              <text x={x - 18} y={y + 16.5 + k * 18} fontSize={9} fontWeight={900} fill="#FFFFFF" textAnchor="middle">{k + 1}</text>
+              <text x={x - 18} y={y + 16.5 + k * 18} fontSize={9.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">{k + 1}</text>
               <text x={x - 6} y={y + 16.5 + k * 18} fontSize={10} fontWeight={800} fill="#9A3412">{t}</text>
             </g>
           ))}
@@ -568,7 +568,7 @@ export const DiodeBench: React.FC<StageProps<DiodeState>> = ({ state, interactiv
             {/* tension mesurée */}
             <rect x={PART.x + 14} y={PART.y + 30} width={78} height={24} rx={7} fill="#0B1220" stroke="#334155" />
             <text x={PART.x + 53} y={PART.y + 47} fontSize={12.5} fontWeight={800} fill="#7DD3FC" textAnchor="middle" fontFamily="ui-monospace, monospace">{fmtU(u)}</text>
-            <text x={PART.x + 53} y={PART.y + 66} fontSize={8.5} fontWeight={700} fill="#94A3B8" textAnchor="middle">aux bornes</text>
+            <text x={PART.x + 53} y={PART.y + 66} fontSize={9.2} fontWeight={700} fill="#94A3B8" textAnchor="middle">aux bornes</text>
 
             {/* anode / cathode */}
             {state.names && state.part !== 'lamp' && (

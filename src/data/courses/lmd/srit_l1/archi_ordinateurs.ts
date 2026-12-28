@@ -145,18 +145,28 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Von Neumann', 'Le principe de von Neumann',
             r`Dans l’architecture de von Neumann, les instructions du programme sont **codées en binaire** et rangées dans la **même mémoire** que les données. Le processeur peut donc lire son programme comme n’importe quelle donnée. Les instructions s’exécutent en séquence, sauf instruction de **rupture de séquence** (saut).`,
-            qcm('lmd_srit_l1_archi_ch1_p1_ex1',
-              'Quelle est la caractéristique principale de l’architecture de von Neumann ?',
-              ['Le programme et les données sont dans deux mémoires séparées', 'Le programme et les données sont rangés dans la même mémoire centrale', 'Le processeur n’a pas de registres', 'Les instructions sont exécutées toutes en même temps'],
-              1, 'Von Neumann : une seule mémoire centrale contient le programme (codé en binaire) et les données. (Une architecture à deux mémoires séparées s’appelle Harvard.)',
-              'Combien de mémoires centrales dans ce modèle ?')),
+            {
+              id: 'lmd_srit_l1_archi_ch1_p1_ex1',
+              type: 'true_false',
+              prompt:
+                'Dans l’architecture de von Neumann, le programme et les données sont rangés dans la même mémoire.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Von Neumann : une seule mémoire centrale contient le programme (codé en binaire) et les données. (Une architecture à deux mémoires séparées s’appelle Harvard.)',
+            }),
           step(2, 'propriete', 'Processeur', 'Unité de commande et UAL',
             r`Le processeur (CPU) contient l’**unité de commande** (UC), qui gère l’exécution des instructions, et l’**unité arithmétique et logique** (UAL), qui fait les calculs. L’UC utilise deux registres clés : le **registre d’instruction** (RI), qui contient l’instruction en cours, et le **compteur ordinal** (CO, ou PC), qui contient l’**adresse** de la prochaine instruction.`,
-            qcm('lmd_srit_l1_archi_ch1_p1_ex2',
-              'Quel registre du processeur contient l’adresse de la prochaine instruction à exécuter ?',
-              ['Le registre d’instruction (RI)', 'L’accumulateur', 'Le compteur ordinal (CO)', 'Le registre d’état'],
-              2, 'Le compteur ordinal (CO, ou PC pour « Program Counter ») contient l’adresse de la prochaine instruction ; le RI contient l’instruction elle-même.',
-              'Il « compte » où l’on en est dans le programme.')),
+            {
+              id: 'lmd_srit_l1_archi_ch1_p1_ex2',
+              type: 'fill_words',
+              prompt:
+                'Le registre qui contient l’adresse de la prochaine instruction à exécuter est le ___.',
+              options: ['registre d’instruction (RI)', 'registre d’état', 'bus d’adresses', 'compteur ordinal (CO)'],
+              correctAnswerIndex: 3,
+              explanation:
+                'Le compteur ordinal (CO, ou PC pour « Program Counter ») contient l’adresse de la prochaine instruction ; le RI contient l’instruction elle-même.',
+            }),
           step(3, 'methode', 'Bus', 'Les bus et l’adressage',
             r`Les **bus** sont des ensembles de fils : le **bus de données** transporte les valeurs, le **bus d’adresses** indique la case mémoire visée, le **bus de commande** dit s’il s’agit d’une lecture ou d’une écriture. Avec $n$ fils d’adresse, on peut désigner $2^{n}$ cases différentes.`,
             qcm('lmd_srit_l1_archi_ch1_p1_ex3',
@@ -173,11 +183,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'On ne peut pas décoder une instruction qu’on n’a pas encore lue.')),
           step(5, 'exemple', 'Mémoires', 'Mémoire vive, mémoire morte, mémoire de masse',
             r`La **RAM** (mémoire vive) se lit et s’écrit rapidement mais **perd son contenu** à la coupure du courant (volatile). La **ROM** (mémoire morte) garde son contenu (programme de démarrage). Les **mémoires auxiliaires** (disque dur, SSD, clé USB) stockent durablement de grandes quantités de données, mais sont plus lentes.`,
-            qcm('lmd_srit_l1_archi_ch1_p1_ex5',
-              'Quelle mémoire perd son contenu quand on éteint l’ordinateur ?',
-              ['La RAM (mémoire vive)', 'La ROM (mémoire morte)', 'Le disque dur', 'Le SSD'],
-              0, 'La RAM est volatile : sans alimentation, son contenu est perdu. La ROM, le disque dur et le SSD conservent les données.',
-              'C’est la mémoire « de travail ».')),
+            {
+              id: 'lmd_srit_l1_archi_ch1_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'La mémoire qui perd son contenu quand on éteint l’ordinateur est la ___.',
+              options: ['RAM', 'ROM', 'mémoire de masse'],
+              correctAnswerIndex: 0,
+              explanation:
+                'La RAM est volatile : sans alimentation, son contenu est perdu. La ROM, le disque dur et le SSD conservent les données.',
+            }),
           step(6, 'piege', 'Unités', 'Octets, mots et puissances de 2',
             r`Piège : en architecture, $1\text{ Ko} = 2^{10} = 1024$ octets et $1\text{ Mo} = 2^{20}$ octets. Et un **mot** mémoire peut faire plusieurs octets : il faut diviser la capacité par la taille du mot pour compter les mots.`,
             qcm('lmd_srit_l1_archi_ch1_p1_ex6',
@@ -185,6 +200,28 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['4 194 304 mots', '1 048 576 mots', '131 072 mots', '32 mots'],
               1, r`$4\text{ Mo} = 2^{22}$ octets, et un mot de 32 bits fait 4 octets : $\frac{2^{22}}{4} = 2^{20} = 1\,048\,576$ mots.`,
               '32 bits = 4 octets.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le rôle de chaque organe',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque organe de l’ordinateur à son rôle.',
+              pairs: [
+                { left: 'UAL', right: 'Fait les calculs et les comparaisons' },
+                { left: 'Unité de commande', right: 'Gère le déroulement des instructions' },
+                { left: 'Bus d’adresses', right: 'Indique la case mémoire visée' },
+                { left: 'Registre d’instruction', right: 'Contient l’instruction en cours' },
+              ],
+              explanation:
+                'L’UAL calcule, l’unité de commande dirige, le bus d’adresses désigne la case et le RI garde l’instruction pendant son exécution.',
+            },
+          },
         ],
       }),
     ],
@@ -228,11 +265,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Base 2', 'Lire un nombre binaire',
             r`En binaire, chaque position vaut une puissance de 2 : de droite à gauche $1, 2, 4, 8, 16, 32…$ Pour convertir en décimal, on additionne les puissances de 2 là où il y a un 1. Exemple : $(1101)_2 = 8 + 4 + 0 + 1 = 13$.`,
-            qcm('lmd_srit_l1_archi_ch2_p1_ex1',
-              'Quelle est la valeur décimale du nombre binaire (1011)₂ ?',
-              ['13', '1011', '7', '11'],
-              3, r`$(1011)_2 = 1\times8 + 0\times4 + 1\times2 + 1\times1 = 11$.`,
-              'Les positions valent 8, 4, 2, 1.')),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p1_ex1',
+              type: 'fill_words',
+              prompt:
+                'Le nombre binaire $(1011)_2$ vaut ___ en décimal.',
+              options: ['13', '11', '7', '1011'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$(1011)_2 = 1\\times8 + 0\\times4 + 1\\times2 + 1\\times1 = 11$.',
+            }),
           step(2, 'methode', 'Divisions', 'Du décimal au binaire : divisions successives',
             r`Méthode : divise le nombre par 2, note le reste, recommence avec le quotient jusqu’à 0. Les restes lus **de bas en haut** donnent l’écriture binaire. Exemple : $13 \to$ restes $1, 0, 1, 1$ donc $(1101)_2$.`,
             qcm('lmd_srit_l1_archi_ch2_p1_ex2',
@@ -242,11 +284,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Décompose 45 en puissances de 2.')),
           step(3, 'methode', 'Hexadécimal', 'Du binaire à l’hexadécimal',
             r`On regroupe les bits par **paquets de 4** à partir de la droite, et chaque paquet donne un chiffre hexadécimal : $0$ à $9$, puis $\text{A} = 10$, $\text{B} = 11$, $\text{C} = 12$, $\text{D} = 13$, $\text{E} = 14$, $\text{F} = 15$.`,
-            qcm('lmd_srit_l1_archi_ch2_p1_ex3',
-              'Quelle est l’écriture hexadécimale du nombre binaire (1011 1110)₂ ?',
-              ['EB', '190', 'BE', 'B14'],
-              2, r`$1011 = 11 = \text{B}$ et $1110 = 14 = \text{E}$ : $(\text{BE})_{16}$. (190 est sa valeur en décimal.)`,
-              'Paquets de 4 bits, de gauche à droite ici.')),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'En hexadécimal, le nombre binaire $(1011\\,1110)_2$ s’écrit ___.',
+              options: ['EB', 'BE', '190', 'B14'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$1011 = 11 = \\text{B}$ et $1110 = 14 = \\text{E}$ : $(\\text{BE})_{16}$. (190 est sa valeur en décimal.)',
+            }),
           step(4, 'methode', 'Octal', 'Du binaire à l’octal',
             r`Même principe avec des **paquets de 3 bits** (car $8 = 2^{3}$) : chaque paquet donne un chiffre de 0 à 7. Exemple : $(010\,111)_2 = (27)_8$.`,
             qcm('lmd_srit_l1_archi_ch2_p1_ex4',
@@ -263,11 +310,38 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'F vaut 15.')),
           step(6, 'piege', 'Nombre de valeurs', '2ⁿ valeurs, mais un maximum de 2ⁿ − 1',
             r`Piège : sur $n$ bits on peut écrire $2^{n}$ valeurs différentes, mais comme on commence à 0, le plus grand entier naturel est $2^{n} - 1$. Sur 8 bits : 256 valeurs, de 0 à 255.`,
-            qcm('lmd_srit_l1_archi_ch2_p1_ex6',
-              'Quel est le plus grand entier naturel (non signé) qu’on peut écrire sur 8 bits ?',
-              ['256', '128', '127', '255'],
-              3, r`$(11111111)_2 = 2^{8} - 1 = 255$. Il y a bien 256 valeurs, de 0 à 255.`,
-              'On commence à compter à 0.')),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p1_ex6',
+              type: 'true_false',
+              prompt:
+                'Sur 8 bits, le plus grand entier naturel (non signé) qu’on peut écrire est 256.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$(11111111)_2 = 2^{8} - 1 = 255$. Il y a bien 256 valeurs, de 0 à 255.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : convertir d’une base à l’autre',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque écriture à sa valeur décimale.',
+              pairs: [
+                { left: '$(110)_2$', right: '6' },
+                { left: '$(27)_8$', right: '23' },
+                { left: '$(\\text{1A})_{16}$', right: '26' },
+                { left: '$(\\text{2F})_{16}$', right: '47' },
+              ],
+              explanation:
+                '$4 + 2 = 6$ ; $2\\times8 + 7 = 23$ ; $16 + 10 = 26$ ; $2\\times16 + 15 = 47$.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -294,11 +368,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'methode', 'Addition', 'L’addition binaire',
             r`On additionne colonne par colonne de droite à gauche, avec $0 + 0 = 0$, $0 + 1 = 1$, $1 + 1 = 10$ (on écrit 0 et on retient 1), $1 + 1 + 1 = 11$ (on écrit 1 et on retient 1).`,
-            qcm('lmd_srit_l1_archi_ch2_p2_ex1',
-              'Quel est le résultat de l’addition binaire (1011)₂ + (0110)₂ ?',
-              ['(1101)₂', '(10001)₂', '(10101)₂', '(1111)₂'],
-              1, r`$1011 + 0110 = 10001$. Vérification en décimal : $11 + 6 = 17 = 16 + 1$.`,
-              'Vérifie avec les valeurs décimales 11 et 6.')),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p2_ex1',
+              type: 'true_false',
+              prompt:
+                'En binaire, $(1011)_2 + (0110)_2 = (10001)_2$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$1011 + 0110 = 10001$. Vérification en décimal : $11 + 6 = 17 = 16 + 1$.',
+            }),
           step(2, 'definition', 'Binaire signé', 'Le binaire signé',
             r`Le bit le plus à gauche sert de **signe** (0 pour +, 1 pour −) et les autres bits donnent la valeur absolue. Défaut : il y a **deux zéros** ($00000000$ et $10000000$), et l’addition ne marche pas directement.`,
             qcm('lmd_srit_l1_archi_ch2_p2_ex2',
@@ -308,11 +387,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Seul le bit de gauche change.')),
           step(3, 'methode', 'CA1', 'Le complément à 1',
             r`Le **complément à 1** (complément restreint) d’un nombre s’obtient en **inversant tous les bits** : les 0 deviennent 1 et les 1 deviennent 0. Il a encore deux zéros ($00000000$ et $11111111$).`,
-            qcm('lmd_srit_l1_archi_ch2_p2_ex3',
-              'Quel est le complément à 1 de 00001100 (sur 8 bits) ?',
-              ['11110011', '11110100', '10001100', '00110000'],
-              0, 'On inverse chaque bit : 00001100 devient 11110011.',
-              'Chaque 0 devient 1 et chaque 1 devient 0.')),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p2_ex3',
+              type: 'fill_words',
+              prompt:
+                'Sur 8 bits, le complément à 1 de 00001100 est ___.',
+              options: ['11110011', '11110100', '10001100', '00110000'],
+              correctAnswerIndex: 0,
+              explanation:
+                'On inverse chaque bit : 00001100 devient 11110011.',
+            }),
           step(4, 'methode', 'CA2', 'Le complément à 2',
             r`Le **complément à 2** s’obtient en faisant le CA1 puis en **ajoutant 1** (on ignore une éventuelle retenue au-delà des $n$ bits). C’est le codage des entiers signés dans tous les processeurs : un seul zéro, et $A - B = A + \text{CA2}(B)$.`,
             qcm('lmd_srit_l1_archi_ch2_p2_ex4',
@@ -323,11 +407,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Complément à 2', formula: r`\text{CA2}(N) = \text{CA1}(N) + 1` } }),
           step(5, 'propriete', 'Plage', 'Les valeurs représentables en CA2',
             r`Sur $n$ bits en CA2, on représente les entiers de $-2^{n-1}$ à $2^{n-1} - 1$ : il y a un négatif de plus que de positifs, car le zéro est compté avec les positifs. Sur 8 bits : de $-128$ à $+127$.`,
-            qcm('lmd_srit_l1_archi_ch2_p2_ex5',
-              'Quelle est la plage des entiers représentables en complément à 2 sur 8 bits ?',
-              ['De 0 à 255', 'De −127 à +127', 'De −128 à +127', 'De −256 à +255'],
-              2, r`$-2^{7} = -128$ à $2^{7} - 1 = 127$.`,
-              r`Utilise $-2^{n-1}$ et $2^{n-1} - 1$ avec $n = 8$.`)),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p2_ex5',
+              type: 'fill_words',
+              prompt:
+                'En complément à 2 sur 8 bits, on peut écrire les entiers de −128 à ___.',
+              options: ['+128', '+255', '+127', '+256'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$-2^{7} = -128$ à $2^{7} - 1 = 127$.',
+            }),
           step(6, 'piege', 'Débordement', 'Le débordement en CA2',
             r`Piège : si le résultat sort de la plage, il y a **débordement** (overflow) : le résultat écrit sur $n$ bits est faux. Signe typique : additionner deux positifs donne un « négatif ». Le processeur le signale par un indicateur (V).`,
             qcm('lmd_srit_l1_archi_ch2_p2_ex6',
@@ -335,6 +424,28 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['Le résultat 150 est correct', 'Il y a débordement : le résultat lu vaut −106', 'Le processeur arrondit à 127', 'Le résultat vaut 50'],
               1, r`$150 > 127$ : débordement. Les 8 bits obtenus, $10010110$, se lisent en CA2 comme $150 - 256 = -106$.`,
               'Compare 150 au maximum représentable.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : coder un nombre négatif',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch2_p2_relier',
+              type: 'match',
+              prompt: 'On code sur 8 bits, sachant que +5 = 00000101. Relie chaque élément à ce qui lui correspond.',
+              pairs: [
+                { left: '−5 en binaire signé', right: '10000101' },
+                { left: 'Complément à 1 de +5', right: '11111010' },
+                { left: '−5 en complément à 2', right: '11111011' },
+                { left: 'Débordement', right: 'Le résultat sort de la plage permise' },
+              ],
+              explanation:
+                'Binaire signé : on met le bit de signe à 1. Complément à 1 : on inverse tous les bits. Complément à 2 : on ajoute encore 1.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -361,11 +472,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'methode', 'Binaire → décimal', 'Les chiffres après la virgule',
             r`Après la virgule, les positions valent $2^{-1} = 0{,}5$, $2^{-2} = 0{,}25$, $2^{-3} = 0{,}125$, $2^{-4} = 0{,}0625$… Exemple : $(1001{,}1101)_2 = 9 + 0{,}5 + 0{,}25 + 0{,}0625 = 9{,}8125$.`,
-            qcm('lmd_srit_l1_archi_ch2_p3_ex1',
-              'Quelle est la valeur décimale du nombre binaire (101,01)₂ ?',
-              ['5,01', '5,25', '5,1', '2,5'],
-              1, r`Partie entière : $(101)_2 = 5$. Partie fractionnaire : $0\times0{,}5 + 1\times0{,}25 = 0{,}25$. Total : $5{,}25$.`,
-              'Après la virgule : 0,5 puis 0,25.')),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p3_ex1',
+              type: 'fill_words',
+              prompt:
+                'Le nombre binaire $(101{,}01)_2$ vaut ___ en décimal.',
+              options: ['5,01', '5,25', '5,1', '2,5'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Partie entière : $(101)_2 = 5$. Partie fractionnaire : $0\\times0{,}5 + 1\\times0{,}25 = 0{,}25$. Total : $5{,}25$.',
+            }),
           step(2, 'methode', 'Décimal → binaire', 'Multiplications successives par 2',
             r`Méthode pour la partie fractionnaire : multiplie par 2, note la partie entière (0 ou 1), garde la partie décimale et recommence. Exemple : $0{,}375 \to 0{,}75$ (0) $\to 1{,}5$ (1) $\to 1{,}0$ (1), donc $0{,}375 = (0{,}011)_2$.`,
             qcm('lmd_srit_l1_archi_ch2_p3_ex2',
@@ -375,18 +491,28 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$0{,}625 = 0{,}5 + 0{,}125$.`)),
           step(3, 'propriete', 'Écriture infinie', 'Certains décimaux n’ont pas d’écriture binaire finie',
             r`Un nombre a une écriture binaire finie seulement s’il s’écrit comme une fraction dont le dénominateur est une puissance de 2. $0{,}75 = \frac34$ s’écrit $(0{,}11)_2$, mais $0{,}1 = \frac{1}{10}$ donne un développement **infini** ($0{,}000110011…$) : l’ordinateur le stocke de façon approchée.`,
-            qcm('lmd_srit_l1_archi_ch2_p3_ex3',
-              'Lequel de ces nombres décimaux a une écriture binaire FINIE ?',
-              ['0,1', '0,3', '0,2', '0,75'],
-              3, r`$0{,}75 = \frac{3}{4} = (0{,}11)_2$. Les nombres $0{,}1$, $0{,}2$ et $0{,}3$ ont un dénominateur contenant le facteur 5 : leur écriture binaire est infinie.`,
-              'Cherche une fraction dont le dénominateur est une puissance de 2.')),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p3_ex3',
+              type: 'true_false',
+              prompt:
+                'Le nombre décimal 0,1 a une écriture binaire infinie.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$0{,}75 = \\frac{3}{4} = (0{,}11)_2$. Les nombres $0{,}1$, $0{,}2$ et $0{,}3$ ont un dénominateur contenant le facteur 5 : leur écriture binaire est infinie.',
+            }),
           step(4, 'methode', 'IEEE 754', 'Coder un nombre en virgule flottante',
             r`En simple précision (32 bits) : 1 bit de **signe** $s$, 8 bits d’**exposant biaisé** $E = e + 127$, 23 bits de **mantisse** $M$. Méthode : écris le nombre en binaire, normalise-le en $1{,}M\times2^{e}$, puis calcule $E$.`,
-            qcm('lmd_srit_l1_archi_ch2_p3_ex4',
-              'On code −6,5 = −(1,101)₂ × 2² en IEEE 754 simple précision (biais 127). Quel est l’exposant biaisé E ?',
-              ['2', '127', '129', '125'],
-              2, r`$E = e + 127 = 2 + 127 = 129 = (10000001)_2$.`,
-              'Ajoute le biais à l’exposant réel.'),
+            {
+              id: 'lmd_srit_l1_archi_ch2_p3_ex4',
+              type: 'fill_words',
+              prompt:
+                'On code $-(1{,}101)_2 \\times 2^{2}$ en IEEE 754 simple précision (biais 127). L’exposant biaisé vaut ___.',
+              options: ['129', '127', '125', '2'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$E = e + 127 = 2 + 127 = 129 = (10000001)_2$.',
+            },
             { formula: { name: 'Exposant biaisé', formula: r`E = e + 127` } }),
           step(5, 'exemple', 'Décodage', 'Décoder un flottant',
             r`Pour décoder : $x = (-1)^{s}\times1{,}M\times2^{E-127}$. Le « 1, » devant la mantisse n’est pas stocké (bit implicite), ce qui gagne un bit de précision.`,
@@ -402,6 +528,28 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['111011', '0011 1011', '0101 1001', '0101 1010'],
               2, r`$5 = 0101$ et $9 = 1001$ : en BCD, $59 = 0101\,1001$. ($111011$ est l’écriture binaire pure de 59.)`,
               'Code le 5, puis le 9.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : les codes des nombres',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque partie ou chaque code à sa description (IEEE 754, 32 bits).',
+              pairs: [
+                { left: 'Bit de signe', right: '1 bit : 0 pour +, 1 pour −' },
+                { left: 'Exposant biaisé', right: '8 bits : exposant réel + 127' },
+                { left: 'Mantisse', right: '23 bits après le « 1, » implicite' },
+                { left: 'BCD', right: '4 bits pour chaque chiffre décimal' },
+              ],
+              explanation:
+                '$1 + 8 + 23 = 32$ bits pour un flottant simple précision. Le BCD, lui, code les chiffres décimaux un par un.',
+            },
+          },
         ],
       }),
     ],
@@ -454,11 +602,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Calcule d’abord $\overline{B}$.`)),
           step(2, 'propriete', 'Autres portes', 'NAND, NOR et OU exclusif',
             r`**NAND** = NON-ET, **NOR** = NON-OU. Le **OU exclusif** (XOR) $A\oplus B$ vaut 1 quand les deux entrées sont **différentes**, 0 quand elles sont égales. Il sert à additionner deux bits et à comparer.`,
-            qcm('lmd_srit_l1_archi_ch3_p1_ex2',
-              r`Que vaut le OU exclusif $A\oplus B$ pour $A = 1$ et $B = 1$ ?`,
-              ['1', '2', '0', '11'],
-              2, r`Les deux entrées sont égales : $1\oplus1 = 0$. (Le OU simple donnerait 1.)`,
-              'XOR vaut 1 seulement si les entrées sont différentes.')),
+            {
+              id: 'lmd_srit_l1_archi_ch3_p1_ex2',
+              type: 'fill_words',
+              prompt:
+                'Pour $A = 1$ et $B = 1$, le OU exclusif $A\\oplus B$ vaut ___.',
+              options: ['1', '2', '0'],
+              correctAnswerIndex: 2,
+              explanation:
+                'Les deux entrées sont égales : $1\\oplus1 = 0$. (Le OU simple donnerait 1.)',
+            }),
           step(3, 'methode', 'Absorption', 'Simplifier avec les propriétés',
             r`Quelques lois à connaître : $A + 0 = A$, $A + 1 = 1$, $A\cdot1 = A$, $A\cdot0 = 0$, $A + A = A$, $A + \overline{A} = 1$, $A\cdot\overline{A} = 0$ et l’**absorption** $A + A\cdot B = A$ (car $A\cdot(1 + B) = A$).`,
             qcm('lmd_srit_l1_archi_ch3_p1_ex3',
@@ -468,19 +621,29 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Mets $A$ en facteur et utilise $1 + B = 1$.`)),
           step(4, 'propriete', 'De Morgan', 'Les théorèmes de De Morgan',
             r`Le complément d’un produit est la somme des compléments, et inversement : $\overline{A\cdot B} = \overline{A} + \overline{B}$ et $\overline{A + B} = \overline{A}\cdot\overline{B}$. On « casse la barre » en changeant le ET en OU (ou le OU en ET).`,
-            qcm('lmd_srit_l1_archi_ch3_p1_ex4',
-              r`D’après De Morgan, à quoi est égal $\overline{A\cdot B}$ ?`,
-              [r`$\overline{A}\cdot\overline{B}$`, r`$A + B$`, r`$\overline{A} + \overline{B}$`, r`$\overline{A}\cdot B$`],
-              2, r`$\overline{A\cdot B} = \overline{A} + \overline{B}$ : on complémente chaque variable et le ET devient OU.`,
-              'Casser la barre change l’opération.'),
+            {
+              id: 'lmd_srit_l1_archi_ch3_p1_ex4',
+              type: 'true_false',
+              prompt:
+                'D’après De Morgan, $\\overline{A\\cdot B} = \\overline{A}\\cdot\\overline{B}$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\overline{A\\cdot B} = \\overline{A} + \\overline{B}$ : on complémente chaque variable et le ET devient OU.',
+            },
             { formula: { name: 'De Morgan', formula: r`\overline{A\cdot B} = \overline{A} + \overline{B}` } }),
           step(5, 'exemple', 'NAND universelle', 'Tout faire avec des NAND',
             r`Une porte NAND dont les deux entrées sont reliées à $A$ donne $\overline{A\cdot A} = \overline{A}$ : c’est un inverseur. Avec des NAND, on fabrique aussi ET et OU : la NAND est **universelle**, ce qui simplifie la fabrication des circuits intégrés.`,
-            qcm('lmd_srit_l1_archi_ch3_p1_ex5',
-              r`On relie les deux entrées d’une porte NAND à la même variable $A$. Quelle fonction obtient-on ?`,
-              [r`$A$`, r`$\overline{A}$`, r`$0$`, r`$1$`],
-              1, r`Sortie : $\overline{A\cdot A} = \overline{A}$ (car $A\cdot A = A$). C’est une porte NON.`,
-              r`$A\cdot A = A$.`)),
+            {
+              id: 'lmd_srit_l1_archi_ch3_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Si on relie les deux entrées d’une porte NAND à la même variable $A$, on obtient une porte ___.',
+              options: ['ET', 'OU', 'NON', 'XOR'],
+              correctAnswerIndex: 2,
+              explanation:
+                'Sortie : $\\overline{A\\cdot A} = \\overline{A}$ (car $A\\cdot A = A$). C’est une porte NON.',
+            }),
           step(6, 'piege', 'Distributivité', 'Une distributivité qui n’existe pas en algèbre ordinaire',
             r`Piège : en algèbre de Boole, le OU est distributif sur le ET : $A + B\cdot C = (A + B)\cdot(A + C)$. Cette égalité est **fausse** avec les nombres ordinaires, mais vraie ici car $A\cdot A = A$ et $A + A\cdot X = A$.`,
             qcm('lmd_srit_l1_archi_ch3_p1_ex6',
@@ -488,6 +651,28 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$A + B\cdot C = (A + B)\cdot(A + C)$`, r`$A + A = 2A$`, r`$A\cdot\overline{A} = 1$`, r`$\overline{A + B} = \overline{A} + \overline{B}$`],
               0, r`Développe : $(A + B)(A + C) = A + A\cdot C + A\cdot B + B\cdot C = A + B\cdot C$ par absorption. Les trois autres sont fausses en Boole.`,
               r`Développe $(A + B)(A + C)$ avec $A\cdot A = A$.`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les lois de Boole',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque expression booléenne à son résultat.',
+              pairs: [
+                { left: '$A + 1$', right: '$1$' },
+                { left: '$A\\cdot\\overline{A}$', right: '$0$' },
+                { left: '$A + A\\cdot B$', right: '$A$' },
+                { left: '$\\overline{A + B}$', right: '$\\overline{A}\\cdot\\overline{B}$' },
+              ],
+              explanation:
+                '$A + 1 = 1$, $A\\cdot\\overline{A} = 0$, absorption : $A + A\\cdot B = A$, et De Morgan : $\\overline{A + B} = \\overline{A}\\cdot\\overline{B}$.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -514,11 +699,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Table de vérité', 'La table de vérité',
             r`La table de vérité donne la valeur de la fonction pour **toutes** les combinaisons d’entrées. Avec $n$ variables, il y a $2^{n}$ combinaisons, donc $2^{n}$ lignes.`,
-            qcm('lmd_srit_l1_archi_ch3_p2_ex1',
-              'Combien de lignes compte la table de vérité d’une fonction logique de 4 variables ?',
-              ['4', '8', '16', '32'],
-              2, r`$2^{4} = 16$ combinaisons des 4 variables, donc 16 lignes.`,
-              r`$2^{n}$ avec $n = 4$.`)),
+            {
+              id: 'lmd_srit_l1_archi_ch3_p2_ex1',
+              type: 'fill_words',
+              prompt:
+                'La table de vérité d’une fonction logique de 4 variables compte ___ lignes.',
+              options: ['4', '8', '32', '16'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$2^{4} = 16$ combinaisons des 4 variables, donc 16 lignes.',
+            }),
           step(2, 'methode', 'Mintermes', 'La somme de mintermes',
             r`Forme canonique **disjonctive** : pour chaque ligne où $F = 1$, on écrit un produit (minterme) contenant chaque variable, complémentée si elle vaut 0 sur cette ligne ; puis on fait la somme. Exemple : $F = 1$ pour $AB = 11$ donne $F = A\cdot B$.`,
             qcm('lmd_srit_l1_archi_ch3_p2_ex2',
@@ -535,11 +725,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pense à la table de vérité du OU.')),
           step(4, 'propriete', 'Code de Gray', 'L’ordre des cases dans le tableau de Karnaugh',
             r`Dans un tableau de Karnaugh, les lignes et colonnes sont rangées dans l’ordre **00, 01, 11, 10** (code de Gray) : deux cases voisines ne diffèrent que d’**un seul bit**. C’est ce qui permet de regrouper les 1 voisins.`,
-            qcm('lmd_srit_l1_archi_ch3_p2_ex4',
-              'Dans quel ordre range-t-on les valeurs de deux variables AB en tête des colonnes d’un tableau de Karnaugh ?',
-              ['00, 01, 10, 11', '00, 10, 01, 11', '11, 10, 01, 00', '00, 01, 11, 10'],
-              3, 'On utilise le code de Gray 00, 01, 11, 10 : d’une colonne à la suivante, un seul bit change (y compris entre 10 et 00, aux deux bords).',
-              'Un seul bit doit changer d’une colonne à la suivante.')),
+            {
+              id: 'lmd_srit_l1_archi_ch3_p2_ex4',
+              type: 'fill_words',
+              prompt:
+                'Dans un tableau de Karnaugh, on range les valeurs de $AB$ dans l’ordre 00, 01, ___.',
+              options: ['10, 11', '11, 10', '10, 00'],
+              correctAnswerIndex: 1,
+              explanation:
+                'On utilise le code de Gray 00, 01, 11, 10 : d’une colonne à la suivante, un seul bit change (y compris entre 10 et 00, aux deux bords).',
+            }),
           step(5, 'methode', 'Regroupements', 'Regrouper les 1',
             r`Méthode : entoure les 1 par groupes **rectangulaires** de 1, 2, 4 ou 8 cases voisines, les plus grands possibles. Dans chaque groupe, on ne garde que les variables qui ne changent pas. Un groupe de $2^{k}$ cases élimine $k$ variables.`,
             qcm('lmd_srit_l1_archi_ch3_p2_ex5',
@@ -549,11 +744,38 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Quelle variable garde la même valeur dans les 4 cas ?')),
           step(6, 'piege', 'Bords', 'Les bords du tableau sont voisins',
             r`Piège : le tableau de Karnaugh se **referme sur lui-même** : la première et la dernière colonne (00 et 10) sont voisines, car elles ne diffèrent que d’un bit. Oublier ces regroupements par les bords donne une expression non simplifiée.`,
-            qcm('lmd_srit_l1_archi_ch3_p2_ex6',
-              r`Une fonction $F(A, B, C)$ vaut 1 uniquement pour $ABC = 000$ et $ABC = 100$. Quelle est sa forme simplifiée ?`,
-              [r`$\overline{B}\cdot\overline{C}$`, r`$\overline{A}\cdot\overline{B}\cdot\overline{C} + A\cdot\overline{B}\cdot\overline{C}$ (pas de simplification possible)`, r`$\overline{A}$`, r`$\overline{C}$`],
-              0, r`Les cases $AB = 00$ et $AB = 10$ (avec $C = 0$) sont voisines par le bord : seul $A$ change. On l’élimine : $F = \overline{B}\cdot\overline{C}$.`,
-              'Les colonnes 00 et 10 sont voisines.')),
+            {
+              id: 'lmd_srit_l1_archi_ch3_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'Dans un tableau de Karnaugh, la première et la dernière colonne (00 et 10) sont voisines.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Vrai : de 10 à 00, un seul bit change. Le tableau se referme sur lui-même, donc on peut grouper des 1 placés sur les deux bords.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : formes canoniques et Karnaugh',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme à sa définition.',
+              pairs: [
+                { left: 'Minterme', right: 'Produit écrit pour une ligne où $F = 1$' },
+                { left: 'Maxterme', right: 'Somme écrite pour une ligne où $F = 0$' },
+                { left: 'Code de Gray', right: 'Un seul bit change d’une case à l’autre' },
+                { left: 'Groupe de 4 cases', right: 'Élimine deux variables' },
+              ],
+              explanation:
+                'Les mintermes donnent la somme de produits, les maxtermes le produit de sommes. Un groupe de $2^{k}$ cases élimine $k$ variables.',
+            },
+          },
         ],
       }),
     ],
@@ -600,11 +822,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Combinatoire', 'Combinatoire ou séquentiel ?',
             r`Dans un circuit **combinatoire**, les sorties ne dépendent que des entrées à l’instant présent : mêmes entrées ⇒ mêmes sorties. Un circuit **séquentiel** dépend aussi de son **état passé** (il mémorise) : bascules, compteurs, registres.`,
-            qcm('lmd_srit_l1_archi_ch4_p1_ex1',
-              'Lequel de ces circuits est COMBINATOIRE ?',
-              ['Un compteur', 'Un registre', 'Un additionneur', 'Une bascule'],
-              2, 'La sortie d’un additionneur ne dépend que des bits présents à ses entrées. Compteur, registre et bascule mémorisent un état : ils sont séquentiels.',
-              'Lequel n’a besoin d’aucune mémoire ?')),
+            {
+              id: 'lmd_srit_l1_archi_ch4_p1_ex1',
+              type: 'true_false',
+              prompt:
+                'Un compteur est un circuit séquentiel.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Il mémorise un état. Un circuit combinatoire (comme un additionneur) ne dépend que de ses entrées du moment.',
+            }),
           step(2, 'propriete', 'Demi-additionneur', 'Additionner deux bits',
             r`Le **demi-additionneur** additionne deux bits $A$ et $B$ : la somme $S = A\oplus B$ (porte OU exclusif) et la retenue $R = A\cdot B$ (porte ET). Il ne tient pas compte d’une retenue venant d’un étage précédent.`,
             qcm('lmd_srit_l1_archi_ch4_p1_ex2',
@@ -622,18 +849,28 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Additionneur complet', formula: r`S = A\oplus B\oplus R_e \quad ; \quad R_s = A\cdot B + R_e(A\oplus B)` } }),
           step(4, 'propriete', 'Multiplexeur', 'Le multiplexeur',
             r`Un **multiplexeur** (MUX) a $2^{n}$ entrées de données, $n$ entrées de **sélection** et une sortie : le code binaire présent sur la sélection choisit quelle entrée est recopiée en sortie. C’est un aiguillage.`,
-            qcm('lmd_srit_l1_archi_ch4_p1_ex4',
-              'Combien de lignes de sélection faut-il à un multiplexeur 8 vers 1 (8 entrées de données, 1 sortie) ?',
-              ['8', '3', '4', '1'],
-              1, r`$2^{3} = 8$ : trois bits de sélection suffisent pour désigner une entrée parmi 8.`,
-              r`Cherche $n$ tel que $2^{n} = 8$.`)),
+            {
+              id: 'lmd_srit_l1_archi_ch4_p1_ex4',
+              type: 'fill_words',
+              prompt:
+                'Un multiplexeur 8 vers 1 a besoin de ___ lignes de sélection.',
+              options: ['8', '4', '3', '1'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$2^{3} = 8$ : trois bits de sélection suffisent pour désigner une entrée parmi 8.',
+            }),
           step(5, 'exemple', 'Décodeur', 'Le décodeur',
             r`Un **décodeur** $n$ vers $2^{n}$ active une seule sortie : celle dont le numéro est écrit en binaire sur ses entrées. Il sert par exemple à sélectionner le bon circuit mémoire à partir des bits d’adresse.`,
-            qcm('lmd_srit_l1_archi_ch4_p1_ex5',
-              'Un décodeur 3 vers 8 (sorties Y0 à Y7) reçoit sur ses entrées le code binaire 101. Quelle sortie est activée ?',
-              ['Y1', 'Y3', 'Y5', 'Y7'],
-              2, r`$(101)_2 = 5$ : la sortie Y5 est activée, toutes les autres restent inactives.`,
-              'Convertis 101 en décimal.')),
+            {
+              id: 'lmd_srit_l1_archi_ch4_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un décodeur 3 vers 8 reçoit le code binaire 101 : il active la sortie ___.',
+              options: ['Y1', 'Y5', 'Y3', 'Y7'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$(101)_2 = 5$ : la sortie Y5 est activée, toutes les autres restent inactives.',
+            }),
           step(6, 'piege', 'Retenue finale', 'La retenue qui sort de l’additionneur',
             r`Piège : un additionneur 4 bits ne donne que 4 bits de somme. Si le vrai résultat dépasse 15, le bit en trop sort par la **retenue finale** (carry). Il faut la lire pour avoir le bon résultat (en non signé, elle signale un dépassement).`,
             qcm('lmd_srit_l1_archi_ch4_p1_ex6',
@@ -641,6 +878,28 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['Somme 0001, retenue 1', 'Somme 10001, retenue 0', 'Somme 1111, retenue 0', 'Somme 0001, retenue 0'],
               0, r`$11 + 6 = 17 = (10001)_2$ : les 4 bits de somme sont $0001$ et le cinquième bit sort en retenue finale (1).`,
               '17 ne tient pas sur 4 bits.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les circuits combinatoires',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque circuit à ce qu’il fait.',
+              pairs: [
+                { left: 'Demi-additionneur', right: 'Additionne 2 bits, sans retenue entrante' },
+                { left: 'Additionneur complet', right: 'Additionne 2 bits et une retenue entrante' },
+                { left: 'Multiplexeur', right: 'Choisit une entrée et l’envoie en sortie' },
+                { left: 'Décodeur', right: 'Active la sortie dont il reçoit le numéro' },
+              ],
+              explanation:
+                'Les additionneurs calculent ; le multiplexeur choisit une entrée ; le décodeur active une seule sortie.',
+            },
+          },
         ],
       }),
     ],
@@ -687,11 +946,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Hiérarchie', 'La hiérarchie des mémoires',
             r`Du plus rapide au plus lent : **registres** (dans le processeur), **cache** (quelques Mo), **mémoire centrale** (RAM, quelques Go), **mémoires de masse** (disque dur, SSD, plusieurs centaines de Go ou des To). Plus on descend, plus la capacité augmente et plus le coût par octet baisse.`,
-            qcm('lmd_srit_l1_archi_ch5_p1_ex1',
-              'Quelle mémoire offre le temps d’accès le plus court ?',
-              ['La mémoire centrale (RAM)', 'Le disque dur', 'Les registres du processeur', 'Le SSD'],
-              2, 'Les registres sont à l’intérieur du processeur : ils sont les plus rapides (et les plus petits) de toute la hiérarchie.',
-              'Ils sont au cœur même du processeur.')),
+            {
+              id: 'lmd_srit_l1_archi_ch5_p1_ex1',
+              type: 'fill_words',
+              prompt:
+                'La mémoire au temps d’accès le plus court est celle des ___.',
+              options: ['disques durs', 'registres', 'SSD', 'barrettes de RAM'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Les registres sont à l’intérieur du processeur : ils sont les plus rapides (et les plus petits) de toute la hiérarchie.',
+            }),
           step(2, 'methode', 'Capacité', 'La capacité adressable',
             r`Avec un bus d’adresses de $n$ bits, le processeur désigne $2^{n}$ cases. Si chaque case contient un octet, la capacité maximale est $2^{n}$ octets. Rappel : $2^{10} = 1\text{ Ko}$, $2^{20} = 1\text{ Mo}$, $2^{30} = 1\text{ Go}$.`,
             qcm('lmd_srit_l1_archi_ch5_p1_ex2',
@@ -701,11 +965,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$2^{24} = 2^{4}\times2^{20}$.`)),
           step(3, 'methode', 'Bus d’adresses', 'Combien de fils d’adresse ?',
             r`Inversement, pour adresser une mémoire de $N$ cases, il faut $n$ fils avec $2^{n} \ge N$. Pour $N = 2^{k}$, il faut exactement $k$ fils.`,
-            qcm('lmd_srit_l1_archi_ch5_p1_ex3',
-              'Une mémoire de 64 Ko est adressée octet par octet (1 Ko = 2¹⁰ octets). Combien de fils doit comporter le bus d’adresses ?',
-              ['64', '10', '16', '6'],
-              2, r`$64\text{ Ko} = 2^{6}\times2^{10} = 2^{16}$ octets : il faut 16 fils d’adresse.`,
-              r`$64 = 2^{6}$.`)),
+            {
+              id: 'lmd_srit_l1_archi_ch5_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'Une mémoire de 64 Ko (1 Ko = $2^{10}$ octets) est adressée octet par octet. Il faut ___ fils d’adresse.',
+              options: ['16', '64', '10', '6'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$64\\text{ Ko} = 2^{6}\\times2^{10} = 2^{16}$ octets : il faut 16 fils d’adresse.',
+            }),
           step(4, 'methode', 'Bande passante', 'La bande passante d’un bus',
             r`Un bus **synchrone** est rythmé par une horloge. S’il faut $c$ cycles pour un transfert à la fréquence $f$, il fait $\frac{f}{c}$ transferts par seconde ; on multiplie par la largeur du bus pour obtenir la bande passante en bits/s (puis on divise par 8 pour les octets/s).`,
             qcm('lmd_srit_l1_archi_ch5_p1_ex4',
@@ -722,11 +991,38 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$0{,}1\times50 = 5$.`)),
           step(6, 'piege', '256 couleurs', 'Taille d’une image et débit',
             r`Piège : « 256 couleurs » ne veut pas dire 256 octets par pixel ! Il faut $\log_2 256 = 8$ bits, soit **1 octet par pixel**. Taille d’une image = nombre de pixels × octets par pixel ; débit = taille × images par seconde.`,
-            qcm('lmd_srit_l1_archi_ch5_p1_ex6',
-              'Un film non compressé est formé d’images de 1024 × 768 pixels en 256 couleurs. Quelle est la taille d’une image (1 Ko = 1024 octets) ?',
-              ['196 608 Ko', '768 Ko', '6 144 Ko', '96 Ko'],
-              1, r`256 couleurs = 8 bits = 1 octet par pixel : $1024\times768 = 786\,432$ octets $= 768\text{ Ko}$. À 24 images/s, il faut environ 18 Mo/s.`,
-              '256 = 2⁸ : combien de bits par pixel ?')),
+            {
+              id: 'lmd_srit_l1_archi_ch5_p1_ex6',
+              type: 'true_false',
+              prompt:
+                'Une image en 256 couleurs demande 256 octets par pixel.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Faux : $256 = 2^{8}$, donc 8 bits suffisent, soit 1 octet par pixel. Une image de 1024 × 768 pixels fait ainsi 768 Ko.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : mémoire et débit',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch5_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque calcul à son résultat (1 Ko = 2¹⁰ octets, 1 Mo = 2²⁰ octets).',
+              pairs: [
+                { left: '24 fils d’adresse, 1 octet par case', right: '16 Mo' },
+                { left: '16 fils d’adresse, 1 octet par case', right: '64 Ko' },
+                { left: '10 MHz, 4 cycles par mot de 16 bits', right: '5 Mo/s' },
+                { left: 'Cache : 0,9 × 2 ns + 0,1 × 50 ns', right: '6,8 ns' },
+              ],
+              explanation:
+                '$2^{24}$ octets = 16 Mo ; $2^{16}$ octets = 64 Ko ; $2{,}5\\times10^{6}$ mots de 2 octets par seconde = 5 Mo/s ; $1{,}8 + 5 = 6{,}8$ ns.',
+            },
+          },
         ],
       }),
     ],
@@ -771,11 +1067,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Format', 'Le format d’une instruction',
             r`Exemple : instruction sur 16 bits, dont les 4 bits de poids fort forment l’**opcode** et les 12 bits restants l’**adresse**. Avec 4 bits d’opcode, on peut coder $2^{4} = 16$ instructions différentes.`,
-            qcm('lmd_srit_l1_archi_ch6_p1_ex1',
-              'Un processeur code ses instructions sur 32 bits : 6 bits de code opération et 26 bits d’adresse. Combien d’instructions différentes son jeu d’instructions peut-il compter au maximum ?',
-              ['6', '26', '64', '2²⁶'],
-              2, r`L’opcode fait 6 bits : $2^{6} = 64$ codes possibles, donc au plus 64 instructions. Les 26 bits d’adresse désignent, eux, $2^{26}$ emplacements mémoire.`,
-              'Seul le champ code opération compte ici.')),
+            {
+              id: 'lmd_srit_l1_archi_ch6_p1_ex1',
+              type: 'fill_words',
+              prompt:
+                'Avec un code opération de 6 bits, un processeur peut avoir au plus ___ instructions différentes.',
+              options: ['64', '6', '32', '128'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$2^{6} = 64$ codes différents, donc au plus 64 instructions.',
+            }),
           step(2, 'propriete', 'Adresses', 'Les adresses accessibles',
             r`Le champ adresse limite la mémoire que l’instruction peut atteindre directement : avec $p$ bits, $2^{p}$ adresses. Pour aller plus loin, on utilise d’autres modes d’adressage (indirect, par registre).`,
             qcm('lmd_srit_l1_archi_ch6_p1_ex2',
@@ -792,11 +1093,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'LOAD lit le contenu de la case, pas son numéro.')),
           step(4, 'propriete', 'Adressage', 'Les modes d’adressage',
             r`**Immédiat** : l’opérande est la valeur elle-même (ADD 5 en mode immédiat ajoute le nombre 5). **Direct** : l’opérande est l’adresse de la valeur (ADD [5] ajoute le contenu de la case 5). **Indirect** : l’opérande est l’adresse d’une case qui contient l’adresse de la valeur.`,
-            qcm('lmd_srit_l1_archi_ch6_p1_ex4',
-              'Un processeur exécute l’instruction « ADD 5 » en mode d’adressage IMMÉDIAT. Que fait cette instruction ?',
-              ['Elle ajoute à l’accumulateur le contenu de la case 5', 'Elle ajoute 5 à l’accumulateur', 'Elle range l’accumulateur dans la case 5', 'Elle saute à l’instruction 5'],
-              1, 'En adressage immédiat, l’opérande est la valeur elle-même : on ajoute le nombre 5 à l’accumulateur.',
-              'Immédiat : la valeur est directement dans l’instruction.')),
+            {
+              id: 'lmd_srit_l1_archi_ch6_p1_ex4',
+              type: 'true_false',
+              prompt:
+                'En adressage immédiat, l’instruction « ADD 5 » ajoute le nombre 5 à l’accumulateur.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'En adressage immédiat, l’opérande est la valeur elle-même : on ajoute le nombre 5 à l’accumulateur.',
+            }),
           step(5, 'exemple', 'Indicateurs', 'Le registre d’état',
             r`Après chaque opération, l’UAL met à jour des **indicateurs** (drapeaux) dans le registre d’état : **Z** (résultat nul), **N** (résultat négatif), **C** (retenue), **V** (débordement en CA2). Les instructions de saut conditionnel les testent (« sauter si zéro »).`,
             qcm('lmd_srit_l1_archi_ch6_p1_ex5',
@@ -806,11 +1112,38 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Que vaut le résultat ?')),
           step(6, 'piege', 'Saut', 'Les instructions de saut modifient le CO',
             r`Piège : normalement, le compteur ordinal (CO) est simplement **incrémenté** pendant la recherche de l’instruction. Une instruction de **saut** (JUMP, branchement) écrit une nouvelle adresse dans le CO : c’est ainsi qu’on réalise les boucles et les « si ».`,
-            qcm('lmd_srit_l1_archi_ch6_p1_ex6',
-              'Quel type d’instruction modifie directement la valeur du compteur ordinal (autrement que par l’incrémentation normale) ?',
-              ['Une addition (ADD)', 'Un chargement (LOAD)', 'Un saut (JUMP)', 'Un rangement (STORE)'],
-              2, 'Un saut place une nouvelle adresse dans le CO : l’instruction suivante exécutée n’est plus celle qui suit en mémoire.',
-              'Laquelle change l’ordre d’exécution ?')),
+            {
+              id: 'lmd_srit_l1_archi_ch6_p1_ex6',
+              type: 'fill_words',
+              prompt:
+                'Une instruction de ___ place une nouvelle adresse dans le compteur ordinal.',
+              options: ['addition (ADD)', 'saut (JUMP)', 'chargement (LOAD)', 'rangement (STORE)'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Un saut place une nouvelle adresse dans le CO : l’instruction suivante exécutée n’est plus celle qui suit en mémoire.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le langage d’assemblage',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch6_p1_relier',
+              type: 'match',
+              prompt: 'Le processeur a un accumulateur A. Relie chaque instruction ou indicateur à son effet.',
+              pairs: [
+                { left: 'LOAD x', right: 'A reçoit le contenu de la case x' },
+                { left: 'STORE x', right: 'La case x reçoit le contenu de A' },
+                { left: 'ADD x (adressage direct)', right: 'A augmente du contenu de la case x' },
+                { left: 'Indicateur Z', right: 'Passe à 1 si le résultat est nul' },
+              ],
+              explanation:
+                'LOAD lit la mémoire, STORE écrit en mémoire, ADD additionne le contenu de la case, et Z signale un résultat nul.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -838,11 +1171,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'CPI et MIPS', 'Mesurer la performance',
             r`Le **CPI** (Cycles Per Instruction) est le nombre moyen de cycles d’horloge pour exécuter une instruction. Le **MIPS** (Millions d’Instructions Par Seconde) vaut $\frac{f}{\text{CPI}\times10^{6}}$. À fréquence égale, un CPI plus petit donne un processeur plus rapide.`,
-            qcm('lmd_srit_l1_archi_ch6_p2_ex1',
-              'Un processeur a une performance de 500 MIPS avec un CPI de 5. Quelle est sa fréquence d’horloge (MIPS = f / (CPI × 10⁶)) ?',
-              ['100 MHz', '2,5 GHz', '505 MHz', '1 GHz'],
-              1, r`$f = 500\times5\times10^{6} = 2\,500\times10^{6}\text{ Hz} = 2{,}5\text{ GHz}$.`,
-              'Multiplie MIPS par CPI.')),
+            {
+              id: 'lmd_srit_l1_archi_ch6_p2_ex1',
+              type: 'fill_words',
+              prompt:
+                'Un processeur fait 500 MIPS avec un CPI de 5. Sa fréquence d’horloge est de ___.',
+              options: ['100 MHz', '2,5 GHz', '505 MHz', '1 GHz'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$f = 500\\times5\\times10^{6} = 2\\,500\\times10^{6}\\text{ Hz} = 2{,}5\\text{ GHz}$.',
+            }),
           step(2, 'methode', 'Temps', 'Le temps d’exécution d’un programme',
             r`Un programme de $N$ instructions demande $N\times\text{CPI}$ cycles, chacun durant $\frac{1}{f}$ : $T = \frac{N\times\text{CPI}}{f}$. Pour aller plus vite : augmenter $f$, réduire le CPI (meilleure architecture) ou réduire $N$ (meilleur compilateur).`,
             qcm('lmd_srit_l1_archi_ch6_p2_ex2',
@@ -859,11 +1197,16 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Avec pipeline : k + n − 1.')),
           step(4, 'methode', 'Généralisation', 'Le gain d’un pipeline',
             r`Pour $n$ instructions et $k$ étages : $k\,n$ cycles sans pipeline, $k + n - 1$ avec. Quand $n$ est grand, le gain $\frac{k\,n}{k + n - 1}$ tend vers $k$ : un pipeline à 5 étages va presque 5 fois plus vite. Tous les étages sont occupés à partir du cycle $k$.`,
-            qcm('lmd_srit_l1_archi_ch6_p2_ex4',
-              'Un pipeline a 5 étages d’un cycle chacun. Combien de cycles faut-il pour exécuter 100 instructions (sans aléa) ?',
-              ['500', '100', '105', '104'],
-              3, r`$k + n - 1 = 5 + 100 - 1 = 104$ cycles, au lieu de 500 sans pipeline.`,
-              r`Utilise $k + n - 1$.`)),
+            {
+              id: 'lmd_srit_l1_archi_ch6_p2_ex4',
+              type: 'fill_words',
+              prompt:
+                'Sur un pipeline à 5 étages d’un cycle, sans aléa, 100 instructions demandent ___ cycles.',
+              options: ['500', '104', '100', '105'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$k + n - 1 = 5 + 100 - 1 = 104$ cycles, au lieu de 500 sans pipeline.',
+            }),
           step(5, 'exemple', 'RISC et CISC', 'Deux philosophies de processeurs',
             r`Les processeurs **RISC** (jeu d’instructions réduit : ARM des téléphones) ont peu d’instructions, simples et de même taille, faciles à pipeliner. Les **CISC** (jeu d’instructions complexe : x86 des PC) ont beaucoup d’instructions de tailles variées, plus puissantes mais plus longues à décoder.`,
             qcm('lmd_srit_l1_archi_ch6_p2_ex5',
@@ -873,11 +1216,38 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'R pour « Reduced ».')),
           step(6, 'piege', 'Latence', 'Le pipeline n’accélère pas une instruction seule',
             r`Piège : le pipeline ne raccourcit pas le temps de **traversée** d’une instruction (sa latence reste de $k$ cycles). Il augmente le **débit** : plusieurs instructions avancent en même temps. De plus, des dépendances entre instructions (aléas) peuvent forcer des cycles d’attente.`,
-            qcm('lmd_srit_l1_archi_ch6_p2_ex6',
-              'Combien de cycles faut-il pour exécuter UNE SEULE instruction sur un pipeline à 5 étages d’un cycle chacun ?',
-              ['1 cycle', '5 cycles', '0,2 cycle', '10 cycles'],
-              1, r`Une instruction seule doit traverser les 5 étages : $5 + 1 - 1 = 5$ cycles. Le pipeline n’aide que lorsqu’il y a beaucoup d’instructions à la suite.`,
-              r`$k + n - 1$ avec $n = 1$.`)),
+            {
+              id: 'lmd_srit_l1_archi_ch6_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'Le pipeline ne raccourcit pas le temps de traversée d’une instruction seule.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Une instruction seule traverse toujours tous les étages. Le pipeline augmente le débit : plusieurs instructions avancent en même temps.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : mesurer les performances',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_archi_ch6_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme à sa signification.',
+              pairs: [
+                { left: 'CPI', right: 'Cycles moyens par instruction' },
+                { left: 'MIPS', right: 'Millions d’instructions par seconde' },
+                { left: 'RISC', right: 'Instructions simples et de taille fixe' },
+                { left: 'CISC', right: 'Instructions nombreuses et complexes' },
+              ],
+              explanation:
+                'CPI et MIPS mesurent la performance ; RISC et CISC sont deux philosophies de jeu d’instructions.',
+            },
+          },
         ],
       }),
     ],

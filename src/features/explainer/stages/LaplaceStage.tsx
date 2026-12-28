@@ -377,7 +377,7 @@ export const LaplaceStage: React.FC<StageProps<LaplaceState>> = ({ state, intera
         <rect x={146} y={196} width={60} height={2} rx={1} fill="#FFFFFF" opacity={0.7} />
         {/* générateur */}
         <rect x={22} y={192} width={64} height={30} rx={4} fill="#334155" />
-        <text x={54} y={214} fontSize={7.5} fontWeight={800} fill="#FFFFFF" textAnchor="middle">
+        <text x={54} y={214} fontSize={9.2} fontWeight={800} fill="#FFFFFF" textAnchor="middle">
           générateur
         </text>
         {[
@@ -386,7 +386,7 @@ export const LaplaceStage: React.FC<StageProps<LaplaceState>> = ({ state, intera
         ].map((b) => (
           <g key={b.x}>
             <circle cx={b.x} cy={198} r={5} fill={b.plus ? RED : '#0F172A'} stroke="#FFFFFF" strokeWidth={1} />
-            <text x={b.x} y={201.2} fontSize={8.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+            <text x={b.x} y={201.2} fontSize={9.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
               {b.plus ? '+' : '−'}
             </text>
           </g>
@@ -407,17 +407,17 @@ export const LaplaceStage: React.FC<StageProps<LaplaceState>> = ({ state, intera
         )}
         {state.names && (
           <g className="sp2-fade">
-            <Label x={212} y={72} text="axe O" color={INK} fs={9} anchor="start" />
-            <Label x={212} y={106} text="tige de cuivre OA" color={COPPER} fs={9} anchor="start" />
-            <Label x={300} y={112} text="aimant en U" color={INK} fs={9} anchor="start" />
-            <Label x={268} y={210} text="bain de mercure" color="#475569" fs={9} anchor="start" />
+            <Label x={212} y={72} text="axe O" color={INK} fs={9.2} anchor="start" />
+            <Label x={212} y={106} text="tige de cuivre OA" color={COPPER} fs={9.2} anchor="start" />
+            <Label x={300} y={112} text="aimant en U" color={INK} fs={9.2} anchor="start" />
+            <Label x={268} y={210} text="bain de mercure" color="#475569" fs={9.2} anchor="start" />
           </g>
         )}
         {!state.hideB && magOff < 0.5 && (
-          <Label x={330} y={196} text={cfg.flipB ? 'B sort de l’écran ⊙' : 'B entre dans l’écran ⊗'} color={PURPLE} fs={8.5} />
+          <Label x={330} y={196} text={cfg.flipB ? 'B sort de l’écran ⊙' : 'B entre dans l’écran ⊗'} color={PURPLE} fs={9.2} />
         )}
-        {magOff >= 0.5 && <Tag x={250} y={150} text="plus d’aimant : B = 0" color={PURPLE} fs={9} />}
-        {!flowing && <Tag x={74} y={86} text="K ouvert : I = 0" color="#64748B" fs={8} />}
+        {magOff >= 0.5 && <Tag x={250} y={150} text="plus d’aimant : B = 0" color={PURPLE} fs={9.2} />}
+        {!flowing && <Tag x={74} y={86} text="K ouvert : I = 0" color="#64748B" fs={9.2} />}
       </g>
     );
   };
@@ -475,7 +475,7 @@ export const LaplaceStage: React.FC<StageProps<LaplaceState>> = ({ state, intera
         ))}
         {/* l'aimant (branche du dessus, transparente) */}
         <rect x={150} y={84} width={180} height={120} rx={8} fill={flip ? '#3B82F6' : '#EF4444'} fillOpacity={0.2} stroke={flip ? BLUE : RED} strokeWidth={1.4} strokeDasharray="6 4" />
-        <Label x={240} y={78} text={flip ? 'aimant en U : pôle S au-dessus' : 'aimant en U : pôle N au-dessus'} color={flip ? BLUE : RED} fs={9} />
+        <Label x={240} y={78} text={flip ? 'aimant en U : pôle S au-dessus' : 'aimant en U : pôle N au-dessus'} color={flip ? BLUE : RED} fs={9.2} />
         {[170, 200, 230, 260, 290, 315].map((x) => [97, 144, 191].map((y) => <FieldSym key={`${x}-${y}`} x={x} y={y} out={flip} r={4} />))}
         {/* rails et butées */}
         {[RT, RB].map((y) => (
@@ -495,7 +495,7 @@ export const LaplaceStage: React.FC<StageProps<LaplaceState>> = ({ state, intera
         {ghost && (
           <g>
             <Bar x={xg} op={0.35} />
-            <Tag x={xg} y={RB + 30} text={`${state.ghostAmps} A`} color="#64748B" fs={9} />
+            <Tag x={xg} y={RB + 30} text={`${state.ghostAmps} A`} color="#64748B" fs={9.2} />
           </g>
         )}
         <Bar x={xb} />
@@ -511,11 +511,11 @@ export const LaplaceStage: React.FC<StageProps<LaplaceState>> = ({ state, intera
           </g>
         )}
         <Tag x={xb} y={RB + 30} text={`I = ${amps} A`} color={AMBER} fs={9.5} />
-        <Label x={58} y={64} text="vu de dessus" color="#475569" fs={9} />
+        <Label x={58} y={64} text="vu de dessus" color="#475569" fs={9.2} />
         {state.names && (
           <g className="sp2-fade">
-            <Label x={104} y={RT - 12} text="rails" color={INK} fs={9} />
-            <Label x={36} y={200} text="générateur" color={INK} fs={8.5} />
+            <Label x={104} y={RT - 12} text="rails" color={INK} fs={9.2} />
+            <Label x={36} y={200} text="générateur" color={INK} fs={9.2} />
           </g>
         )}
       </g>

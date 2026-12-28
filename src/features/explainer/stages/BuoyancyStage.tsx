@@ -92,7 +92,7 @@ const DynaV: React.FC<{ x: number; top: number; reading: number; maxN?: number }
         <g key={i}>
           <line x1={x + 4} y1={top + 7 + i * (k / 2)} x2={x + 11} y2={top + 7 + i * (k / 2)} stroke={INK} strokeWidth={0.8} />
           {i % 2 === 0 && (
-            <text x={x + 15} y={top + 10 + i * (k / 2)} fontSize={7} fontWeight={800} fill={INK}>
+            <text x={x + 15} y={top + 10 + i * (k / 2)} fontSize={9.3} fontWeight={800} fill={INK}>
               {i / 2}
             </text>
           )}
@@ -215,13 +215,13 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
           {state.one && (
             <g className="sp2-fade">
               <circle cx={200} cy={140} r={3.5} fill={INK} />
-              <Label x={186} y={138} text="G" color={INK} fs={9} />
+              <Label x={186} y={138} text="G" color={INK} fs={9.2} />
               <Arrow x={200} y={140} dx={0} dy={66} color={RED} w={3.6} />
               <VecName x={216} y={200} name="P" color={RED} fs={13} />
             </g>
           )}
-          <Label x={316} y={150} text={state.one ? 'une seule force, en G' : 'chaque morceau est attiré'} color={RED} fs={9} />
-          <Label x={316} y={168} text="par la Terre, sans contact" color={COL.muted} fs={8.5} />
+          <Label x={316} y={150} text={state.one ? 'une seule force, en G' : 'chaque morceau est attiré'} color={RED} fs={9.2} />
+          <Label x={316} y={168} text="par la Terre, sans contact" color={COL.muted} fs={9.2} />
         </g>
       )}
 
@@ -250,7 +250,7 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
               <VecName x={180} y={222} name="P" color={RED} fs={13} />
             </g>
           )}
-          <Label x={200} y={100} text={state.one ? 'action de la table : une seule force R' : 'la table agit sur toute la surface de contact'} color={GREEN} fs={9} />
+          <Label x={200} y={100} text={state.one ? 'action de la table : une seule force R' : 'la table agit sur toute la surface de contact'} color={GREEN} fs={9.2} />
         </g>
       )}
 
@@ -274,7 +274,7 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
                 {[0, 1, 2, 3].map((k) => (
                   <line key={k} x1={98} y1={226 - k * 12} x2={106} y2={226 - k * 12} stroke="#64748B" strokeWidth={1} />
                 ))}
-                <Label x={140} y={252} text={L.name} color={INK} fs={8.5} />
+                <Label x={140} y={252} text={L.name} color={INK} fs={9.2} />
               </g>
             );
           })()}
@@ -282,7 +282,7 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
           {mode === 'archi' && (
             <g>
               <Label x={300} y={80} text={`dynamomètre : ${fmt(reading, 1)} N`} color={RED} fs={10} />
-              {step !== 'air' && <Label x={300} y={102} text="le liquide pousse vers le haut" color={SKY} fs={9} />}
+              {step !== 'air' && <Label x={300} y={102} text="le liquide pousse vers le haut" color={SKY} fs={9.2} />}
               {(step === 'pa' || step === 'volume') && (
                 <g className="sp2-fade">
                   <Arrow x={162} y={stoneY + 10} dx={0} dy={-36} color={SKY} w={3.2} />
@@ -292,7 +292,7 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
               {step === 'volume' && (
                 <g className="sp2-fade">
                   <path d={`M188 ${190} L194 190 L194 ${190 - levelRise} L188 ${190 - levelRise}`} fill="none" stroke={PURPLE} strokeWidth={1.6} />
-                  <Label x={200} y={170} text="le liquide monte : 50 cm³ déplacés" color={PURPLE} fs={9} anchor="start" />
+                  <Label x={200} y={170} text="le liquide monte : 50 cm³ déplacés" color={PURPLE} fs={9.2} anchor="start" />
                 </g>
               )}
             </g>
@@ -316,19 +316,19 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
           <rect x={110} y={104} width={64} height={30} rx={3} fill="#D97706" stroke="#92400E" strokeWidth={1.4} />
           <Arrow x={136} y={119} dx={0} dy={30} color={RED} w={2.6} />
           <Arrow x={150} y={134} dx={0} dy={-40} color={SKY} w={2.6} />
-          <Label x={142} y={84} text="bois : il flotte" color={ORANGE} fs={9} />
+          <Label x={142} y={84} text="bois : il flotte" color={ORANGE} fs={9.2} />
           {/* caillou qui coule */}
           <Stone x={260} y={222} s={1.1} />
           <Arrow x={250} y={206} dx={0} dy={-22} color={SKY} w={2.6} />
           <Arrow x={270} y={196} dx={0} dy={40} color={RED} w={2.6} />
-          <Label x={260} y={170} text="caillou : il coule" color={INK} fs={9} />
+          <Label x={260} y={170} text="caillou : il coule" color={INK} fs={9.2} />
           <g>
             <line x1={92} y1={258} x2={108} y2={258} stroke={RED} strokeWidth={3} />
-            <text x={112} y={262} fontSize={8.5} fontWeight={800} fill={RED}>
+            <text x={112} y={262} fontSize={9.2} fontWeight={800} fill={RED}>
               poids P
             </text>
             <line x1={176} y1={258} x2={192} y2={258} stroke={SKY} strokeWidth={3} />
-            <text x={196} y={262} fontSize={8.5} fontWeight={800} fill={SKY}>
+            <text x={196} y={262} fontSize={9.2} fontWeight={800} fill={SKY}>
               poussée Pₐ
             </text>
           </g>
@@ -352,7 +352,7 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
               <Arrow x={197} y={132} dx={-50} dy={0} color={BLUE} w={3.4} />
               <VecName x={136} y={112} name="F" idx="B/A" color={BLUE} fs={12} />
               <circle cx={200} cy={132} r={3.2} fill={INK} stroke="#FFFFFF" strokeWidth={1.2} />
-              <Label x={200} y={236} text="la force de A sur B agit sur Koffi, celle de B sur A sur Awa" color={INK} fs={8.5} />
+              <Label x={200} y={236} text="la force de A sur B agit sur Koffi, celle de B sur A sur Awa" color={INK} fs={9.2} />
             </g>
           )}
           {!state.forces && pushT > 0.2 && (
@@ -376,13 +376,13 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
             <path d={`M190 170 Q200 ${210 + (still ? 0 : Math.sin(e * 20) * 6)} 210 170 Z`} fill="#FB923C" />
             <path d="M194 170 Q200 194 206 170 Z" fill="#FDE047" />
             <Arrow x={224} y={150} dx={0} dy={-50} color={BLUE} w={3.4} />
-            <Label x={262} y={110} text="gaz → fusée" color={BLUE} fs={9} />
+            <Label x={262} y={110} text="gaz → fusée" color={BLUE} fs={9.2} />
           </g>
           {[-14, -4, 6, 16].map((d, k) => (
             <circle key={d} cx={200 + d} cy={226 - rise / 3 + ((e * 40 + k * 9) % 30)} r={5 + k} fill="#94A3B8" opacity={0.35} />
           ))}
           <Arrow x={176} y={196 - rise} dx={0} dy={48} color={ORANGE} w={3.4} />
-          <Label x={136} y={236 - rise / 2} text="fusée → gaz" color={ORANGE} fs={9} />
+          <Label x={136} y={236 - rise / 2} text="fusée → gaz" color={ORANGE} fs={9.2} />
         </g>
       )}
 
@@ -395,16 +395,16 @@ export const BuoyancyStage: React.FC<StageProps<BuoyancyState>> = ({ state, inte
           {Array.from({ length: 10 }, (_, k) => (
             <line key={`h${k}`} x1={100} y1={60 + k * 20} x2={380} y2={60 + k * 20} stroke="#E2E8F0" />
           ))}
-          <Label x={330} y={252} text="1 carreau = 0,5 N" color={COL.muted} fs={8.5} />
+          <Label x={330} y={252} text="1 carreau = 0,5 N" color={COL.muted} fs={9.2} />
           <circle cx={140} cy={220} r={3.5} fill={INK} />
           <line x1={140} y1={100} x2={300} y2={100} stroke={INK} strokeWidth={1} strokeDasharray="4 4" />
           <line x1={300} y1={100} x2={300} y2={220} stroke={INK} strokeWidth={1} strokeDasharray="4 4" />
           <Arrow x={140} y={220} dx={0} dy={-120} color={BLUE} w={3} />
           <VecName x={124} y={164} name="F" idx="1" color={BLUE} fs={12} />
-          <Label x={112} y={182} text="3 N" color={BLUE} fs={9} />
+          <Label x={112} y={182} text="3 N" color={BLUE} fs={9.2} />
           <Arrow x={140} y={220} dx={160} dy={0} color={GREEN} w={3} />
           <VecName x={220} y={240} name="F" idx="2" color={GREEN} fs={12} />
-          <Label x={250} y={238} text="4 N" color={GREEN} fs={9} anchor="start" />
+          <Label x={250} y={238} text="4 N" color={GREEN} fs={9.2} anchor="start" />
           <Arrow x={140} y={220} dx={160} dy={-120} color={PURPLE} w={3.6} />
           <VecName x={208} y={150} name="F" color={PURPLE} fs={13} />
           <path d="M140 208 L152 208 L152 220" fill="none" stroke={INK} strokeWidth={1.2} />

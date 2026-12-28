@@ -8,15 +8,18 @@
  * - pas de barre de progression, pas de pause ni d'avance : à la fin de chaque partie, un grand bouton jaune
  *   « Continuer » ; un bouton « Revenir » rejoue la partie (ou la précédente) si l'élève n'a pas compris ;
  * - une question monte du bas de l'écran ; après la réponse, « Continuer » la fait redescendre ;
- * - la voix parle seulement pendant le cours, jamais pendant les questions.
+ * - la voix parle seulement pendant le cours, jamais pendant les questions ;
+ * - la calculatrice KONAN (languette à gauche, ou glisser vers la droite), comme dans la mini-leçon, pour faire
+ *   les calculs (fondateur 2026-12-27 : « la calculatrice n'est pas disponible dans le mode animation »).
  */
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Maximize2, Minimize2, RotateCcw } from 'lucide-react';
-import type { ExplainerDef } from './types';
+import type { ExplainerDef, ExplainerScene } from './types';
 import { audioPath, loadTimings, playLine, preloadVoices, sceneLine, stopAudio, type LineHandle, type VoiceTimings } from './audio';
 import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { Subtitles } from './Subtitles';
 import { KonanMascot } from '../../components/common/KonanMascot';
+import { KonanCalculatorDrawer, shouldShowCalculator, type CalculatorQuestionContext } from '../../components/konan-calculator';
 import { soundFX } from '../../lib/audioEffects';
 import { COMBO_MIN, isComboCheer, LessonFxStyles, LessonProgressBar } from '../tutor/lessonFx';
 import { buzz } from '../tutor/lessonFxHooks';
@@ -33,6 +36,27 @@ interface Props<S> {
   autoStart?: boolean;
   /** Fin de l'explication, avec le score : questions réussies du premier coup sur le nombre de questions. */
   onDone?: (result: ExplainerResult) => void;
+  /** Matière de la leçon (pour la calculatrice). Sans elle (aperçu) : déduite de l'identifiant de l'explication. */
+  calculator?: ExplainerCalcSubject;
+}
+
+/** Matière, comme pour la calculatrice de la mini-leçon. */
+export type ExplainerCalcSubject = Pick<CalculatorQuestionContext, 'subjectId' | 'subCategory' | 'subjectName' | 'chapterTitle'>;
+
+/** « terminale_c_physique_l08… » → physique-chimie (volet physique), « …_svt_… » → SVT… */
+function subjectFromId(id: string): ExplainerCalcSubject {
+  const m = /_(physique|chimie|maths|svt)_/.exec(id);
+  if (!m) return {};
+  if (m[1] === 'physique' || m[1] === 'chimie') return { subjectId: 'physique_chimie', subCategory: m[1] };
+  return { subjectId: m[1] };
+}
+
+/** Ce que la calculatrice lit d'une partie : son texte (ou l'énoncé de la question) et les propositions. */
+function sceneCalcText(sc: ExplainerScene<unknown>): Pick<CalculatorQuestionContext, 'prompt' | 'options'> {
+  const q = sc.quiz;
+  const text = q?.kind === 'fill' ? `${sc.text}\n${q.sentence}` : sc.text;
+  const options = q?.kind === 'mcq' ? q.options : q?.kind === 'fill' ? q.bank : q?.kind === 'match' ? q.pairs.flat() : null;
+  return { prompt: text.replace(/\*\*/g, ''), options };
 }
 
 export interface ExplainerResult {
@@ -137,7 +161,7 @@ const isFullscreenNow = () => {
   return !!(doc.fullscreenElement || doc.webkitFullscreenElement);
 };
 
-export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone }: Props<S>) {
+export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, autoStart, onDone, calculator }: Props<S>) {
   const still = stillScene !== undefined;
   const [started, setStarted] = useState(still || !!autoStart);
   /**
@@ -153,6 +177,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const [quizAnswered, setQuizAnswered] = useState(false);
   const [sheetLeaving, setSheetLeaving] = useState(false);
   const [controlsHost, setControlsHost] = useState<HTMLDivElement | null>(null);
+  /** Le lecteur lui-même : la calculatrice s'y affiche (visible aussi en plein écran). */
+  const [rootEl, setRootEl] = useState<HTMLDivElement | null>(null);
   /** Moments des mots de la phrase en cours (pour des sous-titres pile avec la voix). */
   const [timings, setTimings] = useState<{ src: string; data: VoiceTimings | null } | null>(null);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -176,6 +202,31 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const index = order[pos] ?? 0;
   const scene = def.scenes[index];
   const quiz = scene.quiz;
+
+  /**
+   * Calculatrice : même règle que dans la mini-leçon (physique-chimie et maths toujours ; ailleurs, s'il y a un
+   * vrai calcul), décidée une fois pour toute l'explication pour que la languette ne disparaisse pas d'une partie
+   * à l'autre. « Voir l'énoncé » montre le texte de la partie en cours (ou la question).
+   */
+  const calcSubjectId = calculator?.subjectId;
+  const calcSubCategory = calculator?.subCategory;
+  const calcSubjectName = calculator?.subjectName;
+  const calcChapterTitle = calculator?.chapterTitle;
+  const calcSubject = useMemo<ExplainerCalcSubject>(
+    () =>
+      calcSubjectId || calcSubCategory || calcSubjectName
+        ? { subjectId: calcSubjectId, subCategory: calcSubCategory, subjectName: calcSubjectName, chapterTitle: calcChapterTitle }
+        : subjectFromId(def.id),
+    [calcSubjectId, calcSubCategory, calcSubjectName, calcChapterTitle, def.id],
+  );
+  const calcAvailable = useMemo(
+    () => def.scenes.some((sc) => shouldShowCalculator({ ...calcSubject, ...sceneCalcText(sc as ExplainerScene<unknown>) })),
+    [def, calcSubject],
+  );
+  const calcContext = useMemo<CalculatorQuestionContext>(
+    () => ({ ...calcSubject, ...sceneCalcText(scene as ExplainerScene<unknown>), allowCalculator: calcAvailable }),
+    [calcSubject, scene, calcAvailable],
+  );
   /** Cette question a déjà été posée plus tôt : c'est un rattrapage. */
   const isRetry = order.indexOf(index) < pos;
 
@@ -390,9 +441,13 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
   const canContinue = started && spoken && !quiz && (!scene.interactive || interactionDone);
   const Stage = def.Stage;
   const spokenText = !quiz ? scene.text : '';
+  const setRoot = useCallback((el: HTMLDivElement | null) => {
+    rootRef.current = el;
+    setRootEl(el);
+  }, []);
 
   return (
-    <div ref={rootRef} className="keep-dark fixed inset-0 z-[80] select-none overflow-hidden bg-[#10284A] text-white">
+    <div ref={setRoot} className="keep-dark fixed inset-0 z-[80] select-none overflow-hidden bg-[#10284A] text-white">
       <div className="absolute inset-0 flex flex-col landscape:block">
         {/* Le dessin : il remplit l'écran ; le décor déborde jusqu'aux bords. */}
         <div className={`relative min-h-0 flex-1 portrait:mt-[calc(env(safe-area-inset-top)_+_64px)] landscape:absolute landscape:inset-0 ${scene.interactive && started ? 'landscape:right-[340px]' : ''}`}>
@@ -414,6 +469,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
 
         {/* Bas de l'écran : manipulation, sous-titres, grand bouton jaune */}
         <div className="relative z-10 px-4 pb-[calc(env(safe-area-inset-bottom)_+_16px)] pt-2 landscape:absolute landscape:inset-x-0 landscape:bottom-0 landscape:bg-gradient-to-t landscape:from-slate-950/85 landscape:via-slate-950/45 landscape:to-transparent landscape:pt-14">
+          {/* Téléphone debout : un voile sombre derrière les sous-titres blancs (illisibles sur un décor clair) */}
+          <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-10 bottom-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/75 via-70% to-transparent landscape:hidden" />
           <div ref={setControlsHost} className="mx-auto mb-3 w-full max-w-md empty:hidden landscape:fixed landscape:right-4 landscape:top-1/2 landscape:mb-0 landscape:w-[310px] landscape:-translate-y-1/2" />
           <div className="mx-auto flex w-full max-w-3xl flex-col gap-3 landscape:flex-row landscape:items-end landscape:gap-5">
             <div className="flex min-h-[84px] flex-1 items-end justify-center landscape:min-h-[60px]">
@@ -433,7 +490,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
           </RoundButton>
           {/* Barre de la mini-leçon : dorée avec le badge « COMBO ×N » dès 3 bonnes réponses d'affilée */}
           {!still && (
-            <div className="mx-3 flex min-w-0 flex-1 items-center gap-2">
+            // Écran couché : le titre du dessin est à cette hauteur, la barre ne revient que pendant les questions
+            <div className={`mx-3 flex min-w-0 flex-1 items-center gap-2 ${quiz ? '' : 'landscape:invisible'}`}>
               <LessonProgressBar onDark done={pos + (quiz && quizAnswered ? 1 : 0)} total={order.length} combo={streak} />
             </div>
           )}
@@ -486,6 +544,9 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
           </div>
         </div>
       )}
+
+      {/* Calculatrice KONAN, dans le lecteur (donc visible en plein écran), par-dessus le dessin et les questions */}
+      {started && !still && rootEl && <KonanCalculatorDrawer questionContext={calcContext} portalContainer={rootEl} tabTopClass="top-[42%] portrait:top-[calc(env(safe-area-inset-top)_+_94px)]" />}
 
       <LessonFxStyles />
       <style>{`

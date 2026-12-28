@@ -96,17 +96,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour tester rapidement si une phrase est une proposition, demande-toi : « Puis-je répondre rigoureusement par VRAI ou FAUX ? ». Si la réponse dépend d’une inconnue $x$ non précisée, c’est un prédicat, pas encore une proposition.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p1_q1',
-              type: 'mcq',
-              prompt: 'Parmi les énoncés suivants, lequel est une **proposition** (assertion) au sens de la logique mathématique ?',
-              options: [
-                '« $2x - 5 = 11$ » (sans préciser la valeur de $x$).',
-                '« Vérifiez le solde de ce compte Mobile Money ! »',
-                '« Tout nombre entier multiple de $6$ est divisible par $4$. »',
-                '« Le franc CFA est-il indexé sur l’euro ? »',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                '« Tout multiple de $6$ est divisible par $4$ » est une proposition.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '« Tout nombre entier multiple de $6$ est divisible par $4$ » est un énoncé déclaratif complet ayant une valeur de vérité déterminée (il est FAUX, car $6$ est multiple de $6$ mais pas de $4$). Les autres sont une équation à variable libre, un ordre et une question.',
+                'On peut dire si elle est vraie ou fausse : ici, elle est **fausse** (prends $6$). « $2x - 5 = 11$ », sans précision sur $x$, est seulement un prédicat.',
             },
           },
           {
@@ -166,17 +162,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En mathématiques, sauf mention explicite (« soit… soit… exclusivement »), le mot « ou » désigne TOUJOURS le OU inclusif ($\\lor$).',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p1_q3',
-              type: 'mcq',
-              prompt: 'Si $P$ est Vraie et $Q$ est Vraie, quelles sont les valeurs de vérité respectives de $P \\lor Q$ et de $P \\oplus Q$ ?',
-              options: [
-                '$P \\lor Q = V$ et $P \\oplus Q = V$.',
-                '$P \\lor Q = F$ et $P \\oplus Q = V$.',
-                '$P \\lor Q = V$ et $P \\oplus Q = F$.',
-                '$P \\lor Q = F$ et $P \\oplus Q = F$.',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Si $P$ est vraie et $Q$ est vraie, alors le « ou exclusif » $P \\oplus Q$ est ___.',
+              options: ['vrai', 'faux', 'indéterminé'],
+              correctAnswerIndex: 1,
               explanation:
-                'Pour $P = V$ et $Q = V$ : la disjonction inclusive $P \\lor Q$ est vraie (au moins une est vraie), mais la disjonction exclusive $P \\oplus Q$ est fausse car elles ne diffèrent pas.',
+                'Le « ou exclusif » veut dire « l’un ou l’autre, mais pas les deux ». Le « ou » ordinaire $P \\lor Q$, lui, est vrai quand les deux sont vraies.',
             },
           },
           {
@@ -301,17 +293,35 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Lorsqu’une règle utilise une équivalence $F \\iff (\\text{condition})$, remplace chaque variable connue par $V$ ou $F$ et réduis étape par étape comme en algèbre.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p1_q7',
-              type: 'mcq',
-              prompt: 'Une néobanque valide un virement instantané ($V$) selon la règle : $V \\iff [(S \\land \\neg B) \\lor A]$, où $S$ = « solde suffisant », $B$ = « compte bloqué », $A$ = « autorisation exceptionnelle ». Si $S = V$, $B = V$ et $A = F$, le virement est-il validé ?',
-              options: [
-                'Non ($V = F$), car $S \\land \\neg B = V \\land F = F$ et $F \\lor F = F$.',
-                'Oui ($V = V$), car le solde est suffisant ($S = V$).',
-                'Oui ($V = V$), car $B$ est vrai.',
-                'On ne peut pas savoir sans connaître le montant.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Une banque valide un virement si le solde suffit ($S$) et si le compte n’est pas bloqué ($\\neg B$), ou s’il y a une autorisation ($A$). Avec $S$ fausse, $B$ fausse et $A$ vraie, le virement est ___.',
+              options: ['validé, grâce à $A$', 'refusé, à cause de $S$', 'refusé, à cause de $B$', 'impossible à décider'],
               correctAnswerIndex: 0,
               explanation:
-                'On substitue : $\\neg B = F$, donc $S \\land \\neg B = V \\land F = F$. Ensuite $(S \\land \\neg B) \\lor A = F \\lor F = F$. Par l’équivalence, $V = F$ : le virement est refusé.',
+                '$S \\land \\neg B$ est faux, mais $A$ est vraie : $F \\lor V = V$. Pour un « ou », il suffit qu’une seule des deux parties soit vraie.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : connecteurs logiques',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque formule au seul cas indiqué.',
+              pairs: [
+                { left: '$P \\land Q$', right: 'vraie seulement si $P$ et $Q$ sont vraies' },
+                { left: '$P \\lor Q$', right: 'fausse seulement si $P$ et $Q$ sont fausses' },
+                { left: '$P \\implies Q$', right: 'fausse seulement si $P$ est vraie et $Q$ fausse' },
+                { left: '$P \\iff Q$', right: 'vraie quand $P$ et $Q$ ont la même valeur' },
+              ],
+              explanation:
+                'Une implication dont la prémisse est fausse est toujours vraie : c’est ce qui surprend le plus au début.',
             },
           },
         ],
@@ -374,17 +384,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour prouver $A \\equiv B$ par table de vérité, il faut vérifier que les colonnes de $A$ et de $B$ coïncident sur TOUTES les $2^k$ lignes sans aucune exception.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p2_q1',
-              type: 'mcq',
-              prompt: 'Comment démontre-t-on à l’aide d’une table de vérité que deux formules $A$ et $B$ portant sur 3 variables $P, Q, R$ sont **logiquement équivalentes** ?',
-              options: [
-                'En montrant que leurs colonnes coïncident sur les 8 lignes de la table.',
-                'En trouvant au moins une ligne où $A$ et $B$ valent toutes deux Vrai.',
-                'En vérifiant que $A$ et $B$ ont le même nombre de symboles.',
-                'En montrant que $A \\land B$ est une tautologie.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Pour comparer deux formules qui contiennent $4$ variables, la table de vérité doit avoir ___ lignes.',
+              options: ['$16$', '$8$', '$4$', '$12$'],
               correctAnswerIndex: 0,
               explanation:
-                'Avec 3 variables, la table comporte $2^3 = 8$ lignes. L’équivalence logique $A \\equiv B$ exige l’égalité des valeurs de vérité de $A$ et $B$ sur chacune des 8 lignes.',
+                'Chaque variable prend deux valeurs : il y a $2^4 = 16$ cas. Les formules sont équivalentes si leurs colonnes sont identiques sur toutes les lignes.',
             },
           },
           {
@@ -422,17 +428,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique : « On casse la barre de négation et on retourne le signe entre les deux » ($\\land \\leftrightarrow \\lor$).',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p2_q2',
-              type: 'mcq',
-              prompt: 'Quelle est la négation logique exacte de l’énoncé : « Le candidat maîtrise Python ($P$) et possède un diplôme de Licence ($L$) » ?',
-              options: [
-                'Le candidat ne maîtrise pas Python et ne possède pas de Licence ($\\neg P \\land \\neg L$).',
-                'Le candidat ne maîtrise pas Python ou ne possède pas de Licence ($\\neg P \\lor \\neg L$).',
-                'Si le candidat maîtrise Python, alors il ne possède pas de Licence ($P \\implies \\neg L$).',
-                'Le candidat maîtrise Python mais ne possède pas de Licence ($P \\land \\neg L$).',
-              ],
+              type: 'true_false',
+              prompt:
+                'La négation de « Le candidat maîtrise Python et a une licence » est « Le candidat ne maîtrise pas Python et n’a pas de licence ».',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Par la seconde loi de De Morgan, $\\neg(P \\land L) \\equiv \\neg P \\lor \\neg L$ : il suffit qu’au moins l’une des deux conditions manque pour que la conjonction échoue.',
+                'Il suffit qu’**une** des deux conditions manque : « il ne maîtrise pas Python **ou** il n’a pas de licence ». C’est une loi de De Morgan : $\\neg(P \\land L) \\equiv \\neg P \\lor \\neg L$.',
             },
           },
           {
@@ -456,17 +458,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès que deux connecteurs DIFFÉRENTS ($\\land$ et $\\lor$) apparaissent ensemble, les parenthèses sont OBLIGATOIRES car $(P \\land Q) \\lor R \\not\\equiv P \\land (Q \\lor R)$.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p2_q3',
-              type: 'mcq',
-              prompt: 'Quelle est la forme simplifiée de la proposition $(P \\land Q) \\lor (P \\land \\neg Q)$ ?',
-              options: [
-                '$Q$',
-                '$P \\lor Q$',
-                '$P$',
-                'Contradiction ($F$)',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'La formule $(P \\lor Q) \\land (P \\lor \\neg Q)$ se simplifie en ___.',
+              options: ['$P$', '$Q$', '$P \\land Q$', '$\\neg Q$'],
+              correctAnswerIndex: 0,
               explanation:
-                'Par factorisation (distributivité inverse) : $(P \\land Q) \\lor (P \\land \\neg Q) \\equiv P \\land (Q \\lor \\neg Q) \\equiv P \\land V \\equiv P$.',
+                'On met $P$ en facteur : $P \\lor (Q \\land \\neg Q)$. Comme $Q \\land \\neg Q$ est toujours faux, il reste $P$.',
             },
           },
           {
@@ -561,6 +559,28 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Une proposition et sa négation doivent toujours avoir des valeurs de vérité opposées. Or pour $P = F$, $P \\implies Q$ vaut $V$ et $P \\implies \\neg Q$ vaut aussi $V$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : équivalences logiques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque formule à une formule équivalente.',
+              pairs: [
+                { left: '$\\neg(P \\lor Q)$', right: '$\\neg P \\land \\neg Q$' },
+                { left: '$\\neg(P \\land Q)$', right: '$\\neg P \\lor \\neg Q$' },
+                { left: '$P \\implies Q$', right: '$\\neg P \\lor Q$' },
+                { left: '$\\neg(P \\implies Q)$', right: '$P \\land \\neg Q$' },
+              ],
+              explanation:
+                'La négation d’une implication n’est pas une implication : c’est « $P$ est vraie **et** $Q$ est fausse ».',
             },
           },
         ],
@@ -718,17 +738,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le sigle **S $\\implies$ N** : la condition **S**uffisante est toujours à gauche de la flèche, et la condition **N**écessaire est toujours à droite !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p3_q3',
-              type: 'mcq',
-              prompt: 'Pour un entier naturel $n$, la condition « $n$ se termine par le chiffre $0$ » est, par rapport à la propriété « $n$ est divisible par $5$ », une condition :',
-              options: [
-                'Nécessaire mais non suffisante.',
-                'Nécessaire et suffisante.',
-                'Ni nécessaire ni suffisante.',
-                'Suffisante mais non nécessaire.',
-              ],
-              correctAnswerIndex: 3,
+              type: 'fill_words',
+              prompt:
+                'Pour un entier $n$, être divisible par $3$ est une condition ___ pour être divisible par $6$.',
+              options: ['nécessaire mais non suffisante', 'suffisante mais non nécessaire', 'nécessaire et suffisante'],
+              correctAnswerIndex: 0,
               explanation:
-                'Si $n$ se termine par $0$, alors $n$ est divisible par $5$ (donc condition suffisante). Mais la réciproque est fausse ($15$ est divisible par $5$ sans se terminer par $0$), donc elle n’est pas nécessaire.',
+                'Un multiple de $6$ est toujours un multiple de $3$ : la condition est nécessaire. Mais $9$ est divisible par $3$ sans l’être par $6$ : elle ne suffit pas.',
             },
           },
           {
@@ -751,17 +767,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avec $P \\implies Q$ vraie : observer $P$ prouve $Q$ (Modus Ponens) ; observer $\\neg Q$ prouve $\\neg P$ (Modus Tollens).',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p3_q4',
-              type: 'mcq',
-              prompt: 'Sachant que la règle « Si un colis est expédié en express ($E$), il arrive en moins de 24 h ($R$) » est toujours respectée, et qu’un colis met 48 h à arriver ($\\neg R$), quelle déduction rigoureuse s’impose ?',
-              options: [
-                'Le colis n’a pas été expédié en express ($\\neg E$), par Modus Tollens.',
-                'Le colis a été expédié en express ($E$), par Modus Ponens.',
-                'On ne peut rien conclure sur le mode d’expédition.',
-                'La règle initiale est nécessairement fausse.',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'On sait que tout colis express arrive en moins de $24$ h. Un colis met $48$ h à arriver. On peut conclure ___.',
+              options: ['qu’il était en express', 'que la règle est fausse', 'seulement qu’il est en retard', 'qu’il n’était pas en express'],
+              correctAnswerIndex: 3,
               explanation:
-                'On dispose de $E \\implies R$ et de $\\neg R$. Par Modus Tollens (ou contraposée $\\neg R \\implies \\neg E$), on conclut avec certitude $\\neg E$.',
+                'C’est le **Modus Tollens** : de $E \\implies R$ et $\\neg R$, on déduit $\\neg E$.',
             },
           },
           {
@@ -781,17 +793,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès qu’un énoncé te donne $P \\implies Q$ et une observation, trace la flèche au brouillon : si tu vas dans le sens de la flèche ($P \\to Q$) ou à rebours avec négation ($\\neg Q \\to \\neg P$), c’est valide ; sinon, c’est un sophisme !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch1_p3_q5',
-              type: 'mcq',
-              prompt: 'On sait que « Si une entreprise est cotée à la BRVM ($C$), alors elle publie ses comptes audités ($A$) ». On observe qu’une PME ivoirienne publie ses comptes audités ($A = V$). Que peut-on déduire ?',
-              options: [
-                'Elle est obligatoirement cotée à la BRVM.',
-                'Elle n’est pas cotée à la BRVM.',
-                'On ne peut rien conclure sur sa cotation en bourse (conclure $C$ serait une affirmation du conséquent).',
-                'L’implication $C \\implies A$ est fausse.',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                '« Toute entreprise cotée publie ses comptes. Cette PME publie ses comptes. » On peut en déduire que cette PME est cotée.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Publier des comptes audités est une condition nécessaire pour être cotée à la BRVM, mais non suffisante (une société non cotée peut aussi publier ses comptes). Observer $A = V$ ne permet pas de conclure $C = V$.',
+                'On connaît $C \\implies A$ et $A$, mais on ne peut pas remonter à $C$ : une entreprise non cotée peut aussi publier ses comptes. Cette erreur s’appelle l’affirmation du conséquent.',
             },
           },
           {
@@ -821,6 +829,28 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'De $V \\implies U$ et $\\neg U$, le Modus Tollens donne $\\neg V$. De $(D \\land S) \\implies V$ et $\\neg V$, le Modus Tollens donne $\\neg(D \\land S) \\equiv \\neg D \\lor \\neg S$. Comme $D = V$ (donc $\\neg D = F$), il faut obligatoirement $\\neg S = V$, soit $S = F$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les quatre implications',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch1_p3_relier',
+              type: 'match',
+              prompt: 'À partir de $P \\implies Q$, associe chaque nom à sa formule.',
+              pairs: [
+                { left: 'Contraposée', right: '$\\neg Q \\implies \\neg P$' },
+                { left: 'Réciproque', right: '$Q \\implies P$' },
+                { left: 'Inverse', right: '$\\neg P \\implies \\neg Q$' },
+                { left: 'Négation', right: '$P \\land \\neg Q$' },
+              ],
+              explanation:
+                'Seule la **contraposée** est toujours équivalente à l’implication de départ.',
             },
           },
         ],
@@ -934,17 +964,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour tester une proposition universelle $\\forall x \\in E,\\ P(x)$, vérifie d’abord les cas limites du domaine ($x = 0$, $x = 1$, $x < 0$) : c’est là que se cachent 90 % des contre-exemples !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p1_q2',
-              type: 'mcq',
-              prompt: 'Laquelle des propositions universelles suivantes est **VRAIE** ?',
-              options: [
-                '$\\forall x \\in \\mathbb{R},\\ x^2 > x$',
-                '$\\forall n \\in \\mathbb{N},\\ n^2 \\ge n$',
-                '$\\forall x \\in \\mathbb{R},\\ \\sqrt{x^2} = x$',
-                '$\\forall n \\in \\mathbb{Z},\\ 2n > n$',
-              ],
+              type: 'true_false',
+              prompt:
+                'La proposition « $\\forall x \\in \\mathbb{R},\\ x^2 \\ge x$ » est vraie.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Pour tout entier naturel $n \\in \\mathbb{N}$, $n(n-1) \\ge 0$ (vrai pour $n = 0, 1, 2, \\dots$), donc $n^2 \\ge n$ est Vraie. Contre-exemples pour les autres : $x = 0{,}5$ pour (A), $x = -3$ pour (C), $n = -1$ pour (D).',
+                'Pour $x = 0{,}5$, $x^2 = 0{,}25$, plus petit que $x$. La même phrase est vraie sur $\\mathbb{N}$ : tout dépend du domaine.',
             },
           },
           {
@@ -967,17 +993,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En mathématiques, « il existe » ($\\exists$) signifie TOUJOURS « il existe **au moins un** » (il peut y en avoir plusieurs). Pour exiger un seul élément, il faut écrire $\\exists!$.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p1_q3',
-              type: 'mcq',
-              prompt: 'Parmi les quatre énoncés suivants, lequel est **VRAI** ?',
-              options: [
-                '$\\exists! x \\in \\mathbb{R},\\ x^2 = 9$',
-                '$\\exists! x \\in \\mathbb{Z},\\ 2x = 5$',
-                '$\\exists! x \\in \\mathbb{R},\\ x^3 = -8$',
-                '$\\exists x \\in \\mathbb{R},\\ x^2 + 4 = 0$',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Sur $\\mathbb{R}$, l’équation $x^2 = 9$ a deux solutions. L’énoncé « $\\exists! x \\in \\mathbb{R},\\ x^2 = 9$ » est donc ___.',
+              options: ['vrai', 'un prédicat', 'faux'],
               correctAnswerIndex: 2,
               explanation:
-                'Dans $\\mathbb{R}$, la fonction $x \\mapsto x^3$ est strictement croissante et bijective : $x^3 = -8$ admet l’unique solution réelle $x = -2$. Pour (A), il y a deux solutions ($-3$ et $3$) ; pour (B) et (D), aucune solution dans le domaine indiqué.',
+                '$\\exists!$ veut dire « il existe **un seul** ». Ici, $3$ et $-3$ conviennent. L’énoncé avec $\\exists$ tout court serait vrai.',
             },
           },
           {
@@ -1026,17 +1048,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Lis toujours l’ensemble situé juste après $\\in$ avant de juger la vérité d’une formule : $\\mathbb{N}$, $\\mathbb{N}^*$, $\\mathbb{Z}$, $\\mathbb{Q}$, $\\mathbb{R}$ ou $\\mathbb{R}^*$ changent complètement la réponse !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p1_q5',
-              type: 'mcq',
-              prompt: 'Pour quel domaine $E$ la proposition « $\\forall x \\in E,\\ \\exists y \\in E,\\ x \\cdot y = 1$ » est-elle **VRAIE** ?',
-              options: [
-                '$E = \\mathbb{R}$',
-                '$E = \\mathbb{Z}^*$',
-                '$E = \\mathbb{Q}^*$',
-                '$E = \\mathbb{N}^*$',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Parmi $\\mathbb{N}^*$, $\\mathbb{Z}^*$, $\\mathbb{R}$ et $\\mathbb{Q}^*$, tout élément $x$ a un inverse $y$ (avec $xy = 1$) dans le même ensemble seulement pour ___.',
+              options: ['$\\mathbb{N}^*$', '$\\mathbb{Z}^*$', '$\\mathbb{R}$', '$\\mathbb{Q}^*$'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’énoncé affirme que tout élément de $E$ possède un inverse multiplicatif dans $E$. Sur $\\mathbb{R}$, $0$ n’a pas d’inverse ; sur $\\mathbb{Z}^*$ et $\\mathbb{N}^*$, $2$ n’a pas d’inverse entier. Seul $E = \\mathbb{Q}^*$ (rationnels non nuls) vérifie la propriété.',
+                'Dans $\\mathbb{R}$, $0$ n’a pas d’inverse. Dans $\\mathbb{N}^*$ et $\\mathbb{Z}^*$, l’inverse de $2$ est $\\frac{1}{2}$, qui n’est pas un entier.',
             },
           },
           {
@@ -1066,6 +1084,28 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La première clause « un client $c$ n’a acheté aucun produit » est $\\exists c \\in C, \\forall p \\in P, \\neg\\text{Achat}(c, p)$. La seconde « chaque produit a été acheté par au moins un client » est $\\forall p \\in P, \\exists c’ \\in C, \\text{Achat}(c’, p)$. Les deux sont reliées par $\\land$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : traduire avec des quantificateurs',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch2_p1_relier',
+              type: 'match',
+              prompt: '$A(c, p)$ signifie « le client $c$ a acheté le produit $p$ ». Associe chaque phrase à sa formule.',
+              pairs: [
+                { left: 'Tout client a acheté un produit.', right: '$\\forall c,\\ \\exists p,\\ A(c, p)$' },
+                { left: 'Un client n’a rien acheté.', right: '$\\exists c,\\ \\forall p,\\ \\neg A(c, p)$' },
+                { left: 'Un client a tout acheté.', right: '$\\exists c,\\ \\forall p,\\ A(c, p)$' },
+                { left: 'Tout produit a été acheté.', right: '$\\forall p,\\ \\exists c,\\ A(c, p)$' },
+              ],
+              explanation:
+                'On lit la formule de gauche à droite : le premier quantificateur donne le sujet principal de la phrase.',
             },
           },
         ],
@@ -1131,17 +1171,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Lors de la négation d’un énoncé quantifié, ne touche JAMAIS au « $\\in E$ » : $\\forall x \\in E$ devient $\\exists x \\in E$, et non $\\exists x \\notin E$ !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p2_q1',
-              type: 'mcq',
-              prompt: 'Quelle est la négation mathématique exacte de la proposition : « $\\forall x \\in \\mathbb{R},\\ x^2 \\ge 0$ » ?',
-              options: [
-                '$\\forall x \\in \\mathbb{R},\\ x^2 < 0$',
-                '$\\exists x \\in \\mathbb{R},\\ x^2 < 0$',
-                '$\\exists x \\notin \\mathbb{R},\\ x^2 < 0$',
-                '$\\exists x \\in \\mathbb{R},\\ x^2 \\le 0$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'La négation de « $\\forall x \\in \\mathbb{R},\\ x^2 > 1$ » est « $\\exists x \\in \\mathbb{R}$, ___ ».',
+              options: ['$x^2 \\le 1$', '$x^2 < 1$', '$x^2 \\ne 1$', '$x^2 \\ge 1$'],
+              correctAnswerIndex: 0,
               explanation:
-                'On remplace $\\forall$ par $\\exists$, on conserve $x \\in \\mathbb{R}$, et la négation de $x^2 \\ge 0$ est $x^2 < 0$ (inégalité stricte). On obtient $\\exists x \\in \\mathbb{R},\\ x^2 < 0$.',
+                '$\\forall$ devient $\\exists$, le domaine ne change pas, et le contraire de « strictement supérieur » est « inférieur **ou égal** ».',
             },
           },
           {
@@ -1192,17 +1228,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Mille exemples ne prouvent jamais un « $\\forall$ », mais **un unique contre-exemple** suffit à le réfuter définitivement.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p2_q3',
-              type: 'mcq',
-              prompt: 'On considère la conjecture : « $\\forall n \\in \\mathbb{N}^*,\\ 2^n + 1$ est un nombre premier ». Quel entier $n$ constitue le plus petit **contre-exemple** réfutant cette affirmation ?',
-              options: [
-                '$n = 1$ (car $2^1 + 1 = 3$)',
-                '$n = 2$ (car $2^2 + 1 = 5$)',
-                '$n = 3$ (car $2^3 + 1 = 9 = 3 \\times 3$)',
-                '$n = 4$ (car $2^4 + 1 = 17$)',
-              ],
+              type: 'fill_words',
+              prompt:
+                'On affirme : « Pour tout entier $n \\ge 1$, $n^2 + 1$ est un nombre premier ». Le plus petit contre-exemple est $n =$ ___.',
+              options: ['$1$', '$2$', '$3$', '$4$'],
               correctAnswerIndex: 2,
               explanation:
-                'Pour $n = 1, 2$, on obtient $3$ et $5$ (premiers). Pour $n = 3$, $2^3 + 1 = 9 = 3^2$ n’est pas premier : $n = 3$ est donc le plus petit contre-exemple qui réfute la conjecture.',
+                '$n = 1$ donne $2$ et $n = 2$ donne $5$, tous deux premiers. $n = 3$ donne $10 = 2 \\times 5$ : un seul contre-exemple suffit pour réfuter l’affirmation.',
             },
           },
           {
@@ -1249,17 +1281,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Négation de « Tous les $x$ vérifient $P$ » = « **Au moins un** $x$ ne vérifie pas $P$ » (et JAMAIS « Aucun $x$ ne vérifie $P$ »).',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p2_q5',
-              type: 'mcq',
-              prompt: 'Un responsable affirme : « Toutes les transactions Mobile Money du mois sont sécurisées ». Quelle phrase exprime la **négation logique exacte** de son affirmation ?',
-              options: [
-                'Aucune transaction Mobile Money du mois n’est sécurisée.',
-                'La majorité des transactions Mobile Money du mois ne sont pas sécurisées.',
-                'Au moins une transaction Mobile Money du mois n’est pas sécurisée.',
-                'Toutes les transactions non Mobile Money sont sécurisées.',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Le contraire de « Toutes les transactions sont sécurisées » est « Au moins une transaction n’est pas sécurisée ».',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’énoncé initial est $\\forall t,\\ S(t)$. Sa négation exacte est $\\exists t,\\ \\neg S(t)$ : « Au moins une transaction du mois n’est pas sécurisée ».',
+                'Une seule transaction non sécurisée suffit pour que la première phrase soit fausse. Ce n’est pas « Aucune transaction n’est sécurisée ».',
             },
           },
           {
@@ -1288,6 +1316,28 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Pour $x = 1, y = 1$, on a $(1+1)^2 = 4 \\neq 1^2 + 1^2 = 2$, ce qui prouve $\\neg P$, donc $P$ est fausse. Attention : l’option (D) est fausse car l’égalité est vraie dès que $xy = 0$ (par exemple $x = 0, y = 5$).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : négation d’énoncés quantifiés',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque énoncé à sa négation.',
+              pairs: [
+                { left: 'Tous les clients ont payé.', right: 'Au moins un client n’a pas payé.' },
+                { left: 'Aucun client n’a payé.', right: 'Au moins un client a payé.' },
+                { left: 'Un client a payé en retard.', right: 'Tous les clients ont payé à temps ou pas payé.' },
+                { left: 'Chaque client a un compte et un code.', right: 'Il manque un compte ou un code à un client.' },
+              ],
+              explanation:
+                '« Tous » devient « au moins un », et « et » devient « ou ».',
             },
           },
         ],
@@ -1390,17 +1440,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens l’implication à sens unique : $(\\exists y,\\ \\forall x,\\ P(x, y)) \\implies (\\forall x,\\ \\exists y,\\ P(x, y))$, jamais l’inverse sans démonstration spécifique.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p3_q2',
-              type: 'mcq',
-              prompt: 'Considérons $(A) : « \\forall x \\in \\mathbb{R},\\ \\exists y \\in \\mathbb{R},\\ x + y = 0 »$ et $(B) : « \\exists y \\in \\mathbb{R},\\ \\forall x \\in \\mathbb{R},\\ x + y = 0 »$. Quelles sont leurs valeurs de vérité respectives ?',
-              options: [
-                '$(A)$ est Vraie et $(B)$ est Vraie.',
-                '$(A)$ est Vraie (prendre $y = -x$) et $(B)$ est Fausse (aucun $y$ fixe n’annule tous les $x$).',
-                '$(A)$ est Fausse et $(B)$ est Vraie.',
-                '$(A)$ est Fausse et $(B)$ est Fausse.',
-              ],
+              type: 'true_false',
+              prompt:
+                'Sur $\\mathbb{R}$, « $\\forall x,\\ \\exists y,\\ x + y = 0$ » et « $\\exists y,\\ \\forall x,\\ x + y = 0$ » ont le même sens.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Dans $(A)$, pour chaque réel $x$, on choisit $y = -x$ et on a $x + (-x) = 0$ : $(A)$ est Vraie. Dans $(B)$, un même $y$ devrait vérifier $0 + y = 0$ (donc $y = 0$) et $1 + y = 0$ (donc $y = -1$), impossible : $(B)$ est Fausse.',
+                'La première est vraie : $y = -x$ dépend de $x$. La seconde demande un seul $y$ qui convienne à tous les $x$ : c’est impossible. L’ordre de $\\forall$ et $\\exists$ compte.',
             },
           },
           {
@@ -1451,17 +1497,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans une chaîne de quantificateurs, nier inverse CHAQUE quantificateur sur place ($\\forall \\leftrightarrow \\exists$) et transforme l’implication finale $A \\implies B$ en $A \\land \\neg B$.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p3_q4',
-              type: 'mcq',
-              prompt: 'Quelle est la négation de la définition d’une suite $(u_n)$ majorée : « $\\exists M \\in \\mathbb{R},\\ \\forall n \\in \\mathbb{N},\\ u_n \\le M$ » ?',
-              options: [
-                '$\\exists M \\in \\mathbb{R},\\ \\forall n \\in \\mathbb{N},\\ u_n > M$',
-                '$\\forall M \\in \\mathbb{R},\\ \\forall n \\in \\mathbb{N},\\ u_n > M$',
-                '$\\forall M \\in \\mathbb{R},\\ \\exists n \\in \\mathbb{N},\\ u_n > M$',
-                '$\\forall M \\in \\mathbb{R},\\ \\exists n \\in \\mathbb{N},\\ u_n \\ge M$',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'La négation de « $\\exists M,\\ \\forall n,\\ u_n \\ge M$ » (suite minorée) est « $\\forall M,\\ \\exists n$, ___ ».',
+              options: ['$u_n \\ge M$', '$u_n < M$', '$u_n > M$', '$u_n \\le M$'],
+              correctAnswerIndex: 1,
               explanation:
-                '$\\exists M \\in \\mathbb{R}$ devient $\\forall M \\in \\mathbb{R}$, $\\forall n \\in \\mathbb{N}$ devient $\\exists n \\in \\mathbb{N}$, et $\\neg(u_n \\le M)$ est $u_n > M$. Une suite non majorée dépasse tout réel $M$ à au moins un rang $n$.',
+                'Chaque quantificateur est échangé, dans le même ordre, et on nie seulement la fin : le contraire de $\\ge$ est $<$.',
             },
           },
           {
@@ -1538,17 +1580,35 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour traduire un énoncé de sécurité informatique, demande-toi toujours qui est « fixé en premier » : si c’est l’utilisateur ($\\exists u\\,\\forall r$), on parle d’un super-admin ; si c’est la ressource ($\\exists r\\,\\forall u$), on parle d’une ressource publique !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch2_p3_q7',
-              type: 'mcq',
-              prompt: 'Dans un système d’information (utilisateurs $U$, ressources $R$), que signifie exactement la formule « $\\exists r \\in R,\\ \\forall u \\in U,\\ \\text{Accès}(u, r)$ » ?',
-              options: [
-                'Il existe un super-administrateur qui accède à toutes les ressources.',
-                'Il existe au moins une ressource publique accessible à tous les utilisateurs.',
-                'Chaque ressource est accessible par au moins un utilisateur.',
-                'Tous les utilisateurs ont accès à toutes les ressources.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Dans un système, « $\\forall u \\in U,\\ \\exists r \\in R$, l’utilisateur $u$ a accès à la ressource $r$ » signifie que ___.',
+              options: ['une ressource est ouverte à tous', 'chacun a accès à tout', 'chacun a au moins un accès', 'quelqu’un a accès à tout'],
+              correctAnswerIndex: 2,
               explanation:
-                'On fixe d’abord une ressource $r \\in R$, puis on exige que pour tout utilisateur $u \\in U$, $u$ ait accès à $r$ : c’est exactement l’existence d’une ressource publique (accessible à tous).',
+                'La ressource $r$ est choisie après $u$ : elle peut changer d’un utilisateur à l’autre. Si $\\exists r$ était écrit en premier, une même ressource serait ouverte à tous.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : quantificateurs imbriqués',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Sur $\\mathbb{R}$, associe chaque formule à son sens.',
+              pairs: [
+                { left: '$\\forall x,\\ \\exists y,\\ y > x$', right: 'il n’y a pas de plus grand réel' },
+                { left: '$\\exists y,\\ \\forall x,\\ xy = 0$', right: 'un nombre annule tous les produits' },
+                { left: '$\\exists y,\\ \\forall x,\\ xy = x$', right: 'un nombre ne change rien dans un produit' },
+                { left: '$\\forall x,\\ \\forall y,\\ x + y = y + x$', right: 'l’ordre de l’addition ne compte pas' },
+              ],
+              explanation:
+                'Le nombre qui annule tout est $0$ ; celui qui ne change rien est $1$. Deux quantificateurs identiques peuvent être échangés sans danger.',
             },
           },
         ],
@@ -1701,17 +1761,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour ne jamais perdre de points sur une preuve d’équivalence, sépare clairement deux paragraphes notés **($\\implies$)** et **($\\Longleftarrow$)**.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p1_q3',
-              type: 'mcq',
-              prompt: 'Parmi les passages suivants pour $x \\in \\mathbb{R}$, lequel est une **vraie équivalence** ($\\iff$) et non une simple implication ($\\implies$) ?',
-              options: [
-                '$x = 3 \\iff x^2 = 9$',
-                '$x = y \\iff x \\cdot z = y \\cdot z$ (pour $z \\in \\mathbb{R}$ quelconque)',
-                '$x - 4 = 2x + 1 \\iff x = -5$',
-                '$x > 2 \\iff x^2 > 4$',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Pour $x$ réel, $x = 3 \\implies x^2 = 9$ est vraie, mais la réciproque est fausse.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Ajouter ou soustraire une même quantité aux deux membres est réversible : $x - 4 = 2x + 1 \\iff -5 = x$. Dans (A), $x^2 = 9$ donne aussi $x = -3$ ; dans (B), $z = 0$ casse la réciproque ; dans (D), $x = -3$ vérifie $x^2 > 4$ sans vérifier $x > 2$.',
+                '$x = -3$ donne aussi $x^2 = 9$. On ne peut donc pas écrire $\\iff$ : une équivalence doit marcher dans les deux sens.',
             },
           },
           {
@@ -1729,17 +1785,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En arithmétique, pense aux disjonctions de cas classiques : **parité** ($2k$ ou $2k+1$) pour la divisibilité par $2$, et **restes modulo $3$** ($3k$, $3k+1$, $3k+2$) pour la divisibilité par $3$.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p1_q4',
-              type: 'mcq',
-              prompt: 'Pour démontrer que pour tout $x \\in \\mathbb{R}$, $|x - 2| \\le x^2 - 2x + 3$, quels deux cas exhaustifs choisit-on naturellement par disjonction de cas ?',
-              options: [
-                '$x > 0$ et $x < 0$ (en oubliant $x = 0$).',
-                '$x \\ge 2$ (où $|x - 2| = x - 2$) et $x < 2$ (où $|x - 2| = 2 - x$).',
-                '$x$ pair et $x$ impair.',
-                '$x = 2$ et $x = 3$.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Pour étudier $|x - 5| + 2x$ par disjonction de cas, on sépare naturellement ___.',
+              options: ['$x > 0$ et $x < 0$', '$x \\ge 5$ et $x < 5$', '$x$ pair et $x$ impair', '$x = 5$ et $x = 0$'],
               correctAnswerIndex: 1,
               explanation:
-                'L’expression $|x - 2|$ change de formule exactement en $x = 2$. Les cas $x \\ge 2$ et $x < 2$ recouvrent tout $\\mathbb{R}$ et permettent d’enlever la valeur absolue sans ambiguïté.',
+                '$|x - 5|$ change de formule quand $x - 5$ change de signe, donc en $x = 5$. Les cas doivent couvrir tous les réels, sans en oublier.',
             },
           },
           {
@@ -1792,17 +1844,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès que tu résous une équation contenant une racine carrée $\\sqrt{\\dots}$, écris directement « Analyse » puis « Synthèse » sur ta copie : tu éviteras à coup sûr le piège des solutions négatives parasites !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p1_q6',
-              type: 'mcq',
-              prompt: 'Quel est l’ensemble exact des solutions réelles de l’équation $\\sqrt{x + 6} = x$ ?',
-              options: [
-                '$S = \\{-2,\\ 3\\}$',
-                '$S = \\{-2\\}$',
-                '$S = \\{3\\}$',
-                '$S = \\emptyset$',
-              ],
+              type: 'fill_words',
+              prompt:
+                'L’équation $\\sqrt{x + 12} = x$ a pour ensemble de solutions réelles ___.',
+              options: ['$\\{-3,\\ 4\\}$', '$\\{-3\\}$', '$\\{4\\}$', '$\\emptyset$'],
               correctAnswerIndex: 2,
               explanation:
-                'Analyse : $\\sqrt{x + 6} = x \\implies x + 6 = x^2 \\iff x^2 - x - 6 = 0 \\iff (x - 3)(x + 2) = 0$, d’où les candidats $3$ et $-2$. Synthèse : pour $x = 3$, $\\sqrt{9} = 3$ (valide) ; pour $x = -2$, $\\sqrt{4} = 2 \\neq -2$ (rejeté). Donc $S = \\{3\\}$.',
+                'Analyse : $x + 12 = x^2$ donne $(x - 4)(x + 3) = 0$. Synthèse : $4$ convient, mais $-3$ non, car $\\sqrt{9} = 3 \\neq -3$.',
             },
           },
           {
@@ -1835,6 +1883,28 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Pour $n = 3k + 2$, on a $n + 1 = 3k + 3 = 3(k + 1)$, qui est un multiple exact de $3$. Le produit $(n - 1)n(n + 1)$ est donc divisible par $3$.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : méthodes de raisonnement',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque but à la méthode la plus adaptée.',
+              pairs: [
+                { left: 'Prouver une propriété pour tout entier $n$', right: 'récurrence' },
+                { left: 'Réfuter une phrase en « pour tout »', right: 'contre-exemple' },
+                { left: 'Prouver avec une valeur absolue', right: 'disjonction de cas' },
+                { left: 'Trouver toutes les fonctions qui conviennent', right: 'analyse-synthèse' },
+              ],
+              explanation:
+                'Avant d’écrire une preuve, on regarde la forme de l’énoncé : c’est elle qui suggère la méthode.',
             },
           },
         ],
@@ -1890,17 +1960,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Annonce toujours clairement ta méthode dès la première ligne : « **Démontrons la contraposée : supposons $\\neg Q$ et montrons $\\neg P$.** »',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p2_q1',
-              type: 'mcq',
-              prompt: 'Pour démontrer par contraposée : « $\\forall n \\in \\mathbb{Z},\\ (3n + 2 \\text{ impair} \\implies n \\text{ impair})$ », quelle hypothèse pose-t-on au départ et que doit-on montrer ?',
-              options: [
-                'Supposer $n$ pair et montrer que $3n + 2$ est pair.',
-                'Supposer $3n + 2$ pair et montrer que $n$ est pair.',
-                'Supposer $n$ impair et montrer que $3n + 2$ est pair.',
-                'Supposer $3n + 2$ impair et $n$ pair.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Pour prouver par contraposée « si $5n + 1$ est pair, alors $n$ est impair », on suppose que ___.',
+              options: ['$n$ est pair', '$n$ est impair', '$5n + 1$ est pair', '$5n + 1$ est impair'],
               correctAnswerIndex: 0,
               explanation:
-                'La contraposée de $P \\implies Q$ est $\\neg Q \\implies \\neg P$. Ici $\\neg Q$ est « $n$ est pair » ($n = 2k$), ce qui donne immédiatement $3n + 2 = 6k + 2 = 2(3k + 1)$ pair ($\\neg P$).',
+                'La contraposée part du contraire de la conclusion : si $n = 2k$, alors $5n + 1 = 2(5k) + 1$ est impair. C’est le contraire de l’hypothèse.',
             },
           },
           {
@@ -1919,17 +1985,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’écris jamais une contradiction implicite : mets-la en lumière (« C’est absurde car $0 \\neq 1$ », ou « Contradiction avec le fait que $p$ et $q$ sont premiers entre eux ») !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p2_q2',
-              type: 'mcq',
-              prompt: 'Pour démontrer par l’absurde que « Pour tous réels $a, b \\ge 0$, $\\frac{a}{1+b} = \\frac{b}{1+a} \\implies a = b$ », quelle hypothèse initiale pose-t-on ?',
-              options: [
-                'Supposons $a = b$ et $\\frac{a}{1+b} \\neq \\frac{b}{1+a}$.',
-                'Supposons $\\frac{a}{1+b} = \\frac{b}{1+a}$ et $a \\neq b$.',
-                'Supposons $\\frac{a}{1+b} \\neq \\frac{b}{1+a}$ et $a \\neq b$.',
-                'Supposons $a < 0$ et $b < 0$.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Pour prouver $P \\implies Q$ par l’absurde, on suppose ___ et on cherche une contradiction.',
+              options: ['$\\neg P$ et $Q$', '$\\neg P$ et $\\neg Q$', '$P$ et $Q$', '$P$ et $\\neg Q$'],
+              correctAnswerIndex: 3,
               explanation:
-                'Pour démontrer $P \\implies Q$ par l’absurde, on suppose sa négation $P \\land \\neg Q$, soit ici $\\frac{a}{1+b} = \\frac{b}{1+a}$ ET $a \\neq b$.',
+                'On suppose que l’implication est fausse. Or elle n’est fausse que dans un cas : $P$ est vraie et $Q$ est fausse.',
             },
           },
           {
@@ -1953,17 +2015,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le verrou de la preuve de $\\sqrt{2} \\notin \\mathbb{Q}$ est l’hypothèse de fraction **irréductible** ($\\text{pgcd}(p, q) = 1$) : sans elle, il n’y a aucune contradiction à ce que $p$ et $q$ soient pairs !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p2_q3',
-              type: 'mcq',
-              prompt: 'Dans la démonstration par l’absurde de l’irrationalité de $\\sqrt{2}$, quelle hypothèse de départ est finalement contredite lorsqu’on prouve que $p$ et $q$ sont tous deux pairs ?',
-              options: [
-                'Le fait que $q \\neq 0$.',
-                'Le fait que la fraction $\\frac{p}{q}$ a été choisie sous forme irréductible ($\\text{pgcd}(p, q) = 1$).',
-                'Le fait que $\\sqrt{2} > 0$.',
-                'Le fait que $p$ et $q$ sont des entiers.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Dans la preuve que $\\sqrt{2}$ est irrationnel, on écrit $\\sqrt{2} = \\frac{p}{q}$ avec une fraction irréductible.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Si $p$ et $q$ sont tous deux pairs, $2$ est un diviseur commun à $p$ et $q$, donc $\\text{pgcd}(p, q) \\ge 2$, ce qui contredit directement l’irréductibilité $\\text{pgcd}(p, q) = 1$.',
+                'On montre ensuite que $p$ et $q$ sont tous les deux pairs : la fraction pourrait donc être simplifiée par $2$. Cela contredit « irréductible », et la preuve est finie.',
             },
           },
           {
@@ -2050,6 +2108,28 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Si un diviseur premier $p$ de $N$ appartenait à la liste $\\{p_1, \\dots, p_k\\}$, il diviserait $N - p_1 \\cdots p_k = 1$, ce qui contredit $p \\ge 2$.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : contraposée et absurde',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque début de preuve à sa méthode.',
+              pairs: [
+                { left: '« Supposons $\\neg Q$, montrons $\\neg P$. »', right: 'contraposée' },
+                { left: '« Supposons $P$ et $\\neg Q$, cherchons une contradiction. »', right: 'absurde' },
+                { left: '« Supposons $P$, montrons $Q$. »', right: 'raisonnement direct' },
+                { left: '« Pour $n = 3$, la propriété est fausse. »', right: 'contre-exemple' },
+              ],
+              explanation:
+                'Dans la contraposée, on sait où on va ($\\neg P$). Dans l’absurde, on cherche une contradiction quelconque.',
+            },
+          },
         ],
       }),
 
@@ -2127,17 +2207,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne mets JAMAIS « $\\forall n \\in \\mathbb{N}$ » dans la définition de $P(n)$ : $P(n)$ est un prédicat sur un entier $n$ donné !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p3_q1',
-              type: 'mcq',
-              prompt: 'Lors de la rédaction de l’étape d’**hérédité** d’une récurrence pour prouver $\\forall n \\ge 1,\\ P(n)$, quelle formulation est mathématiquement rigoureuse ?',
-              options: [
-                '« Supposons que pour tout $n \\ge 1$, $P(n)$ est vraie, et montrons $P(n + 1)$. »',
-                '« Soit un entier $n \\ge 1$ fixé. Supposons $P(n)$ vraie (HR) et montrons que $P(n + 1)$ est vraie. »',
-                '« Vérifions $P(1)$, $P(2)$ et $P(3)$ puis concluons pour tout $n$. »',
-                '« Supposons $P(n + 1)$ vraie et déduisons $P(n)$. »',
-              ],
+              type: 'true_false',
+              prompt:
+                'Dans l’hérédité, on peut commencer par « Supposons que, pour tout $n$, $P(n)$ est vraie ».',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’option (A) suppose déjà le résultat final ($\\forall n, P(n)$), ce qui est un raisonnement circulaire ! Il faut fixer un entier $n \\ge 1$ quelconque, supposer $P(n)$ vraie pour cet $n$, et prouver $P(n + 1)$.',
+                'C’est exactement ce qu’on veut prouver ! On écrit : « Soit $n$ un entier **fixé** ; supposons $P(n)$ vraie et montrons $P(n + 1)$ ».',
             },
           },
           {
@@ -2221,17 +2297,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès qu’un énoncé te donne $u_0$, une relation $u_{n+1} = f(u_n)$ et te demande de prouver une formule explicite $u_n = g(n)$, la récurrence est toujours le chemin le plus court et le plus sûr !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p3_q4',
-              type: 'mcq',
-              prompt: 'Une suite vérifie $u_0 = 3$ et $\\forall n \\in \\mathbb{N},\\ u_{n+1} = 2u_n - 1$. Quelle formule explicite est vraie pour tout $n \\in \\mathbb{N}$ (vérifiable par récurrence) ?',
-              options: [
-                '$u_n = 2^n + 2$',
-                '$u_n = 2^{n+1} + 1$',
-                '$u_n = 3 \\times 2^n - 1$',
-                '$u_n = 2n + 3$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Une suite vérifie $u_0 = 2$ et $u_{n+1} = 3u_n - 2$. On prouve par récurrence que $u_n =$ ___.',
+              options: ['$2 \\times 3^n$', '$3^{n+1} - 1$', '$3n + 2$', '$3^n + 1$'],
+              correctAnswerIndex: 3,
               explanation:
-                'Test d’initialisation ($n = 0$) : $2^1 + 1 = 3 = u_0$. Hérédité : si $u_n = 2^{n+1} + 1$, alors $u_{n+1} = 2(2^{n+1} + 1) - 1 = 2^{n+2} + 2 - 1 = 2^{(n+1)+1} + 1$. Les autres formules échouent dès $n = 1$ ($u_1 = 5$).',
+                'Pour $n = 0$ : $3^0 + 1 = 2$. Hérédité : $3(3^n + 1) - 2 = 3^{n+1} + 1$. Les suites $2 \\times 3^n$ et $3^{n+1} - 1$ valent aussi $2$ au départ, mais $u_1 = 4$ les élimine.',
             },
           },
           {
@@ -2309,17 +2381,35 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour comparer deux polynômes à l’étape d’hérédité (comme $2n^2$ et $(n+1)^2$), forme toujours leur **différence** et factorise-la ou mets-la sous forme canonique pour prouver qu’elle est positive pour $n \\ge n_0$ !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch3_p3_q7',
-              type: 'mcq',
-              prompt: 'Dans la preuve par récurrence de « $\\forall n \\ge 4,\\ 2^n \\ge n^2$ », pourquoi le rang $n = 3$ ne peut-il pas servir d’initialisation ?',
-              options: [
-                'Parce que $2^3 = 8$ est strictement inférieur à $3^2 = 9$ : la propriété $P(3)$ est fausse.',
-                'Parce que $3$ est un nombre impair.',
-                'Parce que $2^n$ est toujours inférieur à $n^2$.',
-                'Parce que $2^4 < 4^2$.',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'La propriété $3^n > 10n$ est vraie pour tout entier $n$ à partir du rang ___.',
+              options: ['$1$', '$3$', '$2$', '$4$'],
+              correctAnswerIndex: 3,
               explanation:
-                'Au rang $n = 3$, $2^3 = 8 < 9 = 3^2$, donc $P(3)$ est fausse. La propriété ne devient vraie de manière permanente qu’à partir du seuil $n_0 = 4$ ($16 \\ge 16$).',
+                '$3^3 = 27$ est plus petit que $30$, mais $3^4 = 81$ dépasse $40$. La récurrence commence donc au rang $4$.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la récurrence',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque étape à ce qu’on fait.',
+              pairs: [
+                { left: 'Initialisation', right: 'vérifier la propriété au premier rang' },
+                { left: 'Hypothèse de récurrence', right: 'supposer $P(n)$ vraie pour un $n$ fixé' },
+                { left: 'Hérédité', right: 'montrer $P(n + 1)$ à partir de $P(n)$' },
+                { left: 'Récurrence forte', right: 'supposer la propriété vraie à tous les rangs jusqu’à $n$' },
+              ],
+              explanation:
+                'Sans initialisation, la preuve ne vaut rien : une propriété toujours fausse peut très bien être héréditaire.',
             },
           },
         ],
@@ -2433,17 +2523,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas $\\emptyset$ (0 élément) et $\\{\\emptyset\\}$ (1 élément) ! Et vérifie toujours $\\emptyset \\in \\mathcal{P}(E)$ et $E \\in \\mathcal{P}(E)$.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p1_q2',
-              type: 'mcq',
-              prompt: 'Soit $E = \\{1, 2, 3, 4\\}$. Combien d’éléments possède $\\mathcal{P}(E)$ et quelle écriture est **correcte** ?',
-              options: [
-                '$|\\mathcal{P}(E)| = 8$ et $1 \\in \\mathcal{P}(E)$.',
-                '$|\\mathcal{P}(E)| = 16$ et $\\{1\\} \\in \\mathcal{P}(E)$.',
-                '$|\\mathcal{P}(E)| = 16$ et $\\{1\\} \\subset \\mathcal{P}(E)$.',
-                '$|\\mathcal{P}(E)| = 4$ et $\\emptyset \\notin \\mathcal{P}(E)$.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un ensemble $E$ a $6$ éléments. L’ensemble de ses parties $\\mathcal{P}(E)$ en a ___.',
+              options: ['$64$', '$12$', '$36$', '$32$'],
+              correctAnswerIndex: 0,
               explanation:
-                'Comme $|E| = 4$, $|\\mathcal{P}(E)| = 2^4 = 16$. Les éléments de $\\mathcal{P}(E)$ sont les sous-ensembles de $E$ : le singleton $\\{1\\}$ est un sous-ensemble de $E$, donc $\\{1\\} \\in \\mathcal{P}(E)$ (tandis que $1 \\notin \\mathcal{P}(E)$).',
+                'Pour chaque élément, on a deux choix : le prendre ou non. Il y a donc $2^6 = 64$ parties, avec $\\emptyset$ et $E$.',
             },
           },
           {
@@ -2495,17 +2581,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans un ensemble $\\{a, b\\} = \\{b, a\\}$ (l’ordre ne compte pas), mais dans un couple du produit cartésien $(a, b) \\neq (b, a)$ dès que $a \\neq b$ !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p1_q4',
-              type: 'mcq',
-              prompt: 'Soient $A = \\{1, 2, 3\\}$ et $B = \\{a, b\\}$. Quel est le cardinal de $A \\times B$ et quel élément appartient à $A \\times B$ ?',
-              options: [
-                '$|A \\times B| = 5$ et $(a, 1) \\in A \\times B$.',
-                '$|A \\times B| = 6$ et $(2, b) \\in A \\times B$.',
-                '$|A \\times B| = 6$ et $(b, 2) \\in A \\times B$.',
-                '$|A \\times B| = 9$ et $\\{1, a\\} \\in A \\times B$.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Si $A = \\{1, 2, 3\\}$ et $B = \\{a, b\\}$, le couple $(2, b)$ appartient à $A \\times B$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '$|A \\times B| = |A| \\times |B| = 3 \\times 2 = 6$. Un élément de $A \\times B$ est un couple ordonné $(x, y)$ avec le premier terme dans $A$ et le second dans $B$, donc $(2, b) \\in A \\times B$.',
+                'Dans $A \\times B$, le premier élément vient de $A$ et le second de $B$. Le couple $(b, 2)$ appartient à $B \\times A$.',
             },
           },
           {
@@ -2545,17 +2627,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours la somme des 4 zones disjointes du diagramme ($|A\\setminus B| + |A\\cap B| + |B\\setminus A| + |\\overline{A\\cup B}|$) : elle doit égaler exactement $|E|$ !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p1_q5',
-              type: 'mcq',
-              prompt: 'Dans une promotion de $80$ étudiants en ENTD, $52$ utilisent Python ($P$), $38$ utilisent SQL ($S$) et $10$ n’utilisent ni Python ni SQL. Combien d’étudiants utilisent **à la fois** Python et SQL ?',
-              options: [
-                '$10$',
-                '$20$',
-                '$28$',
-                '$30$',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Sur $60$ étudiants, $35$ font du sport, $30$ font de la musique et $8$ ne font ni l’un ni l’autre. ___ étudiants font les deux.',
+              options: ['$5$', '$13$', '$8$', '$22$'],
               correctAnswerIndex: 1,
               explanation:
-                'On a $|P \\cup S| = 80 - 10 = 70$. Par la formule du crible : $|P \\cap S| = |P| + |S| - |P \\cup S| = 52 + 38 - 70 = 90 - 70 = 20$.',
+                '$60 - 8 = 52$ étudiants font au moins une activité. Alors $35 + 30 - 52 = 13$ étudiants sont comptés deux fois : ils font les deux.',
             },
           },
           {
@@ -2582,6 +2660,28 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Puisque $A \\subset B$, on a $A \\cap C \\subset B \\cap C = \\emptyset$, d’où nécessairement $A \\cap C = \\emptyset$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : opérations sur les ensembles',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque ensemble à sa description.',
+              pairs: [
+                { left: '$A \\cup B$', right: 'dans $A$ ou dans $B$, ou dans les deux' },
+                { left: '$A \\cap B$', right: 'dans $A$ et dans $B$' },
+                { left: '$A \\setminus B$', right: 'dans $A$ mais pas dans $B$' },
+                { left: '$A \\Delta B$', right: 'dans un seul des deux ensembles' },
+              ],
+              explanation:
+                'Les ensembles suivent la même logique que les propositions : $\\cup$ correspond à « ou », $\\cap$ à « et », $\\Delta$ au « ou exclusif ».',
             },
           },
         ],
@@ -2643,17 +2743,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Lis $g \\circ f$ de **droite à gauche** (« $g$ rond $f$ » = d’abord $f$, ensuite $g$). Vérifie toujours que $f(x)$ tombe dans l’ensemble de départ de $g$ !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p2_q1',
-              type: 'mcq',
-              prompt: 'Soient $f(x) = x + 2$ et $g(x) = x^2$ définies sur $\\mathbb{R}$. Que valent respectivement $(g \\circ f)(3)$ et $(f \\circ g)(3)$ ?',
-              options: [
-                '$(g \\circ f)(3) = 25$ et $(f \\circ g)(3) = 11$.',
-                '$(g \\circ f)(3) = 11$ et $(f \\circ g)(3) = 25$.',
-                'Les deux valent $25$.',
-                'Les deux valent $11$.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Soient $f(x) = x + 1$ et $g(x) = x^2$ sur $\\mathbb{R}$. On a $(g \\circ f)(4) =$ ___.',
+              options: ['$25$', '$17$', '$20$', '$16$'],
               correctAnswerIndex: 0,
               explanation:
-                '$(g \\circ f)(3) = g(f(3)) = g(5) = 25$, alors que $(f \\circ g)(3) = f(g(3)) = f(9) = 11$. Cela illustre la non-commutativité de la composition.',
+                'On applique d’abord $f$ : $f(4) = 5$, puis $g(5) = 25$. L’autre ordre donne $(f \\circ g)(4) = 16 + 1 = 17$.',
             },
           },
           {
@@ -2730,17 +2826,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour réfuter la surjectivité d’une application $f : E \\to F$, cherche un $y_0 \\in F$ impossible à atteindre (souvent un nombre négatif pour un carré ou une exponentielle, ou $0$ pour $1/x$).',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p2_q4',
-              type: 'mcq',
-              prompt: 'Pourquoi l’application $f : \\mathbb{Z} \\to \\mathbb{Z}$ définie par $f(n) = 2n$ est-elle injective mais **non surjective** ?',
-              options: [
-                'Parce que $f(1) = f(-1)$.',
-                'Parce que tout entier impair (ex. $y = 3 \\in \\mathbb{Z}$) n’a aucun antécédent entier $n \\in \\mathbb{Z}$ vérifiant $2n = 3$.',
-                'Parce que $0$ n’a pas d’antécédent.',
-                'Parce que $\\mathbb{Z}$ est un ensemble fini.',
-              ],
+              type: 'true_false',
+              prompt:
+                'L’application $f : \\mathbb{Z} \\to \\mathbb{Z}$, $f(n) = 2n$, est surjective.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                '$2n_1 = 2n_2 \\implies n_1 = n_2$ (injective). Mais $f(\\mathbb{Z}) = 2\\mathbb{Z} \\neq \\mathbb{Z}$ : aucun entier $n$ ne vérifie $2n = 3$, donc $f$ n’est pas surjective.',
+                'Les nombres impairs n’ont pas d’antécédent : aucun entier $n$ ne donne $2n = 3$. En revanche, $f$ est injective.',
             },
           },
           {
@@ -2758,17 +2850,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour inverser deux opérations successives $g \\circ f$, on défait d’abord la dernière ($g^{-1}$) puis la première ($f^{-1}$) : $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p2_q5',
-              type: 'mcq',
-              prompt: 'Soient $f : \\mathbb{R} \\to \\mathbb{R}$ ($f(x) = 2x$) et $g : \\mathbb{R} \\to \\mathbb{R}$ ($g(x) = x + 3$). Quelle est l’expression de $(g \\circ f)^{-1}(y)$ ?',
-              options: [
-                '$\\frac{y}{2} - 3$',
-                '$\\frac{y - 3}{2}$',
-                '$2y - 3$',
-                '$2(y - 3)$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Soient $f(x) = 3x$ et $g(x) = x - 6$ sur $\\mathbb{R}$. On a $(g \\circ f)^{-1}(y) =$ ___.',
+              options: ['$\\frac{y}{3} + 6$', '$3y + 6$', '$\\frac{y + 6}{3}$', '$\\frac{y - 6}{3}$'],
+              correctAnswerIndex: 2,
               explanation:
-                'On a $(g \\circ f)(x) = 2x + 3$. En inversant $y = 2x + 3$, on obtient $x = \\frac{y - 3}{2}$. Par la formule : $(f^{-1} \\circ g^{-1})(y) = f^{-1}(y - 3) = \\frac{y - 3}{2}$.',
+                '$(g \\circ f)(x) = 3x - 6$. On résout $y = 3x - 6$ : $x = \\frac{y + 6}{3}$. On défait d’abord la dernière opération.',
             },
           },
           {
@@ -2798,6 +2886,28 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Pour $y \\neq 2$, résolvons $y = \\frac{2x + 1}{x - 1} \\iff y(x - 1) = 2x + 1 \\iff x(y - 2) = y + 1 \\iff x = \\frac{y + 1}{y - 2}$ (qui est bien $\\neq 1$ car $y + 1 = y - 2$ est impossible). Donc $f^{-1}(y) = \\frac{y + 1}{y - 2}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : applications de $\\mathbb{R}$ dans $\\mathbb{R}$',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque application à sa nature.',
+              pairs: [
+                { left: '$x \\mapsto 4x - 7$', right: 'bijective' },
+                { left: '$x \\mapsto e^x$', right: 'injective mais pas surjective' },
+                { left: '$x \\mapsto x^3 - x$', right: 'surjective mais pas injective' },
+                { left: '$x \\mapsto x^2$', right: 'ni injective ni surjective' },
+              ],
+              explanation:
+                '$x^3 - x$ prend toutes les valeurs, mais s’annule trois fois : en $-1$, $0$ et $1$. L’exponentielle ne prend jamais de valeur négative.',
             },
           },
         ],
@@ -2975,17 +3085,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Deux classes d’équivalence ne se chevauchent JAMAIS partiellement : elles sont soit **strictement identiques**, soit **totalement disjointes** !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p3_q4',
-              type: 'mcq',
-              prompt: 'Soit $E = \\{a, b, c, d, e, f\\}$. Quelle famille de sous-ensembles forme une **partition** de $E$ ?',
-              options: [
-                '$A = \\{a\\},\\ B = \\{b, c, f\\},\\ C = \\{b, d, e\\}$',
-                '$A = \\{a\\},\\ B = \\{b, c, f\\},\\ C = \\{d, e\\}$',
-                '$A = \\{a, b\\},\\ B = \\{c, d\\},\\ C = \\emptyset$',
-                '$A = \\{a, b\\},\\ B = \\{c, d, e\\}$',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Pour $E = \\{1, 2, 3, 4, 5\\}$, la famille $\\{1, 4\\}$, $\\{2\\}$ et ___ est une partition de $E$.',
+              options: ['$\\{3\\}$', '$\\{3, 5\\}$', '$\\{2, 3, 5\\}$', '$\\{5\\}$'],
               correctAnswerIndex: 1,
               explanation:
-                'Dans (B), les trois parties sont non vides, deux à deux disjointes, et leur réunion vaut exactement $\\{a, b, c, d, e, f\\}$. (A) a un recouvrement ($b$), (C) contient $\\emptyset$ et oublie $e, f$, et (D) oublie $f$.',
+                'Les parties d’une partition ne se chevauchent pas et, ensemble, elles contiennent tous les éléments. Il manque ici $3$ et $5$, et $2$ est déjà pris.',
             },
           },
           {
@@ -3002,17 +3108,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour tester la transitivité d’une relation concrète, essaie toujours de construire un « pont » $x \\mathcal{R} y$ et $y \\mathcal{R} z$ où $y$ joue le rôle d’intermédiaire polyvalent reliant deux extrêmes $x$ et $z$ sans lien direct !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p3_q5',
-              type: 'mcq',
-              prompt: 'Sur un ensemble de clients ayant chacun effectué au moins un achat, on pose $x\\mathcal{R}y \\iff « x \\text{ et } y \\text{ ont acheté au moins un produit en commun} »$. Quelle propriété **échoue** ?',
-              options: [
-                'La réflexivité.',
-                'La symétrie.',
-                'La transitivité.',
-                'Aucune : c’est une relation d’équivalence.',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Sur un ensemble de clients, la relation « avoir acheté au moins un produit en commun » est transitive.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                '$x$ peut partager le produit $P_1$ avec $y$, et $y$ partager le produit $P_2$ avec $z$, sans que $x$ et $z$ ne partagent aucun produit : la transitivité échoue.',
+                'Awa et Koffi ont pu acheter du riz, Koffi et Fanta du savon, sans qu’Awa et Fanta aient un produit en commun. Ce n’est donc pas une relation d’équivalence.',
             },
           },
           {
@@ -3032,17 +3134,35 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '  – $\\bar{2} = \\{\\dots, -4, -1, 2, 5, 8, \\dots\\} = 3\\mathbb{Z} + 2$.',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p3_q6',
-              type: 'mcq',
-              prompt: 'Dans l’ensemble quotient $\\mathbb{Z}/3\\mathbb{Z}$ (congruence modulo $3$), à quelle classe d’équivalence appartient l’entier $-4$ ?',
-              options: [
-                '$\\bar{0}$',
-                '$\\bar{1}$',
-                '$\\bar{2}$',
-                'Aucune, car $-4$ est négatif.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Dans $\\mathbb{Z}/5\\mathbb{Z}$ (congruence modulo $5$), l’entier $-7$ appartient à la classe ___.',
+              options: ['$\\bar{2}$', '$\\bar{1}$', '$\\bar{3}$', '$\\bar{4}$'],
               correctAnswerIndex: 2,
               explanation:
-                'On vérifie $(-4) - 2 = -6 = 3 \\times (-2)$, donc $3 \\mid (-4 - 2)$, c’est-à-dire $-4 \\equiv 2 \\pmod 3$ (division euclidienne : $-4 = 3 \\times (-2) + 2$). Donc $-4 \\in \\bar{2}$.',
+                '$-7 = 5 \\times (-2) + 3$ : le reste est $3$. On vérifie que $-7 - 3 = -10$ est un multiple de $5$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : matrice et propriétés d’une relation',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque propriété à ce qu’elle demande.',
+              pairs: [
+                { left: 'Réflexive', right: 'la diagonale de la matrice ne contient que des $1$' },
+                { left: 'Symétrique', right: 'la matrice est égale à sa transposée' },
+                { left: 'Transitive', right: '$x$ lié à $y$ et $y$ lié à $z$ : $x$ lié à $z$' },
+                { left: 'Antisymétrique', right: 'deux éléments distincts : jamais liés dans les deux sens' },
+              ],
+              explanation:
+                'La réflexivité et la symétrie se voient d’un coup d’œil sur la matrice ; la transitivité demande plus de vérifications.',
             },
           },
         ],
@@ -3161,17 +3281,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès que deux objets distincts peuvent avoir la même note, le même prix ou la même taille, la relation « $f(x) \\le f(y)$ » échoue à l’antisymétrie : c’est un **préordre**, pas un ordre !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p4_q3',
-              type: 'mcq',
-              prompt: 'Sur un catalogue e-commerce, on définit $x\\mathcal{R}y \\iff \\text{Prix}(x) \\le \\text{Prix}(y)$. Si deux articles différents $x$ et $y$ coûtent exactement $10\\,000$ F CFA, quelle propriété de la relation d’ordre est mise en défaut ?',
-              options: [
-                'La réflexivité.',
-                'La transitivité.',
-                'L’antisymétrie (car $x\\mathcal{R}y$ et $y\\mathcal{R}x$ sont vraies alors que $x \\neq y$).',
-                'La totalité.',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Sur un catalogue, « $x$ coûte au plus autant que $y$ » n’est pas une relation d’ordre, car il lui manque ___.',
+              options: ['la réflexivité', 'l’antisymétrie', 'la transitivité'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’antisymétrie exige $(x\\mathcal{R}y \\land y\\mathcal{R}x) \\implies x = y$. Avec deux articles distincts de même prix, $x\\mathcal{R}y$ et $y\\mathcal{R}x$ valent Vrai mais $x \\neq y$, donc l’antisymétrie échoue.',
+                'Deux articles différents peuvent avoir le même prix : chacun « coûte au plus autant » que l’autre, sans être le même article.',
             },
           },
           {
@@ -3189,17 +3305,13 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la différence cruciale : un **plus grand élément** bat tout le monde ($\\forall x, x \\preceq M$) ; un **élément maximal** n’est simplement battu par personne !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p4_q4',
-              type: 'mcq',
-              prompt: 'Dans l’ensemble $A = \\{2, 3, 4, 6\\}$ muni de la relation de divisibilité ($a \\mid b$), que peut-on dire de $4$ et $6$ ?',
-              options: [
-                '$6$ est le plus grand élément de $A$ pour la divisibilité.',
-                '$4$ et $6$ sont tous deux des éléments maximaux, et $A$ n’a pas de plus grand élément pour la divisibilité.',
-                '$2$ est un élément maximal de $A$.',
-                'L’ordre est total sur $A$.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Dans $A = \\{2, 5, 10, 15\\}$ muni de la divisibilité, les éléments maximaux sont ___.',
+              options: ['$15$ seulement', '$10$ et $15$', '$2$ et $5$', '$5$, $10$ et $15$'],
               correctAnswerIndex: 1,
               explanation:
-                'Aucun autre élément de $A$ n’est multiple de $4$, ni multiple de $6$ : donc $4$ et $6$ sont maximaux. Comme $4 \\nmid 6$ et $6 \\nmid 4$, aucun élément de $A$ n’est multiple de tous les autres : pas de plus grand élément !',
+                'Aucun élément de $A$ n’est un multiple de $10$ ou de $15$, à part eux-mêmes. Comme $10$ ne divise pas $15$, il n’y a pas de plus grand élément.',
             },
           },
           {
@@ -3251,17 +3363,35 @@ export const LOGIQUE_MATH_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Calcule toujours les 3 ou 4 premiers termes ($n = 1, 2, 3$) et la limite quand $n \\to +\\infty$ : cela te donne instantanément les candidats pour $\\inf$ et $\\sup$, puis vérifie s’ils appartiennent à l’ensemble pour savoir si $\\min$ et $\\max$ existent !',
             exercise: {
               id: 'lmd_entd_l1_logique_ch4_p4_q6',
-              type: 'mcq',
-              prompt: 'Soit $C = \\left\\{\\frac{1}{n} \\;\\Big|\\; n \\in \\mathbb{N}^*\\right\\} = \\left\\{1,\\ \\frac{1}{2},\\ \\frac{1}{3},\\ \\dots\\right\\}$. Quelle affirmation est exacte ?',
-              options: [
-                '$\\max C = 1$, $\\sup C = 1$, $\\inf C = 0$, et $C$ n’a pas de minimum.',
-                '$\\max C = 1$, $\\min C = 0$, $\\sup C = 1$, $\\inf C = 0$.',
-                '$C$ n’a ni maximum ni minimum.',
-                '$\\inf C = \\frac{1}{2}$ et $\\sup C = 1$.',
-              ],
-              correctAnswerIndex: 0,
+              type: 'true_false',
+              prompt:
+                'L’ensemble $C = \\left\\{1,\\ \\frac{1}{2},\\ \\frac{1}{3},\\ \\frac{1}{4},\\ \\dots\\right\\}$ a pour minimum $0$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Pour tout $n \\ge 1$, $0 < \\frac{1}{n} \\le 1$. Comme $1 \\in C$ (pour $n = 1$), $\\max C = \\sup C = 1$. Comme $\\frac{1}{n} \\to 0$ sans jamais atteindre $0$, $\\inf C = 0$ mais $0 \\notin C$, donc $C$ n’a pas de minimum.',
+                '$0$ est la borne inférieure de $C$, mais aucun nombre $\\frac{1}{n}$ n’est égal à $0$. Comme $0$ n’est pas dans $C$, il n’y a pas de minimum.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : relations d’ordre',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_logique_ch4_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque mot à sa définition.',
+              pairs: [
+                { left: 'Ordre total', right: 'deux éléments sont toujours comparables' },
+                { left: 'Ordre partiel', right: 'certains éléments ne sont pas comparables' },
+                { left: 'Plus grand élément', right: 'il est dans $A$ et supérieur à tous les autres' },
+                { left: 'Élément maximal', right: 'aucun autre élément n’est au-dessus de lui' },
+              ],
+              explanation:
+                'Un plus grand élément est toujours maximal. L’inverse est faux : il peut y avoir plusieurs éléments maximaux.',
             },
           },
         ],

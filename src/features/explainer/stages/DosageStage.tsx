@@ -175,10 +175,10 @@ const Bench: React.FC<{ k: AcidKey; v: number; pouring: boolean; e: number; labe
   return (
     <g>
       <rect x={6} y={52} width={148} height={186} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
-      <text x={12} y={63} fontSize={6.5} fontWeight={900} fill={a.color}>
+      <text x={12} y={63} fontSize={8.9} fontWeight={900} fill={a.color}>
         {`${a.name} : ${a.vaTxt}`}
       </text>
-      <text x={12} y={72} fontSize={6.5} fontWeight={900} fill={BLUE}>
+      <text x={12} y={72} fontSize={8.9} fontWeight={900} fill={BLUE}>
         {`soude : ${a.cbTxt}`}
       </text>
       {/* burette */}
@@ -201,7 +201,7 @@ const Bench: React.FC<{ k: AcidKey; v: number; pouring: boolean; e: number; labe
       <rect x={70 - spin / 2} y={218} width={spin} height={3.5} rx={1.75} fill="#F8FAFC" stroke="#334155" strokeWidth={0.8} />
       {/* agitateur magnétique */}
       <rect x={24} y={226} width={92} height={10} rx={3} fill="#475569" />
-      <text x={70} y={233.5} fontSize={5.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+      <text x={70} y={233.5} fontSize={8} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
         agitateur magnétique
       </text>
       {/* pH-mètre et sa sonde */}
@@ -212,20 +212,20 @@ const Bench: React.FC<{ k: AcidKey; v: number; pouring: boolean; e: number; labe
       <rect x={92} y={82} width={56} height={40} rx={6} fill="#334155" />
       {glow && <rect x={89} y={79} width={62} height={46} rx={8} fill="none" stroke={AMBER} strokeWidth={2.5} className="sp2-pulse" />}
       <rect x={98} y={88} width={44} height={20} rx={3} fill="#D9F99D" />
-      <text x={101} y={95} fontSize={5.5} fontWeight={900} fill="#365314">
+      <text x={101} y={95} fontSize={7.1} fontWeight={900} fill="#365314">
         pH
       </text>
       <text x={124} y={104} fontSize={12} fontWeight={900} fill="#1E293B" textAnchor="middle" style={{ fontVariantNumeric: 'tabular-nums' }}>
         {fmt(ph, 1)}
       </text>
-      <text x={120} y={117} fontSize={6} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+      <text x={120} y={117} fontSize={9.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
         pH-mètre
       </text>
       {labels && (
         <g className="sp2-fade">
-          <Label x={30} y={112} text="burette" color={BLUE} fs={7} />
-          <Label x={122} y={160} text="sonde" color={MUTED} fs={7} />
-          <Label x={131} y={198} text="bécher" color={a.color} fs={7} />
+          <Label x={30} y={112} text="burette" color={BLUE} fs={9.3} />
+          <Label x={122} y={160} text="sonde" color={MUTED} fs={9.3} />
+          <Label x={131} y={198} text="bécher" color={a.color} fs={9.3} />
         </g>
       )}
     </g>
@@ -236,12 +236,14 @@ const Bench: React.FC<{ k: AcidKey; v: number; pouring: boolean; e: number; labe
 const CalcPanel: React.FC<{ k: AcidKey; e: number; withPH?: boolean }> = ({ k, e, withPH }) => {
   const a = ACIDS[k];
   const lines: { y: number; t: string; c: string; fs: number; box?: boolean }[] = [
-    { y: 68, t: k === 'faible' ? 'HCOOH + OH⁻ → HCOO⁻ + H₂O' : 'H₃O⁺ + OH⁻ → 2 H₂O', c: MUTED, fs: 6.6 },
-    { y: 88, t: `VA = ${a.vaTxt}`, c: a.color, fs: 8.5 },
-    { y: 104, t: `CB = ${a.cbTxt}`, c: BLUE, fs: 8.5 },
-    { y: 120, t: `VBE = ${a.veTxt} mL (lu en E)`, c: AMBER, fs: 8.5 },
-    { y: 144, t: 'CA = CB·VBE / VA', c: INK, fs: 8.5 },
-    { y: 162, t: k === 'faible' ? 'CA = 0,10 × 21,5 / 50,0' : 'CA = 10⁻² × 22 / 10', c: INK, fs: 8 },
+    ...(k === 'faible'
+      ? [{ y: 62, t: 'HCOOH + OH⁻', c: MUTED, fs: 9 }, { y: 73, t: '→ HCOO⁻ + H₂O', c: MUTED, fs: 9 }]
+      : [{ y: 68, t: 'H₃O⁺ + OH⁻ → 2 H₂O', c: MUTED, fs: 9 }]),
+    { y: 88, t: `VA = ${a.vaTxt}`, c: a.color, fs: 9 },
+    { y: 104, t: `CB = ${a.cbTxt}`, c: BLUE, fs: 9 },
+    { y: 120, t: `VBE = ${a.veTxt} mL (lu en E)`, c: AMBER, fs: 9 },
+    { y: 144, t: 'CA = CB·VBE / VA', c: INK, fs: 9 },
+    { y: 162, t: k === 'faible' ? 'CA = 0,10 × 21,5 / 50,0' : 'CA = 10⁻² × 22 / 10', c: INK, fs: 9 },
     { y: 186, t: k === 'faible' ? 'CA = 4,3 × 10⁻² mol/L' : 'CA = 2,2 × 10⁻² mol/L', c: GREEN, fs: 9, box: true },
   ];
   if (withPH) lines.push({ y: 214, t: 'pH = −log CA ≈ 1,7', c: PURPLE, fs: 9, box: true });
@@ -274,10 +276,10 @@ const Legend: React.FC = () => (
       return (
         <g key={k}>
           <line x1={16} y1={y - 3} x2={34} y2={y - 3} stroke={a.color} strokeWidth={3} strokeLinecap="round" />
-          <text x={40} y={y} fontSize={9} fontWeight={900} fill={INK}>
+          <text x={40} y={y} fontSize={9.2} fontWeight={900} fill={INK}>
             {k === 'faible' ? 'acide faible' : 'acide fort'}
           </text>
-          <text x={40} y={y + 12} fontSize={6.8} fontWeight={800} fill={MUTED}>
+          <text x={40} y={y + 12} fontSize={9.3} fontWeight={800} fill={MUTED}>
             {`(${a.name})`}
           </text>
           <text x={40} y={y + 30} fontSize={9.5} fontWeight={900} fill={a.color}>
@@ -314,7 +316,7 @@ const Axes: React.FC = () => (
     {[0, 2, 4, 6, 8, 10, 12, 14].map((p) => (
       <g key={p}>
         <line x1={GX0 - 3} y1={gy(p)} x2={GX0} y2={gy(p)} stroke={MUTED} strokeWidth={1} />
-        <text x={GX0 - 5} y={gy(p) + 2.5} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="end">
+        <text x={GX0 - 5} y={gy(p) + 2.5} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="end">
           {p}
         </text>
       </g>
@@ -322,17 +324,17 @@ const Axes: React.FC = () => (
     {[10, 20, 30, 40].map((v) => (
       <g key={v}>
         <line x1={gx(v)} y1={GY0} x2={gx(v)} y2={GY0 + 3} stroke={MUTED} strokeWidth={1} />
-        <text x={gx(v)} y={GY0 + 11} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+        <text x={gx(v)} y={GY0 + 11} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
           {v}
         </text>
       </g>
     ))}
     <line x1={GX0} y1={GY0} x2={GX1 + 2} y2={GY0} stroke={INK} strokeWidth={1.4} />
     <line x1={GX0} y1={GY0} x2={GX0} y2={GTOP - 10} stroke={INK} strokeWidth={1.4} />
-    <text x={GX0 + 5} y={GTOP - 5} fontSize={8} fontWeight={900} fill={INK}>
+    <text x={GX0 + 5} y={GTOP - 5} fontSize={9.2} fontWeight={900} fill={INK}>
       pH
     </text>
-    <text x={GX1} y={GY0 - 5} fontSize={7.5} fontWeight={900} fill={INK} textAnchor="end">
+    <text x={GX1} y={GY0 - 5} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="end">
       V (mL)
     </text>
   </g>
@@ -416,14 +418,14 @@ const Tangents: React.FC<{ k: AcidKey; te: number; read?: boolean }> = ({ k, te,
         <g className="sp2-fade">
           <line x1={gx(c.vE)} y1={gy(c.pE)} x2={gx(c.vE)} y2={GY0} stroke={AMBER} strokeWidth={1.3} strokeDasharray="3 3" />
           <line x1={GX0} y1={gy(c.pE)} x2={gx(c.vE)} y2={gy(c.pE)} stroke={AMBER} strokeWidth={1.3} strokeDasharray="3 3" />
-          <Tag x={gx(c.vE) + 42} y={GY0 - 22} text={`VBE ≈ ${a.veTxt} mL`} color={BLUE} fs={7} />
-          <Tag x={GX0 + 34} y={gy(c.pE) - 8} text={`pHE ${a.pheTxt}`} color={AMBER} fs={7} />
+          <Tag x={gx(c.vE) + 42} y={GY0 - 22} text={`VBE ≈ ${a.veTxt} mL`} color={BLUE} fs={9.3} />
+          <Tag x={GX0 + 34} y={gy(c.pE) - 8} text={`pHE ${a.pheTxt}`} color={AMBER} fs={9.3} />
         </g>
       )}
       {showE && (
         <g>
           <circle cx={gx(c.vE)} cy={gy(c.pE)} r={3.8} fill={AMBER} stroke="#FFFFFF" strokeWidth={1.2} className="sp2-pop" />
-          <Tag x={gx(c.vE) + 14} y={gy(c.pE) + 14} text="E" color={AMBER} fs={8} />
+          <Tag x={gx(c.vE) + 14} y={gy(c.pE) + 14} text="E" color={AMBER} fs={9.2} />
         </g>
       )}
     </g>
@@ -580,8 +582,8 @@ export const DosageStage: React.FC<StageProps<DosageState>> = ({ state, interact
       {state.bbt && (
         <g className="sp2-fade">
           <rect x={GX0} y={gy(7.6)} width={GX1 - GX0} height={gy(6) - gy(7.6)} fill="#22C55E" opacity={0.16} />
-          <text x={GX1 - 3} y={gy(6.8) + 2.5} fontSize={6.5} fontWeight={900} fill={GREEN} textAnchor="end">
-            zone de virage du BBT
+          <text x={GX1 - 3} y={gy(6.8) + 2.5} fontSize={9.2} fontWeight={900} fill={GREEN} textAnchor="end">
+            virage du BBT
           </text>
         </g>
       )}
@@ -594,7 +596,7 @@ export const DosageStage: React.FC<StageProps<DosageState>> = ({ state, interact
             v >= ACIDS[kk].ve + 1 ? (
               <g key={kk} className="sp2-pop">
                 <circle cx={gx(constrOf(kk).vE)} cy={gy(constrOf(kk).pE)} r={3.6} fill={AMBER} stroke="#FFFFFF" strokeWidth={1.2} />
-                <Tag x={gx(constrOf(kk).vE) + (kk === 'faible' ? -30 : 34)} y={gy(constrOf(kk).pE) + (kk === 'faible' ? -6 : 14)} text={`pHE ${ACIDS[kk].pheTxt}`} color={ACIDS[kk].color} fs={7} />
+                <Tag x={gx(constrOf(kk).vE) + (kk === 'faible' ? -30 : 34)} y={gy(constrOf(kk).pE) + (kk === 'faible' ? -6 : 14)} text={`pHE ${ACIDS[kk].pheTxt}`} color={ACIDS[kk].color} fs={9.3} />
               </g>
             ) : null,
           )}
@@ -603,17 +605,17 @@ export const DosageStage: React.FC<StageProps<DosageState>> = ({ state, interact
       {!state.compare && <CurveLine k={gk} upTo={v} pts={isLab ? (pourG >= 1 ? L.pts : L.pts.slice(0, -1)) : undefined} />}
       {state.jump && v >= ga.ve + 1.5 && (
         <g className="sp2-fade">
-          <Tag x={238} y={160} text="monte lentement" color={MUTED} fs={7} />
+          <Tag x={238} y={160} text="monte lentement" color={MUTED} fs={9.3} />
           <line x1={gx(ga.ve) + 12} y1={gy(5.4)} x2={gx(ga.ve) + 12} y2={gy(10.6)} stroke={ORANGE} strokeWidth={1.8} />
           <path d={`M${gx(ga.ve) + 8} ${gy(10.6) + 6} L${gx(ga.ve) + 12} ${gy(10.6)} L${gx(ga.ve) + 16} ${gy(10.6) + 6}`} fill="none" stroke={ORANGE} strokeWidth={1.8} />
-          <Tag x={gx(ga.ve) + 48} y={gy(8) + 3} text="saut de pH" color={ORANGE} fs={7.5} />
+          <Tag x={gx(ga.ve) + 48} y={gy(8) + 3} text="saut de pH" color={ORANGE} fs={9.2} />
         </g>
       )}
       {(state.tangents || (isLab && L.tanAt !== null)) && <Tangents k={gk} te={isLab ? te : still ? 30 : e} read={state.read || isLab} />}
       {state.start && (
         <g className="sp2-fade">
           <circle cx={gx(0)} cy={gy(pHof(ga, 0))} r={6} fill="none" stroke={PURPLE} strokeWidth={1.8} />
-          <Tag x={236} y={178} text="départ : pH ≈ 1,7" color={PURPLE} fs={7} />
+          <Tag x={236} y={178} text="départ : pH ≈ 1,7" color={PURPLE} fs={9.3} />
         </g>
       )}
     </g>

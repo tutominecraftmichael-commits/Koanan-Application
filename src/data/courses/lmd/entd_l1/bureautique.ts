@@ -106,18 +106,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Activez le bouton ¶ (Afficher tout) pour voir clairement la ligne pointillée « Saut de page » ou « Saut de section (Page suivante) » et supprimer les retours vides superflus.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous devez numéroter la préface de votre mémoire en chiffres romains (i, ii, iii) puis redémarrer la numérotation à 1 en chiffres arabes au Chapitre 1. Quel outil devez-vous insérer juste avant le Chapitre 1 ?',
-              options: [
-                'Dix appuis successifs sur la touche Entrée',
-                'Un saut de ligne majuscule (Maj + Entrée)',
-                'Un saut de section (Page suivante)',
-                'Un simple saut de page (Ctrl + Entrée)',
-              ],
-              correctAnswerIndex: 2,
+                'Dans un mémoire, la préface est numérotée i, ii, iii et le chapitre 1 doit repartir à 1. Avant le chapitre 1, on insère ___.',
+              options: ['un saut de section', 'un saut de page', 'des lignes vides', 'un saut de ligne'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le changement de format de numérotation (romain → arabe) et le redémarrage à 1 exigent une nouvelle section, obtenue par un « Saut de section (Page suivante) ».',
+                'Un simple saut de page garde la même numérotation. Seule une nouvelle **section** peut avoir son propre format de numéros.',
             },
           },
           {
@@ -134,18 +129,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour placer un nom d’entreprise à gauche et l’année à droite sur la même ligne d’en-tête, utilisez la touche Tabulation deux fois (Word place par défaut un taquet centré et un taquet droit).',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Vous venez de créer une Section 2 pour les annexes et vous souhaitez effacer l’en-tête uniquement dans cette Section 2 sans toucher à la Section 1. Que devez-vous faire en premier dans l’en-tête de la Section 2 ?',
-              options: [
-                'Sélectionner le texte de l’en-tête et appuyer directement sur Suppr',
-                'Désactiver le bouton « Lier au précédent » dans l’onglet En-tête et pied de page',
-                'Cocher « Pages paires et impaires différentes »',
-                'Passer la Section 2 en orientation Paysage',
-              ],
+                'Dans Word, on peut effacer l’en-tête de la section 2 sans toucher à la section 1, même si « Lier au précédent » est activé.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Tant que « Lier au précédent » est actif, toute modification ou suppression de l’en-tête en Section 2 se répercute sur la Section 1. Il faut d’abord rompre ce lien.',
+                'Tant que « Lier au précédent » est activé, les deux sections partagent le même en-tête : l’effacer dans l’une l’efface dans l’autre. On désactive d’abord ce bouton.',
             },
           },
           {
@@ -195,18 +185,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Encore plus rapide : sélectionnez uniquement le tableau concerné, ouvrez « Mise en page > Mise en page (lanceur) », choisissez « Paysage » et dans la liste « Appliquer à », sélectionnez « Au texte sélectionné » — Word crée les deux sauts de section automatiquement !',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous voulez que seule la page 8 d’un rapport de 20 pages soit orientée en Paysage, les pages 1 à 7 et 9 à 20 restant en Portrait. Combien de sections distinctes le document doit-il contenir au minimum ?',
-              options: [
-                '1 section unique',
-                '2 sections (avant et après la page 1)',
-                '3 sections (pages 1–7, page 8, pages 9–20)',
-                '20 sections (une par page)',
-              ],
-              correctAnswerIndex: 2,
+                'Dans un rapport de 30 pages en portrait, seule la page 12 doit être en paysage. Il faut au moins ___ sections.',
+              options: ['3', '1', '2', '30'],
+              correctAnswerIndex: 0,
               explanation:
-                'Il faut une section 1 en Portrait (p. 1–7), une section 2 en Paysage (p. 8) et une section 3 qui revient en Portrait (p. 9–20), soit 3 sections créées par 2 sauts de section.',
+                'Avant (pages 1 à 11), la page 12, puis après (pages 13 à 30) : l’orientation est réglée section par section.',
             },
           },
           {
@@ -235,6 +220,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 '« Première page différente » masque visuellement la page 1 mais la compte toujours. Seule une nouvelle section avec redémarrage du compteur (« À partir de 1 ») fait afficher 1 à la deuxième feuille.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Mise en page',
+            stepTitle: 'Retenir : mise en page dans Word',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin au bon outil.',
+              pairs: [
+                { left: 'Commencer un chapitre sur une nouvelle page', right: 'saut de page (Ctrl + Entrée)' },
+                { left: 'Changer l’orientation d’une seule page', right: 'saut de section avant et après' },
+                { left: 'Afficher « page 4 sur 20 »', right: 'numéros de page automatiques' },
+                { left: 'Ne pas afficher de numéro sur la couverture', right: '« Première page différente »' },
+              ],
+              explanation:
+                'Un numéro tapé à la main serait le même sur toutes les pages : il faut passer par le menu des numéros de page.',
             },
           },
         ],
@@ -283,18 +290,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Évitez de laisser un paragraphe entier formaté avec un style « Titre » : sinon tout ce paragraphe apparaîtra dans la table des matières !',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel est l’avantage décisif d’appliquer les styles intégrés « Titre 1 », « Titre 2 » et « Titre 3 » plutôt que de mettre les titres en gras taille 16 manuellement ?',
-              options: [
-                'Le fichier ne peut plus être ouvert par d’autres utilisateurs',
-                'Les titres deviennent structurés hiérarchiquement (volet de navigation, table des matières auto) et se mettent à jour globalement en un clic',
-                'Word traduit automatiquement le document en anglais',
-                'La taille du fichier est divisée par dix',
-              ],
+                'Mettre un titre en gras, taille 16, suffit pour qu’il apparaisse dans la table des matières automatique.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Seuls les styles dotés d’un niveau hiérarchique (Titre 1, 2, 3) sont reconnus par le Volet de navigation et la Table des matières automatique, tout en permettant une modification centralisée.',
+                'Word ne regarde pas l’apparence, mais le **style**. Il faut appliquer « Titre 1 », « Titre 2 » ou « Titre 3 ».',
             },
           },
           {
@@ -378,18 +380,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la définition d’un style de titre, cochez « Paragraphes solidaires » (« Enchaînements ») afin qu’un titre ne reste jamais seul tout en bas d’une page sans le début de son texte !',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle option des propriétés de paragraphe d’un style « Titre 2 » empêche ce titre d’apparaître isolé tout en bas d’une page tandis que son paragraphe commence à la page suivante ?',
-              options: [
-                'Justifié',
-                'Paragraphes solidaires (dans l’onglet Enchaînements)',
-                'Première page différente',
-                'Retrait négatif',
-              ],
-              correctAnswerIndex: 1,
+                'Pour qu’un titre ne reste pas seul en bas d’une page, on active l’option ___.',
+              options: ['Justifié', 'Lignes numérotées', 'Paragraphes solidaires', 'Retrait négatif'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’option « Paragraphes solidaires » lie le titre au premier paragraphe qui le suit : si le paragraphe passe à la page suivante, le titre le suit automatiquement.',
+                'Cette option garde le titre avec le paragraphe qui suit : si le texte passe à la page suivante, le titre passe avec lui.',
             },
           },
           {
@@ -439,18 +436,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour supprimer tous les espaces doubles d’un texte copié-collé, lancez Ctrl + H, recherchez deux espaces («   ») et remplacez par un seul («  ») jusqu’à ce qu’il reste 0 remplacement.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À la relecture de votre rapport, vous remarquez que « 15 000 » reste en fin de ligne tandis que « FCFA » passe seul au début de la ligne suivante. Comment empêcher cette coupure disgracieuse ?',
-              options: [
-                'Supprimer l’espace entre 15 000 et FCFA',
-                'Insérer un espace insécable (Ctrl + Maj + Espace) entre « 15 000 » et « FCFA »',
-                'Appuyer sur Entrée juste avant « 15 000 »',
-                'Réduire la police de « FCFA » à 6 pt',
-              ],
-              correctAnswerIndex: 1,
+                'Pour que « 25 000 » et « FCFA » restent toujours sur la même ligne, on met entre les deux ___.',
+              options: ['un espace insécable', 'deux espaces', 'une tabulation', 'un saut de ligne'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’espace insécable (affiché par un petit rond ° en mode ¶) solidarise « 15 000 » et « FCFA » pour qu’ils passent ensemble à la ligne suivante si nécessaire.',
+                'On le tape avec Ctrl + Maj + Espace. Pour Word, les deux mots forment alors un seul bloc.',
             },
           },
           {
@@ -479,6 +471,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'L’option « Conserver uniquement le texte » importe les caractères bruts et leur applique automatiquement le style du paragraphe d’accueil dans Word.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Hiérarchie',
+            stepTitle: 'Retenir : styles et paragraphes',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'Style « Normal »', right: 'le texte courant du document' },
+                { left: 'Retrait de première ligne', right: 'décaler le début de chaque paragraphe' },
+                { left: 'Volet de navigation', right: 'se déplacer d’un titre à l’autre' },
+                { left: 'Bouton ¶', right: 'voir les espaces et les marques cachés' },
+              ],
+              explanation:
+                'En changeant un style une seule fois, on change tous les titres du document en même temps.',
             },
           },
         ],
@@ -520,18 +534,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour alléger un rapport lourd rempli de captures d’écran, sélectionnez une image > « Format de l’image > Compresser les images » (150 ppp pour le web/PDF, décocher « Appliquer à cette image uniquement »).',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans un rapport professionnel, quel mode d’habillage offre la plus grande stabilité verticale (évitant que l’image ne chevauche du texte) tout en la centrant simplement comme un paragraphe ?',
-              options: [
-                'Derrière le texte',
-                'Devant le texte',
-                'Aligné sur le texte',
-                'Au travers sans marge',
-              ],
-              correctAnswerIndex: 2,
+                'Pour qu’une image reste à sa place comme un paragraphe, sans passer sur le texte, on choisit l’habillage ___.',
+              options: ['Devant le texte', 'Aligné sur le texte', 'Derrière le texte', 'Au travers'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’habillage « Aligné sur le texte » ancre l’image dans le flux normal d’un paragraphe : elle se centre avec Ctrl+E et ne chevauche jamais aucune ligne.',
+                'L’image suit alors le texte quand on en ajoute au-dessus, et on la centre comme un paragraphe.',
             },
           },
           {
@@ -548,18 +557,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Évitez les fusions complexes de cellules si vous prévoyez de trier le tableau dans Word (« Disposition > Trier »), car le tri échoue sur les cellules fusionnées.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Votre tableau comparatif de 35 lignes commence en bas de la page 6 et se poursuit sur la page 7. Quelle commande affiche automatiquement les titres de colonnes en haut de la page 7 ?',
-              options: [
-                'Recopier la première ligne manuellement au milieu du tableau',
-                'Activer « Répéter les lignes d’en-tête » dans l’onglet contextuel Disposition (Outils de tableau)',
-                'Convertir le tableau en image PNG',
-                'Insérer un saut de page entre chaque ligne',
-              ],
-              correctAnswerIndex: 1,
+                'Un tableau de 40 lignes continue sur la page suivante. Pour revoir les titres des colonnes, on active ___.',
+              options: ['Fusionner les cellules', 'Ajuster au contenu', 'Ajouter une bordure', 'Répéter les lignes d’en-tête'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’option « Répéter les lignes d’en-tête » réplique dynamiquement la première ligne du tableau en haut de chaque nouvelle page où le tableau continue.',
+                'Word recopie la première ligne en haut de chaque page. Si on la recopiait à la main, elle se déplacerait dès qu’on ajoute une ligne.',
             },
           },
           {
@@ -637,18 +641,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans le dialogue « Notes de bas de page et de fin », vous pouvez choisir le format de numérotation (1, 2, 3 ou a, b, c) et recommencer la numérotation à chaque section.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Vous souhaitez supprimer définitivement la note de bas de page n° 3 devenue inutile. Quelle est la bonne manipulation ?',
-              options: [
-                'Effacer uniquement le texte de la note en bas de la page',
-                'Supprimer le chiffre d’appel « 3 » en exposant dans le corps du texte',
-                'Masquer le pied de page de la section',
-                'Remplacer la note par un filigrane',
-              ],
-              correctAnswerIndex: 1,
+                'Pour supprimer une note de bas de page, on efface son petit numéro dans le texte.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Supprimer le texte en bas de page laisse un appel orphelin vide ; seul l’effacement du numéro d’appel dans le texte supprime proprement la note et renumérote les suivantes.',
+                'On efface l’**appel de note** (le numéro en exposant) : Word retire la note et renumérote les suivantes. Effacer seulement le texte en bas de page laisserait le numéro.',
             },
           },
           {
@@ -677,6 +676,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un tableau ou graphique n’est jamais autonome : il doit être introduit (ex. « cf. Tableau 1 »), légendé automatiquement et interprété par un bref commentaire analytique.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Objets visuels',
+            stepTitle: 'Retenir : objets dans un rapport',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque objet à son utilité.',
+              pairs: [
+                { left: 'SmartArt « Hiérarchie »', right: 'dessiner l’organigramme d’une entreprise' },
+                { left: 'Légende automatique', right: 'numéroter les figures dans l’ordre' },
+                { left: 'Renvoi', right: 'citer une figure dans le texte avec le bon numéro' },
+                { left: 'Note de bas de page', right: 'ajouter une précision ou une source' },
+              ],
+              explanation:
+                'Avec les légendes et les renvois automatiques, ajouter une image au milieu ne demande plus de tout renuméroter à la main.',
             },
           },
         ],
@@ -767,18 +788,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Placez toujours la table des matières sur une page dédiée (après la page de garde) suivie d’un saut de page ou de section avant l’Introduction.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous avez corrigé une faute dans l’intitulé d’un « Titre 1 » et ajouté une nouvelle sous-section « Titre 2 » à la fin de votre rapport. Quelle option choisir lors de l’actualisation de la table des matières ?',
-              options: [
-                'Mettre à jour les numéros de page uniquement',
-                'Mettre à jour toute la table',
-                'Effacer la table des matières et la retaper manuellement',
-                'Fermer et rouvrir Word sans enregistrer',
-              ],
-              correctAnswerIndex: 1,
+                'Après avoir ajouté un nouveau titre, on actualise la table des matières avec l’option ___.',
+              options: ['les numéros de page', 'les couleurs', 'toute la table', 'le premier niveau'],
+              correctAnswerIndex: 2,
               explanation:
-                '« Mettre à jour les numéros de page uniquement » ignore les nouveaux titres et les intitulés modifiés. Il faut impérativement choisir « Mettre à jour toute la table ».',
+                '« Mettre à jour les numéros de page uniquement » ignore les titres ajoutés ou modifiés.',
             },
           },
           {
@@ -823,18 +839,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vous pouvez filtrer ou trier les destinataires directement dans Word via « Publipostage > Modifier la liste des destinataires » avant de lancer la fusion finale.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p4_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lors d’un publipostage entre Word et un classeur Excel contenant 200 clients, quelle condition doit impérativement respecter le fichier Excel pour être reconnu proprement ?',
-              options: [
-                'Contenir au moins 5 graphiques en secteurs',
-                'Avoir les noms de champs (en-têtes) sur la première ligne du tableau, sans lignes vides ni cellules fusionnées au-dessus',
-                'Être protégé par un mot de passe bloquant la lecture',
-                'Être converti en présentation PowerPoint',
-              ],
+                'Dans un fichier Excel utilisé pour un publipostage, on peut laisser un grand titre fusionné au-dessus des noms de colonnes.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Word lit la première ligne de la feuille Excel comme noms des champs de fusion ; des cellules fusionnées ou lignes de titre au-dessus empêchent la détection des colonnes.',
+                'Word lit la **première ligne** comme liste des champs. Il faut donc y mettre directement les noms de colonnes, sans titre ni cellule fusionnée au-dessus.',
             },
           },
           {
@@ -851,18 +862,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un montant Excel `150000` perd son séparateur de milliers dans Word, affichez le code de champ (`Alt + F9`) et ajoutez le commutateur `\\# "# ##0"` : `{ MERGEFIELD Solde \\# "# ##0" }`.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch1_p4_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Avant de générer 300 lettres personnalisées via « Terminer et fusionner », quelle commande de l’onglet Publipostage permet de contrôler visuellement le rendu réel de chaque fiche ?',
-              options: [
-                'Mettre à jour la table des matières',
-                'Aperçu des résultats',
-                'Filigrane personnalisé',
-                'Répéter les lignes d’en-tête',
-              ],
+                'Avant de fusionner 300 lettres, on contrôle le résultat avec le bouton ___.',
+              options: ['Filigrane', 'Aperçu des résultats', 'Mettre à jour la table', 'Compter les mots'],
               correctAnswerIndex: 1,
               explanation:
-                'Le bouton « Aperçu des résultats » remplace temporairement les balises `«Champ»` par les vraies valeurs des lignes Excel afin de vérifier les espaces, accords et retours à la ligne.',
+                'Ce bouton remplace les champs par les vraies valeurs d’une ligne : on repère tout de suite un champ mal placé ou un nombre mal affiché.',
             },
           },
           {
@@ -919,6 +925,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'En cochant « Créer des signets à l’aide des : Titres », Word transforme vos styles Titre 1, Titre 2, Titre 3 en une table de signets interactive à l’intérieur même du fichier PDF.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Workflow final',
+            stepTitle: 'Retenir : finir un document',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch1_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin à l’outil.',
+              pairs: [
+                { left: 'Changer un mot partout dans le texte', right: 'Rechercher et remplacer (Ctrl + H)' },
+                { left: 'Écrire la même lettre à 200 clients', right: 'publipostage' },
+                { left: 'Marquer un document « Confidentiel » en fond', right: 'filigrane' },
+                { left: 'Envoyer un document qui ne bougera pas', right: 'export en PDF' },
+              ],
+              explanation:
+                'Le PDF garde la même présentation sur tous les appareils, même si la police n’y est pas installée.',
             },
           },
         ],
@@ -982,18 +1010,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour recopier une formule sur 500 lignes sans faire glisser la souris, double-cliquez simplement sur le petit carré vert (poignée de recopie) en bas à droite de la cellule sélectionnée.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'La cellule `D2` contient la formule `=B2*C2`. Si vous la recopiez vers le bas jusqu’en `D5`, quelle formule obtient-on exactement dans `D5` ?',
-              options: [
-                '=B2*C2',
-                '=B5*C5',
-                '=E2*F2',
-                '=＄B＄5*＄C＄5',
-              ],
-              correctAnswerIndex: 1,
+                'La cellule `D3` contient `=B3+C3`. Recopiée vers le bas jusqu’en `D9`, la formule devient ___.',
+              options: ['`=B3+C3`', '`=E3+F3`', '`=B9+C9`', '`=D9+C9`'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les références étant relatives, descendre de 3 lignes incrémente automatiquement les numéros de lignes de +3 : `B2` devient `B5` et `C2` devient `C5`.',
+                'On descend de 6 lignes : les numéros de ligne des références relatives augmentent de 6. Les colonnes ne changent pas.',
             },
           },
           {
@@ -1088,18 +1111,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Utilisez le raccourci `Alt + =` sous une colonne de chiffres : Excel détecte automatiquement la plage au-dessus et écrit la formule `=SOMME(...)` complète.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'La plage `B2:B11` (10 cellules) contient 7 notes chiffrées, 2 mentions textuelles « Absent » et 1 cellule vide. Que renvoient respectivement `=NB(B2:B11)` et `=NBVAL(B2:B11)` ?',
-              options: [
-                '7 et 9',
-                '9 et 10',
-                '7 et 10',
-                '9 et 7',
-              ],
-              correctAnswerIndex: 0,
+                'La plage `A1:A8` contient 5 nombres, 1 mot et 2 cellules vides. `=NBVAL(A1:A8)` renvoie ___.',
+              options: ['5', '6', '8', '3'],
+              correctAnswerIndex: 1,
               explanation:
-                '`NB` ne compte que les 7 valeurs numériques ; `NBVAL` compte toutes les cellules non vides (7 nombres + 2 textes = 9).',
+                '`NBVAL` compte toutes les cellules **non vides** : 5 nombres et 1 mot. `NB` ne compterait que les 5 nombres.',
             },
           },
           {
@@ -1116,18 +1134,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Enveloppez vos divisions sensibles dans `=SIERREUR(B2/C2; 0)` ou `=SIERREUR(B2/C2; "-")` pour maintenir des tableaux de bord propres sans `#DIV/0!`.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans une feuille de budget, la cellule `D4` affiche `#VALEUR!` alors que sa formule est `=B4*C4`. Quelle est la cause la plus probable ?',
-              options: [
-                'La colonne D est trop étroite pour afficher le résultat',
-                'Une des cellules `B4` ou `C4` contient du texte non numérique (ex. « 5000 FCFA » saisi à la main)',
-                'La formule contient une division par zéro',
-                'Excel n’est pas connecté à Internet',
-              ],
-              correctAnswerIndex: 1,
+                '`#DIV/0!` peut apparaître quand on divise par une cellule vide.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’erreur `#VALEUR!` signale un type de donnée incompatible avec l’opérateur mathématique, typiquement un montant saisi avec du texte au lieu d’un format monétaire.',
+                'Une cellule vide compte comme zéro. Pour du texte dans un calcul, Excel affiche plutôt `#VALEUR!`.',
             },
           },
           {
@@ -1156,6 +1169,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un Tableau structuré gère l’extension dynamique des plages, la recopie automatique des formules et des références nommées claires par colonne.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Recopie dynamique',
+            stepTitle: 'Retenir : références dans Excel',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque écriture à ce qui se passe quand on recopie la formule.',
+              pairs: [
+                { left: '`A1`', right: 'la ligne et la colonne changent' },
+                { left: '`＄A＄1`', right: 'rien ne change' },
+                { left: '`＄A1`', right: 'seule la ligne change' },
+                { left: '`A＄1`', right: 'seule la colonne change' },
+              ],
+              explanation:
+                'Le signe dollar bloque ce qui est écrit **juste après** lui. On l’utilise pour un taux ou un prix fixe.',
             },
           },
         ],
@@ -1207,18 +1242,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un test logique ne contient jamais de guillemets autour des nombres (`E2>=10`), mais exige des guillemets autour des chaînes de texte (`"Admis"`).',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une facture en `C4` est dite « Prioritaire » si son montant dépasse strictement 1 000 000 FCFA, sinon « Standard ». Quelle formule Excel est exacte ?',
-              options: [
-                '=SI(C4>1000000; Prioritaire; Standard)',
-                '=SI(C4>1000000; "Prioritaire"; "Standard")',
-                '=SI("C4>1000000"; "Prioritaire"; "Standard")',
-                '=SI(C4=1000000; "Prioritaire"; "Standard")',
-              ],
+                'En `B2` se trouve une note. Pour afficher « Admis » à partir de 10 et « Refusé » sinon, on écrit ___.',
+              options: ['`=SI(B2>10;"Admis";"Refusé")`', '`=SI(B2>=10;"Admis";"Refusé")`', '`=SI(B2>=10;Admis;Refusé)`', '`=SI("B2>=10";Admis;Refusé)`'],
               correctAnswerIndex: 1,
               explanation:
-                'Le test `C4>1000000` est sans guillemets, le seuil « dépasse strictement » utilise `>` et les deux résultats textuels sont encadrés par des guillemets doubles.',
+                '« À partir de 10 » s’écrit `>=10`. Les textes sont entre guillemets, mais pas le test.',
             },
           },
           {
@@ -1263,18 +1293,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Comptez vos parenthèses fermantes en fin de formule de `SI` imbriqués : Excel les colore par paire et la dernière parenthèse valide est toujours NOIRE.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un étudiant a `17` en `E2`. Que renvoie la formule mal ordonnée `=SI(E2>=10; "Passable"; SI(E2>=16; "Très Bien"; "Ajourné"))` ?',
-              options: [
-                'Très Bien',
-                'Passable',
-                'Ajourné',
-                '#VALEUR!',
-              ],
+                'Avec `=SI(E2>=10;"Passable";SI(E2>=16;"Très bien";"Ajourné"))`, un étudiant qui a 18 obtient « Très bien ».',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Comme `17 >= 10` est immédiatement VRAI, Excel renvoie « Passable » et n’évalue jamais le second test `E2>=16`. Il faut toujours tester le seuil le plus élevé en premier.',
+                'Le premier test, `18>=10`, est déjà vrai : Excel affiche « Passable » et s’arrête. Il faut tester d’abord le seuil le plus élevé.',
             },
           },
           {
@@ -1294,18 +1319,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans `NB.SI`, `SOMME.SI` et leurs variantes `.ENS`, tout critère combiné avec un opérateur (`">=10"`, `"<>Annulé"`) s’écrit entre guillemets.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous voulez compter combien de factures dans `C2:C80` ont un montant supérieur ou égal à 250 000 FCFA. Quelle syntaxe est correcte ?',
-              options: [
-                '=NB.SI(C2:C80; >=250000)',
-                '=NB.SI(C2:C80; ">=250000")',
-                '=NB(C2:C80; ">=250000")',
-                '=SOMME.SI(C2:C80; ">=250000")',
-              ],
-              correctAnswerIndex: 1,
+                'Pour compter les factures de `C2:C80` supérieures à 100 000 FCFA, on écrit `=NB.SI(C2:C80;` ___ `)`.',
+              options: ['`>100000`', '`C2>100000`', '`">100000"`', '`"100000"`'],
+              correctAnswerIndex: 2,
               explanation:
-                '`NB.SI` exige que le critère incluant l’opérateur `>=` soit formulé comme une chaîne de texte : `">=250000"`.',
+                'Le signe et le nombre s’écrivent ensemble entre guillemets, comme un petit texte.',
             },
           },
           {
@@ -1362,6 +1382,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Pointer vers la cellule `A5` (relative) rend la formule générique et recopiable d’un seul glissement pour les 12 agences.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Logique binaire',
+            stepTitle: 'Retenir : fonctions conditionnelles',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin à la fonction.',
+              pairs: [
+                { left: 'Vérifier que deux conditions sont vraies ensemble', right: '`ET`' },
+                { left: 'Vérifier qu’au moins une condition est vraie', right: '`OU`' },
+                { left: 'Compter les ventes faites à Bouaké', right: '`NB.SI`' },
+                { left: 'Additionner les ventes de Bouaké en mars', right: '`SOMME.SI.ENS`' },
+              ],
+              explanation:
+                '`SOMME.SI.ENS` commence par la plage à additionner, puis donne chaque plage suivie de son critère.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -1411,18 +1453,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans 95 % des cas métier (codes produits, matricules, noms), le 4e argument de `RECHERCHEV` doit être `FAUX` (ou `0`) et la table doit être figée en absolu.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'La table `Clients!＄A＄2:＄D＄80` contient : col. 1 = `Code_Client`, col. 2 = `Nom`, col. 3 = `Ville`, col. 4 = `Plafond_Crédit`. Quelle formule renvoie exactement la `Ville` du client dont le code est en `B5` ?',
-              options: [
-                '=RECHERCHEV(B5; Clients!＄A＄2:＄D＄80; 2; FAUX)',
-                '=RECHERCHEV(B5; Clients!＄A＄2:＄D＄80; 3; FAUX)',
-                '=RECHERCHEV(B5; Clients!＄A＄2:＄D＄80; 3; VRAI)',
-                '=RECHERCHEV(Clients!＄A＄2:＄D＄80; B5; 3; FAUX)',
-              ],
+                'Dans `=RECHERCHEV(B5;Tarifs!＄A＄2:＄D＄90;4;FAUX)`, le nombre 4 indique ___.',
+              options: ['la ligne à renvoyer', 'la colonne à renvoyer', 'le nombre de résultats', 'la feuille à lire'],
               correctAnswerIndex: 1,
               explanation:
-                'La clé est `B5`, la table figée est `Clients!＄A＄2:＄D＄80`, `Ville` est en 3e position (`3`) et `FAUX` impose une correspondance exacte sur le code client.',
+                'Excel cherche `B5` dans la première colonne du tableau, puis renvoie la valeur de la 4e colonne, sur la même ligne. `FAUX` impose une correspondance exacte.',
             },
           },
           {
@@ -1437,18 +1474,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Face à un `#N/A` inexplicable alors que le code semble identique, vérifiez les espaces parasites en fin de cellule ou testez `=A2=Catalogue!A15` : si Excel répond `FAUX`, les deux chaînes diffèrent par un espace ou le type (texte vs nombre).',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est l’une des limites structurelles majeures de `RECHERCHEV` par rapport à `RECHERCHEX` ?',
-              options: [
-                'RECHERCHEV ne fonctionne pas sur des nombres entiers',
-                'RECHERCHEV ne peut renvoyer qu’une valeur située à droite de la colonne de recherche (la clé doit être en 1re colonne)',
-                'RECHERCHEV ne peut traiter que 10 lignes maximum',
-                'RECHERCHEV ne fonctionne pas entre deux onglets différents',
-              ],
-              correctAnswerIndex: 1,
+                '`RECHERCHEV` ne peut pas renvoyer une valeur située à gauche de la colonne de recherche.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '`RECHERCHEV` impose que la valeur cherchée se situe impérativement dans la colonne la plus à gauche de la table matrice.',
+                '`RECHERCHEV` ne lit que vers la **droite** : la clé doit être dans la première colonne. `RECHERCHEX` n’a pas cette limite.',
             },
           },
           {
@@ -1517,18 +1549,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour colorer toute une ligne avec une formule de mise en forme conditionnelle, figez uniquement la colonne testée (`=＄E2="Impayé"`) et laissez la ligne relative.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans un tableau de suivi des stocks (`A2:F100`), vous souhaitez que toute la ligne se colore en rouge dès que le statut en colonne `F` vaut `"Rupture"`. Quelle formule saisir dans la règle de mise en forme conditionnelle ?',
-              options: [
-                '=＄F＄2="Rupture"',
-                '=＄F2="Rupture"',
-                '=F＄2="Rupture"',
-                '=F2=Rupture',
-              ],
-              correctAnswerIndex: 1,
+                'Pour colorer toute une ligne quand la colonne `F` contient « Retard », la règle à écrire pour la ligne 2 est ___.',
+              options: ['`=＄F＄2="Retard"`', '`=F＄2="Retard"`', '`=F2=Retard`', '`=＄F2="Retard"`'],
+              correctAnswerIndex: 3,
               explanation:
-                'En figeant la colonne `＄F` et en laissant la ligne `2` relative, chaque cellule d’une ligne vérifie la colonne F de SA propre ligne.',
+                'On bloque la colonne `F`, que toutes les cellules de la ligne doivent regarder, mais pas la ligne, qui doit changer.',
             },
           },
           {
@@ -1555,6 +1582,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Ces trois fonctionnalités forment le trio d’or d’un classeur opérationnel fiable : contrôle de saisie, liaison dynamique et alerte visuelle.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Croisement de tables',
+            stepTitle: 'Retenir : fiabiliser un classeur',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin à l’outil.',
+              pairs: [
+                { left: 'Obliger à choisir dans une liste', right: 'validation des données' },
+                { left: 'Retrouver le prix à partir du code', right: '`RECHERCHEX`' },
+                { left: 'Colorer les stocks trop bas', right: 'mise en forme conditionnelle' },
+                { left: 'Afficher « Inconnu » si le code n’existe pas', right: '4e argument de `RECHERCHEX`' },
+              ],
+              explanation:
+                'Ensemble, ces outils empêchent les erreurs de saisie, évitent de recopier les prix et montrent tout de suite les problèmes.',
             },
           },
         ],
@@ -1601,18 +1650,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pas de cellules fusionnées, pas de lignes vides, pas de sous-totaux manuels : une base TCD doit être un rectangle pur de données atomiques.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p4_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle anomalie dans votre feuille de données empêchera Excel de créer proprement un Tableau Croisé Dynamique ?',
-              options: [
-                'Avoir plus de 1 000 lignes de ventes',
-                'Avoir des en-têtes manquants, des cellules fusionnées ou des colonnes entièrement vides au milieu de la table',
-                'Utiliser un format monétaire sur la colonne Montant',
-                'Avoir préalablement converti la plage en Tableau structuré',
-              ],
+                'Un tableau croisé dynamique fonctionne bien même si une colonne de la base n’a pas de titre.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Excel a besoin d’en-têtes uniques sur chaque colonne et d’un bloc continu sans fusions ni ruptures vides pour construire le cache d’un TCD.',
+                'Excel a besoin d’un titre pour chaque colonne : c’est le nom du champ. Sans titre, il affiche une erreur. Il faut aussi éviter les cellules fusionnées et les colonnes vides.',
             },
           },
           {
@@ -1629,18 +1673,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Double-cliquer sur n’importe quel chiffre de synthèse à l’intérieur d’un TCD ouvre instantanément un nouvel onglet listant toutes les lignes détaillées qui composent ce total !',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p4_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans un TCD analysant des ventes, où devez-vous glisser le champ numérique `Montant_FCFA` pour obtenir le chiffre d’affaires total par région ?',
-              options: [
-                'Dans la zone Filtres',
-                'Dans la zone Valeurs (avec synthèse par Somme)',
-                'Dans la zone Colonnes uniquement',
-                'Hors du volet des champs',
-              ],
-              correctAnswerIndex: 1,
+                'Pour obtenir le total des ventes par région, on glisse `Région` dans Lignes et `Montant` dans ___.',
+              options: ['Filtres', 'Colonnes', 'Lignes', 'Valeurs'],
+              correctAnswerIndex: 3,
               explanation:
-                'Les grandeurs chiffrées à agréger (Somme, Moyenne, pourcentage) se placent toujours dans la zone **Valeurs** ; les axes d’analyse (`Région`) vont en Lignes ou Colonnes.',
+                'La zone Valeurs calcule : somme, moyenne ou nombre. Les autres zones servent à découper ou à filtrer les données.',
             },
           },
           {
@@ -1755,18 +1794,35 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pensez à `SOUS.TOTAL(9; plage)` en haut d’une liste filtrable : dès que vous filtrez sur une seule ville, le total s’adapte automatiquement aux lignes visibles.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch2_p4_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous filtrez un tableau de 300 ventes pour n’afficher que la ville de « Yamoussoukro ». Quelle fonction affiche uniquement la somme des lignes visibles après filtrage ?',
-              options: [
-                '=SOMME(D2:D301)',
-                '=SOUS.TOTAL(9; D2:D301)',
-                '=NB(D2:D301)',
-                '=MAX(D2:D301)',
-              ],
-              correctAnswerIndex: 1,
+                'On filtre un tableau pour ne voir que Korhogo. Pour additionner seulement les lignes visibles, on utilise ___.',
+              options: ['`SOUS.TOTAL`', '`SOMME`', '`NB`', '`MOYENNE`'],
+              correctAnswerIndex: 0,
               explanation:
-                '`SOMME` continue d’additionner les lignes masquées par le filtre ; seule la fonction `SOUS.TOTAL(9; ...)` recalcule la somme exclusivement sur les lignes affichées.',
+                '`SOMME` compte aussi les lignes cachées par le filtre. `SOUS.TOTAL(9; …)` ne garde que les lignes affichées.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Prérequis data',
+            stepTitle: 'Retenir : analyser et montrer des chiffres',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch2_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin au bon choix.',
+              pairs: [
+                { left: 'Montrer une évolution mois par mois', right: 'graphique en courbes' },
+                { left: 'Comparer cinq agences', right: 'graphique en barres' },
+                { left: 'Montrer la part de trois produits', right: 'graphique en secteurs' },
+                { left: 'Voir les nouvelles données dans un TCD', right: 'clic droit puis Actualiser' },
+              ],
+              explanation:
+                'L’axe des barres doit commencer à zéro ; sinon, un petit écart paraît énorme.',
             },
           },
         ],
@@ -1829,18 +1885,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Faites le « test des 3 secondes » : si quelqu’un ne comprend pas le message principal de votre diapositive en 3 secondes, c’est qu’elle contient trop de texte ou trop d’idées.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que prescrit la célèbre « règle du 6×6 » lors de la conception d’une diapositive PowerPoint professionnelle ?',
-              options: [
-                'Utiliser 6 polices différentes et 6 couleurs vives par écran',
-                'Limiter le texte à un maximum de 6 puces de 6 mots environ par diapositive',
-                'Parler exactement 6 minutes sur 6 diapositives',
-                'Insérer 6 graphiques en secteurs sur chaque diapositive',
-              ],
+                'Une diapositive a 5 puces de 20 mots chacune. D’après la règle du 6×6, il faut raccourcir chaque puce à environ ___.',
+              options: ['6 lignes', '6 mots', '6 phrases', '6 secondes'],
               correctAnswerIndex: 1,
               explanation:
-                'La règle du 6×6 évite la surcharge cognitive (« murs de texte ») et garantit que le public reste attentif à l’orateur.',
+                'Une diapositive trop remplie fait lire le public au lieu de l’écouter. On garde les mots clés et on explique à l’oral.',
             },
           },
           {
@@ -1909,18 +1960,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Paramétrez toujours le Masque des diapositives AVANT de rédiger vos diapositives : vous gagnez un temps immense et verrouillez la charte graphique.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous voulez que le logo de votre entreprise apparaisse exactement au même endroit sur les 30 diapositives de votre présentation et ne puisse pas être déplacé par erreur. Où devez-vous l’insérer ?',
-              options: [
-                'En le copiant-collant manuellement sur chacune des 30 diapositives',
-                'Sur la diapositive mère (tout en haut) dans « Affichage > Masque des diapositives »',
-                'Dans les commentaires du présentateur',
-                'Dans la fenêtre des transitions',
-              ],
-              correctAnswerIndex: 1,
+                'Pour mettre un logo au même endroit sur toutes les diapositives, on l’ajoute dans ___.',
+              options: ['la trieuse', 'les commentaires', 'les transitions', 'le masque des diapositives'],
+              correctAnswerIndex: 3,
               explanation:
-                'Tout élément inséré sur la diapositive mère du Masque est automatiquement hérité et verrouillé à la même position sur toutes les dispositions filles.',
+                'Tout ce qu’on place sur la diapositive mère du masque apparaît sur toutes les autres. Un seul changement suffit pour toute la présentation.',
             },
           },
           {
@@ -1935,18 +1981,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Transformez vos titres en conclusions claires : le titre annonce le « quoi retenir », le corps de la diapositive apporte la preuve visuelle.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lequel de ces titres de diapositive applique le principe du « titre d’action » recommandé dans les présentations de direction ?',
-              options: [
-                'Introduction',
-                'Chiffres du Mobile Money',
-                'Le paiement Mobile Money a réduit de 35 % les délais d’encaissement en 2026',
-                'Diapositive n° 4',
-              ],
-              correctAnswerIndex: 2,
+                '« Les ventes ont doublé en six mois » est un bon titre d’action.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Ce titre formule directement l’enseignement clé chiffré que le public doit retenir, tandis que le graphique dessous servira de preuve.',
+                'Un titre d’action donne le **message**. « Chiffres des ventes » donne seulement le sujet.',
             },
           },
           {
@@ -1999,6 +2040,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un rythme de 1 à 1,5 minute par diapositive laisse le temps au public d’assimiler chaque visuel sans précipitation ni monotonie.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Sobriété cognitive',
+            stepTitle: 'Retenir : préparer ses diapositives',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin au bon choix.',
+              pairs: [
+                { left: 'Rendre égaux les espaces entre quatre blocs', right: 'Distribuer horizontalement' },
+                { left: 'Être lu depuis le fond de la salle', right: 'texte de 22 points ou plus, bien contrasté' },
+                { left: 'Présenter 10 minutes', right: '8 à 10 diapositives' },
+                { left: 'Rester facile à suivre', right: 'une seule idée par diapositive' },
+              ],
+              explanation:
+                'En moyenne, compte une minute à une minute et demie par diapositive.',
             },
           },
         ],
@@ -2064,18 +2127,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une transition réussie est presque invisible : choisissez « Fondu » (ou « Morphose » pour un zoom pédagogique) et bannissez les effets gadgets.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle transition moderne de PowerPoint permet d’animer de manière fluide le déplacement ou l’agrandissement d’un objet commun entre deux diapositives successives ?',
-              options: [
-                'Origami',
-                'Morphose',
-                'Rideaux de théâtre',
-                'Fracture en verre',
-              ],
-              correctAnswerIndex: 1,
+                'La transition qui fait glisser et grandir un même objet entre deux diapositives s’appelle ___.',
+              options: ['Fondu', 'Rideaux', 'Morphose', 'Balayer'],
+              correctAnswerIndex: 2,
               explanation:
-                'La transition « Morphose » interpole automatiquement la position, la taille et l’opacité des objets présents sur deux diapositives consécutives.',
+                'PowerPoint calcule seul le mouvement entre la position de départ et celle d’arrivée. Garde-la pour les moments où le mouvement explique quelque chose.',
             },
           },
           {
@@ -2090,18 +2148,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Limitez les animations d’objets aux effets discrets (« Apparaître » ou « Fondu ») et uniquement lorsqu’une révélation progressive sert votre explication.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans quel cas précis l’ajout d’une animation « Fondu » au clic sur une diapositive est-il pédagogiquement pertinent ?',
-              options: [
-                'Pour faire tourner le logo en boucle pendant toute la présentation',
-                'Pour révéler progressivement les étapes d’un processus complexe au rythme de votre explication orale',
-                'Pour animer chaque lettre du titre une par une pendant 8 secondes',
-                'Pour compenser l’absence de structure dans le discours',
-              ],
+                'Plus une présentation contient d’animations, mieux le public comprend.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La révélation progressive synchronise ce que voit le public avec ce qu’il entend, évitant qu’il ne prenne de l’avance sur un schéma dense.',
+                'Trop de mouvements distraient. Une animation est utile quand elle montre les étapes l’une après l’autre, au rythme de ton explication.',
             },
           },
           {
@@ -2186,18 +2239,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour placer un texte blanc lisible sur une photo lumineuse, intercalez un rectangle noir à 45 % de transparence entre la photo et le texte !',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Votre présentation PowerPoint pèse 48 Mo à cause de 15 photos haute résolution et ne passe pas par e-mail. Quelle action native dans PowerPoint réduit fortement le poids sans supprimer vos photos ?',
-              options: [
-                'Changer la taille de la police en 10 pt',
-                'Utiliser « Format de l’image > Compresser les images » (150 ppp, appliqué à toutes les images)',
-                'Supprimer le Masque des diapositives',
-                'Renommer le fichier en .txt',
-              ],
-              correctAnswerIndex: 1,
+                'Un diaporama plein de photos est trop lourd pour un e-mail. On réduit son poids avec la commande ___.',
+              options: ['Rogner la diapositive', 'Changer la police', 'Supprimer le masque', 'Compresser les images'],
+              correctAnswerIndex: 3,
               explanation:
-                'La compression d’images à 150 ppp (résolution largement suffisante pour un vidéoprojecteur) supprime les zones rognées et allège considérablement le fichier `.pptx`.',
+                'Pour un vidéoprojecteur, 150 points par pouce suffisent. Les photos restent nettes et le fichier devient beaucoup plus léger.',
             },
           },
           {
@@ -2224,6 +2272,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'L’incorporation des polices embarque la typographie directement dans le `.pptx`, et le PDF de secours garantit un rendu figé sur n’importe quelle machine.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Impact visuel',
+            stepTitle: 'Retenir : visuels et sécurité du diaporama',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin à la solution.',
+              pairs: [
+                { left: 'Voir toutes les diapositives en miniature', right: 'trieuse de diapositives' },
+                { left: 'Garder sa police sur un autre ordinateur', right: 'incorporer les polices dans le fichier' },
+                { left: 'Avoir une copie qui s’ouvre partout', right: 'version PDF de secours' },
+                { left: 'Montrer une tendance', right: 'graphique simple avec un titre d’action' },
+              ],
+              explanation:
+                'Arrive toujours avec deux copies : une sur clé USB et une en ligne.',
             },
           },
         ],
@@ -2296,18 +2366,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Maintenez `Ctrl` + clic gauche en mode Diaporama : votre curseur se transforme instantanément en pointeur laser rouge lumineux à l’écran !',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En plein diaporama PowerPoint, vous souhaitez masquer temporairement votre diapositive par un écran noir afin que le public se concentre uniquement sur votre explication orale. Quelle touche pressez-vous ?',
-              options: [
-                'La touche F1',
-                'La touche B (Black)',
-                'Ctrl + S',
-                'Alt + F4',
-              ],
-              correctAnswerIndex: 1,
+                'Pendant un diaporama, la touche ___ affiche un écran noir pour ramener l’attention sur toi.',
+              options: ['`F1`', '`N`', '`Échap`', '`B`'],
+              correctAnswerIndex: 3,
               explanation:
-                'En mode Diaporama, la touche `B` affiche un écran noir temporaire (et `W` un écran blanc) ; appuyer de nouveau sur `B` revient immédiatement à la diapositive.',
+                '`B` vient de *black* (noir). La touche `W`, pour *white*, affiche un écran blanc. On appuie encore une fois pour revenir à la diapositive.',
             },
           },
           {
@@ -2322,18 +2387,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne tournez jamais le dos au public pour lire l’écran projeté : votre support accompagne votre parole, il ne la remplace pas.',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle attitude d’orateur renforce le plus l’impact d’une diapositive affichant un graphique important ?',
-              options: [
-                'Tourner le dos au public et lire mot à mot tous les chiffres sur le mur',
-                'Marquer une courte pause pour laisser le public découvrir le graphique, puis en commenter l’enseignement clé en regardant l’auditoire',
-                'Changer de diapositive au bout de 3 secondes avant que quiconque n’ait pu lire',
-                'S’excuser en disant que le graphique est probablement illisible',
-              ],
+                'Pour bien présenter un graphique, il vaut mieux se tourner vers l’écran et lire les chiffres.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une brève pause permet l’assimilation visuelle, puis le commentaire oral orienté vers le public ancre l’interprétation clé.',
+                'Fais une courte pause pour laisser le public regarder, puis explique l’idée principale en regardant la salle.',
             },
           },
           {
@@ -2348,18 +2408,13 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La touche `Ctrl + Y` (ou `F4`) répète instantanément votre dernière mise en forme (ex. appliquer une couleur ou une bordure sur plusieurs objets successifs).',
             exercise: {
               id: 'lmd_entd_l1_bureautique_ch3_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous venez d’effacer accidentellement un paragraphe entier ou une formule complexe. Quel raccourci universel annule immédiatement cette dernière action ?',
-              options: [
-                'Ctrl + X',
-                'Ctrl + Z',
-                'Ctrl + H',
-                'Ctrl + P',
-              ],
-              correctAnswerIndex: 1,
+                'Le raccourci qui rétablit une action que l’on vient d’annuler est ___.',
+              options: ['`Ctrl + Y`', '`Ctrl + Z`', '`Ctrl + X`', '`Ctrl + S`'],
+              correctAnswerIndex: 0,
               explanation:
-                '`Ctrl + Z` annule la dernière opération dans quasiment tous les logiciels bureautiques (et `Ctrl + Y` la rétablit si vous avez annulé trop loin).',
+                '`Ctrl + Z` annule et `Ctrl + Y` rétablit. Ces raccourcis marchent dans Word, Excel et PowerPoint.',
             },
           },
           {
@@ -2412,6 +2467,28 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Chaque outil excelle dans sa fonction propre : traitement quantitatif (Excel), documentation détaillée (Word) et persuasion visuelle orale (PowerPoint).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Cockpit orateur',
+            stepTitle: 'Retenir : présenter et relier les logiciels',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_bureautique_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'Mode Présentateur', right: 'voir ses notes sans les montrer au public' },
+                { left: '`F5`', right: 'lancer le diaporama depuis le début' },
+                { left: '`Maj + F5`', right: 'lancer depuis la diapositive affichée' },
+                { left: 'Coller en liant les données', right: 'le graphique suit les changements d’Excel' },
+              ],
+              explanation:
+                'Dans un projet, on calcule dans Excel, on rédige dans Word et on présente dans PowerPoint.',
             },
           },
         ],

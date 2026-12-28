@@ -109,7 +109,7 @@ export const Dial: React.FC<{ cx: number; cy: number; r: number; kmh: number }> 
           <g key={v}>
             <line x1={ax} y1={ay} x2={bx} y2={by} stroke={v >= 120 ? '#F87171' : '#E2E8F0'} strokeWidth={major ? 2 : 1.2} />
             {major && (
-              <text x={lx} y={ly + 3} fontSize={7.5} fontWeight={800} fill="#CBD5E1" textAnchor="middle">
+              <text x={lx} y={ly + 3} fontSize={8} fontWeight={800} fill="#CBD5E1" textAnchor="middle">
                 {v}
               </text>
             )}
@@ -121,7 +121,7 @@ export const Dial: React.FC<{ cx: number; cy: number; r: number; kmh: number }> 
       <text x={cx} y={cy + r * 0.66} fontSize={12} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
         {Math.round(kmh)}
       </text>
-      <text x={cx} y={cy + r * 0.66 + 9} fontSize={6.5} fontWeight={800} fill="#94A3B8" textAnchor="middle">
+      <text x={cx} y={cy + r * 0.66 + 9} fontSize={7.7} fontWeight={800} fill="#94A3B8" textAnchor="middle">
         km/h
       </text>
     </g>
@@ -325,10 +325,10 @@ export const ConvertStage: React.FC<StageProps<ConvertState>> = ({ state, intera
                   return (
                     <g key={k}>
                       <line x1={x} y1={160} x2={x} y2={214} stroke="#FDE047" strokeWidth={1.6} strokeDasharray="3 2" />
-                      <text x={x} y={226} fontSize={8} fontWeight={900} fill="#FDE047" textAnchor="middle">
+                      <text x={x} y={226} fontSize={9.2} fontWeight={900} fill="#FDE047" textAnchor="middle">
                         {k + 1} s
                       </text>
-                      <text x={x} y={238} fontSize={7.5} fontWeight={800} fill="#CBD5E1" textAnchor="middle">
+                      <text x={x} y={238} fontSize={8.4} fontWeight={800} fill="#CBD5E1" textAnchor="middle">
                         {(k + 1) * 25} m
                       </text>
                     </g>
@@ -378,7 +378,7 @@ export const ConvertStage: React.FC<StageProps<ConvertState>> = ({ state, intera
                 {state.bridge === 'tip' ? '90 km/h' : 'km/h'}
               </text>
               {state.bridge === 'tip' && (
-                <text x={310} y={184} fontSize={9} fontWeight={900} fill={BLUE} textAnchor="middle" className="sp2-pop">
+                <text x={310} y={184} fontSize={9.2} fontWeight={900} fill={BLUE} textAnchor="middle" className="sp2-pop">
                   le plus grand nombre
                 </text>
               )}
@@ -405,7 +405,7 @@ export const ConvertStage: React.FC<StageProps<ConvertState>> = ({ state, intera
               <Road />
               {/* repères de distance */}
               {[0, 250, 500, 750, 900].map((m) => (
-                <text key={m} x={ROAD_START + TRAP_PX * m} y={222} fontSize={7.5} fontWeight={800} fill="#CBD5E1" textAnchor="middle">
+                <text key={m} x={ROAD_START + TRAP_PX * m} y={222} fontSize={9.2} fontWeight={800} fill="#CBD5E1" textAnchor="middle">
                   {m} m
                 </text>
               ))}

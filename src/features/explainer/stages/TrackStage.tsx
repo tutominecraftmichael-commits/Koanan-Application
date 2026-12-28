@@ -139,7 +139,7 @@ const Stopwatch: React.FC<{ x: number; y: number; t: number; color: string; who:
     <text x={x} y={y + 17.5} fontSize={11.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle" style={{ fontVariantNumeric: 'tabular-nums' }}>
       {fmt1(t)} s
     </text>
-    <text x={x} y={y - 10} fontSize={8.5} fontWeight={900} fill={color} textAnchor="middle">
+    <text x={x} y={y - 10} fontSize={8.7} fontWeight={900} fill={color} textAnchor="middle">
       {who}
     </text>
   </g>
@@ -162,17 +162,17 @@ const TimeAxis: React.FC<{ y: number; color: string; shift: number; label: strin
             <g key={T}>
               <line x1={tx(T)} y1={y - (big ? 4 : 2.5)} x2={tx(T)} y2={y + (big ? 4 : 2.5)} stroke={color} strokeWidth={big ? 1.6 : 1} />
               {big && (
-                <text x={tx(T)} y={y + 14} fontSize={8.5} fontWeight={800} fill={color} textAnchor="middle">
+                <text x={tx(T)} y={y + 14} fontSize={9.2} fontWeight={800} fill={color} textAnchor="middle">
                   {v}
                 </text>
               )}
             </g>
           );
         })}
-      <text x={tx(21.5) + 4} y={y - 6} fontSize={9} fontWeight={900} fill={color} textAnchor="middle">
+      <text x={tx(21.5) + 4} y={y - 6} fontSize={9.2} fontWeight={900} fill={color} textAnchor="middle">
         t (s)
       </text>
-      <text x={6} y={y - 7} fontSize={8.5} fontWeight={900} fill={color}>
+      <text x={6} y={y - 7} fontSize={9.2} fontWeight={900} fill={color}>
         {label}
       </text>
     </g>

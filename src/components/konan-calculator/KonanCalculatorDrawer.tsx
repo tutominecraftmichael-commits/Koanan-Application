@@ -46,6 +46,13 @@ import './konanCalculator.css';
 export interface KonanCalculatorDrawerProps {
   /** Contexte de la question courante : détermine automatiquement si la calculatrice est pertinente. */
   questionContext: CalculatorQuestionContext | null | undefined;
+  /**
+   * Où afficher le tiroir (par défaut : la page). Les explications animées passent leur propre lecteur : en plein
+   * écran, seul l'élément mis en plein écran est visible, un tiroir ajouté à la page n'apparaîtrait pas.
+   */
+  portalContainer?: HTMLElement | null;
+  /** Hauteur de la languette (classes). Les explications animées la montent : à 42 % elle cachait le dessin. */
+  tabTopClass?: string;
 }
 
 const SWIPE_THRESHOLD_PX = 60;
@@ -79,7 +86,7 @@ const KoneSeriousFallbackSvg: React.FC = () => (
   </svg>
 );
 
-export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ questionContext }) => {
+export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ questionContext, portalContainer, tabTopClass = 'top-[42%]' }) => {
   const shouldShow = useMemo(() => shouldShowCalculator(questionContext), [questionContext]);
 
   const [isOpen, setIsOpen] = useState(false);
@@ -489,7 +496,7 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
           onTouchEnd={onTabTouchEnd}
           aria-label="Ouvrir la Calculatrice KONAN (glisser vers la droite)"
           title="Calculatrice KONAN (glisser →)"
-          className="fixed left-0 top-[42%] -translate-y-1/2 z-[115] flex items-center gap-0.5 pl-1.5 pr-2 py-3 rounded-r-2xl bg-[#0A1128]/92 hover:bg-[#0F172A] border border-l-0 border-[#38BDF8]/65 text-[#38BDF8] shadow-[0_0_18px_rgba(56,189,248,0.32)] backdrop-blur-md transition-transform active:scale-95 cursor-pointer touch-none select-none"
+          className={`fixed left-0 ${tabTopClass} -translate-y-1/2 z-[115] flex items-center gap-0.5 pl-1.5 pr-2 py-3 rounded-r-2xl bg-[#0A1128]/92 hover:bg-[#0F172A] border border-l-0 border-[#38BDF8]/65 text-[#38BDF8] shadow-[0_0_18px_rgba(56,189,248,0.32)] backdrop-blur-md transition-transform active:scale-95 cursor-pointer touch-none select-none`}
         >
           <Calculator className="w-4 h-4 shrink-0" />
           <ChevronRight className="w-3.5 h-3.5 -ml-0.5 opacity-85 shrink-0" />
@@ -772,6 +779,6 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
         )}
       </aside>
     </>,
-    document.body,
+    portalContainer ?? document.body,
   );
 };

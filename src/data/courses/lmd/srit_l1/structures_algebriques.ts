@@ -180,14 +180,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En QCM, méfiez-vous de $\\mathbb{N}$ dans $(\\mathbb{Z}, +)$ : il est stable par addition et contient $0$, mais ce n’est PAS un sous-groupe car les opposés manquent.',
             exercise: {
               id: 'srit_l1_sa_c1_p1_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le groupe additif $(\\mathbb{Z}, +)$, quel est le sous-groupe engendré par la réunion $12\\mathbb{Z} \\cup 18\\mathbb{Z}$, c’est-à-dire la somme $12\\mathbb{Z} + 18\\mathbb{Z}$ ?',
-              options: ['$6\\mathbb{Z}$', '$36\\mathbb{Z}$', '$2\\mathbb{Z}$', '$30\\mathbb{Z}$'],
-              correctAnswerIndex: 0,
+                'Dans le groupe $(\\mathbb{Z}, +)$, le sous-groupe $12\\mathbb{Z} + 18\\mathbb{Z}$ est égal à ___.',
+              options: ['$36\\mathbb{Z}$', '$2\\mathbb{Z}$', '$6\\mathbb{Z}$', '$30\\mathbb{Z}$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Dans $(\\mathbb{Z},+)$, $a\\mathbb{Z} + b\\mathbb{Z} = d\\mathbb{Z}$ où $d = \\text{PGCD}(a,b)$ (d’après le théorème de Bézout). Or $\\text{PGCD}(12, 18) = 6$, donc $12\\mathbb{Z} + 18\\mathbb{Z} = 6\\mathbb{Z}$. (À l’inverse, l’intersection est $12\\mathbb{Z} \\cap 18\\mathbb{Z} = \\text{PPCM}(12,18)\\mathbb{Z} = 36\\mathbb{Z}$).',
-              hint: 'La somme $a\\mathbb{Z} + b\\mathbb{Z}$ correspond au PGCD de $a$ et $b$.',
             },
           },
           {
@@ -209,14 +208,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retenez par cœur $\\text{ord}(a^k) = \\frac{n}{\\text{PGCD}(n,k)}$ : c’est l’une des questions les plus fréquentes aux partiels d’algèbre.',
             exercise: {
               id: 'srit_l1_sa_c1_p1_s4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $a$ un élément d’ordre $24$ dans un groupe $G$. Quel est l’ordre de l’élément $b = a^{15}$ ?',
-              options: ['$8$', '$3$', '$15$', '$24$'],
-              correctAnswerIndex: 0,
+                'Dans un groupe, si $a$ est d’ordre $24$, alors $a^{15}$ est d’ordre ___.',
+              options: ['$3$', '$8$', '$15$', '$24$'],
+              correctAnswerIndex: 1,
               explanation:
                 'D’après la formule $\\text{ord}(a^k) = \\frac{n}{\\text{PGCD}(n,k)}$ avec $n = 24$ et $k = 15$, on a $\\text{PGCD}(24, 15) = 3$, donc $\\text{ord}(a^{15}) = \\frac{24}{3} = 8$.',
-              hint: 'Utilisez $\\text{ord}(a^k) = \\frac{n}{\\text{PGCD}(n,k)}$ avec $n=24$ et $k=15$.',
             },
           },
           {
@@ -238,19 +236,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La réciproque du théorème de Lagrange est FAUSSE en général : le groupe alterné $\\mathfrak{A}_4$ est d’ordre $12$, mais il ne possède aucun sous-groupe d’ordre $6$.',
             exercise: {
               id: 'srit_l1_sa_c1_p1_s5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit $G$ un groupe fini d’ordre $29$. Combien de sous-groupes distincts le groupe $G$ possède-t-il au total ?',
-              options: [
-                '$2$ sous-groupes (uniquement $\\{e\\}$ et $G$)',
-                '$1$ seul sous-groupe',
-                '$3$ sous-groupes',
-                '$29$ sous-groupes',
-              ],
+                'Un groupe fini d’ordre $29$ possède exactement deux sous-groupes.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'D’après le théorème de Lagrange, l’ordre de tout sous-groupe $H$ de $G$ divise $|G| = 29$. Comme $29$ est un nombre premier, ses seuls diviseurs sont $1$ et $29$, ce qui correspond uniquement au sous-groupe trivial $\\{e\\}$ et au groupe $G$ lui-même.',
-              hint: 'L’ordre d’un sous-groupe doit diviser $29$, qui est un nombre premier.',
             },
           },
           {
@@ -285,6 +277,28 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Un sous-groupe $H$ est distingué dans $G$ si et seulement s’il est stable par conjugaison par tout élément de $G$, c’est-à-dire $\\forall g \\in G, \\forall h \\in H, g * h * g^{-1} \\in H$ (ce qui équivaut à $gH = Hg$).',
               hint: 'Un sous-groupe distingué est invariant par conjugaison $g h g^{-1}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les groupes',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'srit_l1_sa_c1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque notion à ce qu’elle affirme.',
+              pairs: [
+                { left: 'Élément neutre $e$', right: '$x * e = e * x = x$ pour tout $x$' },
+                { left: 'Symétrique de $x$', right: '$x * x^{-1} = x^{-1} * x = e$' },
+                { left: 'Théorème de Lagrange', right: 'l’ordre d’un sous-groupe divise celui du groupe' },
+                { left: 'Sous-groupe distingué', right: '$g * h * g^{-1}$ reste dans $H$' },
+              ],
+              explanation:
+                'Le neutre ne change rien, le symétrique ramène au neutre, Lagrange porte sur les ordres d’un groupe fini, et un sous-groupe distingué est stable par conjugaison.',
             },
           },
         ],
@@ -379,19 +393,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au piège : pour $f : (\\mathbb{C}^*, \\times) \\to (\\mathbb{R}_+^*, \\times)$ définie par $f(z) = |z|$, le neutre d’arrivée est $1$, donc $\\ker f = \\{z \\in \\mathbb{C}^* \\mid |z| = 1\\} = \\mathbb{U}$ (le cercle unité) !',
             exercise: {
               id: 'srit_l1_sa_c1_p2_s2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit le morphisme de groupes $f : (\\mathbb{C}^*, \\times) \\to (\\mathbb{C}^*, \\times)$ défini par $f(z) = z^4$. Quel est le noyau $\\ker f$ de ce morphisme ?',
-              options: [
-                '$\\{1, -1, i, -i\\}$',
-                '$\\{0\\}$',
-                '$\\{1\\}$',
-                '$\\{1, -1\\}$',
-              ],
+                'Le morphisme $f : (\\mathbb{C}^*, \\times) \\to (\\mathbb{C}^*, \\times)$ défini par $f(z) = z^4$ n’est pas injectif.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Le neutre du groupe multiplicatif $(\\mathbb{C}^*, \\times)$ est $1$. Donc $\\ker f = \\{z \\in \\mathbb{C}^* \\mid z^4 = 1\\} = \\mathbb{U}_4 = \\{1, -1, i, -i\\}$.',
-              hint: 'Dans $(\\mathbb{C}^*, \\times)$, l’élément neutre est $1$, donc $\\ker f$ est l’ensemble des racines quatrièmes de l’unité.',
+                'Son noyau est $\\{z \\in \\mathbb{C}^* \\mid z^4 = 1\\} = \\{1, -1, i, -i\\}$. Il ne se réduit pas au neutre $1$, donc $f$ n’est pas injectif.',
             },
           },
           {
@@ -413,14 +421,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour prouver que $(\\mathbb{Z}/4\\mathbb{Z}, +)$ et $(\\mathbb{Z}/2\\mathbb{Z} \\times \\mathbb{Z}/2\\mathbb{Z}, +)$ ne sont PAS isomorphes, observez que $\\mathbb{Z}/4\\mathbb{Z}$ possède un élément d’ordre $4$ alors que tout élément du second groupe est d’ordre $\\le 2$.',
             exercise: {
               id: 'srit_l1_sa_c1_p2_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $f : G \\to G\'$ un morphisme surjectif d’un groupe fini $G$ d’ordre $60$ sur un groupe $G\'$ d’ordre $15$. Quel est le cardinal du noyau $\\ker f$ ?',
-              options: ['$4$', '$15$', '$45$', '$1$'],
-              correctAnswerIndex: 0,
+                'Soit $f : G \\to G\'$ un morphisme de groupes surjectif, avec $|G| = 60$ et $|G\'| = 15$. Le noyau de $f$ contient ___ éléments.',
+              options: ['$15$', '$45$', '$4$', '$1$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Comme $f$ est surjectif, $\\text{Im } f = G\'$ donc $|\\text{Im } f| = 15$. D’après le premier théorème d’isomorphisme, $|G| = |\\ker f| \\cdot |\\text{Im } f|$, soit $60 = |\\ker f| \\times 15$, d’où $|\\ker f| = 4$.',
-              hint: 'Utilisez la formule $|G| = |\\ker f| \\times |\\text{Im } f|$.',
             },
           },
           {
@@ -471,14 +478,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour calculer $\\varphi(20)$ rapidement : $20 = 2^2 \\times 5$, donc $\\varphi(20) = 20 \\times (1 - 1/2) \\times (1 - 1/5) = 20 \\times \\frac{1}{2} \\times \\frac{4}{5} = 8$.',
             exercise: {
               id: 'srit_l1_sa_c1_p2_s5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Combien de générateurs distincts possède un groupe cyclique d’ordre $15$ tel que $(\\mathbb{Z}/15\\mathbb{Z}, +)$ ?',
+                'Le groupe cyclique $(\\mathbb{Z}/15\\mathbb{Z}, +)$ possède ___ générateurs.',
               options: ['$8$', '$14$', '$6$', '$4$'],
               correctAnswerIndex: 0,
               explanation:
                 'Le nombre de générateurs d’un groupe cyclique d’ordre $15$ est $\\varphi(15)$. Comme $15 = 3 \\times 5$ avec $3$ et $5$ premiers, $\\varphi(15) = \\varphi(3)\\varphi(5) = (3-1)(5-1) = 2 \\times 4 = 8$.',
-              hint: 'Calculez $\\varphi(15) = \\varphi(3 \\times 5) = (3-1)(5-1)$.',
             },
           },
           {
@@ -513,6 +519,28 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Le produit $\\mathbb{Z}/m\\mathbb{Z} \\times \\mathbb{Z}/n\\mathbb{Z}$ est cyclique si et seulement si $\\text{PGCD}(m,n) = 1$. Or $\\text{PGCD}(4,9) = 1$, donc $\\mathbb{Z}/4\\mathbb{Z} \\times \\mathbb{Z}/9\\mathbb{Z} \\simeq \\mathbb{Z}/36\\mathbb{Z}$ est cyclique.',
               hint: 'Cherchez le couple $(m,n)$ tel que $\\text{PGCD}(m,n) = 1$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les morphismes de groupes',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'srit_l1_sa_c1_p2_relier',
+              type: 'match',
+              prompt: 'Soit $f : G \\to G\'$ un morphisme de groupes finis. Relie chaque début à la bonne suite.',
+              pairs: [
+                { left: 'Le noyau $\\ker f$', right: 'est un sous-groupe distingué de $G$' },
+                { left: 'L’image $\\text{Im } f$', right: 'est un sous-groupe de $G\'$' },
+                { left: '$f$ est injectif', right: 'si et seulement si $\\ker f = \\{e\\}$' },
+                { left: 'Le cardinal $|G|$', right: 'vaut $|\\ker f| \\times |\\text{Im } f|$' },
+              ],
+              explanation:
+                'Le noyau vit dans le groupe de départ, l’image dans le groupe d’arrivée ; le noyau réduit au neutre caractérise l’injectivité, et le premier théorème d’isomorphisme donne la relation entre les cardinaux.',
             },
           },
         ],
@@ -679,14 +707,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans $\\mathfrak{S}_7$, quel est l’ordre maximal possible d’un élément ? On cherche la partition de $7 = 3 + 4$ qui maximise le PPCM : $\\text{PPCM}(3, 4) = 12$ (obtenu pour le produit d’un $3$-cycle et d’un $4$-cycle disjoints).',
             exercise: {
               id: 'srit_l1_sa_c1_p3_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans $\\mathfrak{S}_{10}$, soit $\\sigma = (1\\; 3\\; 5\\; 7)(2\\; 4\\; 6\\; 8\\; 9\\; 10)$. Quel est l’ordre de $\\sigma$ ?',
+                'La permutation $(1\\; 3\\; 5\\; 7)(2\\; 4\\; 6\\; 8\\; 9\\; 10)$ de $\\mathfrak{S}_{10}$ est d’ordre ___.',
               options: ['$12$', '$24$', '$10$', '$6$'],
               correctAnswerIndex: 0,
               explanation:
                 'Les deux cycles $(1\\; 3\\; 5\\; 7)$ de longueur $4$ et $(2\\; 4\\; 6\\; 8\\; 9\\; 10)$ de longueur $6$ ont des supports disjoints. L’ordre de $\\sigma$ est donc $\\text{PPCM}(4, 6) = 12$.',
-              hint: 'Calculez le PPCM des longueurs des deux cycles disjoints ($4$ et $6$).',
             },
           },
           {
@@ -742,19 +769,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour calculer $\\varepsilon(\\sigma)$ en 5 secondes, comptez uniquement le nombre de cycles de **longueur paire** dans la décomposition disjointe : s’il y en a un nombre impair, $\\varepsilon(\\sigma) = -1$, sinon $\\varepsilon(\\sigma) = +1$.',
             exercise: {
               id: 'srit_l1_sa_c1_p3_s5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la signature de la permutation $\\sigma = (1\\; 4\\; 2\\; 7)(3\\; 5\\; 6)(8\\; 9)$ dans $\\mathfrak{S}_9$ ?',
-              options: [
-                '$\\varepsilon(\\sigma) = +1$',
-                '$\\varepsilon(\\sigma) = -1$',
-                '$\\varepsilon(\\sigma) = 0$',
-                '$\\varepsilon(\\sigma) = -9$',
-              ],
-              correctAnswerIndex: 0,
+                'La permutation $(1\\; 4\\; 2\\; 7)(3\\; 5\\; 6)(8\\; 9)$ de $\\mathfrak{S}_9$ est impaire.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'Les longueurs des trois cycles sont $\\ell_1 = 4$, $\\ell_2 = 3$ et $\\ell_3 = 2$. Leurs signatures respectives sont $(-1)^{4-1} = -1$, $(-1)^{3-1} = +1$ et $(-1)^{2-1} = -1$. Par produit, $\\varepsilon(\\sigma) = (-1) \\times (+1) \\times (-1) = +1$.',
-              hint: 'Multipliez les signatures $(-1)^{\\ell_i - 1}$ de chacun des trois cycles.',
             },
           },
           {
@@ -776,14 +797,35 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans $\\mathfrak{S}_4$, $|\\mathfrak{S}_4| = 24$ et $|\\mathfrak{A}_4| = 12$. Le groupe $\\mathfrak{A}_4$ contient l’identité, les $8$ cycles de longueur $3$, et les $3$ doubles transpositions à supports disjoints comme $(1\\; 2)(3\\; 4)$.',
             exercise: {
               id: 'srit_l1_sa_c1_p3_s6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le cardinal du groupe alterné $\\mathfrak{A}_5$ (sous-groupe des permutations paires de $\\mathfrak{S}_5$) ?',
-              options: ['$60$', '$120$', '$24$', '$30$'],
-              correctAnswerIndex: 0,
+                'Le groupe alterné $\\mathfrak{A}_5$ contient ___ permutations.',
+              options: ['$120$', '$24$', '$30$', '$60$'],
+              correctAnswerIndex: 3,
               explanation:
                 'Pour $n = 5 \\ge 2$, $|\\mathfrak{A}_5| = \\frac{5!}{2} = \\frac{120}{2} = 60$.',
-              hint: 'Utilisez $|\\mathfrak{A}_n| = \\frac{n!}{2}$ pour $n = 5$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le groupe symétrique',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'srit_l1_sa_c1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque objet de $\\mathfrak{S}_n$ ($n \\ge 2$) à sa valeur.',
+              pairs: [
+                { left: 'Cardinal de $\\mathfrak{S}_n$', right: '$n!$' },
+                { left: 'Cardinal de $\\mathfrak{A}_n$', right: '$n!/2$' },
+                { left: 'Signature d’un $p$-cycle', right: '$(-1)^{p-1}$' },
+                { left: 'Ordre d’un $p$-cycle', right: '$p$' },
+              ],
+              explanation:
+                '$\\mathfrak{S}_n$ a $n!$ éléments, dont la moitié sont pairs ; un $p$-cycle est produit de $p-1$ transpositions et revient à l’identité au bout de $p$ applications.',
             },
           },
         ],
@@ -905,14 +947,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un anneau $A$ vérifie $x^2 = x$ pour tout $x \\in A$ (anneau de Boole), alors $A$ est commutatif et $\\forall x \\in A, x + x = 0_A$.',
             exercise: {
               id: 'srit_l1_sa_c2_p1_s1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                "Dans un anneau quelconque $(A, +, \\times)$ non nécessairement commutatif, que vaut toujours le produit $(a - b)(a + b)$ pour $(a,b) \\in A^2$ ?",
-              options: ["$a^2 + ab - ba - b^2$","$a^2 - b^2$","$a^2 - ab + ba - b^2$","$a^2 - 2ab - b^2$"],
+                'Si $a$ et $b$ commutent dans un anneau, alors $(a - b)(a + b) = a^2 - b^2$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                "Par distributivité, $(a - b)(a + b) = a(a + b) - b(a + b) = a^2 + ab - ba - b^2$. On ne retrouve $a^2 - b^2$ que si $ab = ba$.",
-              hint: 'Appliquez la distributivité sans supposer que $ab = ba$.',
+                'En développant, $(a - b)(a + b) = a^2 + ab - ba - b^2$. Les termes $ab$ et $ba$ s’annulent quand $ab = ba$.',
             },
           },
           {
@@ -1031,19 +1072,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Le fameux « rêve du débutant » $(a+b)^p = a^p + b^p$ est VRAI dans tout anneau commutatif de caractéristique première $p$ (comme $\\mathbb{Z}/p\\mathbb{Z}$) !',
             exercise: {
               id: 'srit_l1_sa_c2_p1_s5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans l’anneau $(\\mathbb{Z}/5\\mathbb{Z})[X]$ de caractéristique $5$, que vaut le développement de $(X + \\bar{2})^5$ ?',
-              options: [
-                '$X^5 + \\bar{2}$',
-                '$X^5 + \\overline{32}X^4 + \\bar{2}$',
-                '$X^5 + \\bar{1}$',
-                '$X^5 + \\bar{4}$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans $(\\mathbb{Z}/5\\mathbb{Z})[X]$, le développement de $(X + \\bar{2})^5$ est égal à ___.',
+              options: ['$X^5 + \\bar{1}$', '$X^5 + \\bar{4}$', '$X^5 + \\bar{2}$', '$X^5$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Comme $\\mathbb{Z}/5\\mathbb{Z}$ est de caractéristique première $p = 5$, le morphisme de Frobenius donne $(X + \\bar{2})^5 = X^5 + \\bar{2}^5$. Or d’après le petit théorème de Fermat, $2^5 = 32 \\equiv 2 \\pmod 5$, donc $\\bar{2}^5 = \\bar{2}$. On obtient $X^5 + \\bar{2}$.',
-              hint: 'Utilisez $(a+b)^5 = a^5 + b^5$ en caractéristique $5$, puis réduisez $2^5 = 32$ modulo $5$.',
             },
           },
           {
@@ -1065,19 +1100,35 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans $\\mathbb{Z}/8\\mathbb{Z}$, l’équation $x^2 = \\bar{1}$ possède $4$ solutions : $\\bar{1}, \\bar{3}, \\bar{5}, \\bar{7}$ !',
             exercise: {
               id: 'srit_l1_sa_c2_p1_s6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Combien de solutions possède l’équation $x^2 - x = \\bar{0}$ dans l’anneau non intègre $\\mathbb{Z}/6\\mathbb{Z}$ ?',
-              options: [
-                '$4$ solutions ($\\bar{0}, \\bar{1}, \\bar{3}, \\bar{4}$)',
-                '$2$ solutions ($\\bar{0}$ et $\\bar{1}$)',
-                '$1$ seule solution ($\\bar{0}$)',
-                '$6$ solutions',
-              ],
-              correctAnswerIndex: 0,
+                'Dans $\\mathbb{Z}/6\\mathbb{Z}$, l’équation $x^2 - x = \\bar{0}$ possède ___ solutions.',
+              options: ['deux', 'une', 'quatre', 'six'],
+              correctAnswerIndex: 2,
               explanation:
                 'On teste les $6$ éléments de $\\mathbb{Z}/6\\mathbb{Z}$ pour $x(x-1) \\equiv 0 \\pmod 6$ : $0 \\times (-1) = 0$, $1 \\times 0 = 0$, $2 \\times 1 = 2 \\not\\equiv 0$, $3 \\times 2 = 6 \\equiv 0$, $4 \\times 3 = 12 \\equiv 0$, $5 \\times 4 = 20 \\not\\equiv 0$. Il y a donc $4$ solutions : $\\bar{0}, \\bar{1}, \\bar{3}, \\bar{4}$.',
-              hint: 'Testez les $6$ classes $\\bar{0}, \\bar{1}, \\bar{2}, \\bar{3}, \\bar{4}, \\bar{5}$ dans $x(x-1) \\pmod 6$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les anneaux',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'srit_l1_sa_c2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque mot à sa définition.',
+              pairs: [
+                { left: 'Élément inversible', right: 'il existe $v$ tel que $uv = vu = 1_A$' },
+                { left: 'Diviseur de zéro', right: '$a \\neq 0$ et $ab = 0$ pour un certain $b \\neq 0$' },
+                { left: 'Anneau intègre', right: 'commutatif, non nul, sans diviseur de zéro' },
+                { left: 'Caractéristique $n > 0$', right: 'plus petit $n \\ge 1$ tel que $n \\cdot 1_A = 0_A$' },
+              ],
+              explanation:
+                'Un inversible n’est jamais un diviseur de zéro ; un anneau intègre n’a aucun diviseur de zéro, donc un produit nul y impose un facteur nul.',
             },
           },
         ],
@@ -1172,19 +1223,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un corps $K$ ne possède que deux idéaux : l’idéal nul $\\{0_K\\}$ et $K$ lui-même (car tout élément non nul d’un corps est inversible) !',
             exercise: {
               id: 'srit_l1_sa_c2_p2_s2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $I$ un idéal d’un anneau commutatif $A$. Que peut-on affirmer si $I$ contient un élément inversible $u \\in A^\\times$ ?',
-              options: [
-                '$I = A$ tout entier',
-                '$I = \\{0_A\\}$',
-                '$I = A^\\times$',
-                '$I$ est un corps',
-              ],
+                'Si un idéal $I$ d’un anneau commutatif $A$ contient un élément inversible, alors $I$ est égal à ___.',
+              options: ['$A$ tout entier', '$\\{0_A\\}$', '$A^\\times$', '$\\{1_A\\}$'],
               correctAnswerIndex: 0,
               explanation:
                 'Si $u \\in I$ avec $u$ inversible, alors par absorption avec $u^{-1} \\in A$, on a $u^{-1} u = 1_A \\in I$. Puis pour tout $a \\in A$, par absorption $a \\cdot 1_A = a \\in I$, donc $I = A$.',
-              hint: 'Multipliez $u \\in I$ par $u^{-1} \\in A$ en utilisant la propriété d’absorption de l’idéal.',
             },
           },
           {
@@ -1206,14 +1251,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'L’anneau $\\mathbb{Z}[X]$ (polynômes à coefficients entiers) est intègre mais n’est PAS principal : l’idéal $(2, X)$ n’est pas engendré par un seul élément.',
             exercise: {
               id: 'srit_l1_sa_c2_p2_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans l’anneau principal $(\\mathbb{Z}, +, \\times)$, quel est le générateur positif $d$ de l’idéal intersection $I = 15\\mathbb{Z} \\cap 20\\mathbb{Z} = d\\mathbb{Z}$ ?',
-              options: ['$d = 60$', '$d = 5$', '$d = 35$', '$d = 300$'],
+                'L’idéal $15\\mathbb{Z} \\cap 20\\mathbb{Z}$ est engendré par l’entier positif ___.',
+              options: ['$60$', '$5$', '$35$', '$300$'],
               correctAnswerIndex: 0,
               explanation:
                 'Un entier appartient à $15\\mathbb{Z} \\cap 20\\mathbb{Z}$ si et seulement s’il est multiple à la fois de $15$ et de $20$, donc multiple de leur $\\text{PPCM}(15, 20) = \\frac{15 \\times 20}{\\text{PGCD}(15,20)} = \\frac{300}{5} = 60$. Ainsi $15\\mathbb{Z} \\cap 20\\mathbb{Z} = 60\\mathbb{Z}$.',
-              hint: 'L’intersection $a\\mathbb{Z} \\cap b\\mathbb{Z}$ est engendrée par le PPCM de $a$ et $b$.',
             },
           },
           {
@@ -1269,14 +1313,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans $\\mathbb{Z}/17\\mathbb{Z}$, quel est l’inverse de $\\bar{5}$ ? On cherche un multiple de $5$ qui vaut $1$ modulo $17$ : $5 \\times 7 = 35 = 2 \\times 17 + 1$, donc $(\\bar{5})^{-1} = \\bar{7}$ !',
             exercise: {
               id: 'srit_l1_sa_c2_p2_s5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans l’anneau $\\mathbb{Z}/23\\mathbb{Z}$, quel est l’inverse multiplicatif de la classe $\\bar{7}$ ?',
-              options: ['$\\overline{10}$', '$\\bar{3}$', '$\\overline{16}$', '$\\overline{13}$'],
+                'Dans $\\mathbb{Z}/23\\mathbb{Z}$, l’inverse de $\\bar{7}$ est $\\overline{10}$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'On calcule $\\bar{7} \\times \\overline{10} = \\overline{70}$. Or $70 = 3 \\times 23 + 1$, donc $\\overline{70} = \\bar{1}$ dans $\\mathbb{Z}/23\\mathbb{Z}$. L’inverse de $\\bar{7}$ est donc $\\overline{10}$.',
-              hint: 'Calculez $7 \\times 10$ et réduisez le résultat modulo $23$.',
             },
           },
           {
@@ -1306,6 +1349,28 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'D’après le théorème des restes chinois ($\\text{PGCD}(3,5)=1$), la solution est unique modulo $15$. Les entiers de $\\{0,\\dots,14\\}$ congrus à $3 \\pmod 5$ sont $3, 8, 13$. Parmi eux, $8 = 2 \\times 3 + 2 \\equiv 2 \\pmod 3$, donc $x = 8$.',
               hint: 'Listez les nombres congrus à $3 \\pmod 5$ entre $0$ et $14$ ($3, 8, 13$) et trouvez celui qui vaut $2 \\pmod 3$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les idéaux et Z/nZ',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'srit_l1_sa_c2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque objet à sa valeur.',
+              pairs: [
+                { left: '$12\\mathbb{Z} + 20\\mathbb{Z}$', right: '$4\\mathbb{Z}$' },
+                { left: '$12\\mathbb{Z} \\cap 20\\mathbb{Z}$', right: '$60\\mathbb{Z}$' },
+                { left: 'Nombre d’inversibles de $\\mathbb{Z}/12\\mathbb{Z}$', right: '$4$' },
+                { left: 'Nombre d’inversibles de $\\mathbb{Z}/11\\mathbb{Z}$', right: '$10$' },
+              ],
+              explanation:
+                'La somme donne le PGCD ($4$), l’intersection le PPCM ($60$). Les inversibles de $\\mathbb{Z}/n\\mathbb{Z}$ sont au nombre de $\\varphi(n)$ : $\\varphi(12) = 4$ et $\\varphi(11) = 10$.',
             },
           },
         ],
@@ -1366,19 +1431,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               '$\\mathbb{Q}[\\sqrt{2}] = \\{a + b\\sqrt{2} \\mid (a,b) \\in \\mathbb{Q}^2\\}$ est un sous-corps de $\\mathbb{R}$ car pour $(a,b) \\neq (0,0)$, $\\frac{1}{a+b\\sqrt{2}} = \\frac{a - b\\sqrt{2}}{a^2 - 2b^2} \\in \\mathbb{Q}[\\sqrt{2}]$ (puisque $\\sqrt{2} \\notin \\mathbb{Q}$).',
             exercise: {
               id: 'srit_l1_sa_c2_p3_s1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lequel des ensembles suivants, muni de l’addition et de la multiplication usuelles, est un corps commutatif ?',
-              options: [
-                '$\\mathbb{Q}[\\sqrt{3}] = \\{a + b\\sqrt{3} \\mid (a,b) \\in \\mathbb{Q}^2\\}$',
-                '$\\mathbb{Z}[\\sqrt{3}] = \\{a + b\\sqrt{3} \\mid (a,b) \\in \\mathbb{Z}^2\\}$',
-                '$\\mathbb{Z}$',
-                '$\\mathbb{R}[X]$',
-              ],
-              correctAnswerIndex: 0,
+                'L’anneau $\\mathbb{Z}[\\sqrt{3}] = \\{a + b\\sqrt{3} \\mid (a,b) \\in \\mathbb{Z}^2\\}$ est un corps.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Dans $\\mathbb{Q}[\\sqrt{3}]$, tout élément non nul $a+b\\sqrt{3}$ admet pour inverse $\\frac{a}{a^2-3b^2} - \\frac{b}{a^2-3b^2}\\sqrt{3} \\in \\mathbb{Q}[\\sqrt{3}]$ (car $\\sqrt{3} \\notin \\mathbb{Q}$ donc $a^2-3b^2 \\neq 0$). En revanche, dans $\\mathbb{Z}$, $\\mathbb{Z}[\\sqrt{3}]$ et $\\mathbb{R}[X]$, l’élément $2$ (ou $X$) n’est pas inversible.',
-              hint: 'Dans un corps, $2$ doit avoir un inverse $1/2$, ce qui exclut les anneaux à coefficients dans $\\mathbb{Z}$.',
+                'L’élément $2$ y est non nul, mais son inverse $\\dfrac{1}{2}$ ne s’écrit pas $a + b\\sqrt{3}$ avec $a$ et $b$ entiers. En revanche, $\\mathbb{Q}[\\sqrt{3}]$ est bien un corps.',
             },
           },
           {
@@ -1429,14 +1488,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans un langage plus avancé, $I$ est un idéal **maximal** d’un anneau commutatif $A$ $\\iff A/I$ est un **corps**, et $I$ est un idéal **premier** $\\iff A/I$ est **intègre**.',
             exercise: {
               id: 'srit_l1_sa_c2_p3_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour quelle valeur de $n$ l’anneau $(\\mathbb{Z}/n\\mathbb{Z}, +, \\times)$ est-il un corps ?',
-              options: ['$n = 31$', '$n = 27$', '$n = 51$', '$n = 91$'],
-              correctAnswerIndex: 0,
+                'Parmi $27$, $31$, $51$ et $91$, l’anneau $\\mathbb{Z}/n\\mathbb{Z}$ est un corps seulement pour $n =$ ___.',
+              options: ['$27$', '$31$', '$51$', '$91$'],
+              correctAnswerIndex: 1,
               explanation:
                 '$\\mathbb{Z}/n\\mathbb{Z}$ est un corps si et seulement si $n$ est un nombre premier. Or $27 = 3^3$, $51 = 3 \\times 17$ et $91 = 7 \\times 13$ sont composés, tandis que $31$ est premier.',
-              hint: 'Attention aux faux nombres premiers : $51 = 3 \\times 17$ et $91 = 7 \\times 13$.',
             },
           },
           {
@@ -1487,19 +1545,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est parce que le sous-corps premier d’un corps fini $K$ est $\\mathbb{F}_p$ que $K$ est un $\\mathbb{F}_p$-espace vectoriel de dimension finie $n$, d’où $|K| = p^n$.',
             exercise: {
               id: 'srit_l1_sa_c2_p3_s5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $K$ un corps commutatif et $L$ un autre corps commutatif. Que peut-on affirmer de tout morphisme d’anneaux $f : K \\to L$ ?',
-              options: [
-                '$f$ est toujours injectif',
-                '$f$ est toujours surjectif',
-                '$f$ est toujours bijectif',
-                '$\\ker f$ contient au moins deux éléments',
-              ],
+                'Tout morphisme d’anneaux d’un corps $K$ vers un corps $L$ est ___.',
+              options: ['injectif', 'surjectif', 'bijectif', 'nul'],
               correctAnswerIndex: 0,
               explanation:
                 'Le noyau $\\ker f$ est un idéal du corps $K$ qui ne contient pas $1_K$ (car $f(1_K) = 1_L \\neq 0_L$). Comme les seuls idéaux d’un corps sont $\\{0_K\\}$ et $K$, on a $\\ker f = \\{0_K\\}$, donc $f$ est toujours injectif.',
-              hint: 'Quels sont les seuls idéaux possibles d’un corps $K$ ?',
             },
           },
           {
@@ -1534,6 +1586,28 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Par construction du corps des fractions d’un anneau intègre $A = \\mathbb{R}[X]$, on obtient l’ensemble des quotients formels $\\frac{P(X)}{Q(X)}$ de deux polynômes avec $Q \\neq 0$, noté $\\mathbb{R}(X)$.',
               hint: 'La notation du corps des fractions de $K[X]$ utilise des parenthèses à la place des crochets.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les corps',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'srit_l1_sa_c2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque résultat à ce qu’il affirme ($p$ est un nombre premier).',
+              pairs: [
+                { left: 'Petit théorème de Fermat', right: '$a^{p-1} \\equiv 1 \\pmod p$ si $p \\nmid a$' },
+                { left: 'Théorème de Wilson', right: '$(p-1)! \\equiv -1 \\pmod p$' },
+                { left: 'Anneau intègre fini', right: 'c’est toujours un corps' },
+                { left: 'Corps des fractions de $\\mathbb{Z}$', right: '$\\mathbb{Q}$' },
+              ],
+              explanation:
+                'Fermat porte sur une puissance, Wilson sur une factorielle. Un anneau intègre fini est un corps, et $\\mathbb{Z}$, intègre mais infini, a pour corps des fractions $\\mathbb{Q}$.',
             },
           },
         ],
@@ -1681,19 +1755,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour normaliser le dernier reste non nul de l’algorithme d’Euclide (par exemple $3X - 6$), divisez-le par son coefficient dominant ($3$) pour obtenir le PGCD unitaire $X - 2$.',
             exercise: {
               id: 'srit_l1_sa_c3_p1_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans $\\mathbb{R}[X]$, quel est le PGCD unitaire des polynômes $A(X) = X^3 - 1$ et $B(X) = X^2 - 1$ ?',
-              options: [
-                '$X - 1$',
-                '$X + 1$',
-                '$X^2 - 1$',
-                '$1$',
-              ],
+                'Dans $\\mathbb{R}[X]$, le PGCD unitaire de $X^3 - 1$ et de $X^2 - 1$ est ___.',
+              options: ['$X - 1$', '$X + 1$', '$X^2 - 1$', '$1$'],
               correctAnswerIndex: 0,
               explanation:
                 'On factorise : $A(X) = X^3 - 1 = (X - 1)(X^2 + X + 1)$ et $B(X) = X^2 - 1 = (X - 1)(X + 1)$. Comme $-1$ n’est pas racine de $X^2 + X + 1$ ($1 - 1 + 1 = 1 \\neq 0$), le PGCD unitaire est $X - 1$. (Par Euclide : $X^3 - 1 = X(X^2 - 1) + (X - 1)$, et $X - 1$ divise $X^2 - 1$).',
-              hint: 'Effectuez la division euclidienne $X^3 - 1 = X(X^2 - 1) + R(X)$ ou factorisez par $X - 1$.',
             },
           },
           {
@@ -1715,19 +1783,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier en 3 secondes si $A$ et $B$ sont premiers entre eux, cherchez les racines de l’un (le plus simple à factoriser) et testez si elles annulent l’autre !',
             exercise: {
               id: 'srit_l1_sa_c3_p1_s4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soient $A(X) = X^2 - 3X + 2$ et $B(X) = X^3 + X + 1$ dans $\\mathbb{C}[X]$. Que vaut $\\text{PGCD}(A, B)$ ?',
-              options: [
-                '$1$ (ils sont premiers entre eux)',
-                '$X - 1$',
-                '$X - 2$',
-                '$X^2 - 3X + 2$',
-              ],
+                'Dans $\\mathbb{C}[X]$, les polynômes $X^2 - 3X + 2$ et $X^3 + X + 1$ sont premiers entre eux.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Les racines de $A(X) = (X - 1)(X - 2)$ sont $1$ et $2$. Or $B(1) = 1 + 1 + 1 = 3 \\neq 0$ et $B(2) = 8 + 2 + 1 = 11 \\neq 0$. Comme $A$ et $B$ n’ont aucune racine complexe commune, ils sont premiers entre eux : $\\text{PGCD}(A, B) = 1$.',
-              hint: 'Trouvez les racines de $A(X) = (X-1)(X-2)$ et vérifiez si elles annulent $B(X)$.',
             },
           },
           {
@@ -1783,14 +1845,35 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si l’équation est $(X^2 + 1)P\'\' - 6P = 0$, le terme dominant en $X^n$ donne $n(n-1)a_n - 6a_n = 0$, soit $n^2 - n - 6 = 0 \\implies n = 3$ (car $n \\in \\mathbb{N}$).',
             exercise: {
               id: 'srit_l1_sa_c3_p1_s6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $P \\in \\mathbb{R}[X]$ un polynôme non nul vérifiant l’équation $(X^2 - 1)P\'\'(X) = 12 P(X)$. Quel est nécessairement le degré $n$ de $P$ ?',
-              options: ['$n = 4$', '$n = 3$', '$n = 2$', '$n = 6$'],
-              correctAnswerIndex: 0,
+                'Si un polynôme réel non nul $P$ vérifie $(X^2 - 1)P\'\'(X) = 12P(X)$, alors son degré est ___.',
+              options: ['$3$', '$2$', '$4$', '$6$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Soit $P(X) = a_n X^n + \\cdots$ avec $a_n \\neq 0$. Le terme de plus haut degré de $(X^2 - 1)P\'\'(X)$ est $n(n-1)a_n X^n$, et celui de $12P(X)$ est $12 a_n X^n$. Par identification ($a_n \\neq 0$), $n(n-1) = 12 \\iff n^2 - n - 12 = 0 \\iff (n-4)(n+3) = 0$. Comme $n \\in \\mathbb{N}$, on a $n = 4$.',
-              hint: 'Identifiez le coefficient du terme dominant $X^n$ dans $(X^2-1)P\'\' = 12P$ : $n(n-1) = 12$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : l’arithmétique dans K[X]',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'srit_l1_sa_c3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque expression à ce qu’elle vaut, pour $P$ et $Q$ non nuls.',
+              pairs: [
+                { left: '$\\deg(PQ)$', right: '$\\deg P + \\deg Q$' },
+                { left: 'Reste de $P$ par $X - \\alpha$', right: '$P(\\alpha)$' },
+                { left: 'Reste de $P$ par $(X - \\alpha)^2$', right: '$P(\\alpha) + P\'(\\alpha)(X - \\alpha)$' },
+                { left: '$\\text{PGCD}(P, Q) = 1$', right: 'il existe $U, V$ avec $UP + VQ = 1$' },
+              ],
+              explanation:
+                'Les degrés s’ajoutent dans un produit ; la formule de Taylor donne les restes par $X - \\alpha$ et $(X - \\alpha)^2$ ; la dernière ligne est le théorème de Bézout.',
             },
           },
         ],
@@ -1894,19 +1977,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention : cette règle exige que $K$ soit un corps (ou un anneau intègre) ; dans $(\\mathbb{Z}/8\\mathbb{Z})[X]$, $X^2 - \\bar{1}$ est de degré $2$ mais possède $4$ racines !',
             exercise: {
               id: 'srit_l1_sa_c3_p2_s1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $P \\in \\mathbb{R}[X]$ un polynôme tel que $\\deg P \\le 3$ et $P(0) = P(1) = P(2) = P(3) = 5$. Que vaut $P(X)$ ?',
-              options: [
-                '$P(X) = 5$ (polynôme constant égal à $5$)',
-                '$P(X) = X(X-1)(X-2) + 5$',
-                '$P(X) = 5X^3$',
-                '$P(X) = 0$',
-              ],
-              correctAnswerIndex: 0,
+                'Soit $P \\in \\mathbb{R}[X]$ avec $\\deg P \\le 3$ et $P(0) = P(1) = P(2) = P(3) = 5$. Alors $P(X)$ est égal à ___.',
+              options: ['$0$', '$5X^3$', '$X + 5$', '$5$'],
+              correctAnswerIndex: 3,
               explanation:
                 'Posons $Q(X) = P(X) - 5$. Alors $\\deg Q \\le 3$ et $Q$ s’annule en $4$ points distincts ($0, 1, 2, 3$). Comme un polynôme non nul de degré $\\le 3$ a au plus $3$ racines, $Q$ est le polynôme nul, donc $P(X) = 5$.',
-              hint: 'Considérez le polynôme $Q(X) = P(X) - 5$ qui est de degré $\\le 3$ et possède $4$ racines.',
             },
           },
           {
@@ -1996,14 +2073,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour montrer qu’un polynôme réel $P$ est divisible par $X^2 + 1$ dans $\\mathbb{R}[X]$, il suffit de vérifier que $P(i) = 0$ (car alors $P(-i) = \\overline{P(i)} = 0$ est automatique) !',
             exercise: {
               id: 'srit_l1_sa_c3_p2_s4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $P \\in \\mathbb{R}[X]$ un polynôme unitaire de degré $3$ tel que $P(1 + 2i) = 0$ et $P(0) = -15$. Quelle est l’unique racine réelle de $P$ ?',
-              options: ['$3$', '$-3$', '$5$', '$-5$'],
-              correctAnswerIndex: 0,
+                'Soit $P \\in \\mathbb{R}[X]$ unitaire de degré $3$, avec $P(1 + 2i) = 0$ et $P(0) = -15$. Sa racine réelle est ___.',
+              options: ['$-3$', '$5$', '$3$', '$-5$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Comme $P \\in \\mathbb{R}[X]$ et $1+2i$ est racine, son conjugué $1-2i$ est aussi racine. Or $(X - (1+2i))(X - (1-2i)) = (X-1)^2 + 4 = X^2 - 2X + 5$. Soit $r \\in \\mathbb{R}$ la troisième racine : $P(X) = (X^2 - 2X + 5)(X - r)$. En évaluant en $0$, $P(0) = -5r = -15 \\implies r = 3$.',
-              hint: 'Utilisez le fait que $1 - 2i$ est aussi racine et que $(X - (1+2i))(X - (1-2i)) = X^2 - 2X + 5$.',
             },
           },
           {
@@ -2025,19 +2101,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En revanche, pour un polynôme de degré $2$ ou $3$ sur un corps $K$, être irréductible dans $K[X]$ équivaut bien à ne posséder aucune racine dans $K$.',
             exercise: {
               id: 'srit_l1_sa_c3_p2_s5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la décomposition en produit de polynômes irréductibles dans $\\mathbb{R}[X]$ du polynôme $P(X) = X^4 + X^2 + 1$ ?',
-              options: [
-                '$(X^2 - X + 1)(X^2 + X + 1)$',
-                '$X^4 + X^2 + 1$ est irréductible dans $\\mathbb{R}[X]$',
-                '$(X^2 + 1)^2$',
-                '$(X - 1)(X + 1)(X^2 + X + 1)$',
-              ],
+                'Le polynôme $X^4 + X^2 + 1$ n’a pas de racine réelle, et pourtant il se factorise dans $\\mathbb{R}[X]$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Par complétion du carré : $X^4 + X^2 + 1 = (X^4 + 2X^2 + 1) - X^2 = (X^2 + 1)^2 - X^2 = (X^2 - X + 1)(X^2 + X + 1)$. Chacun des deux facteurs de degré $2$ a un discriminant $\\Delta = 1 - 4 = -3 < 0$, donc ils sont irréductibles dans $\\mathbb{R}[X]$.',
-              hint: 'Écrivez $X^4 + X^2 + 1 = (X^2 + 1)^2 - X^2$ et utilisez $A^2 - B^2 = (A-B)(A+B)$.',
+                '$X^4 + X^2 + 1 = (X^2 + 1)^2 - X^2 = (X^2 - X + 1)(X^2 + X + 1)$. Dans $\\mathbb{R}[X]$, aucun polynôme de degré $\\ge 3$ n’est irréductible.',
             },
           },
           {
@@ -2067,6 +2137,28 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'D’après les formules de Viète, $\\sigma_1 = \\alpha_1 + \\alpha_2 + \\alpha_3 = 4$ et $\\sigma_2 = \\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_2\\alpha_3 = 5$. Donc $\\alpha_1^2 + \\alpha_2^2 + \\alpha_3^2 = \\sigma_1^2 - 2\\sigma_2 = 4^2 - 2 \\times 5 = 16 - 10 = 6$.',
               hint: 'Utilisez $\\alpha_1^2 + \\alpha_2^2 + \\alpha_3^2 = (\\alpha_1+\\alpha_2+\\alpha_3)^2 - 2(\\alpha_1\\alpha_2+\\alpha_1\\alpha_3+\\alpha_2\\alpha_3)$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les racines d’un polynôme',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'srit_l1_sa_c3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque situation à la conclusion.',
+              pairs: [
+                { left: '$P(\\alpha) = 0$ et $P\'(\\alpha) \\neq 0$', right: '$\\alpha$ est une racine simple' },
+                { left: '$P(\\alpha) = P\'(\\alpha) = 0$', right: '$\\alpha$ est une racine au moins double' },
+                { left: '$P$ réel et $P(a + ib) = 0$', right: '$a - ib$ est aussi une racine' },
+                { left: '$P = X^2 - sX + p$', right: 'la somme des racines est $s$, le produit $p$' },
+              ],
+              explanation:
+                'Les dérivées donnent la multiplicité ; les racines complexes d’un polynôme réel vont par paires conjuguées ; les formules de Viète relient racines et coefficients.',
             },
           },
         ],
@@ -2166,19 +2258,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Oublier la partie entière quand $\\deg P = \\deg Q$ est l’erreur n°1 aux examens : par exemple pour $\\frac{X^2}{X^2 - 1}$, la partie entière vaut $E(X) = 1$ (et non $0$).',
             exercise: {
               id: 'srit_l1_sa_c3_p3_s1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la partie entière $E(X)$ de la fraction rationnelle $F(X) = \\dfrac{2X^3 - X^2 + 5}{X^2 - 1}$ ?',
-              options: [
-                '$E(X) = 2X - 1$',
-                '$E(X) = 2X$',
-                '$E(X) = 0$',
-                '$E(X) = 2X + 4$',
-              ],
-              correctAnswerIndex: 0,
+                'La partie entière de $F(X) = \\dfrac{2X^3 - X^2 + 5}{X^2 - 1}$ est ___.',
+              options: ['$2X$', '$0$', '$2X + 4$', '$2X - 1$'],
+              correctAnswerIndex: 3,
               explanation:
                 'On effectue la division euclidienne de $2X^3 - X^2 + 5$ par $X^2 - 1$ : $2X^3 - X^2 + 5 = (2X - 1)(X^2 - 1) + (2X + 4)$ avec $\\deg(2X+4) = 1 < 2$. Le quotient est donc la partie entière $E(X) = 2X - 1$.',
-              hint: 'Effectuez la division euclidienne de $2X^3 - X^2 + 5$ par $X^2 - 1$ et prenez le quotient.',
             },
           },
           {
@@ -2200,14 +2286,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour $F(X) = \\frac{X^2 - 1}{(X - 1)^3}$, le nombre $1$ n’est PAS un pôle d’ordre $3$ : après simplification par $X - 1$, $F(X) = \\frac{X + 1}{(X - 1)^2}$ donc $1$ est un pôle d’ordre $2$ !',
             exercise: {
               id: 'srit_l1_sa_c3_p3_s2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                "Quel est l’ordre de multiplicité du pôle $\\alpha = 3$ pour la fraction rationnelle $F(X) = \\dfrac{X^2 - 9}{(X - 3)^5 (X + 2)}$ ?",
-              options: ["Pôle d’ordre $4$","Pôle d’ordre $5$","Pôle d’ordre $3$","Pôle simple (d’ordre $1$)"],
-              correctAnswerIndex: 0,
+                'Le nombre $3$ est un pôle d’ordre $5$ de la fraction $F(X) = \\dfrac{X^2 - 9}{(X - 3)^5 (X + 2)}$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                "$X^2 - 9 = (X - 3)(X + 3)$ : on simplifie par $X - 3$, d’où $F(X) = \\frac{X + 3}{(X - 3)^4 (X + 2)}$. Comme $3 + 3 = 6 \\neq 0$, $\\alpha = 3$ est un pôle d’ordre $4$.",
-              hint: 'Factorisez d’abord $X^2 - 4 = (X-2)(X+2)$ et simplifiez par $X - 2$.',
+                '$X^2 - 9 = (X - 3)(X + 3)$ : on simplifie par $X - 3$, d’où $F(X) = \\frac{X + 3}{(X - 3)^4 (X + 2)}$. Comme $3 + 3 = 6 \\neq 0$, $\\alpha = 3$ est un pôle d’ordre $4$.',
             },
           },
           {
@@ -2229,19 +2314,13 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La formule $a_1 = \\frac{P(\\alpha)}{Q\'(\\alpha)}$ est magique quand $Q(X) = X^n - 1$ ou $X^n + 1$ car $Q\'(X) = n X^{n-1}$ est immédiat !',
             exercise: {
               id: 'srit_l1_sa_c3_p3_s3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la décomposition en éléments simples de $F(X) = \\dfrac{X + 5}{(X - 1)(X + 2)}$ dans $\\mathbb{R}(X)$, soit $F(X) = \\dfrac{a}{X - 1} + \\dfrac{b}{X + 2}$, que valent $a$ et $b$ ?',
-              options: [
-                '$a = 2$ et $b = -1$',
-                '$a = 2$ et $b = 1$',
-                '$a = -2$ et $b = 3$',
-                '$a = 1$ et $b = -1$',
-              ],
-              correctAnswerIndex: 0,
+                'On écrit $\\dfrac{X + 5}{(X - 1)(X + 2)} = \\dfrac{a}{X - 1} + \\dfrac{b}{X + 2}$. Le coefficient $a$ vaut ___.',
+              options: ['$-1$', '$1$', '$2$', '$6$'],
+              correctAnswerIndex: 2,
               explanation:
-                'Par la méthode du cache : en multipliant par $X - 1$ et en posant $X = 1$, on a $a = \\frac{1 + 5}{1 + 2} = \\frac{6}{3} = 2$. En multipliant par $X + 2$ et en posant $X = -2$, on a $b = \\frac{-2 + 5}{-2 - 1} = \\frac{3}{-3} = -1$.',
-              hint: 'Utilisez la méthode du cache en $X = 1$ pour $a$, puis en $X = -2$ pour $b$.',
+                'Méthode du cache : on multiplie par $X - 1$, puis on pose $X = 1$, d’où $a = \\dfrac{1 + 5}{1 + 2} = 2$. De même, avec $X = -2$, $b = \\dfrac{-2 + 5}{-2 - 1} = -1$.',
             },
           },
           {
@@ -2344,6 +2423,28 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Posons $Y = X - 1$, soit $X = Y + 1$. Le numérateur devient $(Y + 1)^2 + 1 = Y^2 + 2Y + 2$. En divisant par $Y^3 = (X - 1)^3$, on obtient immédiatement $\\frac{Y^2 + 2Y + 2}{Y^3} = \\frac{1}{Y} + \\frac{2}{Y^2} + \\frac{2}{Y^3} = \\frac{1}{X - 1} + \\frac{2}{(X - 1)^2} + \\frac{2}{(X - 1)^3}$.',
               hint: 'Posez $Y = X - 1$ (donc $X = Y + 1$), développez $(Y + 1)^2 + 1$ et divisez par $Y^3$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la décomposition en éléments simples',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'srit_l1_sa_c3_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque facteur du dénominateur (fraction irréductible, dans $\\mathbb{R}(X)$) aux termes qu’il donne.',
+              pairs: [
+                { left: '$X - 3$', right: '$\\dfrac{a}{X - 3}$' },
+                { left: '$(X - 3)^2$', right: '$\\dfrac{a}{X - 3} + \\dfrac{b}{(X - 3)^2}$' },
+                { left: '$X^2 + 1$', right: '$\\dfrac{cX + d}{X^2 + 1}$' },
+                { left: '$X^2 - 9$', right: '$\\dfrac{a}{X - 3} + \\dfrac{b}{X + 3}$' },
+              ],
+              explanation:
+                'Un pôle multiple donne un terme par puissance ; un facteur du second degré sans racine réelle donne un numérateur $cX + d$ ; $X^2 - 9 = (X - 3)(X + 3)$ donne deux pôles simples.',
             },
           },
         ],

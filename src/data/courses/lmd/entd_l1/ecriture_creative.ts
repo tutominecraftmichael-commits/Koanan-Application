@@ -61,18 +61,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avant de rédiger la première phrase, esquissez toujours 3 blocs : Point de départ du lecteur → Tension vécue → Transformation promise.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle conception caractérise le mieux l’écriture créative dans un contexte professionnel numérique ?',
-              options: [
-                'Attendre passivement une inspiration artistique sans aucun plan préalable',
-                'Une architecture structurée (empathie, storyboard, accroche) visant à créer une véritable expérience utilisateur (UX)',
-                'La rédaction exclusive de poèmes en vers classiques pour les rapports annuels',
-                'L’accumulation maximale de jargon technique pour impressionner le lecteur',
-              ],
+                'Pour bien écrire dans un cadre professionnel, il faut attendre l’inspiration.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'En communication digitale, l’écriture créative est une ingénierie du sens : elle organise l’émotion et la logique comme un storyboard pour guider l’utilisateur sans friction.',
+                'L’écriture créative se **construit** : on pense au lecteur, on organise ses idées, on soigne l’accroche. Un texte réussi est surtout un texte bien préparé.',
             },
           },
           {
@@ -118,18 +113,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La non-fiction créative ne déforme jamais les faits : elle change la mise en scène des faits réels pour les rendre vivants et mémorables.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lequel de ces livrables professionnels relève directement de la « non-fiction créative » ?',
-              options: [
-                'Une nouvelle fantastique se déroulant sur Mars en 2450',
-                'Une étude de cas réelle racontant la transformation digitale d’une PME avec scènes vécues et données vérifiées',
-                'Une liste brute de 200 références produits sans aucune phrase rédigée',
-                'Un sonnet poétique abstrait sans rapport avec la réalité',
-              ],
-              correctAnswerIndex: 1,
+                'Raconter l’histoire vraie d’une petite entreprise avec des scènes vivantes et des chiffres vérifiés, c’est de la ___.',
+              options: ['fiction', 'publicité mensongère', 'non-fiction créative', 'poésie'],
+              correctAnswerIndex: 2,
               explanation:
-                'La non-fiction créative applique les outils narratifs et sensoriels (scènes, tension, résolution) à des événements et chiffres authentiques.',
+                'On emprunte les outils du roman (scènes, tension, dialogues), mais les faits restent tous vrais.',
             },
           },
           {
@@ -198,18 +188,35 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Supprimez systématiquement les intros clichés générées par l’IA (« À l’ère du numérique… ») et démarrez directement par le fait ou la scène concrète.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle valeur ajoutée indispensable le rédacteur humain doit-il apporter lorsqu’il utilise une IA générative en communication ?',
-              options: [
-                'Allonger artificiellement le texte avec des répétitions génériques',
-                'Publier le premier jet brut sans le relire pour gagner du temps',
-                'Humaniser le texte par l’ancrage réel, l’empathie, le détail sensoriel et une voix éditoriale singulière',
-                'Remplacer tous les noms propres par des numéros de série',
-              ],
-              correctAnswerIndex: 2,
+                'Un texte écrit par une IA doit être relu par un humain, qui y ajoute surtout ___.',
+              options: ['plus d’adjectifs', 'des phrases plus longues', 'du vocabulaire rare', 'du vécu et une voix personnelle'],
+              correctAnswerIndex: 3,
               explanation:
-                'Une IA simule la moyenne statistique des textes existants ; seul l’humain garantit la vérité du vécu, le ton juste et l’impact émotionnel.',
+                'Une IA écrit un texte moyen, qui ressemble à beaucoup d’autres. Les exemples réels et le ton juste viennent de l’auteur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Posture professionnelle',
+            stepTitle: 'Retenir : les piliers de l’écriture créative',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque pilier à ce qu’il apporte.',
+              pairs: [
+                { left: 'Originalité', right: 'un regard nouveau sur le sujet' },
+                { left: 'Narration', right: 'une histoire qui avance' },
+                { left: 'Esthétique du langage', right: 'des images, un rythme, des sensations' },
+                { left: 'Structure', right: 'un chemin clair, comme un storyboard' },
+              ],
+              explanation:
+                'Sur un téléphone, on lit vite : phrases courtes, intertitres clairs et idée principale dès le début.',
             },
           },
         ],
@@ -291,18 +298,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce radicale : passez la police en gris clair ou coupez la touche Retour arrière pendant 5 minutes pour forcer votre Auteur à avancer.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle erreur de processus provoque le plus souvent le blocage dès la première phrase ?',
-              options: [
-                'Faire travailler le cerveau de « Monteur » (critique) en même temps que le cerveau d’« Auteur » (créateur)',
-                'Utiliser un brouillon papier avant de passer à l’ordinateur',
-                'Définir son lecteur cible avant de commencer à écrire',
-                'Relire et corriger son texte uniquement après avoir terminé le premier jet',
-              ],
-              correctAnswerIndex: 0,
+                'Au moment d’écrire le premier jet, il faut faire taire ___ , qui critique tout.',
+              options: ['l’Auteur', 'le lecteur', 'le Mentor', 'le Monteur'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le conflit simultané entre création (Auteur) et jugement (Monteur) déclenche une auto-censure immédiate qui paralyse l’écriture.',
+                'L’Auteur crée, le Monteur corrige. S’ils travaillent en même temps, on efface chaque phrase avant de l’avoir finie.',
             },
           },
           {
@@ -317,18 +319,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La qualité d’un texte final dépend moins de ce que vous ajoutez que de ce que vous osez couper lors du dérushage.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'En écriture créative professionnelle, en quoi consiste l’étape du « dérushage » ?',
-              options: [
-                'À publier intégralement ses notes brutes sans aucune coupe',
-                'À trier un premier jet abondant pour sélectionner les idées et formulations les plus percutantes avant le montage final',
-                'À effacer tout son document pour repartir de zéro chaque heure',
-                'À traduire son brouillon mot à mot dans une autre langue',
-              ],
+                'Le dérushage consiste à publier tout le premier jet, sans rien enlever.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Comme au montage vidéo, le dérushage isole les meilleures « prises » textuelles au milieu du flux brut.',
+                'C’est un **tri**, comme au montage d’une vidéo : on garde les meilleures idées et les meilleures phrases, et on laisse le reste.',
             },
           },
           {
@@ -369,18 +366,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Trop d’idées sans structure = surcharge cognitive (remède : Schéma Narratif). Peur de l’outil = pression technique (remède : papier et stylo).',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un étudiant déborde de 20 idées brillantes mais n’arrive pas à aligner trois phrases cohérentes car il part dans tous les sens. Quel est son blocage et son remède ?',
-              options: [
-                'Blocage : manque d’idées | Remède : lire un dictionnaire entier',
-                'Blocage : surcharge cognitive et manque de structure | Remède : organiser ses idées avec un Schéma Narratif',
-                'Blocage : maîtrise excessive du HTML | Remède : supprimer toute ponctuation',
-                'Blocage : absence de clavier | Remède : fermer le projet',
-              ],
+                'Un étudiant a trop d’idées et part dans tous les sens. Il doit d’abord ___.',
+              options: ['chercher d’autres idées', 'organiser ses idées', 'changer de sujet', 'écrire plus vite'],
               correctAnswerIndex: 1,
               explanation:
-                'La surcharge cognitive vient d’idées non canalisées ; le Schéma Narratif sert de squelette structurant exactement comme les balises HTML d’une page.',
+                'C’est la surcharge cognitive. Un plan simple, comme le schéma narratif, donne une place à chaque idée.',
             },
           },
           {
@@ -477,6 +469,28 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Passer au papier neutralise la pression de l’outil, et le jet brut sans correction court-circuite le perfectionnisme.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Processus itératif',
+            stepTitle: 'Retenir : blocages de la page blanche',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque blocage à son remède.',
+              pairs: [
+                { left: 'Perfectionnisme', right: 'écrire cinq minutes sans rien corriger' },
+                { left: 'On ne sait pas à qui on parle', right: 'décrire un lecteur précis' },
+                { left: 'Trop d’idées à la fois', right: 'faire un plan avant d’écrire' },
+                { left: 'Peur d’un nouveau format', right: 'commencer sur papier' },
+              ],
+              explanation:
+                'Deux blocages peuvent arriver ensemble : on combine alors les deux remèdes.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -514,18 +528,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pendant le Freewriting, la main ne s’arrête jamais : si le fil casse, écrivez ce que vous ressentez jusqu’à ce que la prochaine idée surgisse.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel mécanisme psychologique l’écriture automatique (Freewriting) vise-t-elle précisément à neutraliser pendant 5 à 10 minutes ?',
-              options: [
-                'L’inspiration créative et l’empathie envers le lecteur',
-                'Le censeur interne (éditeur critique) qui juge chaque idée avant même qu’elle soit écrite',
-                'La capacité de taper plus de trente mots à la minute',
-                'La compréhension de la grammaire française lors de la relecture finale',
-              ],
+                'Pendant l’écriture automatique, la règle principale est de ne jamais ___.',
+              options: ['écrire à la main', 's’arrêter ni corriger', 'parler de soi', 'finir ses phrases'],
               correctAnswerIndex: 1,
               explanation:
-                'En interdisant toute pause et toute correction durant 5 à 10 minutes, le Freewriting court-circuite l’auto-censure et fait émerger la matière brute.',
+                'On écrit de cinq à dix minutes sans s’arrêter. Le but est de faire taire la petite voix qui juge.',
             },
           },
           {
@@ -540,18 +549,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Quand vous manquez d’idées sur un sujet banal, imposez-vous une règle folle : « Résumer le projet sans utiliser le mot digital, numérique ni solution ».',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel est le postulat paradoxal au cœur des méthodes oulipiennes (Oulipo) ?',
-              options: [
-                'Plus un auteur a de contraintes formelles, moins il peut être original',
-                'Trop de liberté tue la créativité ; s’imposer des règles strictes force le cerveau à trouver des chemins originaux',
-                'Seuls les textes sans aucune limite de format peuvent captiver sur les réseaux sociaux',
-                'L’écriture créative exige de supprimer toute règle linguistique',
-              ],
-              correctAnswerIndex: 1,
+                'Pour les auteurs de l’Oulipo, une règle stricte peut aider à être créatif.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La contrainte bloque les automatismes paresseux et oblige l’esprit à inventer des formulations inédites et concises.',
+                'Une contrainte oblige à quitter les phrases toutes faites et à chercher des solutions nouvelles.',
             },
           },
           {
@@ -564,18 +568,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Deux jeux oulipiens classiques entraînent efficacement la souplesse verbale des communicants.\n• **L’Acrostiche** : les initiales de chaque ligne ou phrase forment verticalement un mot clé (ex. D-I-G-I-T-A-L pour structurer un manifeste).\n• **Le Lipogramme** : rédiger un paragraphe entier en s’interdisant une lettre donnée (souvent la lettre « e », la plus fréquente du français).\nExemple : écrire une publicité de 4 phrases sans la lettre « e » oblige à renouveler complètement son vocabulaire habituel.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un rédacteur écrit un texte de 5 lignes dont les premières lettres lues verticalement forment le mot « FUTUR ». Quelle contrainte oulipienne utilise-t-il ?',
-              options: [
-                'Le lipogramme',
-                'La méthode S+7',
-                'L’acrostiche',
-                'L’écriture automatique sans ponctuation',
-              ],
-              correctAnswerIndex: 2,
+                'Un texte écrit sans jamais utiliser la lettre « e » est un ___.',
+              options: ['lipogramme', 'acrostiche', 'palindrome', 'slogan'],
+              correctAnswerIndex: 0,
               explanation:
-                'Dans un acrostiche, les lettres initiales des lignes successives composent un mot ou un message vertical.',
+                'Un **lipogramme** interdit une lettre. Dans un **acrostiche**, les premières lettres des lignes forment un mot.',
             },
           },
           {
@@ -659,6 +658,28 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Une limite spatiale stricte force à aller à l’essentiel, à choisir des verbes forts et à accrocher l’attention immédiatement.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Lâcher-prise',
+            stepTitle: 'Retenir : jeux d’écriture',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque exercice à sa règle.',
+              pairs: [
+                { left: 'Freewriting', right: 'écrire sans s’arrêter pendant quelques minutes' },
+                { left: 'Méthode S+7', right: 'remplacer chaque nom par le 7e suivant du dictionnaire' },
+                { left: 'Acrostiche', right: 'les premières lettres des lignes forment un mot' },
+                { left: 'Limite de 3 lignes', right: 'dire l’essentiel en très peu de mots' },
+              ],
+              explanation:
+                'Une notification ou un titre court impose le même effort : chaque mot doit être utile.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -696,18 +717,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Bloqué devant une fiche produit ? Prenez une photo du client réel en situation et écrivez 5 phrases sur ce qu’il pensait 10 minutes avant la photo.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment l’exercice créatif d’analyse d’image exploite-t-il la notion de « hors champ » ?',
-              options: [
-                'En recadrant l’image jusqu’à la rendre illisible',
-                'En imaginant et en racontant ce qui se joue autour du cadre (avant, après, émotions et enjeux non photographiés)',
-                'En se limitant strictement à nommer les couleurs dominantes du cliché',
-                'En supprimant toute référence aux personnages présents',
-              ],
-              correctAnswerIndex: 1,
+                'Sur une photo de marché, imaginer ce que la vendeuse a vécu avant d’arriver, c’est explorer ___.',
+              options: ['le hors champ', 'le premier plan', 'la légende', 'le cadrage'],
+              correctAnswerIndex: 0,
               explanation:
-                'Explorer le hors-champ réveille l’empathie et fournit une intrigue narrative là où la description littérale resterait plate.',
+                'Le hors champ est tout ce que la photo ne montre pas : l’avant, l’après, ce qui se passe à côté.',
             },
           },
           {
@@ -725,18 +741,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p4_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon le modèle Hook appliqué à la communication écrite, quelle est la fonction première du « Trigger » (Déclencheur) ?',
-              options: [
-                'Citer les mentions légales en bas de page',
-                'Piquer immédiatement la curiosité du lecteur dès la première seconde pour stopper son défilement',
-                'Remplacer la conclusion d’un dossier technique',
-                'Allonger artificiellement l’introduction historique sur trois paragraphes',
-              ],
-              correctAnswerIndex: 1,
+                'La première phrase qui arrête le lecteur et éveille sa curiosité s’appelle le ___.',
+              options: ['pont', 'bilan', 'filigrane', 'déclencheur'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le Trigger capte l’attention dans un flux saturé et déclenche le passage à l’action (poursuivre la lecture).',
+                'En anglais : *trigger*. Il peut être un chiffre surprenant, une question vécue ou une situation étonnante.',
             },
           },
           {
@@ -777,18 +788,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La récompense du texte doit toujours être à la hauteur du Trigger d’ouverture, sinon la crédibilité (Ethos) s’effondre.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch1_p4_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Qu’est-ce qui distingue fondamentalement une accroche « Hook » professionnelle d’un simple « clickbait » (piège à clics) ?',
-              options: [
-                'Le clickbait utilise toujours moins de cinq mots',
-                'Le Hook professionnel tient rigoureusement sa promesse en offrant une vraie récompense informative ou émotionnelle dans la suite du texte',
-                'Le Hook professionnel interdit tout chiffre dans le titre',
-                'Il n’existe aucune différence entre les deux pratiques',
-              ],
+                'Une bonne accroche peut promettre plus que ce que l’article contient.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La rétention durable repose sur la promesse tenue : le clickbait attire une fois et trahit ; le Hook fidélise par la valeur livrée.',
+                'Cela, c’est un **piège à clics** : le lecteur se sent trompé et ne revient pas. Une bonne accroche tient sa promesse.',
             },
           },
           {
@@ -839,6 +845,28 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'L’investissement consolide l’attachement du lecteur au message ou à la marque par un geste concret simple et volontaire.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Stimuli visuels',
+            stepTitle: 'Retenir : modèle Hook',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch1_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque étape à son rôle dans un texte.',
+              pairs: [
+                { left: 'Déclencheur', right: 'arrêter le lecteur' },
+                { left: 'Action', right: 'lui donner envie de continuer' },
+                { left: 'Récompense', right: 'lui apporter une vraie information ou une émotion' },
+                { left: 'Investissement', right: 'l’inviter à commenter, enregistrer ou partager' },
+              ],
+              explanation:
+                'La deuxième phrase est très importante : elle prolonge la curiosité au lieu de la casser.',
             },
           },
         ],
@@ -895,18 +923,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avant de rédiger un e-mail ou une page web, inscrivez le prénom de votre Persona en haut de votre brouillon (« Pour Awa, gérante à Adjamé ») : votre ton deviendra instantanément plus naturel.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi une fiche uniquement démographique (« Hommes 25–45 ans, urbains ») est-elle insuffisante pour guider la rédaction d’une campagne digitale ?',
-              options: [
-                'Parce qu’elle donne trop d’informations sur les émotions du lecteur',
-                'Parce qu’elle ignore les douleurs, motivations profondes, objections et habitudes de langage qui déclenchent réellement l’adhésion',
-                'Parce que les réseaux sociaux interdisent de connaître l’âge du public',
-                'Parce que le Persona ne sert qu’en comptabilité',
-              ],
-              correctAnswerIndex: 1,
+                '« Femmes de 25 à 40 ans, en ville » ne suffit pas pour bien écrire à un public.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Seules les dimensions émotionnelle (douleurs, désirs) et cognitive (vocabulaire, freins, contexte) permettent au rédacteur de choisir le bon angle et les bons mots.',
+                'Cette fiche ne dit rien de leurs problèmes, de leurs envies ni de leurs mots. Un bon **Persona** décrit aussi ce qui les inquiète et ce qui les motive.',
             },
           },
           {
@@ -921,18 +944,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Plus vous décrivez la douleur de votre Persona avec ses propres mots, plus il aura le sentiment immédiat que votre solution a été conçue pour lui.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une Carte d’empathie appliquée à la communication digitale, que désigne précisément un « Pain Point » (point de douleur) ?',
-              options: [
-                'Le prix maximal qu’une marque aimerait facturer',
-                'Une frustration, un obstacle ou un problème concret que vit le Persona au quotidien et que le message doit adresser',
-                'Une faute d’orthographe dans un slogan',
-                'La couleur principale du logo d’entreprise',
-              ],
+                '« Je perds une heure par jour à refaire mes comptes à la main » est, pour un commerçant, un ___.',
+              options: ['bénéfice', 'point de douleur', 'slogan', 'canal'],
               correctAnswerIndex: 1,
               explanation:
-                'Le Pain Point est la friction réelle (perte de temps, complexité, stress, coût caché) qui rend le Persona attentif à une solution.',
+                'C’est un problème concret de tous les jours. Le message part de ce problème pour montrer la solution.',
             },
           },
           {
@@ -978,18 +996,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La persuasion n’est jamais centrée sur l’émetteur (la marque) mais sur le récepteur (l’utilisateur) : traduisez toute fonctionnalité en bénéfice vécu.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Laquelle de ces phrases applique le mieux la traduction d’une caractéristique technique en bénéfice utilisateur centré sur le Persona ?',
-              options: [
-                '« Notre nouvelle architecture API v3.2 dispose de 14 endpoints REST optimisés. »',
-                '« Encaissez vos clients en 3 secondes chrono sans jamais bloquer la file à la caisse. »',
-                '« Notre serveur fonctionne sous Linux avec 64 Go de mémoire vive. »',
-                '« Nous utilisons un protocole de routage asynchrone multi-threads. »',
-              ],
-              correctAnswerIndex: 1,
+                '« Batterie de 5 000 mAh » est une caractéristique. « ___ » est le bénéfice pour l’utilisateur.',
+              options: ['Deux jours sans recharger', 'Batterie au lithium', 'Capacité de 5 Ah', 'Modèle de cette année'],
+              correctAnswerIndex: 0,
               explanation:
-                'Cette formulation traduit la performance technique en gain concret, immédiat et émotionnellement parlant pour le commerçant.',
+                'Le bénéfice répond à la question « Qu’est-ce que cela change pour moi ? ».',
             },
           },
           {
@@ -1044,6 +1057,28 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'L’aération visuelle s’adapte à la morphologie des écrans mobiles et facilite le balayage oculaire rapide.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Empathie cible',
+            stepTitle: 'Retenir : écrire pour un Persona',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la bonne approche.',
+              pairs: [
+                { left: 'Le lecteur ignore qu’il a un problème', right: 'partir d’un signe qu’il connaît' },
+                { left: 'Le lecteur lit dans le bus, sur son téléphone', right: 'paragraphes courts et mots-clés' },
+                { left: 'Le texte dit trop souvent « nous »', right: 'parler davantage de « vous »' },
+                { left: 'Le lecteur ne connaît pas le métier', right: 'expliquer sans jargon' },
+              ],
+              explanation:
+                'Relis ton texte en te mettant à la place d’une seule personne, bien précise.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -1081,18 +1116,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une marque cohérente garde sa Voix mais adapte toujours son Ton au contexte émotionnel du lecteur (surtout en SAV ou en situation de crise).',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une fintech habituellement dynamique et décalée sur Instagram subit une coupure de paiement de 2 heures. Quelle attitude éditoriale correspond à une gestion professionnelle du Tone of Voice ?',
-              options: [
-                'Faire des blagues ironiques sur les clients qui ne peuvent pas payer',
-                'Garder sa clarté de voix mais passer immédiatement à un ton empathique, transparent et orienté solution',
-                'Ne rien publier pendant une semaine',
-                'Copier-coller les conditions générales de vente en réponse aux plaintes',
-              ],
+                'Une marque drôle doit rester drôle, même quand ses clients ont un grave problème.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le ton doit s’ajuster à l’état émotionnel du client : face à un incident financier, l’humour déplacé irrite, tandis que la transparence empathique préserve la confiance.',
+                'La **voix** de la marque ne change pas, mais le **ton** s’adapte. Pendant une panne de paiement, on est clair, compréhensif et utile.',
             },
           },
           {
@@ -1148,18 +1178,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne faites jamais de copier-coller brutal entre plateformes : déclinez votre idée mère en respectant le tempo et le registre natifs de chaque canal.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous devez diffuser le lancement d’une nouvelle fonctionnalité sur LinkedIn et sur WhatsApp Business. Quelle adaptation est la plus pertinente ?',
-              options: [
-                'Envoyer sur WhatsApp un communiqué de presse de 800 mots identique à LinkedIn',
-                'Sur LinkedIn, raconter le problème résolu et l’impact métier avec une accroche forte ; sur WhatsApp, envoyer un message de 3 lignes direct, chaleureux et orienté bénéfice immédiat',
-                'Écrire en langage SMS codé sur LinkedIn et en jargon juridique sur WhatsApp',
-                'Supprimer l’appel à l’action sur les deux canaux',
-              ],
+                'Pour annoncer une nouveauté sur WhatsApp, le format le plus adapté est ___.',
+              options: ['un article de deux pages', 'un message court et direct', 'un communiqué officiel', 'un tableau de chiffres'],
               correctAnswerIndex: 1,
               explanation:
-                'Chaque canal répond à une posture de lecture spécifique : réflexion professionnelle sur LinkedIn, utilité instantanée et proximité sur WhatsApp.',
+                'Chaque canal a son usage : court et chaleureux sur WhatsApp, plus développé et professionnel sur LinkedIn.',
             },
           },
           {
@@ -1174,18 +1199,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Relisez les messages d’erreur de votre application ou site : s’ils ressemblent à des codes robots, c’est le premier endroit où l’écriture créative peut améliorer l’expérience utilisateur.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lequel de ces messages d’erreur dans un formulaire de paiement illustre le mieux un UX Writing clair et empathique ?',
-              options: [
-                '« FATAL ERROR 503 : INPUT REJECTED »',
-                '« Vous avez encore fait une erreur de saisie ! »',
-                '« Oups, ce numéro semble incomplet (10 chiffres attendus). Corrigez-le pour finaliser votre commande. »',
-                '« Champ invalide. »',
-              ],
-              correctAnswerIndex: 2,
+                'Le meilleur message d’erreur est : « Il manque un chiffre à votre numéro. ___ »',
+              options: ['Vérifiez-le, puis réessayez.', 'Erreur 503.', 'Champ invalide.', 'Vous vous êtes trompé.'],
+              correctAnswerIndex: 0,
               explanation:
-                'Un bon message d’erreur ne culpabilise jamais l’utilisateur : il explique clairement ce qui manque et indique exactement comment résoudre le problème.',
+                'Un bon message explique ce qui ne va pas et dit quoi faire, sans accuser l’utilisateur.',
             },
           },
           {
@@ -1236,6 +1256,28 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La ligne éditoriale aligne tous les rédacteurs et canaux autour d’une identité reconnaissable et d’objectifs clairs.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Identité éditoriale',
+            stepTitle: 'Retenir : identité de marque',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Voix de marque', right: 'la personnalité, toujours la même' },
+                { left: 'Ton', right: 'l’humeur, qui change selon la situation' },
+                { left: 'Micro-copie', right: 'les petits textes des boutons et des formulaires' },
+                { left: 'Ligne éditoriale', right: 'les thèmes et les règles d’écriture de la marque' },
+              ],
+              explanation:
+                'Une règle utile s’écrit avec des limites : « chaleureux, mais jamais familier ».',
             },
           },
         ],
@@ -1326,18 +1368,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En transformation digitale, on convainc un DSI avec des protocoles et du ROI, mais on persuade les équipes d’adopter l’outil en leur montrant comment il réduit leur stress quotidien.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle différence fondamentale distingue « Convaincre » de « Persuader » en communication professionnelle ?',
-              options: [
-                'Convaincre vise l’intellect par des preuves rationnelles (adhésion froide), tandis que persuader mobilise aussi l’émotion et l’imaginaire pour déclencher l’action (adhésion chaude)',
-                'Persuader interdit totalement l’usage de faits réels',
-                'Convaincre s’utilise uniquement en publicité et persuader uniquement en comptabilité',
-                'Les deux termes sont strictement synonymes sans aucune nuance',
-              ],
-              correctAnswerIndex: 0,
+                'Convaincre fait appel à la raison ; ___ fait aussi appel aux émotions pour pousser à agir.',
+              options: ['informer', 'décrire', 'persuader', 'résumer'],
+              correctAnswerIndex: 2,
               explanation:
-                'Convaincre prouve rationnellement une vérité (Logos) ; persuader donne envie de passer à l’action en touchant la volonté et les émotions (Pathos + Logos).',
+                'On convainc avec des preuves et de la logique. On persuade en touchant aussi les envies et l’imagination.',
             },
           },
           {
@@ -1404,18 +1441,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Écrivez toujours 5 variantes d’accroche (ou d’objet d’e-mail) avant de choisir la meilleure : la 1re idée est rarement la plus percutante !',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle technique d’accroche consiste à démarrer le texte directement au milieu d’une scène concrète (« Il est 22h15, la barre de chargement reste figée à 99 %… ») sans préambule général ?',
-              options: [
-                'L’introduction administrative',
-                'L’ouverture « in medias res » (au cœur de l’action)',
-                'La conclusion analytique',
-                'La note de bas de page',
-              ],
+                'Commencer un texte au milieu d’une scène (« 6 h du matin, la file fait déjà cent mètres… ») s’appelle une ouverture ___.',
+              options: ['administrative', 'in medias res', 'chronologique', 'neutre'],
               correctAnswerIndex: 1,
               explanation:
-                'Démarrer *in medias res* immerge instantanément le lecteur dans une scène visuelle et crée une curiosité immédiate.',
+                'Cette expression latine veut dire « au milieu des choses ». Le lecteur est plongé dans l’action et veut comprendre.',
             },
           },
           {
@@ -1456,18 +1488,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Lors de la phase « monteur », traquez les verbes « faire », « être » et les noms en « -tion » (« procéder à l’optimisation » → « optimiser ») : votre texte gagnera immédiatement 30 % de punch.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch2_p3_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces reformulations élimine la lourdeur nominale et passive pour offrir un style actif et percutant ?',
-              options: [
-                '« Il est procédé à la sécurisation de vos transactions par notre système. »',
-                '« Notre système sécurise instantanément chacune de vos transactions. »',
-                '« Une sécurisation transactionnelle est en cours de mise en œuvre. »',
-                '« Des actions de sécurité sont faites au niveau des transactions. »',
-              ],
-              correctAnswerIndex: 1,
+                '« Nous avons livré les colis » est plus vivant que « Il a été procédé à la livraison des colis ».',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Sujet clair + verbe d’action fort à la voix active (« sécurise ») = phrase plus courte, plus fluide et plus crédible.',
+                'La première phrase est à la **voix active** : un sujet clair, un verbe d’action. Elle est plus courte et plus facile à lire.',
             },
           },
           {
@@ -1494,6 +1521,28 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La symétrie courte (« Moins de… / Plus de… ») crée un contraste immédiat, musical et facile à retenir.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Matrice d’intention',
+            stepTitle: 'Retenir : triptyque d’Aristote',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son exemple.',
+              pairs: [
+                { left: 'Ethos', right: '« Notre équipe répare des téléphones depuis dix ans. »' },
+                { left: 'Logos', right: '« 9 pannes sur 10 sont réparées en une heure. »' },
+                { left: 'Pathos', right: '« Retrouvez enfin les photos de vos enfants. »' },
+                { left: 'Manipulation', right: '« Achetez maintenant ou vous le regretterez toujours ! »' },
+              ],
+              explanation:
+                'Ethos : la confiance. Logos : la logique et les preuves. Pathos : l’émotion. Ensemble, ils persuadent sans tromper.',
             },
           },
         ],
@@ -1598,18 +1647,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sans Élément perturbateur clairement nommé, votre texte n’a aucune tension dramatique et ressemble à une brochure institutionnelle oubliable.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le schéma narratif quinaire appliqué au Storytelling d’entreprise, quel rôle joue l’« Élément perturbateur » ?',
-              options: [
-                'Présenter le bilan comptable final de l’entreprise',
-                'Introduire le problème concret ou le point de friction (ex. 68 % d’abandon de panier) qui brise l’équilibre initial et crée la tension',
-                'Remercier l’auditoire à la fin de la présentation',
-                'Lister l’adresse postale du siège social',
-              ],
-              correctAnswerIndex: 1,
+                'Dans une histoire, l’événement qui casse l’équilibre du début est ___.',
+              options: ['la situation finale', 'la résolution', 'l’élément perturbateur', 'la situation initiale'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’élément perturbateur crée la brèche dramatique qui capte l’attention et justifie la recherche d’une solution.',
+                'C’est le problème qui fait démarrer le récit. Sans lui, il n’y a rien à résoudre et le lecteur s’ennuie.',
             },
           },
           {
@@ -1624,18 +1668,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le client se réveille chaque matin en étant le héros de sa propre histoire, jamais le spectateur de la vôtre : soyez son Mentor.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Selon le modèle du « Voyage du Héros » adapté à la communication moderne, quel rôle stratégique la marque doit-elle endosser ?',
-              options: [
-                'Le rôle du Héros unique qui éclipse le client',
-                'Le rôle du Mentor qui guide l’utilisateur (le Héros) et lui remet « l’Outil Magique » pour vaincre ses obstacles',
-                'Le rôle de l’antagoniste qui crée les problèmes',
-                'Un rôle totalement absent du récit',
-              ],
+                'Dans une bonne publicité, c’est la marque qui est le héros.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Placer l’utilisateur au centre comme Héros et la marque en Mentor empathique crée une adhésion immédiate et durable.',
+                'Le héros est le **client**. La marque est le mentor : elle le guide et lui donne l’outil qui l’aide à réussir.',
             },
           },
           {
@@ -1676,18 +1715,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une statistique seule informe ; une statistique reliée à un visage humain et à une conséquence concrète persuade.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En quoi consiste le « Data Storytelling » pour un spécialiste de l’économie numérique ?',
-              options: [
-                'Inventer de faux chiffres pour embellir un rapport',
-                'Traduire des données réelles et vérifiées en un récit humain, structuré et mémorable qui éclaire une décision',
-                'Supprimer tous les chiffres d’une présentation professionnelle',
-                'Afficher uniquement des tableaux Excel bruts de 200 lignes',
-              ],
-              correctAnswerIndex: 1,
+                'Transformer des chiffres vrais en une histoire facile à comprendre s’appelle le ___.',
+              options: ['dérushage', 'freewriting', 'data storytelling', 'test A/B'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le Data Storytelling donne du sens et de l’impact émotionnel à des données rigoureusement vraies pour faciliter la compréhension et l’action.',
+                'On ne change pas les chiffres : on montre ce qu’ils veulent dire dans la vie des gens.',
             },
           },
           {
@@ -1764,6 +1798,28 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Le storyboard narratif garantit une progression visuelle et chronologique fluide qui maintient l’attention du début à la fin.',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Architecture narrative',
+            stepTitle: 'Retenir : schéma narratif',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Dans l’histoire d’Awa, qui vend des jus de fruits, associe chaque étape à sa phrase.',
+              pairs: [
+                { left: 'Situation initiale', right: 'Awa vend ses jus à la sortie du lycée.' },
+                { left: 'Élément perturbateur', right: 'Un matin, son frigo tombe en panne.' },
+                { left: 'Péripéties', right: 'Elle cherche de la glace dans tout le quartier.' },
+                { left: 'Résolution', right: 'Un voisin lui loue un congélateur solaire.' },
+              ],
+              explanation:
+                'La cinquième étape est la situation finale : Awa vend maintenant des jus bien frais, même pendant les coupures de courant.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -1801,18 +1857,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Remplacez les adjectifs abstraits (« lent », « moderne », « frustrant », « efficace ») par un geste, un temps précis ou un détail observable.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces phrases applique véritablement le principe « Show, Don’t Tell » (Montrer, ne pas dire) ?',
-              options: [
-                '« Notre application de livraison est très rapide et fiable. »',
-                '« À peine la commande validée, le livreur sonne déjà au portail alors que votre café est encore brûlant. »',
-                '« Les utilisateurs sont généralement satisfaits de notre rapidité. »',
-                '« La performance logistique est excellente. »',
-              ],
+                '« Notre service est très rapide » applique la règle « montrer plutôt que dire ».',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Au lieu d’affirmer « c’est rapide », la phrase montre une scène sensorielle concrète (sonnerie au portail, café encore brûlant) qui fait ressentir la vitesse.',
+                'Cette phrase **dit**, elle ne montre pas. Montrer, ce serait : « Vous raccrochez à peine, le livreur sonne déjà à la porte ».',
             },
           },
           {
@@ -1879,18 +1930,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une bonne métaphore explique en 5 mots ce qu’un paragraphe technique peine à clarifier en 10 lignes.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle figure de style est employée dans la phrase : « Votre tunnel de paiement actuel est une passoire qui laisse filer 68 % de vos clients » ?',
-              options: [
-                'Une comparaison (car il y a le mot « comme »)',
-                'Une métaphore (rapprochement direct sans outil de comparaison entre le tunnel et une passoire)',
-                'Une anaphore',
-                'Un acrostiche',
-              ],
-              correctAnswerIndex: 1,
+                '« Ce marché est une fourmilière » est une ___ : il n’y a pas de mot de comparaison.',
+              options: ['métaphore', 'comparaison', 'anaphore', 'énumération'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’assimilation directe (« est une passoire ») sans terme comparatif (« comme », « semblable à ») caractérise la métaphore.',
+                'Avec « comme une fourmilière », ce serait une comparaison.',
             },
           },
           {
@@ -1905,18 +1951,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’anaphore fonctionne à merveille par série de TROIS (règle de trois) : deux répétitions paraissent inachevées, quatre deviennent lourdes, trois créent un rythme parfait !',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le slogan « Plus vite pour vos clients. Plus simple pour vos équipes. Plus rentable pour votre entreprise. », quelle figure de style crée l’effet de rythme martelé ?',
-              options: [
-                'L’anaphore (répétition de « Plus… » en tête de chaque phrase)',
-                'Le lipogramme',
-                'La méthode S+7',
-                'L’euphémisme',
-              ],
-              correctAnswerIndex: 0,
+                '« Plus simple. Plus sûr. Plus rapide. » répète le même début : c’est une ___.',
+              options: ['métaphore', 'personnification', 'litote', 'anaphore'],
+              correctAnswerIndex: 3,
               explanation:
-                'La reprise identique du début de phrase (« Plus… ») en série ternaire est une anaphore classique très efficace en communication.',
+                'La répétition donne du rythme et aide à retenir le message.',
             },
           },
           {
@@ -1943,6 +1984,28 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Les figures de style doivent clarifier et incarner l’idée ; leur accumulation incohérente brouille le message et affaiblit l’Ethos.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Force du détail',
+            stepTitle: 'Retenir : figures de style',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque phrase à sa figure ou à son procédé.',
+              pairs: [
+                { left: '« L’application respire enfin. »', right: 'personnification' },
+                { left: '« Rapide comme l’éclair »', right: 'comparaison' },
+                { left: '« Ce formulaire est un labyrinthe. »', right: 'métaphore' },
+                { left: '« L’odeur du pain chaud vous guide. »', right: 'détail sensoriel' },
+              ],
+              explanation:
+                'Une seule image claire vaut mieux que trois images qui se contredisent dans la même phrase.',
             },
           },
         ],
@@ -2049,18 +2112,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la phase « Agitation » de PAS, ne soyez pas catastrophiste : décrivez simplement avec justesse le coût quotidien réel du statu quo.',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que signifient les trois lettres de la structure de copywriting « PAS » ?',
-              options: [
-                'Produit — Argent — Signature',
-                'Problème — Agitation — Solution',
-                'Publicité — Affichage — Statistiques',
-                'Plan — Analyse — Synthèse',
-              ],
+                'La structure PAS suit l’ordre : problème, ___ , solution.',
+              options: ['action', 'agitation', 'attention', 'annonce'],
               correctAnswerIndex: 1,
               explanation:
-                'PAS enchaîne l’identification du Problème, l’Agitation de ses conséquences concrètes, puis la présentation libératrice de la Solution.',
+                '« Agiter », c’est montrer ce que le problème coûte vraiment : du temps, de l’argent, du stress. La solution est alors attendue.',
             },
           },
           {
@@ -2127,18 +2185,13 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un bon CTA remplace la notion d’effort (« S’inscrire ») par la notion de récompense (« Accéder à mon cours gratuit »).',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lequel de ces textes de bouton (CTA) est le plus efficace pour une page proposant un guide PDF gratuit sur l’e-commerce ?',
-              options: [
-                '« Soumettre »',
-                '« Cliquer ici »',
-                '« Recevoir mon guide e-commerce gratuit »',
-                '« Valider le formulaire n° 2 »',
-              ],
+                'Sur un bouton, le texte le plus efficace est « ___ ».',
+              options: ['Cliquer ici', 'Valider', 'Recevoir mon guide gratuit', 'Envoyer le formulaire'],
               correctAnswerIndex: 2,
               explanation:
-                'Ce CTA associe un verbe de réception (« Recevoir »), la personnalisation (« mon guide ») et la gratuité, mettant en avant la récompense plutôt que l’effort.',
+                'Le bouton dit ce que la personne va **obtenir**, et non ce qu’elle doit faire techniquement.',
             },
           },
           {
@@ -2179,18 +2232,35 @@ export const ECRITURE_CREATIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne testez jamais 5 changements en même temps dans un test A/B (titre + image + bouton + prix) : si la version B gagne, vous ne saurez pas lequel des 5 éléments a fait la différence !',
             exercise: {
               id: 'lmd_entd_l1_ecriture_creative_ch3_p3_q7',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lors d’un test A/B sur deux versions d’un e-mail marketing visant à identifier le meilleur objet d’e-mail, quelle règle méthodologique est essentielle ?',
-              options: [
-                'Modifier simultanément l’objet, tout le texte, le prix et le bouton dans la version B',
-                'Ne faire varier qu’une seule variable à la fois (ici l’objet) entre deux échantillons comparables afin d’attribuer l’écart de taux d’ouverture avec certitude',
-                'Envoyer la version A à 2 personnes et la version B à 5 000 personnes',
-                'Ne jamais regarder les résultats après l’envoi',
-              ],
+                'Dans un test A/B, on change le titre, l’image et le bouton en même temps.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Isoler une seule variable (l’objet) garantit que la différence de performance mesurée provient bien de cette accroche et non d’un autre changement.',
+                'On ne change qu’**un seul** élément. Sinon, on ne sait pas lequel a fait la différence.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Tunnel persuasif',
+            stepTitle: 'Retenir : modèle AIDA',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_ecriture_creative_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Pour vendre un cours de couture, associe chaque étape à sa phrase.',
+              pairs: [
+                { left: 'Attention', right: '« Et si vous cousiez vos propres tenues ? »' },
+                { left: 'Intérêt', right: '« En six séances, on apprend la robe et la chemise. »' },
+                { left: 'Désir', right: '« Imaginez la fête : tous admirent votre tenue. »' },
+                { left: 'Action', right: '« Réservez votre place. »' },
+              ],
+              explanation:
+                'AIDA convient à un texte qui a le temps de convaincre ; PAS va plus vite quand le problème est déjà connu.',
             },
           },
         ],

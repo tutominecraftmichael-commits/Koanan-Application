@@ -155,14 +155,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p1_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si une fonction $f$ trois fois dérivable en $0$ vérifie $f(x) = 2 - 3x + 5x^2 - 4x^3 + o(x^3)$ au voisinage de $0$, quelle est la valeur de $f^{(3)}(0)$ ?',
-              options: ['$-24$', '$-4$', '$-2/3$', '$24$'],
+                'Si $f(x) = 2 - 3x + 5x^2 - 4x^3 + o(x^3)$ en $0$, avec $f$ trois fois dérivable en $0$, alors $f^{(3)}(0)$ vaut ___.',
+              options: ['$-24$', '$-4$', '$-12$', '$24$'],
               correctAnswerIndex: 0,
               explanation:
                 'D’après l’unicité du développement de Taylor-Young, le coefficient de $x^3$ est $\\frac{f^{(3)}(0)}{3!} = \\frac{f^{(3)}(0)}{6} = -4$, d’où $f^{(3)}(0) = -4 \\times 6 = -24$.',
-              hint: 'Identifiez le coefficient de $x^3$ avec $\\frac{f^{(3)}(0)}{3!}$ où $3! = 6$.',
             },
           },
           {
@@ -218,19 +217,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si vous avez $\\sqrt{a + x}$ avec $a > 0$, factorisez d’abord par $\\sqrt{a}$ : $\\sqrt{a+x} = \\sqrt{a}\\sqrt{1 + \\frac{x}{a}}$, puis posez $u = \\frac{x}{a} \\to 0$.',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p1_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le développement limité à l’ordre 2 au voisinage de $0$ de $f(x) = \\frac{1}{\\sqrt{1+x}} = (1+x)^{-1/2}$ ?',
-              options: [
-                '$1 - \\frac{1}{2}x + \\frac{3}{8}x^2 + o(x^2)$',
-                '$1 - \\frac{1}{2}x - \\frac{1}{8}x^2 + o(x^2)$',
-                '$1 + \\frac{1}{2}x - \\frac{1}{8}x^2 + o(x^2)$',
-                '$1 - \\frac{1}{2}x + \\frac{1}{4}x^2 + o(x^2)$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans le développement limité de $\\dfrac{1}{(1+x)^4}$ en $0$, le coefficient de $x^2$ est ___.',
+              options: ['$-10$', '$20$', '$10$', '$6$'],
+              correctAnswerIndex: 2,
               explanation:
-                'Avec $\\alpha = -1/2$, le coefficient de $x$ est $-1/2$ et celui de $x^2$ est $\\frac{(-1/2)(-3/2)}{2} = \\frac{3/4}{2} = \\frac{3}{8}$.',
-              hint: 'Calculez $\\frac{\\alpha(\\alpha-1)}{2}$ pour $\\alpha = -\\frac{1}{2}$.',
+                'On utilise $(1+x)^{\\alpha}$ avec $\\alpha = -4$. Le coefficient de $x^2$ est $\\frac{\\alpha(\\alpha - 1)}{2} = \\frac{(-4)(-5)}{2} = 10$.',
             },
           },
           {
@@ -252,19 +245,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un grand classique de partiel SRIT : $\\tan x$ et $\\sin x$ ont le même $DL_2(0)$ égal à $x + o(x^2)$. Il faut pousser au moins à l’ordre 3 pour calculer la limite de $\\frac{\\tan x - \\sin x}{x^3}$.',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p1_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel est le développement limité à l’ordre 3 au voisinage de $0$ de la fonction $f(x) = \\tan x$ ?',
-              options: [
-                '$x + \\frac{x^3}{3} + o(x^3)$',
-                '$x - \\frac{x^3}{3} + o(x^3)$',
-                '$x + \\frac{x^3}{6} + o(x^3)$',
-                '$x - \\frac{x^3}{6} + o(x^3)$',
-              ],
+                'Le développement limité de $\\tan x$ à l’ordre 3 en $0$ est $x + \\dfrac{x^3}{3} + o(x^3)$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Le développement limité à l’ordre 3 en $0$ de $\\tan x$ est $x + \\frac{x^3}{3} + o(x^3)$ (tandis que $x - \\frac{x^3}{3} + o(x^3)$ est celui de $\\arctan x$, et $x - \\frac{x^3}{6} + o(x^3)$ est celui de $\\sin x$).',
-              hint: 'Pour $x > 0$ proche de $0$, on a $\\tan x > x$, donc le terme en $x^3$ est positif de coefficient $1/3$.',
+                'Ne confonds pas : $x - \\frac{x^3}{3} + o(x^3)$ est celui de $\\arctan x$, et $x - \\frac{x^3}{6} + o(x^3)$ est celui de $\\sin x$.',
             },
           },
           {
@@ -299,6 +286,28 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'En posant $h = x - 2 \\to 0$, on a $\\ln(2+h) = \\ln\\left(2\\left(1 + \\frac{h}{2}\\right)\\right) = \\ln 2 + \\ln\\left(1 + \\frac{h}{2}\\right) = \\ln 2 + \\frac{h}{2} - \\frac{1}{2}\\left(\\frac{h}{2}\\right)^2 + o(h^2) = \\ln 2 + \\frac{x-2}{2} - \\frac{(x-2)^2}{8} + o((x-2)^2)$.',
               hint: 'Écrivez $\\ln(x) = \\ln(2 + h) = \\ln(2) + \\ln(1 + h/2)$ avec $h = x - 2$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les développements limités usuels',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque fonction à son développement limité en $0$.',
+              pairs: [
+                { left: '$\\ln(1+x)$', right: '$x - \\frac{x^2}{2} + o(x^2)$' },
+                { left: '$e^x$', right: '$1 + x + \\frac{x^2}{2} + o(x^2)$' },
+                { left: '$\\cos x$', right: '$1 - \\frac{x^2}{2} + o(x^2)$' },
+                { left: '$\\frac{1}{1-x}$', right: '$1 + x + x^2 + o(x^2)$' },
+              ],
+              explanation:
+                '$\\ln(1+x)$ n’a pas de terme constant, car $\\ln 1 = 0$ ; $\\cos$ est paire, donc sans terme en $x$ ; l’exponentielle a des factorielles, $\\frac{1}{1-x}$ n’en a pas.',
             },
           },
         ],
@@ -362,19 +371,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne développez jamais inutilement les termes dont la somme des exposants dépasse l’ordre $n$ demandé : vous gagnerez un temps précieux et éviterez les erreurs de calcul.',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le développement limité à l’ordre 2 au voisinage de $0$ du produit $f(x) = e^x \\ln(1+x)$ ?',
-              options: [
-                '$x + \\frac{x^2}{2} + o(x^2)$',
-                '$x - \\frac{x^2}{2} + o(x^2)$',
-                '$1 + x + \\frac{x^2}{2} + o(x^2)$',
-                '$x + x^2 + o(x^2)$',
-              ],
-              correctAnswerIndex: 0,
+                'Le développement limité à l’ordre 2 en $0$ de $e^x \\ln(1+x)$ est $x$ + ___ + $o(x^2)$.',
+              options: ['$-\\frac{x^2}{2}$', '$x^2$', '$\\frac{3x^2}{2}$', '$\\frac{x^2}{2}$'],
+              correctAnswerIndex: 3,
               explanation:
                 'Comme $\\ln(1+x) = x - \\frac{x^2}{2} + o(x^2)$ commence à l’ordre 1, il suffit d’écrire $e^x = 1 + x + o(x)$. Le produit donne $(1 + x)(x - \\frac{x^2}{2}) + o(x^2) = x - \\frac{x^2}{2} + x^2 + o(x^2) = x + \\frac{x^2}{2} + o(x^2)$.',
-              hint: 'Multipliez $(1 + x + \\dots)$ par $(x - x^2/2 + \\dots)$ et gardez uniquement les degrés $\\le 2$.',
             },
           },
           {
@@ -425,19 +428,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple typique : pour avoir le $DL_2(0)$ de $\\frac{\\sin x}{x}$, comme le dénominateur est de degré $k = 1$, il faut développer $\\sin x$ à l’ordre $2 + 1 = 3$ : $\\frac{x - x^3/6 + o(x^3)}{x} = 1 - \\frac{x^2}{6} + o(x^2)$.',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p2_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quel ordre minimal doit-on développer le numérateur $\\ln(1+x) - x$ pour obtenir le $DL_2(0)$ du quotient $f(x) = \\frac{\\ln(1+x) - x}{x^2}$ ?',
-              options: [
-                'À l’ordre $4$',
-                'À l’ordre $2$',
-                'À l’ordre $3$',
-                'À l’ordre $5$',
-              ],
-              correctAnswerIndex: 0,
+                'Pour obtenir le développement à l’ordre $2$ en $0$ de $\\dfrac{\\ln(1+x) - x}{x^2}$, il faut développer le numérateur à l’ordre ___.',
+              options: ['$2$', '$3$', '$4$', '$5$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Comme on divise par $x^2$ ($k = 2$) et que l’on souhaite un résultat final à l’ordre $n = 2$, il faut un reste en $o(x^{2+2}) = o(x^4)$ au numérateur, donc un développement à l’ordre $4$.',
-              hint: 'Utilisez la règle $n_{\\text{numérateur}} = n_{\\text{final}} + k$ où $k$ est la valuation du dénominateur.',
             },
           },
           {
@@ -532,19 +529,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est la méthode royale pour trouver le $DL_3(0)$ de $\\arcsin x$ ou $\\arccos x$ : développez $(\\arcsin x)\' = (1-x^2)^{-1/2} = 1 + \\frac{x^2}{2} + o(x^2)$, puis primitivez terme à terme !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p2_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Sachant que $(\\arcsin x)\' = (1 - x^2)^{-1/2}$ et $\\arcsin(0) = 0$, quel est le $DL_3(0)$ de $\\arcsin x$ obtenu par intégration ?',
-              options: [
-                '$x + \\frac{x^3}{6} + o(x^3)$',
-                '$x - \\frac{x^3}{6} + o(x^3)$',
-                '$x + \\frac{x^3}{3} + o(x^3)$',
-                '$x - \\frac{x^3}{3} + o(x^3)$',
-              ],
-              correctAnswerIndex: 0,
+                'Comme $(\\arcsin x)\' = (1 - x^2)^{-1/2}$, on obtient $\\arcsin x = x - \\dfrac{x^3}{6} + o(x^3)$ en $0$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'On a $(1 - x^2)^{-1/2} = 1 - \\frac{1}{2}(-x^2) + o(x^2) = 1 + \\frac{x^2}{2} + o(x^2)$. En primitivant terme à terme avec $\\arcsin(0) = 0$, on obtient $\\arcsin x = x + \\frac{x^3}{6} + o(x^3)$.',
-              hint: 'Primitivez $1 + \\frac{x^2}{2} + o(x^2)$ entre $0$ et $x$.',
             },
           },
           {
@@ -574,6 +565,28 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 "$\\frac{\\ln(1+2x)}{x} = \\frac{2x - 2x^2 + o(x^2)}{x} = 2 - 2x + o(x)$. D’où $(1+2x)^{1/x} = e^{2 - 2x + o(x)} = e^2 \\cdot e^{-2x + o(x)} = e^2(1 - 2x) + o(x) = e^2 - 2e^2x + o(x)$.",
               hint: 'Développez $\\ln(1+x)$ à l’ordre 2 pour qu’après division par $x$, l’exposant soit connu à l’ordre 1.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : les opérations sur les DL',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque opération à la règle à appliquer.',
+              pairs: [
+                { left: 'Produit de deux DL', right: 'on développe, puis on garde les termes d’ordre $\\le n$' },
+                { left: 'Quotient $f/g$ avec $g(0) \\neq 0$', right: 'on se ramène à $\\frac{1}{1-u}$ avec $u \\to 0$' },
+                { left: 'Dénominateur qui s’annule comme $x^k$', right: 'on développe $k$ ordres de plus' },
+                { left: 'Intégration d’un DL', right: 'on primitive, puis on ajoute la valeur en $0$' },
+              ],
+              explanation:
+                'On tronque toujours au bon ordre ; une division par $x^k$ fait perdre $k$ ordres ; en intégrant, il ne faut pas oublier la constante $F(0)$.',
             },
           },
         ],
@@ -637,19 +650,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès que vous voyez une soustraction de deux termes qui ont le même équivalent en $0$ (comme $\\tan x - \\sin x$ ou $e^x - 1 - x$), passez immédiatement aux développements limités !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p3_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’équivalent simple au voisinage de $0$ de la fonction $f(x) = \\cosh x - \\cos x$ ?',
-              options: [
-                '$x^2$',
-                '$\\frac{x^2}{2}$',
-                '$\\frac{x^4}{12}$',
-                '$0$',
-              ],
-              correctAnswerIndex: 0,
+                'Au voisinage de $0$, la fonction $\\cosh x - \\cos x$ est équivalente à ___.',
+              options: ['$\\frac{x^2}{2}$', '$\\frac{x^4}{12}$', '$x^2$', '$2x$'],
+              correctAnswerIndex: 2,
               explanation:
                 'En $0$, $\\cosh x = 1 + \\frac{x^2}{2} + o(x^2)$ et $\\cos x = 1 - \\frac{x^2}{2} + o(x^2)$. Leur différence vaut $\\cosh x - \\cos x = x^2 + o(x^2)$, donc $f(x) \\sim_0 x^2$.',
-              hint: 'Soustrayez $1 - \\frac{x^2}{2}$ à $1 + \\frac{x^2}{2}$.',
             },
           },
           {
@@ -671,19 +678,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En QCM, si le dénominateur est $x - \\sin x \\sim \\frac{x^3}{6}$, vous savez immédiatement qu’il faut développer le numérateur à l’ordre $3$ !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de la limite $\\lim_{x \\to 0} \\frac{\\ln(1+x) - \\sin x}{x^2}$ ?',
-              options: [
-                '$-\\frac{1}{2}$',
-                '$0$',
-                '$\\frac{1}{2}$',
-                '$-\\frac{1}{6}$',
-              ],
+                'La limite de $\\dfrac{\\ln(1+x) - \\sin x}{x^2}$ quand $x \\to 0$ vaut ___.',
+              options: ['$-\\frac{1}{2}$', '$0$', '$\\frac{1}{2}$', '$-\\frac{1}{6}$'],
               correctAnswerIndex: 0,
               explanation:
                 'À l’ordre 2 en $0$, $\\ln(1+x) = x - \\frac{x^2}{2} + o(x^2)$ et $\\sin x = x + o(x^2)$. Ainsi $\\ln(1+x) - \\sin x = -\\frac{x^2}{2} + o(x^2)$, et en divisant par $x^2$, la limite vaut $-\\frac{1}{2}$.',
-              hint: 'Développez $\\ln(1+x)$ et $\\sin x$ à l’ordre 2 en $0$.',
             },
           },
           {
@@ -835,19 +836,35 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Relisez toujours la dernière ligne de votre calcul : aucun monôme de degré strictement supérieur à l’ordre du reste $o(x^n)$ ne doit subsister dans votre réponse finale !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch1_p3_ex6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Au voisinage de $0$, si l’on additionne $f(x) = 1 + x + x^2 + o(x^2)$ et $g(x) = 2 - x + x^3 + o(x^3)$, quelle est l’écriture mathématiquement rigoureuse de $f(x) + g(x)$ ?',
-              options: [
-                '$3 + x^2 + o(x^2)$',
-                '$3 + x^2 + x^3 + o(x^3)$',
-                '$3 + x^2 + x^3 + o(x^2)$',
-                '$3 + o(x^3)$',
-              ],
-              correctAnswerIndex: 0,
+                'Au voisinage de $0$, si $f(x) = 1 + x + x^2 + o(x^2)$ et $g(x) = 2 - x + x^3 + o(x^3)$, alors $f(x) + g(x) = 3 + x^2 + x^3 + o(x^3)$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'Comme $o(x^2) + o(x^3) = o(x^2)$ en $0$, le terme $x^3$ est lui-même un $o(x^2)$ et doit être absorbé dans $o(x^2)$. La somme n’est connue qu’à l’ordre $\\min(2, 3) = 2$, soit $3 + x^2 + o(x^2)$.',
-              hint: 'Au voisinage de $0$, $x^3$ est négligeable devant $x^2$, donc $x^3 + o(x^2) = o(x^2)$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : les applications des DL',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque développement à ce qu’il montre.',
+              pairs: [
+                { left: '$f(x) = 1 + 2x + 3x^2 + o(x^2)$', right: 'courbe au-dessus de sa tangente près de $0$' },
+                { left: '$f(x) = 1 + 2x - 3x^2 + o(x^2)$', right: 'courbe en dessous de sa tangente près de $0$' },
+                { left: '$f(x) = 1 + 2x + 3x^3 + o(x^3)$', right: 'point d’inflexion en $0$' },
+                { left: '$f(x) = 2x + 1 + \\frac{1}{x} + o(\\frac{1}{x})$ en $+\\infty$', right: 'droite asymptote $y = 2x + 1$' },
+              ],
+              explanation:
+                'La partie affine donne la tangente ou l’asymptote. Le terme suivant donne la position : degré pair, signe constant ; degré impair, la courbe traverse sa tangente.',
             },
           },
         ],
@@ -980,19 +997,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p1_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la limite lorsque $n \\to +\\infty$ de la suite $u_n = \\sum_{k=1}^{n} \\frac{1}{n + k}$ ?',
-              options: [
-                '$\\ln(2)$',
-                '$1$',
-                '$+\\infty$',
-                '$\\frac{\\pi}{4}$',
-              ],
-              correctAnswerIndex: 0,
+                'La suite $u_n = \\sum_{k=1}^{n} \\dfrac{1}{n + k}$ converge vers ___.',
+              options: ['$1$', '$+\\infty$', '$\\frac{\\pi}{4}$', '$\\ln 2$'],
+              correctAnswerIndex: 3,
               explanation:
                 'En mettant $n$ en facteur au dénominateur : $u_n = \\frac{1}{n}\\sum_{k=1}^n \\frac{1}{1 + k/n}$. C’est une somme de Riemann de $f(x) = \\frac{1}{1+x}$ sur $[0, 1]$, qui converge vers $\\int_0^1 \\frac{dx}{1+x} = [\\ln(1+x)]_0^1 = \\ln(2)$.',
-              hint: 'Écrivez $\\frac{1}{n+k} = \\frac{1}{n} \\cdot \\frac{1}{1 + k/n}$.',
             },
           },
           {
@@ -1014,19 +1025,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $f$ est seulement continue par morceaux (et non continue), $\\int_a^b f = 0$ avec $f \\ge 0$ n’implique PAS que $f = 0$ partout : $f$ peut être non nulle en un nombre fini de points isolés !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p1_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit $f : [0, 1] \\to \\mathbb{R}$ une fonction **continue** telle que $\\forall x \\in [0, 1],\\; f(x) \\ge 0$. Sous quelle condition a-t-on $\\int_0^1 f(x)\\,dx = 0$ ?',
-              options: [
-                'Si et seulement si $f(x) = 0$ pour tout $x \\in [0, 1]$',
-                'Dès que $f(0) = f(1) = 0$',
-                'Dès que $f$ s’annule en au moins un point $c \\in [0, 1]$',
-                'Uniquement si $f$ est strictement décroissante sur $[0, 1]$',
-              ],
-              correctAnswerIndex: 0,
+                'Une fonction positive et continue sur $[0, 1]$, qui s’annule en un point, a forcément une intégrale nulle sur $[0, 1]$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'D’après le théorème de stricte positivité de l’intégrale d’une fonction continue et positive sur un segment $[a, b]$ ($a < b$), son intégrale est nulle si et seulement si la fonction est identiquement nulle sur tout le segment.',
-              hint: 'Si une fonction continue positive était strictement positive en un point $x_0$, elle le resterait sur tout un voisinage de $x_0$.',
             },
           },
           {
@@ -1082,19 +1087,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Face à $\\int P(x) e^{\\alpha x} dx$ ou $\\int P(x) \\cos(\\alpha x) dx$, on dérive le polynôme $P(x)$ (P avant E et S dans ALPES) ; face à $\\int P(x) \\ln(x) dx$, on dérive $\\ln(x)$ et on primitive le polynôme $P(x)$ (L avant P dans ALPES) !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p1_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de l’intégrale $I = \\int_{1}^{e} x \\ln(x)\\,dx$ calculée par intégration par parties ?',
-              options: [
-                '$\\frac{e^2 + 1}{4}$',
-                '$\\frac{e^2 - 1}{4}$',
-                '$\\frac{e^2}{2}$',
-                '$\\frac{e^2 + 1}{2}$',
-              ],
-              correctAnswerIndex: 0,
+                'Par intégration par parties, $\\int_{1}^{e} x \\ln x\\,dx$ est égale à ___.',
+              options: ['$\\frac{e^2 - 1}{4}$', '$\\frac{e^2}{2}$', '$\\frac{e^2 + 1}{4}$', '$\\frac{e^2 + 1}{2}$'],
+              correctAnswerIndex: 2,
               explanation:
                 'En posant $u(x) = \\ln x$ ($u\'(x) = 1/x$) et $v\'(x) = x$ ($v(x) = x^2/2$), on a $I = \\left[\\frac{x^2}{2}\\ln x\\right]_1^e - \\int_1^e \\frac{x}{2}\\,dx = \\frac{e^2}{2} - \\left[\\frac{x^2}{4}\\right]_1^e = \\frac{e^2}{2} - \\frac{e^2 - 1}{4} = \\frac{e^2 + 1}{4}$.',
-              hint: 'Posez $u(x) = \\ln x$ et $v\'(x) = x$, donc $v(x) = \\frac{x^2}{2}$.',
             },
           },
           {
@@ -1129,6 +1128,28 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'En posant $u = e^x$, on a $du = e^x\\,dx$. Pour $x = 0$, $u = 1$ ; pour $x = \\ln 3$, $u = 3$. Ainsi $I = \\int_1^3 \\frac{du}{1 + u^2} = [\\arctan u]_1^3 = \\arctan(3) - \\arctan(1) = \\arctan(3) - \\frac{\\pi}{4}$.',
               hint: 'Remplacez $e^x dx$ par $du$, $e^{2x}$ par $u^2$, et transformez les bornes $0 \\mapsto e^0 = 1$ et $\\ln 3 \\mapsto e^{\\ln 3} = 3$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : l’intégrale de Riemann',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque outil à sa formule.',
+              pairs: [
+                { left: 'Somme de Riemann sur $[0, 1]$', right: '$\\frac{1}{n}\\sum_{k=1}^n f(\\frac{k}{n}) \\to \\int_0^1 f$' },
+                { left: 'Théorème fondamental', right: '$\\left(\\int_a^x f\\right)\' = f(x)$' },
+                { left: 'Relation de Chasles', right: '$\\int_a^b f + \\int_b^c f = \\int_a^c f$' },
+                { left: 'Intégration par parties', right: '$\\int_a^b u v\' = [uv]_a^b - \\int_a^b u\' v$' },
+              ],
+              explanation:
+                'Le théorème fondamental demande une fonction $f$ continue ; l’intégration par parties demande $u$ et $v$ de classe $\\mathcal{C}^1$.',
             },
           },
         ],
@@ -1192,19 +1213,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour une division simple comme $\\frac{x^2}{x^2 + 1}$, nul besoin de poser la potence : faites apparaître le dénominateur au numérateur en écrivant $\\frac{(x^2 + 1) - 1}{x^2 + 1} = 1 - \\frac{1}{x^2 + 1}$ !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de l’intégrale $I = \\int_{0}^{1} \\frac{x^2}{x^2 + 1}\\,dx$ ?',
-              options: [
-                '$1 - \\frac{\\pi}{4}$',
-                '$\\frac{\\pi}{4}$',
-                '$\\frac{1}{2}\\ln(2)$',
-                '$1 + \\frac{\\pi}{4}$',
-              ],
-              correctAnswerIndex: 0,
+                'En écrivant $\\dfrac{x^2}{x^2+1} = 1 - \\dfrac{1}{x^2+1}$, on trouve que $\\int_0^1 \\dfrac{x^2}{x^2+1}\\,dx$ vaut ___.',
+              options: ['$\\frac{\\pi}{4}$', '$\\frac{1}{2}\\ln 2$', '$1 - \\frac{\\pi}{4}$', '$1 + \\frac{\\pi}{4}$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Comme $\\deg(x^2) = \\deg(x^2+1) = 2$, on extrait la partie entière : $\\frac{x^2}{x^2+1} = \\frac{x^2+1-1}{x^2+1} = 1 - \\frac{1}{x^2+1}$. En intégrant entre $0$ et $1$, on obtient $[x - \\arctan x]_0^1 = 1 - \\frac{\\pi}{4}$.',
-              hint: 'Écrivez $\\frac{x^2}{x^2+1} = 1 - \\frac{1}{x^2+1}$.',
             },
           },
           {
@@ -1260,19 +1275,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce en or : en multipliant $F(x)$ par $x$ et en prenant la limite quand $x \\to +\\infty$, vous obtenez une relation linéaire immédiate entre les coefficients des termes en $\\frac{A_i}{x - a_i}$ et $\\frac{B_j x + C_j}{x^2 + p_j x + q_j}$.',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p2_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la décomposition $\\frac{3x + 1}{(x-1)(x+2)} = \\frac{A}{x-1} + \\frac{B}{x+2}$, quelles sont les valeurs de $A$ et $B$ obtenues par la méthode du cache ?',
-              options: [
-                '$A = \\frac{4}{3}$ et $B = \\frac{5}{3}$',
-                '$A = 1$ et $B = 2$',
-                '$A = \\frac{4}{3}$ et $B = -\\frac{5}{3}$',
-                '$A = 2$ et $B = 1$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans la décomposition $\\dfrac{3x + 1}{(x-1)(x+2)} = \\dfrac{A}{x-1} + \\dfrac{B}{x+2}$, le nombre $A$ vaut ___.',
+              options: ['$\\frac{5}{3}$', '$1$', '$\\frac{4}{3}$', '$3$'],
+              correctAnswerIndex: 2,
               explanation:
                 'En cachant $(x-1)$ et en évaluant en $x = 1$ : $A = \\frac{3(1)+1}{1+2} = \\frac{4}{3}$. En cachant $(x+2)$ et en évaluant en $x = -2$ : $B = \\frac{3(-2)+1}{-2-1} = \\frac{-5}{-3} = \\frac{5}{3}$.',
-              hint: 'Calculez $A = \\left.\\frac{3x+1}{x+2}\\right|_{x=1}$ et $B = \\left.\\frac{3x+1}{x-1}\\right|_{x=-2}$.',
             },
           },
           {
@@ -1294,19 +1303,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifiez toujours votre signe en dérivant mentalement : la dérivée de $-\\frac{1}{x-a}$ est bien $+\\frac{1}{(x-a)^2}$ !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p2_ex4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est une primitive sur $]1, +\\infty[$ de la fonction $f(x) = \\frac{2}{x - 1} + \\frac{3}{(x - 1)^2}$ ?',
-              options: [
-                '$2\\ln(x - 1) - \\frac{3}{x - 1}$',
-                '$2\\ln(x - 1) + \\frac{3}{x - 1}$',
-                '$2\\ln(x - 1) + 3\\ln((x - 1)^2)$',
-                '$-\\frac{2}{(x - 1)^2} - \\frac{3}{x - 1}$',
-              ],
+                'Sur $]1, +\\infty[$, une primitive de $\\dfrac{3}{(x-1)^2}$ est $-\\dfrac{3}{x-1}$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Sur $]1, +\\infty[$, une primitive de $\\frac{2}{x-1}$ est $2\\ln(x-1)$ et une primitive de $3(x-1)^{-2}$ est $-3(x-1)^{-1} = -\\frac{3}{x-1}$.',
-              hint: 'La primitive de $\\frac{1}{(x-1)^2}$ est $-\\frac{1}{x-1}$.',
+                'On écrit $\\dfrac{3}{(x-1)^2} = 3(x-1)^{-2}$ : la puissance passe de $-2$ à $-1$. Le logarithme apparaît seulement pour la puissance $1$ : $\\dfrac{1}{x-1}$ a pour primitive $\\ln(x-1)$.',
             },
           },
           {
@@ -1410,6 +1413,28 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               hint: 'Écrivez $x^2 + 2x + 5 = (x+1)^2 + 2^2$ et appliquez $\\frac{1}{a}\\arctan(u/a)$ avec $a = 2$.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : les primitives à connaître',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque fonction à une de ses primitives (pour $x > 1$).',
+              pairs: [
+                { left: '$\\frac{1}{x - 1}$', right: '$\\ln(x - 1)$' },
+                { left: '$\\frac{1}{(x - 1)^2}$', right: '$-\\frac{1}{x - 1}$' },
+                { left: '$\\frac{2x}{x^2 + 1}$', right: '$\\ln(x^2 + 1)$' },
+                { left: '$\\frac{1}{x^2 + 9}$', right: '$\\frac{1}{3}\\arctan\\left(\\frac{x}{3}\\right)$' },
+              ],
+              explanation:
+                'La puissance 1 donne un logarithme, la puissance 2 un inverse ; $\\frac{u\'}{u}$ donne $\\ln u$ ; $\\frac{1}{x^2 + a^2}$ donne $\\frac{1}{a}\\arctan\\frac{x}{a}$.',
+            },
+          },
         ],
       }),
 
@@ -1471,19 +1496,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $p$ et $q$ sont tous les deux impairs (ex: $\\sin^3 x \\cos^5 x$), choisissez de poser $u = $ la fonction qui a le plus grand exposant (ici $u = \\cos x$) pour n’avoir à développer que $(1 - u^2)^1$ au lieu de $(1 - u^2)^2$ !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p3_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de l’intégrale $I = \\int_{0}^{\\pi/2} \\sin^3(x)\\,dx$ ?',
-              options: [
-                '$\\frac{2}{3}$',
-                '$\\frac{1}{3}$',
-                '$\\frac{1}{4}$',
-                '$\\frac{3}{4}$',
-              ],
+                'L’intégrale $\\int_{0}^{\\pi/2} \\sin^3 x\\,dx$ est égale à ___.',
+              options: ['$\\frac{2}{3}$', '$\\frac{1}{3}$', '$\\frac{1}{4}$', '$\\frac{3}{4}$'],
               correctAnswerIndex: 0,
               explanation:
                 'Comme l’exposant de $\\sin x$ est impair ($p = 3$), on écrit $\\sin^3 x\\,dx = (1 - \\cos^2 x)\\sin x\\,dx$. En posant $u = \\cos x$ ($du = -\\sin x\\,dx$), on obtient $I = \\int_0^1 (1 - u^2)\\,du = \\left[u - \\frac{u^3}{3}\\right]_0^1 = \\frac{2}{3}$.',
-              hint: 'Écrivez $\\sin^3 x = (1 - \\cos^2 x)\\sin x$ et posez $u = \\cos x$.',
             },
           },
           {
@@ -1539,19 +1558,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oubliez jamais le signe moins apporté par la différentielle $dx$ : lorsque $x$ est remplacé par $-x$ ou $\\pi - x$, l’élément $dx$ devient $-dx$ !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p3_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'D’après les règles de Bioche, quel est le changement de variable optimal pour calculer $I = \\int \\frac{dx}{\\sin x}$ ?',
-              options: [
-                '$u = \\cos x$ car $\\omega(-x) = \\frac{d(-x)}{\\sin(-x)} = \\frac{-dx}{-\\sin x} = \\omega(x)$',
-                '$u = \\sin x$ car $\\omega(\\pi - x) = \\omega(x)$',
-                '$u = \\tan x$ car $\\omega(\\pi + x) = \\omega(x)$',
-                '$u = \\sin^2 x$ car la fonction est impaire',
-              ],
-              correctAnswerIndex: 0,
+                'D’après les règles de Bioche, le bon changement de variable pour calculer $\\int \\dfrac{dx}{\\sin x}$ est $u = \\sin x$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'Pour $\\omega(x) = \\frac{dx}{\\sin x}$, on a $\\omega(-x) = \\frac{-dx}{-\\sin x} = \\frac{dx}{\\sin x} = \\omega(x)$. L’invariance par $x \\mapsto -x$ impose de poser $u = \\cos x$ (en écrivant $\\frac{dx}{\\sin x} = \\frac{\\sin x\\,dx}{1 - \\cos^2 x} = \\frac{-du}{1 - u^2}$).',
-              hint: 'Testez $\\omega(-x)$ en remplaçant à la fois $\\sin(-x) = -\\sin x$ et $d(-x) = -dx$.',
             },
           },
           {
@@ -1607,19 +1620,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Reconnaissez d’un coup d’œil la dérivée de $\\arcsin(x/a)$ : $\\int_0^a \\frac{dx}{\\sqrt{a^2 - x^2}} = \\left[\\arcsin\\left(\\frac{x}{a}\\right)\\right]_0^a = \\frac{\\pi}{2}$ (indépendant de $a > 0$ !).',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch2_p3_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de l’intégrale $I = \\int_{0}^{1} \\sqrt{1 - x^2}\\,dx$ calculée par le changement de variable $x = \\sin t$ ?',
-              options: [
-                '$\\frac{\\pi}{4}$',
-                '$\\frac{\\pi}{2}$',
-                '$\\frac{1}{2}$',
-                '$\\frac{2}{3}$',
-              ],
-              correctAnswerIndex: 0,
+                'Avec $x = \\sin t$, on trouve que $\\int_{0}^{1} \\sqrt{1 - x^2}\\,dx$ est égale à ___.',
+              options: ['$\\frac{\\pi}{2}$', '$\\frac{\\pi}{4}$', '$\\frac{1}{2}$', '$\\frac{2}{3}$'],
+              correctAnswerIndex: 1,
               explanation:
                 'En posant $x = \\sin t$ avec $t \\in [0, \\pi/2]$, on a $dx = \\cos t\\,dt$ et $\\sqrt{1 - x^2} = \\cos t$. L’intégrale devient $I = \\int_0^{\\pi/2} \\cos^2 t\\,dt = \\int_0^{\\pi/2} \\frac{1 + \\cos 2t}{2}\\,dt = \\frac{\\pi}{4}$.',
-              hint: 'Géométriquement, $I$ représente l’aire d’un quart de disque de rayon $R = 1$.',
             },
           },
           {
@@ -1654,6 +1661,28 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'C’est la partie imaginaire de $\\int_0^\\pi e^{(1+i)x}\\,dx = \\left[\\frac{e^{(1+i)x}}{1+i}\\right]_0^\\pi = \\frac{1-i}{2}\\left(e^\\pi e^{i\\pi} - 1\\right) = \\frac{1-i}{2}(-e^\\pi - 1) = \\frac{-(e^\\pi + 1)}{2} + i\\frac{e^\\pi + 1}{2}$. Sa partie imaginaire vaut donc $\\frac{e^\\pi + 1}{2}$.',
               hint: 'Une primitive de $e^x \\sin x$ est $\\frac{e^x(\\sin x - \\cos x)}{2}$, à évaluer entre $0$ et $\\pi$ (avec $\\cos \\pi = -1$).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : les intégrales trigonométriques',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque situation à la bonne méthode.',
+              pairs: [
+                { left: '$\\omega(-x) = \\omega(x)$ (Bioche)', right: 'on pose $u = \\cos x$' },
+                { left: '$\\omega(\\pi - x) = \\omega(x)$ (Bioche)', right: 'on pose $u = \\sin x$' },
+                { left: '$\\omega(\\pi + x) = \\omega(x)$ (Bioche)', right: 'on pose $u = \\tan x$' },
+                { left: '$\\sin^p x \\cos^q x$ avec $p$ et $q$ pairs', right: 'on linéarise' },
+              ],
+              explanation:
+                'Chaque règle de Bioche associe une invariance de $\\omega(x) = f(x)\\,dx$ à un changement de variable. Avec deux exposants pairs, on passe aux angles doubles.',
             },
           },
         ],
@@ -1735,19 +1764,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : $\\int_{-X}^{X} t\\,dt = 0$ pour tout $X$, mais $\\int_{-\\infty}^{+\\infty} t\\,dt$ **diverge** car $\\int_0^{+\\infty} t\\,dt = +\\infty$ !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p1_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $I = \\int_{0}^{+\\infty} e^{-2t}\\,dt$. Quelle est la nature et la valeur éventuelle de cette intégrale généralisée ?',
-              options: [
-                'Elle converge et vaut $\\frac{1}{2}$',
-                'Elle converge et vaut $2$',
-                'Elle converge et vaut $1$',
-                'Elle diverge vers $+\\infty$',
-              ],
-              correctAnswerIndex: 0,
+                'L’intégrale $\\int_{0}^{+\\infty} e^{-2t}\\,dt$ converge et vaut ___.',
+              options: ['$2$', '$1$', '$\\frac{1}{2}$', '$-\\frac{1}{2}$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Pour tout $X > 0$, $\\int_0^X e^{-2t}\\,dt = \\left[-\\frac{1}{2}e^{-2t}\\right]_0^X = \\frac{1}{2}\\left(1 - e^{-2X}\\right)$. Lorsque $X \\to +\\infty$, $e^{-2X} \\to 0$, donc l’intégrale converge et vaut $\\frac{1}{2}$.',
-              hint: 'Calculez $\\int_0^X e^{-2t}\\,dt$ puis faites tendre $X \\to +\\infty$.',
             },
           },
           {
@@ -1876,19 +1899,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p1_ex4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que peut-on affirmer concernant l’intégrale $I = \\int_{1}^{+\\infty} \\frac{\\cos(t)}{t^2}\\,dt$ ?',
-              options: [
-                'Elle est absolument convergente (et donc convergente) car $\\left|\\frac{\\cos t}{t^2}\\right| \\le \\frac{1}{t^2}$',
-                'Elle est semi-convergente',
-                'Elle diverge car $\\cos(t)$ n’admet pas de limite en $+\\infty$',
-                'On peut lui appliquer directement le théorème d’équivalence car $\\cos(t) \\sim 1$ en $+\\infty$',
-              ],
+                'L’intégrale $\\int_{1}^{+\\infty} \\dfrac{\\cos t}{t^2}\\,dt$ est absolument convergente.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Pour tout $t \\ge 1$, $\\left|\\frac{\\cos t}{t^2}\\right| \\le \\frac{1}{t^2}$. Comme $\\int_1^{+\\infty} \\frac{dt}{t^2}$ converge (Riemann avec $\\alpha = 2 > 1$), $\\int_1^{+\\infty} \\left|\\frac{\\cos t}{t^2}\\right|dt$ converge par majoration, donc $I$ est absolument convergente.',
-              hint: 'Majorez la valeur absolue $|\\cos t|$ par $1$.',
+                'Pour tout $t \\ge 1$, $\\left|\\frac{\\cos t}{t^2}\\right| \\le \\frac{1}{t^2}$. Comme $\\int_1^{+\\infty} \\frac{dt}{t^2}$ converge (Riemann avec $\\alpha = 2 > 1$), l’intégrale de la valeur absolue converge aussi.',
             },
           },
           {
@@ -1910,19 +1927,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est grâce à une IPP sur $[0, X]$ avec passage à la limite $X \\to +\\infty$ que l’on démontre la célèbre relation de la fonction Gamma d’Euler : $\\Gamma(x+1) = \\int_0^{+\\infty} t^x e^{-t}\\,dt = x\\Gamma(x)$ (d’où $\\Gamma(n+1) = n!$).',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p1_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour tout entier $n \\in \\mathbb{N}$, que vaut l’intégrale généralisée d’Euler $I_n = \\int_{0}^{+\\infty} t^n e^{-t}\\,dt$ ?',
-              options: [
-                '$n!$',
-                '$(n-1)!$',
-                '$\\frac{1}{n+1}$',
-                '$n^n$',
-              ],
+                'Pour tout entier naturel $n$, l’intégrale $\\int_{0}^{+\\infty} t^n e^{-t}\\,dt$ est égale à ___.',
+              options: ['$n!$', '$(n-1)!$', '$\\frac{1}{n+1}$', '$n^n$'],
               correctAnswerIndex: 0,
               explanation:
                 'Pour $n = 0$, $I_0 = \\int_0^{+\\infty} e^{-t}\\,dt = 1 = 0!$. Par intégration par parties ($u = t^n$, $v\' = -e^{-t}$), le crochet $[-t^n e^{-t}]_0^{+\\infty}$ est nul par croissances comparées et $I_n = n I_{n-1}$, d’où par récurrence $I_n = n!$.',
-              hint: 'Calculez $I_0 = 1$, $I_1 = 1$, $I_2 = 2$ à l’aide de la relation de récurrence $I_n = n I_{n-1}$.',
             },
           },
           {
@@ -1957,6 +1968,28 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Une fonction continue dont l’intégrale sur $[1, +\\infty[$ converge peut ne pas avoir de limite en $+\\infty$ (ni même être bornée, avec des pics très étroits). En revanche, si elle possède une limite $l$ en $+\\infty$, cette limite ne peut être que $l = 0$.',
               hint: 'Si $f(t) \\to l \\neq 0$, alors $f(t) \\sim l$, dont l’intégrale sur $[1, +\\infty[$ diverge.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les intégrales généralisées',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque intégrale à sa nature.',
+              pairs: [
+                { left: '$\\int_1^{+\\infty} \\frac{dx}{x^2}$', right: 'elle converge et vaut $1$' },
+                { left: '$\\int_0^1 \\frac{dx}{\\sqrt{x}}$', right: 'elle converge et vaut $2$' },
+                { left: '$\\int_1^{+\\infty} \\frac{dx}{x}$', right: 'elle diverge vers $+\\infty$' },
+                { left: '$\\int_1^{+\\infty} \\frac{\\sin t}{t}\\,dt$', right: 'elle est semi-convergente' },
+              ],
+              explanation:
+                'En $+\\infty$, Riemann converge si et seulement si $\\alpha > 1$ ; en $0$, si et seulement si $\\alpha < 1$. $\\frac{\\sin t}{t}$ converge sans converger absolument.',
             },
           },
         ],
@@ -2054,19 +2087,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un test de 3 secondes qui sauve des points : si vous trouvez $y_h(x)$, calculez $y_h\'(x)$. Si les termes s’ajoutent au lieu de s’annuler dans $(E_0)$, c’est que vous avez oublié le signe moins dans l’exponentielle !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p2_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la solution générale sur $]-\\pi/2, \\pi/2[$ de l’équation homogène $y\' - \\tan(x)\\,y = 0$ ?',
-              options: [
-                '$y_h(x) = \\frac{C}{\\cos x}$ avec $C \\in \\mathbb{R}$',
-                '$y_h(x) = C \\cos x$ avec $C \\in \\mathbb{R}$',
-                '$y_h(x) = C e^{\\tan x}$ avec $C \\in \\mathbb{R}$',
-                '$y_h(x) = \\frac{C}{\\sin x}$ avec $C \\in \\mathbb{R}$',
-              ],
-              correctAnswerIndex: 0,
+                'Sur $]-\\pi/2, \\pi/2[$, les solutions de $y\' - \\tan(x)\\,y = 0$ sont les fonctions $x \\mapsto C\\cos x$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'Ici $a(x) = -\\tan x = \\frac{-\\sin x}{\\cos x}$, dont une primitive sur $]-\\pi/2, \\pi/2[$ est $A(x) = \\ln(\\cos x)$. Ainsi $y_h(x) = C e^{-A(x)} = C e^{-\\ln(\\cos x)} = \\frac{C}{\\cos x}$.',
-              hint: 'Une primitive de $\\tan x = \\frac{\\sin x}{\\cos x}$ est $-\\ln(\\cos x)$.',
             },
           },
           {
@@ -2122,19 +2149,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Erreur classique en contrôle : calculer $C$ sur $y_h(x_0) = y_0$ avant d’avoir ajouté $y_p(x)$. C’est faux sauf si vous avez choisi $y_p$ telle que $y_p(x_0) = 0$ !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p2_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’unique solution sur $\\mathbb{R}$ du problème de Cauchy $y\' + 2y = 4$ vérifiant la condition initiale $y(0) = 5$ ?',
-              options: [
-                '$y(x) = 3e^{-2x} + 2$',
-                '$y(x) = 5e^{-2x} + 2$',
-                '$y(x) = 3e^{2x} + 2$',
-                '$y(x) = 5e^{-2x} + 4$',
-              ],
-              correctAnswerIndex: 0,
+                'La solution de $y\' + 2y = 4$ avec $y(0) = 5$ est $y(x) = C e^{-2x} + 2$, où $C$ vaut ___.',
+              options: ['$5$', '$3$', '$2$', '$7$'],
+              correctAnswerIndex: 1,
               explanation:
-                'La solution homogène est $y_h(x) = C e^{-2x}$ et une solution particulière constante évidente est $y_p(x) = 2$. La solution générale est donc $y(x) = C e^{-2x} + 2$. La condition initiale $y(0) = 5$ donne $C + 2 = 5 \\implies C = 3$, soit $y(x) = 3e^{-2x} + 2$.',
-              hint: 'Écrivez d’abord $y(x) = Ce^{-2x} + 2$, puis résolvez $y(0) = C + 2 = 5$.',
+                'La solution générale est $y(x) = C e^{-2x} + 2$. La condition $y(0) = 5$ donne $C + 2 = 5$, donc $C = 3$.',
             },
           },
           {
@@ -2190,19 +2211,35 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ce changement de fonction $z = y^{1-\\alpha}$ est systématiquement rappelé ou demandé en première question des exercices d’approfondissement de TD.',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p2_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel changement de fonction inconnue $z(x)$ permet de transformer l’équation de Bernoulli $y\' + x y = x y^3$ ($y > 0$) en une équation différentielle linéaire du premier ordre ?',
-              options: [
-                '$z = y^{1-3} = \\frac{1}{y^2}$',
-                '$z = \\frac{1}{y}$',
-                '$z = y^3$',
-                '$z = \\ln(y)$',
-              ],
-              correctAnswerIndex: 0,
+                'L’équation $y\' + xy = xy^3$, avec $y > 0$, devient linéaire quand on pose $z =$ ___.',
+              options: ['$\\frac{1}{y}$', '$y^3$', '$\\frac{1}{y^2}$', '$\\ln y$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Ici l’exposant de Bernoulli est $\\alpha = 3$. Le changement de fonction canonique est donc $z = y^{1 - \\alpha} = y^{1 - 3} = y^{-2} = \\frac{1}{y^2}$ (qui donne $z\' - 2xz = -2x$).',
-              hint: 'Appliquez la formule $z = y^{1 - \\alpha}$ avec $\\alpha = 3$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le premier ordre',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque équation à sa solution générale ($C \\in \\mathbb{R}$).',
+              pairs: [
+                { left: '$y\' + 3y = 0$', right: '$y = C e^{-3x}$' },
+                { left: '$y\' - 3y = 0$', right: '$y = C e^{3x}$' },
+                { left: '$y\' + 2xy = 0$', right: '$y = C e^{-x^2}$' },
+                { left: '$y\' + y = 2$', right: '$y = C e^{-x} + 2$' },
+              ],
+              explanation:
+                'Pour $y\' + a(x)y = 0$, la solution est $C e^{-A(x)}$, où $A$ est une primitive de $a$. Avec un second membre, on ajoute une solution particulière, ici la constante $2$.',
             },
           },
         ],
@@ -2266,19 +2303,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Une équation différentielle d’ordre 2 doit toujours avoir **deux constantes indépendantes** $C_1$ et $C_2$ dans sa solution générale homogène.',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p3_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la solution générale sur $\\mathbb{R}$ de l’équation différentielle homogène $y\'\' - 4y\' + 4y = 0$ ?',
-              options: [
-                '$y_h(x) = (C_1 + C_2 x)e^{2x}$ avec $(C_1, C_2) \\in \\mathbb{R}^2$',
-                '$y_h(x) = C_1 e^{2x} + C_2 e^{-2x}$ avec $(C_1, C_2) \\in \\mathbb{R}^2$',
-                '$y_h(x) = C_1 \\cos(2x) + C_2 \\sin(2x)$ avec $(C_1, C_2) \\in \\mathbb{R}^2$',
-                '$y_h(x) = C_1 e^{2x}$ avec $C_1 \\in \\mathbb{R}$',
-              ],
+                'Les solutions de $y\'\' - 4y\' + 4y = 0$ sont les fonctions $(C_1 + C_2 x)e^{2x}$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'L’équation caractéristique est $r^2 - 4r + 4 = (r - 2)^2 = 0$, qui admet une racine double $r_0 = 2$ ($\\Delta = 0$). La solution générale est donc $y_h(x) = (C_1 + C_2 x)e^{2x}$.',
-              hint: 'Reconnaissez l’identité remarquable $r^2 - 4r + 4 = (r - 2)^2 = 0$.',
+                'L’équation caractéristique est $r^2 - 4r + 4 = (r - 2)^2 = 0$ : elle a une racine double $r_0 = 2$ ($\\Delta = 0$). C’est pour cela qu’un facteur $x$ apparaît.',
             },
           },
           {
@@ -2377,19 +2408,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oubliez jamais tous les degrés intermédiaires dans votre polynôme d’essai $Q(x)$ : si $P(x) = x^2$, vous devez poser $Q(x) = Ax^2 + Bx + C$ complet (et non pas seulement $Ax^2$) !',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p3_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sous quelle forme doit-on chercher une solution particulière $y_p(x)$ de l’équation différentielle $y\'\' - 4y\' + 4y = 3 e^{2x}$ ?',
-              options: [
-                '$y_p(x) = A x^2 e^{2x}$ car $m = 2$ est racine double de $r^2 - 4r + 4 = 0$',
-                '$y_p(x) = A e^{2x}$',
-                '$y_p(x) = A x e^{2x}$',
-                '$y_p(x) = (Ax + B)e^{2x}$',
-              ],
-              correctAnswerIndex: 0,
+                'Pour $y\'\' - 4y\' + 4y = 3e^{2x}$, on cherche une solution particulière de la forme ___.',
+              options: ['$A e^{2x}$', '$A x e^{2x}$', '$A x^3 e^{2x}$', '$A x^2 e^{2x}$'],
+              correctAnswerIndex: 3,
               explanation:
                 'Le second membre est $P(x)e^{mx}$ avec $P(x) = 3$ (degré 0) et $m = 2$. Or l’équation caractéristique $(r - 2)^2 = 0$ admet $m = 2$ comme **racine double** ($k = 2$). On cherche donc $y_p(x) = x^2 Q(x)e^{2x} = A x^2 e^{2x}$ (ce qui donne d’ailleurs $2A e^{2x} = 3e^{2x} \\implies A = 3/2$).',
-              hint: 'Quelle est la multiplicité $k$ de $m = 2$ comme racine de $(r - 2)^2 = 0$ ?',
             },
           },
           {
@@ -2445,19 +2470,13 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour $y(x) = C_1 \\cos(\\omega x) + C_2 \\sin(\\omega x)$ en $x_0 = 0$, le calcul est immédiat : $y(0) = C_1$ et $y\'(0) = \\omega C_2$ (n’oubliez pas le facteur $\\omega$ en dérivant $\\sin(\\omega x)$ !).',
             exercise: {
               id: 'lmd_srit_l1_analyse2_ch3_p3_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’unique solution sur $\\mathbb{R}$ du problème de Cauchy $y\'\' + 4y = 0$ vérifiant $y(0) = 3$ et $y\'(0) = 4$ ?',
-              options: [
-                '$y(x) = 3\\cos(2x) + 2\\sin(2x)$',
-                '$y(x) = 3\\cos(2x) + 4\\sin(2x)$',
-                '$y(x) = 3e^{2x} + 2e^{-2x}$',
-                '$y(x) = 4\\cos(2x) + 3\\sin(2x)$',
-              ],
-              correctAnswerIndex: 0,
+                'La solution de $y\'\' + 4y = 0$ avec $y(0) = 3$ et $y\'(0) = 4$ est $y(x) = 3\\cos(2x) + K\\sin(2x)$, où $K$ vaut ___.',
+              options: ['$4$', '$3$', '$8$', '$2$'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’équation caractéristique $r^2 + 4 = 0$ a pour racines $\\pm 2i$, donc $y(x) = C_1 \\cos(2x) + C_2 \\sin(2x)$ et $y\'(x) = -2C_1 \\sin(2x) + 2C_2 \\cos(2x)$. En $x = 0$, $y(0) = C_1 = 3$ et $y\'(0) = 2C_2 = 4 \\implies C_2 = 2$.',
-              hint: 'Attention à la dérivée : $(\\sin(2x))\' = 2\\cos(2x)$, donc $y\'(0) = 2C_2$.',
+                'On dérive : $y\'(x) = -6\\sin(2x) + 2K\\cos(2x)$, donc $y\'(0) = 2K = 4$ et $K = 2$.',
             },
           },
           {
@@ -2492,6 +2511,28 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Pour $y(x) = x^r$, on a $x y\'(x) = r x^r$ et $x^2 y\'\'(x) = r(r-1)x^r$. En injectant dans l’équation, on obtient $[r(r-1) - 2r + 2]x^r = (r^2 - 3r + 2)x^r = 0$, dont les racines sont $r_1 = 1$ et $r_2 = 2$. La solution générale sur $]0, +\\infty[$ est donc $y(x) = C_1 x + C_2 x^2$.',
               hint: 'Remplacez $x^2 y\'\'$ par $r(r-1)x^r$ et $x y\'$ par $r x^r$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : le second ordre',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_analyse2_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Relie les racines de l’équation caractéristique à la forme des solutions.',
+              pairs: [
+                { left: 'Deux réelles $r_1 \\neq r_2$', right: '$C_1 e^{r_1 x} + C_2 e^{r_2 x}$' },
+                { left: 'Une racine double $r_0$', right: '$(C_1 + C_2 x)e^{r_0 x}$' },
+                { left: 'Complexes $\\alpha \\pm i\\omega$', right: '$e^{\\alpha x}(C_1 \\cos \\omega x + C_2 \\sin \\omega x)$' },
+                { left: 'Imaginaires pures $\\pm i\\omega$', right: '$C_1 \\cos \\omega x + C_2 \\sin \\omega x$' },
+              ],
+              explanation:
+                'La partie réelle donne l’exponentielle, la partie imaginaire donne la pulsation des oscillations ; une racine double ajoute le facteur $x$.',
             },
           },
         ],

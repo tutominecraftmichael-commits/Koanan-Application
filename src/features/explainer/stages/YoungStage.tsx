@@ -308,8 +308,8 @@ export const YoungStage: React.FC<StageProps<YoungState>> = ({ state, interactiv
         bright.map((y) => <line key={`r${y.toFixed(1)}`} x1={PX} y1={140} x2={EX - 4} y2={y} stroke="#FDE68A" strokeWidth={1.1} strokeDasharray="4 3" opacity={0.9} className="sp2-fade" />)}
       {state.marks && (
         <g className="sp2-fade">
-          <Tag x={EX - 40} y={140} text="brillante" color={AMBER} fs={7.5} />
-          <Tag x={EX - 40} y={dark} text="sombre" color="#64748B" fs={7.5} />
+          <Tag x={EX - 40} y={138} text="brillante" color={AMBER} fs={9.2} />
+          <Tag x={EX - 34} y={dark + 2} text="sombre" color="#64748B" fs={9.2} />
         </g>
       )}
       {/* écran vu de face */}
@@ -317,17 +317,17 @@ export const YoungStage: React.FC<StageProps<YoungState>> = ({ state, interactiv
       {bands.map((b) => (
         <rect key={`f${b.y}`} x={STRIP.x} y={b.y} width={STRIP.w} height={2.2} fill={hue} opacity={shown(b.v)} />
       ))}
-      {light !== 'lampes' && <Label x={S.x - 18} y={S.y + 26} text="S" color={AMBER} fs={9} />}
-      <Label x={PX + 14} y={H1 - 12} text="S₁" color={BLUE} fs={9} />
-      <Label x={PX + 14} y={H2 + 12} text="S₂" color={ORANGE} fs={9} />
-      {light === 'lampes' && <Tag x={PX - 30} y={140} text="deux lampes" color={RED} fs={7.5} />}
-      {light === 'droit' && <Tag x={225} y={140} text="si la lumière allait tout droit" color={RED} fs={7.5} />}
+      {light !== 'lampes' && <Label x={S.x - 18} y={S.y + 26} text="S" color={AMBER} fs={9.2} />}
+      <Label x={PX + 14} y={H1 - 12} text="S₁" color={BLUE} fs={9.2} />
+      <Label x={PX + 14} y={H2 + 12} text="S₂" color={ORANGE} fs={9.2} />
+      {light === 'lampes' && <Tag x={PX - 30} y={140} text="deux lampes" color={RED} fs={9.2} />}
+      {light === 'droit' && <Tag x={225} y={140} text="si la lumière allait tout droit" color={RED} fs={9.2} />}
       {state.names && (
         <g className="sp2-fade">
-          <Label x={S.x - 18} y={S.y - 26} text="source" color={AMBER} fs={7.5} />
-          <Label x={PX} y={Y1 + 12} text="plaque à deux trous" color="#475569" fs={7.5} />
-          <Label x={EX - 6} y={Y1 + 12} text="écran" color="#475569" fs={7.5} />
-          <Label x={STRIP.x + STRIP.w / 2} y={Y1 + 12} text="vu de face" color="#475569" fs={7.5} />
+          <Label x={S.x - 18} y={S.y - 26} text="source" color={AMBER} fs={9.2} />
+          <Label x={PX} y={Y1 + 12} text="plaque à deux trous" color="#475569" fs={9.2} />
+          <Label x={EX - 6} y={Y1 + 12} text="écran" color="#475569" fs={9.2} />
+          <Label x={STRIP.x + STRIP.w / 2} y={Y1 + 12} text="vu de face" color="#475569" fs={9.2} />
         </g>
       )}
     </g>
@@ -356,7 +356,7 @@ export const YoungStage: React.FC<StageProps<YoungState>> = ({ state, interactiv
           =
         </text>
         <polyline points={opp ? wave(x0, 196, 0, 0) : wave(x0, 196, 22, 0)} fill="none" stroke={opp ? INK : RED} strokeWidth={3} />
-        <Tag x={x0 + 88} y={222} text={opp ? 'opposition : sombre' : 'en phase : brillant'} color={opp ? INK : AMBER} fs={8.5} />
+        <Tag x={x0 + 88} y={222} text={opp ? 'opposition : sombre' : 'en phase : brillant'} color={opp ? INK : AMBER} fs={9.2} />
       </g>
     );
     return (
@@ -364,8 +364,8 @@ export const YoungStage: React.FC<StageProps<YoungState>> = ({ state, interactiv
         <rect x={-3000} y={-3000} width={6400} height={6400} fill="#F1F5F9" />
         {panel(14, false)}
         {panel(210, true)}
-        <Label x={102} y={66} text="crête sur crête" color={AMBER} fs={8} />
-        <Label x={298} y={66} text="crête sur creux" color={INK} fs={8} />
+        <Label x={102} y={66} text="crête sur crête" color={AMBER} fs={9.2} />
+        <Label x={298} y={66} text="crête sur creux" color={INK} fs={9.2} />
       </g>
     );
   };

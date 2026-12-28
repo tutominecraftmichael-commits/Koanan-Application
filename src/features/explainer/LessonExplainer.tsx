@@ -5,11 +5,20 @@
  * n'en repose pas après) : à la fin, la leçon reçoit le score et valide la mini-leçon. Pas de croix pour sauter.
  */
 import { useEffect, useState } from 'react';
-import { ExplainerPlayer, type ExplainerResult } from './ExplainerPlayer';
+import { ExplainerPlayer, type ExplainerCalcSubject, type ExplainerResult } from './ExplainerPlayer';
 import { loadExplainer } from './registry';
 import type { ExplainerDef } from './types';
 
-export default function LessonExplainer({ pointId, onFinish }: { pointId: string; onFinish: (result: ExplainerResult | null) => void }) {
+export default function LessonExplainer({
+  pointId,
+  onFinish,
+  calculator,
+}: {
+  pointId: string;
+  onFinish: (result: ExplainerResult | null) => void;
+  /** Matière de la leçon : la calculatrice suit la même règle que dans la mini-leçon. */
+  calculator?: ExplainerCalcSubject;
+}) {
   const [def, setDef] = useState<ExplainerDef<unknown> | null>(null);
 
   useEffect(() => {
@@ -34,5 +43,5 @@ export default function LessonExplainer({ pointId, onFinish }: { pointId: string
       </div>
     );
   }
-  return <ExplainerPlayer def={def} autoStart onDone={onFinish} />;
+  return <ExplainerPlayer def={def} autoStart onDone={onFinish} calculator={calculator} />;
 }

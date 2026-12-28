@@ -102,18 +102,13 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'D\'après la loi de Cauchy $n = A + B/\\lambda_0^2$, les courtes longueurs d\'onde (bleu/violet) ont un indice $n$ plus grand que les grandes longueurs d\'onde (rouge).',
             exercise: {
               id: 'srit_opt_c1_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lorsqu\'un faisceau laser rouge ($\\lambda_0 = 600\\text{ nm}$ dans le vide) pénètre dans l\'eau d\'indice $n = 4/3$, comment évoluent sa fréquence $f$ et sa longueur d\'onde $\\lambda$ ?',
-              options: [
-                'Sa fréquence f reste constante et sa longueur d\'onde devient λ = λ₀ / n = 450 nm',
-                'Sa fréquence f est divisée par 4/3 et sa longueur d\'onde reste égale à 600 nm',
-                'Sa fréquence f reste constante et sa longueur d\'onde devient λ = n × λ₀ = 800 nm',
-                'Sa fréquence f et sa longueur d\'onde λ restent toutes deux inchangées',
-              ],
+                'Quand la lumière passe du vide à l’eau, sa longueur d’onde change et sa fréquence reste la même.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'La fréquence temporelle f est un invariant imposé par la source. La vitesse v étant divisée par n = 4/3, la longueur d\'onde devient λ = v / f = λ₀ / n = 600 / (4/3) = 450 nm.',
+                'La fréquence est imposée par la source. La vitesse étant divisée par n, la longueur d’onde devient λ = λ₀ / n.',
             },
           },
           {
@@ -135,15 +130,10 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confondez jamais $v = c / n$ (la vitesse divise par $n$) et $L = n \\cdot d$ (le chemin optique multiplie la distance géométrique par $n$).',
             exercise: {
               id: 'srit_opt_c1_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un rayon lumineux traverse successivement $d_1 = 20\\text{ cm}$ d\'air ($n_1 = 1{,}0$) puis une cuve de $d_2 = 10\\text{ cm}$ de verre ($n_2 = 1{,}5$). Quel est le chemin optique total $L$ parcouru ?',
-              options: [
-                '35 cm',
-                '30 cm',
-                '26,7 cm',
-                '45 cm',
-              ],
+                'Un rayon traverse $20\\text{ cm}$ d\'air (indice $1{,}0$) puis $10\\text{ cm}$ de verre (indice $1{,}5$). Le chemin optique total vaut ___.',
+              options: ['35 cm', '30 cm', '26,7 cm', '45 cm'],
               correctAnswerIndex: 0,
               explanation:
                 'Dans une succession de milieux homogènes, L = n₁·d₁ + n₂·d₂ = 1,0 × 20 + 1,5 × 10 = 20 + 15 = 35 cm.',
@@ -229,18 +219,35 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour le dioptre verre ($n_1 = 1{,}5$) $\\to$ air ($n_2 = 1$), $\\sin i_L = 1/1{,}5 = 2/3$, soit $i_L \\approx 41{,}8^\\circ$ : un prisme rectangle isocèle ($i_1 = 45^\\circ > 41{,}8^\\circ$) agit donc comme un miroir parfait sans argenture !',
             exercise: {
               id: 'srit_opt_c1_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sous quelles conditions exactes observe-t-on le phénomène de **réflexion totale** sur un dioptre séparant le milieu d\'incidence $n_1$ du milieu $n_2$ ?',
-              options: [
-                'Lorsque n₁ > n₂ et que l\'angle d\'incidence vérifie i₁ > arcsin(n₂ / n₁)',
-                'Lorsque n₁ < n₂ et que l\'angle d\'incidence vérifie i₁ > arcsin(n₁ / n₂)',
-                'Pour n\'importe quels indices n₁ et n₂ dès que i₁ > 45°',
-                'Lorsque n₁ > n₂ et que l\'angle d\'incidence vérifie i₁ < arcsin(n₂ / n₁)',
-              ],
-              correctAnswerIndex: 0,
+                'La réflexion totale est possible seulement si la lumière va du milieu le plus réfringent vers le milieu le ___ réfringent.',
+              options: ['plus', 'moins', 'même'],
+              correctAnswerIndex: 1,
               explanation:
                 'De sin(i₂) = (n₁/n₂) sin(i₁), la valeur sin(i₂) ne peut dépasser 1 que si n₁ > n₂ et sin(i₁) > n₂/n₁, soit i₁ > i_L = arcsin(n₂/n₁).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les lois de l\'optique',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque notion à sa formule.',
+              pairs: [
+                { left: 'Indice de réfraction', right: '$n = \\dfrac{c}{v}$' },
+                { left: 'Chemin optique', right: '$L = n \\times d$ (milieu homogène)' },
+                { left: 'Loi de la réfraction', right: '$n_1 \\sin i_1 = n_2 \\sin i_2$' },
+                { left: 'Angle limite de réfraction', right: '$\\sin i_L = \\dfrac{n_2}{n_1}$ ($n_1 > n_2$)' },
+              ],
+              explanation:
+                'L\'indice compare la vitesse de la lumière dans le vide et dans le milieu ; les angles se mesurent toujours par rapport à la normale.',
             },
           },
         ],
@@ -319,16 +326,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la convention algébrique du prisme, $r$ est positif si le rayon réfracté se rapproche de la base. Pour un rayon entrant normalement à la première face ($i = 0$), on a immédiatement $r = 0$, donc $r\' = A$ !',
             exercise: {
               id: 'srit_opt_c1_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un rayon lumineux arrive sous **incidence normale** ($i = 0^\\circ$) sur la face d\'entrée d\'un prisme d\'angle au sommet $A = 30^\\circ$ et d\'indice $n = 1{,}5$. Que valent les angles internes $r$ et $r\'$ ?',
-              options: [
-                'r = 0° et r\' = 30°',
-                'r = 15° et r\' = 15°',
-                'r = 30° et r\' = 0°',
-                'r = 19,5° et r\' = 10,5°',
-              ],
-              correctAnswerIndex: 0,
+                'Un rayon arrive sous incidence normale sur un prisme d\'angle $A = 30^\\circ$. Sur la deuxième face, son angle d\'incidence interne $r\'$ vaut ___.',
+              options: ['0°', '15°', '60°', '30°'],
+              correctAnswerIndex: 3,
               explanation:
                 'Comme i = 0°, la première formule sin(i) = n sin(r) impose r = 0°. La troisième formule A = r + r\' donne alors immédiatement r\' = A - r = 30° - 0° = 30°.',
             },
@@ -385,15 +387,10 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retenez aussi l\'approximation des petits angles ($A \\ll 1\\text{ rad}$ et $i \\ll 1\\text{ rad}$) : la déviation d\'un prisme mince est constante et vaut **$D = (n - 1)A$** !',
             exercise: {
               id: 'srit_opt_c1_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour un prisme de petit angle au sommet $A = 4^\\circ$ et d\'indice $n = 1{,}50$ éclairé sous faible incidence, quelle est la valeur approchée de la déviation $D$ ?',
-              options: [
-                '2°',
-                '6°',
-                '4°',
-                '3°',
-              ],
+                'Un prisme de petit angle $A = 4^\\circ$ et d\'indice $n = 1{,}50$, éclairé sous faible incidence, dévie la lumière d\'environ ___.',
+              options: ['2°', '6°', '4°', '3°'],
               correctAnswerIndex: 0,
               explanation:
                 'Dans l\'approximation des petits angles, D ≈ (n - 1)·A = (1,50 - 1) × 4° = 0,50 × 4° = 2°.',
@@ -413,16 +410,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Différentielle de la déviation au minimum de déviation par rapport à l\'indice : $\\mathrm{d}D_m = \\frac{2\\sin(A/2)}{\\cos i_m}\\,\\mathrm{d}n$.',
             exercise: {
               id: 'srit_opt_c1_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lors de la dispersion de la lumière blanche par un prisme en verre normal (où l\'indice suit la loi de Cauchy $n(\\lambda) = A + B/\\lambda^2$ avec $B > 0$), quelle radiation subit la **plus grande déviation** ?',
-              options: [
-                'Le violet (courte longueur d\'onde, donc indice n plus élevé)',
-                'Le rouge (grande longueur d\'onde, donc indice n plus faible)',
-                'Le vert (situé au milieu du spectre visible)',
-                'Toutes les couleurs sont déviées du même angle D',
-              ],
-              correctAnswerIndex: 0,
+                'Un prisme en verre dévie davantage la lumière rouge que la lumière violette.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'Comme λ_violet < λ_rouge, la loi de Cauchy donne n_violet > n_rouge. Or la déviation D croît avec l\'indice n du prisme, donc le violet est davantage dévié vers la base que le rouge.',
             },
@@ -453,6 +445,28 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le rayon frappe l\'hypoténuse sous un angle d\'incidence interne de 45°. Il y a réflexion totale si sin(45°) > 1/n, soit √2 / 2 > 1/n, ce qui équivaut à n > √2 ≈ 1,414.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : la lame et le prisme',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque situation à la relation qui convient.',
+              pairs: [
+                { left: 'Lame à faces parallèles dans l\'air', right: '$i\' = i$' },
+                { left: 'Angles internes du prisme', right: '$A = r + r\'$' },
+                { left: 'Déviation du prisme', right: '$D = i + i\' - A$' },
+                { left: 'Minimum de déviation', right: '$i = i\'$ et $r = r\' = A/2$' },
+              ],
+              explanation:
+                'La lame ne fait que décaler le rayon. Dans le prisme, les deux angles internes s\'ajoutent pour donner A, et au minimum de déviation le trajet est symétrique.',
             },
           },
         ],
@@ -505,16 +519,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En pratique télécom, l\'écart relatif d\'indice $\\Delta = (n_1 - n_2)/n_1$ est faible, de l\'ordre de $1\\%$ (ex. $n_1 = 1{,}480$ et $n_2 = 1{,}465$).',
             exercise: {
               id: 'srit_opt_c1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle relation doivent obligatoirement vérifier l\'indice du cœur $n_1$ et l\'indice de la gaine optique $n_2$ d\'une fibre optique à saut d\'indice pour permettre le guidage par réflexion totale ?',
-              options: [
-                'n₁ > n₂ (l\'indice du cœur doit être strictement supérieur à celui de la gaine)',
-                'n₁ < n₂ (l\'indice de la gaine doit être supérieur à celui du cœur)',
-                'n₁ = n₂ (les deux indices doivent être égaux pour éviter la réfraction)',
-                'n₁ × n₂ = 1',
-              ],
-              correctAnswerIndex: 0,
+                'Pour guider la lumière dans une fibre à saut d\'indice, l\'indice du cœur doit être ___ à celui de la gaine.',
+              options: ['inférieur', 'supérieur', 'égal'],
+              correctAnswerIndex: 1,
               explanation:
                 'La réflexion totale interne à l\'interface cœur → gaine exige que la lumière se propage dans le milieu le plus réfringent (le cœur) vers le milieu le moins réfringent (la gaine), d\'où n₁ > n₂.',
             },
@@ -627,18 +636,13 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C\'est pour éviter que $\\varphi$ ne devienne inférieur à $\\varphi_L$ que les techniciens télécoms respectent toujours un **rayon de courbure minimal** lors du tirage des jarretières optiques !',
             exercise: {
               id: 'srit_opt_c1_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une fibre optique d\'ouverture numérique $\\text{ON} = \\sqrt{n_1^2 - n_2^2} = 0{,}26$ a sa face d\'entrée plongée dans un liquide d\'indice $n_0 = 1{,}30$. Que vaut le sinus du demi-angle maximal d\'acceptance $\\sin\\theta_{0,\\max}$ dans ce liquide ?',
-              options: [
-                'sin(θ₀,max) = ON / n₀ = 0,26 / 1,30 = 0,20',
-                'sin(θ₀,max) = ON = 0,26',
-                'sin(θ₀,max) = n₀ × ON = 0,338',
-                'sin(θ₀,max) = 0',
-              ],
+                'L’angle d’acceptance d’une fibre optique diminue quand sa face d’entrée est plongée dans un liquide.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'La loi de Snell-Descartes à la face d\'entrée donne n₀ sin(θ₀,max) = n₁ sin(θ₁,max) = √(n₁² - n₂²) = ON, d\'où sin(θ₀,max) = ON / n₀ = 0,26 / 1,30 = 0,20.',
+                'On a $n_0 \\sin\\theta_{0,\\max} = \\text{ON}$. Si l\'indice extérieur $n_0$ augmente, le sinus de l\'angle d\'acceptance diminue : par exemple, avec ON = 0,26 et n₀ = 1,30, il passe de 0,26 dans l\'air à 0,20 dans le liquide.',
             },
           },
           {
@@ -660,18 +664,35 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La troisième fenêtre télécom à $\\lambda_0 = 1550\\text{ nm}$ offre l\'atténuation minimale de la silice ($0{,}2\\text{ dB/km}$) : sur $15\\text{ km}$, la perte vaut $0{,}2 \\times 15 = 3\\text{ dB}$, soit la moitié de la puissance injectée.',
             exercise: {
               id: 'srit_opt_c1_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un laser injecte une puissance optique $P_e = 10\\text{ mW}$ à $\\lambda_0 = 1550\\text{ nm}$ dans une fibre optique de longueur $L = 50\\text{ km}$ ayant une atténuation linéique $\\alpha = 0{,}20\\text{ dB/km}$. Quelle est la puissance optique $P_s$ reçue en sortie ?',
-              options: [
-                '1,0 mW (perte totale de 10 dB, soit une division par 10)',
-                '5,0 mW (perte de 3 dB)',
-                '0,1 mW (perte de 20 dB)',
-                '2,0 mW',
-              ],
-              correctAnswerIndex: 0,
+                'Une fibre de $50\\text{ km}$ a une atténuation de $0{,}20\\text{ dB/km}$. Si on y injecte $10\\text{ mW}$, on reçoit en sortie ___.',
+              options: ['5,0 mW', '0,1 mW', '1,0 mW', '2,0 mW'],
+              correctAnswerIndex: 2,
               explanation:
                 'L\'affaiblissement total vaut A = α × L = 0,20 × 50 = 10 dB. Or 10 log₁₀(Pe / Ps) = 10 dB ⇔ Pe / Ps = 10¹ = 10, donc Ps = Pe / 10 = 10 mW / 10 = 1,0 mW.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la fibre optique',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Ouverture numérique', right: '$\\sqrt{n_1^2 - n_2^2}$' },
+                { left: 'Trajet maximal / trajet axial', right: '$n_1 / n_2$' },
+                { left: 'Affaiblissement total', right: '$\\alpha \\times L$ (en dB)' },
+                { left: 'Distance axiale entre deux rebonds', right: '$D_c / \\tan\\theta_1$' },
+              ],
+              explanation:
+                '$n_1$ est l\'indice du cœur, $n_2$ celui de la gaine, $D_c$ le diamètre du cœur et $\\theta_1$ l\'angle du rayon avec l\'axe.',
             },
           },
         ],
@@ -759,18 +780,13 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour un miroir (système catoptrique), l\'espace réel (objet ET image) se trouve **devant** la face réfléchissante, et l\'espace virtuel se trouve **derrière** le miroir !',
             exercise: {
               id: 'srit_opt_c2_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Comment caractérise-t-on physiquement une **image réelle** $A\'$ par opposition à une **image virtuelle** à la sortie d\'un système optique ?',
-              options: [
-                'Une image réelle est formée par la convergence effective des rayons émergents et peut être recueillie directement sur un écran',
-                'Une image réelle ne peut être vue qu\'à travers un oculaire et jamais sur un écran',
-                'Une image virtuelle est formée par la convergence effective des rayons émergents sur un écran',
-                'Une image réelle se trouve toujours derrière un miroir plan',
-              ],
-              correctAnswerIndex: 0,
+                'Une image virtuelle peut être recueillie directement sur un écran.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'En un point image réel A\', les rayons lumineux émergents se croisent physiquement : un écran placé en A\' affiche donc l\'image nette.',
+                'Seule une image réelle se forme sur un écran, car les rayons s\'y croisent vraiment. Pour une image virtuelle, ce sont les prolongements des rayons qui se croisent : on la voit en regardant dans le système.',
             },
           },
           {
@@ -886,15 +902,10 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Et si c\'est la personne qui avance de $d$ vers un miroir fixe ? Elle s\'approche de $d$ du miroir et son image s\'approche aussi de $d$ du miroir en sens inverse : la distance entre la personne et son image diminue donc de $2d$.',
             exercise: {
               id: 'srit_opt_c2_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un rayon laser fixe frappe un miroir plan. Si l\'on fait tourner le miroir d\'un angle $\\alpha = 12^\\circ$ autour de son axe, de quel angle tourne le rayon réfléchi ?',
-              options: [
-                '24° dans le même sens de rotation que le miroir',
-                '12° dans le même sens',
-                '6° dans le même sens',
-                '24° en sens opposé',
-              ],
+                'Un rayon laser fixe frappe un miroir plan. Si l\'on tourne le miroir de $12^\\circ$, le rayon réfléchi tourne de ___.',
+              options: ['24°', '12°', '6°', '36°'],
               correctAnswerIndex: 0,
               explanation:
                 'Lorsque le miroir tourne de α = 12°, sa normale tourne de 12°, ce qui modifie l\'angle d\'incidence de α et la direction totale du rayon réfléchi de 2α = 2 × 12° = 24° dans le même sens.',
@@ -914,18 +925,35 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour $\\alpha = 90^\\circ$ (deux miroirs à angle droit), le nombre d\'images d\'un objet ponctuel placées sur le cercle centré sur l\'arête vaut $N = \\frac{360^\\circ}{90^\\circ} - 1 = 3$ images.',
             exercise: {
               id: 'srit_opt_c2_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Deux miroirs plans $M_1$ et $M_2$ sont disposés à angle droit ($\\alpha = 90^\\circ$). Quel est l\'angle de déviation totale $D$ d\'un rayon lumineux qui se réfléchit successivement sur $M_1$ puis sur $M_2$ ?',
-              options: [
-                '180° quel que soit l\'angle d\'incidence (le rayon repart parallèlement au rayon incident en sens opposé)',
-                '90° quel que soit l\'angle d\'incidence',
-                'Il dépend de l\'angle d\'incidence initial i₁ sur le premier miroir',
-                '0° (le rayon continue dans la même direction et le même sens)',
-              ],
-              correctAnswerIndex: 0,
+                'Un rayon se réfléchit sur deux miroirs plans placés à angle droit. Sa déviation totale vaut ___.',
+              options: ['90°', '0°', '180°', '45°'],
+              correctAnswerIndex: 2,
               explanation:
                 'Deux réflexions successives sur un dièdre d\'angle α produisent une rotation d\'angle D = 2α. Pour α = 90°, D = 2 × 90° = 180° : le rayon émergent est antiparallèle au rayon incident (catadioptre).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les images',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme à sa définition.',
+              pairs: [
+                { left: 'Image réelle', right: 'les rayons émergents s\'y croisent vraiment' },
+                { left: 'Image virtuelle', right: 'seuls les prolongements des rayons s\'y croisent' },
+                { left: 'Stigmatisme rigoureux', right: 'un point objet donne un point image exact' },
+                { left: 'Conditions de Gauss', right: 'rayons proches de l\'axe et peu inclinés' },
+              ],
+              explanation:
+                'Le miroir plan est rigoureusement stigmatique. Les autres systèmes ne le sont qu\'à peu près, dans les conditions de Gauss.',
             },
           },
         ],
@@ -966,18 +994,13 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour un miroir sphérique, tout point situé **devant** la face réfléchissante (abscisse $\\overline{SM} < 0$) est **RÉEL**, et tout point situé **derrière** le miroir ($\\overline{SM} > 0$) est **VIRTUEL** !',
             exercise: {
               id: 'srit_opt_c2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'La lumière incidente se propageant de gauche à droite (sens positif de l\'axe), quels sont les signes algébriques du rayon $\\overline{SC}$ et de la distance focale $f = \\overline{SF}$ pour un **miroir sphérique concave** de rayon géométrique $50\\text{ cm}$ ?',
-              options: [
-                'SC = -50 cm < 0 et f = SF = -25 cm < 0 (foyer réel situé devant le miroir)',
-                'SC = +50 cm > 0 et f = SF = +25 cm > 0 (foyer virtuel situé derrière le miroir)',
-                'SC = -50 cm < 0 et f = SF = +25 cm > 0',
-                'SC = +50 cm > 0 et f = SF = -25 cm < 0',
-              ],
-              correctAnswerIndex: 0,
+                'Un miroir sphérique a un rayon géométrique de $50\\text{ cm}$. Son foyer se trouve à ___ de son sommet.',
+              options: ['50 cm', '100 cm', '25 cm', '12,5 cm'],
+              correctAnswerIndex: 2,
               explanation:
-                'Pour un miroir concave (creux tourné vers la gauche d\'où vient la lumière), le centre C et le foyer F (milieu de SC) sont situés à gauche du sommet S : leurs mesures algébriques sont négatives, SC = -50 cm et SF = SC/2 = -25 cm.',
+                'Dans les conditions de Gauss, le foyer F est le milieu de [SC] : la distance SF est la moitié du rayon, soit 25 cm.',
             },
           },
           {
@@ -1032,16 +1055,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Conséquence immédiate de $\\gamma = -\\overline{SA\'}/\\overline{SA}$ : si $A$ et $A\'$ ont le même signe (tous deux réels devant le miroir), $\\gamma < 0$ donc l\'image est **renversée** ; s\'ils sont de signes opposés (objet réel, image virtuelle), $\\gamma > 0$ donc l\'image est **droite** !',
             exercise: {
               id: 'srit_opt_c2_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un objet réel $AB$ est placé à $15\\text{ cm}$ devant un **miroir sphérique convexe** de rayon de courbure $R = +60\\text{ cm}$ ($\\overline{SA} = -15\\text{ cm}$ et $f = \\overline{SF} = +30\\text{ cm}$). Que valent la position $\\overline{SA\'}$ et le grandissement $\\gamma$ de l\'image ?',
-              options: [
-                'SA\' = +10 cm (image virtuelle) et γ = +2/3 (image droite et réduite)',
-                'SA\' = -30 cm (image réelle) et γ = -2 (image renversée et agrandie)',
-                'SA\' = +30 cm (image virtuelle) et γ = -2',
-                'SA\' = -10 cm (image réelle) et γ = +2/3',
-              ],
-              correctAnswerIndex: 0,
+                'Un objet réel est placé à $15\\text{ cm}$ devant un miroir convexe de distance focale $+30\\text{ cm}$ : son image est réelle.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'Avec 1/SA\' + 1/SA = 1/f, on a 1/SA\' = 1/30 - 1/(-15) = 1/30 + 2/30 = 3/30 = 1/10 ⇒ SA\' = +10 cm > 0 (image virtuelle derrière le miroir convexe). Le grandissement vaut γ = -SA\'/SA = -10 / (-15) = +2/3 > 0 (droite et réduite : principe du rétroviseur grand angle).',
             },
@@ -1106,15 +1124,10 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si le rayon vise un foyer ou un centre **virtuel** situé derrière un miroir convexe, tracez la partie derrière le miroir en **pointillés** !',
             exercise: {
               id: 'srit_opt_c2_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment se comporte un rayon lumineux incident dont la direction passe par le **centre de courbure $C$** d\'un miroir sphérique (concave ou convexe) ?',
-              options: [
-                'Il frappe le miroir sous incidence normale (i = 0) et se réfléchit exactement sur lui-même en sens inverse',
-                'Il se réfléchit parallèlement à l\'axe optique principal',
-                'Il se réfléchit en passant par le sommet S',
-                'Il subit une déviation de 90°',
-              ],
+                'Un rayon dont la direction passe par le centre $C$ d\'un miroir sphérique se réfléchit ___.',
+              options: ['sur lui-même', 'vers le foyer F', 'parallèlement à l\'axe', 'à angle droit'],
               correctAnswerIndex: 0,
               explanation:
                 'Tout rayon d\'une sphère est normal à la surface sphérique en son point d\'impact. L\'angle d\'incidence par rapport à la normale (C-I) est donc i = 0, d\'où r = 0 : le rayon repart sur lui-même.',
@@ -1146,6 +1159,28 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Dans les conditions de Gauss, tout faisceau incident cylindrique incliné par rapport à l\'axe optique converge en un foyer secondaire appartenant au plan focal (plan orthogonal à l\'axe passant par F).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les rayons d\'un miroir sphérique',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque rayon incident à son rayon réfléchi.',
+              pairs: [
+                { left: 'Parallèle à l\'axe optique', right: 'passe par le foyer $F$' },
+                { left: 'Passant par le foyer $F$', right: 'repart parallèle à l\'axe optique' },
+                { left: 'Passant par le centre $C$', right: 'revient sur lui-même' },
+                { left: 'Frappant le sommet $S$', right: 'symétrique par rapport à l\'axe optique' },
+              ],
+              explanation:
+                'Deux de ces quatre rayons suffisent pour construire l\'image d\'un point. Pour un miroir convexe, ce sont les prolongements qui passent par F ou par C.',
             },
           },
         ],
@@ -1186,16 +1221,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C\'est la propriété $\\overline{SA} = \\overline{SC} \\implies \\overline{SA\'} = \\overline{SC}$ avec $\\gamma = -1$ qui permet de mesurer expérimentalement le rayon de courbure $R$ d\'un miroir concave par **autocollimation au centre** !',
             exercise: {
               id: 'srit_opt_c2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Devant un miroir sphérique concave de sommet $S$, de foyer $F$ et de centre $C$, où faut-il placer un objet réel $AB$ pour obtenir sur un écran une **image réelle, renversée et strictement plus grande que l\'objet** ($\\gamma < -1$) ?',
-              options: [
-                'Entre le centre de courbure C et le foyer principal F',
-                'Au-delà du centre de courbure C (entre -∞ et C)',
-                'Exactement au centre de courbure C',
-                'Entre le foyer principal F et le sommet S',
-              ],
-              correctAnswerIndex: 0,
+                'Un miroir concave donne une image réelle, renversée et agrandie quand l\'objet réel est placé entre ___.',
+              options: ['F et S', 'C et F', 'l\'infini et C'],
+              correctAnswerIndex: 1,
               explanation:
                 'Lorsque l\'objet réel A est situé entre C et F (|f| < |SA| < 2|f|), on a 0 > FA > -|f|, donc γ = -f / FA < -1 et l\'image A\' est réelle (située au-delà de C), renversée et agrandie.',
             },
@@ -1242,15 +1272,10 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C\'est pourquoi les rétroviseurs automobiles et les miroirs de sécurité routière aux carrefours sont des **miroirs convexes** : ils offrent une image toujours droite et un très large champ de vision (en contrepartie, les objets paraissent plus petits et plus éloignés qu\'en réalité).',
             exercise: {
               id: 'srit_opt_c2_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un objet réel est placé à une distance quelconque devant un **miroir sphérique convexe**. Quelle est systématiquement la nature de son image ?',
-              options: [
-                'Toujours virtuelle, droite et réduite (0 < γ < 1), située derrière le miroir entre S et F',
-                'Toujours réelle, renversée et réduite',
-                'Virtuelle et agrandie si l\'objet est proche de S, réelle et renversée s\'il est loin',
-                'Toujours virtuelle, renversée et agrandie',
-              ],
+                'Un miroir convexe donne toujours, d\'un objet réel, une image virtuelle, droite et réduite.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Pour un miroir convexe (f > 0) et tout objet réel (SA < 0), 1/SA\' = 1/f + 1/|SA| > 1/f > 0, donc 0 < SA\' < f (virtuelle entre S et F) et 0 < γ = SA\'/|SA| < 1 (droite et réduite).',
@@ -1331,18 +1356,35 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifiez toujours la cohérence des signes à la fin d\'un calcul : pour un miroir concave, on doit trouver $f < 0$ et $R = 2f < 0$.',
             exercise: {
               id: 'srit_opt_c2_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un objet réel $AB$ est placé à $20\\text{ cm}$ devant un miroir sphérique concave ($\\overline{SA} = -20\\text{ cm}$). On recueille une image réelle nette sur un écran placé à $60\\text{ cm}$ devant le miroir ($\\overline{SA\'} = -60\\text{ cm}$). Que valent le grandissement $\\gamma$ et le rayon de courbure $R = \\overline{SC}$ du miroir ?',
-              options: [
-                'γ = -3 et R = -30 cm (distance focale f = -15 cm)',
-                'γ = +3 et R = -30 cm',
-                'γ = -3 et R = -15 cm',
-                'γ = -1/3 et R = -60 cm',
-              ],
+                'Un objet est à $20\\text{ cm}$ devant un miroir concave et son image nette se forme sur un écran à $60\\text{ cm}$ du miroir. Le grandissement vaut ___.',
+              options: ['−3', '+3', '−1/3', '−2'],
               correctAnswerIndex: 0,
               explanation:
-                'Le grandissement vaut γ = -SA\' / SA = -(-60) / (-20) = -3. Par ailleurs, 1/f = 1/SA\' + 1/SA = 1/(-60) + 1/(-20) = -4/60 = -1/15 ⇒ f = -15 cm, d\'où le rayon de courbure R = 2f = -30 cm.',
+                'γ = −SA′ / SA = −(−60) / (−20) = −3 : l\'image est renversée et trois fois plus grande que l\'objet.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : le miroir concave',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch2_p3_relier',
+              type: 'match',
+              prompt: 'L\'objet est réel. Relie sa position à la nature de l\'image donnée par un miroir concave.',
+              pairs: [
+                { left: 'Au-delà du centre $C$', right: 'réelle, renversée, réduite' },
+                { left: 'Au centre $C$', right: 'réelle, renversée, de même taille' },
+                { left: 'Entre $C$ et $F$', right: 'réelle, renversée, agrandie' },
+                { left: 'Entre $F$ et $S$', right: 'virtuelle, droite, agrandie' },
+              ],
+              explanation:
+                'Quand l\'objet s\'approche du foyer, l\'image réelle grandit et s\'éloigne ; une fois le foyer dépassé, elle devient virtuelle : c\'est l\'effet loupe.',
             },
           },
         ],
@@ -1440,18 +1482,13 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour une lame de verre d\'épaisseur $e = 6\\text{ mm}$ et d\'indice $n = 1{,}5$ interposée devant un objet, l\'image est avancée dans le sens de la lumière de $\\overline{AA\'} = 6\\times(1 - 1/1{,}5) = 2\\text{ mm}$.',
             exercise: {
               id: 'srit_opt_c3_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On interpose une lame de verre à faces parallèles d\'épaisseur $e = 9\\text{ mm}$ et d\'indice $n = 1{,}5$ (placée dans l\'air) perpendiculairement aux rayons issus d\'un objet ponctuel $A$. Dans les conditions de Gauss, de combien et dans quel sens l\'image $A\'$ est-elle décalée par rapport à $A$ ?',
-              options: [
-                'AA\' = +3 mm dans le sens de propagation de la lumière (car e(1 - 1/n) = 9 × (1 - 2/3) = 3 mm)',
-                'AA\' = -3 mm en sens inverse de la lumière',
-                'AA\' = +6 mm dans le sens de la lumière',
-                'AA\' = 0 mm (la lame ne décale pas l\'image)',
-              ],
+                'Une lame de verre d\'épaisseur $9\\text{ mm}$ et d\'indice $1{,}5$ rapproche l\'image d\'un point de ___.',
+              options: ['3 mm', '6 mm', '9 mm', '1,5 mm'],
               correctAnswerIndex: 0,
               explanation:
-                'Le décalage longitudinal produit par une lame à faces parallèles dans les conditions de Gauss vaut AA\' = e(1 - 1/n) = 9 × (1 - 1/1,5) = 9 × (1/3) = +3 mm dans le sens de propagation de la lumière.',
+                'Dans les conditions de Gauss, le décalage vaut e(1 − 1/n) = 9 × (1 − 1/1,5) = 3 mm, dans le sens de propagation de la lumière.',
             },
           },
           {
@@ -1501,16 +1538,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : si l\'on plonge une lentille biconvexe en verre ($n = 1{,}5$) dans un liquide plus réfringent que le verre (ex. sulfure de carbone $n_0 = 1{,}63$), le facteur $(n/n_0 - 1)$ devient négatif et la lentille biconvexe devient **divergente** !',
             exercise: {
               id: 'srit_opt_c3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour une **lentille mince divergente** de vergence $V = -4\\,\\delta$ placée dans l\'air (lumière de gauche à droite), quelles sont les positions algébriques de son foyer principal image $F\'$ et de son foyer principal objet $F$ par rapport au centre optique $O$ ?',
-              options: [
-                'OF\' = f\' = -25 cm (à gauche de O) et OF = -f\' = +25 cm (à droite de O)',
-                'OF\' = f\' = +25 cm (à droite de O) et OF = -25 cm (à gauche de O)',
-                'OF\' = OF = -25 cm (les deux foyers sont confondus à gauche de O)',
-                'OF\' = -4 cm et OF = +4 cm',
-              ],
-              correctAnswerIndex: 0,
+                'Une lentille a une vergence $V = -4\\,\\delta$. Sa distance focale image vaut ___.',
+              options: ['+25 cm', '−25 cm', '−4 cm', '−40 cm'],
+              correctAnswerIndex: 1,
               explanation:
                 'Avec V = -4 δ, la distance focale image vaut f\' = OF\' = 1/V = -0,25 m = -25 cm (F\' est donc à gauche de O, virtuel). Par symétrie OF = -OF\', le foyer objet F est à OF = +25 cm (à droite de O, virtuel).',
             },
@@ -1529,15 +1561,10 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour tracer l\'émergent d\'un rayon incident oblique quelconque, tracez la **parallèle à ce rayon passant par $O$** (non déviée) : elle coupe le **plan focal image** $\\mathcal{P}_{F\'}$ au foyer secondaire image $\\Phi\'$ par lequel passe le rayon émergent !',
             exercise: {
               id: 'srit_opt_c3_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la propriété fondamentale de tout rayon lumineux passant par le **centre optique $O$** d\'une lentille mince (convergente ou divergente) ?',
-              options: [
-                'Il traverse la lentille en ligne droite sans subir aucune déviation',
-                'Il émerge parallèlement à l\'axe optique principal',
-                'Il est réfléchi sur lui-même en sens inverse',
-                'Il converge systématiquement au foyer principal image F\'',
-              ],
+                'Un rayon qui passe par le centre optique d\'une lentille mince n\'est pas dévié.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Au centre optique O, les plans tangents aux deux faces de la lentille sont parallèles et l\'épaisseur est négligeable : le rayon n\'est ni dévié ni décalé.',
@@ -1569,6 +1596,28 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Pour une lentille plan-convexe dans l\'air, 1/f\' = (n - 1)(1/|R| - 0) = (1,50 - 1) / 30 cm = 0,50 / 30 = 1 / 60 cm⁻¹, d\'où f\' = +60 cm.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : les lentilles minces',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à sa valeur ou à son effet.',
+              pairs: [
+                { left: 'Vergence d\'une lentille', right: '$V = \\dfrac{1}{f\'}$' },
+                { left: 'Lentille convergente', right: '$f\' > 0$' },
+                { left: 'Lentille divergente', right: '$f\' < 0$' },
+                { left: 'Rayon parallèle à l\'axe optique', right: 'sort en direction du foyer image $F\'$' },
+              ],
+              explanation:
+                'La vergence s\'exprime en dioptries quand $f\'$ est en mètres. Avec une lentille divergente, c\'est le prolongement du rayon qui passe par $F\'$.',
             },
           },
         ],
@@ -1614,15 +1663,10 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Conséquence immédiate de $\\gamma = +\\overline{OA\'}/\\overline{OA}$ : si un objet réel ($\\overline{OA} < 0$) donne une image réelle ($\\overline{OA\'} > 0$), alors $\\gamma < 0$ (**image renversée**) ; s\'il donne une image virtuelle ($\\overline{OA\'} < 0$), alors $\\gamma > 0$ (**image droite**) !',
             exercise: {
               id: 'srit_opt_c3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un objet réel $AB$ est placé à $30\\text{ cm}$ devant une lentille mince convergente de distance focale $f\' = +20\\text{ cm}$ ($\\overline{OA} = -30\\text{ cm}$). Que valent la position $\\overline{OA\'}$, la nature de l\'image et le grandissement $\\gamma$ ?',
-              options: [
-                'OA\' = +60 cm (image réelle après la lentille) et γ = -2 (image renversée et 2 fois plus grande)',
-                'OA\' = -60 cm (image virtuelle avant la lentille) et γ = +2 (image droite)',
-                'OA\' = +12 cm (image réelle) et γ = -0,4',
-                'OA\' = +30 cm et γ = -1',
-              ],
+                'Un objet est à $30\\text{ cm}$ devant une lentille convergente de distance focale $f\' = +20\\text{ cm}$. L\'image se forme à ___ après la lentille.',
+              options: ['60 cm', '12 cm', '30 cm', '50 cm'],
               correctAnswerIndex: 0,
               explanation:
                 'De 1/OA\' - 1/OA = 1/f\', on tire 1/OA\' = 1/20 + 1/(-30) = (3 - 2)/60 = 1/60 ⇒ OA\' = +60 cm > 0 (image réelle située 60 cm après la lentille). Le grandissement vaut γ = +OA\'/OA = 60 / (-30) = -2.',
@@ -1708,16 +1752,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La formule de Bessel $f\' = \\frac{D^2 - d^2}{4D}$ est la méthode de TP la plus précise pour mesurer $f\'$ car elle ne nécessite pas de repérer le centre optique $O$ à l\'intérieur de la monture de la lentille !',
             exercise: {
               id: 'srit_opt_c3_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un objet lumineux et un écran fixe sont distants de $D = 100\\text{ cm}$. En déplaçant une lentille convergente entre l\'objet et l\'écran, on obtient une image nette sur l\'écran pour deux positions de la lentille distantes de $d = 60\\text{ cm}$. Quelle est la distance focale $f\'$ de la lentille (formule de Bessel) ?',
-              options: [
-                'f\' = 16 cm',
-                'f\' = 25 cm',
-                'f\' = 20 cm',
-                'f\' = 40 cm',
-              ],
-              correctAnswerIndex: 0,
+                'Par la méthode de Bessel, avec $D = 100\\text{ cm}$ et $d = 60\\text{ cm}$, la distance focale vaut ___.',
+              options: ['25 cm', '20 cm', '40 cm', '16 cm'],
+              correctAnswerIndex: 3,
               explanation:
                 'D\'après la formule de Bessel, f\' = (D² - d²) / (4D) = (100² - 60²) / (4 × 100) = (10 000 - 3 600) / 400 = 6 400 / 400 = 16 cm.',
             },
@@ -1764,18 +1803,35 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Remarque importante : la position et l\'inclinaison exacte de la distance entre la lentille et le miroir plan n\'ont **aucune influence** en autocollimation, car le faisceau entre la lentille et le miroir est un faisceau de rayons parallèles !',
             exercise: {
               id: 'srit_opt_c3_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lors d\'une mesure par **autocollimation** avec un miroir plan placé à $8\\text{ cm}$ derrière une lentille mince convergente, on obtient une image nette renversée dans le plan même de l\'objet lorsque celui-ci est situé à $25\\text{ cm}$ devant la lentille. Quelle est la distance focale $f\'$ de la lentille ?',
-              options: [
-                'f\' = +25 cm (la distance de 8 cm au miroir plan n\'intervient pas)',
-                'f\' = +33 cm (25 cm + 8 cm)',
-                'f\' = +17 cm (25 cm - 8 cm)',
-                'f\' = +12,5 cm (25 cm / 2)',
-              ],
-              correctAnswerIndex: 0,
+                'En autocollimation, la distance focale mesurée dépend de la distance entre la lentille et le miroir plan.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'En autocollimation, l\'objet est au foyer principal objet F de la lentille pour que le faisceau émergent de la lentille soit parallèle à l\'axe optique et revienne sur lui-même après réflexion sur le miroir plan (quelle que soit la distance lentille-miroir). Donc f\' = |OA| = 25 cm.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : les relations des lentilles',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque relation à sa formule.',
+              pairs: [
+                { left: 'Conjugaison de Descartes', right: '$\\dfrac{1}{OA\'} - \\dfrac{1}{OA} = \\dfrac{1}{f\'}$' },
+                { left: 'Conjugaison de Newton', right: '$FA \\times F\'A\' = -f\'^2$' },
+                { left: 'Grandissement', right: '$\\gamma = \\dfrac{OA\'}{OA}$' },
+                { left: 'Méthode de Bessel', right: '$f\' = \\dfrac{D^2 - d^2}{4D}$' },
+              ],
+              explanation:
+                'Toutes les distances sont algébriques. Descartes prend l\'origine au centre optique O, Newton aux foyers F et F\'.',
             },
           },
         ],
@@ -1821,16 +1877,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Lorsqu\'on applique Gullstrand $V = V_1 + V_2 - e V_1 V_2$ avec $V_1, V_2$ en dioptries ($\\delta = \\text{m}^{-1}$), n\'oubliez jamais de convertir l\'écartement $e$ **en mètres** !',
             exercise: {
               id: 'srit_opt_c3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On associe deux lentilles minces de vergences $V_1 = +10\\,\\delta$ ($f\'_1 = +10\\text{ cm}$) et $V_2 = +5\\,\\delta$ ($f\'_2 = +20\\text{ cm}$). Que vaut la vergence équivalente $V$ lorsqu\'elles sont **accolées** ($e = 0$), et quelle distance $e = \\overline{O_1O_2}$ faut-il choisir pour que le système soit **afocal** ($V = 0$) ?',
-              options: [
-                'Accolées : V = +15 δ ; Système afocal : e = f\'₁ + f\'₂ = 30 cm',
-                'Accolées : V = +15 δ ; Système afocal : e = f\'₂ - f\'₁ = 10 cm',
-                'Accolées : V = +50 δ ; Système afocal : e = 15 cm',
-                'Accolées : V = +5 δ ; Système afocal : e = 30 cm',
-              ],
-              correctAnswerIndex: 0,
+                'Deux lentilles minces accolées de vergences $+10\\,\\delta$ et $+5\\,\\delta$ ont ensemble une vergence de ___.',
+              options: ['+50 δ', '+5 δ', '+7,5 δ', '+15 δ'],
+              correctAnswerIndex: 3,
               explanation:
                 'Accolées (e = 0) : V = V₁ + V₂ = 10 + 5 = +15 δ. Le système est afocal (V = 0) lorsque le foyer image F\'₁ coïncide avec le foyer objet F₂, soit e = f\'₁ + f\'₂ = 10 cm + 20 cm = 30 cm (en effet V = 15 - 0,30 × 50 = 0).',
             },
@@ -1882,18 +1933,13 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce de calcul pour la myopie : si un œil myope ne voit net au plus loin qu\'à $D_{\\text{PR}} = 50\\text{ cm}$ ($\\overline{OA} = -0{,}50\\text{ m}$), le verre correcteur doit donner d\'un objet à l\'infini une image virtuelle en son PR, donc **$f\'_{\\text{verre}} = -0{,}50\\text{ m}$** soit **$V = -2{,}0\\,\\delta$** !',
             exercise: {
               id: 'srit_opt_c3_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un étudiant myope a son Punctum Remotum (PR) situé à $40\\text{ cm}$ devant ses yeux (au-delà de $40\\text{ cm}$, il voit flou). Quelle doit être la vergence $V$ de ses verres correcteurs (supposés accolés à l\'œil) pour ramener sa vision nette à l\'infini sans accommoder ?',
-              options: [
-                'V = -2,5 δ (lentille divergente de distance focale f\' = -40 cm)',
-                'V = +2,5 δ (lentille convergente de distance focale f\' = +40 cm)',
-                'V = -4,0 δ (lentille divergente)',
-                'V = +4,0 δ (lentille convergente)',
-              ],
+                'Un œil myope se corrige avec une lentille divergente.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Pour voir net à l\'infini sans accommoder, la lentille correctrice doit former d\'un objet situé à l\'infini (OA → -∞) une image virtuelle au PR de l\'œil myope (OA\' = f\' = -0,40 m). Sa vergence vaut donc V = 1/f\' = 1/(-0,40) = -2,5 δ (lentille divergente).',
+                'L’œil myope est trop convergent : l’image d’un objet lointain se forme avant la rétine. Une vergence négative la repousse sur la rétine.',
             },
           },
           {
@@ -1981,18 +2027,35 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans une **lunette de Galilée** (jumelles de théâtre), l\'oculaire est une lentille **divergente** ($f\'_2 < 0$) : la condition afocale $F\'_1 = F_2$ donne un tube plus court $e = f\'_1 - |f\'_2|$ et une image finale **droite** !',
             exercise: {
               id: 'srit_opt_c3_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une lunette astronomique afocale est constituée d\'un objectif convergent de distance focale $f\'_1 = +90\\text{ cm}$ et de diamètre $D = 60\\text{ mm}$, et d\'un oculaire convergent de distance focale $f\'_2 = +3{,}0\\text{ cm}$. Que valent la distance $e = \\overline{O_1O_2}$ entre les deux lentilles, le grossissement $G$ de la lunette et le diamètre $d$ du cercle oculaire ?',
-              options: [
-                'e = 93 cm, G = 30 et d = D / G = 2,0 mm',
-                'e = 87 cm, G = 30 et d = 2,0 mm',
-                'e = 93 cm, G = 270 et d = 20 mm',
-                'e = 30 cm, G = 30 et d = 60 mm',
-              ],
-              correctAnswerIndex: 0,
+                'Une lunette afocale a un objectif de $90\\text{ cm}$ et un oculaire de $3{,}0\\text{ cm}$ de distance focale. Son grossissement vaut ___.',
+              options: ['93', '30', '87', '270'],
+              correctAnswerIndex: 1,
               explanation:
-                'Pour une lunette astronomique afocale (F\'₁ confondu avec F₂), la distance entre les centres optiques vaut e = f\'₁ + f\'₂ = 90 + 3 = 93 cm. Le grossissement vaut G = f\'₁ / f\'₂ = 90 / 3 = 30, et le diamètre du cercle oculaire vaut d = D / G = 60 mm / 30 = 2,0 mm.',
+                'G = f\'₁ / f\'₂ = 90 / 3,0 = 30. La somme f\'₁ + f\'₂ = 93 cm est la longueur de la lunette.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : les instruments d\'optique',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_optique_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque instrument à sa caractéristique.',
+              pairs: [
+                { left: 'Loupe', right: 'une seule lentille convergente' },
+                { left: 'Microscope', right: 'deux lentilles, pour un petit objet proche' },
+                { left: 'Lunette afocale', right: '$G = f\'_1 / f\'_2$, pour un objet lointain' },
+                { left: 'Verre correcteur du myope', right: 'lentille divergente' },
+              ],
+              explanation:
+                'Le microscope et la lunette ont tous deux un objectif et un oculaire ; la lunette astronomique est réglée pour des objets à l\'infini.',
             },
           },
         ],

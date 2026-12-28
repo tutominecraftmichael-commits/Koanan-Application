@@ -92,18 +92,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En revanche, un décret qui nomme nommément « Monsieur X » au poste de Directeur Général de l’ARTCI ou qui accorde la nationalité à une personne précise est une **mesure individuelle** et non une règle de droit.',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p1_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi un article de la Constitution qui définit les pouvoirs du Président de la République conserve-t-il le caractère général et impersonnel d’une règle de droit, bien qu’il n’y ait qu’un seul Président en exercice ?',
-              options: [
-                'Parce qu’il vise abstraitement la fonction présidentielle et tout titulaire présent ou futur de cette fonction, sans désigner un individu particulier',
-                'Parce qu’une règle constitutionnelle est par définition une décision individuelle dépourvue de portée générale',
-                'Parce que le Président de la République n’est pas un sujet de droit en Côte d’Ivoire',
-                'Parce que ce texte s’applique simultanément à tous les citoyens majeurs sans condition de fonction',
-              ],
+                'Un article de la Constitution qui parle du Président de la République est une règle générale.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'La généralité et l’impersonnalité tiennent au fait que la règle statue par voie abstraite pour l’institution (la fonction présidentielle) et non intuitu personae pour un individu nommément désigné.',
+                'La règle vise la fonction, donc tout titulaire présent ou futur, et non une personne désignée par son nom.',
             },
           },
           {
@@ -120,18 +115,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Structure logique de toute règle de droit : **Présupposé / Hypothèse** (*Si telle situation se produit...*) $\\longrightarrow$ **Imputation / Effet de droit** (*...alors telle conséquence juridique s’applique*).',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p1_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que signifie précisément le caractère « permanent » de la règle de droit ?',
-              options: [
-                'Qu’elle s’applique de façon continue et répétée à toutes les situations entrant dans son champ, depuis son entrée en vigueur jusqu’à son abrogation',
-                'Qu’aucune loi votée par le Parlement ne peut jamais être modifiée ni abrogée par une loi nouvelle',
-                'Qu’une loi cesse automatiquement d’être obligatoire dès lors qu’elle n’a pas été appliquée par un tribunal pendant six mois',
-                'Qu’elle ne s’applique qu’une seule fois au premier litige survenu après sa publication au Journal Officiel',
-              ],
+                'Une règle de droit s’applique de son entrée en vigueur jusqu’à son ___.',
+              options: ['abrogation', 'adoption', 'interprétation', 'anniversaire'],
               correctAnswerIndex: 0,
               explanation:
-                'La règle de droit ne s’épuise pas par une première application : elle a vocation à régir un nombre indéfini de situations futures tant qu’elle n’a pas été régulièrement abrogée.',
+                'C’est le caractère permanent : la règle s’applique de façon continue à toutes les situations prévues, tant qu’elle n’est pas abrogée.',
             },
           },
           {
@@ -204,18 +194,35 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne coche jamais qu’une règle supplétive est « facultative et dépourvue de force obligatoire » : elle s’applique obligatoirement par défaut en cas de silence du contrat !',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p1_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la différence exacte entre une règle de droit impérative (d’ordre public) et une règle de droit supplétive ?',
-              options: [
-                'Nul ne peut déroger par contrat à une règle impérative, tandis que les parties peuvent écarter une règle supplétive par une clause contraire (à défaut, la règle supplétive s’impose à elles)',
-                'Seule la règle impérative est une règle de droit, tandis que la règle supplétive est une simple règle de politesse non sanctionnée par le juge',
-                'Une règle supplétive ne s’applique qu’en droit pénal et jamais en droit des contrats',
-                'Les particuliers peuvent librement déroger à une règle impérative d’ordre public par une simple convention sous seing privé',
-              ],
-              correctAnswerIndex: 0,
+                'Une règle que les parties peuvent écarter par contrat est une règle ___.',
+              options: ['impérative', 'd’ordre public', 'supplétive', 'pénale'],
+              correctAnswerIndex: 2,
               explanation:
                 'Conformément à l’article 6 du Code civil, les règles impératives (d’ordre public) interdisent toute dérogation conventionnelle, tandis que les règles supplétives laissent aux contractants la liberté d’aménager autrement leurs rapports mais s’imposent à eux s’ils ont gardé le silence.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les caractères de la règle de droit',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme à sa définition.',
+              pairs: [
+                { left: 'Droit objectif', right: 'l’ensemble des règles' },
+                { left: 'Droit subjectif', right: 'une prérogative d’une personne' },
+                { left: 'Caractère obligatoire', right: 'la règle est garantie par une sanction de l’État' },
+                { left: 'Règle impérative', right: 'personne ne peut y déroger par contrat' },
+              ],
+              explanation:
+                'Le mot « droit » a deux sens. Ce qui distingue vraiment la règle de droit des autres règles sociales, c’est la sanction de l’État.',
             },
           },
         ],
@@ -258,16 +265,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La **nullité** sanctionne un vice existant dès la formation du contrat (contrat mal né), tandis que la **résolution/résiliation** sanctionne l’inexécution d’un contrat valablement formé.',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle sanction civile prononcée par le juge a pour effet d’anéantir rétroactivement un contrat qui ne respectait pas les conditions légales de validité lors de sa conclusion ?',
-              options: [
-                'La nullité du contrat',
-                'La réclusion criminelle à perpétuité',
-                'L’amende contraventionnelle de police',
-                'La révocation disciplinaire de la fonction publique',
-              ],
-              correctAnswerIndex: 0,
+                'La sanction civile qui efface un contrat mal formé, comme s’il n’avait jamais existé, est la ___.',
+              options: ['amende', 'nullité', 'réclusion', 'révocation'],
+              correctAnswerIndex: 1,
               explanation:
                 'La nullité est la sanction civile qui frappe un acte juridique entaché d’un vice lors de sa formation : l’acte est censé n’avoir jamais existé (effet rétroactif).',
             },
@@ -286,18 +288,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fréquent : l’**amende** est une peine PÉNALE versée au Trésor public (à l’État), alors que les **dommages-intérêts** sont une réparation CIVILE versée à la victime !',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p2_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la différence fondamentale entre une amende pénale et des dommages-intérêts ?',
-              options: [
-                'L’amende est une peine répressive versée au Trésor public (à l’État) pour punir une infraction, tandis que les dommages-intérêts sont une sanction civile versée à la victime pour réparer son préjudice',
-                'L’amende est versée directement sur le compte bancaire de la victime, tandis que les dommages-intérêts sont versés au Procureur de la République',
-                'Les dommages-intérêts ne peuvent être prononcés que pour les crimes passibles de la prison à vie',
-                'Il n’existe aucune différence juridique entre une amende et des dommages-intérêts',
-              ],
-              correctAnswerIndex: 0,
+                'L’amende pénale est versée à la victime.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’amende est une sanction pénale pécuniaire perçue par l’État en punition d’une infraction ; les dommages-intérêts sont une sanction civile réparatrice allouée à la personne lésée.',
+                'L’amende est versée à l’État, pour punir. Ce sont les dommages-intérêts qui sont versés à la victime, pour réparer son préjudice.',
             },
           },
           {
@@ -398,18 +395,35 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple d’obligation morale restée aux frontières du droit : l’**obligation naturelle** (devoir de conscience non exigible en justice, mais qui, s’il est exécuté volontairement en connaissance de cause, devient une obligation civile valable ne donnant pas lieu à remboursement).',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p2_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment appelle-t-on en droit civil un devoir de conscience (comme aider financièrement un frère ou payer une dette prescrite) dont le créancier ne peut pas exiger l’exécution forcée en justice, mais dont le paiement volontaire est juridiquement valable et ne peut plus être réclamé en remboursement ?',
-              options: [
-                'Une obligation naturelle',
-                'Une infraction criminelle',
-                'Une règle constitutionnelle d’ordre public',
-                'Une sanction administrative disciplinaire',
-              ],
-              correctAnswerIndex: 0,
+                'Payer une dette prescrite est un devoir de conscience que le créancier ne peut pas exiger en justice : c’est une obligation ___.',
+              options: ['pénale', 'civile parfaite', 'naturelle', 'constitutionnelle'],
+              correctAnswerIndex: 2,
               explanation:
                 'Située à la frontière de la morale et du droit (art. 1235 al. 2 du Code civil), l’obligation naturelle ne peut faire l’objet d’une exécution forcée, mais son exécution volontaire exclut toute répétition (demande de remboursement) et sa promesse d’exécution la transforme en obligation civile.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les sanctions',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque sanction à son type.',
+              pairs: [
+                { left: 'Dommages-intérêts', right: 'sanction civile' },
+                { left: 'Emprisonnement', right: 'sanction pénale' },
+                { left: 'Suspension d’une licence par un régulateur', right: 'sanction administrative' },
+                { left: 'Remords ou réprobation', right: 'sanction morale' },
+              ],
+              explanation:
+                'Une même faute peut entraîner plusieurs sanctions : par exemple une peine de prison et des dommages-intérêts.',
             },
           },
         ],
@@ -524,16 +538,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Une grande école publique étant un Établissement Public National (EPN), son organisation administrative interne relève du **Droit administratif**.',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle branche du Droit public détermine l’organisation des pouvoirs politiques de l’État (Président de la République, Assemblée nationale, Sénat), le mode de scrutin électoral et les droits fondamentaux des citoyens ?',
-              options: [
-                'Le Droit constitutionnel',
-                'Le Droit commercial de l’OHADA',
-                'Le Droit civil des obligations',
-                'Le Droit international privé',
-              ],
-              correctAnswerIndex: 0,
+                'L’organisation des pouvoirs de l’État est réglée par le droit ___.',
+              options: ['commercial', 'civil', 'constitutionnel', 'du travail'],
+              correctAnswerIndex: 2,
               explanation:
                 'Le Droit constitutionnel a pour objet l’encadrement juridique des phénomènes politiques, la séparation des pouvoirs au sein de l’État et la garantie des droits et libertés inscrits dans la Constitution.',
             },
@@ -552,16 +561,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens bien l’équation : $\\text{Droit social} = \\text{Droit du travail} + \\text{Droit de la sécurité sociale}$.',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p3_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi qualifie-t-on le Droit civil de « droit commun » au sein du Droit privé ?',
-              options: [
-                'Parce qu’il constitue le tronc fondamental dont les principes généraux s’appliquent à tous les rapports de droit privé dès lors qu’aucune règle spéciale (commerciale, sociale) n’y déroge',
-                'Parce qu’il régit uniquement l’organisation administrative des communes et des mairies',
-                'Parce qu’il s’applique uniquement aux traités diplomatiques conclus entre États membres de l’ONU',
-                'Parce qu’il est voté directement par les conseils municipaux de chaque commune',
-              ],
-              correctAnswerIndex: 0,
+                'Le droit civil est appelé « droit ___ », car ses principes s’appliquent quand aucune règle spéciale n’existe.',
+              options: ['public', 'mixte', 'commun', 'spécial'],
+              correctAnswerIndex: 2,
               explanation:
                 'Le droit civil est la matrice du droit privé (personnes, famille, biens, obligations/contrats) et a vocation générale à régir toute relation privée non soumise à un droit d’exception.',
             },
@@ -580,18 +584,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Traité entre l’État de Côte d’Ivoire et l’État du Sénégal = **Droit international public**. Contrat de vente ou mariage entre un citoyen ivoirien et une citoyenne sénégalaise = **Droit international privé**.',
             exercise: {
               id: 'lmd_srit_l1_droit_c1_p3_ex4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un ingénieur de nationalité ivoirienne domicilié à Abidjan épouse une citoyenne canadienne à Paris, puis le couple souhaite divorcer ou régler la succession d’un immeuble situé à Montréal. De quelle branche du droit relève la détermination de la loi applicable et du juge compétent ?',
-              options: [
-                'Du Droit international privé (car il s’agit d’une relation entre personnes privées comportant un élément d’extranéité)',
-                'Du Droit international public (car deux États souverains s’affrontent diplomatiquement à l’ONU)',
-                'Du Droit administratif interne des collectivités territoriales',
-                'Du Droit pénal militaire',
-              ],
+                'Le divorce d’un Ivoirien et d’une Canadienne relève du droit international privé.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Dès qu’un rapport de droit privé (mariage, contrat, filiation, succession) présente un élément d’extranéité rattachant la situation à plusieurs ordres juridiques étatiques, il relève du Droit international privé (conflits de lois et conflits de juridictions).',
+                'C’est une relation entre personnes privées, avec un élément étranger. Le droit international public règle les relations entre États.',
             },
           },
           {
@@ -648,6 +647,28 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'L’accès ou le maintien frauduleux dans un système d’information constitue un délit pénal prévu et réprimé par la loi ivoirienne n° 2013-451 relative à la lutte contre la cybercriminalité.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les branches du droit',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque branche à sa catégorie ou à son objet.',
+              pairs: [
+                { left: 'Droit administratif', right: 'droit public' },
+                { left: 'Droit commercial', right: 'droit privé' },
+                { left: 'Droit pénal', right: 'droit mixte' },
+                { left: 'Droit international public', right: 'relations entre États' },
+              ],
+              explanation:
+                'Le droit public organise l’État, le droit privé les relations entre particuliers. Le droit pénal combine les deux logiques.',
             },
           },
         ],
@@ -770,18 +791,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un traité international comporte une clause contraire à la Constitution, il ne peut être ratifié par la Côte d’Ivoire qu’après une **révision préalable de la Constitution** (décidée après contrôle du Conseil constitutionnel).',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p1_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'En droit ivoirien, quelle est la place des traités internationaux régulièrement ratifiés et des Actes uniformes de l’OHADA dans la hiérarchie des normes ?',
-              options: [
-                'Ils sont inférieurs à la Constitution, mais ont une autorité supérieure à celle des lois nationales ordinaires',
-                'Ils sont inférieurs aux arrêtés ministériels et aux décrets présidentiels',
-                'Ils sont supérieurs à la Constitution et permettent d’abroger celle-ci sans révision constitutionnelle',
-                'Ils n’ont aucune force obligatoire devant les tribunaux ivoiriens',
-              ],
-              correctAnswerIndex: 0,
+                'Un traité régulièrement ratifié a une autorité inférieure à celle des lois.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Conformément à la Constitution ivoirienne (art. 123) et à l’article 10 du Traité de l’OHADA, les traités régulièrement ratifiés et les Actes uniformes se situent sous la Constitution mais au-dessus des lois nationales.',
+                'Les traités ratifiés et les Actes uniformes de l’OHADA sont au-dessus des lois, mais en dessous de la Constitution.',
             },
           },
           {
@@ -798,18 +814,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la hiérarchie interne des actes : $\\text{Loi organique} > \\text{Loi ordinaire} > \\text{Décret présidentiel} > \\text{Arrêté ministériel} > \\text{Arrêté préfectoral} > \\text{Arrêté municipal}$.',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p1_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En droit constitutionnel et législatif ivoirien, comment appelle-t-on respectivement un texte soumis au vote du Parlement lorsque son initiative émane du Président de la République (Exécutif) et lorsqu’elle émane d’un député ou d’un sénateur ?',
-              options: [
-                'Un projet de loi (initiative de l’Exécutif) et une proposition de loi (initiative parlementaire)',
-                'Une proposition de loi (initiative de l’Exécutif) et un projet de loi (initiative parlementaire)',
-                'Un arrêté ministériel et une ordonnance municipale',
-                'Un acte uniforme et une circulaire préfectorale',
-              ],
-              correctAnswerIndex: 0,
+                'Un texte de loi présenté par le Président de la République s’appelle ___ de loi.',
+              options: ['une proposition', 'un projet', 'un décret', 'une ordonnance'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’initiative des lois appartient concurremment au Président de la République (qui dépose des projets de loi) et aux membres du Parlement, députés et sénateurs (qui déposent des propositions de loi).',
+                'Le projet de loi vient de l’Exécutif. La proposition de loi vient d’un député ou d’un sénateur.',
             },
           },
           {
@@ -854,18 +865,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens par cœur ce duo d’articles du Code civil : **Article 4** = interdiction du déni de justice ; **Article 5** = interdiction des arrêts de règlement.',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p1_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que stipulent respectivement les célèbres articles 4 et 5 du Code civil concernant l’office du juge et la portée de la jurisprudence ?',
-              options: [
-                'L’article 4 interdit au juge de refuser de juger sous prétexte du silence ou de l’obscurité de la loi (déni de justice), et l’article 5 lui interdit de statuer par voie de disposition générale pour l’avenir (arrêts de règlement)',
-                'L’article 4 oblige le juge à demander l’avis de l’Assemblée nationale avant chaque jugement, et l’article 5 donne à tout jugement la valeur d’une loi constitutionnelle',
-                'L’article 4 autorise le juge à refuser de trancher un litige complexe, et l’article 5 lui permet d’abroger les décrets présidentiels',
-                'Les articles 4 et 5 du Code civil concernent uniquement le calcul des droits de douane à l’importation',
-              ],
-              correctAnswerIndex: 0,
+                'Un juge qui refuse de juger parce que la loi est obscure commet ___.',
+              options: ['un excès de pouvoir', 'un déni de justice', 'un arrêt de règlement'],
+              correctAnswerIndex: 1,
               explanation:
-                'En vertu de l’article 4 du Code civil, le juge qui refuserait de juger au motif que la loi est muette ou obscure se rendrait coupable de déni de justice ; mais en vertu de l’article 5, sa décision ne tranche que le cas particulier (autorité relative de la chose jugée) sans pouvoir édicter un arrêt de règlement général.',
+                'L’article 4 du Code civil oblige le juge à juger, même si la loi est muette ou obscure. L’article 5 lui interdit de poser des règles générales : ce sont les arrêts de règlement.',
             },
           },
           {
@@ -894,6 +900,28 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La doctrine n’édicte aucune norme obligatoire : elle analyse, critique et systématise le droit, exerçant ainsi une influence indirecte sur la jurisprudence et le législateur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les sources du droit',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque source à sa définition.',
+              pairs: [
+                { left: 'Constitution', right: 'norme placée au sommet' },
+                { left: 'Coutume', right: 'usage ancien, tenu pour obligatoire' },
+                { left: 'Jurisprudence', right: 'ensemble des décisions des juges' },
+                { left: 'Doctrine', right: 'avis des auteurs, sans force obligatoire' },
+              ],
+              explanation:
+                'L’ordre à retenir est : Constitution, traités, lois, règlements. La doctrine influence les juges mais ne les oblige pas.',
             },
           },
         ],
@@ -935,16 +963,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au piège : une loi votée et promulguée mais **non encore publiée** au Journal Officiel n’est PAS encore opposable aux citoyens ; par ailleurs, un décret présidentiel est signé et publié, mais n’est jamais « promulgué » (seules les lois votées par le Parlement sont promulguées).',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la différence juridique exacte entre la « promulgation » et la « publication » d’une loi en Côte d’Ivoire ?',
-              options: [
-                'La promulgation est l’acte par lequel le Président de la République constate l’adoption de la loi par le Parlement et en ordonne l’exécution, tandis que la publication au Journal Officiel porte la loi à la connaissance des citoyens pour la leur rendre opposable',
-                'La publication précède toujours le vote de la loi par l’Assemblée nationale, tandis que la promulgation est effectuée par le Maire de chaque commune',
-                'Seuls les arrêtés municipaux font l’objet d’une promulgation présidentielle',
-                'Une loi devient obligatoire pour tous les citoyens dès sa rédaction par un député, sans ni promulgation ni publication',
-              ],
-              correctAnswerIndex: 0,
+                'L’acte par lequel le Président constate l’adoption d’une loi et ordonne son exécution est la ___.',
+              options: ['publication', 'promulgation', 'ratification', 'codification'],
+              correctAnswerIndex: 1,
               explanation:
                 'La promulgation (décret présidentiel) authentifie la loi votée par le Parlement et la rend exécutoire ; la publication au JORCI assure sa publicité auprès des administrés et conditionne son entrée en vigueur à leur égard.',
             },
@@ -963,16 +986,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Hiérarchie et abrogation : une loi peut abroger une loi antérieure ou un décret, mais un décret ou un arrêté ne peut JAMAIS abroger une loi votée par le Parlement !',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p2_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment qualifie-t-on l’abrogation d’une loi ancienne lorsque la loi nouvelle ne mentionne pas formellement sa suppression mais édicte des règles totalement incompatibles avec celles de la loi ancienne ?',
-              options: [
-                'Une abrogation tacite (ou implicite)',
-                'Une abrogation expresse',
-                'Une promulgation rétroactive',
-                'Une coutume praeter legem',
-              ],
-              correctAnswerIndex: 0,
+                'Une loi nouvelle incompatible avec une loi ancienne, mais qui ne la cite pas, provoque une abrogation ___.',
+              options: ['expresse', 'rétroactive', 'pénale', 'tacite'],
+              correctAnswerIndex: 3,
               explanation:
                 'Il y a abrogation tacite lorsque le texte nouveau, sans citer expressément le texte ancien qu’il abolit, contient des dispositions inconciliables avec lui : la loi la plus récente l’emporte alors sur la loi ancienne.',
             },
@@ -1047,18 +1065,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens les 3 cas de lois rétroactives : 1) Loi pénale plus douce (*in mitius*), 2) Loi purement interprétative, 3) Loi civile expressément déclarée rétroactive par le Parlement.',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p2_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans lesquels des trois cas suivants une loi nouvelle s’applique-t-elle rétroactivement à des faits ou actes antérieurs à son entrée en vigueur ?',
-              options: [
-                'Les lois pénales plus douces (in mitius), les lois purement interprétatives et les lois civiles expressément déclarées rétroactives par le législateur',
-                'Les lois pénales plus sévères créant de nouveaux crimes et alourdissant les peines d’emprisonnement',
-                'Tous les arrêtés municipaux et préfectoraux sans exception',
-                'Uniquement les lois qui interdisent l’accès à Internet',
-              ],
+                'Une loi pénale plus douce s’applique aux faits commis avant son entrée en vigueur et pas encore jugés définitivement.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Alors que la loi pénale plus sévère ne rétroagit jamais (principe constitutionnel), la loi pénale plus douce rétroagit de plein droit (rétroactivité in mitius), tout comme la loi interprétative et la loi civile que le Parlement a expressément déclarée rétroactive.',
+                'C’est la rétroactivité *in mitius*. Une loi pénale plus sévère, elle, ne s’applique jamais aux faits passés.',
             },
           },
           {
@@ -1087,6 +1100,28 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'En matière civile (contrairement à la matière pénale où la non-rétroactivité a valeur constitutionnelle), le principe de non-rétroactivité découle de l’article 2 du Code civil qui est une loi ordinaire : il lie le juge et l’administration, mais pas le législateur qui peut y déroger expressément.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la loi dans le temps',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque principe à sa règle.',
+              pairs: [
+                { left: 'Publication', right: 'porte la loi à la connaissance de tous' },
+                { left: 'Non-rétroactivité', right: 'la loi ne dispose que pour l’avenir' },
+                { left: 'Survie de la loi ancienne', right: 'pour les contrats en cours' },
+                { left: 'Rétroactivité *in mitius*', right: 'pour la loi pénale plus douce' },
+              ],
+              explanation:
+                'L’article 2 du Code civil pose la règle : pas d’effet rétroactif. Les autres lignes en montrent les nuances et les exceptions.',
             },
           },
         ],
@@ -1157,16 +1192,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne dis jamais « le jugement de la Cour d’appel ou de la Cour de cassation » : un Tribunal rend un **jugement**, une Cour (Cour d’appel, Cour de cassation, CCJA, Cour des comptes) rend toujours un **arrêt** !',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p3_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la terminologie juridique exacte qui désigne respectivement les parties et la décision rendue devant une Cour d’appel (second degré de juridiction) ?',
-              options: [
-                'L’appelant et l’intimé ; la décision rendue par la Cour d’appel s’appelle un arrêt (confirmatif ou infirmatif)',
-                'Le demandeur et le défendeur ; la décision rendue par la Cour d’appel s’appelle un décret présidentiel',
-                'Le procureur et le notaire ; la décision rendue par la Cour d’appel s’appelle une ordonnance municipale',
-                'Le créancier et la caution ; la décision rendue par la Cour d’appel s’appelle un jugement de première instance',
-              ],
-              correctAnswerIndex: 0,
+                'La décision rendue par une Cour d’appel s’appelle un ___.',
+              options: ['jugement', 'arrêt', 'décret', 'arrêté'],
+              correctAnswerIndex: 1,
               explanation:
                 'En première instance, le demandeur et le défendeur s’opposent devant un Tribunal qui rend un jugement. En appel, l’appelant (qui conteste le jugement) et l’intimé s’opposent devant une Cour d’appel qui rend un arrêt.',
             },
@@ -1185,18 +1215,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Juges du fond (TPI + Cour d’appel) = jugent les **faits ET le droit**. Cour de cassation = juge **uniquement le droit**.',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p3_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi affirme-t-on en droit processuel que la Cour de cassation n’est pas un troisième degré de juridiction ?',
-              options: [
-                'Parce qu’elle est uniquement « juge du droit » (elle vérifie la bonne application de la règle de droit par les juges du fond sans rejuger la matérialité des faits)',
-                'Parce qu’elle siège uniquement en première instance avant les Tribunaux de Première Instance (TPI)',
-                'Parce que ses arrêts sont facultatifs et peuvent être annulés par une Section détachée de tribunal',
-                'Parce qu’elle n’a le droit de juger que les infractions au Code de la route',
-              ],
+                'La Cour de cassation contrôle l’application du droit, sans rejuger les faits.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Les juridictions du 1er degré (TPI) et du 2nd degré (Cour d’appel) sont les juges du fond qui apprécient souverainement les faits. La Cour de cassation ne réexamine pas les faits : elle contrôle uniquement la légalité juridique de la décision attaquée.',
+                'Les juridictions du 1er degré (TPI) et du 2nd degré (Cour d’appel) sont les juges du fond : ce sont elles qui apprécient les faits.',
             },
           },
           {
@@ -1213,15 +1238,10 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un opérateur télécom ou un citoyen veut demander l’annulation pour excès de pouvoir d’un décret présidentiel ou d’un arrêté ministériel illégal, il saisit le **Conseil d’État**.',
             exercise: {
               id: 'lmd_srit_l1_droit_c2_p3_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon la Constitution ivoirienne de 2016, quelle haute juridiction est placée au sommet de l’ordre administratif et est compétente pour statuer sur les recours en annulation pour excès de pouvoir contre les décrets et arrêtés ministériels ?',
-              options: [
-                'Le Conseil d’État',
-                'La Cour de cassation',
-                'Le Tribunal du travail',
-                'La Cour Commune de Justice et d’Arbitrage (CCJA)',
-              ],
+                'Au sommet de l’ordre administratif ivoirien se trouve ___.',
+              options: ['le Conseil d’État', 'la Cour de cassation', 'la Cour d’appel', 'la Cour des comptes'],
               correctAnswerIndex: 0,
               explanation:
                 'Le Conseil d’État est la juridiction suprême de l’ordre administratif en Côte d’Ivoire : il juge la légalité des actes administratifs (recours pour excès de pouvoir) et le contentieux de la responsabilité administrative.',
@@ -1311,6 +1331,28 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
                 'En vertu de l’adage Actor sequitur forum rei, c’est au demandeur de se déplacer devant le tribunal du domicile du défendeur. Au tribunal, les magistrats du siège (juges inamovibles) jugent, tandis que le parquet (Ministère public) requiert l’application de la loi au nom de l’ordre public.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les juridictions',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque juridiction à son rôle.',
+              pairs: [
+                { left: 'Tribunal de première instance', right: 'rend un jugement au premier degré' },
+                { left: 'Cour d’appel', right: 'rejuge l’affaire au second degré' },
+                { left: 'Conseil constitutionnel', right: 'vérifie la conformité des lois à la Constitution' },
+                { left: 'CCJA de l’OHADA', right: 'dernier recours sur les Actes uniformes' },
+              ],
+              explanation:
+                'Les tribunaux et les cours d’appel jugent les faits et le droit ; la Cour de cassation ne juge que le droit. La CCJA peut, après cassation, juger elle-même le fond.',
+            },
+          },
         ],
       }),
     ],
@@ -1370,16 +1412,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La règle *Infans conceptus* ne joue QUE dans l’intérêt de l’enfant (pour lui attribuer un droit ou avantage) et jamais pour lui imposer une obligation ou une dette !',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p1_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quel moment précis et sous quelles conditions une personne physique acquiert-elle en principe la personnalité juridique, et quelle exception permet d’anticiper ce moment ?',
-              options: [
-                'À la naissance, à condition de naître vivant et viable ; par exception (règle Infans conceptus), la personnalité remonte à la conception chaque fois qu’il y va de l’intérêt de l’enfant (s’il naît ensuite vivant et viable)',
-                'Uniquement le jour de l’obtention de la majorité civile à 18 ans révolus',
-                'Dès la naissance même si l’enfant est mort-né et dépourvu d’organes vitaux',
-                'Uniquement après l’inscription de l’individu sur les listes électorales et l’obtention d’un emploi salarié',
-              ],
-              correctAnswerIndex: 0,
+                'Une personne acquiert la personnalité juridique à la naissance, si elle naît vivante et ___.',
+              options: ['majeure', 'viable', 'déclarée', 'baptisée'],
+              correctAnswerIndex: 1,
               explanation:
                 'L’enfant acquiert la personnalité juridique à la naissance s’il naît vivant (a respiré) et viable (apte physiologiquement à vivre). La fiction juridique Infans conceptus protège l’enfant déjà conçu lorsqu’un droit (ex: succession) s’ouvre à son profit avant sa naissance.',
             },
@@ -1454,18 +1491,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la réforme législative ivoirienne de 2019 (Loi n° 2019-572) : la **majorité civile en Côte d’Ivoire est fixée à 18 ans accomplis** (le mineur acquiert aussi la pleine capacité civile par l’**émancipation**). Par ailleurs, **Tutelle** = représentation (le tuteur agit à la place de l’incapable) ; **Curatelle** = assistance (le majeur agit avec la cosignature de son curateur pour les actes graves).',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p1_ex4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un enfant mineur âgé de 8 ans hérite d’une villa à Cocody au décès de son grand-père. Quelle est sa situation exacte au regard de la capacité juridique ?',
-              options: [
-                'Il a la capacité de jouissance (il est juridiquement propriétaire de la villa), mais il est frappé d’une incapacité d’exercice (il ne peut pas vendre ou louer seul cette villa sans son représentant légal)',
-                'Il est frappé d’une incapacité générale de jouissance et ne peut posséder aucun bien avant l’âge de 18 ans',
-                'Il a la pleine capacité d’exercice et peut vendre seul la villa devant notaire sans l’accord de ses parents ni du juge des tutelles',
-                'Il n’a pas la personnalité juridique tant qu’il n’a pas atteint la majorité civile de 18 ans',
-              ],
-              correctAnswerIndex: 0,
+                'Un enfant de 8 ans ne peut pas être propriétaire d’une villa.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Dès sa naissance vivant et viable, l’enfant a la personnalité juridique et la capacité de jouissance (il est titulaire du droit de propriété sur la villa), mais étant mineur non émancipé (moins de 18 ans en Côte d’Ivoire depuis la loi de 2019), il n’a pas la capacité d’exercice et doit être représenté par ses administrateurs légaux ou son tuteur.',
+                'L’enfant a la capacité de jouissance : il peut hériter et être propriétaire. Il lui manque la capacité d’exercice : son représentant légal agit pour lui.',
             },
           },
           {
@@ -1482,16 +1514,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La capacité de jouissance d’une personne morale est soumise au **principe de spécialité** : elle ne peut accomplir que les actes juridiques conformes à son **objet social** défini dans ses statuts ou dans la loi qui l’a créée.',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p1_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quel moment précis une société commerciale (SARL, SA ou SAS) acquiert-elle la personnalité morale dans l’espace OHADA, et qu’implique cette personnalité quant à son patrimoine ?',
-              options: [
-                'Elle acquiert la personnalité morale à compter de son immatriculation au Registre du Commerce et du Crédit Mobilier (RCCM) et dispose d’un patrimoine propre distinct de celui de ses associés',
-                'Elle acquiert la personnalité morale dès que deux amis discutent oralement d’un projet d’entreprise autour d’un café',
-                'Une société commerciale n’a jamais de patrimoine propre ni de siège social : ses biens appartiennent personnellement au directeur technique',
-                'Elle acquiert la personnalité morale uniquement après vingt ans d’activité bénéficiaire',
-              ],
-              correctAnswerIndex: 0,
+                'Dans l’espace OHADA, une société commerciale acquiert la personnalité morale à son ___ au RCCM.',
+              options: ['assemblée', 'immatriculation', 'bilan', 'dissolution'],
+              correctAnswerIndex: 1,
               explanation:
                 'Selon l’article 98 de l’Acte uniforme OHADA relatif au droit des sociétés commerciales, toute société commerciale jouit de la personnalité juridique à compter de son immatriculation au RCCM, ce qui lui confère une autonomie patrimoniale complète.',
             },
@@ -1522,6 +1549,28 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La recherche et le partage des bénéfices entre associés constituent l’essence du contrat de société (Acte uniforme OHADA), tandis que l’association (Loi ivoirienne n° 60-315 de 1960) réunit des membres dans un but autre que de partager des bénéfices.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les personnes juridiques',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme à sa définition.',
+              pairs: [
+                { left: 'Capacité de jouissance', right: 'pouvoir être titulaire de droits' },
+                { left: 'Capacité d’exercice', right: 'pouvoir exercer ses droits soi-même' },
+                { left: 'Domicile', right: 'lieu du principal établissement' },
+                { left: 'Résidence', right: 'lieu où l’on séjourne en fait' },
+              ],
+              explanation:
+                'Tout le monde a la capacité de jouissance dès la naissance. Le domicile est unique, alors qu’on peut avoir plusieurs résidences.',
             },
           },
         ],
@@ -1565,18 +1614,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour isoler le patrimoine professionnel du patrimoine personnel d’un entrepreneur, il faut créer une **personne morale distincte** (ex: constituer une SARL ou SAS unipersonnelle immatriculée au RCCM).',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p2_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Selon la théorie classique du patrimoine d’Aubry et Rau, laquelle des propositions suivantes est juridiquement EXACTE ?',
-              options: [
-                'Toute personne (physique ou morale) possède nécessairement un patrimoine et un seul (universalité juridique comprenant un actif et un passif), même si elle ne possède aucun bien ou a plus de dettes que de biens',
-                'Seuls les milliardaires propriétaires d’au moins trois immeubles possèdent un patrimoine au sens juridique',
-                'Un étudiant peut vendre l’intégralité de son patrimoine (présent et futur) de son vivant à un camarade de classe',
-                'Le patrimoine juridique ne comprend que les biens immobiliers et jamais les dettes (passif)',
-              ],
+                'Selon Aubry et Rau, une personne sans aucun bien a quand même un patrimoine.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Chez Aubry et Rau, le patrimoine est une émanation de la personnalité juridique : c’est un contenant unique et indivisible (universalité de droit) qui existe chez toute personne dès sa naissance, indépendamment de la richesse de son contenu.',
+                'Toute personne a un patrimoine, et un seul, même s’il est vide ou s’il ne contient que des dettes : c’est un contenant lié à la personnalité.',
             },
           },
           {
@@ -1678,16 +1722,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si c’est un **locataire** qui installe ses propres machines ou serveurs dans un bâtiment qu’il loue, ces machines restent des **meubles par nature** (car il n’y a pas unité de propriétaire entre le bâtiment et les machines !).',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p2_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quelles conditions cumulatives un bien meuble par nature (ex: des tracteurs agricoles ou les climatiseurs centraux d’une usine) devient-il juridiquement un « immeuble par destination » ?',
-              options: [
-                'Le meuble et l’immeuble par nature doivent appartenir au même propriétaire, et ce propriétaire doit avoir affecté le meuble au service et à l’exploitation du fonds (ou l’y avoir attaché à perpétuelle demeure)',
-                'Il suffit qu’un locataire dépose provisoirement un objet lourd de plus de 50 kg dans un appartement loué',
-                'Le bien meuble doit être vendu en vue d’être détaché du sol dans les trois mois (comme une récolte sur pied)',
-                'Seules les actions cotées en Bourse sont des immeubles par destination',
-              ],
-              correctAnswerIndex: 0,
+                'Des tracteurs affectés à une ferme par le propriétaire de la ferme et des tracteurs sont des immeubles par ___.',
+              options: ['nature', 'destination', 'anticipation', 'détermination de la loi'],
+              correctAnswerIndex: 1,
               explanation:
                 'L’immobilisation par destination exige l’identité de propriétaire (la même personne est propriétaire du fonds immobilier et du meuble) ainsi qu’un rapport d’affectation économique au service du fonds ou une attache matérielle à perpétuelle demeure.',
             },
@@ -1706,16 +1745,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Intérêt majeur de la distinction Corps certain vs Chose de genre (fongible) : pour un **corps certain**, l’acheteur devient propriétaire dès l’accord sur la chose et le prix ; pour une **chose de genre**, il ne devient propriétaire qu’au moment de l’**individualisation** (pesée, comptage, mise à part).',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p2_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la différence juridique entre un « fruit » (ex: les loyers mensuels d’un immeuble ou une récolte annuelle de mangues) et un « produit » (ex: le pétrole ou le marbre extrait d’un gisement) ?',
-              options: [
-                'Le fruit est fourni périodiquement par le bien sans altération de sa substance (et revient à l’usufruitier), tandis que le produit n’est pas périodique et entame la substance même du bien',
-                'Le fruit entame et détruit définitivement la substance de l’immeuble, tandis que le produit se renouvelle chaque semaine sans altération',
-                'Les loyers d’une maison sont des immeubles par nature et non des fruits civils',
-                'Seul le nu-propriétaire a le droit de percevoir les fruits pendant toute la durée de l’usufruit',
-              ],
-              correctAnswerIndex: 0,
+                'Les loyers d’un immeuble, qui reviennent chaque mois sans l’abîmer, sont des ___.',
+              options: ['produits', 'meubles', 'fruits', 'accessoires'],
+              correctAnswerIndex: 2,
               explanation:
                 'Les fruits (naturels, industriels ou civils comme les loyers et intérêts) se caractérisent par leur périodicité et la conservation intacte de la substance du bien frugifère, contrairement aux produits qui épuisent progressivement la substance du capital.',
             },
@@ -1746,6 +1780,28 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Pour favoriser la sécurité et la rapidité du commerce des biens mobiliers, l’article 2279 du Code civil fait produire à la possession de bonne foi d’un meuble corporel un effet acquisitif immédiat de propriété (sous réserve du délai de revendication de 3 ans en cas de perte ou de vol).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le patrimoine et les biens',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque prérogative ou droit à sa définition.',
+              pairs: [
+                { left: 'Usus', right: 'le droit d’utiliser la chose' },
+                { left: 'Fructus', right: 'le droit d’en percevoir les fruits' },
+                { left: 'Abusus', right: 'le droit d’en disposer : vendre, donner, détruire' },
+                { left: 'Droit extrapatrimonial', right: 'hors du commerce, comme le droit au nom' },
+              ],
+              explanation:
+                'Les trois premiers forment le droit de propriété. Les droits extrapatrimoniaux ne se vendent pas et ne se saisissent pas.',
             },
           },
         ],
@@ -1788,18 +1844,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne tombe jamais dans le piège : un délit volontaire (voler un serveur, diffamer quelqu’un, blesser volontairement un tiers) est un **FAIT JURIDIQUE** (et non un acte juridique !), car le voleur n’a pas agi dans le but juridique d’être condamné à indemniser la victime.',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p3_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les événements suivants, lequel constitue un « fait juridique » (et non un acte juridique) ?',
-              options: [
-                'Un accident de la circulation ou une cyberattaque causant un dommage à autrui (ainsi que la naissance ou le décès d’une personne)',
-                'Un contrat de vente d’équipements réseau conclu entre un fournisseur et un client',
-                'Un testament rédigé par une personne pour léguer ses biens après sa mort',
-                'Un contrat de bail commercial signé pour une durée de trois ans',
-              ],
-              correctAnswerIndex: 0,
+                'Un accident de la circulation est un acte juridique.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le contrat de vente, le contrat de bail (actes bilatéraux) et le testament (acte unilatéral) sont des actes juridiques où la volonté recherche directement l’effet de droit. En revanche, l’accident, le délit civil, la naissance ou le décès sont des faits juridiques auxquels la loi attache d’office des conséquences juridiques.',
+                'C’est un fait juridique : ses effets de droit n’ont pas été voulus. Un acte juridique, comme un contrat ou un testament, est une manifestation de volonté faite pour produire des effets de droit.',
             },
           },
           {
@@ -1816,18 +1867,13 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               '**Présomption simple** = renversable par la preuve contraire ; **Présomption irréfragable** = absolue, interdit de rapporter la preuve contraire.',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon l’article 1315 du Code civil, comment se répartit la charge de la preuve entre un créancier (demandeur) qui réclame le paiement d’une facture et le client (défendeur) qui affirme avoir déjà réglé cette facture ?',
-              options: [
-                'Le créancier (demandeur) doit d’abord prouver l’existence de l’obligation (la créance), puis c’est au client (défendeur) de prouver qu’il s’est libéré par le paiement (ex: quittance ou reçu)',
-                'C’est au client défendeur de prouver dès le départ qu’il n’a jamais rien commandé, sans que le demandeur ait quoi que ce soit à prouver',
-                'C’est au juge civil d’enquêter personnellement à ses propres frais dans les locaux des deux entreprises',
-                'Aucune preuve n’est exigée du demandeur s’il porte plainte un lundi matin',
-              ],
-              correctAnswerIndex: 0,
+                'Un fournisseur réclame le paiement d’une facture. C’est à lui de prouver d’abord ___ de la dette.',
+              options: ['l’extinction', 'l’oubli', 'l’existence', 'la prescription'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’article 1315 du Code civil répartit la charge de la preuve en deux temps : alinéa 1 (Actori incumbit probatio : le demandeur prouve l’existence de sa créance), puis alinéa 2 (le débiteur qui se prétend libéré prouve le paiement ou le fait extinctif).',
+                'Celui qui réclame doit prouver l’obligation. Ensuite, le client qui dit avoir payé doit le prouver (article 1315 du Code civil).',
             },
           },
           {
@@ -1872,16 +1918,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas le **serment décisoire** (déféré par une partie à son adversaire : preuve parfaite qui tranche définitivement le litige) et le **serment supplétoire** (demandé d’office par le juge : preuve imparfaite qui ne lie pas le juge).',
             exercise: {
               id: 'lmd_srit_l1_droit_c3_p3_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lesquels des procédés suivants constituent les trois modes de « preuve parfaits » qui lient obligatoirement le juge civil ?',
-              options: [
-                'L’écrit (acte authentique, acte sous seing privé ou écrit électronique), l’aveu judiciaire et le serment décisoire',
-                'Le témoignage oral d’un passant, la rumeur publique et le serment supplétoire',
-                'Uniquement les photographies non datées et les indices matériels laissés à l’intime conviction du juge',
-                'L’aveu extrajudiciaire verbal fait dans un restaurant et l’avis d’un professeur de droit',
-              ],
-              correctAnswerIndex: 0,
+                'L’écrit, l’aveu judiciaire et le serment décisoire sont des preuves ___ , qui s’imposent au juge.',
+              options: ['imparfaites', 'morales', 'facultatives', 'parfaites'],
+              correctAnswerIndex: 3,
               explanation:
                 'Les preuves parfaites (preuve littérale écrite ou électronique, aveu judiciaire fait devant le juge et serment décisoire déféré par une partie à l’autre) s’imposent au juge sans pouvoir d’appréciation, contrairement aux preuves imparfaites (témoignages, indices/présomptions de l’homme, serment supplétoire).',
             },
@@ -1940,6 +1981,28 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Dans un acte mixte, le régime de la preuve est distributif selon la qualité de celui contre qui la preuve est administrée : contre le commerçant, la preuve est libre par tous moyens (art. 5 AUDCG OHADA) ; contre le civil non-commerçant, la preuve écrite du droit civil demeure exigée.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la preuve',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_droit_c3_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque situation à la règle de preuve.',
+              pairs: [
+                { left: 'Contre un commerçant', right: 'preuve par tous moyens' },
+                { left: 'Contrat civil important', right: 'un écrit est en principe exigé' },
+                { left: 'Écrit électronique avec signature fiable', right: 'même force que le papier' },
+                { left: 'Témoignage', right: 'preuve imparfaite, laissée au juge' },
+              ],
+              explanation:
+                'La preuve est libre en matière commerciale et pour les faits juridiques. En matière civile, l’écrit est la règle, avec des exceptions.',
             },
           },
         ],

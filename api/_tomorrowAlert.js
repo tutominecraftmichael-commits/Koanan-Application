@@ -13,7 +13,8 @@ const KIND_TITLE = { devoir: 'Devoir', interro: 'Interro', examen: 'Examen' };
 /** Ne garde que des données propres (déposées par l'application) ; null si rien d'utilisable. */
 export function cleanPourDemain(raw) {
   if (!raw || typeof raw !== 'object') return null;
-  const pour = raw.pour === 'lundi' ? 'lundi' : 'demain';
+  // « soir » : pas de cours à préparer (vacances)
+  const pour = raw.pour === 'lundi' || raw.pour === 'soir' ? raw.pour : 'demain';
   const items = (Array.isArray(raw.items) ? raw.items : [])
     .slice(0, 6)
     .map((i) => {
@@ -30,10 +31,13 @@ export function cleanPourDemain(raw) {
   return { pour, items };
 }
 
-/** La même notification une semaine plus tard (élève qui n'a pas rouvert KONAN) : les devoirs sont passés. */
+/**
+ * La même notification une semaine plus tard (élève qui n'a pas rouvert KONAN) : les devoirs sont passés, et on ne
+ * sait plus s'il a cours ce jour-là (vacances) → texte neutre « ce soir ».
+ */
 export function nextWeekPourDemain(raw) {
   const p = cleanPourDemain(raw);
-  return p ? { ...p, items: p.items.filter((i) => !i.devoir) } : null;
+  return p ? { ...p, pour: 'soir', items: p.items.filter((i) => !i.devoir) } : null;
 }
 
 function hash(text) {
@@ -73,6 +77,7 @@ export function firstNameOf(userData) {
  */
 export function tomorrowMessage(pourDemain, { prenom = '', seed = '', recent = [] } = {}) {
   const p = cleanPourDemain(pourDemain) || { pour: 'demain', items: [] };
+  const free = p.pour === 'soir';
   const when = p.pour === 'lundi' ? 'lundi' : 'demain';
   const When = when === 'lundi' ? 'Lundi' : 'Demain';
   const h = hash(`${seed}|${p.items.map((i) => i.key).join(',')}`);
@@ -95,12 +100,14 @@ export function tomorrowMessage(pourDemain, { prenom = '', seed = '', recent = [
   const hw = p.items.find((i) => i.devoir);
   const titles = hw
     ? [`${KIND_TITLE[hw.devoir]} ${deOf(hw.matiere)} bientôt`, prenom ? `${prenom}, on prépare ${KIND_LABEL[hw.devoir]} ?` : `On prépare ${KIND_LABEL[hw.devoir]} ?`]
+    : free
+      ? [`Ce soir : ${list}`, prenom ? `${prenom}, on avance un peu ce soir ?` : 'On avance un peu ce soir ?', 'Ton plan de ce soir est prêt']
     : [`Pour ${when} : ${list}`, prenom ? `${prenom}, on prépare ${when} ?` : `On prépare ${when} ?`, `Ton plan pour ${when} est prêt`];
   const plan = planPhrase(p.items);
   const bodies = [
     `${plan}. Touche ici : la première s’ouvre directement.`,
     `Ce soir : ${plan}. Une seule suffit déjà pour allumer ta bougie.`,
-    `${plan}, pour revoir ce que tu as fait en classe. ${When} matin, ce sera déjà révisé.`,
+    free ? `${plan}. Quelques minutes suffisent, puis la soirée est à toi.` : `${plan}, pour revoir ce que tu as fait en classe. ${When} matin, ce sera déjà révisé.`,
   ];
   return { title: pick(titles), body: pick(bodies), source: 'pour_demain' };
 }

@@ -85,18 +85,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais le 4e facteur de production aux examens : l’esprit d’entreprise (organisation, prise de risque, innovation) s’ajoute au travail, au capital et à la terre.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle définition correspond au problème économique fondamental formulé par l’analyse économique (Lionel Robbins, Edmond Malinvaud) ?',
-              options: [
-                'Accumuler le plus d’or possible dans les coffres de la Banque Centrale',
-                'Concilier des besoins humains quasi illimités avec l’allocation de ressources rares à usages alternatifs',
-                'Supprimer toute intervention publique sur les marchés financiers',
-                'Fixer administrativement les salaires de tous les travailleurs',
-              ],
-              correctAnswerIndex: 1,
+                'L’économie étudie comment utiliser des ressources ___ pour répondre à des besoins presque sans limite.',
+              options: ['gratuites', 'infinies', 'rares', 'inutiles'],
+              correctAnswerIndex: 2,
               explanation:
-                'La science économique étudie la façon dont les individus et la société allouent des ressources rares susceptibles d’usages alternatifs pour satisfaire des besoins multiples.',
+                'C’est parce qu’elles sont **rares** qu’il faut choisir : une ressource utilisée ici ne peut plus servir ailleurs.',
             },
           },
           {
@@ -149,18 +144,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le mécanisme clé d’Adam Smith : ce n’est pas la bienveillance mais le signal-prix qui coordonne spontanément acheteurs et vendeurs en marché libre.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie mixte, comment qualifie-t-on les prestations sociales et bourses versées par l’État sans service exigé en retour ?',
-              options: [
-                'Des transferts',
-                'Des coûts d’opportunité',
-                'Des consommations intermédiaires',
-                'Des prix de réserve',
-              ],
+                'Une allocation versée par l’État sans rien demander en échange est un ___.',
+              options: ['transfert', 'coût fixe', 'prix plancher', 'monopole'],
               correctAnswerIndex: 0,
               explanation:
-                'Les transferts désignent les versements sans contrepartie directe (allocations, bourses, subventions) qui modifient la répartition des revenus en économie mixte.',
+                'Un transfert change la répartition des revenus, sans achat ni travail en retour.',
             },
           },
           {
@@ -260,18 +250,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Selon la guillotine de Hume, laquelle de ces affirmations relève de l’économie POSITIVE ?',
-              options: [
-                'L’État devrait subventionner à 50 % les abonnements Internet des étudiants',
-                'Une réduction des inégalités est plus juste que la maximisation du PIB',
-                'Une hausse de 15 % du prix du carburant entraîne une baisse de 4 % de la consommation d’essence à court terme',
-                'Les plateformes numériques méritent une taxation morale plus lourde',
-              ],
-              correctAnswerIndex: 2,
+                '« L’État devrait baisser les impôts » est une phrase d’économie normative.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La troisième proposition énonce une relation causale factuelle et testable empiriquement (vrai/faux), sans jugement de valeur.',
+                '« Devrait » donne un avis. L’économie **positive** décrit des faits que l’on peut vérifier.',
             },
           },
           {
@@ -303,6 +288,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 3,
               explanation:
                 'Comparer deux équilibres sans modéliser le temps relève de la statique comparative ; figer les autres marchés (ceteris paribus) définit l’équilibre partiel.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Problème économique',
+            stepTitle: 'Retenir : méthodes de l’économiste',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Microéconomie', right: 'étudier un acheteur, une firme, un marché' },
+                { left: 'Macroéconomie', right: 'étudier tout le pays : chômage, inflation' },
+                { left: 'Ceteris paribus', right: 'toutes les autres choses restent égales' },
+                { left: 'Statique comparative', right: 'comparer deux équilibres, avant et après' },
+              ],
+              explanation:
+                'Bloquer les autres variables permet de voir l’effet d’**une seule** cause à la fois.',
             },
           },
         ],
@@ -396,18 +403,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un point intérieur D n’est pas impossible, il est sous-optimal : mobiliser les ressources oisives permet de rejoindre la frontière sans rien sacrifier.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une économie se situe au point $D$ strictement à l’intérieur de sa FPP. Quelle affirmation est rigoureusement exacte ?',
-              options: [
-                'Elle utilise pleinement toutes ses ressources sans aucun chômage',
-                'Il lui est possible d’accroître la production d’un bien sans sacrifier aucune unité de l’autre bien',
-                'Cette combinaison est techniquement impossible à produire',
-                'Son coût d’opportunité de passage vers la frontière est infini',
-              ],
-              correctAnswerIndex: 1,
+                'À l’intérieur de la frontière des possibilités de production, on peut produire plus d’un bien sans rien perdre de l’autre.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'À l’intérieur de la FPP, des ressources restent oisives : leur mobilisation permet d’augmenter la production d’un ou des deux biens sans renoncement.',
+                'Des ressources y sont mal utilisées ou inutilisées. **Sur** la frontière, au contraire, il faut sacrifier un bien pour avoir plus de l’autre.',
             },
           },
           {
@@ -430,18 +432,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours l’unité demandée ! « Coût d’opportunité de 1 ordinateur en sacs de riz » = ΔRiz / ΔOrdinateurs (le bien dont on cherche le coût est AU DÉNOMINATEUR).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour augmenter sa production d’applications mobiles de 8 à 12 unités, un studio tech doit réduire sa production de sites vitrines de 36 à 20 unités. Quel est le coût d’opportunité d’une application supplémentaire ?',
-              options: [
-                '0,25 site vitrine',
-                '16 sites vitrines',
-                '4 sites vitrines',
-                '2 sites vitrines',
-              ],
+                'Un studio passe de 5 à 9 jeux produits, et de 30 à 18 vidéos. Un jeu de plus lui coûte ___ vidéos.',
+              options: ['12', '4', '3', '0,33'],
               correctAnswerIndex: 2,
               explanation:
-                '$\\Delta \\text{Apps} = 12 - 8 = 4$ et $|\\Delta \\text{Sites}| = |20 - 36| = 16$. Donc $CO(\\text{App}) = 16 / 4 = 4$ sites vitrines sacrifiés par application.',
+                'Il gagne 4 jeux et perd 12 vidéos : 12 ÷ 4 = **3** vidéos par jeu. C’est le coût d’opportunité.',
             },
           },
           {
@@ -551,18 +548,35 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Investir davantage aujourd’hui élargit la FPP de demain : le coût d’opportunité de la croissance future est la consommation présente sacrifiée.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Deux économies A et B ont aujourd’hui la même FPP entre biens de consommation et biens d’investissement. B choisit un point sur la FPP beaucoup plus riche en biens d’investissement que A. Que prévoit la théorie dans 10 ans ?',
-              options: [
-                'La FPP de B se sera déplacée plus fortement vers l’extérieur que celle de A',
-                'La FPP de B aura reculé vers l’origine',
-                'A et B conserveront exactement la même FPP',
-                'B ne pourra plus produire aucun bien de consommation',
-              ],
-              correctAnswerIndex: 0,
+                'Un pays qui produit aujourd’hui plus de machines verra sa frontière future s’ ___ davantage.',
+              options: ['approcher de l’origine', 'annuler', 'éloigner de l’origine', 'inverser'],
+              correctAnswerIndex: 2,
               explanation:
-                'Une part plus élevée d’investissement accroît le stock de capital productif de B, ce qui déplace davantage sa FPP future vers l’extérieur.',
+                'Plus de machines, c’est plus de capacité demain. Le prix à payer : moins de consommation aujourd’hui.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Zones d’efficience',
+            stepTitle: 'Retenir : frontière des possibilités de production',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à sa conséquence.',
+              pairs: [
+                { left: 'Point à l’extérieur', right: 'impossible à atteindre aujourd’hui' },
+                { left: 'Point sur la courbe', right: 'toutes les ressources sont bien utilisées' },
+                { left: 'Progrès technique', right: 'la frontière recule plus loin' },
+                { left: 'Coûts d’opportunité constants', right: 'la frontière est une droite' },
+              ],
+              explanation:
+                'Quand les coûts d’opportunité augmentent, la frontière est **bombée** vers l’extérieur.',
             },
           },
         ],
@@ -629,18 +643,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur les marchés agricoles (cacao, café), les contrats à terme servent d’assurance contre la volatilité des cours mondiaux.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un exportateur de noix de cajou signe en janvier un contrat fixant dès aujourd’hui le prix et la qualité d’une cargaison qui sera livrée et réglée en juillet. Sur quel type de marché opère-t-il ?',
-              options: [
-                'Un marché au comptant',
-                'Un marché à terme',
-                'Un marché de troc non monétaire',
-                'Un marché administré hors contrat',
-              ],
+                'Fixer aujourd’hui le prix d’une livraison prévue dans six mois se fait sur un marché à ___.',
+              options: ['comptant', 'terme', 'perte', 'crédit'],
               correctAnswerIndex: 1,
               explanation:
-                'Le marché à terme permet de verrouiller aujourd’hui les conditions contractuelles d’un échange qui sera dénoué ultérieurement.',
+                'Au **comptant**, on paie et on livre tout de suite. À **terme**, le prix est fixé maintenant, l’échange se fait plus tard.',
             },
           },
           {
@@ -664,18 +673,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fréquent : « le prix baisse, donc la courbe de demande se déplace vers la droite » est FAUX ! Une variation du prix propre fait GLISSER le point le long de la même courbe.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Sur le marché des abonnements fibre optique, quel événement provoque un DÉPLACEMENT vers la droite de toute la courbe de demande ?',
-              options: [
-                'Une baisse du prix mensuel de l’abonnement fibre',
-                'Une panne technique réduisant le nombre de box produites',
-                'Une hausse significative du revenu des ménages et l’essor du télétravail',
-                'Une hausse du coût des câbles optiques payé par les opérateurs',
-              ],
-              correctAnswerIndex: 2,
+                'Quand le prix d’un forfait baisse, toute la courbe de demande du forfait se déplace.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Un déterminant hors-prix côté acheteurs (revenu, préférences/télétravail) déplace toute la courbe de demande vers la droite : à prix inchangé, la quantité demandée augmente.',
+                'Le prix du bien lui-même fait seulement **glisser le long** de la courbe. C’est une autre cause (revenu, goûts) qui déplace la courbe.',
             },
           },
           {
@@ -733,18 +737,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Réflexe graphique : trace une ligne horizontale au prix P ; si elle coupe Q^S à droite de Q^D, c’est un excès d’offre (surplus).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch1_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sur un marché défini par $Q^D = 180 - 3P$ et $Q^S = 30 + 2P$, quel est l’équilibre $(P^*, Q^*)$ et que se passe-t-il au prix $P = 20$ ?',
-              options: [
-                '$P^* = 30$, $Q^* = 90$ ; à $P = 20$, excès d’offre de 50 unités',
-                '$P^* = 42$, $Q^* = 114$ ; à $P = 20$, pénurie de 20 unités',
-                '$P^* = 30$, $Q^* = 90$ ; à $P = 20$, excès de demande (pénurie) de 50 unités',
-                '$P^* = 25$, $Q^* = 80$ ; à $P = 20$, marché équilibré',
-              ],
-              correctAnswerIndex: 2,
+                'La demande est $Q^D = 200 - 4P$ et l’offre $Q^S = 20 + 2P$. Le prix d’équilibre est ___.',
+              options: ['30', '80', '90', '36'],
+              correctAnswerIndex: 0,
               explanation:
-                '$180 - 3P = 30 + 2P \\implies 5P = 150 \\implies P^* = 30$ et $Q^* = 90$. À $P = 20$ : $Q^D = 120$ et $Q^S = 70$, d’où une pénurie $Q^D - Q^S = 50$ unités.',
+                '$200 - 4P = 20 + 2P$ donne $6P = 180$, donc $P^* = 30$, et $Q^* = 80$.',
             },
           },
           {
@@ -808,6 +807,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La baisse d’offre fait monter $P^*$ (et baisser $Q^*$) ; la hausse de demande fait aussi monter $P^*$ (et monter $Q^*$). Les effets sur $P^*$ s’additionnent (+), tandis que les effets sur $Q^*$ s’opposent (ambigu).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Comptant vs Terme',
+            stepTitle: 'Retenir : chocs sur un marché',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque choc à son effet sur l’équilibre.',
+              pairs: [
+                { left: 'La demande augmente', right: 'prix et quantité montent' },
+                { left: 'La demande baisse', right: 'prix et quantité baissent' },
+                { left: 'L’offre augmente', right: 'le prix baisse, la quantité monte' },
+                { left: 'L’offre baisse', right: 'le prix monte, la quantité baisse' },
+              ],
+              explanation:
+                'Si l’offre **et** la demande bougent en même temps, un des deux effets devient souvent impossible à prévoir.',
             },
           },
         ],
@@ -956,18 +977,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour simplifier une Cobb-Douglas en examen, prends son logarithme népérien : comme $\\ln$ est strictement croissante, le panier optimal reste 100 % identique.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit la fonction d’utilité ordinale $U(x_1, x_2) = x_1 x_2$ (pour $x_1, x_2 > 0$). Laquelle de ces fonctions représente des préférences DIFFÉRENTES de celles de $U$ ?',
-              options: [
-                '$V_1 = 5 x_1 x_2 + 10$',
-                '$V_2 = \\ln(x_1) + \\ln(x_2)$',
-                '$V_3 = (x_1 x_2)^3$',
-                '$V_4 = - x_1 x_2$',
-              ],
-              correctAnswerIndex: 3,
+                'Une fonction d’utilité ordinale sert à ___ les paniers, pas à mesurer la satisfaction.',
+              options: ['classer', 'payer', 'peser', 'produire'],
+              correctAnswerIndex: 0,
               explanation:
-                '$V_1$, $V_2 = \\ln(U)$ et $V_3 = U^3$ sont des transformations strictement croissantes de $U$. En revanche, $V_4 = -U$ est décroissante : elle inverse totalement l’ordre de préférence !',
+                'Toute transformation **croissante** garde le même classement, par exemple $\\ln(U)$ ou $5U + 10$.',
             },
           },
           {
@@ -992,18 +1008,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès qu’on te demande le point de satiété d’une fonction U(x), dérive une fois et résous U’(x) = 0 !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un consommateur a pour utilité totale d’un bien $U(x) = 24x - 2x^2$. Pour quelle quantité $x$ son utilité totale atteint-elle son maximum (point de satiété) ?',
-              options: [
-                '$x = 4$',
-                '$x = 12$',
-                '$x = 6$',
-                '$x = 24$',
-              ],
-              correctAnswerIndex: 2,
+                'L’utilité totale d’un bien est $U(x) = 30x - 3x^2$. Elle est maximale pour x égal à ___.',
+              options: ['5', '10', '30', '6'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’utilité totale est maximale quand $Um(x) = U’(x) = 0$. Ici $24 - 4x = 0 \\implies x = 6$ (et $U’’(x) = -4 < 0$, c’est bien un maximum).',
+                'L’utilité marginale $30 - 6x$ s’annule pour $x = 5$. Après, une unité de plus fait baisser la satisfaction.',
             },
           },
           {
@@ -1053,18 +1064,35 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si tu vois $U = \\min(2x_1, x_2)$, le consommateur choisira TOUJOURS sur la droite des sommets $2x_1 = x_2$, sans jamais utiliser de dérivées partielles !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p1_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un utilisateur achète des ordinateurs ($x_1$) et des licences système ($x_2$) exactement dans un rapport de 1 licence par ordinateur : $U(x_1, x_2) = \\min(x_1, x_2)$. Quelle est la forme de ses courbes d’indifférence ?',
-              options: [
-                'Des droites décroissantes de pente −1',
-                'Des courbes concaves vers l’origine',
-                'Des courbes en angle droit (en forme de L) dont les sommets sont alignés sur la bissectrice $x_2 = x_1$',
-                'Des droites croissantes issues de l’origine',
-              ],
-              correctAnswerIndex: 2,
+                'Pour des compléments parfaits, avoir plus d’un seul des deux biens n’augmente pas la satisfaction.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Avec $U = \\min(x_1, x_2)$, ajouter des licences sans ordinateur supplémentaire n’augmente pas l’utilité : les courbes d’indifférence sont en L avec sommets sur $x_2 = x_1$.',
+                'Une chaussure gauche de plus, sans la droite, n’apporte rien.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Trois paramètres',
+            stepTitle: 'Retenir : axiomes de préférence',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque axiome à son sens.',
+              pairs: [
+                { left: 'Complétude', right: 'on sait comparer tous les paniers' },
+                { left: 'Transitivité', right: 'A avant B et B avant C, donc A avant C' },
+                { left: 'Non-saturation', right: 'plus de biens, c’est toujours mieux' },
+                { left: 'Réflexivité', right: 'un panier est aussi bon que lui-même' },
+              ],
+              explanation:
+                'Grâce à ces règles, deux courbes d’indifférence différentes ne se coupent jamais.',
             },
           },
         ],
@@ -1134,13 +1162,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Rappel éclair : si l’énoncé demande TMS_{2/1} (bien 2 en abscisse), c’est l’inverse Um₂/Um₁ = 1/TMS_{1/2}. Lis toujours les indices !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour un consommateur dont les utilités marginales au panier courant valent $Um_1 = 18$ et $Um_2 = 6$, que vaut le $TMS_{1/2} = -dx_2/dx_1$ ?',
-              options: ['0,33', '12', '3', '108'],
+                'Si $Um_1 = 20$ et $Um_2 = 4$, le TMS du bien 1 au bien 2 vaut ___.',
+              options: ['0,2', '16', '5', '80'],
               correctAnswerIndex: 2,
               explanation:
-                '$TMS_{1/2} = Um_1 / Um_2 = 18 / 6 = 3$. Le consommateur valorise marginalement le bien 1 trois fois plus que le bien 2.',
+                '$TMS_{1/2} = Um_1 / Um_2 = 20 / 4 = 5$ : une unité de bien 1 remplace 5 unités de bien 2.',
             },
           },
           {
@@ -1194,18 +1222,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un exposant manque sur une variable (ex. U = x₁²·x₂), n’oublie pas qu’il vaut implicitement 1 (β = 1) !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’expression du $TMS_{1/2}$ pour la fonction d’utilité $U(x_1, x_2) = 10\\,x_1^3 x_2^2$ ?',
-              options: [
-                '$\\frac{3}{2} \\cdot \\frac{x_2}{x_1}$',
-                '$\\frac{2}{3} \\cdot \\frac{x_1}{x_2}$',
-                '$30\\,\\frac{x_2}{x_1}$',
-                '$\\frac{3}{2} \\cdot \\frac{x_1}{x_2}$',
-              ],
+                'Pour $U = x_1^2 x_2$, le TMS vaut $2x_2 / x_1$. Au panier $x_1 = 4$, $x_2 = 6$, il est égal à ___.',
+              options: ['3', '1,33', '12', '0,75'],
               correctAnswerIndex: 0,
               explanation:
-                'Avec $\\alpha = 3$ et $\\beta = 2$, la constante $10$ se simplifie : $TMS_{1/2} = \\frac{30 x_1^2 x_2^2}{20 x_1^3 x_2} = \\frac{3}{2}\\frac{x_2}{x_1}$.',
+                '$2 \\times 6 / 4 = 3$. Garde bien $x_2$ en haut et $x_1$ en bas.',
             },
           },
           {
@@ -1225,18 +1248,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour prouver rapidement qu’une courbe d’indifférence est convexe, vérifie que d(TMS)/dx₁ < 0 le long de la courbe.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un consommateur est indifférent entre le panier $A(10 ; 2)$ et le panier $B(2 ; 10)$. Si ses préférences sont strictement convexes (TMS décroissant), comment classe-t-il le panier médian $M(6 ; 6)$ ?',
-              options: [
-                'Il préfère strictement $A$ et $B$ au panier $M$',
-                'Il est indifférent entre $M$, $A$ et $B$',
-                'Il ne peut pas comparer $M$ à $A$ et $B$',
-                'Il préfère strictement le panier équilibré $M(6 ; 6)$ aux paniers extrêmes $A$ et $B$',
-              ],
-              correctAnswerIndex: 3,
+                'Un consommateur aux préférences convexes préfère les paniers extrêmes aux paniers mélangés.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Par définition géométrique de la convexité stricte, toute combinaison convexe $M = 0,5A + 0,5B$ se situe au-dessus de la courbe d’indifférence reliant $A$ et $B$, donc sur un niveau d’utilité supérieur.',
+                'La convexité traduit le **goût de la variété** : on préfère un peu de chaque bien.',
             },
           },
           {
@@ -1295,6 +1313,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Awa est prête à payer jusqu’à 3 data pour 1 livre ; Koffi accepte de vendre 1 livre dès 1 data. À 2 data pour 1 livre, Awa paie moins que sa disposition (2 < 3) et Koffi reçoit plus que son minimum (2 > 1) : les deux y gagnent !',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Différentielle dU = 0',
+            stepTitle: 'Retenir : formes de préférences',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au TMS ou à la courbe.',
+              pairs: [
+                { left: 'Substituts parfaits', right: 'TMS toujours constant' },
+                { left: 'Compléments parfaits', right: 'courbes en angle droit' },
+                { left: 'Cobb-Douglas', right: 'TMS qui diminue le long de la courbe' },
+                { left: 'Deux personnes au même TMS', right: 'aucun échange ne les améliore' },
+              ],
+              explanation:
+                'Deux personnes gagnent à échanger tant que leurs TMS sont **différents**.',
             },
           },
         ],
@@ -1402,18 +1442,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérification express : le point (R/P₁ ; 0) est sur l’axe horizontal et (0 ; R/P₂) sur l’axe vertical ; relie les deux par un segment droit !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un consommateur dispose d’un revenu $R = 30\\,000$ FCFA avec $P_1 = 3\\,000$ FCFA et $P_2 = 1\\,500$ FCFA. Quelles sont l’ordonnée à l’origine ($R/P_2$), l’abscisse à l’origine ($R/P_1$) et la pente de sa droite de budget ?',
-              options: [
-                'Ordonnée = 10, abscisse = 20, pente = −0,5',
-                'Ordonnée = 20, abscisse = 10, pente = −2',
-                'Ordonnée = 20, abscisse = 10, pente = +2',
-                'Ordonnée = 30, abscisse = 15, pente = −3',
-              ],
+                'Avec 24 000 FCFA et un bien 2 à 1 200 FCFA, on peut acheter au plus ___ unités de bien 2.',
+              options: ['12', '20', '30', '2'],
               correctAnswerIndex: 1,
               explanation:
-                '$R/P_2 = 30\\,000/1\\,500 = 20$ ; $R/P_1 = 30\\,000/3\\,000 = 10$ ; pente $= -P_1/P_2 = -3\\,000/1\\,500 = -2$.',
+                '$R / P_2 = 24\\,000 / 1\\,200 = 20$ : c’est l’endroit où la droite de budget coupe l’axe vertical.',
             },
           },
           {
@@ -1532,18 +1567,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Même si tu utilises le raccourci Cobb-Douglas pour vérifier ton résultat en 5 secondes, rédige toujours les 2 lignes du Lagrangien en examen pour avoir tous les points !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un étudiant a pour utilité $U(x_1, x_2) = x_1^{1/4} x_2^{3/4}$, un revenu $R = 40\\,000$ FCFA, $P_1 = 2\\,000$ FCFA et $P_2 = 3\\,000$ FCFA. Quel est son panier optimal $(x_1^*, x_2^*)$ ?',
-              options: [
-                '$x_1^* = 10$ et $x_2^* = 10$',
-                '$x_1^* = 5$ et $x_2^* = 10$',
-                '$x_1^* = 15$ et $x_2^* = 5$',
-                '$x_1^* = 5$ et $x_2^* = 15$',
-              ],
-              correctAnswerIndex: 1,
+                'Pour $U = x_1^{1/3} x_2^{2/3}$, un revenu de 18 000 FCFA et $P_1 = 1\\,500$ FCFA, la quantité optimale de bien 1 est ___.',
+              options: ['12', '8', '4', '6'],
+              correctAnswerIndex: 2,
               explanation:
-                'Ici $\\alpha = 1/4$ et $\\beta = 3/4$ ($\\alpha + \\beta = 1$). Donc $x_1^* = \\frac{1}{4} \\times \\frac{40\\,000}{2\\,000} = 5$ et $x_2^* = \\frac{3}{4} \\times \\frac{40\\,000}{3\\,000} = 10$. Vérification : $5(2\\,000) + 10(3\\,000) = 40\\,000$.',
+                'On dépense un tiers du revenu pour le bien 1 : 6 000 FCFA, soit 6 000 ÷ 1 500 = **4** unités.',
             },
           },
           {
@@ -1568,18 +1598,35 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce anti-erreur : toute fonction de demande où le numérateur et le dénominateur n’ont pas le même degré en (P₁, P₂, R) contient forcément une erreur de calcul.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p3_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Si le revenu $R$ et les prix $P_1$ et $P_2$ augmentent tous simultanément de 25 %, que devient la demande optimale $(x_1^*, x_2^*)$ d’un consommateur rationnel ?',
-              options: [
-                'Elle augmente de 25 % pour chaque bien',
-                'Elle diminue de 25 % pour chaque bien',
-                'Elle reste strictement inchangée (absence d’illusion monétaire)',
-                'Elle bascule entièrement vers le bien le moins cher',
-              ],
-              correctAnswerIndex: 2,
+                'Si le revenu et tous les prix doublent, le consommateur achète les mêmes quantités.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Multiplier $(P_1, P_2, R)$ par $1,25$ ne modifie ni la pente $-P_1/P_2$ ni les intersections $R/P_1$ et $R/P_2$ de la droite de budget : l’optimum reste identique.',
+                'La droite de budget ne bouge pas : c’est l’absence d’**illusion monétaire**.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Droite de budget & Tangence',
+            stepTitle: 'Retenir : droite de budget',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque changement au mouvement de la droite de budget.',
+              pairs: [
+                { left: 'Le revenu augmente', right: 'elle s’éloigne, parallèle' },
+                { left: 'Le revenu baisse', right: 'elle se rapproche, parallèle' },
+                { left: 'Le prix du bien 1 baisse', right: 'elle pivote vers l’extérieur' },
+                { left: 'Le prix du bien 1 augmente', right: 'elle pivote vers l’intérieur' },
+              ],
+              explanation:
+                'La pente dépend seulement du **rapport des prix**. Le revenu, lui, ne change pas la pente.',
             },
           },
         ],
@@ -1646,18 +1693,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur un graphique de courbe d’Engel, vérifie toujours quel axe porte le revenu R et quel axe porte la quantité x₁ : le signe de la pente reste identique.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que traduit une courbe d’Engel à pente NÉGATIVE ($dx_1^*/dR < 0$) pour un bien 1 ?',
-              options: [
-                'Le bien 1 est un bien de luxe',
-                'Le bien 1 est un bien inférieur dont la consommation diminue quand le revenu augmente',
-                'Le prix du bien 1 est nul',
-                'Le bien 1 est un substitut parfait du bien 2',
-              ],
+                'Si l’on achète moins d’un bien quand le revenu augmente, ce bien est ___.',
+              options: ['normal', 'inférieur', 'de luxe', 'gratuit'],
               correctAnswerIndex: 1,
               explanation:
-                'Une pente négative de la courbe d’Engel signifie que la hausse du revenu conduit le consommateur à réduire ses achats de ce bien au profit d’alternatives de meilleure qualité : c’est la définition d’un bien inférieur.',
+                'Sa courbe d’Engel descend. Exemple : on quitte un produit bas de gamme quand on gagne plus.',
             },
           },
           {
@@ -1771,18 +1813,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la hiérarchie en poupées russes : Biens Giffen ⊂ Biens inférieurs (seule une minuscule fraction des biens inférieurs sont des biens Giffen).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p4_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lors d’une baisse de prix d’un bien, on mesure un effet de substitution $ES = +8$ unités et un effet de revenu $ER = -3$ unités (soit $ET = +5$). Quelle est la nature exacte de ce bien ?',
-              options: [
-                'Un bien normal de luxe',
-                'Un bien de Giffen',
-                'Un bien parfaitement complémentaire',
-                'Un bien inférieur ordinaire (non-Giffen)',
-              ],
-              correctAnswerIndex: 3,
+                'Un prix baisse. L’effet de substitution est de +10 et l’effet de revenu de −4. L’effet total est de ___.',
+              options: ['+14', '−6', '+6', '−14'],
+              correctAnswerIndex: 2,
               explanation:
-                'Puisque la baisse de prix accroît le pouvoir d’achat mais provoque un $ER = -3 < 0$, le bien est inférieur. Comme $|ES| = 8 > |ER| = 3$, l’effet total reste positif (+5) : c’est un bien inférieur ordinaire.',
+                '10 − 4 = **+6** : la quantité augmente quand même. C’est un bien inférieur ordinaire.',
             },
           },
           {
@@ -1802,18 +1839,35 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique de QCM : ne confonds jamais bien de Giffen (bien inférieur de survie) et bien de Veblen (bien de luxe ostentatoire) même si tous deux ont une demande croissante avec le prix !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch2_p4_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelles sont les conditions cumulatives caractérisant un véritable bien de Giffen ?',
-              options: [
-                'Un bien de luxe prestigieux acheté pour afficher son statut social',
-                'Un bien fortement inférieur dont l’effet de revenu négatif l’emporte en valeur absolue sur l’effet de substitution ($|ER| > |ES|$)',
-                'Un bien normal dont l’effet de substitution est nul',
-                'Un bien gratuit distribué par l’État',
-              ],
+                'Un sac de luxe acheté parce qu’il est cher est un bien de Giffen.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Un bien de Giffen est un bien inférieur extrême (occupant une large part du budget) où $|ER| > |ES|$, si bien que sa quantité demandée varie dans le même sens que son propre prix.',
+                'C’est l’effet **Veblen**, une question de prestige. Un bien de Giffen est un bien de base, pour des ménages pauvres.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Revenu-consommation',
+            stepTitle: 'Retenir : effets d’un changement de prix',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch2_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque cas à sa description.',
+              pairs: [
+                { left: 'Bien normal', right: 'les deux effets vont dans le même sens' },
+                { left: 'Bien inférieur ordinaire', right: 'l’effet de substitution l’emporte' },
+                { left: 'Bien de Giffen', right: 'l’effet de revenu l’emporte' },
+                { left: 'Méthode de Hicks', right: 'on garde la satisfaction de départ' },
+              ],
+              explanation:
+                'La méthode de **Slutsky** garde, elle, le panier de départ tout juste achetable.',
             },
           },
         ],
@@ -1905,13 +1959,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais le signe « − » dans e_p lorsque Q baisse suite à une hausse de P : c’est la valeur absolue |e_p| qu’on compare à 1.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour la fonction de demande $Q(P) = 200 - 4P$, quelle est l’élasticité-prix ponctuelle au prix $P = 30$ ?',
-              options: ['$-0,5$', '$-1,5$', '$-4$', '$-0,75$'],
+                'Pour $Q = 120 - 2P$, l’élasticité-prix au prix $P = 40$ vaut ___.',
+              options: ['−1', '−2', '−0,5', '−80'],
               correctAnswerIndex: 1,
               explanation:
-                'À $P = 30$, $Q = 200 - 4(30) = 80$, et $dQ/dP = -4$. Donc $e_p = -4 \\times (30 / 80) = -120/80 = -1,5$.',
+                '$Q = 40$ et $dQ/dP = -2$, donc $e_p = -2 \\times 40/40 = -2$ : la demande est élastique.',
             },
           },
           {
@@ -2002,18 +2056,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique : Inélastique = le prix et la Recette évoluent dans le MÊME sens (P↑ ⇒ RT↑) ; Élastique = sens OPPOSÉ (P↑ ⇒ RT↓).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une plateforme de billetterie en ligne estime l’élasticité-prix de sa demande à $e_p = -2,5$. Pour accroître son chiffre d’affaires (recette totale), quelle décision tarifaire doit-elle prendre ?',
-              options: [
-                'Augmenter ses prix de 10 %',
-                'Doubler ses prix car la demande est rigide',
-                'Ne rien changer car la recette est déjà maximale',
-                'Baisser légèrement ses prix, car la demande est élastique ($|e_p| > 1$) et la hausse des volumes compensera largement la baisse du prix unitaire',
-              ],
-              correctAnswerIndex: 3,
+                'L’élasticité-prix est de −3. Si le prix baisse de 5 %, la quantité vendue augmente d’environ ___ %.',
+              options: ['5', '15', '3', '1,7'],
+              correctAnswerIndex: 1,
               explanation:
-                'Avec $|e_p| = 2,5 > 1$, la demande est fortement élastique : une baisse de prix de 1 % entraîne une hausse de 2,5 % des quantités vendues, ce qui accroît la recette totale.',
+                '3 × 5 = **15** %. La quantité monte plus que le prix ne baisse : la recette totale augmente.',
             },
           },
           {
@@ -2034,18 +2083,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Plus un bien est défini de manière étroite (ex. « riz parfumé marque X » vs « alimentation »), plus il a de substituts et plus sa demande est élastique.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi la demande d’essence est-elle généralement beaucoup plus élastique à long terme qu’à court terme après une flambée des prix à la pompe ?',
-              options: [
-                'Parce que les voitures deviennent gratuites à long terme',
-                'Parce qu’à long terme, les ménages peuvent s’adapter en achetant des véhicules hybrides/électriques, en déménageant ou en réorganisant leurs trajets',
-                'Parce que la loi de la demande ne s’applique pas à court terme',
-                'Parce que le prix du carburant n’entre pas dans le budget des ménages',
-              ],
+                'Après une hausse du prix de l’essence, la demande réagit plus fort en une semaine qu’en cinq ans.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'À court terme, les équipements et trajets sont figés (faible élasticité) ; à long terme, de multiples marges de substitution apparaissent, rendant la demande nettement plus élastique.',
+                'Il faut du **temps** pour changer de voiture ou de trajet : l’élasticité est plus grande à long terme.',
             },
           },
           {
@@ -2075,6 +2119,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Un prix élevé sur le segment inélastique (entreprises) génère de fortes recettes sans perdre de clients, tandis qu’un prix bas sur le segment élastique (étudiants) attire un volume important.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Ponctuelle & Arc',
+            stepTitle: 'Retenir : élasticité et recette',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque élasticité-prix à son sens.',
+              pairs: [
+                { left: '$e_p = 0$', right: 'la quantité ne bouge pas' },
+                { left: '$e_p = -0,4$', right: 'hausse du prix : la recette augmente' },
+                { left: '$e_p = -1$', right: 'la recette est à son maximum' },
+                { left: '$e_p = -2$', right: 'hausse du prix : la recette diminue' },
+              ],
+              explanation:
+                'Compare toujours la valeur **sans le signe** avec 1 : plus grande, la demande est élastique.',
             },
           },
         ],
@@ -2158,18 +2224,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas « bien normal » (e_R > 0, qui regroupe nécessités ET luxe) avec « bien supérieur » (uniquement e_R > 1).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lorsque le revenu d’un ménage augmente de 20 %, sa consommation de services cloud professionnels augmente de 34 %. Que vaut $e_R$ et comment classe-t-on ce service ?',
-              options: [
-                '$e_R = +0,59$ — bien de première nécessité',
-                '$e_R = +1,70$ — bien supérieur (ou de luxe)',
-                '$e_R = -1,70$ — bien inférieur',
-                '$e_R = +1,40$ — bien complémentaire',
-              ],
-              correctAnswerIndex: 1,
+                'Le revenu augmente de 10 % et la consommation de riz de 4 %. L’élasticité-revenu est de ___.',
+              options: ['0,4', '2,5', '6', '−0,4'],
+              correctAnswerIndex: 0,
               explanation:
-                '$e_R = (+34\\,\\%) / (+20\\,\\%) = +1,70 > 1$ : la demande croît plus vite que le revenu, ce qui définit un bien supérieur.',
+                '4 ÷ 10 = **0,4**, entre 0 et 1 : c’est un bien de première nécessité.',
             },
           },
           {
@@ -2219,18 +2280,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les autorités de la concurrence utilisent l’élasticité croisée pour délimiter un « marché pertinent » : deux produits fortement substituables ont une $e_{1/2}$ très positive !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Suite à une hausse de 15 % du tarif des transferts d’argent chez l’opérateur A, le volume des transactions chez l’opérateur B augmente de 24 %. Que vaut l’élasticité croisée $e_{B/A}$ et qu’indique-t-elle ?',
-              options: [
-                '$e_{B/A} = -1,6$ — services complémentaires',
-                '$e_{B/A} = +0,625$ — services indépendants',
-                '$e_{B/A} = +1,6 > 0$ — services fortement substituables',
-                '$e_{B/A} = +9$ — biens inférieurs',
-              ],
+                'Quand le prix des imprimantes monte, les ventes d’encre baissent. Ce sont des biens ___.',
+              options: ['substituables', 'indépendants', 'complémentaires', 'inférieurs'],
               correctAnswerIndex: 2,
               explanation:
-                '$e_{B/A} = (+24\\,\\%) / (+15\\,\\%) = +1,6 > 0$. Un signe fortement positif démontre une forte substituabilité concurrentielle entre les deux opérateurs.',
+                'L’élasticité croisée est **négative**. Pour deux produits concurrents, elle serait positive.',
             },
           },
           {
@@ -2251,18 +2307,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour une droite d’offre linéaire passant exactement par l’origine (Q^S = b·P), l’élasticité d’offre vaut toujours exactement +1 !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour lequel de ces biens l’élasticité-prix de l’offre est-elle la PLUS FAIBLE (proche de 0) à très court terme ?',
-              options: [
-                'La récolte annuelle de cacao déjà entreposée en fin de saison',
-                'Les licences d’un logiciel déjà développé téléchargeable en ligne',
-                'Les t-shirts imprimés dans un atelier disposant de machines inoccupées',
-                'Les crédits de communication prépayés vendus par un opérateur',
-              ],
+                'Juste après la récolte, la quantité de cacao offerte réagit peu à une hausse du prix.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Une récolte agricole déjà effectuée (et des cacaoyers qui mettent plusieurs années à produire) a une quantité figée à court terme : son offre est quasi verticale ($e_S \\approx 0$).',
+                'Il faut plusieurs années pour de nouveaux cacaoyers : à court terme, l’offre est très **peu élastique**.',
             },
           },
           {
@@ -2331,6 +2382,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 '$e_p = -0,7$ ($|e_p| < 1$ ⇒ inélastique) ; $e_{1/2} = +0,5 > 0$ (substituts) ; $e_R = -0,3 < 0$ (bien inférieur).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Grille des élasticités',
+            stepTitle: 'Retenir : lire les élasticités',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque valeur à sa lecture.',
+              pairs: [
+                { left: 'Élasticité-revenu de −0,3', right: 'bien inférieur' },
+                { left: 'Élasticité-revenu de 0,5', right: 'bien de première nécessité' },
+                { left: 'Élasticité-revenu de 1,8', right: 'bien supérieur' },
+                { left: 'Élasticité croisée de 1,2', right: 'biens substituables' },
+              ],
+              explanation:
+                'Pour la demande de tout un marché, on additionne les **quantités** de chaque acheteur, jamais des quantités négatives.',
             },
           },
         ],
@@ -2428,13 +2501,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pense toujours à vérifier si l’équation donnée est P(Q) ou Q(P) : l’ordonnée P_max s’obtient en posant Q = 0 dans P(Q) !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'La demande inverse d’un marché est $P = 80 - 2Q$. Si le prix de marché s’établit à $P^* = 40$, quel est le surplus des consommateurs ($SC$) ?',
-              options: ['400', '800', '200', '1 600'],
+                'La demande est $P = 60 - 3Q$ et le prix du marché est 30. Le surplus du consommateur est de ___.',
+              options: ['150', '300', '900', '450'],
               correctAnswerIndex: 0,
               explanation:
-                'Pour $P^* = 40$, $40 = 80 - 2Q^* \\implies Q^* = 20$. Avec $P_{\\max} = 80$, le triangle supérieur vaut $SC = \\frac{1}{2}(80 - 40) \\times 20 = 20 \\times 20 = 400$.',
+                '$Q = 10$. Le triangle vaut $\\frac{1}{2} \\times (60 - 30) \\times 10 = 150$.',
             },
           },
           {
@@ -2457,18 +2530,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : le surplus du producteur N’EST PAS égal au profit quand il existe des coûts fixes ! $SP = \\pi + CF$ (et $SP = \\pi$ uniquement si $CF = 0$).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise réalise une recette totale de 500 000 FCFA, des coûts variables de 320 000 FCFA et des coûts fixes de 100 000 FCFA. Que valent respectivement son surplus de producteur ($SP$) et son profit ($\\pi$) ?',
-              options: [
-                '$SP = 80\\,000$ FCFA et $\\pi = 180\\,000$ FCFA',
-                '$SP = 180\\,000$ FCFA et $\\pi = 80\\,000$ FCFA',
-                '$SP = 400\\,000$ FCFA et $\\pi = 80\\,000$ FCFA',
-                '$SP = 180\\,000$ FCFA et $\\pi = 180\\,000$ FCFA',
-              ],
+                'Une firme a 750 000 F de recettes, 430 000 F de coûts variables et 90 000 F de coûts fixes. Son surplus de producteur est de ___ F.',
+              options: ['230 000', '320 000', '660 000', '340 000'],
               correctAnswerIndex: 1,
               explanation:
-                '$SP = RT - CV = 500\\,000 - 320\\,000 = 180\\,000$ FCFA. Le profit déduit en plus les coûts fixes : $\\pi = 180\\,000 - 100\\,000 = 80\\,000$ FCFA.',
+                'On retire seulement les coûts **variables** : 750 000 − 430 000 = 320 000 F. Le profit, lui, est de 230 000 F.',
             },
           },
           {
@@ -2576,18 +2644,35 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la distinction : Efficience = taille maximale du gâteau ($SC + SP$). Équité = justice du partage des parts entre citoyens (qui relève du choix normatif).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p3_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans quelle situation l’équilibre libre d’offre et de demande privées NE maximise-t-il PAS le véritable bien-être collectif ?',
-              options: [
-                'Lorsque les produits sont homogènes et l’information transparente',
-                'Lorsque les producteurs génèrent une externalité négative (ex. pollution industrielle non taxée) dont le coût n’est pas intégré dans leur courbe d’offre privée',
-                'Lorsque la courbe de demande est linéaire',
-                'Lorsque le nombre de vendeurs est très élevé',
-              ],
-              correctAnswerIndex: 1,
+                'Quand une usine pollue sans rien payer, le marché libre produit trop.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'En présence d’externalité négative, le coût marginal social est supérieur au coût marginal privé : le marché libre produit au-delà de l’optimum social.',
+                'La pollution est une **externalité négative** : son coût est payé par d’autres. Le marché produit alors trop.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Bien-être acheteur',
+            stepTitle: 'Retenir : surplus',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Surplus du consommateur', right: 'prix accepté moins prix payé' },
+                { left: 'Surplus du producteur', right: 'prix reçu moins coût de l’unité' },
+                { left: 'Surplus social', right: 'somme des deux surplus' },
+                { left: 'Externalité négative', right: 'coût supporté par d’autres personnes' },
+              ],
+              explanation:
+                'Le surplus mesure l’efficacité, mais il ne dit pas si le partage est **juste**.',
             },
           },
         ],
@@ -2653,18 +2738,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique en QCM : si $P^* = 20$ et l’État fixe un prix plafond à $P_{\\max} = 25$, le marché reste à $P^* = 20$ sans aucune pénurie !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un marché est caractérisé par $Q^D = 100 - 2P$ et $Q^S = 20 + 2P$ (donc $P^* = 20$, $Q^* = 60$). Que se passe-t-il si l’État impose un prix plafond de $P_{\\max} = 15$ ?',
-              options: [
-                'Une pénurie de 20 unités et une quantité effectivement échangée ramenée à 50 unités',
-                'Un excédent de 20 unités',
-                'Aucun effet car 15 est inférieur à 20',
-                'Une hausse des échanges jusqu’à 70 unités',
-              ],
-              correctAnswerIndex: 0,
+                'La demande est $Q^D = 90 - P$ et l’offre $Q^S = 2P$. Avec un prix plafond de 20, il manque ___ unités.',
+              options: ['70', '40', '30', '50'],
+              correctAnswerIndex: 2,
               explanation:
-                'À $P = 15 < P^*$ : $Q^D = 100 - 30 = 70$ et $Q^S = 20 + 30 = 50$. La pénurie vaut $70 - 50 = 20$ unités et seuls 50 biens (le côté court, l’offre) sont effectivement vendus.',
+                '$Q^D = 70$ et $Q^S = 40$ : pénurie de **30** unités. Le prix d’équilibre était 30.',
             },
           },
           {
@@ -2684,18 +2764,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour ne jamais inverser plafond et plancher : on ne peut pas passer AU-DESSUS d’un plafond (contraignant si sous P*), ni AU-DESSOUS d’un plancher (contraignant si au-dessus de P*).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p4_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Sur un marché agricole où $Q^D = 120 - P$ et $Q^S = 2P$ ($P^* = 40$, $Q^* = 80$), l’État impose un prix plancher garanti $P_{\\min} = 50$. Quel est le volume d’excédent invendu ?',
-              options: [
-                '0 unité',
-                '10 unités',
-                '30 unités',
-                '70 unités',
-              ],
-              correctAnswerIndex: 2,
+                'Un prix plancher placé en dessous du prix d’équilibre crée un excédent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'À $P = 50$ : $Q^S = 2(50) = 100$ et $Q^D = 120 - 50 = 70$. L’excédent d’offre vaut $100 - 70 = 30$ unités.',
+                'Il ne change **rien** : le marché est déjà au-dessus. Un plancher n’agit que s’il est au-dessus de l’équilibre.',
             },
           },
           {
@@ -2786,18 +2861,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour calculer la perte sèche d’une taxe en 5 secondes : $\\frac{1}{2} \\times \\text{hauteur (taxe } t\\text{)} \\times \\text{base (baisse des quantités } Q^* - Q_t\\text{)}$.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch3_p4_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une taxe de $t = 400$ FCFA par unité fait passer la quantité échangée sur un marché de $Q^* = 500$ à $Q_t = 420$ unités. Que valent la recette fiscale $T$ et la perte sèche $PS$ ?',
-              options: [
-                '$T = 168\\,000$ FCFA et $PS = 16\\,000$ FCFA',
-                '$T = 200\\,000$ FCFA et $PS = 32\\,000$ FCFA',
-                '$T = 168\\,000$ FCFA et $PS = 32\\,000$ FCFA',
-                '$T = 32\\,000$ FCFA et $PS = 168\\,000$ FCFA',
-              ],
-              correctAnswerIndex: 0,
+                'Une taxe de 50 F par unité fait passer les ventes de 300 à 260 unités. Elle rapporte ___ F à l’État.',
+              options: ['15 000', '2 000', '13 000', '1 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'Recette fiscale $T = t \\cdot Q_t = 400 \\times 420 = 168\\,000$ FCFA. Perte sèche $PS = \\frac{1}{2} \\times 400 \\times (500 - 420) = 200 \\times 80 = 16\\,000$ FCFA.',
+                '50 × 260 = **13 000** F : on compte les unités encore vendues. La perte sèche vaut ½ × 50 × 40 = 1 000 F.',
             },
           },
           {
@@ -2827,6 +2897,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La subvention permet au producteur de percevoir $P_s = P_d + s > P_d$, ce qui abaisse le prix consommateur, relève le prix producteur et augmente les quantités échangées.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Pénurie & Marché noir',
+            stepTitle: 'Retenir : interventions de l’État',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch3_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque mesure à son effet.',
+              pairs: [
+                { left: 'Prix plafond sous l’équilibre', right: 'pénurie' },
+                { left: 'Prix plancher au-dessus de l’équilibre', right: 'excédent invendu' },
+                { left: 'Taxe par unité', right: 'moins d’échanges et une perte sèche' },
+                { left: 'Subvention par unité', right: 'plus d’échanges qu’avant' },
+              ],
+              explanation:
+                'Une taxe pèse surtout sur le côté le **moins élastique**, celui qui peut le moins réagir.',
             },
           },
         ],
@@ -2909,18 +3001,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Court terme = au moins un facteur fixe (donc présence de coûts fixes). Long terme = tous les facteurs variables (aucun coût fixe !).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'En théorie du producteur, quel critère précis distingue le court terme du long terme ?',
-              options: [
-                'Le court terme dure strictement moins de 12 mois',
-                'À court terme, au moins un facteur de production est fixe, tandis qu’à long terme tous les facteurs sont variables',
-                'À long terme, la firme ne paie plus aucun salaire',
-                'À court terme, l’entreprise ne peut faire aucun profit',
-              ],
+                'À long terme, au moins un facteur de production reste fixe.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La frontière court/long terme est purement technique et opérationnelle : l’existence d’au moins un facteur fixe définit le court terme.',
+                'C’est la définition du **court terme**. À long terme, tous les facteurs peuvent changer, même la taille de l’usine.',
             },
           },
           {
@@ -3013,18 +3100,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Même réflexe que pour le consommateur : compare immédiatement PmL/w et PmK/r et réalloue le budget vers le facteur ayant le ratio le plus élevé.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise paie $w = 10$ et $r = 20$. Au point actuel, $PmL = 30$ et $PmK = 40$. Minimise-t-elle son coût ?',
-              options: [
-                'Oui, car $PmK > PmL$',
-                'Non : $PmL/w = 3 > PmK/r = 2$, elle doit utiliser plus de travail et moins de capital',
-                'Non : elle doit utiliser plus de capital et moins de travail',
-                'Oui, car $w + r = 30 = PmL$',
-              ],
+                'Le travail coûte 5 et sa productivité marginale est 20. Le capital coûte 8 et la sienne est 24. Il faut utiliser plus de ___.',
+              options: ['capital', 'travail', 'loyer', 'stock'],
               correctAnswerIndex: 1,
               explanation:
-                '1 FCFA de travail produit $30/10 = 3$ unités contre $40/20 = 2$ unités pour 1 FCFA de capital : embaucher plus de $L$ et réduire $K$ abaisse le coût total à production inchangée.',
+                'Par franc dépensé : travail 20 ÷ 5 = 4, capital 24 ÷ 8 = 3. Le **travail** rapporte plus.',
             },
           },
           {
@@ -3072,18 +3154,35 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Rendements marginaux = court terme (1 seul facteur varie, regarder chaque exposant individuellement). Rendements d’échelle = long terme (K et L varient ensemble, regarder $\\alpha + \\beta$).',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit la fonction de production $Q = 10\\,K^{0,7} L^{0,5}$. Que peut-on affirmer sur ses rendements marginaux (court terme) et ses rendements d’échelle (long terme) ?',
-              options: [
-                'Rendements marginaux décroissants ($0,7 < 1$ et $0,5 < 1$) et rendements d’échelle croissants ($0,7 + 0,5 = 1,2 > 1$)',
-                'Rendements marginaux croissants et rendements d’échelle décroissants',
-                'Rendements marginaux et rendements d’échelle tous deux constants',
-                'Rendements marginaux décroissants et rendements d’échelle décroissants',
-              ],
+                'Pour $Q = K^{0,4} L^{0,4}$, les rendements d’échelle sont ___.',
+              options: ['décroissants', 'constants', 'croissants', 'nuls'],
               correctAnswerIndex: 0,
               explanation:
-                'À court terme, chaque exposant est inférieur à 1 ⇒ dérivées secondes négatives (rendements marginaux décroissants). À long terme, $F(tK, tL) = t^{1,2} F(K, L)$ avec $1,2 > 1$ ⇒ rendements d’échelle croissants.',
+                'On additionne les exposants : 0,4 + 0,4 = 0,8, plus petit que 1. Doubler tous les facteurs fait moins que doubler la production.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Court vs Long terme',
+            stepTitle: 'Retenir : productivité du travail',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à sa conséquence.',
+              pairs: [
+                { left: 'Marginale plus grande que moyenne', right: 'la moyenne augmente' },
+                { left: 'Marginale plus petite que moyenne', right: 'la moyenne diminue' },
+                { left: 'Marginale égale à la moyenne', right: 'la moyenne est maximale' },
+                { left: 'Marginale égale à zéro', right: 'la production totale est maximale' },
+              ],
+              explanation:
+                'C’est comme tes notes : une note au-dessus de ta moyenne la fait monter.',
             },
           },
         ],
@@ -3166,18 +3265,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour la fonction de coût total $CT(Q) = 3Q^2 + 12Q + 75$, que valent les coûts fixes ($CF$), le coût variable moyen ($CVM$) et le coût moyen ($CM$) pour $Q = 5$ ?',
-              options: [
-                '$CF = 75$, $CVM = 27$ et $CM = 42$',
-                '$CF = 12$, $CVM = 27$ et $CM = 30$',
-                '$CF = 75$, $CVM = 15$ et $CM = 30$',
-                '$CF = 75$, $CVM = 42$ et $CM = 27$',
-              ],
-              correctAnswerIndex: 0,
+                'Pour $CT = 2Q^2 + 8Q + 50$, le coût moyen de 5 unités est de ___.',
+              options: ['18', '28', '10', '140'],
+              correctAnswerIndex: 1,
               explanation:
-                '$CF = CT(0) = 75$. $CV(5) = 3(25) + 12(5) = 135 \\implies CVM(5) = 135/5 = 27$. $CT(5) = 210 \\implies CM(5) = 210/5 = 42$ (soit $CFM = 15 + CVM = 27$).',
+                '$CT(5) = 50 + 40 + 50 = 140$, et 140 ÷ 5 = **28**.',
             },
           },
           {
@@ -3200,18 +3294,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fréquent : si le loyer d’une usine ($CF$) double, son $CM$ monte mais son coût marginal $Cm$ reste STRICTEMENT INCHANGÉ !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une entreprise a pour coût total $CT(Q) = Q^3 - 6Q^2 + 20Q + 500$. Son loyer annuel augmente de 200 (soit $CF = 700$). Que devient son coût marginal $Cm(Q)$ ?',
-              options: [
-                '$3Q^2 - 12Q + 220$',
-                '$3Q^2 - 12Q + 700$',
-                '$3Q^2 - 12Q + 20$ (strictement inchangé)',
-                '$Q^2 - 6Q + 20 + 700/Q$',
-              ],
-              correctAnswerIndex: 2,
+                'Une hausse du loyer ne change pas le coût marginal.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La dérivée des coûts fixes est toujours nulle : $Cm(Q) = dCT/dQ = 3Q^2 - 12Q + 20$, totalement indépendant du loyer fixe.',
+                'Le loyer est un coût **fixe** : produire une unité de plus ne le modifie pas. Il augmente seulement le coût total et le coût moyen.',
             },
           },
           {
@@ -3303,18 +3392,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si le coût variable est purement quadratique CV = aQ² + bQ, alors CVM = aQ + b est croissant dès Q = 0 : le seuil de fermeture est simplement P_SF = b !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une firme a pour coût variable $CV(Q) = Q^3 - 8Q^2 + 25Q$ (et $CF = 100$). Quel est son seuil de fermeture $P_{SF} = \\min CVM$ ?',
-              options: [
-                '$P_{SF} = 25$',
-                '$P_{SF} = 16$',
-                '$P_{SF} = 4$',
-                '$P_{SF} = 9$',
-              ],
+                'Le coût variable moyen est $Q^2 - 6Q + 14$. Le seuil de fermeture, son minimum, vaut ___.',
+              options: ['14', '3', '9', '5'],
               correctAnswerIndex: 3,
               explanation:
-                '$CVM(Q) = Q^2 - 8Q + 25$. Sa dérivée $2Q - 8 = 0$ s’annule en $Q = 4$. D’où $P_{SF} = CVM(4) = 16 - 32 + 25 = 9$.',
+                'Le minimum est pour $Q = 3$ : 9 − 18 + 14 = **5**. Sous ce prix, la firme arrête de produire.',
             },
           },
           {
@@ -3375,6 +3459,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La baisse du coût moyen de long terme lorsque la taille de production croît définit précisément les économies d’échelle.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'CF, CV, CT & Économique',
+            stepTitle: 'Retenir : coûts de la firme',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque coût à son sens.',
+              pairs: [
+                { left: 'Coût fixe', right: 'à payer même sans rien produire' },
+                { left: 'Coût variable', right: 'change avec la quantité produite' },
+                { left: 'Coût marginal', right: 'coût d’une unité de plus' },
+                { left: 'Économies d’échelle', right: 'coût moyen qui baisse quand on grandit' },
+              ],
+              explanation:
+                'Le coût marginal coupe le coût moyen à son **minimum**.',
             },
           },
         ],
@@ -3507,18 +3613,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour une fonction quadratique $CT = aQ^2 + bQ + CF$, $P_{SF} = b$. Dès que $P > b$, résous simplement $2aQ + b = P \\implies Q^* = (P - b)/(2a)$ !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise en CPP a pour coût total $CT(Q) = Q^2 + 10Q + 64$. Si le prix du marché vaut $P = 30$, quels sont sa quantité optimale $Q^*$ et son profit $\\pi^*$ ?',
-              options: [
-                '$Q^* = 10$ et $\\pi^* = +36$',
-                '$Q^* = 15$ et $\\pi^* = +50$',
-                '$Q^* = 10$ et $\\pi^* = -36$',
-                '$Q^* = 8$ et $\\pi^* = 0$',
-              ],
+                'Une firme a $CT = Q^2 + 6Q + 40$ et le prix du marché est 26. Son profit maximal est de ___.',
+              options: ['60', '260', '200', '10'],
               correctAnswerIndex: 0,
               explanation:
-                '$Cm(Q) = 2Q + 10 = 30 \\implies 2Q = 20 \\implies Q^* = 10$ ($P = 30 > P_{SF} = 10$). $RT = 30 \\times 10 = 300$ ; $CT(10) = 100 + 100 + 64 = 264$. Profit $\\pi^* = 300 - 264 = +36$.',
+                '$2Q + 6 = 26$ donne $Q = 10$. Recette 260, coût 200 : profit de **60**.',
             },
           },
           {
@@ -3538,18 +3639,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais de préciser le domaine de validité (P ≥ P_SF) quand tu écris la fonction d’offre de la branche !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une branche en CPP rassemble 40 firmes identiques ayant chacune pour coût marginal $Cm(q) = 4q + 8$ (avec $P_{SF} = 8$). Quelle est l’équation de l’offre agrégée $Q^S(P)$ de la branche pour $P \\ge 8$ ?',
-              options: [
-                '$Q^S(P) = 40P - 8$',
-                '$Q^S(P) = 10P - 80$',
-                '$Q^S(P) = 160P + 320$',
-                '$Q^S(P) = 10P - 20$',
-              ],
-              correctAnswerIndex: 1,
+                'Chaque firme offre $q = 0,2P - 1$. Au prix 15, 50 firmes identiques offrent ensemble ___ unités.',
+              options: ['2', '150', '100', '700'],
+              correctAnswerIndex: 2,
               explanation:
-                'Offre individuelle : $P = 4q + 8 \\implies q^s(P) = 0,25P - 2$. En multipliant par $N = 40$ firmes : $Q^S(P) = 40(0,25P - 2) = 10P - 80$.',
+                'Une firme : 0,2 × 15 − 1 = 2 unités. Les 50 firmes : **100** unités.',
             },
           },
           {
@@ -3567,18 +3663,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À long terme en CPP : $P^*_{LT} = \\min CM$, $\\pi^* = 0$ (profit normal uniquement), et la courbe d’offre de long terme d’une branche à coûts constants est horizontale au niveau $P = \\min CM$ !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans une branche en CPP à long terme, chaque firme a pour coût total $CT(q) = q^2 + 6q + 25$ et la demande de marché est $Q^D = 560 - 10P$. Quel est le prix de long terme $P^*_{LT}$ et combien de firmes $N^*$ opèrent à l’équilibre ?',
-              options: [
-                '$P^*_{LT} = 16$ et $N^* = 80$ firmes',
-                '$P^*_{LT} = 25$ et $N^* = 50$ firmes',
-                '$P^*_{LT} = 16$ et $N^* = 40$ firmes',
-                '$P^*_{LT} = 11$ et $N^* = 90$ firmes',
-              ],
-              correctAnswerIndex: 0,
+                'En concurrence parfaite, les profits économiques élevés durent toujours.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Minimum de $CM$ : $2q + 6 = q + 6 + 25/q \\implies q^*_{LT} = 5$, donc $P^*_{LT} = 2(5) + 6 = 16$. Quantité de marché : $Q^D(16) = 560 - 160 = 400$. Nombre de firmes : $N^* = 400 / 5 = 80$.',
+                'Ils attirent de nouvelles firmes : l’offre monte, le prix baisse, et le profit économique revient à **zéro** à long terme.',
             },
           },
           {
@@ -3608,6 +3699,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 3,
               explanation:
                 '$P = Cm$ garantit que la quantité produite maximise le surplus total (efficience allocative), et $P = \\min CM$ garantit la production au coût unitaire minimal (efficience productive).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Hypothèses CPP',
+            stepTitle: 'Retenir : conditions de la concurrence parfaite',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque condition à son sens.',
+              pairs: [
+                { left: 'Atomicité', right: 'beaucoup de petits acheteurs et vendeurs' },
+                { left: 'Homogénéité', right: 'tous les produits sont identiques' },
+                { left: 'Fluidité', right: 'on entre et on sort librement' },
+                { left: 'Transparence', right: 'tout le monde connaît les prix' },
+              ],
+              explanation:
+                'Dans ces conditions, une firme ne choisit pas le prix : elle est **preneuse de prix**.',
             },
           },
         ],
@@ -3719,18 +3832,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En économie numérique, les plateformes à forts effets de réseau tendent naturellement vers l’oligopole ou le quasi-monopole.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p4_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un secteur regroupe plusieurs centaines de restaurants à Abidjan proposant chacun une cuisine, une ambiance et une marque différentes, avec une entrée relativement libre. Quelle est sa structure de marché ?',
-              options: [
-                'Concurrence Pure et Parfaite',
-                'Monopole naturel',
-                'Concurrence monopolistique',
-                'Duopole de Cournot',
-              ],
-              correctAnswerIndex: 2,
+                'En concurrence monopolistique, chaque entreprise vend un produit un peu différent des autres.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Grand nombre d’offreurs + libre entrée + différenciation des produits définissent exactement la concurrence monopolistique.',
+                'Marque, goût, ambiance : chacune a **sa différence**. Il y a pourtant beaucoup de vendeurs et l’entrée est libre.',
             },
           },
           {
@@ -3784,18 +3892,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fatal à éviter : ne substitue JAMAIS $Q_M$ dans $Rm$ pour trouver le prix ! Le prix $P_M$ se lit TOUJOURS sur la courbe de demande $P = a - bQ_M$.',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p4_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un monopole fait face à la demande $P = 120 - 3Q$ avec un coût total $CT(Q) = 24Q + 100$ (donc $Cm = 24$). Quels sont $(Q_M, P_M)$ et le profit $\\pi_M$ ?',
-              options: [
-                '$Q_M = 16$, $P_M = 72$ et $\\pi_M = 668$',
-                '$Q_M = 32$, $P_M = 24$ et $\\pi_M = -100$',
-                '$Q_M = 16$, $P_M = 24$ et $\\pi_M = 0$',
-                '$Q_M = 20$, $P_M = 60$ et $\\pi_M = 620$',
-              ],
-              correctAnswerIndex: 0,
+                'Un monopole a une demande $P = 100 - 2Q$ et un coût marginal de 20. Il fixe un prix de ___.',
+              options: ['20', '40', '100', '60'],
+              correctAnswerIndex: 3,
               explanation:
-                '$Rm = 120 - 6Q = Cm = 24 \\implies 6Q_M = 96 \\implies Q_M = 16$. Prix sur la demande : $P_M = 120 - 3(16) = 72$. Profit : $\\pi_M = (72 \\times 16) - (24 \\times 16 + 100) = 1\\,152 - 484 = 668$.',
+                '$100 - 4Q = 20$ donne $Q = 20$. On lit le prix sur la **demande** : 100 − 40 = 60.',
             },
           },
           {
@@ -3820,18 +3923,13 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un QCM te propose un monopole opérant à e_p = −0,5 (inélastique), c’est impossible à l’optimum car sa recette marginale y serait négative !',
             exercise: {
               id: 'lmd_entd_l1_microeconomie_ch4_p4_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un monopole a un coût marginal constant $Cm = 30$ et fait face à une élasticité-prix de la demande égale à $e_p = -3$. Quels sont son indice de Lerner $L$ et son prix optimal $P_M$ ?',
-              options: [
-                '$L = 3$ et $P_M = 90$',
-                '$L = 1/3 \\approx 0,33$ et $P_M = 45$',
-                '$L = 0$ et $P_M = 30$',
-                '$L = 2/3$ et $P_M = 60$',
-              ],
-              correctAnswerIndex: 1,
+                'Si l’élasticité-prix de la demande est de −4, l’indice de Lerner du monopole est de ___.',
+              options: ['4', '0,75', '0,25', '0,4'],
+              correctAnswerIndex: 2,
               explanation:
-                '$L = 1/|e_p| = 1/3$. Or $(P_M - 30)/P_M = 1/3 \\implies 1 - 30/P_M = 1/3 \\implies 30/P_M = 2/3 \\implies P_M = 45$.',
+                '$L = 1 / |e_p| = 1/4 = 0,25$. Plus la demande est élastique, plus le pouvoir du monopole est faible.',
             },
           },
           {
@@ -3890,6 +3988,28 @@ export const MICROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La libre entrée annule le profit ($P = CM$) par tangence entre la demande individuelle décroissante et la branche décroissante de $CM$, donc à gauche de $\\min CM$ avec $P > Cm$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: '4 structures de marché',
+            stepTitle: 'Retenir : structures de marché',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch4_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque structure à sa description.',
+              pairs: [
+                { left: 'Concurrence parfaite', right: 'beaucoup de vendeurs, produits identiques' },
+                { left: 'Monopole', right: 'un seul vendeur' },
+                { left: 'Oligopole', right: 'quelques vendeurs qui se surveillent' },
+                { left: 'Concurrence monopolistique', right: 'beaucoup de vendeurs, produits différents' },
+              ],
+              explanation:
+                'Pose deux questions : **combien** de vendeurs ? Les produits sont-ils identiques ?',
             },
           },
         ],

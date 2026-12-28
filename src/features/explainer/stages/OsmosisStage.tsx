@@ -121,33 +121,33 @@ const Bench: React.FC<{ f: number; marks?: boolean; moving: boolean; e: number }
       )}
       {/* niveaux */}
       <line x1={160} y1={H0} x2={193} y2={H0} stroke={MUTED} strokeWidth={0.9} strokeDasharray="3 2" />
-      <text x={154} y={H0 + 3} fontSize={8} fontWeight={900} fill={MUTED} textAnchor="end">
+      <text x={154} y={H0 + 3} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="end">
         h₀
       </text>
       {k > 0.12 && (
         <g>
           <line x1={160} y1={yS} x2={193} y2={yS} stroke={PURPLE} strokeWidth={0.9} strokeDasharray="3 2" />
-          <text x={154} y={yS + 3} fontSize={8} fontWeight={900} fill={PURPLE} textAnchor="end">
+          <text x={154} y={yS + 3} fontSize={9.2} fontWeight={900} fill={PURPLE} textAnchor="end">
             h₁
           </text>
           <line x1={172} y1={yS + 2} x2={172} y2={H0 - 2} stroke={ORANGE} strokeWidth={1.4} />
           <path d={`M169 ${yS + 6} L172 ${yS + 1} L175 ${yS + 6}`} fill="none" stroke={ORANGE} strokeWidth={1.4} />
-          <text x={164} y={(yS + H0) / 2 + 3} fontSize={8} fontWeight={900} fill={ORANGE} textAnchor="end">
+          <text x={164} y={(yS + H0) / 2 + 3} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="end">
             Δh
           </text>
         </g>
       )}
-      {f > 0 && <Tag x={60} y={70} text={`après ${hours} h`} color={MUTED} fs={7.5} />}
+      {f > 0 && <Tag x={60} y={70} text={`après ${hours} h`} color={MUTED} fs={9.2} />}
       {marks && (
         <g className="sp2-fade">
           <line x1={250} y1={68} x2={207} y2={78} stroke={MUTED} strokeWidth={0.9} />
-          <Label x={290} y={70} text="tube fin gradué" color={MUTED} fs={7.5} />
+          <Label x={290} y={70} text="tube fin gradué" color={MUTED} fs={9.2} />
           <line x1={62} y1={147} x2={170} y2={184} stroke={PURPLE} strokeWidth={0.9} />
-          <Label x={62} y={150} text="solution de sucre" color={PURPLE} fs={7.5} />
+          <Label x={62} y={150} text="solution de sucre" color={PURPLE} fs={9.2} />
           <line x1={62} y1={197} x2={146} y2={206} stroke="#475569" strokeWidth={0.9} />
-          <Label x={62} y={200} text="membrane semi-perméable" color="#475569" fs={6.8} />
+          <Label x={69} y={200} text="membrane semi-perméable" color="#475569" fs={8.5} />
           <line x1={336} y1={147} x2={290} y2={196} stroke={BLUE} strokeWidth={0.9} />
-          <Label x={336} y={150} text="eau distillée" color={BLUE} fs={7.5} />
+          <Label x={336} y={150} text="eau distillée" color={BLUE} fs={9.2} />
         </g>
       )}
     </g>
@@ -190,7 +190,7 @@ const Zoom: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
     sugar.push(
       <g key={j}>
         <circle cx={x} cy={y} r={6.5} fill={SUGAR} />
-        <text x={x} y={y + 2.2} fontSize={5.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+        <text x={x} y={y + 2.2} fontSize={9.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
           S
         </text>
       </g>,
@@ -208,18 +208,18 @@ const Zoom: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
         <rect key={j} x={197} y={(j ? PORES[j - 1] : 56) + 3.5} width={6} height={y - 3.5 - ((j ? PORES[j - 1] : 56) + 3.5)} fill="#475569" />
       ))}
       <rect x={197} y={PORES[9] + 3.5} width={6} height={234 - PORES[9] - 3.5} fill="#475569" />
-      <text x={100} y={68} fontSize={8} fontWeight={900} fill={BLUE} textAnchor="middle">
+      <text x={100} y={68} fontSize={9.2} fontWeight={900} fill={BLUE} textAnchor="middle">
         eau distillée
       </text>
-      <text x={300} y={68} fontSize={8} fontWeight={900} fill={PURPLE} textAnchor="middle">
+      <text x={300} y={68} fontSize={9.2} fontWeight={900} fill={PURPLE} textAnchor="middle">
         solution de sucre
       </text>
       <Arrow x={176} y={92} dx={48} dy={0} color={BLUE} w={4} />
-      <Label x={152} y={96} text="beaucoup" color={BLUE} fs={7} anchor="end" />
+      <Label x={152} y={96} text="beaucoup" color={BLUE} fs={9.3} anchor="end" />
       <Arrow x={220} y={116} dx={-40} dy={0} color={BLUE} w={1.6} />
-      <Label x={226} y={120} text="peu" color={BLUE} fs={7} anchor="start" />
-      <Tag x={300} y={226} text="le sucre ne passe pas" color={SUGAR} fs={7} />
-      <Tag x={100} y={226} text="membrane semi-perméable" color="#475569" fs={7} />
+      <Label x={226} y={120} text="peu" color={BLUE} fs={9.3} anchor="start" />
+      <Tag x={300} y={226} text="le sucre ne passe pas" color={SUGAR} fs={9.3} />
+      <Tag x={100} y={226} text="membrane semi-perméable" color="#475569" fs={9.3} />
     </g>
   );
 };
@@ -275,12 +275,12 @@ const UTube: React.FC<{ a: Sol; b: Sol; d: number; flow: number; pistonY?: numbe
           <Arrow x={216} y={217} dx={-32} dy={0} color={BLUE} w={1.6} />
         </g>
       )}
-      <Label x={140} y={60} text={`A : ${solName(a)}`} color={a.s === 'eau' || a.c === 0 ? BLUE : PURPLE} fs={7.5} />
-      <Label x={260} y={60} text={`B : ${solName(b)}`} color={b.s === 'eau' || b.c === 0 ? BLUE : PURPLE} fs={7.5} />
+      <Label x={140} y={60} text={`A : ${solName(a)}`} color={a.s === 'eau' || a.c === 0 ? BLUE : PURPLE} fs={9.2} />
+      <Label x={260} y={60} text={`B : ${solName(b)}`} color={b.s === 'eau' || b.c === 0 ? BLUE : PURPLE} fs={9.2} />
       {showTonic && (
         <g>
-          <Tag x={60} y={150} text={tonic(pa, pb)} color={Math.abs(pa - pb) < 0.01 ? GREEN : pa > pb ? ORANGE : BLUE} fs={7} />
-          <Tag x={340} y={150} text={tonic(pb, pa)} color={Math.abs(pa - pb) < 0.01 ? GREEN : pb > pa ? ORANGE : BLUE} fs={7} />
+          <Tag x={60} y={150} text={tonic(pa, pb)} color={Math.abs(pa - pb) < 0.01 ? GREEN : pa > pb ? ORANGE : BLUE} fs={9.3} />
+          <Tag x={340} y={150} text={tonic(pb, pa)} color={Math.abs(pa - pb) < 0.01 ? GREEN : pb > pa ? ORANGE : BLUE} fs={9.3} />
         </g>
       )}
       {pistonY !== undefined && (
@@ -288,10 +288,10 @@ const UTube: React.FC<{ a: Sol; b: Sol; d: number; flow: number; pistonY?: numbe
           <line x1={260} y1={68} x2={260} y2={pistonY - 8} stroke="#475569" strokeWidth={3} />
           <rect x={232} y={pistonY - 8} width={56} height={8} rx={2} fill="#94A3B8" stroke="#475569" strokeWidth={1} />
           <Arrow x={316} y={pistonY - 40} dx={0} dy={30} color={RED} w={3} />
-          <text x={340} y={pistonY - 22} fontSize={7.5} fontWeight={900} fill={RED} textAnchor="middle">
+          <text x={349} y={pistonY - 22} fontSize={9.2} fontWeight={900} fill={RED} textAnchor="middle">
             pression
           </text>
-          <text x={340} y={pistonY - 12} fontSize={7.5} fontWeight={900} fill={RED} textAnchor="middle">
+          <text x={349} y={pistonY - 12} fontSize={9.2} fontWeight={900} fill={RED} textAnchor="middle">
             osmotique
           </text>
         </g>
@@ -323,7 +323,7 @@ const FormulaPanel: React.FC = () => {
           </text>
         </g>
       ))}
-      <Tag x={200} y={232} text="Pos en atmosphères (atm)" color={PURPLE} fs={7.5} />
+      <Tag x={200} y={232} text="Pos en atmosphères (atm)" color={PURPLE} fs={9.2} />
     </g>
   );
 };
@@ -362,7 +362,7 @@ const Ions: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
         {cols.map((col) => (
           <g key={col.name}>
             <rect x={col.x - 56} y={74} width={112} height={118} rx={12} fill={WATER} opacity={0.6} />
-            <text x={col.x} y={68} fontSize={8.5} fontWeight={900} fill={INK} textAnchor="middle">
+            <text x={col.x} y={68} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
               {col.name}
             </text>
             {col.parts.map((p, j) => {
@@ -380,8 +380,8 @@ const Ions: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
             })}
             {s > 0.6 && (
               <g className="sp2-fade">
-                <Tag x={col.x} y={214} text={col.n} color={ORANGE} fs={9} />
-                <text x={col.x} y={232} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="middle">
+                <Tag x={col.x} y={214} text={col.n} color={ORANGE} fs={9.2} />
+                <text x={col.x} y={232} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
                   {col.parts.length === 1 ? '1 particule' : `${col.parts.length} particules`}
                 </text>
               </g>

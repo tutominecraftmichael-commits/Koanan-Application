@@ -304,7 +304,7 @@ export const SelfInductionStage: React.FC<StageProps<SelfInductionState>> = ({ s
             <g>
               <rect x={358} y={118} width={18} height={98} rx={4} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1} />
               <rect x={362} y={214 - 2 - 92 * i2} width={10} height={92 * i2} rx={2} fill={PURPLE} opacity={0.85} />
-              <Label x={367} y={226} text="flux propre" color={PURPLE} fs={8.5} />
+              <Label x={367} y={226} text="flux propre" color={PURPLE} fs={9.2} />
             </g>
           )}
           <Label x={224} y={100} text="L1" color={AMBER} fs={10} anchor="start" />
@@ -312,15 +312,15 @@ export const SelfInductionStage: React.FC<StageProps<SelfInductionState>> = ({ s
           <Label x={222} y={171} text="R" color="#A16207" fs={10} anchor="start" />
           {state.names && (
             <g className="sp2-fade">
-              <Label x={76} y={143} text="générateur" color={INK} fs={8.5} anchor="start" />
-              {coil && <Label x={300} y={232} text="bobine à noyau de fer" color="#B45309" fs={8.5} />}
-              <Label x={130} y={232} text="R = résistance de la bobine" color="#A16207" fs={8.5} />
+              <Label x={76} y={143} text="générateur" color={INK} fs={9.2} anchor="start" />
+              {coil && <Label x={300} y={232} text="bobine à noyau de fer" color="#B45309" fs={9.2} />}
+              <Label x={130} y={232} text="R = résistance de la bobine" color="#A16207" fs={9.2} />
             </g>
           )}
-          {!coil && <Tag x={288} y={232} text="résistance à la place de la bobine" color="#64748B" fs={8.5} />}
-          {coil && !core && mode !== 'lab' && <Tag x={310} y={232} text="noyau de fer enlevé" color="#64748B" fs={8.5} />}
+          {!coil && <Tag x={288} y={232} text="résistance à la place de la bobine" color="#64748B" fs={9.2} />}
+          {coil && !core && mode !== 'lab' && <Tag x={310} y={232} text="noyau de fer enlevé" color="#64748B" fs={9.2} />}
           {mode === 'lab' && !core && <Tag x={310} y={232} text="sans noyau" color="#64748B" fs={8.5} />}
-          {state.card === 'def' && <Tag x={310} y={232} text="auto-induction" color={PURPLE} fs={9} />}
+          {state.card === 'def' && <Tag x={310} y={232} text="auto-induction" color={PURPLE} fs={9.2} />}
         </g>
       </g>
     );
@@ -365,10 +365,10 @@ export const SelfInductionStage: React.FC<StageProps<SelfInductionState>> = ({ s
         )}
         <polyline points={pts.join(' ')} fill="none" stroke="#4ADE80" strokeWidth={2.4} strokeLinejoin="round" />
         <circle cx={xOf(head)} cy={yOf(val(head))} r={3} fill="#BBF7D0" />
-        <text x={58} y={84} fontSize={9} fontWeight={800} fill="#86EFAC">
+        <text x={58} y={84} fontSize={9.2} fontWeight={800} fill="#86EFAC">
           u = R·i
         </text>
-        <text x={340} y={193} fontSize={9} fontWeight={800} fill="#86EFAC" textAnchor="end">
+        <text x={340} y={193} fontSize={9.2} fontWeight={800} fill="#86EFAC" textAnchor="end">
           t
         </text>
         {/* boutons de l'oscilloscope */}
@@ -378,11 +378,11 @@ export const SelfInductionStage: React.FC<StageProps<SelfInductionState>> = ({ s
         <rect x={268} y={204} width={72} height={9} rx={3} fill="#475569" />
         {showRegimes && (
           <g className="sp2-fade">
-            <Tag x={(xOf(tC) + xOf(tP)) / 2} y={opening ? 100 : 168} text="régime transitoire" color={ORANGE} fs={8.5} />
-            <Tag x={(xOf(tP) + X1) / 2 + 4} y={opening ? 168 : 112} text={opening ? 'i = 0' : 'permanent'} color={GREEN} fs={8.5} />
+            <Tag x={(xOf(tC) + xOf(tP)) / 2} y={opening ? 100 : 168} text="régime transitoire" color={ORANGE} fs={9.2} />
+            <Tag x={(xOf(tP) + X1) / 2 + 4} y={opening ? 168 : 112} text={opening ? 'i = 0' : 'permanent'} color={GREEN} fs={9.2} />
           </g>
         )}
-        <Tag x={xOf(tC)} y={240} text={opening ? 'on ouvre K' : 'on ferme K'} color={INK} fs={8.5} />
+        <Tag x={xOf(tC)} y={240} text={opening ? 'on ouvre K' : 'on ferme K'} color={INK} fs={9.2} />
         <line x1={xOf(tC)} y1={198} x2={xOf(tC)} y2={226} stroke={INK} strokeWidth={1} strokeDasharray="3 2" />
       </g>
     );

@@ -81,12 +81,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens « bi-naire » = 2 chiffres (0 et 1), exactement comme « déci-mal » = 10 chiffres (0 à 9).',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p1_q1',
-              type: 'mcq',
-              prompt: 'Combien de valeurs distinctes peut-on coder exactement avec une séquence de 4 bits ?',
-              options: ['4 valeurs', '8 valeurs', '16 valeurs', '256 valeurs'],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Avec 5 bits, on peut coder ___ valeurs différentes.',
+              options: ['10', '25', '5', '32'],
+              correctAnswerIndex: 3,
               explanation:
-                'Avec n bits, le nombre de combinaisons possibles est 2^n. Pour n = 4, on calcule 2^4 = 16 valeurs distinctes (de 0000 à 1111).',
+                'Chaque bit double le nombre de possibilités : $2^5 = 32$, de `00000` à `11111`.',
             },
           },
           {
@@ -134,12 +135,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Écris toujours la ligne des puissances au brouillon (128 | 64 | 32 | 16 | 8 | 4 | 2 | 1) avant de faire la somme.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p1_q3',
-              type: 'mcq',
-              prompt: 'Quelle est la valeur en base décimale (base 10) du nombre binaire 1101 ?',
-              options: ['11', '12', '13', '15'],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Le nombre binaire `11010` vaut ___ en décimal.',
+              options: ['20', '22', '11', '26'],
+              correctAnswerIndex: 3,
               explanation:
-                'En partant de la gauche : 1×2^3 + 1×2^2 + 0×2^1 + 1×2^0 = 8 + 4 + 0 + 1 = 13.',
+                '$16 + 8 + 0 + 2 + 0 = 26$. De droite à gauche, les positions valent 1, 2, 4, 8, 16.',
             },
           },
           {
@@ -226,13 +228,35 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avant de calculer un temps de transfert, multiplie la taille en Mo par 8 pour obtenir des Mégabits, puis divise par le débit en Mb/s.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p1_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Combien de temps théorique faut-il pour télécharger un fichier de 50 Mo avec une connexion stable à 40 Mb/s ?',
-              options: ['1,25 seconde', '5 secondes', '10 secondes', '20 secondes'],
-              correctAnswerIndex: 2,
+                'Avec une connexion à 40 Mb/s, on télécharge au mieux 5 mégaoctets chaque seconde.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '50 Mo = 50 × 8 = 400 Mégabits. À une vitesse de 40 Mb/s, le téléchargement dure 400 / 40 = 10 secondes.',
+                '`Mb` veut dire méga**bit** et `Mo` méga**octet**. Un octet vaut 8 bits : 40 ÷ 8 = 5.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Représentation',
+            stepTitle: 'Retenir : unités et codage',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa valeur.',
+              pairs: [
+                { left: '1 octet', right: '8 bits' },
+                { left: '1 Go', right: '1 000 Mo' },
+                { left: 'ASCII', right: '128 caractères, sans accents' },
+                { left: 'UTF-8', right: 'tous les alphabets, les accents et les émojis' },
+              ],
+              explanation:
+                'UTF-8 garde les mêmes codes que l’ASCII pour les 128 premiers caractères : les anciens textes restent lisibles.',
             },
           },
         ],
@@ -320,18 +344,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique : UC = « Chef d’orchestre » (Commande), ALU = « Calculatrice » (Arithmétique et Logique).',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Au sein du processeur (CPU), quel sous-composant est spécifiquement chargé d’effectuer les additions, multiplications et comparaisons logiques ?',
-              options: [
-                'La mémoire ROM',
-                'L’Unité Arithmétique et Logique (ALU)',
-                'Le disque dur mécanique (HDD)',
-                'Le câble HDMI',
-              ],
-              correctAnswerIndex: 1,
+                'Dans le processeur, les calculs et les comparaisons sont faits par ___.',
+              options: ['la ROM', 'le SSD', 'la carte réseau', 'l’ALU'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’ALU (Unité Arithmétique et Logique) exécute tous les calculs arithmétiques et opérations logiques, sous la coordination de l’Unité de Commande (UC).',
+                'L’ALU est l’unité arithmétique et logique. L’unité de commande, elle, lit les instructions et donne les ordres.',
             },
           },
           {
@@ -348,17 +367,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En cas de doute : la RAM est comme le dessus de ton bureau (tout ce qui est ouvert maintenant), tandis que le SSD est l’armoire où tu ranges tes dossiers.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p2_q3',
-              type: 'mcq',
-              prompt: 'Quelle caractéristique distingue fondamentalement la RAM de la ROM ?',
-              options: [
-                'La RAM est volatile (effacée à l’arrêt de l’alimentation), alors que la ROM est non volatile',
-                'La RAM sert uniquement à stocker les films, alors que la ROM exécute les jeux vidéo',
-                'La ROM est 100 fois plus volumineuse que la RAM',
-                'La RAM ne peut jamais être modifiée par le processeur',
-              ],
-              correctAnswerIndex: 0,
+              type: 'true_false',
+              prompt:
+                'La RAM garde les données quand on éteint l’ordinateur.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La RAM (mémoire vive) perd toutes ses données dès que l’alimentation électrique est coupée, contrairement à la ROM qui conserve durablement les instructions de démarrage.',
+                'La RAM est **volatile** : elle se vide dès que le courant est coupé. C’est pourquoi il faut enregistrer son travail sur le disque.',
             },
           },
           {
@@ -401,18 +416,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pose-toi toujours la question du sens du flux : vers le PC = Entrée ; du PC vers toi = Sortie ; dans les deux sens = Mixte.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Parmi les équipements suivants, lequel est un périphérique mixte (à la fois d’entrée et de sortie) ?',
-              options: [
-                'Une souris filaire',
-                'Un vidéoprojecteur',
-                'Un écran tactile de tablette',
-                'Un microphone',
-              ],
-              correctAnswerIndex: 2,
+                'Un écran tactile est un périphérique ___ : il affiche et il reçoit les gestes.',
+              options: ['mixte', 'd’entrée', 'de sortie', 'de stockage'],
+              correctAnswerIndex: 0,
               explanation:
-                'Un écran tactile affiche des informations (sortie) tout en captant les gestes et frappes de l’utilisateur (entrée) : c’est donc un périphérique mixte.',
+                'Il est de sortie quand il affiche, et d’entrée quand il capte le doigt. Une souris est seulement d’entrée, un vidéoprojecteur seulement de sortie.',
             },
           },
           {
@@ -441,6 +451,28 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 '12 Go correspond à la RAM (mémoire de travail volatile), tandis que 512 Go désigne l’espace de stockage interne durable.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Architecture',
+            stepTitle: 'Retenir : composants de l’ordinateur',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque composant à son rôle.',
+              pairs: [
+                { left: 'RAM', right: 'garder ce qui est en cours d’utilisation' },
+                { left: 'ROM', right: 'garder le programme de démarrage' },
+                { left: 'SSD', right: 'conserver les fichiers, sans pièce mobile' },
+                { left: 'HDD', right: 'conserver les fichiers sur des plateaux qui tournent' },
+              ],
+              explanation:
+                'Sur la fiche d’un téléphone « 8 Go / 256 Go », le premier nombre est la RAM, le second le stockage.',
             },
           },
         ],
@@ -504,17 +536,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Windows, macOS et Linux dominent sur ordinateur ; Android et iOS dominent sur smartphone et tablette.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p3_q1',
-              type: 'mcq',
-              prompt: 'Quel est le rôle principal d’un système d’exploitation (Windows, Linux, Android, iOS) ?',
-              options: [
-                'Remplacer la carte mère et le processeur physique',
-                'Assurer l’interface entre le matériel, les logiciels applicatifs et l’utilisateur en gérant les ressources',
-                'Uniquement créer des présentations en diapositives',
-                'Supprimer la nécessité d’utiliser une connexion Internet',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Windows, Linux, Android et iOS sont des ___.',
+              options: ['systèmes d’exploitation', 'navigateurs', 'moteurs de recherche', 'processeurs'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’OS gère le matériel (CPU, RAM, disques, périphériques) et permet aux logiciels applicatifs de fonctionner de manière coordonnée et sécurisée.',
+                'Un système d’exploitation fait le lien entre le matériel, les applications et l’utilisateur.',
             },
           },
           {
@@ -559,18 +587,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le test en 3 éléments : Processeur + Mémoire + Programme = Ordinateur (quelle que soit la taille du boîtier).',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Qu’est-ce qui permet de qualifier un smartphone ou une télévision connectée d’ordinateur au sens large ?',
-              options: [
-                'La présence obligatoire d’un lecteur de CD-ROM',
-                'La combinaison d’un processeur, de mémoire et de programmes traitant des données numériques',
-                'Le fait d’être vendu avec une souris filaire',
-                'Le fait de fonctionner uniquement sous Windows',
-              ],
-              correctAnswerIndex: 1,
+                'Un smartphone est un ordinateur au sens large.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Est un ordinateur tout système électronique doté d’un processeur et de mémoire qui exécute des programmes pour traiter des données numériques.',
+                'Il a un processeur, de la mémoire et des programmes qui traitent des données. La forme et la présence d’un clavier ne changent rien.',
             },
           },
           {
@@ -613,18 +636,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans une campagne urgente en Afrique de l’Ouest, le duo WebSMS + WhatsApp garantit à la fois portée hors-ligne et richesse multimédia.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch1_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel avantage majeur offre une plateforme WebSMS pour une entreprise ou une administration ?',
-              options: [
-                'Elle impose aux destinataires d’avoir une connexion fibre optique',
-                'Elle permet d’envoyer des campagnes SMS en masse depuis Internet vers des mobiles, même sans connexion data côté destinataire',
-                'Elle remplace entièrement le système d’exploitation du téléphone',
-                'Elle sert uniquement à stocker des vidéos haute définition',
-              ],
-              correctAnswerIndex: 1,
+                'Une plateforme WebSMS permet d’envoyer un message à des milliers de téléphones, même s’ils n’ont pas ___.',
+              options: ['de réseau', 'de carte SIM', 'de batterie', 'Internet'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le WebSMS permet de piloter des envois massifs de SMS depuis une interface web, touchant tous les téléphones mobiles sans exiger d’accès Internet chez les destinataires.',
+                'Seul l’expéditeur utilise Internet. Le message arrive par le réseau téléphonique, comme un SMS normal.',
             },
           },
           {
@@ -656,6 +674,28 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Grâce à son encodage bidimensionnel (2D), le QR Code stocke jusqu’à 7 089 chiffres ou 4 296 caractères alphanumériques (2 953 octets), bien plus que les 10 à 13 caractères d’un code-barres classique.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Couches',
+            stepTitle: 'Retenir : fichiers et outils mobiles',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à ce qu’il est.',
+              pairs: [
+                { left: '`.xlsx`', right: 'un classeur de tableur' },
+                { left: '`.pdf`', right: 'un document à la présentation figée' },
+                { left: 'QR Code', right: 'un code en deux dimensions, riche en données' },
+                { left: 'Code-barres classique', right: 'un code en lignes, avec quelques chiffres' },
+              ],
+              explanation:
+                'L’extension d’un fichier indique au système quelle application doit l’ouvrir.',
             },
           },
         ],
@@ -750,17 +790,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention : le cadenas HTTPS prouve que la connexion est chiffrée, mais ne garantit pas que le site soit honnête ! Vérifie toujours l’orthographe exacte du nom de domaine.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p1_q2',
-              type: 'mcq',
-              prompt: 'Quelle garantie apporte concrètement le « S » du protocole HTTPS ?',
-              options: [
-                'Il garantit que le site appartient obligatoirement à l’État',
-                'Il chiffre les données échangées entre le navigateur et le serveur web',
-                'Il supprime automatiquement toutes les publicités de la page',
-                'Il rend le téléchargement gratuit sans forfait Internet',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Un site dont l’adresse commence par `https` peut quand même être une arnaque.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'HTTPS (HTTP Secure) utilise un chiffrement TLS/SSL pour protéger la confidentialité et l’intégrité des données échangées entre l’utilisateur et le serveur.',
+                '`https` protège le **trajet** : les données échangées sont chiffrées. Mais un escroc peut aussi créer un site en `https`. Vérifie toujours le nom du site.',
             },
           },
           {
@@ -775,13 +811,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le résumé en 3 mots : Web 1.0 = Lire ; Web 2.0 = Participer ; Web 3.0 = Connecter (objets & intelligence).',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle génération du Web se caractérise par le passage à un Web participatif où les internautes créent, commentent et animent les plateformes ?',
-              options: ['Le Web 0.5', 'Le Web 1.0', 'Le Web 2.0', 'Le protocole FTP'],
+                'Le Web où chacun peut publier, commenter et partager s’appelle le ___.',
+              options: ['Web 1.0', 'Web 3.0', 'Web 2.0', 'Web 0.5'],
               correctAnswerIndex: 2,
               explanation:
-                'Le Web 2.0 (web participatif ou social) marque l’entrée des utilisateurs dans la création et l’animation de contenu, contrairement au Web 1.0 purement statique.',
+                'Le Web 1.0 était surtout fait pour lire. Le Web 2.0 est participatif : blogs, réseaux sociaux, avis en ligne.',
             },
           },
           {
@@ -852,17 +888,35 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce vocabulaire : « antéchronologique » = l’inverse de chronologique (le plus récent en haut, le plus ancien en bas).',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p1_q6',
-              type: 'mcq',
-              prompt: 'Comment sont classés par défaut les articles (billets) publiés sur un blog ?',
-              options: [
-                'Par ordre alphabétique du titre uniquement',
-                'En ordre antéchronologique (du plus récent au plus ancien)',
-                'Par taille du fichier en kilooctets',
-                'De manière totalement aléatoire à chaque visite',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Sur un blog, les articles sont affichés ___.',
+              options: ['du plus ancien au plus récent', 'par ordre alphabétique', 'du plus récent au plus ancien', 'au hasard'],
+              correctAnswerIndex: 2,
               explanation:
-                'La caractéristique structurelle d’un blog est l’affichage antéchronologique de ses billets datés, plaçant systématiquement l’article le plus récent en tête.',
+                'C’est l’ordre antéchronologique : le lecteur voit tout de suite les nouveautés.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Internet',
+            stepTitle: 'Retenir : sites web',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque type de site à son but.',
+              pairs: [
+                { left: 'Site vitrine', right: 'présenter une entreprise en quelques pages' },
+                { left: 'Site catalogue', right: 'montrer les produits, sans paiement en ligne' },
+                { left: 'Site marchand', right: 'commander et payer en ligne' },
+                { left: 'Intranet', right: 'informer seulement les membres d’une organisation' },
+              ],
+              explanation:
+                'Pour mettre un site en ligne, il faut un contenu, un nom de domaine et un hébergement.',
             },
           },
         ],
@@ -912,17 +966,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un logiciel a une icône sur ton bureau pour ouvrir des onglets Web, c’est un navigateur ; si tu y accèdes par une adresse URL, c’est un moteur de recherche.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p2_q1',
-              type: 'mcq',
-              prompt: 'Lequel des couples suivants associe correctement un navigateur web et un moteur de recherche ?',
-              options: [
-                'Navigateur : Google Search | Moteur de recherche : Windows',
-                'Navigateur : Mozilla Firefox | Moteur de recherche : Bing',
-                'Navigateur : Word | Moteur de recherche : Excel',
-                'Navigateur : HTTPS | Moteur de recherche : TCP/IP',
-              ],
+              type: 'true_false',
+              prompt:
+                'Chrome et Google désignent la même chose.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Mozilla Firefox est un logiciel navigateur permettant d’afficher le Web, tandis que Bing est un moteur de recherche en ligne accessible depuis ce navigateur.',
+                'Chrome est un **navigateur** : un logiciel installé sur l’appareil pour ouvrir des pages. Google est un **moteur de recherche** : un site qui aide à trouver ces pages.',
             },
           },
           {
@@ -968,18 +1018,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne mets jamais d’espace entre le signe moins `-` et le mot à exclure : écris `-jeu` et non `- jeu`.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle requête permet de trouver exactement la suite de mots « inclusion financière » tout en excluant les pages qui parlent de « cryptomonnaie » ?',
-              options: [
-                'inclusion financière + cryptomonnaie',
-                '"inclusion financière" -cryptomonnaie',
-                'inclusion OR financière /cryptomonnaie',
-                '(inclusion financière) *cryptomonnaie',
-              ],
-              correctAnswerIndex: 1,
+                'Pour chercher « jaguar » sans les pages qui parlent de voiture, on écrit `jaguar` ___.',
+              options: ['`+voiture`', '`"voiture"`', '`site:voiture`', '`-voiture`'],
+              correctAnswerIndex: 3,
               explanation:
-                'Les guillemets imposent l’expression exacte « inclusion financière » et le signe `-` collé au mot `-cryptomonnaie` exclut toute page contenant ce terme.',
+                'Le signe `-`, collé au mot, exclut les pages qui le contiennent. Les guillemets, au contraire, imposent une expression exacte.',
             },
           },
           {
@@ -1050,18 +1095,35 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Toute donnée, citation ou image empruntée doit mentionner sa source exacte (auteur, date, origine).',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle pratique respecte l’éthique documentaire lors de la rédaction d’un exposé à partir de sources web ?',
-              options: [
-                'Copier-coller trois paragraphes en changeant juste la police de caractères',
-                'Reformuler les idées avec ses propres mots ou placer les extraits exacts entre guillemets en citant précisément les sources',
-                'Supprimer le nom de l’auteur original pour alléger la page',
-                'Utiliser uniquement des captures d’écran sans référence',
-              ],
-              correctAnswerIndex: 1,
+                'Quand on recopie une phrase d’un site dans un exposé, on la met ___ et on cite la source.',
+              options: ['en majuscules', 'en gras', 'en note finale', 'entre guillemets'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’intégrité académique exige de reformuler ou de citer entre guillemets tout emprunt et d’indiquer systématiquement la référence de la source.',
+                'Sans guillemets ni source, c’est du plagiat. On peut aussi reformuler l’idée avec ses propres mots, en citant toujours l’auteur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Outils Web',
+            stepTitle: 'Retenir : opérateurs de recherche',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque écriture à son effet.',
+              pairs: [
+                { left: '`"mobile money"`', right: 'cherche l’expression exacte' },
+                { left: '`site:unesco.org`', right: 'cherche sur un seul site' },
+                { left: '`filetype:pdf`', right: 'cherche seulement des fichiers PDF' },
+                { left: '`riz OR maïs`', right: 'cherche l’un ou l’autre des mots' },
+              ],
+              explanation:
+                'Avant d’utiliser une page, regarde son auteur, sa date et ses sources.',
             },
           },
         ],
@@ -1111,17 +1173,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Méthode de la phrase secrète : « J’aime l’attiéké poisson à Cocody dès 13h ! » devient `J’al’apàCd13h!` — facile à retenir, quasi incassable.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p3_q1',
-              type: 'mcq',
-              prompt: 'Pourquoi est-il très dangereux d’utiliser le même mot de passe sur plusieurs sites web ?',
-              options: [
-                'Parce que le clavier s’use plus vite',
-                'Parce que la fuite de données d’un seul site peu sécurisé permet aux pirates d’accéder à tous vos autres comptes (credential stuffing)',
-                'Parce que les navigateurs bloquent les mots de passe identiques',
-                'Parce que cela ralentit la connexion Internet',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Utiliser le même mot de passe sur tous les sites est dangereux, même s’il est très compliqué.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Lorsqu’un site subit une fuite de base de données, les attaquants testent automatiquement les couples e-mail/mot de passe volés sur Gmail, les banques et les réseaux sociaux.',
+                'Si un seul de ces sites est piraté, les voleurs essaient ce mot de passe partout. Il faut un mot de passe **différent** pour chaque compte.',
             },
           },
           {
@@ -1166,17 +1224,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Privilégie une application Authenticator (Google/Microsoft Authenticator) plutôt que le SMS lorsque le service le propose : c’est encore plus sûr.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p3_q3',
-              type: 'mcq',
-              prompt: 'Comment fonctionne l’authentification à deux facteurs (2FA) ?',
-              options: [
-                'Elle demande de taper deux fois le même mot de passe',
-                'Elle exige deux preuves d’identité distinctes, par exemple un mot de passe et un code temporaire sur smartphone',
-                'Elle oblige deux personnes différentes à se connecter ensemble',
-                'Elle supprime totalement l’usage du mot de passe',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Avec la double authentification, on donne son mot de passe, puis ___.',
+              options: ['son nom de famille', 'le même mot de passe', 'un code temporaire', 'sa date de naissance'],
+              correctAnswerIndex: 2,
               explanation:
-                'La 2FA associe deux facteurs de catégories différentes (ex. mot de passe + code temporaire sur un appareil possédé), rendant le vol de mot de passe insuffisant pour pirater le compte.',
+                'Le code arrive sur ton téléphone : même s’il connaît le mot de passe, un voleur reste bloqué.',
             },
           },
           {
@@ -1206,18 +1260,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Débranche toujours ton disque dur de sauvegarde externe une fois la copie terminée : s’il reste branché, un ransomware peut aussi le chiffrer !',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch2_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la règle de sauvegarde informatique « 3-2-1 », que signifient exactement les trois chiffres ?',
-              options: [
-                '3 mots de passe, 2 antivirus et 1 pare-feu',
-                '3 copies des données, sur 2 supports différents, dont 1 copie stockée hors site (ex. Cloud)',
-                '3 heures de travail, 2 pauses et 1 redémarrage par jour',
-                '3 clés USB identiques rangées dans le même sac à dos',
-              ],
+                'La règle de sauvegarde 3-2-1 demande 3 copies, sur 2 supports différents, dont 1 copie ___.',
+              options: ['sur le même disque', 'dans un autre lieu', 'sur papier', 'dans la corbeille'],
               correctAnswerIndex: 1,
               explanation:
-                'La règle 3-2-1 impose 3 exemplaires des données, répartis sur 2 types de supports distincts, avec au moins 1 copie distante (hors site) pour résister aux sinistres locaux.',
+                'Si un vol ou un incendie touche la maison, la copie gardée ailleurs, par exemple en ligne, est sauvée.',
             },
           },
           {
@@ -1270,6 +1319,28 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Des permissions sans aucun lien avec la fonction d’une application (micro, contacts, GPS pour une calculatrice) signalent une collecte abusive de données ou un logiciel espion.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Hygiène cyber',
+            stepTitle: 'Retenir : se protéger en ligne',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque danger au bon réflexe.',
+              pairs: [
+                { left: 'Un message urgent demande ton mot de passe', right: 'ne pas cliquer, aller sur le site officiel' },
+                { left: 'Une calculatrice veut lire tes contacts', right: 'refuser l’autorisation' },
+                { left: 'Le système propose une mise à jour', right: 'l’installer rapidement' },
+                { left: 'Le Wi-Fi public d’un café', right: 'ne pas consulter sa banque' },
+              ],
+              explanation:
+                'L’urgence et la peur sont les armes préférées des escrocs : prends toujours le temps de vérifier.',
             },
           },
         ],
@@ -1380,18 +1451,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un bon Community Manager écoute deux fois plus qu’il ne parle : les commentaires des clients sont une mine d’or pour améliorer l’offre.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel rôle joue principalement le Community Manager au sein d’une organisation ?',
-              options: [
-                'Réparer les câbles électriques du bâtiment',
-                'Animer les pages sociales, groupes, forums et newsletters, dialoguer avec la communauté et veiller sur l’image de la marque',
-                'Installer le système Windows sur les serveurs',
-                'Rédiger uniquement les bilans comptables fiscaux',
-              ],
-              correctAnswerIndex: 1,
+                'Animer les pages d’une marque, répondre aux abonnés et surveiller son image, c’est le métier de ___.',
+              options: ['community manager', 'développeur web', 'technicien réseau', 'comptable'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le Community Manager orchestre la présence relationnelle de l’organisation sur les réseaux sociaux, forums et newsletters afin de développer et fidéliser sa communauté.',
+                'Le community manager est le lien entre la marque et sa communauté en ligne.',
             },
           },
           {
@@ -1406,18 +1472,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne construis jamais toute ton audience sur un seul réseau social : encourage toujours tes abonnés à s’inscrire à ta newsletter ou à visiter ton site.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi la newsletter reste-t-elle un outil très précieux en communication digitale malgré l’essor des réseaux sociaux ?',
-              options: [
-                'Parce qu’elle ne nécessite aucune connexion Internet',
-                'Parce qu’elle permet de contacter directement des abonnés volontaires dans leur boîte mail sans dépendre des changements d’algorithme d’un réseau social',
-                'Parce qu’elle est limitée à 10 caractères maximum',
-                'Parce qu’elle remplace automatiquement le site e-commerce',
-              ],
+                'Une newsletter n’est envoyée qu’à des inconnus choisis au hasard.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une base d’abonnés e-mail appartient à l’organisation et assure une délivrabilité directe, contrairement à la portée organique fluctuante des réseaux sociaux.',
+                'Elle est envoyée à des personnes qui se sont **inscrites**. L’entreprise leur parle directement, sans dépendre de l’algorithme d’un réseau social.',
             },
           },
           {
@@ -1458,18 +1519,35 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un RSE est réservé aux échanges internes sécurisés de l’organisation, distinct des réseaux publics tournés vers les clients et prospects.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la vocation première d’un Réseau Social d’Entreprise (RSE) ?',
-              options: [
-                'Diffuser des publicités payantes au grand public',
-                'Fluidifier la communication interne, la collaboration et le partage de connaissances entre les salariés dans un espace sécurisé',
-                'Remplacer la comptabilité générale de l’entreprise',
-                'Permettre à n’importe quel internaute anonyme de consulter les contrats clients',
-              ],
-              correctAnswerIndex: 1,
+                'L’espace en ligne privé où les salariés d’une entreprise échangent s’appelle un ___.',
+              options: ['forum public', 'blog', 'réseau social d’entreprise', 'site marchand'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le RSE est un outil interne et sécurisé destiné à améliorer la collaboration transversale et le partage d’informations entre les membres d’une même organisation.',
+                'Il est réservé aux membres de l’organisation, contrairement à Facebook ou à TikTok.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Stratégie',
+            stepTitle: 'Retenir : communication numérique',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque outil à son usage.',
+              pairs: [
+                { left: 'Newsletter', right: 'écrire directement aux abonnés par e-mail' },
+                { left: 'Blog', right: 'publier des articles datés sur un sujet' },
+                { left: 'Visioconférence', right: 'se réunir à distance en direct' },
+                { left: 'Webinaire', right: 'présenter un sujet en ligne à un large public' },
+              ],
+              explanation:
+                'Pendant une réunion en ligne, coupe ton micro quand tu ne parles pas : les autres t’entendront mieux ensuite.',
             },
           },
         ],
@@ -1525,13 +1603,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'On ne choisit pas un réseau par effet de mode, mais là où se trouve réellement sa cible.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle plateforme est prioritairement conçue pour le réseautage professionnel B2B, le recrutement et la valorisation de son expertise métier ?',
-              options: ['TikTok', 'LinkedIn', 'Pinterest', 'Snapchat'],
-              correctAnswerIndex: 1,
+                'Pour chercher un stage et présenter ses compétences, le réseau le plus adapté est ___.',
+              options: ['TikTok', 'Pinterest', 'LinkedIn', 'Snapchat'],
+              correctAnswerIndex: 2,
               explanation:
-                'LinkedIn est le réseau social professionnel de référence dédié aux carrières, au recrutement, au personal branding et à la prospection B2B.',
+                'LinkedIn est fait pour la vie professionnelle : recrutement, parcours, échanges entre métiers.',
             },
           },
           {
@@ -1548,18 +1626,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Tu peux associer un Groupe privé à ta Page professionnelle pour fidéliser tes clients ou étudiants les plus engagés !',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel format Facebook une entreprise doit-elle impérativement créer pour accéder aux statistiques, à la gestion des rôles d’administrateurs et aux annonces sponsorisées ?',
-              options: [
-                'Un simple Profil personnel',
-                'Une Page professionnelle Facebook',
-                'Une conversation privée à trois personnes',
-                'Un album photo caché',
-              ],
+                'Pour faire de la publicité et voir des statistiques sur Facebook, une entreprise utilise un profil personnel.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Seule la Page Facebook offre les fonctionnalités professionnelles (statistiques, gestion des rôles, publications programmées, liaison site web et publicités sponsorisées).',
+                'Elle doit créer une **Page** professionnelle. Elle y trouve les statistiques, les rôles d’administrateur et les annonces.',
             },
           },
           {
@@ -1616,18 +1689,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ce qui paraît gratuit sur les réseaux sociaux est financé par l’exploitation publicitaire de votre attention et de vos données comportementales.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sur quel modèle économique principal reposent les grands réseaux sociaux gratuits pour les utilisateurs ?',
-              options: [
-                'La vente de câbles réseau aux particuliers',
-                'La collecte et l’analyse des données comportementales pour vendre du ciblage publicitaire (annonces sponsorisées) aux entreprises',
-                'Des subventions publiques obligatoires de chaque école',
-                'La location de clés USB dans les cybercafés',
-              ],
+                'Les grands réseaux sociaux sont gratuits, car ils gagnent leur argent avec ___.',
+              options: ['la vente de téléphones', 'la publicité ciblée', 'les subventions', 'les abonnements Internet'],
               correctAnswerIndex: 1,
               explanation:
-                'Les réseaux sociaux financent leurs infrastructures en monétisant l’attention et le ciblage publicitaire précis basé sur l’activité des utilisateurs.',
+                'Ils analysent ce que tu regardes et vendent aux entreprises la possibilité de toucher les bonnes personnes.',
             },
           },
           {
@@ -1680,6 +1748,28 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un titre précis incluant la filière et les domaines de compétences clés facilite l’apparition dans les recherches des recruteurs et clarifie immédiatement votre positionnement.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Plateformes',
+            stepTitle: 'Retenir : réseaux et usages professionnels',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son usage.',
+              pairs: [
+                { left: 'Groupe Facebook', right: 'discuter entre personnes intéressées par un même sujet' },
+                { left: 'WhatsApp Business', right: 'montrer un catalogue et répondre aux clients' },
+                { left: 'Instagram', right: 'mettre en valeur des photos et des vidéos courtes' },
+                { left: 'LinkedIn', right: 'montrer son parcours aux recruteurs' },
+              ],
+              explanation:
+                'On choisit un réseau selon le public qu’on veut toucher, pas seulement selon le nombre d’utilisateurs.',
             },
           },
         ],
@@ -1762,18 +1852,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Teste aujourd’hui ton prénom + nom en navigation privée sur Google : ce que tu vois est exactement ce que verra ton futur recruteur !',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Comment un Community Manager doit-il réagir face à un commentaire public négatif mais poli d’un client mécontent ?',
-              options: [
-                'L’insulter publiquement pour défendre l’honneur de l’entreprise',
-                'Ignorer totalement le message pendant trois mois',
-                'Répondre rapidement, courtoisement et proposer une prise en charge concrète pour résoudre le problème',
-                'Supprimer immédiatement la page Facebook de l’entreprise',
-              ],
-              correctAnswerIndex: 2,
+                'Quand un client critique poliment une marque en public, il faut supprimer son commentaire.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Une réponse rapide, courtoise et orientée solution montre au reste de la communauté que l’organisation est fiable et à l’écoute, transformant un incident en preuve de sérieux.',
+                'Il faut répondre vite, avec politesse, et proposer une solution. Supprimer la critique donne l’impression que la marque cache quelque chose.',
             },
           },
           {
@@ -1819,18 +1904,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens simplement : Portée = têtes uniques ; Impressions = nombre total de regards (y compris les répétitions).',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une publication est affichée 3 fois sur l’écran d’Awa et 2 fois sur l’écran de Yao. Quelles sont exactement la portée et les impressions ?',
-              options: [
-                'Portée = 5 ; Impressions = 2',
-                'Portée = 2 ; Impressions = 5',
-                'Portée = 5 ; Impressions = 5',
-                'Portée = 1 ; Impressions = 1',
-              ],
-              correctAnswerIndex: 1,
+                'Une publication est vue 4 fois par Fatou et 3 fois par Marc. Elle a 7 impressions et une portée de ___.',
+              options: ['7', '4', '12', '2'],
+              correctAnswerIndex: 3,
               explanation:
-                'La portée compte les personnes uniques (Awa et Yao = 2). Les impressions comptent le nombre total d’affichages (3 + 2 = 5).',
+                'La **portée** compte les personnes différentes : Fatou et Marc. Les **impressions** comptent tous les affichages.',
             },
           },
           {
@@ -1848,13 +1928,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_init_info_ch3_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une publication touche 2 000 personnes (portée) et génère 60 likes, 12 commentaires et 8 partages. Quel est son taux d’engagement ?',
-              options: ['2 %', '4 %', '6 %', '8 %'],
-              correctAnswerIndex: 1,
+                'Une publication touche 5 000 personnes et reçoit 200 likes, 60 commentaires et 40 partages. Son taux d’engagement est de ___.',
+              options: ['4 %', '3 %', '6 %', '60 %'],
+              correctAnswerIndex: 2,
               explanation:
-                'Total des interactions = 60 + 12 + 8 = 80. Taux d’engagement = (80 / 2 000) × 100 = 4 %.',
+                '$200 + 60 + 40 = 300$ interactions, et $300 / 5\\,000 = 0{,}06$, soit 6 %. On compte toutes les interactions, pas seulement les likes.',
             },
           },
           {
@@ -1881,6 +1961,28 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le calendrier éditorial assure la régularité, l’équilibre des thématiques et la publication aux horaires optimaux tout en faisant gagner du temps à l’équipe.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Contenu',
+            stepTitle: 'Retenir : animer une communauté',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Netiquette', right: 'règles de politesse sur Internet' },
+                { left: 'ÉCRIRE EN MAJUSCULES', right: 'donner l’impression de crier' },
+                { left: 'Calendrier éditorial', right: 'prévoir les publications à l’avance' },
+                { left: 'E-réputation', right: 'image d’une personne ou d’une marque en ligne' },
+              ],
+              explanation:
+                'Alterne trois types de contenus : informer, éduquer et distraire.',
             },
           },
         ],
@@ -1964,18 +2066,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour un examen important, configure deux notifications : une alerte 7 jours avant (pour lancer les révisions) et une alerte la veille au soir !',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle fonctionnalité de Google Agenda évite de recréer manuellement chaque semaine une réunion fixée tous les vendredis à 10h ?',
-              options: [
-                'La suppression automatique',
-                'La configuration d’un événement récurrent (répétition hebdomadaire)',
-                'L’exportation au format MP3',
-                'Le changement de mot de passe',
-              ],
-              correctAnswerIndex: 1,
+                'Une réunion a lieu tous les lundis à 9 h. Dans Google Agenda, on la crée une seule fois comme événement ___.',
+              options: ['récurrent', 'public', 'privé', 'terminé'],
+              correctAnswerIndex: 0,
               explanation:
-                'La récurrence permet de planifier en une seule création un événement qui se répète automatiquement selon la fréquence choisie (chaque vendredi à 10h).',
+                'On choisit la fréquence (chaque semaine) et l’agenda place toutes les réunions.',
             },
           },
           {
@@ -2016,18 +2113,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le partage d’agenda est granulaire : vous choisissez entre masquer les détails (Disponible/Occupé), lecture complète ou droit de modification.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous voulez que vos collègues sachent quand vous êtes libre pour une réunion sans qu’ils puissent lire les titres de vos rendez-vous médicaux. Quel niveau de partage d’agenda choisir ?',
-              options: [
-                'Autoriser la modification et la gestion du partage',
-                'Afficher uniquement les informations de disponibilité (masquer les détails)',
-                'Publier l’agenda complet sur Facebook',
-                'Donner son mot de passe Gmail à toute l’équipe',
-              ],
-              correctAnswerIndex: 1,
+                'Pour montrer à ses collègues quand on est libre, sans montrer le détail, on partage seulement ___.',
+              options: ['ses disponibilités', 'son mot de passe', 'ses titres d’événements', 'ses notes'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’option « Afficher uniquement les informations de disponibilité » indique les plages occupées et libres sans révéler les intitulés ni les notes privées.',
+                'Les collègues voient « occupé » ou « libre », mais ni le titre ni le lieu des rendez-vous.',
             },
           },
           {
@@ -2042,18 +2134,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Règle de productivité : mets tes rendez-vous et blocs de travail dans « Événements », et tes livrables à valider dans « Tâches ».',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans Google Agenda, quelle est la différence pratique entre un « Événement » et une « Tâche » ?',
-              options: [
-                'Une tâche bloque obligatoirement 8 heures par jour',
-                'Un événement correspond à un créneau horaire précis (début/fin), tandis qu’une tâche est une action à cocher une fois accomplie',
-                'Un événement ne peut jamais être modifié après création',
-                'Une tâche sert uniquement à envoyer des SMS payants',
-              ],
-              correctAnswerIndex: 1,
+                'Dans Google Agenda, un « Événement » occupe un créneau, avec un début et une fin.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’événement réserve une plage horaire définie (ex. réunion 14h–15h), alors que la tâche représente un livrable à réaliser et à marquer comme terminé.',
+                'La **tâche**, elle, est une chose à faire, que l’on coche quand elle est terminée.',
             },
           },
           {
@@ -2080,6 +2167,28 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Google Agenda stocke l’horaire de référence en temps universel et l’affiche automatiquement dans le fuseau horaire local de chaque participant.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Cloud & Temps',
+            stepTitle: 'Retenir : Google Agenda',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque fonction à son utilité.',
+              pairs: [
+                { left: 'Invités', right: 'proposer la réunion et savoir qui vient' },
+                { left: 'Rappel', right: 'être prévenu avant l’heure' },
+                { left: 'Synchronisation', right: 'retrouver son agenda sur tous ses appareils' },
+                { left: 'Fuseau horaire', right: 'afficher la bonne heure à un partenaire étranger' },
+              ],
+              explanation:
+                'Quand il est 10 h à Abidjan, un partenaire dans un autre pays voit directement l’heure qu’il est chez lui.',
             },
           },
         ],
@@ -2120,18 +2229,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un compte Google standard inclut 15 Go de stockage Cloud gratuit et l’accès complet à Docs, Sheets, Slides et Forms.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel volume de stockage gratuit dans le Cloud offre un compte Google Drive standard et quels outils bureautiques y sont intégrés ?',
-              options: [
-                '500 Mo uniquement, sans aucun outil bureautique',
-                '15 Go gratuits, avec la suite Docs, Sheets, Slides, Drawings et Forms',
-                '10 To gratuits, uniquement sur ordinateur Windows',
-                '1 Go réservé exclusivement aux vidéos MP4',
-              ],
-              correctAnswerIndex: 1,
+                'Un compte Google gratuit offre ___ de stockage, partagés entre Drive, Gmail et Photos.',
+              options: ['5 Go', '100 Go', '15 Go', '1 To'],
+              correctAnswerIndex: 2,
               explanation:
-                'Google Drive offre 15 Go gratuits accessibles sur tous les appareils et intègre nativement Google Docs, Sheets, Slides, Drawings et Forms.',
+                'Quand cet espace est plein, on ne peut plus recevoir d’e-mails ni ajouter de fichiers : pense à vider la corbeille.',
             },
           },
           {
@@ -2211,18 +2315,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un membre quitte le projet, il te suffit de retirer son accès au niveau du dossier parent pour révoquer d’un coup son accès à tous les fichiers.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la méthode la plus efficace pour partager simultanément 12 fichiers d’un même projet avec quatre coéquipiers sur Google Drive ?',
-              options: [
-                'Envoyer 12 e-mails séparés avec chacun une pièce jointe lourde',
-                'Regrouper les 12 fichiers dans un dossier Drive et partager ce dossier unique avec les quatre adresses e-mail',
-                'Imprimer les 12 fichiers et les photographier sur WhatsApp',
-                'Copier les fichiers sur 4 clés USB différentes',
-              ],
+                'Pour partager 12 fichiers avec la même équipe, il faut régler le partage fichier par fichier.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Placer les fichiers dans un dossier Drive puis partager le dossier entier applique uniformément les permissions à tous les documents présents et futurs.',
+                'On les met dans un **dossier** et on partage ce dossier : tous les fichiers suivent, y compris ceux ajoutés plus tard.',
             },
           },
           {
@@ -2263,18 +2362,35 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne jamais activer « Tous les utilisateurs disposant du lien » en mode Modification sur un document sensible ; privilégier toujours les invitations nominatives.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un coéquipier efface accidentellement deux pages d’un document Google Docs partagé. Quelle fonctionnalité permet de récupérer immédiatement le texte perdu ?',
-              options: [
-                'Formater le disque dur de l’ordinateur',
-                'Consulter `Fichier > Historique des versions` et restaurer la version antérieure',
-                'Créer un nouveau compte Gmail',
-                'Changer de navigateur web',
-              ],
-              correctAnswerIndex: 1,
+                'Pour retrouver un paragraphe effacé hier par un camarade, on ouvre ___.',
+              options: ['l’historique des versions', 'la corbeille du bureau', 'le mode hors connexion', 'la liste des tâches'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’historique des versions de Google Docs enregistre chronologiquement toutes les modifications et leur auteur, permettant une restauration en un clic.',
+                'Google Docs garde les anciennes versions avec l’auteur et l’heure de chaque changement : on peut en restaurer une.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Cloud Storage',
+            stepTitle: 'Retenir : partager sur Google Drive',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque droit ou réglage à ce qu’il permet.',
+              pairs: [
+                { left: 'Lecteur', right: 'ouvrir le fichier sans rien changer' },
+                { left: 'Commentateur', right: 'laisser des remarques sans modifier le texte' },
+                { left: 'Éditeur', right: 'modifier le contenu' },
+                { left: 'Accès « Limité »', right: 'seules les personnes ajoutées peuvent ouvrir' },
+              ],
+              explanation:
+                'Donne toujours le droit le plus faible qui suffit : pour une simple lecture, « Lecteur » est assez.',
             },
           },
         ],
@@ -2315,18 +2431,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En co-édition temps réel, chaque collaborateur est repéré par un curseur coloré nominatif ; une connexion Internet est indispensable pour voir les ajouts en direct.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Comment identifie-t-on visuellement l’auteur d’une modification en cours lors d’une séance de co-édition simultanée sur Google Docs ?',
-              options: [
-                'Par un signal sonore différent pour chaque lettre',
-                'Par un curseur associé à une couleur spécifique et au nom de la personne qui saisit',
-                'Il est impossible de savoir qui écrit dans le document',
-                'En redémarrant le navigateur toutes les deux minutes',
-              ],
-              correctAnswerIndex: 1,
+                'Dans un document Google Docs, plusieurs personnes peuvent écrire en même temps.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Lors de la co-édition en temps réel, Google Docs affiche un curseur coloré accompagné du nom du collaborateur à l’endroit exact où il intervient.',
+                'Chacune a un curseur de couleur avec son nom.',
             },
           },
           {
@@ -2367,18 +2478,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Google Forms structure la collecte de données en ligne et élimine les erreurs de ressaisie manuelle.',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans Google Forms, quel avantage majeur offre la connexion directe du formulaire à une feuille Google Sheets ?',
-              options: [
-                'Elle imprime automatiquement chaque réponse en 10 exemplaires',
-                'Chaque nouvelle réponse soumise s’enregistre instantanément dans une ligne du tableur pour analyse et calculs statistiques',
-                'Elle empêche les répondants d’utiliser leur smartphone',
-                'Elle supprime les questions dès que 5 personnes ont répondu',
-              ],
+                'Les réponses d’un questionnaire Google Forms peuvent s’enregistrer automatiquement dans ___.',
+              options: ['Google Slides', 'Google Sheets', 'Google Agenda', 'Google Drawings'],
               correctAnswerIndex: 1,
               explanation:
-                'Lier un formulaire Google Forms à Google Sheets alimente automatiquement un tableau structuré en temps réel, prêt pour les graphiques et formules de calcul.',
+                'Chaque réponse devient une nouvelle ligne du tableau : on peut calculer et tracer des graphiques tout de suite.',
             },
           },
           {
@@ -2433,18 +2539,13 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avant de relire le texte d’un camarade, passe toujours du mode « Édition » au mode « Suggestion » en haut à droite de Google Docs !',
             exercise: {
               id: 'lmd_entd_l1_init_info_ch4_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’intérêt du mode « Suggestion » dans Google Docs lors d’un travail de relecture en équipe ?',
-              options: [
-                'Il efface définitivement le document dès la première faute',
-                'Il propose des corrections visibles et traçables que l’auteur peut accepter ou refuser en un clic sans écraser immédiatement le texte original',
-                'Il empêche d’enregistrer le document dans Drive',
-                'Il transforme automatiquement le texte en tableau Excel',
-              ],
+                'Pour corriger le texte d’un ami en lui laissant le choix d’accepter ou non, on utilise le mode ___.',
+              options: ['Lecture', 'Suggestion', 'Plein écran', 'Hors connexion'],
               correctAnswerIndex: 1,
               explanation:
-                'Le mode Suggestion affiche les modifications proposées comme des annotations réversibles, facilitant une relecture collaborative transparente et contrôlée.',
+                'Les corrections apparaissent en couleur. L’auteur les accepte ou les refuse une par une.',
             },
           },
           {
@@ -2471,6 +2572,28 @@ export const INIT_INFO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le mode hors connexion sauvegarde localement vos modifications et les synchronise automatiquement sur Google Drive dès que l’accès Internet est rétabli.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Travail d’équipe',
+            stepTitle: 'Retenir : travailler ensemble en ligne',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_init_info_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque outil à son rôle dans un projet.',
+              pairs: [
+                { left: 'Google Agenda', right: 'fixer les dates du projet' },
+                { left: 'Google Forms', right: 'recueillir les avis' },
+                { left: 'Google Sheets', right: 'analyser les chiffres' },
+                { left: 'Google Slides', right: 'présenter les résultats' },
+              ],
+              explanation:
+                'Sans Internet, le mode hors connexion garde tes changements sur l’appareil et les envoie quand la connexion revient.',
             },
           },
         ],

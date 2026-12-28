@@ -534,7 +534,7 @@ export const CourtyardStage: React.FC<StageProps<CourtyardState>> = ({ state, in
                 .map((k) => (
                   <g key={`x${k}`}>
                     <line x1={sx(k)} y1={sy(0) - 3} x2={sx(k)} y2={sy(0) + 3} stroke={INK} strokeWidth={1.3} />
-                    <text x={sx(k)} y={sy(0) + 13} fontSize={8.5} fontWeight={800} fill="#475569" textAnchor="middle">
+                    <text x={sx(k)} y={sy(0) + 13} fontSize={8.7} fontWeight={800} fill="#475569" textAnchor="middle">
                       {fmt(k)}
                     </text>
                   </g>
@@ -641,7 +641,7 @@ export const CourtyardStage: React.FC<StageProps<CourtyardState>> = ({ state, in
                 {Array.from({ length: Math.floor(om * tapeP + 1e-6) }, (_, k) => (
                   <g key={k}>
                     <line x1={(k + 1) * U} y1={4} x2={(k + 1) * U} y2={15} stroke="#713F12" strokeWidth={1.3} />
-                    <text x={(k + 1) * U - 5} y={13} fontSize={7.5} fontWeight={900} fill="#713F12" textAnchor="middle">
+                    <text x={(k + 1) * U - 5} y={13} fontSize={7.6} fontWeight={900} fill="#713F12" textAnchor="middle">
                       {k + 1}
                     </text>
                   </g>

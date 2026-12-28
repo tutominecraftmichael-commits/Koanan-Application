@@ -175,7 +175,7 @@ const Bench: React.FC<{ t: number; run: boolean; inv: boolean; labels?: boolean;
       <rect x={6} y={50} width={388} height={190} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
       <rect x={BX0} y={SURF} width={BX1 - BX0} height={BOT - SURF} fill="#E0F2FE" opacity={0.85} />
       <path d={`M${BX0} ${RIM} L${BX0} ${BOT} L${BX1} ${BOT} L${BX1} ${RIM}`} fill="none" stroke="#64748B" strokeWidth={2} />
-      <text x={200} y={BOT - 5} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={200} y={BOT - 5} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
         solution de chlorure d’étain
       </text>
       {cloud > 0.02 && <ellipse cx={anod} cy={SURF - 8} rx={24} ry={8} fill="#D9F99D" opacity={cloud} />}
@@ -198,20 +198,20 @@ const Bench: React.FC<{ t: number; run: boolean; inv: boolean; labels?: boolean;
       <text x={inv ? GX - 23 : GX + 23} y={WY + 15} fontSize={10} fontWeight={900} fill={RED} textAnchor="middle">
         +
       </text>
-      <text x={GX} y={WY - 18} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={EL - 8} y={WY + 3} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="end">
         {run ? 'générateur allumé' : 'générateur éteint'}
       </text>
       {run && dots.map((q, k) => <circle key={k} cx={q[0]} cy={q[1]} r={2.6} fill={BLUE} stroke="#FFFFFF" strokeWidth={0.7} />)}
       {labels && (
         <g className="sp2-fade">
-          <Tag x={cath + (inv ? 42 : -42)} y={106} text="cathode (−)" color={BLUE} fs={7} />
-          <Tag x={anod + (inv ? -42 : 42)} y={106} text="anode (+)" color={RED} fs={7} />
+          <Tag x={cath + (inv ? 42 : -42)} y={106} text="cathode (−)" color={BLUE} fs={9.3} />
+          <Tag x={anod + (inv ? -42 : 42)} y={106} text="anode (+)" color={RED} fs={9.3} />
         </g>
       )}
       {ions && (
         <g className="sp2-fade">
-          <Tag x={inv ? 340 : 46} y={162} text="cations Sn²⁺" color={SN} fs={6.5} />
-          <Tag x={inv ? 46 : 354} y={162} text="anions Cl⁻" color={CL} fs={6.5} />
+          <Tag x={inv ? 340 : 46} y={162} text="cations Sn²⁺" color={SN} fs={9.3} />
+          <Tag x={inv ? 46 : 354} y={162} text="anions Cl⁻" color={CL} fs={9.3} />
           <text x={inv ? 340 : 46} y={178} fontSize={10} fontWeight={900} fill={SN} textAnchor="middle">
             {inv ? '→' : '←'}
           </text>
@@ -222,7 +222,7 @@ const Bench: React.FC<{ t: number; run: boolean; inv: boolean; labels?: boolean;
       )}
       {!run && t > 0.5 && (
         <g className="sp2-fade">
-          <Tag x={200} y={94} text="tout s’arrête" color={MUTED} fs={7} />
+          <Tag x={200} y={94} text="tout s’arrête" color={MUTED} fs={9.3} />
         </g>
       )}
     </g>
@@ -259,7 +259,7 @@ const Zoom: React.FC<{ e: number; still?: boolean; side?: 'cathode' | 'anode' }>
           {[...tinAt, ...(a < 0.9 ? [] : [[76, y0] as Pt])].map(([x, y], k) => (
             <g key={k}>
               <circle cx={x} cy={y} r={6.5} fill={TIN} stroke={TIN_EDGE} strokeWidth={1} />
-              <text x={x} y={y + 2} fontSize={5.5} fontWeight={900} fill={INK} textAnchor="middle">
+              <text x={x} y={y + 2} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
                 Sn
               </text>
             </g>
@@ -269,23 +269,23 @@ const Zoom: React.FC<{ e: number; still?: boolean; side?: 'cathode' | 'anode' }>
               <circle key={k} cx={58 + k * 8} cy={80 + a * (y0 - 80 - k * 6)} r={3} fill={BLUE} stroke="#FFFFFF" strokeWidth={0.7} opacity={a < 0.9 ? 1 : (0.95 - a) * 20} />
             ))}
           {a < 0.6 && (
-            <text x={44} y={84 + a * (y0 - 84)} fontSize={7} fontWeight={900} fill="#93C5FD" textAnchor="middle">
+            <text x={44} y={84 + a * (y0 - 84)} fontSize={9.3} fontWeight={900} fill="#93C5FD" textAnchor="middle">
               2 e⁻
             </text>
           )}
           {a < 0.9 && <IonDot x={ionX} y={y0} cat r={7.5} />}
           {a < 0.9 && (
-            <text x={ionX} y={y0 + 18} fontSize={6.5} fontWeight={900} fill={SN} textAnchor="middle">
+            <text x={ionX} y={y0 + 18} fontSize={9.3} fontWeight={900} fill={SN} textAnchor="middle">
               Sn²⁺
             </text>
           )}
-          <text x={42} y={70} fontSize={7.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+          <text x={42} y={70} fontSize={9.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
             cathode
           </text>
-          <text x={140} y={70} fontSize={7.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+          <text x={140} y={70} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="middle">
             solution
           </text>
-          <Tag x={110} y={222} text="Sn²⁺ + 2 e⁻ → Sn : réduction" color={ORANGE} fs={7} />
+          <Tag x={110} y={222} text="Sn²⁺ + 2 e⁻ → Sn : réduction" color={ORANGE} fs={9.3} />
         </g>
       )}
       {showA && (
@@ -297,7 +297,7 @@ const Zoom: React.FC<{ e: number; still?: boolean; side?: 'cathode' | 'anode' }>
               <g key={k}>
                 <IonDot x={322 - 80 * (1 - a) - k * 4} y={y0 - 12 + k * 24 - k * 12 * a} cat={false} r={7} />
                 {a < 0.6 && (
-                  <text x={322 - 80 * (1 - a) - k * 4 - 15} y={y0 - 10 + k * 24 - k * 12 * a} fontSize={6.5} fontWeight={900} fill={CL} textAnchor="middle">
+                  <text x={322 - 80 * (1 - a) - k * 4 - 15} y={y0 - 10 + k * 24 - k * 12 * a} fontSize={9.3} fontWeight={900} fill={CL} textAnchor="middle">
                     Cl⁻
                   </text>
                 )}
@@ -318,13 +318,13 @@ const Zoom: React.FC<{ e: number; still?: boolean; side?: 'cathode' | 'anode' }>
             [0, 1].map((k) => (
               <circle key={k} cx={340 + k * 8} cy={y0 - (a - 0.7) * 200 - k * 6} r={3} fill={BLUE} stroke="#FFFFFF" strokeWidth={0.7} />
             ))}
-          <text x={358} y={70} fontSize={7.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+          <text x={358} y={70} fontSize={9.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
             anode
           </text>
-          <text x={260} y={70} fontSize={7.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+          <text x={260} y={70} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="middle">
             solution
           </text>
-          <Tag x={290} y={222} text="2 Cl⁻ → Cl₂ + 2 e⁻ : oxydation" color={PURPLE} fs={7} />
+          <Tag x={290} y={222} text="2 Cl⁻ → Cl₂ + 2 e⁻ : oxydation" color={PURPLE} fs={9.3} />
         </g>
       )}
     </g>
@@ -338,11 +338,11 @@ const Compare: React.FC = () => (
     <rect x={6} y={50} width={388} height={190} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
     {/* la pile */}
     <rect x={18} y={62} width={174} height={166} rx={10} fill="#F0FDF4" stroke="#86EFAC" strokeWidth={1.2} />
-    <text x={105} y={80} fontSize={9} fontWeight={900} fill={GREEN} textAnchor="middle">
+    <text x={105} y={80} fontSize={9.2} fontWeight={900} fill={GREEN} textAnchor="middle">
       une pile
     </text>
     <rect x={62} y={118} width={30} height={40} rx={4} fill="#FFFFFF" stroke={INK} strokeWidth={1.4} />
-    <text x={77} y={142} fontSize={9} fontWeight={900} fill={INK} textAnchor="middle">
+    <text x={77} y={142} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
       pile
     </text>
     <circle cx={150} cy={138} r={14} fill="#FEF08A" opacity={0.7} />
@@ -350,19 +350,19 @@ const Compare: React.FC = () => (
     <path d="M144 132 L156 144 M144 144 L156 132" stroke={INK} strokeWidth={1.2} />
     <line x1={94} y1={138} x2={130} y2={138} stroke={ORANGE} strokeWidth={2} />
     <path d="M128 133 L136 138 L128 143 Z" fill={ORANGE} />
-    <text x={105} y={185} fontSize={7.5} fontWeight={900} fill={INK} textAnchor="middle">
+    <text x={105} y={185} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
       réaction spontanée
     </text>
-    <text x={105} y={198} fontSize={7.5} fontWeight={900} fill={GREEN} textAnchor="middle">
+    <text x={105} y={198} fontSize={9.2} fontWeight={900} fill={GREEN} textAnchor="middle">
       elle FOURNIT du courant
     </text>
     {/* l'électrolyse */}
     <rect x={208} y={62} width={174} height={166} rx={10} fill="#FFF7ED" stroke="#FDBA74" strokeWidth={1.2} />
-    <text x={295} y={80} fontSize={9} fontWeight={900} fill={ORANGE} textAnchor="middle">
+    <text x={295} y={80} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="middle">
       une électrolyse
     </text>
     <rect x={232} y={122} width={36} height={32} rx={5} fill="#FEF9C3" stroke={INK} strokeWidth={1.4} />
-    <text x={250} y={142} fontSize={7} fontWeight={900} fill={INK} textAnchor="middle">
+    <text x={250} y={142} fontSize={9.3} fontWeight={900} fill={INK} textAnchor="middle">
       géné.
     </text>
     <path d="M318 118 L318 160 L356 160 L356 118" fill="#E0F2FE" stroke="#64748B" strokeWidth={1.6} />
@@ -370,10 +370,10 @@ const Compare: React.FC = () => (
     <rect x={343} y={110} width={5} height={42} fill={GRAPHITE} />
     <line x1={270} y1={138} x2={308} y2={138} stroke={ORANGE} strokeWidth={2} />
     <path d="M306 133 L314 138 L306 143 Z" fill={ORANGE} />
-    <text x={295} y={185} fontSize={7.5} fontWeight={900} fill={INK} textAnchor="middle">
+    <text x={295} y={185} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
       réaction forcée, non naturelle
     </text>
-    <text x={295} y={198} fontSize={7.5} fontWeight={900} fill={ORANGE} textAnchor="middle">
+    <text x={295} y={198} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="middle">
       il faut lui FOURNIR du courant
     </text>
   </g>

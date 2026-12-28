@@ -9,6 +9,7 @@ import type { SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
 import {
   claimImportReward,
   getDailyQuests,
+  holidayEvening,
   importQuestPaid,
   markQuestsSeen,
   QUEST_EVENT,
@@ -201,9 +202,16 @@ const RevisionRow: React.FC<{ userId: string; grade: CurriculumGradeLevel | null
   );
 };
 
-/** « Pour demain », ou « Pour lundi » le vendredi et le samedi. */
+/** « Pour demain », ou « Pour lundi » le vendredi et le samedi ; pendant les vacances, personne n'a cours. */
 function tomorrowTitle(today: string = localYmd()): string {
+  const holiday = holidayEvening(today);
+  if (holiday) return holiday.kind === 'vacances' ? 'Pendant les vacances' : 'Programme du jour';
   return targetClassDay(today) === 0 && new Date().getDay() !== 0 ? 'Pour lundi' : 'Pour demain';
+}
+
+/** « Prêt pour demain », ou « C’est fait pour aujourd’hui » pendant les vacances. */
+function readyText(): string {
+  return holidayEvening(localYmd()) ? 'C’est fait pour aujourd’hui' : `Prêt ${tomorrowTitle().toLowerCase()}`;
 }
 
 /** Carte « Programme du jour » de l'accueil (« Pour demain » quand l'interrupteur est allumé). */
@@ -228,7 +236,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & {
       {tomorrow ? (
         <>
           <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">{tomorrowTitle()}</h2>
-          <p className="mt-0.5 text-[13px] leading-snug text-slate-600 dark:text-slate-400">Revois ce que tu as fait en classe.</p>
+          <p className="mt-0.5 text-[13px] leading-snug text-slate-600 dark:text-slate-400">{holidayEvening(localYmd()) ? 'Pas de cours à préparer : on reprend ce que tu travailles le moins.' : 'Revois ce que tu as fait en classe.'}</p>
         </>
       ) : (
         <div className="flex items-baseline justify-between">
@@ -242,7 +250,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & {
       {/* Une mini-leçon suffit : la journée est réussie (bougie allumée), le reste est en mode libre */}
       {tomorrow && started && (
         <p className="border-t border-slate-100 py-2.5 text-[13px] font-semibold text-emerald-700 dark:border-slate-800 dark:text-emerald-400">
-          {done === quests.length ? `Prêt ${tomorrowTitle().toLowerCase()}. Tu peux t’arrêter là, ou avancer où tu veux.` : 'Journée réussie : ta bougie est allumée.'}
+          {done === quests.length ? `${readyText()}. Tu peux t’arrêter là, ou avancer où tu veux.` : 'Journée réussie : ta bougie est allumée.'}
         </p>
       )}
       <RevisionRow userId={props.userId} grade={props.grade} refreshKey={quests} />
@@ -298,7 +306,7 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
         <h1 className="text-[24px] font-bold tracking-tight text-slate-900 dark:text-white">{tomorrow ? tomorrowTitle() : 'Programme du jour'}</h1>
         <p className="mt-1 text-[14px] text-slate-600 dark:text-slate-400">
           {tomorrow
-            ? allNew ? `Prêt ${tomorrowTitle().toLowerCase()}. Bravo, tu as fait ce qu’il fallait.` : newDone ? `Une matière est prête ${tomorrowTitle().toLowerCase()}.` : 'Journée réussie : ta bougie est allumée.'
+            ? allNew ? `${readyText()}. Bravo, tu as fait ce qu’il fallait.` : newDone ? (holidayEvening(localYmd()) ? 'Une matière est terminée.' : `Une matière est prête ${tomorrowTitle().toLowerCase()}.`) : 'Journée réussie : ta bougie est allumée.'
             : allNew ? 'Programme du jour terminé. Tu as fait ce qu’il fallait pour aujourd’hui.' : newDone ? 'Une ligne de ton programme est terminée.' : 'Ton programme avance.'}
         </p>
         <ul className="mt-5 divide-y divide-slate-100 rounded-xl border border-slate-200 px-4 dark:divide-slate-800 dark:border-slate-800">
