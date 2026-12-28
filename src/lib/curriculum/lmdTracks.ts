@@ -108,6 +108,10 @@ export const SRIT_L2_SUBJECT_IDS: StemSubjectId[] = [
   'lmd_dev_perso',
 ];
 
+/** Droit L1, programme de RD Congo (2026-12-28) : cours en construction, d'autres matières arriveront. */
+export const DROIT_RDC_L1_SUBJECT_IDS: StemSubjectId[] = ['lmd_sociologie_droit'];
+
+/** Filières de Côte d'Ivoire : ce sont elles que les listes de choix affichent. */
 export const LMD_TRACKS: LmdTrackDefinition[] = [
   {
     id: 'entd',
@@ -159,6 +163,29 @@ export const LMD_TRACKS: LmdTrackDefinition[] = [
   },
 ];
 
+/**
+ * Filières d'un autre pays : reconnues par l'appli, mais absentes des listes de choix de Côte d'Ivoire.
+ * À proposer aux élèves de RD Congo quand les cours seront prêts (avec 'CD' dans AVAILABLE_COUNTRIES).
+ */
+export const RDC_TRACKS: LmdTrackDefinition[] = [
+  {
+    id: 'droit',
+    code: 'Droit RDC',
+    name: 'Droit (République démocratique du Congo)',
+    shortDescription: 'Sociologie du droit, puis les autres matières de Licence 1',
+    levels: [
+      {
+        level: 'l1',
+        shortLabel: 'L1',
+        fullLabel: 'Licence 1 (L1)',
+        gradeLevel: 'lmd_droit_l1',
+        hasCourses: true,
+        subjectIds: DROIT_RDC_L1_SUBJECT_IDS,
+      },
+    ],
+  },
+];
+
 /** Liste plate de toutes les combinaisons (Filière + Niveau) prédéfinies dans KONAN. */
 export interface FlatLmdProgram {
   gradeLevel: CurriculumGradeLevel;
@@ -176,7 +203,7 @@ export interface FlatLmdProgram {
   subjectIds: StemSubjectId[];
 }
 
-export const LMD_PROGRAMS: FlatLmdProgram[] = LMD_TRACKS.flatMap((track) =>
+const flatten = (tracks: LmdTrackDefinition[]): FlatLmdProgram[] => tracks.flatMap((track) =>
   track.levels.map((lvl) => ({
     gradeLevel: lvl.gradeLevel,
     trackId: track.id,
@@ -192,13 +219,16 @@ export const LMD_PROGRAMS: FlatLmdProgram[] = LMD_TRACKS.flatMap((track) =>
   })),
 );
 
+export const LMD_PROGRAMS: FlatLmdProgram[] = flatten(LMD_TRACKS);
+export const RDC_PROGRAMS: FlatLmdProgram[] = flatten(RDC_TRACKS);
+
 export function isLmdTrackGrade(gradeLevel?: string | null): boolean {
   return /^lmd_[a-z0-9_]+$/.test(String(gradeLevel || ''));
 }
 
 export function getLmdProgramByGrade(gradeLevel?: string | null): FlatLmdProgram | null {
   if (!gradeLevel) return null;
-  return LMD_PROGRAMS.find((p) => p.gradeLevel === gradeLevel) || null;
+  return [...LMD_PROGRAMS, ...RDC_PROGRAMS].find((p) => p.gradeLevel === gradeLevel) || null;
 }
 
 export function getLmdAllowedSubjects(gradeLevel?: string | null): StemSubjectId[] | null {

@@ -98,6 +98,7 @@ function parseGradeStrict(clean: string): CurriculumGradeLevel | null {
   ) {
     return 'lmd_srit_l1';
   }
+  if (/\blmd droit l1\b|\bdroit rdc\b/.test(clean)) return 'lmd_droit_l1';
   if (/\b(bts|prepa)\b/.test(clean)) return 'superieur_bts';
   if (/\b(lmd|licence|master|doctorat)\b|universit/.test(clean)) return 'superieur_lmd';
   return null;
@@ -112,6 +113,7 @@ const GRADE_LABELS: Partial<Record<CurriculumGradeLevel, string>> = {
   lmd_entd_l2: 'ENTD — Licence 2 (L2)',
   lmd_srit_l1: 'SRIT — Licence 1 (L1)',
   lmd_srit_l2: 'SRIT — Licence 2 (L2)',
+  lmd_droit_l1: 'Droit RDC — Licence 1 (L1)',
   superieur_bts: 'BTS', superieur_lmd: 'Université (LMD)',
 };
 
@@ -138,7 +140,7 @@ const EXACT_GRADE_IDS: CurriculumGradeLevel[] = [
   'seconde_c', 'seconde_a',
   'premiere_c', 'premiere_d', 'premiere_a1', 'premiere_a2', 'premiere_a',
   'terminale_c', 'terminale_d', 'terminale_a1', 'terminale_a2', 'terminale_a',
-  'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1', 'lmd_srit_l2',
+  'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1', 'lmd_srit_l2', 'lmd_droit_l1',
   'superieur_bts', 'superieur_lmd'
 ];
 
@@ -226,6 +228,7 @@ function resolveGradeLevelInternal(rawLevel: string | undefined, strict: boolean
   ) {
     return 'lmd_srit_l1';
   }
+  if (/\blmd droit l1\b|\bdroit rdc\b/.test(clean)) return 'lmd_droit_l1';
   if (clean.includes('bts') || clean.includes('prepa') || clean.includes('technicien')) {
     return 'superieur_bts';
   }
