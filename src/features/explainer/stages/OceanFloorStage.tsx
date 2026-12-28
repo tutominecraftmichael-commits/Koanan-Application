@@ -183,7 +183,7 @@ const ScaleBar: React.FC = () => (
     <line x1={344} y1={232} x2={344 + 100 * KPX} y2={232} stroke={INK} strokeWidth={1.4} />
     <line x1={344} y1={229} x2={344} y2={235} stroke={INK} strokeWidth={1} />
     <line x1={344 + 100 * KPX} y1={229} x2={344 + 100 * KPX} y2={235} stroke={INK} strokeWidth={1} />
-    <Label x={344 + 50 * KPX} y={226} text="100 km" color={INK} fs={6.5} />
+    <Label x={344 + 50 * KPX} y={226} text="100 km" color={INK} fs={9.3} />
   </g>
 );
 
@@ -211,25 +211,25 @@ const Profile: React.FC<{ e: number; still?: boolean; sonar?: boolean; marks?: '
       )}
       {marks === 'names' && (
         <g className="sp2-fade">
-          {seen(26) && <Tag x={26} y={62} text="continent" color={SURF} fs={6.5} />}
-          {seen(60) && <Label x={60} y={99} text="plateau continental" color={SURF} fs={6.5} />}
-          {seen(82) && <Label x={82} y={132} text="talus" color={SURF} fs={7} anchor="end" />}
-          {seen(122) && <Label x={122} y={150} text="plaine abyssale" color={BLUE} fs={6.5} />}
-          {seen(166) && <Label x={166} y={126} text="dorsale" color={ORANGE} fs={7.5} />}
+          {seen(26) && <Tag x={38} y={64} text="continent" color={SURF} fs={8.8} />}
+          {seen(60) && <Label x={60} y={99} text="plateau continental" color={SURF} fs={9.3} />}
+          {seen(82) && <Label x={82} y={132} text="talus" color={SURF} fs={9.3} anchor="end" />}
+          {seen(122) && <Label x={122} y={150} text="plaine abyssale" color={BLUE} fs={9.3} />}
+          {seen(166) && <Label x={166} y={126} text="dorsale" color={ORANGE} fs={9.2} />}
           {seen(CX) && (
             <g>
               <line x1={CX} y1={101} x2={CX} y2={119} stroke={RED} strokeWidth={0.9} strokeDasharray="2 2" />
-              <Tag x={CX} y={95} text="rift (fossé)" color={RED} fs={6.5} />
+              <Tag x={CX} y={95} text="rift (fossé)" color={RED} fs={9.3} />
             </g>
           )}
         </g>
       )}
       {marks === 'traits' && (
         <g className="sp2-fade">
-          <Tag x={62} y={99} text="plat, immergé" color={SURF} fs={6} />
-          <Tag x={112} y={118} text="forte pente" color={RED} fs={6} />
-          <Tag x={110} y={156} text="plate" color={BLUE} fs={6} />
-          <Tag x={CX} y={95} text="chaîne de montagnes" color={ORANGE} fs={6} />
+          <Tag x={62} y={99} text="plat, immergé" color={SURF} fs={9.2} />
+          <Tag x={112} y={118} text="forte pente" color={RED} fs={9.2} />
+          <Tag x={110} y={156} text="plate" color={BLUE} fs={9.2} />
+          <Tag x={CX} y={95} text="chaîne de montagnes" color={ORANGE} fs={9.2} />
         </g>
       )}
     </Panel>
@@ -252,7 +252,7 @@ const Layers: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
     <Panel>
       <rect x={8} y={52} width={384} height={186} fill="#F8FAFC" />
       <rect x={X0} y={58} width={X1 - X0} height={28} fill={WATER} />
-      <Label x={(X0 + X1) / 2} y={75} text="eau de l’océan" color="#0369A1" fs={7} />
+      <Label x={(X0 + X1) / 2} y={75} text="eau de l’océan" color="#0369A1" fs={9.3} />
       {LAYERS.map((l, i) => {
         const a = still ? 1 : smooth((e - 0.6 - i * 1.5) / 0.6);
         if (a <= 0) return null;
@@ -265,14 +265,14 @@ const Layers: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
             {a > 0.9 && i === 1 && [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13].map((k) => <rect key={k} x={X0 + 6 + ((k * 29) % 128)} y={l.y0 + 6 + ((k * 11) % 28)} width={3} height={2} fill="#57534E" />)}
             {a > 0.9 && i === 2 && [0, 1, 2, 3, 4, 5].map((k) => <ellipse key={k} cx={X0 + 14 + k * 23} cy={l.y0 + 9} rx={10} ry={6} fill="none" stroke="#94A3B8" strokeWidth={0.9} />)}
             {a > 0.9 && i === 3 && [0, 1, 2].map((k) => <line key={k} x1={X0 + 2} y1={l.y0 + 5 + k * 5} x2={X1 - 2} y2={l.y0 + 5 + k * 5} stroke="#C9B37E" strokeWidth={0.8} />)}
-            <Label x={X1 + 10} y={(l.y0 + l.y1) / 2 + 3} text={`${i + 1} · ${l.name}`} color={i === 2 ? BASALT : INK} fs={8} anchor="start" />
+            <Label x={X1 + 10} y={(l.y0 + l.y1) / 2 + 3} text={`${i + 1} · ${l.name}`} color={i === 2 ? BASALT : INK} fs={9.2} anchor="start" />
           </g>
         );
       })}
       <Arrow x={96} y={228} dx={0} dy={-132} color={MUTED} w={2} />
-      <Label x={96} y={236} text="du bas" color={MUTED} fs={6.5} />
-      <Label x={96} y={90} text="vers le haut" color={MUTED} fs={6.5} />
-      {(still || e > 7.4) && <Tag x={352} y={126} text="nature basaltique" color={BASALT} fs={6.5} />}
+      <Label x={96} y={236} text="du bas" color={MUTED} fs={9.3} />
+      <Label x={96} y={90} text="vers le haut" color={MUTED} fs={9.3} />
+      {(still || e > 7.4) && <Tag x={336} y={146} text="nature basaltique" color={BASALT} fs={9.2} />}
     </Panel>
   );
 };
@@ -305,7 +305,7 @@ const Accretion: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
       {/* la chambre magmatique et la cheminée */}
       <ellipse cx={CX} cy={208} rx={52} ry={16} fill="#FDBA74" stroke={MAGMA} strokeWidth={1.4} />
       <rect x={CX - 3} y={BOTY} width={6} height={36} fill={MAGMA} />
-      <Label x={CX + 84} y={211} text="magma" color={MAGMA} fs={7.5} />
+      <Label x={CX + 84} y={211} text="magma" color={MAGMA} fs={9.2} />
       {/* les demi-bandes de croûte, de chaque côté */}
       {[-1, 1].map((side) =>
         Array.from({ length: 13 }, (_, j) => {
@@ -327,11 +327,11 @@ const Accretion: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
       <line x1={8} y1={TOPY} x2={392} y2={TOPY} stroke={SURF} strokeWidth={0.6} opacity={0.5} />
       <Arrow x={CX - 34} y={98} dx={-52} dy={0} color={BLUE} w={2.4} />
       <Arrow x={CX + 34} y={98} dx={52} dy={0} color={BLUE} w={2.4} />
-      <Tag x={CX} y={68} text={step} color={ph < 0.22 ? INK : ph < 0.6 ? MAGMA : BASALT} fs={7} />
-      <Tag x={CX} y={109} text="jeune" color={RED} fs={6.5} />
-      <Tag x={40} y={98} text="âgée" color={BLUE} fs={6.5} />
-      <Tag x={360} y={98} text="âgée" color={BLUE} fs={6.5} />
-      <Label x={92} y={143} text="croûte océanique" color={INK} fs={7} />
+      <Tag x={CX} y={68} text={step} color={ph < 0.22 ? INK : ph < 0.6 ? MAGMA : BASALT} fs={9.3} />
+      <Tag x={CX} y={109} text="jeune" color={RED} fs={9.3} />
+      <Tag x={40} y={98} text="âgée" color={BLUE} fs={9.3} />
+      <Tag x={360} y={98} text="âgée" color={BLUE} fs={9.3} />
+      <Label x={92} y={143} text="croûte océanique" color={INK} fs={9.3} />
     </Panel>
   );
 };
@@ -350,17 +350,17 @@ const Ages: React.FC = () => (
         return (
           <g key={`${a}${side}`}>
             <line x1={x} y1={SEA + 12} x2={x} y2={fy(x, PROFILE_HW)} stroke={INK} strokeWidth={0.8} strokeDasharray="2 2" />
-            <Tag x={x} y={SEA + 8} text={a === 0 ? '0' : `${a} Ma`} color={a === 0 ? RED : INK} fs={6} />
+            <Tag x={x} y={SEA + 8} text={String(a)} color={a === 0 ? RED : INK} fs={9.2} />
           </g>
         );
       }),
     )}
     <Arrow x={CX - 22} y={222} dx={-78} dy={0} color={BLUE} w={2} />
     <Arrow x={CX + 22} y={222} dx={78} dy={0} color={BLUE} w={2} />
-    <Label x={CX - 64} y={216} text="plus âgé" color={BLUE} fs={7} />
-    <Label x={CX + 64} y={216} text="plus âgé" color={BLUE} fs={7} />
-    <Label x={CX} y={226} text="jeune" color={RED} fs={7} />
-    <Label x={62} y={232} text="Ma : millions d’années" color={MUTED} fs={6} />
+    <Label x={CX - 64} y={216} text="plus âgé" color={BLUE} fs={9.3} />
+    <Label x={CX + 64} y={216} text="plus âgé" color={BLUE} fs={9.3} />
+    <Label x={CX} y={226} text="jeune" color={RED} fs={9.3} />
+    <Label x={14} y={234} text="âges en millions d’années (Ma)" color={MUTED} fs={8.8} anchor="start" />
   </Panel>
 );
 
@@ -378,21 +378,21 @@ const Expansion: React.FC<{ e: number; still?: boolean; plates?: 'tecto' | 'sieg
     <g opacity={op}>
       <Panel>
         <Ocean hw={hw} t={t} stripes="moving" />
-        <Tag x={cx(-1)} y={62} text="continent A" color={SURF} fs={6.5} />
-        <Tag x={cx(1)} y={62} text="continent B" color={SURF} fs={6.5} />
-        <Tag x={CX} y={60} text={`temps : ${Math.round(t)} Ma`} color={INK} fs={6.5} />
+        <Tag x={cx(-1)} y={62} text="continent A" color={SURF} fs={8.5} />
+        <Tag x={cx(1)} y={62} text="continent B" color={SURF} fs={8.5} />
+        <Tag x={CX} y={64} text={`temps : ${Math.round(t)} Ma`} color={INK} fs={9} />
         <Arrow x={CX - 26} y={214} dx={-58} dy={0} color={INK} w={2.2} />
         <Arrow x={CX + 26} y={214} dx={58} dy={0} color={INK} w={2.2} />
         {plates === 'tecto' && (
           <g className="sp2-fade">
-            <Tag x={CX - 84} y={202} text="plaque A" color={ORANGE} fs={6.5} />
-            <Tag x={CX + 84} y={202} text="plaque B" color={ORANGE} fs={6.5} />
+            <Tag x={CX - 84} y={202} text="plaque A" color={ORANGE} fs={9.3} />
+            <Tag x={CX + 84} y={202} text="plaque B" color={ORANGE} fs={9.3} />
           </g>
         )}
         {plates === 'siege' && (
           <g className="sp2-fade">
-            <Tag x={CX} y={92} text="la dorsale : le siège" color={GREEN} fs={6.5} />
-            <Tag x={CX} y={229} text="pas le moteur" color={RED} fs={6.5} />
+            <Tag x={CX} y={92} text="la dorsale : le siège" color={GREEN} fs={9.3} />
+            <Tag x={CX} y={229} text="pas le moteur" color={RED} fs={9.3} />
           </g>
         )}
         <ScaleBar />
@@ -433,14 +433,14 @@ const LabView: React.FC<{ lab: Lab }> = ({ lab }) => {
           <g key={i}>
             <line x1={x} y1={y} x2={x} y2={y - 12} stroke={RED} strokeWidth={1.2} />
             <path d={`M${x} ${y - 12} L${x + 7} ${y - 9.5} L${x} ${y - 7} Z`} fill={RED} />
-            <Tag x={x} y={y - 20} text={`${String(d.age).replace('.', ',')} Ma`} color={RED} fs={6} />
+            <Tag x={x} y={y - 20} text={`${String(d.age).replace('.', ',')} Ma`} color={RED} fs={8.6} />
           </g>
         );
       })}
       <line x1={xs} y1={SEA + 3} x2={xs} y2={fy(xs, hw)} stroke="#64748B" strokeWidth={1.4} strokeDasharray="3 2" />
       <Ship x={xs} />
-      <Tag x={44} y={60} text={`temps : ${lab.t} Ma`} color={INK} fs={6.5} />
-      <Label x={CX} y={232} text="ouest ← rift → est" color={MUTED} fs={6.5} />
+      <Tag x={52} y={64} text={`temps : ${lab.t} Ma`} color={INK} fs={9} />
+      <Label x={CX} y={232} text="ouest ← rift → est" color={MUTED} fs={9.3} />
       <ScaleBar />
     </Panel>
   );

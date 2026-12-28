@@ -90,7 +90,7 @@ const Bracket: React.FC<{ x0: number; x1: number; y: number; text: string; color
     <line x1={x0} y1={y} x2={x1} y2={y} stroke={color} strokeWidth={1.3} />
     <line x1={x0} y1={y - 4} x2={x0} y2={y + 4} stroke={color} strokeWidth={1.3} />
     <line x1={x1} y1={y - 4} x2={x1} y2={y + 4} stroke={color} strokeWidth={1.3} />
-    <Label x={(x0 + x1) / 2} y={y + 3} text={text} color={color} fs={6.8} />
+    <Label x={(x0 + x1) / 2} y={y + 3} text={text} color={color} fs={9.3} />
   </g>
 );
 
@@ -139,9 +139,9 @@ const Sarc: React.FC<{ c: number; bands?: boolean; compare?: boolean; bridge?: n
       <polyline points={zigzag(xR, SY0, SY1)} fill="none" stroke={INK} strokeWidth={2.4} strokeLinejoin="round" />
       {bands && (
         <g>
-          <Label x={xL} y={62} text="strie Z" color={INK} fs={6.5} />
-          <Label x={xR} y={62} text="strie Z" color={INK} fs={6.5} />
-          <Label x={200} y={62} text="ligne M" color={MYO} fs={6.5} />
+          <Label x={xL} y={62} text="strie Z" color={INK} fs={9.3} />
+          <Label x={xR} y={62} text="strie Z" color={INK} fs={9.3} />
+          <Label x={200} y={62} text="ligne M" color={MYO} fs={9.3} />
           <Bracket x0={xL} x1={xR} y={194} text="sarcomère" color={shrink ?? INK} />
           <Bracket x0={myL} x1={myR} y={210} text="bande sombre" color={keep ?? MYO} />
           {aR - aL >= 6 && <Bracket x0={aL} x1={aR} y={226} text="zone H" color={shrink ?? MUTED} />}
@@ -149,19 +149,19 @@ const Sarc: React.FC<{ c: number; bands?: boolean; compare?: boolean; bridge?: n
           <Bracket x0={Math.max(6, nL)} x1={myL} y={242} text="bande claire" color={shrink ?? SKY} />
           <Bracket x0={myR} x1={Math.min(394, nR)} y={242} text="bande claire" color={shrink ?? SKY} />
           <line x1={24} y1={262} x2={44} y2={262} stroke={ORANGE} strokeWidth={2.6} strokeLinecap="round" />
-          <text x={50} y={264.5} fontSize={7} fontWeight={900} fill={INK}>
+          <text x={50} y={264.5} fontSize={9.3} fontWeight={900} fill={INK}>
             actine : filament fin
           </text>
           <line x1={214} y1={262} x2={234} y2={262} stroke={MYO} strokeWidth={6} strokeLinecap="round" />
-          <text x={240} y={264.5} fontSize={7} fontWeight={900} fill={INK}>
+          <text x={240} y={264.5} fontSize={9.3} fontWeight={900} fill={INK}>
             myosine : filament épais
           </text>
         </g>
       )}
       {compare && (
         <g>
-          <Label x={200} y={281} text="raccourcissent : sarcomère, bande claire, zone H" color={ORANGE} fs={7.5} />
-          <Label x={200} y={295} text="ne changent pas : bande sombre, actine, myosine" color={GREEN} fs={7.5} />
+          <Label x={200} y={281} text="raccourcissent : sarcomère, bande claire, zone H" color={ORANGE} fs={9.2} />
+          <Label x={200} y={295} text="ne changent pas : bande sombre, actine, myosine" color={GREEN} fs={9.2} />
         </g>
       )}
     </g>
@@ -245,7 +245,7 @@ const AtpPill: React.FC<{ x: number; y: number; op?: number }> = ({ x, y, op = 1
   op <= 0.01 ? null : (
     <g opacity={op}>
       <rect x={x - 8} y={y - 4.5} width={16} height={9} rx={4.5} fill="#FEF3C7" stroke={AMBER} strokeWidth={1} />
-      <text x={x} y={y + 2.2} fontSize={5.6} fontWeight={900} fill={AMBER} textAnchor="middle">
+      <text x={x} y={y + 2.2} fontSize={7.1} fontWeight={900} fill={AMBER} textAnchor="middle">
         ATP
       </text>
     </g>
@@ -293,31 +293,31 @@ const Zoom: React.FC<{ tz: number; op: number; rigor?: boolean }> = ({ tz, op, r
     <g>
       {/* réticulum sarcoplasmique */}
       <rect x={12} y={47} width={140} height={27} rx={13.5} fill="#DCFCE7" stroke={GREEN} strokeWidth={1.2} />
-      <Label x={82} y={84} text="réticulum sarcoplasmique" color={GREEN} fs={6.5} />
+      <Label x={82} y={84} text="réticulum sarcoplasmique" color={GREEN} fs={9.3} />
       {/* légende */}
       <g>
         <circle cx={272} cy={53} r={3.6} fill="#FDBA74" stroke={ORANGE} strokeWidth={0.8} />
-        <text x={280} y={55.3} fontSize={6.3} fontWeight={900} fill={INK}>
+        <text x={280} y={55.3} fontSize={9.3} fontWeight={900} fill={INK}>
           actine
         </text>
         <line x1={267} y1={63} x2={277} y2={63} stroke={TROPO} strokeWidth={3} strokeLinecap="round" />
-        <text x={280} y={65.3} fontSize={6.3} fontWeight={900} fill={INK}>
+        <text x={280} y={65.3} fontSize={9.3} fontWeight={900} fill={INK}>
           tropomyosine
         </text>
         <circle cx={272} cy={73} r={3.4} fill={TROPONIN} />
-        <text x={280} y={75.3} fontSize={6.3} fontWeight={900} fill={INK}>
+        <text x={280} y={75.3} fontSize={9.3} fontWeight={900} fill={INK}>
           troponine
         </text>
         <circle cx={272} cy={83} r={3.6} fill={MYO_HEAD} />
-        <text x={280} y={85.3} fontSize={6.3} fontWeight={900} fill={INK}>
+        <text x={280} y={85.3} fontSize={9.3} fontWeight={900} fill={INK}>
           tête de myosine
         </text>
         <circle cx={272} cy={93} r={2.8} fill={GREEN} />
-        <text x={280} y={95.3} fontSize={6.3} fontWeight={900} fill={INK}>
+        <text x={280} y={95.3} fontSize={9.3} fontWeight={900} fill={INK}>
           Ca²⁺
         </text>
         <AtpPill x={272} y={103} />
-        <text x={284} y={105.3} fontSize={6.3} fontWeight={900} fill={INK}>
+        <text x={284} y={105.3} fontSize={9.3} fontWeight={900} fill={INK}>
           ATP
         </text>
       </g>
@@ -330,11 +330,11 @@ const Zoom: React.FC<{ tz: number; op: number; rigor?: boolean }> = ({ tz, op, r
       {TN_X.map((x) => (
         <circle key={`t${x}`} cx={x + o} cy={tropoY} r={4.4} fill={TROPONIN} stroke="#FFFFFF" strokeWidth={0.7} />
       ))}
-      <Label x={20 + o} y={172} text="strie Z" color={INK} fs={6} anchor="start" />
+      <Label x={20 + o} y={172} text="strie Z" color={INK} fs={9.2} anchor="start" />
 
       {/* le filament de myosine et ses têtes */}
       <rect x={80} y={MYO_TOP} width={340} height={11} rx={5.5} fill={MYO} />
-      <Label x={84} y={214} text="filament de myosine" color={MYO} fs={6.5} anchor="start" />
+      <Label x={84} y={214} text="filament de myosine" color={MYO} fs={8.9} anchor="start" />
       <g opacity={op}>
         {RS_CA.map((_, k) => {
           const [x, y] = caAt(k, tz, o, tropoY);
@@ -356,21 +356,21 @@ const Zoom: React.FC<{ tz: number; op: number; rigor?: boolean }> = ({ tz, op, r
             </g>
           );
         })}
-        {att > 0.6 && <Label x={334} y={180} text="pont actomyosine" color={GREEN} fs={6.5} anchor="start" />}
+        {att > 0.6 && <Label x={396} y={210} text="pont actomyosine" color={GREEN} fs={9.2} anchor="end" />}
         {!rigor && gliding(tz) && att > 0.6 && (
           <g>
-            <Label x={250} y={116} text="l’actine glisse vers le centre" color={ORANGE} fs={6.5} anchor="end" />
+            <Label x={250} y={116} text="l’actine glisse" color={ORANGE} fs={9.2} anchor="end" />
             <Arrow x={254} y={113} dx={34} dy={0} color={ORANGE} w={1.6} />
           </g>
         )}
-        <Tag x={84} y={100} text={tagText} color={tagCol} fs={9} />
-        {!rigor && tz >= 4.4 && tz < 6.0 && <Label x={84} y={116} text="ATP → ADP + Pi + énergie" color={AMBER} fs={6.5} />}
-        {!rigor && tz >= 8.2 && tz < 9.2 && <Label x={84} y={116} text="ATP → ADP + Pi + énergie" color={AMBER} fs={6.5} />}
-        {rigor && <Label x={84} y={116} text="le pont ne se rompt pas" color={RED} fs={6.5} />}
+        <Tag x={84} y={100} text={tagText} color={tagCol} fs={9.2} />
+        {!rigor && tz >= 4.4 && tz < 6.0 && <Label x={84} y={116} text="ATP → ADP + Pi + énergie" color={AMBER} fs={9.2} />}
+        {!rigor && tz >= 8.2 && tz < 9.2 && <Label x={84} y={116} text="ATP → ADP + Pi + énergie" color={AMBER} fs={9.2} />}
+        {rigor && <Label x={84} y={116} text="le pont ne se rompt pas" color={RED} fs={9.3} />}
       </g>
 
       {/* le sarcomère, au même rythme */}
-      <text x={200} y={226} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={200} y={226} fontSize={8.9} fontWeight={900} fill={MUTED} textAnchor="middle">
         le sarcomère au même moment
       </text>
       <g transform="translate(100 198) scale(0.5)">
@@ -500,8 +500,8 @@ export const ContractionStage: React.FC<StageProps<ContractionState>> = ({ state
     body = (
       <g>
         <Sarc c={still ? 0 : c} bands bridge={bridge} />
-        <Label x={130} y={286} text={L.ca ? 'Ca²⁺ : présent' : 'Ca²⁺ : absent'} color={L.ca ? GREEN : MUTED} fs={8} />
-        <Label x={270} y={286} text={L.atp ? 'ATP : présent' : 'ATP : absent'} color={L.atp ? AMBER : MUTED} fs={8} />
+        <Label x={130} y={286} text={L.ca ? 'Ca²⁺ : présent' : 'Ca²⁺ : absent'} color={L.ca ? GREEN : MUTED} fs={9.2} />
+        <Label x={270} y={286} text={L.atp ? 'ATP : présent' : 'ATP : absent'} color={L.atp ? AMBER : MUTED} fs={9.2} />
       </g>
     );
   } else if (state.mode === 'sarc') {

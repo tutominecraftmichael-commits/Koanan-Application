@@ -184,7 +184,7 @@ const SlopeForces: React.FC<{
       {smooth && (
         <g className="sp2-fade">
           <Arrow x={G.x} y={G.y} dx={-f * ux} dy={-f * uy} color={ORANGE} w={2.4} dash />
-          <Label x={G.x - f * ux - 6} y={G.y - f * uy + 18} text="rien ne la retient" color={ORANGE} fs={8.5} anchor="end" />
+          <Label x={G.x - f * ux - 6} y={G.y - f * uy + 18} text="rien ne la retient" color={ORANGE} fs={9.2} anchor="end" />
         </g>
       )}
       <circle cx={G.x} cy={G.y} r={2.6} fill={INK} stroke="#FFFFFF" strokeWidth={1} />
@@ -314,14 +314,14 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
           {!still && <circle cx={200} cy={158} r={34} fill="#FEF08A" opacity={0.25 + 0.05 * Math.sin(e * 3)} />}
           <path d="M188 120 L212 120 L232 150 L168 150 Z" fill="#F59E0B" stroke="#B45309" strokeWidth={1.4} strokeLinejoin="round" />
           <circle cx={200} cy={157} r={9} fill="#FEF08A" stroke="#EAB308" strokeWidth={1.2} />
-          <Label x={120} y={146} text="lampe 500 g" color={INK} fs={9} />
+          <Label x={120} y={146} text="lampe 500 g" color={INK} fs={9.2} />
           {state.line && <line x1={200} y1={62} x2={200} y2={232} stroke={PURPLE} strokeWidth={1.2} strokeDasharray="5 4" opacity={0.8} />}
           {state.forces && (
             <g className="sp2-fade">
               <HaloArrow x={200} y={120} dx={0} dy={-50} color={BLUE} />
               <VecName x={214} y={90} name="T" color={BLUE} fs={13} />
               <circle cx={200} cy={140} r={2.8} fill={INK} stroke="#FFFFFF" strokeWidth={1} />
-              <Label x={188} y={139} text="G" color={INK} fs={8.5} />
+              <Label x={188} y={139} text="G" color={INK} fs={9.2} />
               <HaloArrow x={200} y={140} dx={0} dy={60} color={RED} />
               <VecName x={214} y={196} name="P" color={RED} fs={13} />
             </g>
@@ -332,7 +332,7 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
               <Label x={244} y={190} text="P = 5,0 N" color={RED} fs={10} anchor="start" />
             </g>
           )}
-          {state.line && <Label x={200} y={226} text="même droite d’action" color={PURPLE} fs={9} />}
+          {state.line && <Label x={200} y={226} text="même droite d’action" color={PURPLE} fs={9.2} />}
         </g>
       )}
 
@@ -381,7 +381,7 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
                   <path d="M154 196 L150.4 186.8 L144.8 192.4 Z" fill={RED} />
                 </g>
               )}
-              <Label x={200} y={236} text={state.turn ? 'vue de dessus : une plaque très légère, deux fils' : 'les deux fils sont sur la même droite'} color={INK} fs={9} />
+              <Label x={200} y={236} text={state.turn ? 'vue de dessus : une plaque très légère, deux fils' : 'les deux fils sont sur la même droite'} color={INK} fs={9.2} />
             </g>
           );
         })()}
@@ -394,14 +394,14 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
           <rect x={286} y={180} width={10} height={58} fill="#78350F" />
           <rect x={160} y={110} width={80} height={60} rx={3} fill="#D4A373" stroke="#8B5E34" strokeWidth={1.4} />
           <rect x={194} y={110} width={12} height={60} fill="#E9C58F" opacity={0.8} />
-          <Label x={222} y={128} text="2 kg" color={INK} fs={9} />
+          <Label x={222} y={128} text="2 kg" color={INK} fs={9.2} />
           <line x1={200} y1={86} x2={200} y2={226} stroke={PURPLE} strokeWidth={1} strokeDasharray="5 4" opacity={0.6} />
           <circle cx={200} cy={140} r={2.8} fill={INK} stroke="#FFFFFF" strokeWidth={1} />
           <HaloArrow x={196} y={140} dx={0} dy={60} color={RED} />
           <VecName x={182} y={198} name="P" color={RED} fs={13} />
           <HaloArrow x={204} y={170} dx={0} dy={-60} color={GREEN} />
           <VecName x={218} y={106} name="R" color={GREEN} fs={13} />
-          <Label x={200} y={232} text="même droite, même valeur, sens opposés" color={PURPLE} fs={9} />
+          <Label x={200} y={232} text="même droite, même valeur, sens opposés" color={PURPLE} fs={9.2} />
         </g>
       )}
 
@@ -413,9 +413,9 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
               <Room />
               <Slope alphaDeg={30} hyp={300} smooth={state.smooth} />
               <Block x={g.B.x} y={g.B.y} alphaDeg={30} />
-              <Label x={100} y={100} text="bloc 500 g" color={INK} fs={9} />
+              <Label x={100} y={100} text="bloc 500 g" color={INK} fs={9.2} />
               <SlopeForces g={g} P={5} k={12} showR={step !== 'p'} split={step === 'decomp' || step === 'calc'} smooth={state.smooth} />
-              <Label x={276} y={222} text={state.smooth ? 'planche savonnée (lisse)' : 'planche rugueuse'} color={state.smooth ? SKY : '#92400E'} fs={9} />
+              <Label x={276} y={222} text={state.smooth ? 'planche savonnée (lisse)' : 'planche rugueuse'} color={state.smooth ? SKY : '#92400E'} fs={9.2} />
             </g>
           );
         })()}
@@ -429,7 +429,7 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
           <line x1={262.5} y1={70} x2={262.5} y2={198} stroke="#CBD5E1" strokeWidth={1} />
           {/* 1 : au fond d'un bol */}
           <g opacity={show >= 1 ? 1 : 0.25}>
-            <Label x={75} y={84} text="au fond d’un bol" color={INK} fs={9} />
+            <Label x={75} y={84} text="au fond d’un bol" color={INK} fs={9.2} />
             <path d="M32.9 175.4 A55 55 0 0 0 117.1 175.4" fill="none" stroke="#64748B" strokeWidth={5} strokeLinecap="round" />
             <rect x={63} y={194} width={24} height={6} rx={2} fill="#64748B" />
             <Ball x={75} y={184.5} ghost />
@@ -439,7 +439,7 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
           {/* 2 : sur un bol retourné */}
           {show >= 2 && (
             <g className="sp2-fade">
-              <Label x={200} y={84} text="sur un bol retourné" color={INK} fs={9} />
+              <Label x={200} y={84} text="sur un bol retourné" color={INK} fs={9.2} />
               <path d="M160 200 A40 40 0 0 1 240 200 Z" fill="#CBD5E1" stroke="#64748B" strokeWidth={2} />
               <Ball x={200} y={152} ghost />
               <Ball x={ball2.x} y={ball2.y} />
@@ -449,7 +449,7 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
           {/* 3 : sur la table */}
           {show >= 3 && (
             <g className="sp2-fade">
-              <Label x={325} y={84} text="sur la table" color={INK} fs={9} />
+              <Label x={325} y={84} text="sur la table" color={INK} fs={9.2} />
               <Ball x={300} y={192} ghost />
               <Ball x={ball3.x} y={ball3.y} />
               <Tag x={325} y={226} text="indifférent" color={BLUE} fs={10} />
@@ -472,12 +472,12 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
               <line key={k} x1={113} y1={74 + k * 10} x2={k % 2 ? 117 : 120} y2={74 + k * 10} stroke="#92400E" strokeWidth={0.8} />
             ))}
             <circle cx={120} cy={125} r={2.8} fill={INK} stroke="#FFFFFF" strokeWidth={1} />
-            <text x={132} y={128} fontSize={9} fontWeight={900} fill={INK}>
+            <text x={132} y={128} fontSize={9.2} fontWeight={900} fill={INK}>
               G
             </text>
           </g>
           <circle cx={120} cy={70} r={3.2} fill="#475569" stroke="#FFFFFF" strokeWidth={1} />
-          <Label x={120} y={52} text="la règle pendue par un trou" color={INK} fs={8.5} />
+          <Label x={120} y={52} text="la règle pendue par un trou" color={INK} fs={9.2} />
           <Tag x={120} y={238} text="G dessous : stable" color={GREEN} fs={9.5} />
           {/* le crayon sur sa pointe */}
           <g transform={`rotate(${pencilDeg} 290 214)`}>
@@ -485,11 +485,11 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
             <rect x={285} y={114} width={10} height={92} fill="#FACC15" stroke="#A16207" strokeWidth={0.8} />
             <rect x={285} y={104} width={10} height={10} rx={2} fill="#F472B6" />
             <circle cx={290} cy={159} r={2.6} fill={INK} stroke="#FFFFFF" strokeWidth={1} />
-            <text x={300} y={162} fontSize={9} fontWeight={900} fill={INK}>
+            <text x={300} y={162} fontSize={9.2} fontWeight={900} fill={INK}>
               G
             </text>
           </g>
-          <Label x={290} y={88} text="le crayon debout sur sa pointe" color={INK} fs={8.5} />
+          <Label x={290} y={88} text="le crayon debout sur sa pointe" color={INK} fs={9.2} />
           <Tag x={290} y={238} text="G dessus : instable" color={RED} fs={9.5} />
         </g>
       )}
@@ -503,7 +503,7 @@ export const TwoForcesStage: React.FC<StageProps<TwoForcesState>> = ({ state, in
               <Slope alphaDeg={la} hyp={260} />
               <Block x={g.B.x} y={g.B.y} alphaDeg={la} />
               <SlopeForces g={g} P={labP} k={16} showR split />
-              <Label x={330} y={226} text={`bloc ${lm} g`} color={INK} fs={9} />
+              <Label x={330} y={226} text={`bloc ${lm} g`} color={INK} fs={9.2} />
             </g>
           );
         })()}

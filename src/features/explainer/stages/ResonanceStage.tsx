@@ -157,7 +157,7 @@ const Ammeter: React.FC<{ x: number; y: number; I: number; glow?: boolean }> = (
       })}
       <line x1={x} y1={py} x2={x + 13 * Math.sin(a)} y2={py - 13 * Math.cos(a)} stroke={RED} strokeWidth={1.8} strokeLinecap="round" />
       <circle cx={x} cy={py} r={2} fill="#0F172A" />
-      <text x={x} y={y + 13} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={x} y={y + 13} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
         mA
       </text>
     </g>
@@ -187,16 +187,16 @@ const Circuit: React.FC<{ N: number; R: Res; e: number; roles?: boolean; names?:
       <line x1={274} y1={47} x2={274} y2={73} stroke={INK} strokeWidth={2.6} />
       {I > 1 && [...dotsTop, ...dotsBot].map((p, k) => <circle key={k} cx={p.x} cy={p.y} r={2.2} fill="#F59E0B" stroke="#B45309" strokeWidth={0.6} />)}
       <Ammeter x={360} y={86} I={I} glow={roles} />
-      <Tag x={360} y={128} text={`I = ${fmt(I, 1)} mA`} color={GREEN} fs={8.5} />
-      <Label x={130} y={80} text={`R = ${R} Ω`} color={INK} fs={8.5} />
-      <Label x={206} y={80} text="L = 0,1 H" color={INK} fs={8.5} />
-      <Label x={270} y={86} text="C = 5 700 nF" color={INK} fs={8.5} />
+      <Tag x={360} y={128} text={`I = ${fmt(I, 1)} mA`} color={GREEN} fs={9.2} />
+      <Label x={130} y={80} text={`R = ${R} Ω`} color={INK} fs={9.2} />
+      <Label x={206} y={80} text="L = 0,1 H" color={INK} fs={9.2} />
+      <Label x={270} y={86} text="C = 5 700 nF" color={INK} fs={9.2} />
       {names && (
         <g className="sp2-fade">
-          <Label x={130} y={97} text="résistor" color={MUTED} fs={7.5} />
-          <Label x={206} y={97} text="bobine" color={MUTED} fs={7.5} />
-          <Label x={270} y={103} text="condensateur" color={MUTED} fs={7.5} />
-          <Label x={318} y={72} text="ampèremètre" color={MUTED} fs={7.5} />
+          <Label x={130} y={97} text="résistor" color={MUTED} fs={9.2} />
+          <Label x={206} y={97} text="bobine" color={MUTED} fs={9.2} />
+          <Label x={270} y={103} text="condensateur" color={MUTED} fs={9.2} />
+          <Label x={318} y={72} text="ampèremètre" color={MUTED} fs={9.2} />
         </g>
       )}
     </g>
@@ -209,7 +209,7 @@ const Axes: React.FC = () => (
     {[20, 40, 60].map((I) => (
       <g key={I}>
         <line x1={GX0} y1={gy(I)} x2={GX1} y2={gy(I)} stroke="#E2E8F0" strokeWidth={0.8} />
-        <text x={GX0 - 4} y={gy(I) + 3} fontSize={7} fontWeight={800} fill={MUTED} textAnchor="end">
+        <text x={GX0 - 4} y={gy(I) + 3} fontSize={9.3} fontWeight={800} fill={MUTED} textAnchor="end">
           {I}
         </text>
       </g>
@@ -217,7 +217,7 @@ const Axes: React.FC = () => (
     {[100, 200, 300, 400, 500].map((N) => (
       <g key={N}>
         <line x1={gx(N)} y1={GY0} x2={gx(N)} y2={GY0 + 3} stroke={MUTED} strokeWidth={1} />
-        <text x={gx(N)} y={GY0 + 10} fontSize={7} fontWeight={800} fill={MUTED} textAnchor="middle">
+        <text x={gx(N)} y={GY0 + 10} fontSize={8.9} fontWeight={800} fill={MUTED} textAnchor="middle">
           {N}
         </text>
       </g>
@@ -228,7 +228,7 @@ const Axes: React.FC = () => (
     <text x={GX0 + 6} y={GTOP} fontSize={8} fontWeight={900} fill={GREEN}>
       I (mA)
     </text>
-    <text x={GX1 + 2} y={GY0 - 5} fontSize={8} fontWeight={900} fill={BLUE} textAnchor="end">
+    <text x={GX1 + 2} y={GY0 - 5} fontSize={9.2} fontWeight={900} fill={BLUE} textAnchor="end">
       N (Hz)
     </text>
   </g>
@@ -341,21 +341,21 @@ export const ResonanceStage: React.FC<StageProps<ResonanceState>> = ({ state, in
           <g key={`p${r}`} className="sp2-fade">
             <line x1={gx(N0)} y1={gy(I0[r])} x2={GX0} y2={gy(I0[r])} stroke={CURVE_COL[r]} strokeWidth={1} strokeDasharray="4 3" />
             <circle cx={gx(N0)} cy={gy(I0[r])} r={3.6} fill={CURVE_COL[r]} />
-            <Tag x={gx(N0) + (r === 36 ? 80 : 86)} y={r === 36 ? gy(I0[r]) - 2 : 222} text={`${r === 36 ? 'I₀' : 'I′₀'} = ${fmt(I0[r], 1)} mA${curves.length > 1 ? ` (R = ${r} Ω)` : ''}`} color={CURVE_COL[r]} fs={8} />
+            <Tag x={gx(N0) + (r === 36 ? 80 : 86)} y={r === 36 ? gy(I0[r]) - 2 : 222} text={`${r === 36 ? 'I₀' : 'I′₀'} = ${fmt(I0[r], 1)} mA${curves.length > 1 ? ` (R = ${r} Ω)` : ''}`} color={CURVE_COL[r]} fs={8.2} />
           </g>
         ))}
       {state.peak && (
         <g className="sp2-fade">
           <line x1={gx(N0)} y1={gy(I0[curves[0] ?? 36])} x2={gx(N0)} y2={GY0} stroke={BLUE} strokeWidth={1} strokeDasharray="4 3" />
-          <Tag x={gx(N0)} y={GY0 - 9} text="N₀ = 210 Hz" color={BLUE} fs={8} />
+          <Tag x={gx(N0)} y={GY0 - 9} text="N₀ = 210 Hz" color={BLUE} fs={8.2} />
         </g>
       )}
       {state.sides && (
         <g className="sp2-fade">
-          <Tag x={gx(70)} y={gy(28)} text="I faible" color={MUTED} fs={8} />
-          <Tag x={gx(455)} y={gy(35)} text="I faible" color={MUTED} fs={8} />
-          <Tag x={gx(130)} y={gy(42)} text="I monte" color={GREEN} fs={7.5} />
-          <Tag x={gx(330)} y={gy(46)} text="I descend" color={ORANGE} fs={7.5} />
+          <Tag x={gx(70)} y={gy(28)} text="I faible" color={MUTED} fs={9.2} />
+          <Tag x={gx(455)} y={gy(35)} text="I faible" color={MUTED} fs={9.2} />
+          <Tag x={gx(130)} y={gy(42)} text="I monte" color={GREEN} fs={9.2} />
+          <Tag x={gx(330)} y={gy(46)} text="I descend" color={ORANGE} fs={9.2} />
         </g>
       )}
       {/* la mesure en cours */}
@@ -383,7 +383,7 @@ export const ResonanceStage: React.FC<StageProps<ResonanceState>> = ({ state, in
       <Room />
       <g opacity={op}>
         <Gbf N={N} glow={state.roles} />
-        <Label x={49} y={134} text="GBF" color={BLUE} fs={8.5} />
+        <Label x={49} y={134} text="GBF" color={BLUE} fs={9.2} />
         <Circuit N={N} R={R} e={e} roles={state.roles} names={state.names} still={still} />
         {graph}
       </g>

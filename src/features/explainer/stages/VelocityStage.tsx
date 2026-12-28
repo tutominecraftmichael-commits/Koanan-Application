@@ -318,18 +318,18 @@ export const VelocityStage: React.FC<StageProps<VelocityState>> = ({ state, inte
                   </text>
                 </g>
               ))}
-              <Tag x={200} y={244} text="sens du mouvement →" color={INK} fs={8} />
+              <Tag x={200} y={244} text="sens du mouvement →" color={INK} fs={9.2} />
 
               {/* construction en Mᵢ */}
               {stepN >= 1 && !state.all && <circle cx={px2} cy={py2} r={9} fill="none" stroke="#F59E0B" strokeWidth={2.5} className="sp2-pulse" />}
               {stepN >= 2 && !state.all && (
                 <g className="sp2-fade">
                   <line x1={P[point - 1][0]} y1={P[point - 1][1]} x2={P[point + 1][0]} y2={P[point + 1][1]} stroke={PURPLE} strokeWidth={1.8} strokeDasharray="5 3" />
-                  {!isLab && <Tag x={(P[point - 1][0] + P[point + 1][0]) / 2 + 6} y={(P[point - 1][1] + P[point + 1][1]) / 2 + 20} text={`${M(point - 1)}${M(point + 1)}`} color={PURPLE} fs={8.5} />}
+                  {!isLab && <Tag x={(P[point - 1][0] + P[point + 1][0]) / 2 + 6} y={(P[point - 1][1] + P[point + 1][1]) / 2 + 20} text={`${M(point - 1)}${M(point + 1)}`} color={PURPLE} fs={9.2} />}
                 </g>
               )}
               {stepN >= 3 && !state.all && <line x1={px2 - ux * 70} y1={py2 - uy * 70} x2={px2 + ux * 70} y2={py2 + uy * 70} stroke="#FDE047" strokeWidth={1.8} className="sp2-fade" />}
-              {stepN >= 3 && !state.all && !isLab && <Tag x={px2 - ux * 62} y={py2 - uy * 62 - 10} text="tangente" color="#A16207" fs={8.5} />}
+              {stepN >= 3 && !state.all && !isLab && <Tag x={px2 - ux * 62} y={py2 - uy * 62 - 10} text="tangente" color="#A16207" fs={9.2} />}
               {stepN >= 4 && !state.all && <Arrow x={px2} y={py2} dx={stepN >= 5 ? vx : ux * 30} dy={stepN >= 5 ? vy : uy * 30} color={GREEN} w={3.5} />}
               {stepN >= 5 && !state.all && <VecLabel x={px2 + vx + ux * 12} y={Math.min(206, py2 + vy + uy * 12 + 4)} i={point} color={GREEN} />}
 
@@ -385,11 +385,11 @@ export const VelocityStage: React.FC<StageProps<VelocityState>> = ({ state, inte
               {Array.from({ length: 6 }, (_, k) => (
                 <g key={k}>
                   <line x1={60 + k * CM_U} y1={196} x2={60 + k * CM_U} y2={206} stroke={INK} strokeWidth={1.2} />
-                  <text x={60 + k * CM_U} y={217} fontSize={8.5} fontWeight={900} fill={INK} textAnchor="middle">
+                  <text x={60 + k * CM_U} y={217} fontSize={8.7} fontWeight={900} fill={INK} textAnchor="middle">
                     {k} cm
                   </text>
                   {k > 0 && (
-                    <text x={60 + k * CM_U} y={242} fontSize={8.5} fontWeight={900} fill={k <= growL + 0.01 ? GREEN : '#94A3B8'} textAnchor="middle">
+                    <text x={60 + k * CM_U} y={242} fontSize={9.2} fontWeight={900} fill={k <= growL + 0.01 ? GREEN : '#94A3B8'} textAnchor="middle">
                       {(k * 0.5).toFixed(1).replace('.', ',')} m/s
                     </text>
                   )}

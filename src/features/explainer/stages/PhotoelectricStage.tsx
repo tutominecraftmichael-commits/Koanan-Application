@@ -319,7 +319,7 @@ const ZoomView: React.FC<{ light: Light; intense: boolean; names: boolean; gauge
         {Array.from({ length: 15 }, (_, i) => (
           <Electron key={`d${i}`} x={20 + 26 * i} y={221} r={3} op={0.7} />
         ))}
-        {names && <Tag x={48} y={92} text="photons" color={PURPLE} fs={8} />}
+        {names && <Tag x={48} y={92} text="photons" color={PURPLE} fs={9.2} />}
         {slots.map((sl, i) => (sl.op > 0 ? <Electron key={`s${i}`} x={SX(i) + sl.dx} y={SY} r={4.5} op={sl.op} /> : null))}
         {outs.map((o) => (
           <g key={`o${o.k}`} opacity={o.op}>
@@ -335,31 +335,31 @@ const ZoomView: React.FC<{ light: Light; intense: boolean; names: boolean; gauge
         ))}
         {names && (
           <g className="sp2-fade">
-            <Label x={SX(named)} y={186} text="électron" color={BLUE} fs={7.5} />
-            <Label x={150} y={233} text="surface du zinc, vue de très près" color={MUTED} fs={7.5} />
+            <Label x={SX(named)} y={186} text="électron" color={BLUE} fs={9.2} />
+            <Label x={150} y={233} text="surface du zinc, vue de très près" color={MUTED} fs={9.2} />
           </g>
         )}
       </g>
-      <Label x={150} y={62} text={`électrons arrachés : ${count}`} color={count ? BLUE : RED} fs={8} />
-      {intense && <Tag x={52} y={62} text="lumière intense" color={AMBER} fs={7.5} />}
+      <Label x={150} y={62} text={`électrons arrachés : ${count}`} color={count ? BLUE : RED} fs={8.7} />
+      {intense && <Tag x={52} y={62} text="lumière intense" color={AMBER} fs={8.8} />}
       {gauge && (
         <g className="sp2-fade">
           <rect x={302} y={52} width={90} height={136} rx={10} fill="#FFFFFF" />
-          <text x={347} y={65} fontSize={7.5} fontWeight={900} fill={INK} textAnchor="middle">
+          <text x={347} y={65} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
             énergie
           </text>
-          <text x={347} y={75} fontSize={7.5} fontWeight={900} fill={INK} textAnchor="middle">
+          <text x={347} y={75} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
             d’un photon
           </text>
           <rect x={314} y={base - ENERGY[light] * scale} width={20} height={ENERGY[light] * scale} rx={3} fill={hue} />
           <line x1={308} y1={yW} x2={388} y2={yW} stroke={GREEN} strokeWidth={1.6} strokeDasharray="4 3" />
-          <text x={339} y={yW - 4} fontSize={6.5} fontWeight={900} fill={GREEN}>
+          <text x={339} y={yW - 4} fontSize={7.7} fontWeight={900} fill={GREEN}>
             pour arracher
           </text>
-          <text x={339} y={yW + 9} fontSize={6.5} fontWeight={900} fill={GREEN}>
+          <text x={339} y={yW + 9} fontSize={9.3} fontWeight={900} fill={GREEN}>
             un électron
           </text>
-          <text x={347} y={185} fontSize={7} fontWeight={900} fill={ok ? GREEN : RED} textAnchor="middle">
+          <text x={347} y={185} fontSize={9.3} fontWeight={900} fill={ok ? GREEN : RED} textAnchor="middle">
             {`${light === 'uv' ? 'UV' : NAME[light]} : ${ok ? 'assez' : 'trop peu'}`}
           </text>
         </g>
@@ -402,11 +402,11 @@ const RolesView: React.FC<{ t: number }> = ({ t }) => {
     <g>
       <rect x={14} y={50} width={180} height={170} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
       <rect x={206} y={50} width={180} height={170} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
-      <Label x={104} y={66} text="effet photoélectrique" color={PURPLE} fs={8.5} />
-      <Label x={296} y={66} text="une lampe" color={AMBER} fs={8.5} />
+      <Label x={104} y={66} text="effet photoélectrique" color={PURPLE} fs={9.2} />
+      <Label x={296} y={66} text="une lampe" color={AMBER} fs={9.2} />
       <Hits t={t} />
-      <Tag x={40} y={92} text="lumière" color={PURPLE} fs={7.5} />
-      <Tag x={166} y={112} text="électrons" color={BLUE} fs={7.5} />
+      <Tag x={40} y={92} text="lumière" color={PURPLE} fs={9.2} />
+      <Tag x={166} y={112} text="électrons" color={BLUE} fs={9.2} />
       {/* la lampe : ampoule, filament, fils, pile */}
       {Array.from({ length: 8 }, (_, i) => {
         const a = (i * Math.PI) / 4;
@@ -419,7 +419,7 @@ const RolesView: React.FC<{ t: number }> = ({ t }) => {
       <line x1={290} y1={152} x2={290} y2={186} stroke="#334155" strokeWidth={2} />
       <line x1={302} y1={152} x2={302} y2={186} stroke="#334155" strokeWidth={2} />
       <rect x={272} y={186} width={48} height={18} rx={4} fill="#334155" />
-      <text x={296} y={198.5} fontSize={8} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+      <text x={296} y={198.5} fontSize={9.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
         pile
       </text>
       {[0, 1, 2].map((i) => {
@@ -431,10 +431,10 @@ const RolesView: React.FC<{ t: number }> = ({ t }) => {
           </g>
         );
       })}
-      <Tag x={252} y={172} text="électrons" color={BLUE} fs={7.5} />
-      <Tag x={352} y={74} text="lumière" color={AMBER} fs={7.5} />
-      <Label x={104} y={212} text="lumière  →  électrons" color={INK} fs={8.5} />
-      <Label x={296} y={212} text="électrons  →  lumière" color={INK} fs={8.5} />
+      <Tag x={252} y={172} text="électrons" color={BLUE} fs={9.2} />
+      <Tag x={352} y={74} text="lumière" color={AMBER} fs={9.2} />
+      <Label x={104} y={212} text="lumière  →  électrons" color={INK} fs={9.2} />
+      <Label x={296} y={212} text="électrons  →  lumière" color={INK} fs={9.2} />
     </g>
   );
 };
@@ -462,12 +462,12 @@ const DualView: React.FC<{ t: number }> = ({ t }) => {
       </g>
       <rect x={88} y={72} width={6} height={56} fill="#334155" />
       <rect x={88} y={140} width={6} height={58} fill="#334155" />
-      <Label x={104} y={66} text="diffraction" color={BLUE} fs={8.5} />
-      <Label x={296} y={66} text="effet photoélectrique" color={PURPLE} fs={8.5} />
+      <Label x={104} y={66} text="diffraction" color={BLUE} fs={9.2} />
+      <Label x={296} y={66} text="effet photoélectrique" color={PURPLE} fs={9.2} />
       <Hits t={t} grains dx={192} />
-      <Label x={104} y={212} text="une onde" color={BLUE} fs={8.5} />
-      <Label x={296} y={212} text="des grains : les photons" color={PURPLE} fs={8.5} />
-      <Tag x={200} y={234} text="les deux à la fois : la dualité onde-corpuscule" color={GREEN} fs={8} />
+      <Label x={104} y={212} text="une onde" color={BLUE} fs={9.2} />
+      <Label x={296} y={212} text="des grains : les photons" color={PURPLE} fs={9.2} />
+      <Tag x={200} y={234} text="les deux à la fois : la dualité onde-corpuscule" color={GREEN} fs={9.2} />
     </g>
   );
 };
@@ -574,13 +574,13 @@ export const PhotoelectricStage: React.FC<StageProps<PhotoState>> = ({ state, in
   const bench = (
     <g>
       {lampOn && lamp && <Beam color={HUE[lamp]} blocked={lamp === 'uv' && glass} op={beamOp} t={t} />}
-      {lamp === 'blanche' && state.intense && lampOn && <Tag x={150} y={112} text="beaucoup de lumière" color={AMBER} fs={7.5} />}
+      {lamp === 'blanche' && state.intense && lampOn && <Tag x={146} y={122} text="beaucoup de lumière" color={AMBER} fs={9.2} />}
       <LampBox on={lampOn} color={lamp ? HUE[lamp] : '#64748B'} />
-      <Label x={47} y={94} text={lampLabel} color={lamp === 'uv' ? PURPLE : INK} fs={7.5} />
+      <Label x={51} y={94} text={lampLabel} color={lamp === 'uv' ? PURPLE : INK} fs={8.8} />
       {glass && (
         <g>
           <rect x={116} y={50} width={7} height={52} rx={1.5} fill="#BAE6FD" opacity={0.9} stroke="#0EA5E9" strokeWidth={1} />
-          <Label x={120} y={114} text="verre" color={SKY} fs={7.5} />
+          <Label x={120} y={114} text="verre" color={SKY} fs={9.2} />
         </g>
       )}
       <g opacity={groupOp}>
@@ -589,21 +589,21 @@ export const PhotoelectricStage: React.FC<StageProps<PhotoState>> = ({ state, in
           <Electron key={el.k} x={el.x} y={el.y} r={4.2} op={el.op} />
         ))}
       </g>
-      <Label x={256} y={106} text="plaque de zinc" color={MUTED} fs={7.5} anchor="start" />
+      <Label x={256} y={106} text="plaque de zinc" color={MUTED} fs={9.2} anchor="start" />
       {state.names && (
         <g className="sp2-fade">
-          <Label x={210} y={84} text="électrons en trop" color={BLUE} fs={7.5} />
-          <Label x={166} y={200} text="électroscope" color={MUTED} fs={7.5} anchor="end" />
-          <Label x={254} y={204} text="feuilles" color={AMBER} fs={7.5} anchor="start" />
+          <Label x={210} y={84} text="électrons en trop" color={BLUE} fs={9.2} />
+          <Label x={166} y={200} text="électroscope" color={MUTED} fs={9.2} anchor="end" />
+          <Label x={254} y={204} text="feuilles" color={AMBER} fs={9.2} anchor="start" />
         </g>
       )}
       {state.def && (
         <g className="sp2-fade">
-          <Label x={300} y={76} text="photoélectrons" color={BLUE} fs={8} />
-          <Tag x={322} y={156} text="effet photoélectrique" color={PURPLE} fs={8.5} />
+          <Label x={300} y={76} text="photoélectrons" color={BLUE} fs={9.2} />
+          <Tag x={322} y={156} text="effet photoélectrique" color={PURPLE} fs={9.2} />
         </g>
       )}
-      {!effect && lampOn && !isLab && <Tag x={322} y={156} text="les feuilles ne bougent pas" color={RED} fs={7.5} />}
+      {!effect && lampOn && !isLab && <Tag x={322} y={156} text="les feuilles ne bougent pas" color={RED} fs={9.2} />}
     </g>
   );
 

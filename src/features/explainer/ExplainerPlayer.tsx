@@ -469,6 +469,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
 
         {/* Bas de l'écran : manipulation, sous-titres, grand bouton jaune */}
         <div className="relative z-10 px-4 pb-[calc(env(safe-area-inset-bottom)_+_16px)] pt-2 landscape:absolute landscape:inset-x-0 landscape:bottom-0 landscape:bg-gradient-to-t landscape:from-slate-950/85 landscape:via-slate-950/45 landscape:to-transparent landscape:pt-14">
+          {/* Téléphone debout : un voile sombre derrière les sous-titres blancs (illisibles sur un décor clair) */}
+          <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-10 bottom-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/75 via-70% to-transparent landscape:hidden" />
           <div ref={setControlsHost} className="mx-auto mb-3 w-full max-w-md empty:hidden landscape:fixed landscape:right-4 landscape:top-1/2 landscape:mb-0 landscape:w-[310px] landscape:-translate-y-1/2" />
           <div className="mx-auto flex w-full max-w-3xl flex-col gap-3 landscape:flex-row landscape:items-end landscape:gap-5">
             <div className="flex min-h-[84px] flex-1 items-end justify-center landscape:min-h-[60px]">
@@ -488,7 +490,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
           </RoundButton>
           {/* Barre de la mini-leçon : dorée avec le badge « COMBO ×N » dès 3 bonnes réponses d'affilée */}
           {!still && (
-            <div className="mx-3 flex min-w-0 flex-1 items-center gap-2">
+            // Écran couché : le titre du dessin est à cette hauteur, la barre ne revient que pendant les questions
+            <div className={`mx-3 flex min-w-0 flex-1 items-center gap-2 ${quiz ? '' : 'landscape:invisible'}`}>
               <LessonProgressBar onDark done={pos + (quiz && quizAnswered ? 1 : 0)} total={order.length} combo={streak} />
             </div>
           )}
@@ -543,7 +546,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
       )}
 
       {/* Calculatrice KONAN, dans le lecteur (donc visible en plein écran), par-dessus le dessin et les questions */}
-      {started && !still && rootEl && <KonanCalculatorDrawer questionContext={calcContext} portalContainer={rootEl} />}
+      {started && !still && rootEl && <KonanCalculatorDrawer questionContext={calcContext} portalContainer={rootEl} tabTopClass="top-[42%] portrait:top-[calc(env(safe-area-inset-top)_+_94px)]" />}
 
       <LessonFxStyles />
       <style>{`

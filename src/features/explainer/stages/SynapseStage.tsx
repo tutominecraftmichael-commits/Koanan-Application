@@ -349,26 +349,26 @@ const Trace: React.FC<{ tau: number; neuron: boolean; inhib: boolean; op: number
   return (
     <g>
       <rect x={6} y={219} width={388} height={78} rx={10} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
-      <text x={58} y={228.5} fontSize={6.3} fontWeight={900} fill={MUTED}>
+      <text x={58} y={228.5} fontSize={9.3} fontWeight={900} fill={MUTED}>
         potentiel de la membrane postsynaptique (mV)
       </text>
       <line x1={54} y1={231} x2={54} y2={293} stroke="#94A3B8" strokeWidth={1} />
       <line x1={54} y1={GY(-50)} x2={388} y2={GY(-50)} stroke="#94A3B8" strokeWidth={0.9} strokeDasharray="3 3" />
-      <text x={386} y={GY(-50) - 2.5} fontSize={6} fontWeight={900} fill={MUTED} textAnchor="end">
+      <text x={386} y={GY(-50) - 2.5} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="end">
         seuil
       </text>
-      <text x={50} y={GY(top) + 2} fontSize={6} fontWeight={900} fill={MUTED} textAnchor="end">
+      <text x={50} y={GY(top) + 2} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="end">
         {top > 0 ? `+${top}` : `−${-top}`}
       </text>
-      <text x={50} y={GY(-70) + 2} fontSize={6} fontWeight={900} fill={MUTED} textAnchor="end">
+      <text x={50} y={GY(-70) + 2} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="end">
         −70
       </text>
       <g opacity={op}>
         <polyline points={pts.join(' ')} fill="none" stroke={col} strokeWidth={1.8} strokeLinejoin="round" strokeLinecap="round" />
         <circle cx={GX(tau)} cy={GY(v)} r={2.6} fill={col} stroke="#FFFFFF" strokeWidth={0.8} />
-        {!neuron && tau > 9.6 && <Label x={GX(9.6) + 8} y={GY(22)} text="potentiel d’action" color={RED} fs={6.5} anchor="start" />}
-        {neuron && !inhib && tau > 8.6 && <Label x={GX(10.1)} y={GY(-57) + 15} text="PPSE" color={RED} fs={7} />}
-        {inhib && tau > 8.6 && <Label x={GX(10.1)} y={GY(-80) - 6} text="PPSI" color={PURPLE} fs={7} />}
+        {!neuron && tau > 9.6 && <Label x={GX(9.6) + 8} y={GY(22)} text="potentiel d’action" color={RED} fs={9.3} anchor="start" />}
+        {neuron && !inhib && tau > 8.6 && <Label x={GX(10.1)} y={GY(-57) + 15} text="PPSE" color={RED} fs={9.3} />}
+        {inhib && tau > 8.6 && <Label x={GX(10.1)} y={GY(-80) - 6} text="PPSI" color={PURPLE} fs={9.3} />}
       </g>
     </g>
   );
@@ -378,7 +378,7 @@ const Trace: React.FC<{ tau: number; neuron: boolean; inhib: boolean; op: number
 
 const Legend: React.FC<{ neuron: boolean; inhib: boolean }> = ({ neuron, inhib }) => {
   const txt = (y: number, s: string) => (
-    <text x={21} y={y + 2.2} fontSize={6.5} fontWeight={900} fill={INK}>
+    <text x={21} y={y + 2.2} fontSize={8.1} fontWeight={900} fill={INK}>
       {s}
     </text>
   );
@@ -397,7 +397,7 @@ const Legend: React.FC<{ neuron: boolean; inhib: boolean }> = ({ neuron, inhib }
         <g>
           <AchGlyph x={13.4} y={73} />
           {txt(73, 'acétylcholine')}
-          <text x={21} y={83} fontSize={5.8} fontWeight={800} fill={MUTED}>
+          <text x={21} y={83} fontSize={8} fontWeight={800} fill={MUTED}>
             = <tspan fill={BLUE}>choline</tspan> + <tspan fill={AMBER}>acétate</tspan>
           </text>
           <Enzyme x={14} y={93.5} mouth={0.9} r={3.6} />
@@ -410,7 +410,7 @@ const Legend: React.FC<{ neuron: boolean; inhib: boolean }> = ({ neuron, inhib }
 
 const Frise: React.FC<{ cur: number; done: number }> = ({ cur, done }) => (
   <g>
-    <text x={380} y={51} fontSize={6} fontWeight={900} fill={MUTED} textAnchor="middle">
+    <text x={380} y={51} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="middle">
       étapes
     </text>
     {STEPS.map((_, k) => {
@@ -420,7 +420,7 @@ const Frise: React.FC<{ cur: number; done: number }> = ({ cur, done }) => (
       return (
         <g key={k}>
           <circle cx={380} cy={y} r={5.2} fill={isCur ? BLUE : isDone ? '#DBEAFE' : '#FFFFFF'} stroke={isCur || isDone ? BLUE : '#CBD5E1'} strokeWidth={1} />
-          <text x={380} y={y + 2.2} fontSize={6} fontWeight={900} fill={isCur ? '#FFFFFF' : isDone ? BLUE : MUTED} textAnchor="middle">
+          <text x={380} y={y + 2.2} fontSize={8.8} fontWeight={900} fill={isCur ? '#FFFFFF' : isDone ? BLUE : MUTED} textAnchor="middle">
             {k + 1}
           </text>
         </g>
@@ -468,14 +468,14 @@ const Synapse: React.FC<{
   let tag: React.ReactNode = null;
   if (!marks && !ions) {
     if (step === 0 && gOp > 0) tag = <Tag x={262} y={Math.max(54, Math.min(72, gy))} text="influx nerveux" color={RED} fs={9} />;
-    else if (step === 1) tag = <Tag x={340} y={166} text="Ca²⁺ entre" color={GREEN} fs={9} />;
-    else if (step === 2) tag = <Tag x={340} y={166} text="exocytose" color={BLUE} fs={9} />;
+    else if (step === 1) tag = <Tag x={340} y={166} text="Ca²⁺ entre" color={GREEN} fs={9.2} />;
+    else if (step === 2) tag = <Tag x={340} y={166} text="exocytose" color={BLUE} fs={9.2} />;
     else if (step === 3) tag = <Tag x={340} y={166} text="fixation" color={BLUE} fs={9} />;
-    else if (step === 4) tag = <Tag x={340} y={166} text={inhib ? 'Cl⁻ entre' : 'Na⁺ entre'} color={ionCol} fs={9} />;
+    else if (step === 4) tag = <Tag x={340} y={166} text={inhib ? 'Cl⁻ entre' : 'Na⁺ entre'} color={ionCol} fs={9.2} />;
     else if (step === 5)
-      tag = <Tag x={200} y={208} text={neuron ? (inhib ? 'hyperpolarisation : PPSI' : 'dépolarisation : PPSE') : 'potentiel d’action musculaire'} color={inhib ? PURPLE : RED} fs={8.5} />;
-    else if (step === 6 && !neuron) tag = <Tag x={340} y={166} text="hydrolyse" color={PURPLE} fs={9} />;
-    else if (step === 7 && !neuron) tag = <Tag x={340} y={166} text="recapture" color={BLUE} fs={9} />;
+      tag = <Tag x={200} y={208} text={neuron ? (inhib ? 'hyperpolarisation : PPSI' : 'dépolarisation : PPSE') : 'potentiel d’action musculaire'} color={inhib ? PURPLE : RED} fs={9.2} />;
+    else if (step === 6 && !neuron) tag = <Tag x={340} y={166} text="hydrolyse" color={PURPLE} fs={9.2} />;
+    else if (step === 7 && !neuron) tag = <Tag x={340} y={166} text="recapture" color={BLUE} fs={9.2} />;
   }
 
   return (
@@ -566,21 +566,21 @@ const Synapse: React.FC<{
 
       {marks && (
         <g>
-          <Label x={224} y={56} text="axone" color={AMBER} fs={7.5} anchor="start" />
-          <Label x={312} y={86} text="bouton présynaptique" color={AMBER} fs={6.8} anchor="start" />
-          <Label x={312} y={112} text="vésicule synaptique" color={BLUE} fs={6.8} anchor="start" />
-          <Arrow x={311} y={110} dx={-20} dy={-3} color={BLUE} w={1.2} />
-          <Label x={312} y={166} text="fente synaptique" color={MUTED} fs={6.8} anchor="start" />
-          <Label x={200} y={197} text="récepteurs" color={ORANGE} fs={7} />
-          <Label x={200} y={210.5} text="élément postsynaptique : fibre musculaire" color={PINK} fs={7} />
+          <Label x={224} y={56} text="axone" color={AMBER} fs={9.2} anchor="start" />
+          <Label x={397} y={86} text="bouton présynaptique" color={AMBER} fs={9} anchor="end" />
+          <Label x={397} y={112} text="vésicule synaptique" color={BLUE} fs={9} anchor="end" />
+          <Arrow x={300} y={109} dx={-12} dy={-3} color={BLUE} w={1.2} />
+          <Label x={312} y={166} text="fente synaptique" color={MUTED} fs={9.3} anchor="start" />
+          <Label x={200} y={195} text="récepteurs" color={ORANGE} fs={8.8} />
+          <Label x={200} y={210.5} text="élément postsynaptique : fibre musculaire" color={PINK} fs={9.3} />
         </g>
       )}
       {ions && (
         <g>
-          <Label x={50} y={124} text="Ca²⁺ : entre" color={GREEN} fs={7.5} />
-          <Label x={50} y={136} text="dans le bouton" color={GREEN} fs={7.5} />
+          <Label x={50} y={124} text="Ca²⁺ : entre" color={GREEN} fs={8.4} />
+          <Label x={50} y={136} text="dans le bouton" color={GREEN} fs={8.4} />
           <Arrow x={78} y={133} dx={22} dy={11} color={GREEN} w={1.2} />
-          <Label x={200} y={208} text="Na⁺ : entre dans la fibre musculaire" color={ORANGE} fs={7.5} />
+          <Label x={200} y={208} text="Na⁺ : entre dans la fibre musculaire" color={ORANGE} fs={9.2} />
         </g>
       )}
       {tag}
@@ -597,7 +597,7 @@ const Panel: React.FC<{ x: number; y: number; name: string; sub: string; childre
     <text x={x + 93} y={y + 99} fontSize={9.5} fontWeight={900} fill={INK} textAnchor="middle">
       {name}
     </text>
-    <text x={x + 93} y={y + 111} fontSize={7} fontWeight={800} fill={MUTED} textAnchor="middle">
+    <text x={x + 93} y={y + 111} fontSize={9.3} fontWeight={800} fill={MUTED} textAnchor="middle">
       {sub}
     </text>
   </g>

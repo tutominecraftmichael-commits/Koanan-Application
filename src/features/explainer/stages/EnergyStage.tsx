@@ -61,7 +61,7 @@ const Bars: React.FC<{ ep: number; ec: number; em0: number; lost?: number; unit:
   return (
     <g>
       <rect x={BX - 8} y={50} width={394 - BX + 8} height={190} rx={12} fill="#F8FAFC" stroke="#CBD5E1" strokeWidth={1.2} />
-      <text x={BX - 1} y={66} fontSize={7} fontWeight={900} fill={MUTED}>
+      <text x={BX - 1} y={66} fontSize={9.3} fontWeight={900} fill={MUTED}>
         {`énergies (${unit})`}
       </text>
       <line x1={BX} y1={base - H} x2={388} y2={base - H} stroke="#CBD5E1" strokeWidth={1} strokeDasharray="3 3" />
@@ -73,10 +73,10 @@ const Bars: React.FC<{ ep: number; ec: number; em0: number; lost?: number; unit:
           <g key={name}>
             <rect x={bx} y={base - h(v)} width={w} height={h(v)} rx={3} fill={c} opacity={hi || !swap ? 0.9 : 0.45} />
             {hi && <rect x={bx - 3} y={base - H - 5} width={w + 6} height={H + 7} rx={4} fill="none" stroke={c} strokeWidth={1.4} strokeDasharray="3 2" />}
-            <text x={bx + w / 2} y={base + 12} fontSize={8} fontWeight={900} fill={c} textAnchor="middle">
+            <text x={bx + w / 2} y={base + 12} fontSize={9.2} fontWeight={900} fill={c} textAnchor="middle">
               {name}
             </text>
-            <text x={bx + w / 2} y={base - h(v) - 4} fontSize={7} fontWeight={900} fill={INK} textAnchor="middle">
+            <text x={bx + w / 2} y={base - h(v) - 4} fontSize={9.3} fontWeight={900} fill={INK} textAnchor="middle">
               {fmt(v, digits)}
             </text>
           </g>
@@ -123,7 +123,7 @@ const Cliff: React.FC<{ e: number; still?: boolean; quarter?: boolean; hold?: bo
       {[0, 60, 120, 180, 240].map((m) => (
         <g key={m}>
           <line x1={RULER - 4} y1={zy(m)} x2={RULER + 4} y2={zy(m)} stroke={MUTED} strokeWidth={1} />
-          <text x={RULER + 7} y={zy(m) + 3} fontSize={7} fontWeight={900} fill={MUTED}>
+          <text x={RULER + 7} y={zy(m) + 3} fontSize={9.3} fontWeight={900} fill={MUTED}>
             {`${m} m`}
           </text>
         </g>
@@ -131,7 +131,7 @@ const Cliff: React.FC<{ e: number; still?: boolean; quarter?: boolean; hold?: bo
       {quarter && (
         <g className="sp2-fade">
           <line x1={RX + 12} y1={zy(60)} x2={RULER - 4} y2={zy(60)} stroke={AMBER} strokeWidth={1.4} strokeDasharray="3 2" />
-          <Tag x={196} y={zy(60) + 3} text="H/4 = 60 m" color={AMBER} fs={7} />
+          <Tag x={196} y={zy(60) + 3} text="H/4 = 60 m" color={AMBER} fs={9.3} />
         </g>
       )}
       {/* le rocher */}
@@ -145,15 +145,15 @@ const Cliff: React.FC<{ e: number; still?: boolean; quarter?: boolean; hold?: bo
       {splash && <path d={`M${RX - 14} ${SEA - 2} l6 -12 l4 10 l4 -14 l4 14 l4 -10 l6 12`} fill="none" stroke="#FFFFFF" strokeWidth={2} />}
       {/* les lectures */}
       <rect x={158} y={58} width={88} height={32} rx={6} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1} />
-      <text x={164} y={71} fontSize={7.5} fontWeight={900} fill={BLUE}>
+      <text x={164} y={71} fontSize={9.2} fontWeight={900} fill={BLUE}>
         {`altitude : ${fmt(z, 0)} m`}
       </text>
-      <text x={164} y={84} fontSize={7.5} fontWeight={900} fill={ORANGE}>
+      <text x={164} y={84} fontSize={9.2} fontWeight={900} fill={ORANGE}>
         {`vitesse : ${fmt(v, 0)} m/s`}
       </text>
       {at60 && (
         <g className="sp2-pop">
-          <Tag x={190} y={zy(60) + 20} text="Ec = 540 kJ, v = 60 m/s" color={ORANGE} fs={7} />
+          <Tag x={190} y={zy(60) + 20} text="Ec = 540 kJ, v = 60 m/s" color={ORANGE} fs={9.3} />
         </g>
       )}
       <Bars ep={ep} ec={ec} em0={720} unit="kJ" swap={swap} />
@@ -231,13 +231,13 @@ const Pipe: React.FC<{ th: number; om: number; h0: number; friction?: boolean; f
       <rect x={6} y={50} width={246} height={190} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
       <polyline points={TRACK} fill="none" stroke={friction ? '#A16207' : '#64748B'} strokeWidth={friction ? 5 : 4} strokeLinecap="round" strokeDasharray={friction ? '2 2' : undefined} />
       <line x1={14} y1={yBall(h0)} x2={244} y2={yBall(h0)} stroke={GREEN} strokeWidth={1} strokeDasharray="4 3" />
-      <text x={CX} y={yBall(h0) - 4} fontSize={7} fontWeight={900} fill={GREEN} textAnchor="middle">
+      <text x={CX} y={yBall(h0) - 4} fontSize={8.9} fontWeight={900} fill={GREEN} textAnchor="middle">
         {`hauteur de départ : ${fmt(h0, 1)} m`}
       </text>
       {maxH !== undefined && maxH < h0 - 0.05 && (
         <g>
           <line x1={14} y1={yBall(maxH)} x2={244} y2={yBall(maxH)} stroke={RED} strokeWidth={1} strokeDasharray="2 3" />
-          <text x={CX} y={yBall(maxH) + 10} fontSize={7} fontWeight={900} fill={RED} textAnchor="middle">
+          <text x={CX} y={yBall(maxH) + 10} fontSize={9.3} fontWeight={900} fill={RED} textAnchor="middle">
             de moins en moins haut
           </text>
         </g>
@@ -247,7 +247,7 @@ const Pipe: React.FC<{ th: number; om: number; h0: number; friction?: boolean; f
         <g className="sp2-fade">
           <line x1={bx} y1={by} x2={bx} y2={by + 28} stroke={BLUE} strokeWidth={2.4} />
           <path d={`M${bx - 4} ${by + 23} L${bx} ${by + 31} L${bx + 4} ${by + 23} Z`} fill={BLUE} />
-          <text x={bx + 6} y={by + 31} fontSize={8.5} fontWeight={900} fill={BLUE}>
+          <text x={bx + 6} y={by + 31} fontSize={9.2} fontWeight={900} fill={BLUE}>
             P
           </text>
           <line x1={bx} y1={by} x2={bx + rx * 28} y2={by + ry * 28} stroke={PURPLE} strokeWidth={2.4} />
@@ -255,7 +255,7 @@ const Pipe: React.FC<{ th: number; om: number; h0: number; friction?: boolean; f
             d={`M${bx + rx * 31} ${by + ry * 31} L${bx + rx * 23 - ry * 4} ${by + ry * 23 + rx * 4} L${bx + rx * 23 + ry * 4} ${by + ry * 23 - rx * 4} Z`}
             fill={PURPLE}
           />
-          <text x={bx + rx * 36 + 4} y={by + ry * 36 + 3} fontSize={8.5} fontWeight={900} fill={PURPLE}>
+          <text x={bx + rx * 36 + 4} y={by + ry * 36 + 3} fontSize={9.2} fontWeight={900} fill={PURPLE}>
             R
           </text>
           {/* le déplacement, et l'angle droit entre R et lui */}
@@ -265,7 +265,7 @@ const Pipe: React.FC<{ th: number; om: number; h0: number; friction?: boolean; f
       )}
       {same && (
         <g className="sp2-fade">
-          <Tag x={Math.min(212, CX + RB * Math.sin(thOfH(h0)) - 12)} y={yBall(h0) - 16} text="même hauteur !" color={GREEN} fs={7} />
+          <Tag x={Math.min(212, CX + RB * Math.sin(thOfH(h0)) - 12)} y={yBall(h0) - 27} text="même hauteur !" color={GREEN} fs={8.9} />
         </g>
       )}
     </g>

@@ -113,7 +113,7 @@ export const Multimeter = React.memo(function Multimeter({ x, y, scale = 1, read
       <rect x={12} y={13} width={66} height={31} rx={4} fill="#0D1117" />
       <rect x={14.5} y={15.5} width={61} height={26} rx={2.5} fill="url(#el-lcd)" />
       <rect x={14.5} y={15.5} width={61} height={4} rx={2} fill="#FFFFFF" opacity={0.18} />
-      <text x={17} y={21.4} fontSize={3.6} fontWeight={700} fill="#3B4A2C" opacity={0.75}>DC</text>
+      <text x={17} y={21.4} fontSize={5.4} fontWeight={700} fill="#3B4A2C" opacity={0.75}>DC</text>
       <SevenSeg text={reading} digits={4} x={18} y={22} size={15.5} on="#1E2618" off="rgba(30,38,24,0.07)" />
       <text x={73} y={39} fontSize={unit === 'mA' ? 5.6 : 6.6} fontWeight={800} fill="#1E2618" textAnchor="end">{unit}</text>
       {/* sélecteur rotatif */}
@@ -179,7 +179,7 @@ export const Generator = React.memo(function Generator({ x, y, volts, glow, knob
       <rect x={1.5} y={1.5} width={127} height={4} rx={2} fill="#FFFFFF" opacity={0.6} />
       <rect x={6} y={8} width={118} height={106} rx={6} fill="url(#el-panel)" />
       <text x={12} y={19} fontSize={6.6} fontWeight={800} fill="#F1F5F9" letterSpacing={0.3}>GÉNÉRATEUR</text>
-      <text x={12} y={26.5} fontSize={5} fontWeight={600} fill="#94A3B8">0 – 12 V ⎓</text>
+      <text x={12} y={26.5} fontSize={5.6} fontWeight={600} fill="#94A3B8">0 – 12 V ⎓</text>
       <circle cx={113} cy={16} r={2.6} fill="#4ADE80" />
       <circle cx={113} cy={16} r={5} fill="#4ADE80" opacity={0.25} />
       {/* afficheur à LED rouges */}
@@ -219,7 +219,7 @@ export const Generator = React.memo(function Generator({ x, y, volts, glow, knob
         { p: GENERATOR.minus, fill: 'url(#el-black)', sign: '−' },
       ].map(({ p, fill, sign }) => (
         <g key={sign}>
-          <text x={p.x} y={p.y - 12} fontSize={9} fontWeight={800} fill={sign === '+' ? '#F87171' : '#CBD5E1'} textAnchor="middle">{sign}</text>
+          <text x={p.x} y={p.y - 12} fontSize={9.2} fontWeight={800} fill={sign === '+' ? '#F87171' : '#CBD5E1'} textAnchor="middle">{sign}</text>
           <circle cx={p.x} cy={p.y} r={8} fill={fill} stroke="#000" strokeWidth={0.6} />
           <circle cx={p.x} cy={p.y} r={3} fill="#0A0A0A" />
         </g>
@@ -261,7 +261,7 @@ export const ResistorBoard = React.memo(function ResistorBoard({ x, y, glow }: R
       <g key={i}>
         <circle cx={p.x} cy={p.y} r={6.4} fill="url(#el-metal)" stroke="#475569" strokeWidth={0.6} />
         <line x1={p.x - 3.4} y1={p.y} x2={p.x + 3.4} y2={p.y} stroke="#475569" strokeWidth={1.1} />
-        <text x={p.x} y={11.5} fontSize={7.5} fontWeight={800} fill="#1E293B" textAnchor="middle">{i === 0 ? 'A' : 'B'}</text>
+        <text x={p.x} y={11.5} fontSize={9.2} fontWeight={800} fill="#1E293B" textAnchor="middle">{i === 0 ? 'A' : 'B'}</text>
       </g>
     ))}
   </g>

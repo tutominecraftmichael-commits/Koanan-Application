@@ -120,7 +120,7 @@ const FULL = curvePath(T0, T1);
 const Letter: React.FC<{ x: number; y: number; l: string }> = ({ x, y, l }) => (
   <g>
     <circle cx={x} cy={y} r={5.6} fill="#FFFFFF" stroke={INK} strokeWidth={0.9} />
-    <text x={x} y={y + 2.7} fontSize={7.5} fontWeight={900} fill={INK} textAnchor="middle">
+    <text x={x} y={y + 2.7} fontSize={7.6} fontWeight={900} fill={INK} textAnchor="middle">
       {l}
     </text>
   </g>
@@ -151,14 +151,14 @@ const Curve: React.FC<{ t: number; focus: PhaseKey | 'all'; op: number }> = ({ t
         [0, '0'],
         [V_REST, '−70'],
       ].map(([v, s]) => (
-        <text key={s} x={48} y={GY(v as number) + 2.5} fontSize={6.5} fontWeight={800} fill={MUTED} textAnchor="end">
+        <text key={s} x={48} y={GY(v as number) + 2.5} fontSize={9.3} fontWeight={800} fill={MUTED} textAnchor="end">
           {s}
         </text>
       ))}
-      <text x={58} y={55} fontSize={6} fontWeight={900} fill={MUTED}>
+      <text x={58} y={62} fontSize={9.2} fontWeight={900} fill={MUTED}>
         potentiel (mV)
       </text>
-      <text x={386} y={140} fontSize={6} fontWeight={900} fill={MUTED} textAnchor="end">
+      <text x={386} y={140} fontSize={7.6} fontWeight={900} fill={MUTED} textAnchor="end">
         temps (ms)
       </text>
       <path d={FULL} fill="none" stroke="#CBD5E1" strokeWidth={1.6} />
@@ -172,7 +172,7 @@ const Curve: React.FC<{ t: number; focus: PhaseKey | 'all'; op: number }> = ({ t
           TAGS.map((g) =>
             t > SEGS.find((s) => s.key === g.key)!.a + 0.05 ? (
               <g key={g.key} className="sp2-fade">
-                <Tag x={g.x} y={g.y} text={g.text} color={SEG_COL[g.key]} fs={6} />
+                <Tag x={g.x} y={g.y} text={g.text} color={SEG_COL[g.key]} fs={9.2} />
               </g>
             ) : null,
           )}
@@ -263,19 +263,19 @@ const Membrane: React.FC<{ t: number; e: number; glow?: boolean }> = ({ t, e, gl
           <line x1={x} y1={189} x2={x} y2={199} stroke="#FBBF24" strokeWidth={0.8} />
         </g>
       ))}
-      <text x={36} y={168} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={36} y={168} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
         extérieur
       </text>
-      <text x={36} y={178} fontSize={6} fontWeight={900} fill={ORANGE} textAnchor="middle">
+      <text x={36} y={178} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="middle">
         ● Na⁺
       </text>
-      <text x={36} y={197} fontSize={6.5} fontWeight={900} fill={AMBER} textAnchor="middle">
+      <text x={36} y={197} fontSize={9.3} fontWeight={900} fill={AMBER} textAnchor="middle">
         membrane
       </text>
-      <text x={36} y={222} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={36} y={222} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
         intérieur
       </text>
-      <text x={36} y={232} fontSize={6} fontWeight={900} fill={PURPLE} textAnchor="middle">
+      <text x={36} y={232} fontSize={9.2} fontWeight={900} fill={PURPLE} textAnchor="middle">
         ● K⁺
       </text>
       {/* charges des deux faces */}
@@ -300,7 +300,7 @@ const Membrane: React.FC<{ t: number; e: number; glow?: boolean }> = ({ t, e, gl
       <Channel x={NA_X} o={o1} color={ORANGE} light="#FFEDD5" />
       <Channel x={K_X} o={o2} color={PURPLE} light="#EDE9FE" />
       <rect x={PUMP_X - 15} y={179} width={30} height={30} rx={10} fill={pump ? '#BBF7D0' : '#ECFDF5'} stroke={GREEN} strokeWidth={pump ? 1.8 : 1.1} />
-      <text x={PUMP_X} y={196.5} fontSize={6} fontWeight={900} fill={GREEN} textAnchor="middle">
+      <text x={PUMP_X} y={196.5} fontSize={8.4} fontWeight={900} fill={GREEN} textAnchor="middle">
         pompe
       </text>
       {o1 > 0.4 && (
@@ -322,19 +322,19 @@ const Membrane: React.FC<{ t: number; e: number; glow?: boolean }> = ({ t, e, gl
         </g>
       )}
       {/* état des canaux */}
-      <text x={NA_X} y={243} fontSize={6} fontWeight={900} fill={ORANGE} textAnchor="middle">
+      <text x={NA_X} y={243} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="middle">
         {`canal Na⁺ ${o1 > 0.4 ? 'ouvert' : 'fermé'}`}
       </text>
-      <text x={K_X} y={243} fontSize={6} fontWeight={900} fill={PURPLE} textAnchor="middle">
+      <text x={K_X} y={243} fontSize={9.2} fontWeight={900} fill={PURPLE} textAnchor="middle">
         {`canal K⁺ ${o2 > 0.4 ? 'ouvert' : 'fermé'}`}
       </text>
-      <text x={PUMP_X} y={243} fontSize={6} fontWeight={900} fill={GREEN} textAnchor="middle">
-        {pump ? 'pompe Na⁺/K⁺ : ATP → ADP + Pi' : 'pompe Na⁺/K⁺'}
+      <text x={PUMP_X} y={243} fontSize={9.2} fontWeight={900} fill={GREEN} textAnchor="middle">
+        {pump ? 'ATP → ADP + Pi' : 'pompe Na⁺/K⁺'}
       </text>
       {glow && inv && (
         <g className="sp2-fade">
-          <Label x={300} y={168} text="face externe : −" color={BLUE} fs={6.5} />
-          <Label x={300} y={223} text="face interne : +" color={RED} fs={6.5} />
+          <Label x={300} y={168} text="face externe : −" color={BLUE} fs={9.3} />
+          <Label x={300} y={223} text="face interne : +" color={RED} fs={9.3} />
         </g>
       )}
     </g>
@@ -387,7 +387,7 @@ const Bench: React.FC<{ tau: number; insert: 'no' | 'go' | 'yes'; stim: boolean;
       <rect x={6} y={46} width={388} height={202} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
       {/* stimulateur */}
       <rect x={12} y={54} width={84} height={38} rx={7} fill={flash ? '#FEF3C7' : '#F8FAFC'} stroke={flash ? AMBER : '#94A3B8'} strokeWidth={1.2} />
-      <text x={54} y={68} fontSize={7} fontWeight={900} fill={INK} textAnchor="middle">
+      <text x={54} y={68} fontSize={9.3} fontWeight={900} fill={INK} textAnchor="middle">
         stimulateur
       </text>
       <circle cx={30} cy={80} r={5} fill="#E2E8F0" stroke="#64748B" strokeWidth={1} />
@@ -411,7 +411,7 @@ const Bench: React.FC<{ tau: number; insert: 'no' | 'go' | 'yes'; stim: boolean;
       {(di ? [0] : [0, V_REST]).map((v) => (
         <g key={v}>
           <line x1={182} y1={SCY(v)} x2={194} y2={SCY(v)} stroke="#64748B" strokeWidth={0.9} />
-          <text x={180} y={SCY(v) + 2.2} fontSize={6} fontWeight={900} fill={MUTED} textAnchor="end">
+          <text x={180} y={SCY(v) + 2.2} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="end">
             {v === 0 ? '0 mV' : '−70 mV'}
           </text>
         </g>
@@ -421,17 +421,17 @@ const Bench: React.FC<{ tau: number; insert: 'no' | 'go' | 'yes'; stim: boolean;
         <circle cx={SCX(end)} cy={SCY(screenV(end, s))} r={4.5} fill="#4ADE80" opacity={0.3} />
         <circle cx={SCX(end)} cy={SCY(screenV(end, s))} r={2.2} fill="#DCFCE7" />
         {di && tau > tPass(R_DI[0]) + 0.45 && (
-          <text x={SCX(tPass(R_DI[0]) + 0.45)} y={SCY(26) - 3} fontSize={5.5} fontWeight={900} fill="#BBF7D0" textAnchor="middle">
+          <text x={SCX(tPass(R_DI[0]) + 0.45)} y={SCY(26) - 3} fontSize={8} fontWeight={900} fill="#BBF7D0" textAnchor="middle">
             sous R1
           </text>
         )}
         {di && tau > tPass(R_DI[1]) + 0.45 && (
-          <text x={SCX(tPass(R_DI[1]) + 0.45)} y={SCY(-26) + 8} fontSize={5.5} fontWeight={900} fill="#BBF7D0" textAnchor="middle">
+          <text x={SCX(tPass(R_DI[1]) + 0.45)} y={SCY(-26) + 8} fontSize={9.2} fontWeight={900} fill="#BBF7D0" textAnchor="middle">
             sous R2
           </text>
         )}
       </g>
-      <text x={214} y={151} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={214} y={151} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
         oscilloscope
       </text>
       {/* liquide et axone */}
@@ -444,13 +444,13 @@ const Bench: React.FC<{ tau: number; insert: 'no' | 'go' | 'yes'; stim: boolean;
         const iv = invAt(x);
         return (
           <g key={x}>
-            <text x={x} y={184} fontSize={8} fontWeight={900} fill={iv ? BLUE : RED} textAnchor="middle">
+            <text x={x} y={184} fontSize={9.2} fontWeight={900} fill={iv ? BLUE : RED} textAnchor="middle">
               {iv ? '−' : '+'}
             </text>
-            <text x={x} y={222} fontSize={8} fontWeight={900} fill={iv ? BLUE : RED} textAnchor="middle">
+            <text x={x} y={222} fontSize={9.2} fontWeight={900} fill={iv ? BLUE : RED} textAnchor="middle">
               {iv ? '−' : '+'}
             </text>
-            <text x={x} y={202} fontSize={8} fontWeight={900} fill={iv ? RED : BLUE} textAnchor="middle">
+            <text x={x} y={202} fontSize={9.2} fontWeight={900} fill={iv ? RED : BLUE} textAnchor="middle">
               {iv ? '+' : '−'}
             </text>
           </g>
@@ -458,7 +458,7 @@ const Bench: React.FC<{ tau: number; insert: 'no' | 'go' | 'yes'; stim: boolean;
       })}
       {stim && front > 40 && front < 380 && (
         <g>
-          <Tag x={Math.min(350, Math.max(50, front - 30))} y={238} text="influx nerveux →" color={RED} fs={6.5} />
+          <Tag x={Math.min(350, Math.max(50, front - 30))} y={238} text="influx nerveux →" color={RED} fs={9.3} />
         </g>
       )}
       {flash && <path d="M54 172 L57 178 L63 179 L58 183 L60 189 L54 186 L48 189 L50 183 L45 179 L51 178 Z" fill="#FACC15" stroke={AMBER} strokeWidth={0.8} />}
@@ -470,7 +470,7 @@ const Bench: React.FC<{ tau: number; insert: 'no' | 'go' | 'yes'; stim: boolean;
           <g key={x}>
             <line x1={x} y1={142} x2={x} y2={tip} stroke="#334155" strokeWidth={1.2} />
             <circle cx={x} cy={tip} r={1.8} fill={INK} />
-            <text x={x + 4} y={164} fontSize={6.5} fontWeight={900} fill={BLUE}>
+            <text x={x + 4} y={164} fontSize={9.3} fontWeight={900} fill={BLUE}>
               {k === 0 ? 'R1' : 'R2'}
             </text>
           </g>
@@ -478,13 +478,13 @@ const Bench: React.FC<{ tau: number; insert: 'no' | 'go' | 'yes'; stim: boolean;
       })}
       {marks && (
         <g className="sp2-fade">
-          <Label x={54} y={112} text="électrodes excitatrices" color={AMBER} fs={6.5} />
-          <Label x={278} y={168} text="électrodes réceptrices" color={BLUE} fs={6.5} anchor="end" />
-          <Label x={140} y={238} text="axone, dans un liquide physiologique" color={MUTED} fs={6.5} />
+          <Label x={54} y={112} text="électrodes excitatrices" color={AMBER} fs={8.9} />
+          <Label x={278} y={168} text="électrodes réceptrices" color={BLUE} fs={9.3} anchor="end" />
+          <Label x={140} y={238} text="axone, dans un liquide physiologique" color={MUTED} fs={9.3} />
         </g>
       )}
       {!marks && !stim && (
-        <text x={200} y={239} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+        <text x={200} y={239} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
           {insert === 'no' ? 'R1 et R2 à la surface' : 'R2 enfoncée dans l’axone, R1 à la surface'}
         </text>
       )}

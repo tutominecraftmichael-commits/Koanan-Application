@@ -178,7 +178,7 @@ const Graph: React.FC<{
       {yTicks.map(([f, l]) => (
         <g key={l}>
           <line x1={GX0 - 3} y1={gy(f)} x2={GX0} y2={gy(f)} stroke={MUTED} strokeWidth={1} />
-          <text x={GX0 - 5} y={gy(f) + 3} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="end">
+          <text x={GX0 - 5} y={gy(f) + 3} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="end">
             {l}
           </text>
         </g>
@@ -186,17 +186,17 @@ const Graph: React.FC<{
       {xTicks.map(([v, l]) => (
         <g key={l}>
           <line x1={gx(v)} y1={GY0} x2={gx(v)} y2={GY0 + 3} stroke={MUTED} strokeWidth={1} />
-          <text x={gx(v)} y={GY0 + 12} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="middle">
+          <text x={gx(v)} y={GY0 + 12} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
             {l}
           </text>
         </g>
       ))}
       <line x1={GX0} y1={GY0} x2={GX1 + 2} y2={GY0} stroke={INK} strokeWidth={1.4} />
       <line x1={GX0} y1={GY0} x2={GX0} y2={GTOP - 10} stroke={INK} strokeWidth={1.4} />
-      <text x={GX0 + 6} y={GTOP - 6} fontSize={8} fontWeight={900} fill={INK}>
+      <text x={GX0 + 6} y={GTOP - 6} fontSize={9.2} fontWeight={900} fill={INK}>
         N
       </text>
-      <text x={unit === 'T' ? GX1 + 3 : GX1 - 2} y={unit === 'T' ? GY0 + 3 : GY0 - 5} fontSize={8} fontWeight={900} fill={INK} textAnchor={unit === 'T' ? 'start' : 'end'}>
+      <text x={unit === 'T' ? GX1 + 3 : GX1 - 2} y={unit === 'T' ? GY0 + 3 : GY0 - 5} fontSize={9.2} fontWeight={900} fill={INK} textAnchor={unit === 'T' ? 'start' : 'end'}>
         {unit === 'T' ? 't' : 't (min)'}
       </text>
       {curve && <polyline points={theo.join(' ')} fill="none" stroke={PURPLE} strokeWidth={1.6} strokeDasharray="4 3" className="sp2-fade" />}
@@ -208,7 +208,7 @@ const Graph: React.FC<{
             <line x1={gx(k * per)} y1={GY0} x2={gx(k * per)} y2={gy(f)} stroke={AMBER} strokeWidth={1.3} strokeDasharray="3 3" />
             <line x1={GX0} y1={gy(f)} x2={gx(k * per)} y2={gy(f)} stroke={AMBER} strokeWidth={1.3} strokeDasharray="3 3" />
             <circle cx={gx(k * per)} cy={gy(f)} r={3.2} fill={AMBER} />
-            <Tag x={gx(k * per) + 26} y={gy(f) - 9} text={markNames[k - 1]} color={AMBER} fs={7} />
+            <Tag x={gx(k * per) + 26} y={gy(f) - 9} text={markNames[k - 1]} color={AMBER} fs={9.3} />
           </g>
         );
       })}
@@ -284,7 +284,7 @@ const sxOf = (lg: number) => SX0 + ((SX1 - SX0) * lg) / 16;
 const ScaleView: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => (
   <g>
     <rect x={10} y={52} width={380} height={186} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
-    <Label x={200} y={68} text="demi-vie (échelle : chaque graduation = 1 000 fois plus)" color={MUTED} fs={7.5} />
+    <Label x={200} y={68} text="demi-vie (échelle : chaque graduation = 1 000 fois plus)" color={MUTED} fs={9.2} />
     {[0, 3, 6, 9, 12, 15].map((k) => (
       <line key={k} x1={sxOf(k)} y1={80} x2={sxOf(k)} y2={206} stroke="#E2E8F0" strokeWidth={1} />
     ))}
@@ -294,12 +294,12 @@ const ScaleView: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => (
       const x1 = SX0 + (sxOf(row.logMin) - SX0) * g;
       return (
         <g key={row.name}>
-          <text x={SX0 - 6} y={y + 4} fontSize={8} fontWeight={900} fill={INK} textAnchor="end">
+          <text x={SX0 - 6} y={y + 4} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="end">
             {row.name}
           </text>
           <rect x={SX0} y={y - 5} width={Math.max(2, x1 - SX0)} height={10} rx={5} fill={row.c} opacity={0.85} />
           {g > 0.95 && (
-            <text x={Math.min(x1 + 5, 384)} y={y - 8} fontSize={7.5} fontWeight={900} fill={row.c} textAnchor={x1 > 300 ? 'end' : 'start'} className="sp2-fade">
+            <text x={Math.min(x1 + 5, 384)} y={y - 8} fontSize={9.2} fontWeight={900} fill={row.c} textAnchor={x1 > 300 ? 'end' : 'start'} className="sp2-fade">
               {row.val}
             </text>
           )}
@@ -319,12 +319,12 @@ const ScaleView: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => (
     ).map(([lg, l]) => (
       <g key={l}>
         <line x1={sxOf(lg)} y1={207} x2={sxOf(lg)} y2={213} stroke={INK} strokeWidth={1} />
-        <text x={sxOf(lg)} y={223} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+        <text x={sxOf(lg)} y={223} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
           {l}
         </text>
       </g>
     ))}
-    <text x={SX1} y={233} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="end">
+    <text x={SX1} y={233} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="end">
       d’années
     </text>
   </g>
@@ -423,21 +423,21 @@ export const DecayStage: React.FC<StageProps<DecayState>> = ({ state, interactiv
         }
       />
       <Label x={350} y={112} text={`N = ${remaining(sampleOf(400), sRun)}`} color={NUC} fs={10} />
-      <Label x={350} y={134} text={`t = ${fmt(sRun, 1)} T`} color={MUTED} fs={8} />
+      <Label x={350} y={134} text={`t = ${fmt(sRun, 1)} T`} color={MUTED} fs={9.2} />
       <g>
         <circle cx={40} cy={100} r={4} fill={NUC} />
-        <text x={50} y={103} fontSize={7.5} fontWeight={900} fill={INK}>
+        <text x={50} y={103} fontSize={9.2} fontWeight={900} fill={INK}>
           radioactif
         </text>
         <circle cx={40} cy={118} r={3.3} fill={DONE} />
-        <text x={50} y={121} fontSize={7.5} fontWeight={900} fill={INK}>
+        <text x={50} y={121} fontSize={9.2} fontWeight={900} fill={INK}>
           désintégré
         </text>
       </g>
       {state.highlight && (
         <g className="sp2-fade">
-          <Tag x={350} y={170} text={sRun > sampleOf(400).tau[PICK.early] ? 'parti tout de suite' : 'lui ?'} color={BLUE} fs={7.5} />
-          <Tag x={350} y={192} text={sRun > sampleOf(400).tau[PICK.late] ? 'parti bien plus tard' : 'toujours là'} color={GREEN} fs={7.5} />
+          <Tag x={350} y={170} text={sRun > sampleOf(400).tau[PICK.early] ? 'parti tout de suite' : 'lui ?'} color={BLUE} fs={9.2} />
+          <Tag x={350} y={192} text={sRun > sampleOf(400).tau[PICK.late] ? 'parti bien plus tard' : 'toujours là'} color={GREEN} fs={9.2} />
         </g>
       )}
     </g>
@@ -447,12 +447,12 @@ export const DecayStage: React.FC<StageProps<DecayState>> = ({ state, interactiv
     <g>
       <rect x={6} y={52} width={148} height={186} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
       <Nuclei n0={n0} s={now / opts.per} x={17} y={66 + (20 - n0 / 20) * 3.4} gap={6.8} r={2.5} />
-      <Label x={80} y={224} text={`N = ${remaining(sampleOf(n0), now / opts.per)}`} color={NUC} fs={9} />
+      <Label x={80} y={224} text={`N = ${remaining(sampleOf(n0), now / opts.per)}`} color={NUC} fs={9.2} />
       <Graph n0={n0} now={now} xMax={opts.xMax} per={opts.per} unit={opts.unit} curve={state.curve} marks={state.marks} halfAt={opts.halfAt} />
       {state.rate && (
         <g className="sp2-fade">
-          <Tag x={262} y={92} text="beaucoup au début" color={ORANGE} fs={7} />
-          <Tag x={340} y={176} text="peu à la fin" color={ORANGE} fs={7} />
+          <Tag x={262} y={92} text="beaucoup au début" color={ORANGE} fs={9.3} />
+          <Tag x={340} y={176} text="peu à la fin" color={ORANGE} fs={9.3} />
         </g>
       )}
     </g>
@@ -469,13 +469,13 @@ export const DecayStage: React.FC<StageProps<DecayState>> = ({ state, interactiv
         <rect x={200} y={52} width={180} height={186} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
         <Nuclei n0={100} s={s} x={55} y={84} gap={10} r={3.4} cols={10} />
         <Nuclei n0={400} s={s} x={224} y={64} gap={7} r={2.6} />
-        <Label x={100} y={196} text={`N = ${remaining(sampleOf(100), s)} sur 100`} color={NUC} fs={9} />
-        <Label x={290} y={210} text={`N = ${remaining(sampleOf(400), s)} sur 400`} color={NUC} fs={9} />
-        <Label x={100} y={70} text={`t = ${fmt(s, 1)} T`} color={MUTED} fs={8} />
+        <Label x={100} y={196} text={`N = ${remaining(sampleOf(100), s)} sur 100`} color={NUC} fs={9.2} />
+        <Label x={290} y={210} text={`N = ${remaining(sampleOf(400), s)} sur 400`} color={NUC} fs={9.2} />
+        <Label x={100} y={70} text={`t = ${fmt(s, 1)} T`} color={MUTED} fs={9.2} />
         {tag && (
           <g className="sp2-pop" key={tag}>
-            <Tag x={100} y={220} text={tag} color={GREEN} fs={8} />
-            <Tag x={290} y={230} text={tag} color={GREEN} fs={8} />
+            <Tag x={100} y={220} text={tag} color={GREEN} fs={9.2} />
+            <Tag x={290} y={230} text={tag} color={GREEN} fs={9.2} />
           </g>
         )}
       </g>

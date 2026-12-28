@@ -195,7 +195,7 @@ const Base: React.FC<{ x: number; y: number; b: string; fs?: number }> = ({ x, y
 const AminoBead: React.FC<{ x: number; y: number; i: number; op?: number }> = ({ x, y, i, op = 1 }) => (
   <g opacity={op}>
     <circle cx={x} cy={y} r={8.5} fill={AA[i].col} stroke="#FFFFFF" strokeWidth={1.2} />
-    <text x={x} y={y + 2.4} fontSize={6.2} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+    <text x={x} y={y + 2.4} fontSize={7.7} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
       {AA[i].short}
     </text>
   </g>
@@ -245,7 +245,7 @@ const MRna: React.FC<{ p: number }> = ({ p }) => {
           </g>
         );
       })}
-      {X(-1) > 10 && <Label x={X(-1) - 7} y={MY + 3} text="5′" color="#7C2D12" fs={7} />}
+      {X(-1) > 10 && <Label x={X(-1) - 7} y={MY + 3} text="5′" color="#7C2D12" fs={9.3} />}
     </g>
   );
 };
@@ -263,10 +263,10 @@ const Ribosome: React.FC<{ fr: Frame; marks?: boolean }> = ({ fr, marks }) => (
       <path d={`M${RX - 62} ${MY - 13} Q${RX - 70} ${MY - 98} ${RX} ${MY - 100} Q${RX + 70} ${MY - 98} ${RX + 62} ${MY - 13} Z`} fill="#FEF3C7" fillOpacity={0.75} stroke="#D97706" strokeWidth={1.2} />
       <rect x={XP - CW / 2 + 1} y={MY - 68} width={CW - 2} height={54} rx={6} fill="none" stroke="#D97706" strokeWidth={0.9} strokeDasharray="3 2" />
       <rect x={XA - CW / 2 + 1} y={MY - 68} width={CW - 2} height={54} rx={6} fill="none" stroke="#D97706" strokeWidth={0.9} strokeDasharray="3 2" />
-      <text x={XP - 15} y={MY - 56} fontSize={8} fontWeight={900} fill="#B45309" textAnchor="middle">
+      <text x={XP - 15} y={MY - 56} fontSize={9.2} fontWeight={900} fill="#B45309" textAnchor="middle">
         P
       </text>
-      <text x={XA + 15} y={MY - 56} fontSize={8} fontWeight={900} fill="#B45309" textAnchor="middle">
+      <text x={XA + 15} y={MY - 56} fontSize={9.2} fontWeight={900} fill="#B45309" textAnchor="middle">
         A
       </text>
     </g>
@@ -291,18 +291,18 @@ const Ribosome: React.FC<{ fr: Frame; marks?: boolean }> = ({ fr, marks }) => (
     ))}
     {fr.bond > 0 && (
       <g className="sp2-fade">
-        <Tag x={RX} y={AAY - 22} text="liaison peptidique" color={ORANGE} fs={6.5} />
+        <Tag x={RX} y={AAY - 22} text="liaison peptidique" color={ORANGE} fs={9.3} />
       </g>
     )}
-    {fr.free > 0.6 && <Tag x={160} y={60} text="chaîne polypeptidique" color={PURPLE} fs={6.5} />}
+    {fr.free > 0.6 && <Tag x={160} y={64} text="chaîne polypeptidique" color={PURPLE} fs={9} />}
     {marks && (
       <g className="sp2-fade">
-        <Label x={RX + 92} y={MY + 16} text="petite sous-unité" color="#B45309" fs={6.5} />
-        <Label x={RX + 98} y={MY - 84} text="grande sous-unité" color="#B45309" fs={6.5} />
-        <Label x={36} y={MY - 9} text="ARNm" color="#7C2D12" fs={7.5} />
-        <Label x={XP - 52} y={DOCK - 18} text="ARNt" color="#DB2777" fs={7} />
-        <Label x={XP - 52} y={DOCK + 1} text="anticodon" color="#DB2777" fs={6.5} />
-        <Label x={XP - 52} y={MY + 12} text="codon" color="#7C2D12" fs={6.5} />
+        <Label x={RX + 100} y={MY + 14} text="petite sous-unité" color="#B45309" fs={9} />
+        <Label x={RX + 98} y={MY - 84} text="grande sous-unité" color="#B45309" fs={9.3} />
+        <Label x={36} y={MY - 9} text="ARNm" color="#7C2D12" fs={9.2} />
+        <Label x={XP - 52} y={DOCK - 20} text="ARNt" color="#DB2777" fs={9.3} />
+        <Label x={XP - 52} y={DOCK - 3} text="anticodon" color="#DB2777" fs={9} />
+        <Label x={XP - 52} y={MY + 12} text="codon" color="#7C2D12" fs={9.3} />
       </g>
     )}
   </g>
@@ -322,9 +322,9 @@ const Ribo: React.FC<{ e: number; still?: boolean; from: number; to: number; mar
   return (
     <g opacity={op}>
       <Panel>
-        <Label x={46} y={64} text="cytoplasme" color={MUTED} fs={7} />
+        <Label x={44} y={64} text="cytoplasme" color={MUTED} fs={8.8} />
         <Ribosome fr={fr} marks={marks} />
-        <Tag x={RX} y={232} text={fr.step} color={fr.stepCol} fs={6.5} />
+        <Tag x={RX} y={232} text={fr.step} color={fr.stepCol} fs={8.8} />
       </Panel>
     </g>
   );
@@ -352,7 +352,7 @@ const CodeTable: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
   return (
     <Panel>
       {['codon (ARNm)', 'anticodon (ARNt)', 'acide aminé'].map((h, k) => (
-        <text key={h} x={X[k]} y={68} fontSize={7.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+        <text key={h} x={X[k]} y={68} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="middle">
           {h}
         </text>
       ))}
@@ -367,7 +367,7 @@ const CodeTable: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
               <Base key={k} x={X[0] - 14 + 14 * k} y={y + 1} b={b} fs={9.5} />
             ))}
             {stop ? (
-              <text x={X[1]} y={y + 1} fontSize={8} fontWeight={900} fill={RED} textAnchor="middle">
+              <text x={X[1]} y={y + 1} fontSize={9.2} fontWeight={900} fill={RED} textAnchor="middle">
                 aucun ARNt
               </text>
             ) : (
@@ -376,13 +376,13 @@ const CodeTable: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
                 .map((b, k) => <Base key={k} x={X[1] - 14 + 14 * k} y={y + 1} b={b} fs={9.5} />)
             )}
             {stop ? (
-              <text x={X[2]} y={y + 1} fontSize={8} fontWeight={900} fill={RED} textAnchor="middle">
+              <text x={X[2]} y={y + 1} fontSize={9.2} fontWeight={900} fill={RED} textAnchor="middle">
                 codon stop
               </text>
             ) : (
               <g>
                 <AminoBead x={X[2] - 34} y={y - 3} i={r} />
-                <text x={X[2] - 20} y={y + 1} fontSize={8} fontWeight={800} fill={INK}>
+                <text x={X[2] - 20} y={y + 1} fontSize={9.2} fontWeight={800} fill={INK}>
                   {AA[r].name}
                 </text>
               </g>
@@ -390,7 +390,7 @@ const CodeTable: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
           </g>
         );
       })}
-      <Label x={RX} y={234} text="A en face de U, G en face de C" color={INK} fs={7} />
+      <Label x={RX} y={234} text="A en face de U, G en face de C" color={INK} fs={9.3} />
     </Panel>
   );
 };
@@ -405,8 +405,8 @@ const Polysome: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
   return (
     <Panel>
       <path d={`M${X0} ${Y} C${X0 + 90} ${Y + 14} ${X1 - 160} ${Y - 14} ${X1} ${Y}`} fill="none" stroke="#7C2D12" strokeWidth={2.4} />
-      <Label x={X0 + 4} y={Y + 18} text="5′" color="#7C2D12" fs={7} />
-      <Label x={X1 - 2} y={Y + 18} text="3′" color="#7C2D12" fs={7} />
+      <Label x={X0 + 4} y={Y + 18} text="5′" color="#7C2D12" fs={9.3} />
+      <Label x={X1 - 2} y={Y + 18} text="3′" color="#7C2D12" fs={9.3} />
       {[0, 1, 2, 3].map((r) => {
         const u = ((t * 0.045 + r * 0.25) % 1 + 1) % 1;
         const x = X0 + 20 + u * (X1 - X0 - 40);
@@ -424,8 +424,8 @@ const Polysome: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
           </g>
         );
       })}
-      <Label x={RX} y={222} text="un seul ARNm, plusieurs ribosomes qui le lisent en même temps" color={INK} fs={7} />
-      <Label x={RX} y={233} text="plus un ribosome a avancé, plus sa chaîne est longue" color={MUTED} fs={6.5} />
+      <Label x={RX} y={219} text="un seul ARNm, plusieurs ribosomes qui le lisent en même temps" color={INK} fs={8.8} />
+      <Label x={RX} y={233} text="plus un ribosome a avancé, plus sa chaîne est longue" color={MUTED} fs={8.8} />
     </Panel>
   );
 };
@@ -556,9 +556,9 @@ export const TranslationStage: React.FC<StageProps<TranslationState>> = ({ state
     const fr = frameAt(labT);
     body = (
       <Panel>
-        <Label x={46} y={64} text="cytoplasme" color={MUTED} fs={7} />
+        <Label x={46} y={64} text="cytoplasme" color={MUTED} fs={9.3} />
         <Ribosome fr={fr} />
-        <Tag x={RX} y={232} text={fr.step} color={fr.stepCol} fs={6.5} />
+        <Tag x={RX} y={232} text={fr.step} color={fr.stepCol} fs={9.3} />
       </Panel>
     );
   } else body = <Ribo e={e} still={still} from={state.from ?? 0} to={state.to ?? T_END} marks={state.marks} />;

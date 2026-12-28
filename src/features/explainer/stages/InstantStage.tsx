@@ -111,9 +111,9 @@ const Brace: React.FC<{ a: number; b: number; y: number; color: string; label: s
   <g className="sp2-pop">
     <path d={up ? `M${a} ${y + 6} v-6 H${b} v6` : `M${a} ${y - 6} v6 H${b} v-6`} fill="none" stroke={color} strokeWidth={2} />
     {side ? (
-      <Tag x={b + 10 + (textW(label, 9) + 14) / 2} y={y + 4} text={label} color={color} fs={9} />
+      <Tag x={b + 10 + (textW(label, 9) + 14) / 2} y={y + 4} text={label} color={color} fs={9.2} />
     ) : (
-      <Tag x={(a + b) / 2} y={up ? y - 4 : y + 17} text={label} color={color} fs={9} />
+      <Tag x={(a + b) / 2} y={up ? y - 4 : y + 17} text={label} color={color} fs={9.2} />
     )}
   </g>
 );
@@ -125,13 +125,13 @@ const Ruler: React.FC<{ y: number }> = ({ y }) => (
       <g key={k}>
         <line x1={PX0 + k * PX_CM} y1={y} x2={PX0 + k * PX_CM} y2={y + (k % 2 ? 6 : 9)} stroke={INK} strokeWidth={1} />
         {k % 2 === 0 && k < 22 && (
-          <text x={PX0 + k * PX_CM} y={y + 19} fontSize={7} fontWeight={800} fill={INK} textAnchor="middle">
+          <text x={PX0 + k * PX_CM} y={y + 19} fontSize={9.3} fontWeight={800} fill={INK} textAnchor="middle">
             {k}
           </text>
         )}
       </g>
     ))}
-    <text x={PX0 + 22 * PX_CM} y={y + 19} fontSize={7} fontWeight={800} fill="#713F12" textAnchor="middle">
+    <text x={PX0 + 22 * PX_CM} y={y + 19} fontSize={9.3} fontWeight={800} fill="#713F12" textAnchor="middle">
       cm
     </text>
   </g>
@@ -279,7 +279,7 @@ export const InstantStage: React.FC<StageProps<InstantState>> = ({ state, intera
               {Array.from({ length: 13 }, (_, k) => (
                 <line key={k} x1={22} y1={64 + k * 15} x2={378} y2={64 + k * 15} stroke="#E0F2FE" strokeWidth={0.8} />
               ))}
-              <text x={370} y={248} fontSize={7.5} fontWeight={800} fill="#94A3B8" textAnchor="end">
+              <text x={370} y={248} fontSize={9.2} fontWeight={800} fill="#94A3B8" textAnchor="end">
                 échelle 1 · τ = 40 ms
               </text>
               <line x1={PX0 - 8} y1={DOT_Y} x2={px(6) + 8} y2={DOT_Y} stroke="#CBD5E1" strokeWidth={1} strokeDasharray="2 3" />
@@ -317,7 +317,7 @@ export const InstantStage: React.FC<StageProps<InstantState>> = ({ state, intera
 
               {state.values &&
                 [1, 2, 3, 4, 5].map((i) => (
-                  <text key={i} x={px(i)} y={DOT_Y - 16} fontSize={8.5} fontWeight={900} fill={GREEN} textAnchor="middle" className="sp2-fade">
+                  <text key={i} x={px(i)} y={DOT_Y - 16} fontSize={9.2} fontWeight={900} fill={GREEN} textAnchor="middle" className="sp2-fade">
                     {v2d(vAt(i))}
                   </text>
                 ))}

@@ -146,7 +146,7 @@ const Frise: React.FC<{ p: number }> = ({ p }) => {
         return (
           <g key={ph}>
             <rect x={x - 23} y={222} width={46} height={13} rx={6.5} fill={on ? (i < 4 ? BLUE : PURPLE) : '#F1F5F9'} stroke={i < 4 ? '#BFDBFE' : '#DDD6FE'} strokeWidth={0.8} />
-            <text x={x} y={231} fontSize={5.6} fontWeight={900} fill={on ? '#FFFFFF' : MUTED} textAnchor="middle">
+            <text x={x} y={231} fontSize={7.1} fontWeight={900} fill={on ? '#FFFFFF' : MUTED} textAnchor="middle">
               {ph}
             </text>
           </g>
@@ -162,13 +162,13 @@ interface Mark {
   el: (p: number) => React.ReactNode;
 }
 const MARKS: Mark[] = [
-  { from: 0.6, to: 1.0, el: () => <Tag x={CX - 16} y={96} text="bivalent : 2 homologues appariés" color={BLUE} fs={6.5} /> },
-  { from: 1.5, to: 2.0, el: () => <Tag x={CX} y={86} text="homologues de part et d’autre du plan équatorial" color={INK} fs={6.5} /> },
-  { from: 2.35, to: 3.0, el: () => <Tag x={CX} y={86} text="les homologues se séparent : 2 chromatides chacun" color={ORANGE} fs={6.5} /> },
-  { from: 3.5, to: 4.0, el: () => <Tag x={CX} y={76} text="2 cellules haploïdes : 2 chromosomes chacune" color={BLUE} fs={6.5} /> },
-  { from: 5.4, to: 6.0, el: () => <Tag x={CX} y={76} text="chromosomes sur le plan équatorial, par leur centromère" color={PURPLE} fs={6.5} /> },
-  { from: 6.3, to: 7.0, el: () => <Tag x={CX} y={76} text="clivage des centromères : les chromatides se séparent" color={RED} fs={6.5} /> },
-  { from: 7.5, to: 8.01, el: () => <Tag x={CX} y={66} text="4 cellules haploïdes" color={PURPLE} fs={6.5} /> },
+  { from: 0.6, to: 1.0, el: () => <Tag x={CX - 16} y={96} text="bivalent : 2 homologues appariés" color={BLUE} fs={9.3} /> },
+  { from: 1.5, to: 2.0, el: () => <Tag x={CX} y={86} text="homologues de part et d’autre du plan équatorial" color={INK} fs={9.3} /> },
+  { from: 2.35, to: 3.0, el: () => <Tag x={CX} y={86} text="les homologues se séparent : 2 chromatides chacun" color={ORANGE} fs={9.3} /> },
+  { from: 3.5, to: 4.0, el: () => <Tag x={CX} y={76} text="2 cellules haploïdes : 2 chromosomes chacune" color={BLUE} fs={9.3} /> },
+  { from: 5.4, to: 6.0, el: () => <Tag x={CX} y={76} text="chromosomes sur le plan équatorial, par leur centromère" color={PURPLE} fs={9.3} /> },
+  { from: 6.3, to: 7.0, el: () => <Tag x={CX} y={76} text="clivage des centromères : les chromatides se séparent" color={RED} fs={9.3} /> },
+  { from: 7.5, to: 8.01, el: () => <Tag x={CX} y={66} text="4 cellules haploïdes" color={PURPLE} fs={9.3} /> },
 ];
 
 const Cell: React.FC<{ p: number }> = ({ p }) => {
@@ -246,7 +246,7 @@ const Cell: React.FC<{ p: number }> = ({ p }) => {
           {m.el(p)}
         </g>
       ))}
-      <Tag x={352} y={62} text={p < 3.5 ? '4 chromosomes' : '2 chromosomes par cellule'} color={p < 3.5 ? INK : PURPLE} fs={6} />
+      <Tag x={p < 3.5 ? 346 : 330} y={p < 3.5 ? 62 : 58} text={p < 3.5 ? '4 chromosomes' : '2 chromosomes / cellule'} color={p < 3.5 ? INK : PURPLE} fs={8.8} />
       <Frise p={p} />
     </g>
   );
@@ -307,16 +307,16 @@ const ALL4_1 = CHR.map((c) => ({ col: c.col, h: c.h * 0.7, two: false }));
 const Compare: React.FC = () => (
   <Panel>
     <line x1={CX} y1={58} x2={CX} y2={234} stroke="#E2E8F0" strokeWidth={1.2} />
-    <Label x={100} y={66} text="mitose" color={GREEN} fs={9} />
-    <Label x={300} y={66} text="méiose" color={PURPLE} fs={9} />
+    <Label x={100} y={66} text="mitose" color={GREEN} fs={9.2} />
+    <Label x={300} y={66} text="méiose" color={PURPLE} fs={9.2} />
     {/* mitose : 1 cellule → 2 cellules identiques, 4 chromosomes chacune */}
     <Mini x={100} y={100} r={24} chr={ALL4} />
     <Arrow x={88} y={126} dx={-24} dy={34} color={MUTED} w={1.6} />
     <Arrow x={112} y={126} dx={24} dy={34} color={MUTED} w={1.6} />
     <Mini x={56} y={184} r={22} chr={ALL4_1} />
     <Mini x={144} y={184} r={22} chr={ALL4_1} />
-    <Label x={100} y={222} text="2 cellules, 4 chromosomes chacune" color={GREEN} fs={6.5} />
-    <Label x={100} y={232} text="une seule division : les chromatides" color={MUTED} fs={6} />
+    <Label x={100} y={222} text="2 cellules, 4 chromosomes chacune" color={GREEN} fs={9} />
+    <Label x={100} y={235} text="une seule division : les chromatides" color={MUTED} fs={8.8} />
     {/* méiose : 1 cellule → 2 → 4 cellules, 2 chromosomes chacune */}
     <Mini x={300} y={98} r={22} chr={ALL4} />
     <Arrow x={290} y={122} dx={-22} dy={14} color={MUTED} w={1.6} />
@@ -337,8 +337,8 @@ const Compare: React.FC = () => (
         <Arrow x={x + 6} y={166} dx={16} dy={12} color={MUTED} w={1.3} />
       </g>
     ))}
-    <Label x={300} y={222} text="4 cellules haploïdes, 2 chromosomes chacune" color={PURPLE} fs={6.5} />
-    <Label x={300} y={232} text="1re division : les homologues ; 2e : les chromatides" color={MUTED} fs={6} />
+    <Label x={300} y={222} text="4 cellules, 2 chromosomes chacune" color={PURPLE} fs={9} />
+    <Label x={300} y={235} text="1re : homologues ; 2e : chromatides" color={MUTED} fs={8.8} />
   </Panel>
 );
 

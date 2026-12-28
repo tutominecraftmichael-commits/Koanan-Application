@@ -309,7 +309,7 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
                   return (
                     <g key={k} className={still ? undefined : 'sp2-pop'}>
                       <circle cx={x} cy={240} r={3.4} fill="#FDE047" stroke={INK} strokeWidth={1} />
-                      <text x={x} y={262} fontSize={9} fontWeight={900} fill="#F8FAFC" textAnchor="middle">
+                      <text x={x} y={262} fontSize={9.2} fontWeight={900} fill="#F8FAFC" textAnchor="middle">
                         {k} s
                       </text>
                       {k > 0 && <Bracket x1={x - R_PX_S} x2={x} y={190} color="#FFFFFF" text="20 m" />}
@@ -324,7 +324,7 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
                     <Arrow x={R_X0 + R_PX_S * k} y={240} dx={40} dy={0} color={GREEN} w={3} />
                   </g>
                 ))}
-              {park && <Tag x={200} y={286} text="la même flèche à chaque instant : 20 m/s, vers l’avant" color={GREEN} fs={9} />}
+              {park && <Tag x={200} y={286} text="la même flèche à chaque instant : 20 m/s, vers l’avant" color={GREEN} fs={9.2} />}
 
               <Car x={carX} bottom={R_BOTTOM} />
               {!park && <Tag x={carX - 26} y={160} text="20 m/s" color={INK} fs={9.5} />}
@@ -377,7 +377,7 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
               {Array.from({ length: 13 }, (_, k) => (
                 <g key={k}>
                   <line x1={ax(2 * k)} y1={A_Y - 3} x2={ax(2 * k)} y2={A_Y + 3} stroke={INK} strokeWidth={1.1} />
-                  <text x={ax(2 * k)} y={A_Y + 14} fontSize={8} fontWeight={800} fill="#475569" textAnchor="middle">
+                  <text x={ax(2 * k)} y={A_Y + 14} fontSize={9.2} fontWeight={800} fill="#475569" textAnchor="middle">
                     {2 * k}
                   </text>
                 </g>
@@ -398,9 +398,9 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
               <Tag x={330} y={96} text={`t = ${fmt(axisT, 1)} s`} color={ORANGE} fs={10} />
               {step === 'start' && (
                 <g>
-                  <Tag x={ax(A_X0) + 8} y={194} text="à t = 0 s : x₀ = 2 m" color={ORANGE} fs={9} />
+                  <Tag x={ax(A_X0) + 8} y={194} text="à t = 0 s : x₀ = 2 m" color={ORANGE} fs={9.2} />
                   <Arrow x={ax(A_X0) + 4} y={110} dx={34} dy={0} color={GREEN} w={2.6} />
-                  <Tag x={ax(A_X0) + 22} y={100} text="v = 4 m/s" color={GREEN} fs={9} />
+                  <Tag x={ax(A_X0) + 22} y={100} text="v = 4 m/s" color={GREEN} fs={9.2} />
                 </g>
               )}
 
@@ -425,7 +425,7 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
                         {A_X0 + A_V * k}
                       </text>
                       {k > 0 && (
-                        <text x={87 + 50 * k} y={266} fontSize={9} fontWeight={900} fill={GREEN} textAnchor="middle">
+                        <text x={87 + 50 * k} y={266} fontSize={9.2} fontWeight={900} fill={GREEN} textAnchor="middle">
                           +4
                         </text>
                       )}
@@ -437,8 +437,8 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
               {step === 'distance' && (
                 <g className="sp2-fade">
                   <Bracket x1={ax(A_X0)} x2={ax(22)} y={184} color={BLUE} text="20 m parcourus en 5 s" down fs={10} />
-                  <Tag x={ax(A_X0)} y={226} text="x₀ = 2 m" color={ORANGE} fs={9} />
-                  <Tag x={ax(22)} y={226} text="x = 22 m" color={BLUE} fs={9} />
+                  <Tag x={ax(A_X0)} y={226} text="x₀ = 2 m" color={ORANGE} fs={9.2} />
+                  <Tag x={ax(22)} y={226} text="x = 22 m" color={BLUE} fs={9.2} />
                 </g>
               )}
             </g>
@@ -467,7 +467,7 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
               {[0, 1, 2, 3, 4, 5].map((t) => (
                 <g key={t}>
                   <line x1={gPx(t)} y1={G_Y} x2={gPx(t)} y2={G_Y + 3} stroke={INK} strokeWidth={1} />
-                  <text x={gPx(t)} y={G_Y + 14} fontSize={8.5} fontWeight={800} fill="#475569" textAnchor="middle">
+                  <text x={gPx(t)} y={G_Y + 14} fontSize={9.2} fontWeight={800} fill="#475569" textAnchor="middle">
                     {t}
                   </text>
                 </g>
@@ -475,7 +475,7 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
               {xTicks.map((x) => (
                 <g key={x}>
                   <line x1={G_X - 3} y1={gPy(x)} x2={G_X} y2={gPy(x)} stroke={INK} strokeWidth={1} />
-                  <text x={G_X - 6} y={gPy(x) + 3} fontSize={8.5} fontWeight={800} fill="#475569" textAnchor="end">
+                  <text x={G_X - 6} y={gPy(x) + 3} fontSize={9.2} fontWeight={800} fill="#475569" textAnchor="end">
                     {x}
                   </text>
                 </g>
@@ -489,7 +489,7 @@ export const UniformStage: React.FC<StageProps<UniformState>> = ({ state, intera
                 <circle key={t} cx={gPx(t)} cy={gPy(gx0 + gv * t)} r={4} fill={t === 0 ? ORANGE : BLUE} stroke="#FFFFFF" strokeWidth={1.2} className={still || isLab ? undefined : 'sp2-pop'} />
               ))}
               {/* x₀ et la pente */}
-              {!isLab && plot !== 'points' && <Tag x={G_X + 50} y={gPy(A_X0) + 5} text="x₀ = 2 m" color={ORANGE} fs={9} />}
+              {!isLab && plot !== 'points' && <Tag x={G_X + 50} y={gPy(A_X0) + 5} text="x₀ = 2 m" color={ORANGE} fs={9.2} />}
               {!isLab && plot === 'slope' && (
                 <g className="sp2-fade">
                   <path d={`M${gPx(3)} ${gPy(14)} H${gPx(4)} V${gPy(18)}`} fill="none" stroke={PURPLE} strokeWidth={1.8} strokeDasharray="4 3" />

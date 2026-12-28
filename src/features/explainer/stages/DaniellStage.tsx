@@ -102,7 +102,7 @@ const wireAt = (d: number): Pt => {
 const Ion: React.FC<{ x: number; y: number; el: Electrode; op?: number }> = ({ x, y, el, op = 1 }) => (
   <g opacity={op}>
     <circle cx={x} cy={y} r={6} fill={el.ionCol} stroke="#FFFFFF" strokeWidth={0.8} />
-    <text x={x} y={y + 2} fontSize={5.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+    <text x={x} y={y + 2} fontSize={5.9} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
       {el.charge}
     </text>
   </g>
@@ -128,7 +128,7 @@ const Bench: React.FC<{ t: number; on: boolean; e: number; pair: Pair; poles?: b
     <g>
       <rect x={b.x0} y={SURF} width={b.x1 - b.x0} height={BOT - SURF} fill={el.sol} opacity={el.tinted ? tint : 0.9} />
       <path d={`M${b.x0} ${RIM} L${b.x0} ${BOT} L${b.x1} ${BOT} L${b.x1} ${RIM}`} fill="none" stroke="#64748B" strokeWidth={2} />
-      <text x={(b.x0 + b.x1) / 2} y={BOT - 5} fontSize={6.5} fontWeight={900} fill={el.tinted ? '#1E3A8A' : MUTED} textAnchor="middle">
+      <text x={(b.x0 + b.x1) / 2} y={BOT - 5} fontSize={9.3} fontWeight={900} fill={el.tinted ? '#1E3A8A' : MUTED} textAnchor="middle">
         {el.solName}
       </text>
     </g>
@@ -145,7 +145,7 @@ const Bench: React.FC<{ t: number; on: boolean; e: number; pair: Pair; poles?: b
       {/* le pont salin */}
       <path d="M156 178 L156 104 L244 104 L244 178" fill="none" stroke="#94A3B8" strokeWidth={13} strokeLinejoin="round" />
       <path d="M156 178 L156 104 L244 104 L244 178" fill="none" stroke="#F1F5F9" strokeWidth={10} strokeLinejoin="round" />
-      <text x={200} y={121} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={200} y={121} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
         pont salin
       </text>
       {/* ions de la solution de gauche : ceux du début + ceux qui sortent de la lame */}
@@ -186,19 +186,19 @@ const Bench: React.FC<{ t: number; on: boolean; e: number; pair: Pair; poles?: b
           <rect x={PX + 7} y={SURF + 2} width={dep} height={PBOT - SURF - 2} fill={pair === 'daniell' ? '#9A3412' : '#64748B'} />
         </g>
       )}
-      <text x={NX} y={PT - 5} fontSize={8} fontWeight={900} fill={INK} textAnchor="middle" transform={`translate(-14 0)`}>
+      <text x={NX} y={PT - 5} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle" transform={`translate(-14 0)`}>
         {neg.metal}
       </text>
-      <text x={PX} y={PT - 5} fontSize={8} fontWeight={900} fill={INK} textAnchor="middle" transform={`translate(14 0)`}>
+      <text x={PX} y={PT - 5} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle" transform={`translate(14 0)`}>
         {pos.metal}
       </text>
       {neg.pot && (
-        <text x={(LB.x0 + LB.x1) / 2 + 10} y={RIM - 6} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+        <text x={(LB.x0 + LB.x1) / 2 + 15} y={RIM - 6} fontSize={9} fontWeight={900} fill={MUTED} textAnchor="middle">
           {`${neg.ion}/${neg.metal} : ${neg.pot}`}
         </text>
       )}
       {pos.pot && (
-        <text x={(RB.x0 + RB.x1) / 2 - 10} y={RIM - 6} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+        <text x={(RB.x0 + RB.x1) / 2 - 14} y={RIM - 6} fontSize={9} fontWeight={900} fill={MUTED} textAnchor="middle">
           {`${pos.ion}/${pos.metal} : ${pos.pot}`}
         </text>
       )}
@@ -212,7 +212,7 @@ const Bench: React.FC<{ t: number; on: boolean; e: number; pair: Pair; poles?: b
       <path d={`M${LAMP - 6.4} ${WY - 6.4} L${LAMP + 6.4} ${WY + 6.4} M${LAMP - 6.4} ${WY + 6.4} L${LAMP + 6.4} ${WY - 6.4}`} stroke={INK} strokeWidth={1.4} />
       {on && (
         <g>
-          <text x={128} y={WY - 6} fontSize={7} fontWeight={900} fill={BLUE} textAnchor="middle">
+          <text x={128} y={WY - 6} fontSize={9.3} fontWeight={900} fill={BLUE} textAnchor="middle">
             électrons →
           </text>
         </g>
@@ -226,14 +226,14 @@ const Bench: React.FC<{ t: number; on: boolean; e: number; pair: Pair; poles?: b
       </text>
       {poles && (
         <g className="sp2-fade">
-          <Tag x={NX + 42} y={WY + 22} text="pôle − : oxydation" color={BLUE} fs={7} />
-          <Tag x={PX - 42} y={WY + 22} text="pôle + : réduction" color={RED} fs={7} />
+          <Tag x={NX + 42} y={WY + 22} text="pôle − : oxydation" color={BLUE} fs={9.3} />
+          <Tag x={PX - 42} y={WY + 22} text="pôle + : réduction" color={RED} fs={9.3} />
         </g>
       )}
       {masses && (
         <g className="sp2-fade">
-          <Tag x={100} y={SURF - 8} text={`lame : masse ↓   ${neg.ion} ↑`} color={PURPLE} fs={6.5} />
-          <Tag x={300} y={SURF - 8} text={`lame : masse ↑   ${pos.ion} ↓`} color={ORANGE} fs={6.5} />
+          <Tag x={100} y={SURF - 8} text={`lame : masse ↓   ${neg.ion} ↑`} color={PURPLE} fs={9.3} />
+          <Tag x={300} y={SURF - 8} text={`lame : masse ↑   ${pos.ion} ↓`} color={ORANGE} fs={9.3} />
         </g>
       )}
     </g>
@@ -278,18 +278,18 @@ const Zoom: React.FC<{ e: number; still?: boolean; side?: 'neg' | 'pos' }> = ({ 
           <g>
             <circle cx={zx} cy={zy} r={a > 0.15 ? 7.5 : 6.5} fill={a > 0.15 ? '#71717A' : '#A1A1AA'} stroke="#52525B" strokeWidth={1} />
             {a > 0.15 && (
-              <text x={zx} y={zy + 2.5} fontSize={6.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+              <text x={zx} y={zy + 2.5} fontSize={9.3} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
                 2+
               </text>
             )}
           </g>
-          <text x={55} y={70} fontSize={7.5} fontWeight={900} fill={INK} textAnchor="middle">
+          <text x={55} y={70} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
             lame de zinc
           </text>
-          <text x={150} y={70} fontSize={7.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+          <text x={150} y={70} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="middle">
             solution
           </text>
-          <Tag x={104} y={222} text="Zn → Zn²⁺ + 2 e⁻ : oxydation" color={PURPLE} fs={7} />
+          <Tag x={104} y={222} text="Zn → Zn²⁺ + 2 e⁻ : oxydation" color={PURPLE} fs={9.3} />
         </g>
       )}
       {showPos && (
@@ -305,18 +305,18 @@ const Zoom: React.FC<{ e: number; still?: boolean; side?: 'neg' | 'pos' }> = ({ 
           <g>
             <circle cx={cx} cy={cy} r={a < 0.9 ? 7.5 : 6.5} fill={a < 0.9 ? BLUE : '#C2410C'} stroke={a < 0.9 ? '#1E3A8A' : '#7C2D12'} strokeWidth={1} />
             {a < 0.9 && (
-              <text x={cx} y={cy + 2.5} fontSize={6.5} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
+              <text x={cx} y={cy + 2.5} fontSize={9.3} fontWeight={900} fill="#FFFFFF" textAnchor="middle">
                 2+
               </text>
             )}
           </g>
-          <text x={250} y={70} fontSize={7.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+          <text x={250} y={70} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="middle">
             solution
           </text>
-          <text x={345} y={70} fontSize={7.5} fontWeight={900} fill={INK} textAnchor="middle">
+          <text x={345} y={70} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
             lame de cuivre
           </text>
-          <Tag x={296} y={222} text="Cu²⁺ + 2 e⁻ → Cu : réduction" color={ORANGE} fs={7} />
+          <Tag x={296} y={222} text="Cu²⁺ + 2 e⁻ → Cu : réduction" color={ORANGE} fs={9.3} />
         </g>
       )}
     </g>
@@ -357,23 +357,23 @@ const Bilan: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
       <rect x={6} y={50} width={388} height={190} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
       <g>{ox.els}</g>
       <g>{red.els}</g>
-      <text x={24} y={90} fontSize={7.5} fontWeight={900} fill={PURPLE}>
+      <text x={24} y={90} fontSize={9.2} fontWeight={900} fill={PURPLE}>
         oxydation
       </text>
-      <text x={24} y={122} fontSize={7.5} fontWeight={900} fill={ORANGE}>
+      <text x={24} y={122} fontSize={9.2} fontWeight={900} fill={ORANGE}>
         réduction
       </text>
       {strike && (
         <g className="sp2-fade">
           {cross(ox.pos[4], 92)}
           {cross(red.pos[2], 124)}
-          <Tag x={334} y={109} text="2 e⁻ cédés = 2 e⁻ captés" color={RED} fs={7} />
+          <Tag x={328} y={109} text="2 e⁻ cédés = 2 e⁻ captés" color={RED} fs={9.3} />
         </g>
       )}
       <line x1={90} y1={142} x2={310} y2={142} stroke={INK} strokeWidth={1.4} />
       {sum && <g className="sp2-pop">{bil.els}</g>}
       {sum && (
-        <text x={200} y={204} fontSize={8} fontWeight={900} fill={GREEN} textAnchor="middle">
+        <text x={200} y={204} fontSize={9.2} fontWeight={900} fill={GREEN} textAnchor="middle">
           l’équation-bilan : les électrons ont disparu
         </text>
       )}

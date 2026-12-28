@@ -134,7 +134,7 @@ const Section: React.FC<{ t: number; marks?: boolean; house?: boolean }> = ({ t,
       {(['P', 'S', 'L'] as Wave[]).map((w) => {
         const ta = w === 'P' ? TP : w === 'S' ? TS : TL;
         return t >= ta ? (
-          <text key={w} x={BX0 + 4 + ta * k} y={62} fontSize={7} fontWeight={900} fill={WC[w]} textAnchor="middle">
+          <text key={w} x={BX0 + 4 + ta * k} y={62} fontSize={7.7} fontWeight={900} fill={WC[w]} textAnchor="middle">
             {w}
           </text>
         ) : null;
@@ -142,22 +142,22 @@ const Section: React.FC<{ t: number; marks?: boolean; house?: boolean }> = ({ t,
       <line x1={SX - 16} y1={GY - 14} x2={BX0 + BW} y2={78} stroke="#94A3B8" strokeWidth={0.8} strokeDasharray="2 2" />
       {marks && (
         <g className="sp2-fade">
-          <Label x={FX + 62} y={FY + 4} text="foyer (hypocentre)" color={RED} fs={7.5} />
-          <Label x={FX - 52} y={GY - 14} text="épicentre" color={RED} fs={7.5} />
-          <Label x={SX} y={GY + 14} text="station" color={INK} fs={7.5} />
-          <Label x={BX0 + 34} y={98} text="sismogramme" color={MUTED} fs={7} />
+          <Label x={FX + 62} y={FY + 4} text="foyer (hypocentre)" color={RED} fs={9.2} />
+          <Label x={FX - 52} y={GY - 14} text="épicentre" color={RED} fs={9.2} />
+          <Label x={SX} y={GY + 14} text="station" color={INK} fs={9.2} />
+          <Label x={BX0 + 34} y={98} text="sismogramme" color={MUTED} fs={9.3} />
         </g>
       )}
       {t > 0.3 && (
         <g>
-          <Tag x={48} y={110} text="onde P" color={BLUE} fs={7} />
-          <Tag x={48} y={126} text="onde S" color={ORANGE} fs={7} />
-          <Tag x={48} y={142} text="onde L" color={GREEN} fs={7} />
+          <Tag x={48} y={110} text="onde P" color={BLUE} fs={9.3} />
+          <Tag x={48} y={126} text="onde S" color={ORANGE} fs={9.3} />
+          <Tag x={48} y={142} text="onde L" color={GREEN} fs={9.3} />
         </g>
       )}
       {house && t > TS && (
         <g className="sp2-fade">
-          <Tag x={SX} y={GY + 34} text={t > TL ? 'L : ça secoue fort !' : 'S : ça secoue'} color={t > TL ? GREEN : ORANGE} fs={7} />
+          <Tag x={SX} y={GY + 34} text={t > TL ? 'L : ça secoue fort !' : 'S : ça secoue'} color={t > TL ? GREEN : ORANGE} fs={9.3} />
         </g>
       )}
       {house && t > TP && t < TS && (
@@ -194,14 +194,14 @@ const Sismo: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
           t >= SIS_T[w] ? (
             <g key={w} className="sp2-fade">
               <line x1={x0 + SIS_T[w] * k} y1={86} x2={x0 + SIS_T[w] * k} y2={196} stroke={WC[w]} strokeWidth={1.1} strokeDasharray="3 3" />
-              <Tag x={x0 + SIS_T[w] * k + 40} y={j === 2 ? 78 : 84} text={info[w]} color={WC[w]} fs={7} />
+              <Tag x={x0 + SIS_T[w] * k + 40} y={j === 2 ? 78 : 84} text={info[w]} color={WC[w]} fs={8.9} />
             </g>
           ) : null,
         )}
-        <text x={x0 + 350} y={214} fontSize={7.5} fontWeight={900} fill={MUTED} textAnchor="end">
+        <text x={x0 + 350} y={214} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="end">
           temps →
         </text>
-        <text x={x0} y={214} fontSize={7.5} fontWeight={900} fill={MUTED}>
+        <text x={x0} y={214} fontSize={9.2} fontWeight={900} fill={MUTED}>
           sismogramme
         </text>
       </g>
@@ -263,7 +263,7 @@ const Motion: React.FC<{ e: number; still?: boolean; wave: Wave | 'all' }> = ({ 
                 {w}
               </text>
               <Row w={w} t={t} y={y} rows={2} dy={11} amp={4} x0={46} />
-              <text x={386} y={y + 24} fontSize={7} fontWeight={900} fill={WC[w]} textAnchor="end">
+              <text x={386} y={y + 24} fontSize={9.3} fontWeight={900} fill={WC[w]} textAnchor="end">
                 {MOTION_TXT[w][0]}
               </text>
             </g>
@@ -276,18 +276,18 @@ const Motion: React.FC<{ e: number; still?: boolean; wave: Wave | 'all' }> = ({ 
       <rect x={6} y={50} width={388} height={190} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
       {wave === 'L' && <rect x={8} y={52} width={384} height={46} fill={SKY} />}
       {wave === 'L' && <rect x={8} y={98} width={384} height={140} fill={SOIL} opacity={0.7} />}
-      <text x={40} y={72} fontSize={8} fontWeight={900} fill={MUTED}>
+      <text x={40} y={72} fontSize={9.2} fontWeight={900} fill={MUTED}>
         propagation
       </text>
       <line x1={98} y1={69} x2={150} y2={69} stroke={MUTED} strokeWidth={1.6} />
       <path d="M150 65 L157 69 L150 73 Z" fill={MUTED} />
       <Row w={wave} t={t} y={wave === 'L' ? 134 : 140} rows={5} dy={14} amp={6.5} />
-      <Tag x={200} y={206} text={MOTION_TXT[wave][0]} color={WC[wave]} fs={8} />
-      <text x={200} y={224} fontSize={7.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <Tag x={200} y={206} text={MOTION_TXT[wave][0]} color={WC[wave]} fs={9.2} />
+      <text x={200} y={224} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="middle">
         {MOTION_TXT[wave][1]}
       </text>
       {wave === 'L' && (
-        <text x={386} y={94} fontSize={7} fontWeight={900} fill={SURF} textAnchor="end">
+        <text x={386} y={94} fontSize={9.3} fontWeight={900} fill={SURF} textAnchor="end">
           surface du sol
         </text>
       )}
@@ -303,29 +303,29 @@ const Liquid: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
       <rect x={8} y={74} width={144} height={150} fill={SOIL} />
       <rect x={152} y={74} width={96} height={150} fill="#BFDBFE" />
       <rect x={248} y={74} width={144} height={150} fill={SOIL} />
-      <text x={80} y={68} fontSize={8} fontWeight={900} fill={SURF} textAnchor="middle">
+      <text x={80} y={68} fontSize={9.2} fontWeight={900} fill={SURF} textAnchor="middle">
         solide
       </text>
-      <text x={200} y={68} fontSize={8} fontWeight={900} fill={BLUE} textAnchor="middle">
+      <text x={200} y={68} fontSize={9.2} fontWeight={900} fill={BLUE} textAnchor="middle">
         liquide
       </text>
-      <text x={320} y={68} fontSize={8} fontWeight={900} fill={SURF} textAnchor="middle">
+      <text x={320} y={68} fontSize={9.2} fontWeight={900} fill={SURF} textAnchor="middle">
         solide
       </text>
       <Row w="P" t={t} y={112} rows={2} dy={11} amp={4.5} x0={18} x1={384} />
       <Row w="S" t={t} y={182} rows={2} dy={11} amp={5} x0={18} x1={384} stopAt={150} />
-      <Tag x={330} y={140} text="P traverse tout" color={BLUE} fs={7.5} />
+      <Tag x={330} y={140} text="P traverse tout" color={BLUE} fs={9.2} />
       {t > 1 && (
         <g className="sp2-fade">
           <line x1={146} y1={168} x2={158} y2={180} stroke={RED} strokeWidth={2.4} />
           <line x1={158} y1={168} x2={146} y2={180} stroke={RED} strokeWidth={2.4} />
-          <Tag x={300} y={212} text="S ne passe pas dans le liquide" color={ORANGE} fs={7.5} />
+          <Tag x={300} y={212} text="S ne passe pas dans le liquide" color={ORANGE} fs={9.2} />
         </g>
       )}
-      <text x={14} y={96} fontSize={7.5} fontWeight={900} fill={BLUE}>
+      <text x={14} y={96} fontSize={9.2} fontWeight={900} fill={BLUE}>
         onde P
       </text>
-      <text x={14} y={166} fontSize={7.5} fontWeight={900} fill={ORANGE}>
+      <text x={14} y={166} fontSize={9.2} fontWeight={900} fill={ORANGE}>
         onde S
       </text>
     </g>
@@ -351,7 +351,7 @@ const Hodo: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
       {[250, 500, 750, 1000].map((d) => (
         <g key={d}>
           <line x1={OX + d * sx} y1={OY} x2={OX + d * sx} y2={OY + 3} stroke={INK} strokeWidth={1} />
-          <text x={OX + d * sx} y={OY + 12} fontSize={7} fontWeight={800} fill={MUTED} textAnchor="middle">
+          <text x={OX + d * sx} y={OY + 12} fontSize={9.3} fontWeight={800} fill={MUTED} textAnchor="middle">
             {d}
           </text>
         </g>
@@ -359,15 +359,15 @@ const Hodo: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
       {[100, 200, 300, 400].map((s) => (
         <g key={s}>
           <line x1={OX - 3} y1={OY - s * sy} x2={OX} y2={OY - s * sy} stroke={INK} strokeWidth={1} />
-          <text x={OX - 5} y={OY - s * sy + 2.5} fontSize={7} fontWeight={800} fill={MUTED} textAnchor="end">
+          <text x={OX - 5} y={OY - s * sy + 2.5} fontSize={9.3} fontWeight={800} fill={MUTED} textAnchor="end">
             {s}
           </text>
         </g>
       ))}
-      <text x={OX + 312} y={OY - 5} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="end">
+      <text x={OX + 312} y={OY - 5} fontSize={7.7} fontWeight={900} fill={MUTED} textAnchor="end">
         distance à l’épicentre (km)
       </text>
-      <text x={OX + 5} y={66} fontSize={7} fontWeight={900} fill={MUTED}>
+      <text x={OX + 5} y={66} fontSize={9.3} fontWeight={900} fill={MUTED}>
         temps d’arrivée (s)
       </text>
       {(['P', 'S', 'L'] as Wave[]).map((w) => {
@@ -377,7 +377,7 @@ const Hodo: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
           <g key={w}>
             <line x1={OX} y1={OY} x2={OX + dEnd * sx} y2={OY - tEnd * sy} stroke={WC[w]} strokeWidth={2.4} strokeLinecap="round" />
             {grow > 0.95 && (
-              <text x={OX + dEnd * sx + 6} y={OY - tEnd * sy + 3} fontSize={9} fontWeight={900} fill={WC[w]}>
+              <text x={OX + dEnd * sx + 6} y={OY - tEnd * sy + 3} fontSize={9.2} fontWeight={900} fill={WC[w]}>
                 {w}
               </text>
             )}
@@ -391,10 +391,10 @@ const Hodo: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
             <circle key={w} cx={OX + D * sx} cy={OY - (D / V_KM[w]) * sy} r={3.4} fill={WC[w]} stroke="#FFFFFF" strokeWidth={1} />
           ))}
           {/* P et S : à droite, sous leur droite ; L : à gauche, au-dessus (rien ne cache les droites) */}
-          <Label x={OX + D * sx + 7} y={OY - (D / V_KM.P) * sy + 11} text={`P à ${Math.round(D / V_KM.P)} s`} color={BLUE} fs={7} anchor="start" />
-          <Label x={OX + D * sx + 7} y={OY - (D / V_KM.S) * sy + 11} text={`S à ${Math.round(D / V_KM.S)} s`} color={ORANGE} fs={7} anchor="start" />
-          <Label x={OX + D * sx - 8} y={OY - (D / V_KM.L) * sy - 6} text={`L à ${Math.round(D / V_KM.L)} s`} color={GREEN} fs={7} anchor="end" />
-          <Tag x={OX + D * sx} y={OY - (D / V_KM.L) * sy - 22} text="station à 700 km" color={INK} fs={6.5} />
+          <Label x={OX + D * sx + 7} y={OY - (D / V_KM.P) * sy + 11} text={`P à ${Math.round(D / V_KM.P)} s`} color={BLUE} fs={9.3} anchor="start" />
+          <Label x={OX + D * sx + 7} y={OY - (D / V_KM.S) * sy + 11} text={`S à ${Math.round(D / V_KM.S)} s`} color={ORANGE} fs={9.3} anchor="start" />
+          <Label x={OX + D * sx - 8} y={OY - (D / V_KM.L) * sy - 6} text={`L à ${Math.round(D / V_KM.L)} s`} color={GREEN} fs={9.3} anchor="end" />
+          <Tag x={OX + D * sx} y={OY - (D / V_KM.L) * sy - 22} text="station à 700 km" color={INK} fs={9.3} />
         </g>
       )}
     </g>
@@ -426,30 +426,30 @@ const LabView: React.FC<{ d: number; tau: number; tried: number[] }> = ({ d, tau
       <path d={path} fill="none" stroke={INK} strokeWidth={1.1} />
       {(['P', 'S', 'L'] as Wave[]).map((w) =>
         tau >= tArr(d, w) ? (
-          <text key={w} x={X0 + tArr(d, w) * kx} y={70} fontSize={8} fontWeight={900} fill={WC[w]} textAnchor="middle">
+          <text key={w} x={X0 + tArr(d, w) * kx} y={70} fontSize={9.2} fontWeight={900} fill={WC[w]} textAnchor="middle">
             {w}
           </text>
         ) : null,
       )}
-      <text x={X0 + 340} y={128} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="end">
+      <text x={X0 + 340} y={128} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="end">
         0 → 400 s
       </text>
-      <text x={X0 + 2} y={128} fontSize={6.5} fontWeight={900} fill={MUTED}>
+      <text x={X0 + 2} y={128} fontSize={9.3} fontWeight={900} fill={MUTED}>
         {`sismogramme, station à ${d} km`}
       </text>
       {/* hodographe qui se construit */}
       <line x1={OX} y1={OY} x2={OX + 306} y2={OY} stroke={INK} strokeWidth={1.1} />
       <line x1={OX} y1={OY} x2={OX} y2={144} stroke={INK} strokeWidth={1.1} />
-      <text x={OX + 306} y={OY - 4} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="end">
+      <text x={OX + 306} y={OY - 4} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="end">
         distance (km)
       </text>
-      <text x={OX + 4} y={148} fontSize={6.5} fontWeight={900} fill={MUTED}>
+      <text x={OX + 4} y={148} fontSize={9.3} fontWeight={900} fill={MUTED}>
         temps (s)
       </text>
-      <text x={OX - 4} y={OY - 400 * sy + 3} fontSize={6} fontWeight={800} fill={MUTED} textAnchor="end">
+      <text x={OX - 4} y={OY - 400 * sy + 3} fontSize={9.2} fontWeight={800} fill={MUTED} textAnchor="end">
         400
       </text>
-      <text x={OX + 1000 * sx} y={OY + 9} fontSize={6} fontWeight={800} fill={MUTED} textAnchor="middle">
+      <text x={OX + 1000 * sx} y={OY + 9} fontSize={9.2} fontWeight={800} fill={MUTED} textAnchor="middle">
         1000
       </text>
       {tried.length >= 3 &&

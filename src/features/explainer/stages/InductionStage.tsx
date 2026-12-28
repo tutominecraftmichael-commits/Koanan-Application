@@ -214,7 +214,7 @@ const Galva: React.FC<{ x: number; y: number; defl: number; marks?: { v: number;
       })}
       <line x1={x} y1={cy} x2={tip.x} y2={tip.y} stroke={RED} strokeWidth={1.9} strokeLinecap="round" />
       <circle cx={x} cy={cy} r={2.7} fill="#0F172A" />
-      <text x={x - 29} y={y + 20} fontSize={8} fontWeight={900} fill="#FFFFFF">
+      <text x={x - 29} y={y + 20} fontSize={9.2} fontWeight={900} fill="#FFFFFF">
         G
       </text>
       <circle cx={x - 22} cy={y - 24} r={2.4} fill="#94A3B8" />
@@ -234,7 +234,7 @@ const MiniGalva: React.FC<{ x: number; y: number; defl: number }> = ({ x, y, def
       ))}
       <line x1={x} y1={y + 5} x2={x + 13 * Math.sin(a)} y2={y + 5 - 13 * Math.cos(a)} stroke={RED} strokeWidth={1.8} strokeLinecap="round" />
       <circle cx={x} cy={y + 5} r={2} fill="#0F172A" />
-      <text x={x} y={y + 14} fontSize={6} fontWeight={900} fill="#1E293B" textAnchor="middle">
+      <text x={x} y={y + 14} fontSize={9.2} fontWeight={900} fill="#1E293B" textAnchor="middle">
         G
       </text>
     </g>
@@ -315,7 +315,7 @@ const FluxGauge: React.FC<{ x: number; y: number; v: number }> = ({ x, y, v }) =
       <rect x={x - 9} y={y - H - 3} width={18} height={2 * H + 6} rx={4} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1} />
       <rect x={x - 5} y={h >= 0 ? y - h : y} width={10} height={Math.abs(h)} rx={2} fill={PURPLE} opacity={0.85} />
       <line x1={x - 9} y1={y} x2={x + 9} y2={y} stroke="#64748B" strokeWidth={1} />
-      <Label x={x} y={y - H - 10} text="flux Φ" color={PURPLE} fs={9} />
+      <Label x={x} y={y - H - 10} text="flux Φ" color={PURPLE} fs={9.2} />
     </g>
   );
 };
@@ -472,25 +472,25 @@ export const InductionStage: React.FC<StageProps<InductionState>> = ({ state, in
           />
         )}
         {state.showFlux && <FluxGauge x={352} y={AX} v={flux} />}
-        {tag && op > 0.5 && <Tag x={mx} y={96} text={tag === 'lent' ? 'lentement' : 'vite !'} color={tag === 'lent' ? '#64748B' : ORANGE} fs={9} />}
+        {tag && op > 0.5 && <Tag x={mx} y={96} text={tag === 'lent' ? 'lentement' : 'vite !'} color={tag === 'lent' ? '#64748B' : ORANGE} fs={9.2} />}
         {marks && marks.length > 0 && (
           <g>
-            <Label x={342} y={192} text="gris : lentement" color="#64748B" fs={8} />
-            {marks.length > 1 && <Label x={342} y={207} text="orange : vite" color={ORANGE} fs={8} />}
+            <Label x={342} y={192} text="gris : lentement" color="#64748B" fs={9.2} />
+            {marks.length > 1 && <Label x={342} y={207} text="orange : vite" color={ORANGE} fs={9.2} />}
           </g>
         )}
         {state.names && (
           <g className="sp2-fade">
-            <Label x={mx} y={88} text="aimant droit" color={INK} fs={9} />
-            <Label x={260} y={80} text="bobine (fil de cuivre enroulé)" color="#B45309" fs={9} />
-            <Label x={218} y={196} text="galvanomètre" color={INK} fs={9} anchor="end" />
-            <Label x={218} y={210} text="zéro au milieu" color="#64748B" fs={8} anchor="end" />
+            <Label x={mx} y={88} text="aimant droit" color={INK} fs={9.2} />
+            <Label x={260} y={80} text="bobine (fil de cuivre enroulé)" color="#B45309" fs={9.2} />
+            <Label x={218} y={196} text="galvanomètre" color={INK} fs={9.2} anchor="end" />
+            <Label x={218} y={210} text="zéro au milieu" color="#64748B" fs={9.2} anchor="end" />
           </g>
         )}
         {state.roles && (
           <g className="sp2-fade">
-            <Tag x={mx} y={84} text="inducteur" color={PURPLE} fs={9} />
-            <Tag x={260} y={80} text="induit" color={ORANGE} fs={9} />
+            <Tag x={mx} y={84} text="inducteur" color={PURPLE} fs={9.2} />
+            <Tag x={260} y={80} text="induit" color={ORANGE} fs={9.2} />
           </g>
         )}
       </g>
@@ -561,7 +561,7 @@ export const InductionStage: React.FC<StageProps<InductionState>> = ({ state, in
             speed={60 * needle}
           />
         )}
-        <Tag x={120} y={200} text="on fait tourner la spire" color={INK} fs={9} />
+        <Tag x={120} y={200} text="on fait tourner la spire" color={INK} fs={9.2} />
       </g>
     );
   };
@@ -590,7 +590,7 @@ export const InductionStage: React.FC<StageProps<InductionState>> = ({ state, in
         ))}
         {/* champ B constant (vers l'écran) */}
         <rect x={62} y={84} width={330} height={120} rx={8} fill={PURPLE} fillOpacity={0.06} stroke={PURPLE} strokeWidth={1.2} strokeDasharray="6 4" />
-        <Label x={227} y={78} text="champ B constant, il entre dans l’écran" color={PURPLE} fs={9} />
+        <Label x={227} y={78} text="champ B constant, il entre dans l’écran" color={PURPLE} fs={9.2} />
         {[86, 116, 146, 176, 206, 236, 266, 296, 326, 356, 386].map((x) => [97, 144, 191].map((y) => <FieldSym key={`${x}-${y}`} x={x} y={y} r={4} />))}
         {/* la surface du circuit */}
         <rect x={62} y={115} width={Math.max(0, xb - 62)} height={58} fill={PURPLE} opacity={0.16} />
@@ -630,9 +630,9 @@ export const InductionStage: React.FC<StageProps<InductionState>> = ({ state, in
           y={198}
           text={!moving ? 'S ne change pas : pas de courant' : sg > 0 ? 'on pousse : S grandit' : 'on tire : S diminue'}
           color={!moving ? '#64748B' : sg > 0 ? GREEN : ORANGE}
-          fs={9}
+          fs={9.2}
         />
-        <Label x={40} y={60} text="vu de dessus" color="#475569" fs={9} anchor="start" />
+        <Label x={40} y={60} text="vu de dessus" color="#475569" fs={9.2} anchor="start" />
       </g>
     );
   };
@@ -686,7 +686,7 @@ export const InductionStage: React.FC<StageProps<InductionState>> = ({ state, in
         <line x1={108} y1={178} x2={lEnd.x} y2={lEnd.y} stroke="#0F172A" strokeWidth={2.4} strokeLinecap="round" />
         <Label x={123} y={196} text="K" color={INK} fs={10} />
         <rect x={20} y={194} width={60} height={30} rx={4} fill="#334155" />
-        <text x={50} y={216} fontSize={7.5} fontWeight={800} fill="#FFFFFF" textAnchor="middle">
+        <text x={50} y={216} fontSize={9.2} fontWeight={800} fill="#FFFFFF" textAnchor="middle">
           générateur
         </text>
         <circle cx={34} cy={199} r={4.5} fill={RED} stroke="#FFFFFF" strokeWidth={1} />
@@ -722,9 +722,9 @@ export const InductionStage: React.FC<StageProps<InductionState>> = ({ state, in
             speed={70 * needle}
           />
         )}
-        <Label x={97} y={74} text="bobine inductrice" color={INK} fs={9} />
-        <Label x={267} y={74} text="bobine induite" color="#B45309" fs={9} />
-        <Tag x={97} y={160} text={iText} color={AMBER} fs={9} />
+        <Label x={97} y={74} text="bobine inductrice" color={INK} fs={9.2} />
+        <Label x={267} y={74} text="bobine induite" color="#B45309" fs={9.2} />
+        <Tag x={97} y={160} text={iText} color={AMBER} fs={9.2} />
         {state.showFlux && <FluxGauge x={358} y={112} v={I} />}
       </g>
     );

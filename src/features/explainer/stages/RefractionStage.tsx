@@ -230,13 +230,13 @@ export const RefractionStage: React.FC<StageProps<RefractionState>> = ({ state, 
       </g>
       <Laser i1={i1} />
       <circle cx={IX} cy={IY} r={2.6} fill={INK} />
-      <text x={IX + 5} y={IY - 5} fontSize={8} fontWeight={900} fill={INK}>
+      <text x={IX + 5} y={IY - 5} fontSize={9.2} fontWeight={900} fill={INK}>
         I
       </text>
-      <text x={16} y={68} fontSize={8.5} fontWeight={900} fill={BLUE}>
+      <text x={16} y={68} fontSize={9.2} fontWeight={900} fill={BLUE}>
         air : n₁ = 1,00
       </text>
-      <text x={16} y={232} fontSize={8.5} fontWeight={900} fill={ORANGE}>
+      <text x={16} y={232} fontSize={9.2} fontWeight={900} fill={ORANGE}>
         {`${medium} : n₂ = ${NTXT[medium]}`}
       </text>
       {showAngles && (
@@ -245,12 +245,12 @@ export const RefractionStage: React.FC<StageProps<RefractionState>> = ({ state, 
           <path d={arc(i2, 42, 1, 1)} fill="none" stroke={ORANGE} strokeWidth={1.8} />
           {i1 < 40 ? (
             // petit angle : l'étiquette passe à gauche du rayon (sinon elle le cache)
-            <Label x={IX - 44 * Math.tan(i1 * RAD) - 6} y={IY - 41} text={`i₁ = ${fmt(i1, 0)}°`} color={BLUE} fs={8} anchor="end" />
+            <Label x={IX - 44 * Math.tan(i1 * RAD) - 6} y={IY - 41} text={`i₁ = ${fmt(i1, 0)}°`} color={BLUE} fs={9.2} anchor="end" />
           ) : (
-            <Label x={at(i1 / 2, 52, -1, -1)[0] - 8} y={at(i1 / 2, 52, -1, -1)[1] + 3} text={`i₁ = ${fmt(i1, 0)}°`} color={BLUE} fs={8} />
+            <Label x={at(i1 / 2, 52, -1, -1)[0] - 8} y={at(i1 / 2, 52, -1, -1)[1] + 3} text={`i₁ = ${fmt(i1, 0)}°`} color={BLUE} fs={9.2} />
           )}
-          <Label x={at(i2 / 2, 62, 1, 1)[0] + 10} y={at(i2 / 2, 62, 1, 1)[1] + 3} text={`i₂ = ${fmt(i2, 1)}°`} color={ORANGE} fs={8} />
-          <text x={IX + 4} y={64} fontSize={7} fontWeight={900} fill={PURPLE}>
+          <Label x={at(i2 / 2, 62, 1, 1)[0] + 10} y={at(i2 / 2, 62, 1, 1)[1] + 3} text={`i₂ = ${fmt(i2, 1)}°`} color={ORANGE} fs={9.2} />
+          <text x={IX + 4} y={64} fontSize={9.3} fontWeight={900} fill={PURPLE}>
             normale
           </text>
         </g>
@@ -261,33 +261,33 @@ export const RefractionStage: React.FC<StageProps<RefractionState>> = ({ state, 
           {i1 < 40 ? (
             <Label x={IX + 30 * Math.tan(i1 * RAD) + 6} y={IY - 27} text={`r = ${fmt(i1, 0)}°`} color={AMBER} fs={7.5} anchor="start" />
           ) : (
-            <Label x={at(i1 / 2, 46, 1, -1)[0] + 12} y={at(i1 / 2, 46, 1, -1)[1] + 3} text={`r = ${fmt(i1, 0)}°`} color={AMBER} fs={7.5} />
+            <Label x={at(i1 / 2, 46, 1, -1)[0] + 12} y={at(i1 / 2, 46, 1, -1)[1] + 3} text={`r = ${fmt(i1, 0)}°`} color={AMBER} fs={9.2} />
           )}
         </g>
       )}
       {state.surface && (
         <g className="sp2-fade">
           <path d={`M${IX - 40} ${IY} A40 40 0 0 1 ${at(i1, 40, -1, -1)[0].toFixed(1)} ${at(i1, 40, -1, -1)[1].toFixed(1)}`} fill="none" stroke={RED} strokeWidth={1.8} />
-          <Label x={IX - 70} y={IY - 8} text="30° avec la surface" color={RED} fs={7.5} />
+          <Label x={IX - 70} y={IY - 8} text="30° avec la surface" color={RED} fs={9.2} />
         </g>
       )}
       {(state.calc || isLab) && (
         <g>
           <rect x={300} y={168} width={90} height={56} rx={8} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1} opacity={0.95} />
-          <text x={345} y={186} fontSize={7.5} fontWeight={900} fill={BLUE} textAnchor="middle">
+          <text x={345} y={186} fontSize={9.2} fontWeight={900} fill={BLUE} textAnchor="middle">
             {`n₁ sin i₁ = ${fmt(Math.sin(i1 * RAD), 2)}`}
           </text>
-          <text x={345} y={202} fontSize={7.5} fontWeight={900} fill={ORANGE} textAnchor="middle">
+          <text x={345} y={202} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="middle">
             {`n₂ sin i₂ = ${fmt(n2 * Math.sin(i2 * RAD), 2)}`}
           </text>
-          <text x={345} y={217} fontSize={7} fontWeight={900} fill={GREEN} textAnchor="middle">
+          <text x={345} y={217} fontSize={9.3} fontWeight={900} fill={GREEN} textAnchor="middle">
             égaux !
           </text>
         </g>
       )}
       {state.compare && (
         <g className="sp2-pop" key={medium}>
-          <Tag x={300} y={IY + 22} text={medium === 'verre' ? 'verre : plus près de la normale' : 'eau'} color={medium === 'verre' ? GREEN : BLUE} fs={7.5} />
+          <Tag x={300} y={IY + 22} text={medium === 'verre' ? 'verre : plus près de la normale' : 'eau'} color={medium === 'verre' ? GREEN : BLUE} fs={9.2} />
         </g>
       )}
     </g>
@@ -305,24 +305,24 @@ export const RefractionStage: React.FC<StageProps<RefractionState>> = ({ state, 
       <g>
         <rect x={6} y={50} width={388} height={190} rx={12} fill="#FFFFFF" stroke="#CBD5E1" strokeWidth={1.2} />
         <path d="M70 172 L330 172 L374 128 L114 128 Z" fill={FILL.eau} opacity={0.8} stroke={EDGE.eau} strokeWidth={1.2} />
-        <text x={300} y={186} fontSize={8} fontWeight={900} fill={ORANGE}>
+        <text x={300} y={186} fontSize={9.2} fontWeight={900} fill={ORANGE}>
           surface de l’eau
         </text>
         {pl > 0 && (
           <g opacity={pl}>
             <path d="M110 62 L290 62 L290 236 L110 236 Z" fill={GREEN} opacity={0.13} stroke={GREEN} strokeWidth={1.2} strokeDasharray="5 3" />
-            <Label x={160} y={78} text="plan d’incidence" color={GREEN} fs={8} />
+            <Label x={160} y={78} text="plan d’incidence" color={GREEN} fs={9.2} />
           </g>
         )}
         <line x1={IX} y1={66} x2={IX} y2={234} stroke={PURPLE} strokeWidth={1.2} strokeDasharray="5 4" />
-        <text x={IX + 4} y={72} fontSize={7} fontWeight={900} fill={PURPLE}>
+        <text x={IX + 4} y={72} fontSize={9.3} fontWeight={900} fill={PURPLE}>
           normale
         </text>
         <Beam from={inc} to={[IX, IY]} g={still ? 1 : p1} />
         <Beam from={[IX, IY]} to={ref} g={still ? 1 : p2} />
         <circle cx={IX} cy={IY} r={2.6} fill={INK} />
-        <Tag x={96} y={112} text="incident" color={RED} fs={7} />
-        <Tag x={300} y={214} text="réfracté" color={RED} fs={7} />
+        <Tag x={96} y={112} text="incident" color={RED} fs={9.3} />
+        <Tag x={300} y={214} text="réfracté" color={RED} fs={9.3} />
       </g>
     );
   })();

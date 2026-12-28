@@ -304,10 +304,10 @@ export const VariedStage: React.FC<StageProps<VariedState>> = ({ state, interact
                   return (
                     <g key={k}>
                       <circle cx={x} cy={240} r={3.2} fill="#FDE047" stroke={INK} strokeWidth={1} />
-                      <text x={x} y={k % 2 ? 274 : 262} fontSize={8} fontWeight={900} fill="#F8FAFC" textAnchor="middle">
+                      <text x={x} y={k % 2 ? 274 : 262} fontSize={9.2} fontWeight={900} fill="#F8FAFC" textAnchor="middle">
                         {k} s
                       </text>
-                      {k > 0 && <Bracket x1={px} x2={x} y={190} color="#FFFFFF" text={`${posAt(motion, k) - posAt(motion, k - 1)} m`} fs={8} />}
+                      {k > 0 && <Bracket x1={px} x2={x} y={190} color="#FFFFFF" text={`${posAt(motion, k) - posAt(motion, k - 1)} m`} fs={9.2} />}
                       {withVec && <Arrow x={x} y={240} dx={R_V * velAt(motion, k)} dy={0} color="#4ADE80" w={2.6} />}
                     </g>
                   );
@@ -318,7 +318,7 @@ export const VariedStage: React.FC<StageProps<VariedState>> = ({ state, interact
                   y={294}
                   text={motion === 'accel' ? 'la flèche s’allonge : de 0 à 20 m/s' : motion === 'decel' ? 'la flèche raccourcit : de 20 m/s à 0' : 'la flèche ne change pas : 10 m/s'}
                   color={motion === 'accel' ? GREEN : motion === 'decel' ? RED : BLUE}
-                  fs={9}
+                  fs={9.2}
                 />
               )}
 
@@ -373,7 +373,7 @@ export const VariedStage: React.FC<StageProps<VariedState>> = ({ state, interact
                   <Arrow x={142} y={DROP[k]} dx={0} dy={0.6 * (14 + 10 * k)} color={GREEN} w={2.4} />
                 </g>
               ))}
-              {fallN >= 6 && <Tag x={130} y={284} text="chute : accéléré" color={GREEN} fs={9} />}
+              {fallN >= 6 && <Tag x={130} y={284} text="chute : accéléré" color={GREEN} fs={9.2} />}
               {/* montée */}
               {state.fall === 'both' &&
                 Array.from({ length: upN }, (_, k) => (
@@ -384,7 +384,7 @@ export const VariedStage: React.FC<StageProps<VariedState>> = ({ state, interact
                 ))}
               {state.fall === 'both' && upN >= 6 && (
                 <g>
-                  <Tag x={280} y={284} text="montée : ralenti" color={RED} fs={9} />
+                  <Tag x={280} y={284} text="montée : ralenti" color={RED} fs={9.2} />
                 </g>
               )}
             </g>
@@ -404,14 +404,14 @@ export const VariedStage: React.FC<StageProps<VariedState>> = ({ state, interact
               ))}
               {Array.from({ length: rN }, (_, k) => (
                 <g key={k} className={still ? undefined : 'sp2-fade'}>
-                  <Bracket x1={recX(k)} x2={recX(k + 1)} y={REC_Y - 14} color={rstep === 'verdict' ? RED : BLUE} text={REC_GAPS[k]} fs={9} />
+                  <Bracket x1={recX(k)} x2={recX(k + 1)} y={REC_Y - 14} color={rstep === 'verdict' ? RED : BLUE} text={REC_GAPS[k]} fs={9.2} />
                 </g>
               ))}
-              {rstep === 'verdict' && <Tag x={200} y={206} text="5,0 > 3,8 > 2,6 > 1,4 : les écarts diminuent → ralenti" color={RED} fs={9} />}
+              {rstep === 'verdict' && <Tag x={200} y={206} text="5,0 > 3,8 > 2,6 > 1,4 : les écarts diminuent → ralenti" color={RED} fs={9.2} />}
               {rstep === 'v2' && (
                 <g className="sp2-fade">
-                  <Bracket x1={recX(1)} x2={recX(3)} y={REC_Y + 28} color={PURPLE} text="M₁M₃ = 3,8 + 2,6 = 6,4 cm" down fs={9} />
-                  <Tag x={200} y={92} text="durée de M₁ à M₃ : 2τ = 80 ms = 0,080 s" color={ORANGE} fs={9} />
+                  <Bracket x1={recX(1)} x2={recX(3)} y={REC_Y + 28} color={PURPLE} text="M₁M₃ = 3,8 + 2,6 = 6,4 cm" down fs={9.2} />
+                  <Tag x={200} y={92} text="durée de M₁ à M₃ : 2τ = 80 ms = 0,080 s" color={ORANGE} fs={9.2} />
                 </g>
               )}
             </g>

@@ -366,7 +366,7 @@ export const LensStage: React.FC<StageProps<LensState>> = ({ state, interactive,
       {state.camera && (
         <g className="sp2-fade">
           <rect x={LX - 14} y={AX - 92} width={SX - LX + 24} height={184} rx={10} fill="#0F172A" opacity={0.07} stroke="#334155" strokeWidth={1.2} />
-          <Label x={(LX + SX) / 2 + 5} y={AX - 76} text="appareil photo" color={INK} fs={7.5} />
+          <Label x={(LX + SX) / 2 + 5} y={AX - 76} text="appareil photo" color={INK} fs={9.2} />
         </g>
       )}
       <line x1={10} y1={AX} x2={XR - 2} y2={AX} stroke="#94A3B8" strokeWidth={1} />
@@ -380,7 +380,7 @@ export const LensStage: React.FC<StageProps<LensState>> = ({ state, interactive,
       ).map(([x, l]) => (
         <g key={l}>
           <line x1={x} y1={AX - 4} x2={x} y2={AX + 4} stroke={INK} strokeWidth={1.4} />
-          <text x={x} y={AX + 14} fontSize={8} fontWeight={900} fill={INK} textAnchor="middle">
+          <text x={x} y={AX + 14} fontSize={8.7} fontWeight={900} fill={INK} textAnchor="middle">
             {l}
           </text>
         </g>
@@ -392,7 +392,7 @@ export const LensStage: React.FC<StageProps<LensState>> = ({ state, interactive,
       {showScreen && (
         <g>
           <rect x={SX - 2.5} y={AX - 90} width={5} height={180} rx={2} fill="#94A3B8" />
-          <text x={SX} y={AX - 94} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="middle">
+          <text x={SX} y={AX - 94} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
             {state.camera ? 'pellicule' : 'écran'}
           </text>
         </g>
@@ -419,10 +419,10 @@ export const LensStage: React.FC<StageProps<LensState>> = ({ state, interactive,
       </g>
       {/* objet */}
       <Arrow x={o.xA} y0={AX} y1={o.B[1]} color={ORANGE} />
-      <text x={o.xA} y={AX + 13} fontSize={8} fontWeight={900} fill={ORANGE} textAnchor="middle">
+      <text x={o.xA} y={AX + 13} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="middle">
         A
       </text>
-      <text x={o.xA - 9} y={o.B[1] + 3} fontSize={8} fontWeight={900} fill={ORANGE} textAnchor="end">
+      <text x={o.xA - 9} y={o.B[1] + 3} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="end">
         B
       </text>
       {/* image */}
@@ -441,7 +441,7 @@ export const LensStage: React.FC<StageProps<LensState>> = ({ state, interactive,
           <text x={Bp[0] + 8} y={Bp[1] + (Bp[1] > AX ? 9 : 0)} fontSize={8} fontWeight={900} fill={PURPLE}>
             B′
           </text>
-          <text x={o.real ? Bp[0] + 6 : Bp[0]} y={o.real ? AX - 6 : AX + 24} fontSize={8} fontWeight={900} fill={PURPLE} textAnchor={o.real ? 'start' : 'middle'}>
+          <text x={o.real ? Bp[0] + 6 : Bp[0]} y={o.real ? AX - 6 : AX + 24} fontSize={9.2} fontWeight={900} fill={PURPLE} textAnchor={o.real ? 'start' : 'middle'}>
             A′
           </text>
         </g>
@@ -451,23 +451,23 @@ export const LensStage: React.FC<StageProps<LensState>> = ({ state, interactive,
         (sharp ? (
           <g>
             <line x1={SX} y1={AX} x2={SX} y2={Bp ? Bp[1] : AX} stroke={PURPLE} strokeWidth={4} strokeLinecap="round" />
-            <Tag x={SX + (SX > 330 ? -30 : 30)} y={AX + 70} text="nette !" color={GREEN} fs={8} />
+            <Tag x={SX + (SX > 330 ? -30 : 30)} y={AX + 70} text="nette !" color={GREEN} fs={9.2} />
           </g>
         ) : (
           <g>
             <rect x={SX - 3} y={patch.y0} width={6} height={Math.max(2, patch.y1 - patch.y0)} rx={3} fill={PURPLE} opacity={0.3} />
-            <Tag x={SX + (SX > 330 ? -30 : 30)} y={AX + 70} text={o.real ? 'floue' : 'jamais nette'} color={o.real ? AMBER : RED} fs={8} />
+            <Tag x={SX + (SX > 330 ? -30 : 30)} y={AX + 70} text={o.real ? 'floue' : 'jamais nette'} color={o.real ? AMBER : RED} fs={9.2} />
           </g>
         ))}
       {state.eye && (
         <g className="sp2-fade">
           <Eye x={350} y={AX - 22} />
-          <Label x={350} y={AX - 40} text="l’œil regarde" color={MUTED} fs={7} />
+          <Label x={350} y={AX - 40} text="l’œil regarde" color={MUTED} fs={9.3} />
         </g>
       )}
       {(state.nature || isLab) && imgOn && (
         <g className="sp2-pop" key={natureOf(o)}>
-          <Tag x={o.real ? 300 : 110} y={o.real ? 68 : 226} text={`image ${natureOf(o)}`} color={PURPLE} fs={7.5} />
+          <Tag x={o.real ? 300 : 110} y={o.real ? 68 : 226} text={`image ${natureOf(o)}`} color={PURPLE} fs={9.2} />
         </g>
       )}
     </g>

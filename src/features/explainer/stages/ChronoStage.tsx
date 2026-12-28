@@ -325,11 +325,11 @@ export const ChronoStage: React.FC<StageProps<ChronoState>> = ({ state, interact
               {state.focus === 'lamp' && <circle cx={36} cy={56} r={26} fill="none" stroke="#F59E0B" strokeWidth={3} className="sp2-pulse" />}
               {state.focus === 'camera' && <circle cx={321} cy={58} r={30} fill="none" stroke="#F59E0B" strokeWidth={3} className="sp2-pulse" />}
               {dark && (
-                <text x={321} y={98} fontSize={8} fontWeight={800} fill="#94A3B8" textAnchor="middle">
+                <text x={321} y={98} fontSize={9.2} fontWeight={800} fill="#94A3B8" textAnchor="middle">
                   photo ouverte
                 </text>
               )}
-              {(dark || isLab) && <Tag x={52} y={112} text="éclair toutes les τ" color={ORANGE} fs={8.5} />}
+              {(dark || isLab) && <Tag x={52} y={112} text="éclair toutes les τ" color={ORANGE} fs={9.2} />}
 
               {/* l'éclair éclaire toute la pièce un instant */}
               {flash > 0 && <rect x={-3000} y={-3000} width={6400} height={3000 + RAIL_Y + 30} fill="#FFFFFF" opacity={flash * 0.18} />}

@@ -175,19 +175,19 @@ const Circuit: React.FC<{ ph: Phase; chartPts?: Pt[]; focus?: CapacitorState['fo
       {/* le générateur */}
       <line x1={XG - 14} y1={140} x2={XG + 14} y2={140} stroke={INK} strokeWidth={2.4} />
       <line x1={XG - 7} y1={152} x2={XG + 7} y2={152} stroke={INK} strokeWidth={4} />
-      <text x={XG - 22} y={138} fontSize={9} fontWeight={900} fill={RED}>
+      <text x={XG - 22} y={138} fontSize={9.2} fontWeight={900} fill={RED}>
         +
       </text>
-      <text x={XG + 18} y={150} fontSize={8} fontWeight={900} fill={INK}>
+      <text x={XG + 18} y={150} fontSize={9.2} fontWeight={900} fill={INK}>
         6 V
       </text>
       {/* l'interrupteur K */}
       <circle cx={C1[0]} cy={C1[1]} r={2.6} fill={INK} />
       <circle cx={C2[0]} cy={C2[1]} r={2.6} fill={INK} />
-      <text x={C1[0] - 3} y={YT - 7} fontSize={8} fontWeight={900} fill={INK}>
+      <text x={C1[0] - 3} y={YT - 7} fontSize={9.2} fontWeight={900} fill={INK}>
         1
       </text>
-      <text x={C2[0] - 2} y={YT - 7} fontSize={8} fontWeight={900} fill={INK}>
+      <text x={C2[0] - 2} y={YT - 7} fontSize={9.2} fontWeight={900} fill={INK}>
         2
       </text>
       <line x1={PX} y1={PY} x2={blade[0]} y2={blade[1]} stroke={INK} strokeWidth={2.4} strokeLinecap="round" />
@@ -199,7 +199,7 @@ const Circuit: React.FC<{ ph: Phase; chartPts?: Pt[]; focus?: CapacitorState['fo
       <rect x={PX - PW} y={AY + 2} width={PW * 2} height={BY - AY - 4} fill="#FEF3C7" opacity={focus === 'dielectric' ? 1 : 0.7} />
       <line x1={PX - PW} y1={AY} x2={PX + PW} y2={AY} stroke={RED} strokeWidth={3.5} />
       <line x1={PX - PW} y1={BY} x2={PX + PW} y2={BY} stroke={BLUE} strokeWidth={3.5} />
-      <text x={PX - PW - 10} y={AY + 3} fontSize={8.5} fontWeight={900} fill={RED}>
+      <text x={PX - PW - 10} y={AY + 3} fontSize={8.7} fontWeight={900} fill={RED}>
         A
       </text>
       <text x={PX - PW - 10} y={BY + 4} fontSize={8.5} fontWeight={900} fill={BLUE}>
@@ -225,7 +225,7 @@ const Circuit: React.FC<{ ph: Phase; chartPts?: Pt[]; focus?: CapacitorState['fo
       <text x={288} y={183} fontSize={11} fontWeight={900} fill="#86EFAC" textAnchor="middle">
         {`U = ${fmt(u, 1)} V`}
       </text>
-      <text x={288} y={208} fontSize={6.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={288} y={208} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
         voltmètre
       </text>
       {/* les électrons */}
@@ -238,7 +238,7 @@ const Circuit: React.FC<{ ph: Phase; chartPts?: Pt[]; focus?: CapacitorState['fo
       <line x1={PX} y1={GY - 7} x2={PX} y2={GY - 4} stroke={MUTED} strokeWidth={1} />
       <line x1={PX} y1={GY + 8} x2={PX + 14 * Math.sin((phi * Math.PI) / 180)} y2={GY + 8 - 14 * Math.cos((phi * Math.PI) / 180)} stroke={RED} strokeWidth={1.8} strokeLinecap="round" />
       <circle cx={PX} cy={GY + 8} r={2} fill={INK} />
-      <text x={PX + GR + 4} y={GY + 4} fontSize={8.5} fontWeight={900} fill={INK}>
+      <text x={PX + GR + 4} y={GY + 4} fontSize={9.2} fontWeight={900} fill={INK}>
         G
       </text>
       {hot && (
@@ -246,7 +246,7 @@ const Circuit: React.FC<{ ph: Phase; chartPts?: Pt[]; focus?: CapacitorState['fo
         <g opacity={Math.min(1, Math.abs(i) * 4)}>
           <line x1={PX - 9} y1={i > 0 ? 102 : 114} x2={PX - 9} y2={i > 0 ? 110 : 106} stroke={ORANGE} strokeWidth={1.8} />
           <path d={i > 0 ? `M${PX - 12} 109 L${PX - 9} 115 L${PX - 6} 109 Z` : `M${PX - 12} 107 L${PX - 9} 101 L${PX - 6} 107 Z`} fill={ORANGE} />
-          <text x={PX - 15} y={112} fontSize={8} fontWeight={900} fill={ORANGE} textAnchor="end">
+          <text x={PX - 15} y={112} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="end">
             i
           </text>
         </g>
@@ -257,10 +257,10 @@ const Circuit: React.FC<{ ph: Phase; chartPts?: Pt[]; focus?: CapacitorState['fo
           <rect x={250} y={88} width={80} height={60} rx={6} fill="#F8FAFC" stroke="#CBD5E1" strokeWidth={1} />
           <line x1={258} y1={118} x2={324} y2={118} stroke={MUTED} strokeWidth={1} />
           <line x1={258} y1={94} x2={258} y2={142} stroke={MUTED} strokeWidth={1} />
-          <text x={262} y={101} fontSize={7} fontWeight={900} fill={ORANGE}>
+          <text x={262} y={101} fontSize={9.3} fontWeight={900} fill={ORANGE}>
             i
           </text>
-          <text x={322} y={128} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="end">
+          <text x={322} y={128} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="end">
             t
           </text>
           {chartPts.length > 1 && <polyline points={chartPts.map((p) => p.join(',')).join(' ')} fill="none" stroke={ORANGE} strokeWidth={1.8} />}
@@ -269,25 +269,25 @@ const Circuit: React.FC<{ ph: Phase; chartPts?: Pt[]; focus?: CapacitorState['fo
       {/* repères */}
       {focus === 'electrons' && path && (
         <g className="sp2-fade">
-          <Tag x={ph.k === 2 ? 285 : 118} y={YT - 8} text="électrons" color={BLUE} fs={7.5} />
+          <Tag x={ph.k === 2 ? 285 : 118} y={YT - 8} text="électrons" color={BLUE} fs={9.2} />
         </g>
       )}
       {focus === 'dielectric' && (
         <g className="sp2-fade">
-          <Tag x={116} y={AY - 6} text="armatures A et B" color={PURPLE} fs={7} />
-          <Tag x={112} y={BY - 2} text="diélectrique (isolant)" color={AMBER} fs={7} />
+          <Tag x={116} y={AY - 6} text="armatures A et B" color={PURPLE} fs={8.5} />
+          <Tag x={112} y={BY - 2} text="diélectrique (isolant)" color={AMBER} fs={7.7} />
         </g>
       )}
       {focus === 'charges' && n > 0 && (
         <g className="sp2-fade">
-          <Tag x={118} y={AY - 4} text={`${n} charges +`} color={RED} fs={7} />
-          <Tag x={118} y={BY + 12} text={`${n} charges −`} color={BLUE} fs={7} />
+          <Tag x={118} y={AY - 4} text={`${n} charges +`} color={RED} fs={9.3} />
+          <Tag x={118} y={BY + 12} text={`${n} charges −`} color={BLUE} fs={9.3} />
         </g>
       )}
       {focus === 'montage' && (
         <g className="sp2-fade">
-          <Tag x={XG + 2} y={176} text="générateur" color={INK} fs={7} />
-          <Tag x={PX + 46} y={GY - 16} text="galvanomètre" color={ORANGE} fs={7} />
+          <Tag x={XG + 2} y={176} text="générateur" color={INK} fs={9.3} />
+          <Tag x={PX + 46} y={GY - 16} text="galvanomètre" color={ORANGE} fs={8.1} />
         </g>
       )}
     </g>
@@ -332,25 +332,25 @@ const Types: React.FC<{ polar?: boolean }> = ({ polar }) => {
       {plates(72, 'np')}
       {plates(200, 'p')}
       {plates(328, 'v')}
-      <text x={72} y={172} fontSize={8} fontWeight={900} fill={INK} textAnchor="middle">
+      <text x={72} y={172} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
         non polarisé
       </text>
-      <text x={200} y={172} fontSize={8} fontWeight={900} fill={INK} textAnchor="middle">
+      <text x={200} y={172} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
         polarisé
       </text>
-      <text x={200} y={184} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="middle">
+      <text x={200} y={184} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
         (électrochimique)
       </text>
-      <text x={328} y={172} fontSize={8} fontWeight={900} fill={INK} textAnchor="middle">
+      <text x={328} y={172} fontSize={9.2} fontWeight={900} fill={INK} textAnchor="middle">
         à capacité variable
       </text>
       {polar ? (
         <g className="sp2-fade">
           <rect x={146} y={88} width={108} height={104} rx={10} fill="none" stroke={RED} strokeWidth={2} strokeDasharray="5 3" />
-          <Tag x={200} y={214} text="sa borne + vers le + du générateur" color={RED} fs={7.5} />
+          <Tag x={200} y={214} text="sa borne + vers le + du générateur" color={RED} fs={9.2} />
         </g>
       ) : (
-        <Tag x={72} y={214} text="dans les deux sens" color={GREEN} fs={7} />
+        <Tag x={72} y={214} text="dans les deux sens" color={GREEN} fs={9.3} />
       )}
     </g>
   );

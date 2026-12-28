@@ -365,7 +365,7 @@ const Marks: React.FC<{ p: number; keys: MarkKey[] }> = ({ p, keys }) => (
         <g key={k} className="sp2-fade">
           <line x1={m.x} y1={m.y - 3} x2={tx} y2={ty} stroke={m.color} strokeWidth={0.9} opacity={0.8} />
           <circle cx={tx} cy={ty} r={1.6} fill={m.color} />
-          <Label x={m.x} y={m.y} text={m.text} color={m.color} fs={7.5} />
+          <Label x={m.x} y={m.y} text={m.text} color={m.color} fs={9.2} />
         </g>
       );
     })}
@@ -387,7 +387,7 @@ const Frise: React.FC<{ p: number }> = ({ p }) => {
         return (
           <g key={name}>
             <rect x={x + 1.5} y={222} width={W - 3} height={12} rx={6} fill={tone === 'cur' ? INK : tone === 'past' ? '#CBD5E1' : '#F1F5F9'} />
-            <text x={x + W / 2} y={230.5} fontSize={6.8} fontWeight={900} fill={tone === 'cur' ? '#FFFFFF' : tone === 'past' ? INK : MUTED} textAnchor="middle">
+            <text x={x + W / 2} y={230.5} fontSize={8.9} fontWeight={900} fill={tone === 'cur' ? '#FFFFFF' : tone === 'past' ? INK : MUTED} textAnchor="middle">
               {name}
             </text>
           </g>
@@ -424,12 +424,12 @@ const ChromoZoom: React.FC<{ e: number; still?: boolean; split?: boolean }> = ({
       {sep < 0.1 && (
         <g className="sp2-fade">
           <line x1={108} y1={93} x2={187} y2={104} stroke={BLUE} strokeWidth={0.9} />
-          <Label x={98} y={96} text="chromatide" color={BLUE} fs={8} />
+          <Label x={98} y={96} text="chromatide" color={BLUE} fs={9.2} />
           <line x1={292} y1={93} x2={213} y2={104} stroke={BLUE} strokeWidth={0.9} />
-          <Label x={302} y={96} text="chromatide sœur" color={BLUE} fs={8} />
+          <Label x={302} y={96} text="chromatide sœur" color={BLUE} fs={9.2} />
           <line x1={292} y1={175} x2={205} y2={143} stroke={INK} strokeWidth={0.9} />
-          <Label x={302} y={178} text="centromère" color={INK} fs={8} />
-          <Tag x={200} y={224} text="1 chromosome à 2 chromatides" color={BLUE} fs={7.5} />
+          <Label x={302} y={178} text="centromère" color={INK} fs={9.2} />
+          <Tag x={200} y={224} text="1 chromosome à 2 chromatides" color={BLUE} fs={9.2} />
         </g>
       )}
       {split && sep > 0.05 && sep < 0.97 && (
@@ -450,9 +450,9 @@ const ChromoZoom: React.FC<{ e: number; still?: boolean; split?: boolean }> = ({
       )}
       {split && sep > 0.6 && (
         <g className="sp2-fade">
-          <Label x={CX - 92} y={198} text="chromosome simple" color={BLUE} fs={7.5} />
-          <Label x={CX + 92} y={198} text="chromosome simple" color={BLUE} fs={7.5} />
-          <Tag x={200} y={224} text="→ 2 chromosomes à 1 chromatide" color={GREEN} fs={7.5} />
+          <Label x={CX - 92} y={198} text="chromosome simple" color={BLUE} fs={9.2} />
+          <Label x={CX + 92} y={198} text="chromosome simple" color={BLUE} fs={9.2} />
+          <Tag x={200} y={224} text="→ 2 chromosomes à 1 chromatide" color={GREEN} fs={9.2} />
         </g>
       )}
     </g>
@@ -487,7 +487,7 @@ const Order: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
               <g transform={`translate(${x} ${y}) scale(0.4) translate(${-CX} ${-CY})`}>
                 <Cell p={cell.p} plant wig={0} wk={1.5} />
               </g>
-              <Label x={x} y={y - 34} text={`cellule ${cell.n}`} color={INK} fs={7.5} />
+              <Label x={x} y={y - 34} text={`cellule ${cell.n}`} color={INK} fs={9.2} />
             </g>
           );
         })}
@@ -497,13 +497,13 @@ const Order: React.FC<{ e: number; still?: boolean }> = ({ e, still }) => {
               <text x={ORDER_X[cell.to]} y={192} fontSize={15} fontWeight={900} fill={ORANGE} textAnchor="middle">
                 {cell.letter}
               </text>
-              <text x={ORDER_X[cell.to]} y={204} fontSize={7.5} fontWeight={900} fill={MUTED} textAnchor="middle">
+              <text x={ORDER_X[cell.to]} y={204} fontSize={9.2} fontWeight={900} fill={MUTED} textAnchor="middle">
                 {cell.name}
               </text>
             </g>
           ))}
       </g>
-      <Tag x={200} y={228} text="dessin simplifié : 4 chromosomes au lieu de 16" color={MUTED} fs={6.5} />
+      <Tag x={200} y={228} text="dessin simplifié : 4 chromosomes au lieu de 16" color={MUTED} fs={9.3} />
     </g>
   );
 };
@@ -535,11 +535,11 @@ const Bilan: React.FC = () => (
     {MOTHER.map((m, i) => (
       <circle key={i} cx={m.x} cy={m.y} r={2.6} fill={INK} />
     ))}
-    <Label x={96} y={78} text="cellule mère" color={INK} fs={7.5} />
-    <Tag x={96} y={214} text="4 chromosomes à 2 chromatides" color={BLUE} fs={6.5} />
+    <Label x={96} y={78} text="cellule mère" color={INK} fs={9.2} />
+    <Tag x={96} y={214} text="4 chromosomes à 2 chromatides" color={BLUE} fs={9.3} />
     <line x1={160} y1={142} x2={198} y2={142} stroke={ORANGE} strokeWidth={2.2} />
     <path d="M196 137 L205 142 L196 147 Z" fill={ORANGE} />
-    <text x={181} y={134} fontSize={7.5} fontWeight={900} fill={ORANGE} textAnchor="middle">
+    <text x={181} y={134} fontSize={9.2} fontWeight={900} fill={ORANGE} textAnchor="middle">
       mitose
     </text>
     {[98, 186].map((yc) => (
@@ -551,8 +551,8 @@ const Bilan: React.FC = () => (
             <circle cx={258 + dd.dx} cy={yc + dd.dy} r={1.8} fill={INK} />
           </g>
         ))}
-        <Tag x={344} y={yc - 4} text="4 chromosomes" color={GREEN} fs={7} />
-        <text x={344} y={yc + 12} fontSize={7} fontWeight={900} fill={MUTED} textAnchor="middle">
+        <Tag x={344} y={yc - 4} text="4 chromosomes" color={GREEN} fs={9.3} />
+        <text x={344} y={yc + 12} fontSize={9.3} fontWeight={900} fill={MUTED} textAnchor="middle">
           à 1 chromatide
         </text>
       </g>
