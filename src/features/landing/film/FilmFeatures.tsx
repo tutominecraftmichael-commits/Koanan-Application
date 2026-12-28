@@ -5,7 +5,7 @@
  * Apparition douce au défilement (IntersectionObserver, une classe ajoutée une seule fois).
  */
 import React, { useEffect, useRef } from 'react';
-import { BookOpen, CalendarCheck, Camera, Flame, HeartPulse, MessageCircleQuestion, PenLine, Timer, Trophy } from 'lucide-react';
+import { BookOpen, CalendarCheck, Camera, Flame, HeartPulse, MessageCircleQuestion, PenLine, Timer, Trophy, WifiOff } from 'lucide-react';
 import { LookingPlush } from './LookingPlush';
 import { IconTile, type Tone } from '../../onboarding/burnout/ui';
 
@@ -52,10 +52,10 @@ const STEPS: Array<{ icon: React.ElementType; tone: Tone; title: string; text: s
 
 const FEATURES: Array<{ icon: React.ElementType; tone: Tone; title: string; text: string }> = [
   { icon: BookOpen, tone: 'blue', title: 'Des cours complets', text: 'Le programme de ta classe, découpé en mini-leçons claires, avec des schémas.' },
+  { icon: WifiOff, tone: 'sky', title: 'Même sans Internet', text: 'Une leçon ouverte une fois reste sur ton téléphone : tu révises sans connexion, où tu veux.' },
   { icon: PenLine, tone: 'orange', title: 'Des questions variées', text: 'Relier, compléter, choisir : chaque réponse est expliquée, et tu as une deuxième chance si tu te trompes.' },
   { icon: Timer, tone: 'amber', title: 'Devoirs blancs', text: 'Avant un devoir, entraîne-toi sur un sujet complet et chronométré, comme le jour J.' },
   { icon: MessageCircleQuestion, tone: 'violet', title: '« Je ne comprends pas »', text: 'Ton tuteur t’explique autrement, à l’écrit ou à l’oral, jusqu’à ce que ce soit clair.' },
-  { icon: Flame, tone: 'sky', title: 'Bougie et quêtes', text: 'Une série à garder allumée et des quêtes adaptées à ta semaine de cours.' },
   { icon: Trophy, tone: 'emerald', title: 'La ligue de la semaine', text: 'Gagne de l’XP en révisant et monte de division avec les autres élèves.' },
 ];
 

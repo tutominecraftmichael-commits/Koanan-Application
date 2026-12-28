@@ -34,7 +34,6 @@ export interface SubjectManagerProps {
   planTier?: 'free' | 'pro' | 'plus';
   onViewPricing?: () => void;
   onUpgradeToPro?: () => void;
-  onTriggerPlanner?: () => void;
   /** Classe de l'élève : la préparation aux devoirs n'est ouverte que pour certaines classes. */
   gradeLevel?: string;
   /** Pays de l'élève : devoirs seulement pour le programme ivoirien */
@@ -83,7 +82,6 @@ export const SubjectManager: React.FC<SubjectManagerProps> = ({
   planTier = 'free',
   onViewPricing,
   onUpgradeToPro,
-  onTriggerPlanner,
   gradeLevel,
   country,
 }) => {
@@ -246,7 +244,6 @@ export const SubjectManager: React.FC<SubjectManagerProps> = ({
       onUpdateSubjects([...subjects, newSub]);
     }
 
-    onTriggerPlanner?.();
     setIsModalOpen(false);
   };
 
@@ -257,7 +254,6 @@ export const SubjectManager: React.FC<SubjectManagerProps> = ({
     }
     if (confirm("Supprimer cette matière de votre cursus ? Toutes ses informations et thèmes associés seront supprimés.")) {
       onUpdateSubjects(subjects.filter(s => s.id !== id));
-      onTriggerPlanner?.();
       if (editingSubjectId === id) {
         setIsModalOpen(false);
       }
@@ -788,8 +784,8 @@ export const SubjectManager: React.FC<SubjectManagerProps> = ({
       <ProFeatureModal
         isOpen={isProModalOpen}
         onClose={() => setIsProModalOpen(false)}
-        featureTitle="Dates d'examens & Priorisation Partiels (KONAN PRO)"
-        featureDescription="L'intégration des dates d'épreuves et l'adaptation intelligente de l'emploi du temps fait partie du modèle KONAN PRO. Vos matières, coefficients et notes cibles restent 100% opérationnels en illimité dans votre modèle Gratuit."
+        featureTitle="Prépare tes devoirs avec KONAN Pro"
+        featureDescription="Des sujets de 2 h corrigés sur 20 et des séries de 30 questions. Tes matières et tes coefficients restent gratuits."
         onViewPricing={onViewPricing}
         onUpgradeToPro={onUpgradeToPro}
       />

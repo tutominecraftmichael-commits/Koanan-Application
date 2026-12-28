@@ -2823,8 +2823,6 @@ export const DuolingoOnboarding: React.FC<DuolingoOnboardingProps> = ({
                 requiredTier="plus"
                 featureTitle="KONAN PLUS"
                 featureDescription="KONAN PLUS ouvre bientôt. Laisse ton contact : on te prévient dès l'ouverture. En attendant, KONAN PRO est offert."
-                userEmail={registeredProfile?.email || authEmail}
-                userId={registeredProfile?.googleId}
               />
             </div>
           )}

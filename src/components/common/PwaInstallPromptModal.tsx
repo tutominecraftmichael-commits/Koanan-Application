@@ -133,7 +133,7 @@ export const PwaInstallPromptModal: React.FC = () => {
                   </span>
                 </p>
                 <p className="text-[11px] text-slate-400 truncate">
-                  {isIos ? "Ajoutez KONAN sur votre écran d'accueil Apple" : "Accès direct, ultra-rapide et hors-ligne"}
+                  {isIos ? "Ajoutez KONAN sur votre écran d'accueil Apple" : "Révise même sans Internet"}
                 </p>
               </div>
             </div>

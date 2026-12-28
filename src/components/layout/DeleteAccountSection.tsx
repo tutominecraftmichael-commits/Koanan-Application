@@ -51,16 +51,16 @@ export const DeleteAccountSection: React.FC<{ onDeleteAccount: (password?: strin
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="w-full flex items-center gap-2.5 p-3 rounded-xl bg-white border border-rose-200 hover:bg-rose-50 text-rose-700 dark:bg-transparent dark:border-rose-500/25 dark:hover:bg-rose-500/10 dark:text-rose-300 transition-colors text-xs cursor-pointer text-left"
+        className="w-full min-h-[60px] flex items-center gap-3 px-3.5 py-2.5 rounded-2xl k-keep-white bg-white border border-rose-200 hover:bg-rose-50 text-rose-700 dark:bg-transparent dark:border-rose-500/25 dark:hover:bg-rose-500/10 dark:text-rose-300 transition-colors cursor-pointer text-left"
       >
-        <Trash2 className="w-4 h-4 text-rose-600 dark:text-rose-400" />
-        <span className="font-semibold">Supprimer mon compte</span>
+        <span className="w-9 h-9 shrink-0 rounded-xl flex items-center justify-center bg-rose-100 dark:bg-rose-500/15" aria-hidden="true"><Trash2 className="w-[18px] h-[18px]" /></span>
+        <span className="text-[15px] font-bold">Supprimer mon compte</span>
       </button>
     );
   }
 
   return (
-    <div className="p-4 rounded-xl bg-rose-50 border border-rose-300 text-rose-900 dark:bg-rose-500/10 dark:border-rose-500/40 dark:text-rose-100 space-y-3 text-xs">
+    <div className="p-4 rounded-xl bg-rose-50 border border-rose-300 text-rose-900 dark:bg-rose-500/10 dark:border-rose-500/40 dark:text-rose-100 space-y-3 text-[14px]">
       <div className="flex items-start gap-2">
         <AlertTriangle className="w-4 h-4 mt-0.5 shrink-0 text-rose-600 dark:text-rose-400" />
         <div className="space-y-1.5">

@@ -1,18 +1,18 @@
 import React, { useState } from 'react';
-import { ArrowLeft, Check, Clock, Crown, MessageCircle, ShieldCheck, Star, User, X } from 'lucide-react';
-import { DISPLAY_PLANS, PAYMENTS_OPEN, PLUS_VISIBLE, SEMESTER_MONTHS, formatFcfa, type BillingPeriod } from '../../lib/subscriptionPlans';
+import {
+  CalendarCheck, Camera, Check, ClipboardCheck, FileText, HeartHandshake, MessageCircle, Mic, ShieldCheck, Target, TrendingUp, Users, X,
+} from 'lucide-react';
+import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
+import { DISPLAY_PLANS, FAMILY_PLAN, PAYMENTS_OPEN, PLUS_VISIBLE, SEMESTER_MONTHS, formatFcfa } from '../../lib/subscriptionPlans';
 
 /**
- * Page « Abonnements » (refonte du 2026-11-30, maquette du fondateur) : sélecteur Semestriel / Mensuel,
- * puis trois cartes : KONAN Plus (la plus populaire), KONAN Famille (bientôt) et KONAN Pro.
- * Ouverte depuis le badge PRO / PLUS de l'accueil et depuis Profil → « Modèle de paiement ».
- * Lisible en mode jour d'abord, puis dark: (règle du projet).
+ * Page « Abonnements » (refaite le 2026-12-28, fondateur : « je n'aime pas, c'est pas bien fait »).
+ * Avant : trois longues cartes à faire défiler. Maintenant : les trois prix se voient d'un coup d'œil, l'élève
+ * touche une formule, ses avantages s'affichent dessous, et UN seul bouton reste en bas.
  *
- * Choix du fondateur (2026-11-30) :
- * - KONAN Famille affichée « Bientôt » : rien n'est vendu tant que le suivi parental WhatsApp n'existe pas ;
- * - pas de ligne « Bilan hebdomadaire par e-mail » (pas encore construit) ;
- * - prix Pro inchangés (12 500 F / semestre, 2 500 F / mois) ;
- * - la carte Pro montre ses VRAIS avantages (les objectifs personnalisés sont réservés à Plus).
+ * - Prix : Pro et Plus viennent de lib/subscriptionPlans (les mêmes que le serveur), Famille = 20 000 F par mois.
+ * - KONAN Famille reste « Bientôt » : rien n'est vendu tant que le suivi des parents sur WhatsApp n'existe pas.
+ * - Aucune mention « la plus populaire » : on n'a pas de chiffre qui le prouve.
  */
 
 interface Props {
@@ -24,9 +24,9 @@ interface Props {
   grace?: boolean;
   /** Le paiement est ouvert : un abonné peut prolonger. Sinon (Pro offert), pas de bouton « Prolonger ». */
   canRenew?: boolean;
-  /** Pro vendu pour la classe de l'élève ? (seulement les classes qui ont les cours et les devoirs) */
+  /** Pro vendu pour la classe de l'élève ? */
   proAvailable?: boolean;
-  /** Explication quand Pro n'est pas vendu (autre pays) */
+  /** Explication quand Pro n'est pas vendu */
   unavailableText?: string;
   /** Avertissement avant de payer (classe qui n'a pas encore les cours) : le bouton reste actif */
   noticeText?: string;
@@ -36,226 +36,202 @@ interface Props {
   onChoosePlus: (period: 'mois' | 'semestre') => void;
 }
 
+type PlanKey = 'pro' | 'plus' | 'famille';
+type Billing = 'monthly' | 'semester';
+
 const dateFr = (iso?: string | null) => (iso ? new Date(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
 
 const PRO = DISPLAY_PLANS.find((p) => p.id === 'pro')!;
 const PLUS = DISPLAY_PLANS.find((p) => p.id === 'plus')!;
+/** Mois offerts en payant 6 mois d'un coup (calculé : 6 mois au prix de 5) */
+const FREE_MONTHS = SEMESTER_MONTHS - PRO.prices.semester / PRO.prices.monthly;
 
-/** KONAN Famille : 4 places KONAN Plus, forfait semestriel unique. Pas encore en vente. */
-const FAMILY_PRICE = 60_000;
-const FAMILY_SEATS = 4;
-
-const PLUS_FEATURES = [
-  'KONE s’adapte à ton objectif (moyenne, mention, major)',
-  '100 messages & 40 réponses vocales / jour',
-  'Explication d’exercices en photo (20 photos / jour)',
-  'Correction de devoirs en photo avec note sur 20 (3 / jour)',
-];
-const FAMILY_FEATURES = [
-  'Tout KONAN Plus pour 4 membres (comptes séparés)',
-  'Suivi parental automatique sur WhatsApp (notes, assiduité, heures)',
-  'Double vérification & consentement parental sécurisé',
-  'Idéal pour frères & sœurs ou groupe de 4 camarades',
-];
-const PRO_FEATURES = [
-  'Préparation aux devoirs : sujets de 2 h corrigés sur 20',
-  'KONE, ton tuteur IA : 30 messages / jour',
-  'Méthode Feynman à l’oral (3 / jour)',
-  'Imports d’emploi du temps illimités (PDF, photo ou texte)',
-];
-
-type Tone = 'amber' | 'cyan' | 'slate';
-const CHECK_TONE: Record<Tone, string> = {
-  amber: 'text-amber-600 dark:text-amber-400',
-  cyan: 'text-sky-600 dark:text-cyan-400',
-  slate: 'text-slate-500 dark:text-slate-300',
+const LOOK: Record<PlanKey, {
+  name: string; pitch: string; intro: string; pose: KonanMascotPose;
+  /** Tuile choisie, pastille des avantages, bouton */
+  tile: string; dot: string; button: string; shadow: string; text: string;
+}> = {
+  pro: {
+    name: 'Pro', pitch: 'Pour préparer tes devoirs', intro: 'Tout le Gratuit, et en plus :', pose: 'done',
+    tile: 'border-blue-600 bg-blue-50 dark:border-blue-400 dark:bg-blue-500/15',
+    dot: 'bg-blue-100 text-blue-700 dark:bg-blue-500/20 dark:text-blue-300',
+    button: '#2563EB', shadow: '#1E40AF', text: 'text-blue-700 dark:text-blue-300',
+  },
+  plus: {
+    name: 'Plus', pitch: 'KONE t’aide encore plus', intro: 'Tout Pro, et en plus :', pose: 'jump',
+    tile: 'border-orange-500 bg-orange-50 dark:border-orange-400 dark:bg-orange-500/15',
+    dot: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-300',
+    button: '#C2410C', shadow: '#7C2D12', text: 'text-orange-700 dark:text-orange-300',
+  },
+  famille: {
+    name: 'Famille', pitch: `KONAN Plus pour ${FAMILY_PLAN.seats} élèves`, intro: 'Tout Plus pour chacun, et :', pose: 'wave',
+    tile: 'border-emerald-600 bg-emerald-50 dark:border-emerald-400 dark:bg-emerald-500/15',
+    dot: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300',
+    button: '#047857', shadow: '#064E3B', text: 'text-emerald-700 dark:text-emerald-300',
+  },
 };
 
-const FeatureList: React.FC<{ items: string[]; tone: Tone; muted?: boolean }> = ({ items, tone, muted }) => (
-  <ul className="mt-4 space-y-2">
-    {items.map((t) => (
-      <li key={t} className="flex items-start gap-2.5">
-        <Check className={`w-4 h-4 mt-0.5 shrink-0 stroke-[3] ${CHECK_TONE[tone]}`} />
-        <span className={`text-[13px] leading-snug ${muted ? 'text-slate-500 dark:text-slate-400' : 'text-slate-700 dark:text-slate-200'}`}>{t}</span>
-      </li>
-    ))}
-  </ul>
-);
-
-const Price: React.FC<{ amount: number; per: string; muted?: boolean }> = ({ amount, per, muted }) => (
-  <div className="mt-2 flex items-baseline gap-1.5 flex-wrap">
-    <span className={`text-[30px] sm:text-[32px] leading-none font-black tracking-tight tabular-nums ${muted ? 'text-slate-400 dark:text-slate-500' : 'text-slate-900 dark:text-white'}`}>
-      {formatFcfa(amount)} F CFA
-    </span>
-    <span className="text-sm font-medium text-slate-500 dark:text-slate-400">/ {per}</span>
-  </div>
-);
+const FEATURES: Record<PlanKey, Array<{ icon: React.ElementType; title: string; detail: string }>> = {
+  pro: [
+    { icon: ClipboardCheck, title: 'Tes devoirs corrigés sur 20', detail: 'Séries de 30 questions et sujets de 2 h, comme au lycée.' },
+    { icon: MessageCircle, title: 'KONE, ton prof particulier', detail: 'Tu ne comprends pas ? Il t’explique. 30 messages par jour.' },
+    { icon: Mic, title: 'Explique ta leçon à voix haute', detail: 'KONE t’écoute et te corrige, 3 fois par jour.' },
+    { icon: CalendarCheck, title: 'Emploi du temps : imports illimités', detail: 'En photo, en PDF ou en texte.' },
+  ],
+  plus: [
+    { icon: Camera, title: 'Prends ton exercice en photo', detail: 'KONE le lit et t’explique la méthode. 20 photos par jour.' },
+    { icon: FileText, title: 'Fais corriger le devoir de ton prof', detail: 'Photo de l’énoncé et de ta copie : note sur 20. 3 par jour.' },
+    { icon: MessageCircle, title: 'KONE presque sans limite', detail: '100 messages et 40 réponses à voix haute par jour.' },
+    { icon: Target, title: 'KONE suit ton objectif', detail: '12 de moyenne, une mention ou major : il s’adapte.' },
+    { icon: TrendingUp, title: 'Où gagner tes points', detail: 'Matière par matière, à partir de tes moyennes.' },
+  ],
+  famille: [
+    { icon: Users, title: `${FAMILY_PLAN.seats} comptes séparés`, detail: 'Pour des frères et sœurs, ou un groupe de camarades.' },
+    { icon: HeartHandshake, title: 'Les parents suivent sur WhatsApp', detail: 'Les notes et la régularité de chaque élève.' },
+    { icon: ShieldCheck, title: 'Avec l’accord des parents', detail: 'Rien n’est envoyé sans leur autorisation.' },
+  ],
+};
 
 export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, grace = false, canRenew = true, proAvailable = true, unavailableText, noticeText, onClose, onChoosePro, onChoosePlus }) => {
-  // Semestriel actif par défaut (choix du fondateur)
-  const [billing, setBilling] = useState<BillingPeriod>('semester');
   const isPro = currentTier === 'pro';
   const isPlus = currentTier === 'plus';
+  const [billing, setBilling] = useState<Billing>('monthly');
+  const [picked, setPicked] = useState<PlanKey>(isPlus ? 'plus' : 'pro');
   const semester = billing === 'semester';
   const period: 'mois' | 'semestre' = semester ? 'semestre' : 'mois';
-  const perMonth = (plan: typeof PRO) => Math.round(plan.prices.semester / SEMESTER_MONTHS);
-  const saving = (plan: typeof PRO) => plan.prices.monthly * SEMESTER_MONTHS - plan.prices.semester;
-  // Économie réelle du semestre (calculée, jamais arrondie à la hausse dans le texte)
-  const savingPct = Math.round((saving(PLUS) / (PLUS.prices.monthly * SEMESTER_MONTHS)) * 100);
+  const look = LOOK[picked];
+  const plans: PlanKey[] = PLUS_VISIBLE ? ['pro', 'plus', 'famille'] : ['pro', 'famille'];
 
-  const proCanAct = !isPlus && !(isPro && !canRenew);
+  const priceOf = (k: PlanKey) => (k === 'famille' ? FAMILY_PLAN.monthly : (k === 'pro' ? PRO : PLUS).prices[billing]);
+  const perOf = (k: PlanKey) => (k === 'famille' || !semester ? 'par mois' : 'pour 6 mois');
+  const mine = (k: PlanKey) => (k === 'pro' && isPro) || (k === 'plus' && isPlus);
+
+  // Phrase sous le nom de la formule (seulement quand elle apprend quelque chose)
+  const priceNote = picked === 'famille'
+    ? `Soit ${formatFcfa(FAMILY_PLAN.monthly / FAMILY_PLAN.seats)} F par élève et par mois.`
+    : semester && FREE_MONTHS > 0 ? `Tu paies ${SEMESTER_MONTHS - FREE_MONTHS} mois, le ${SEMESTER_MONTHS}e est offert.` : '';
+
+  // Bouton du bas : une seule action possible, ou une phrase qui dit pourquoi il n'y en a pas
+  let action: (() => void) | null = null;
+  let label = '';
+  let closed = '';
+  if (picked === 'famille') closed = 'Bientôt disponible';
+  else if (picked === 'pro' && isPlus) closed = 'Déjà compris dans ton KONAN Plus';
+  else if (mine(picked) && !canRenew) closed = 'C’est ta formule';
+  else if (picked === 'pro' && !proAvailable) closed = 'Pas encore disponible pour toi';
+  else {
+    action = picked === 'pro' ? () => onChoosePro(period) : () => onChoosePlus(period);
+    label = mine(picked)
+      ? (grace && picked === 'pro' ? 'M’abonner pour la suite' : `Prolonger ${look.name}`)
+      : !PAYMENTS_OPEN && picked === 'pro' ? 'Activer Pro (offert)' : `Choisir ${look.name}`;
+  }
 
   return (
-    <div className="fixed inset-0 z-[95] bg-slate-950/60 backdrop-blur-sm flex items-end sm:items-center justify-center sm:p-4" role="dialog" aria-modal="true" aria-label="Abonnements KONAN">
-      <div className="w-full sm:max-w-xl max-h-[96vh] overflow-y-auto rounded-t-[28px] sm:rounded-[28px] bg-slate-50 dark:bg-[#0B1220] border border-slate-200 dark:border-white/10 shadow-2xl">
-        {/* En-tête : retour, titre, fermer */}
-        <div className="sticky top-0 z-10 flex items-center gap-2 px-3 sm:px-4 py-3 bg-slate-50/95 dark:bg-[#0B1220]/95 backdrop-blur border-b border-slate-200 dark:border-white/10">
-          <button onClick={onClose} className="p-2 rounded-full text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 dark:text-slate-400 dark:hover:text-white dark:hover:bg-white/5" aria-label="Retour">
-            <ArrowLeft className="w-5 h-5" />
-          </button>
-          <div className="flex-1 text-center">
-            <h2 className="text-lg font-black tracking-tight text-slate-900 dark:text-white">Abonnements</h2>
-            <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">Comparer les offres</p>
+    <div className="fixed inset-0 z-[95] flex items-end justify-center bg-slate-950/55 sm:items-center sm:p-4 flat:p-2" role="dialog" aria-modal="true" aria-label="Abonnements KONAN">
+      <div className="relative flex max-h-[96dvh] w-full flex-col overflow-hidden rounded-t-[28px] k-keep-white bg-white shadow-2xl sm:max-w-md sm:rounded-[28px] duo:max-w-3xl dark:bg-[#0B1326]">
+        <button type="button" onClick={onClose} aria-label="Fermer"
+          className="absolute right-3 top-3 z-10 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-white/90 text-slate-600 shadow-sm hover:text-slate-900 dark:bg-white/10 dark:text-slate-200 dark:hover:text-white">
+          <X className="h-5 w-5" />
+        </button>
+
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain duo:grid duo:grid-cols-[minmax(0,330px)_minmax(0,1fr)]">
+          {/* Haut (à gauche sur ordinateur et téléphone couché) : titre, durée, les trois prix */}
+          <div className="bg-gradient-to-b from-[#DCEBFF] to-[#F1F7FF] px-4 pb-4 pt-4 dark:from-[#14264D] dark:to-[#0F1B36] flat:px-3 flat:pb-3 flat:pt-3 lg:px-5 lg:py-6">
+            <div className="flex items-center gap-3 pr-11 duo:pr-0 lg:flex-col lg:items-start">
+              <KonanMascot pose={look.pose} size={84} still className="shrink-0 flat:hidden" />
+              <div className="min-w-0">
+                <h2 className="m-0 font-display text-[23px] font-black leading-tight text-slate-900 dark:text-white flat:text-[19px]">Choisis ta formule</h2>
+                <p className="m-0 mt-0.5 text-[13.5px] leading-snug text-slate-700 dark:text-slate-300 flat:text-[12.5px]">Tu paies une fois, rien n’est prélevé après.</p>
+              </div>
+            </div>
+
+            <div className="mt-3 grid grid-cols-2 gap-1 rounded-2xl border border-[#C7DBF7] k-keep-white bg-white p-1 dark:border-white/10 dark:bg-white/[0.07]" role="group" aria-label="Durée">
+              {([['monthly', '1 mois'], ['semester', '6 mois']] as const).map(([id, text]) => (
+                <button key={id} type="button" aria-pressed={billing === id} onClick={() => setBilling(id)}
+                  className={`flex min-h-11 cursor-pointer items-center justify-center gap-1.5 rounded-xl text-[14.5px] font-bold ${billing === id ? 'bg-blue-600 text-white' : 'text-slate-700 dark:text-slate-200'}`}>
+                  {text}
+                  {id === 'semester' && FREE_MONTHS > 0 && (
+                    <span className="whitespace-nowrap rounded-full bg-emerald-700 px-2 py-0.5 text-[12px] font-bold" style={{ color: '#fff' }}>{FREE_MONTHS} offert</span>
+                  )}
+                </button>
+              ))}
+            </div>
+
+            <div className="mt-[18px] grid gap-2" style={{ gridTemplateColumns: `repeat(${plans.length}, minmax(0, 1fr))` }}>
+              {plans.map((k) => {
+                const on = picked === k;
+                return (
+                  <button key={k} type="button" aria-pressed={on} onClick={() => setPicked(k)}
+                    className={`relative flex min-w-0 cursor-pointer flex-col items-center rounded-2xl border-2 border-b-[5px] px-1 pb-2.5 pt-3.5 text-center active:translate-y-[2px] active:border-b-[3px] ${on ? LOOK[k].tile : 'border-slate-200 k-keep-white bg-white dark:border-white/10 dark:bg-white/[0.04]'}`}>
+                    <span className={`font-display text-[16px] font-black leading-none ${LOOK[k].text}`}>{LOOK[k].name}</span>
+                    <span className="mt-1.5 whitespace-nowrap text-[19px] font-black leading-none tabular-nums text-slate-900 dark:text-white duo:text-[17px]">
+                      {formatFcfa(priceOf(k))}<span className="text-[13px]"> F</span>
+                    </span>
+                    <span className="mt-1 text-[11.5px] font-semibold leading-tight text-slate-600 dark:text-slate-300">{perOf(k)}</span>
+                    {(mine(k) || k === 'famille') && (
+                      <span className={`absolute -top-[11px] left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full px-2 text-[11.5px] font-bold leading-[20px] ${mine(k) ? 'bg-blue-600 text-white' : 'bg-slate-200 text-slate-800 dark:bg-slate-600 dark:text-white'}`}>
+                        {mine(k) ? 'Ta formule' : 'Bientôt'}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
           </div>
-          <button onClick={onClose} className="p-2 rounded-full text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 dark:text-slate-400 dark:hover:text-white dark:hover:bg-white/5" aria-label="Fermer">
-            <X className="w-5 h-5" />
-          </button>
+
+          {/* Détail de la formule touchée */}
+          <div className="px-4 pb-4 pt-4 flat:px-3 flat:pt-3 duo:pr-14 lg:px-6 lg:py-6">
+            {(isPro || isPlus) && endsAt && (
+              <p className="m-0 mb-3 flex items-start gap-2 rounded-xl bg-slate-100 px-3 py-2.5 text-[13px] leading-snug text-slate-700 dark:bg-white/[0.06] dark:text-slate-200">
+                <ShieldCheck className="mt-px h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" />
+                <span>
+                  <b>KONAN {isPlus ? 'Plus' : 'Pro'} jusqu’au {dateFr(endsAt)}.</b>{' '}
+                  {grace ? 'Offert pendant le lancement : si tu t’abonnes, ça commence à la fin de l’offre.'
+                    : provisional ? 'Ton paiement est en cours de vérification.'
+                    : 'Si tu prolonges, tes jours restants sont gardés.'}
+                </span>
+              </p>
+            )}
+
+            <h3 className="m-0 font-display text-[20px] font-black leading-tight text-slate-900 dark:text-white">KONAN {look.name}</h3>
+            <p className={`m-0 mt-0.5 text-[14.5px] font-bold ${look.text}`}>{look.pitch}</p>
+            {priceNote && <p className="m-0 mt-1 text-[13.5px] leading-snug text-slate-600 dark:text-slate-300">{priceNote}</p>}
+
+            <p className="m-0 mt-3.5 text-[13.5px] font-bold text-slate-900 dark:text-white">{look.intro}</p>
+            <ul className="m-0 mt-2 list-none space-y-3 p-0">
+              {FEATURES[picked].map(({ icon: Icon, title, detail }) => (
+                <li key={title} className="flex items-start gap-3">
+                  <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${look.dot}`} aria-hidden="true"><Icon className="h-[18px] w-[18px]" strokeWidth={2.3} /></span>
+                  <span className="min-w-0">
+                    <span className="block text-[14.5px] font-bold leading-snug text-slate-900 dark:text-white">{title}</span>
+                    <span className="block text-[13px] leading-snug text-slate-600 dark:text-slate-300">{detail}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+
+            <p className="m-0 mt-4 flex items-start gap-2 border-t border-slate-200 pt-3 text-[13px] leading-snug text-slate-600 dark:border-white/10 dark:text-slate-300">
+              <Check className="mt-px h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" strokeWidth={3} />
+              <span>En Gratuit, tu gardes toutes tes leçons, tes quêtes, tes révisions et la ligue.</span>
+            </p>
+          </div>
         </div>
 
-        <div className="px-3.5 sm:px-5 pt-4 pb-6 space-y-4">
-          {/* Abonnement en cours */}
-          {(isPro || isPlus) && (
-            <div className="rounded-2xl border border-amber-300 dark:border-amber-400/25 bg-amber-50 dark:bg-amber-400/[0.05] px-4 py-3 flex items-center gap-3">
-              <ShieldCheck className="w-5 h-5 text-amber-700 dark:text-amber-300 shrink-0" />
-              <div className="min-w-0 flex-1">
-                <p className="text-[13px] font-bold text-slate-900 dark:text-white">
-                  KONAN {isPlus ? 'Plus' : 'Pro'} actif{endsAt ? ` jusqu’au ${dateFr(endsAt)}` : ''}
-                </p>
-                {endsAt && (
-                  <p className="text-[11.5px] text-slate-600 dark:text-slate-400">
-                    {grace ? 'Offert pendant le lancement. Abonne-toi dès maintenant : ton abonnement commencera à la fin de l’offre.' : provisional ? 'Paiement en cours de vérification.' : 'Paiement vérifié. Prolonge avant la fin : les jours restants sont conservés.'}
-                  </p>
-                )}
-              </div>
-            </div>
+        {/* Bas fixe : ce qu'il faut savoir avant de payer, puis un seul bouton */}
+        <div className="shrink-0 border-t border-slate-200 k-keep-white bg-white px-4 pt-3 dark:border-white/10 dark:bg-[#0B1326] flat:px-3 flat:pt-2" style={{ paddingBottom: 'max(12px, env(safe-area-inset-bottom))' }}>
+          {action && noticeText && <p className="m-0 mb-2.5 rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-[12.5px] font-semibold leading-snug text-amber-900 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200">{noticeText}</p>}
+          {action && picked === 'plus' && isPro && <p className="m-0 mb-2.5 rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-[12.5px] font-semibold leading-snug text-amber-900 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200">Plus remplace ton Pro tout de suite : tes jours de Pro restants sont perdus.</p>}
+          {action ? (
+            <button type="button" onClick={action} className="k-btn flat:!min-h-[44px]" style={{ background: look.button, boxShadow: `0 4px 0 ${look.shadow}` }}>
+              {label}{PAYMENTS_OPEN ? ` · ${formatFcfa(priceOf(picked))} F` : ''}
+            </button>
+          ) : (
+            <p className="m-0 flex min-h-[50px] items-center justify-center rounded-2xl bg-slate-100 px-3 text-center text-[15px] font-bold text-slate-600 dark:bg-white/[0.07] dark:text-slate-300 flat:min-h-[42px]">{closed}</p>
           )}
-
-          {/* Sélecteur Semestriel / Mensuel (semestriel par défaut) */}
-          <div className="grid grid-cols-2 p-1 rounded-2xl bg-slate-200/70 dark:bg-white/[0.04] border border-slate-200 dark:border-white/10" role="tablist" aria-label="Durée de l'abonnement">
-            {([['semester', 'Semestriel'], ['monthly', 'Mensuel']] as const).map(([id, label]) => (
-              <button key={id} type="button" role="tab" aria-selected={billing === id} onClick={() => setBilling(id)}
-                className={`py-2.5 rounded-xl text-sm font-bold transition-all ${billing === id ? 'bg-white text-slate-900 shadow-sm dark:bg-white/10 dark:text-white' : 'text-slate-500 dark:text-slate-400'}`}>
-                {label}
-                {id === 'semester' && <span className="ml-1 text-amber-600 dark:text-amber-400">(Éco. −{savingPct} %)</span>}
-              </button>
-            ))}
-          </div>
-
-          {/* 1. KONAN PLUS — la plus populaire */}
-          {PLUS_VISIBLE && (
-            <div className="relative pt-3">
-              <span className="absolute top-0 left-1/2 -translate-x-1/2 z-[1] inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-400 dark:bg-[#1A1606] dark:text-amber-300 dark:border-amber-400/60">
-                <Crown className="w-3.5 h-3.5" /> {isPlus ? 'Ta formule' : 'Plus populaire'}
-              </span>
-              <div className="rounded-3xl p-5 border-2 border-amber-400/80 bg-gradient-to-br from-amber-50 to-white shadow-[0_0_0_4px_rgba(251,191,36,0.08)] dark:border-amber-400/40 dark:from-amber-400/[0.07] dark:to-white/[0.01] dark:shadow-[0_0_30px_-12px_rgba(251,191,36,0.45)]">
-                <h3 className="text-lg font-black text-slate-900 dark:text-white">KONAN Plus</h3>
-                <Price amount={PLUS.prices[billing]} per={semester ? 'semestre' : 'mois'} />
-                <p className="mt-1 text-[12px] font-semibold text-amber-700 dark:text-amber-400">
-                  {semester ? `Soit ${formatFcfa(perMonth(PLUS))} F par mois • Économise ${formatFcfa(saving(PLUS))} F` : 'Sans engagement'}
-                </p>
-                {semester && (
-                  <span className="mt-2 inline-block px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-amber-100 text-amber-800 dark:bg-amber-400/10 dark:text-amber-300">
-                    Ou {formatFcfa(PLUS.prices.monthly)} F CFA / mois
-                  </span>
-                )}
-                <p className="mt-3 text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Tout KONAN Pro, et en plus :</p>
-                <FeatureList items={PLUS_FEATURES} tone="amber" />
-                {isPlus && !canRenew ? (
-                  <p className="mt-5 text-center text-xs font-bold text-slate-600 dark:text-slate-300">Ta formule actuelle</p>
-                ) : (
-                  <>
-                    <button type="button" onClick={() => onChoosePlus(period)}
-                      className="mt-5 w-full py-3.5 rounded-2xl text-[15px] font-black bg-amber-400 text-slate-950 hover:bg-amber-300 active:scale-[0.99] transition shadow-sm">
-                      {isPlus ? 'Prolonger mon abonnement' : 'Passer à KONAN Plus'}
-                    </button>
-                    {isPro && <p className="mt-2 text-center text-[11px] text-slate-500 dark:text-slate-400">Plus remplace ton Pro tout de suite : tes jours de Pro restants sont perdus.</p>}
-                  </>
-                )}
-              </div>
-            </div>
-          )}
-
-          {/* 2. KONAN FAMILLE — bientôt (rien n'est vendu tant que le suivi WhatsApp n'existe pas).
-              Forfait semestriel uniquement : la carte n'apparaît PAS dans l'onglet Mensuel (choix du fondateur). */}
-          {semester && (
-          <div className="relative pt-3">
-            <span className="absolute top-0 left-1/2 -translate-x-1/2 z-[1] inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider whitespace-nowrap bg-sky-50 text-sky-800 border border-sky-300 dark:bg-[#0A1A24] dark:text-cyan-300 dark:border-cyan-400/50">
-              <MessageCircle className="w-3.5 h-3.5" /> Pack 4 places — WhatsApp parents
-            </span>
-            <div className="rounded-3xl p-5 border border-sky-300 bg-gradient-to-br from-sky-50 to-white dark:border-cyan-400/30 dark:from-cyan-400/[0.06] dark:to-white/[0.01]">
-              <div className="flex items-start justify-between gap-3">
-                <h3 className="text-lg font-black text-slate-900 dark:text-white">KONAN Famille</h3>
-                <div className="flex items-center gap-1.5 shrink-0" aria-hidden="true">
-                  <div className="flex -space-x-2">
-                    {[0, 1, 2].map((i) => (
-                      <span key={i} className="w-7 h-7 rounded-full flex items-center justify-center bg-slate-200 border-2 border-white dark:bg-slate-700 dark:border-[#0B1220]">
-                        <User className="w-3.5 h-3.5 text-slate-500 dark:text-slate-300" />
-                      </span>
-                    ))}
-                    <span className="w-7 h-7 rounded-full flex items-center justify-center text-[10px] font-black bg-slate-300 text-slate-700 border-2 border-white dark:bg-slate-600 dark:text-white dark:border-[#0B1220]">+{FAMILY_SEATS}</span>
-                  </div>
-                  <span className="w-7 h-7 rounded-full flex items-center justify-center bg-emerald-500">
-                    <MessageCircle className="w-4 h-4 text-white" />
-                  </span>
-                </div>
-              </div>
-              <Price amount={FAMILY_PRICE} per="semestre" />
-              <p className="mt-1 text-[12px] text-slate-500 dark:text-slate-400">
-                {`Soit ${formatFcfa(FAMILY_PRICE / FAMILY_SEATS)} F par place • Forfait semestriel unique`}
-              </p>
-              <FeatureList items={FAMILY_FEATURES} tone="cyan" />
-              <div className="mt-5 w-full py-3.5 rounded-2xl text-[15px] font-black text-center bg-sky-100 text-sky-800 border border-sky-200 dark:bg-white/[0.04] dark:text-cyan-300 dark:border-cyan-400/20 inline-flex items-center justify-center gap-2" aria-disabled="true">
-                <Clock className="w-4 h-4" /> Bientôt disponible
-              </div>
-              <p className="mt-2 text-center text-[11px] text-slate-500 dark:text-slate-400">Le suivi parental arrive bientôt : tu n’as rien à payer d’ici là.</p>
-            </div>
-          </div>
-          )}
-
-          {/* 3. KONAN PRO */}
-          <div className="rounded-3xl p-5 border border-slate-300 bg-white dark:border-white/10 dark:bg-white/[0.02]">
-            <div className="flex items-center justify-between gap-2">
-              <h3 className="text-lg font-black text-slate-900 dark:text-white inline-flex items-center gap-2"><Star className="w-5 h-5 fill-slate-400 text-slate-400 dark:fill-slate-300 dark:text-slate-300" /> KONAN Pro</h3>
-              {isPro && <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border border-slate-300 text-slate-700 dark:border-white/20 dark:text-slate-200">Ta formule</span>}
-            </div>
-            <Price amount={PRO.prices[billing]} per={semester ? 'semestre' : 'mois'} />
-            <p className="mt-1 text-[12px] text-slate-500 dark:text-slate-400">
-              {semester ? `Soit ${formatFcfa(perMonth(PRO))} F par mois • Ou ${formatFcfa(PRO.prices.monthly)} F CFA / mois` : 'Sans engagement'}
-            </p>
-            <FeatureList items={PRO_FEATURES} tone="slate" />
-            {isPro && !canRenew && <p className="mt-5 text-center text-xs font-bold text-slate-600 dark:text-slate-300">Ta formule actuelle</p>}
-            {proCanAct && !proAvailable && (
-              <div className="mt-5 rounded-2xl px-4 py-3 text-center bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
-                <p className="text-[13px] font-bold text-slate-900 dark:text-white inline-flex items-center gap-1.5"><Clock className="w-4 h-4 text-amber-700 dark:text-amber-300" /> Pas encore disponible pour toi</p>
-                <p className="mt-1 text-[11.5px] text-slate-600 dark:text-slate-400">{unavailableText || 'KONAN Pro est ouvert de la Seconde à la Terminale et en Licence 1, là où les cours et les devoirs sont prêts. Ta classe arrive : tu n’as rien à payer d’ici là.'}</p>
-              </div>
-            )}
-            {proCanAct && proAvailable && noticeText && (
-              <p className="mt-5 rounded-2xl px-4 py-3 text-[12px] font-bold leading-snug text-amber-900 dark:text-amber-200 bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/30">
-                ⚠️ {noticeText}
-              </p>
-            )}
-            {proCanAct && proAvailable && (
-              <button type="button" onClick={() => onChoosePro(period)}
-                className="mt-5 w-full py-3.5 rounded-2xl text-[15px] font-black border-2 border-slate-300 text-slate-900 hover:bg-slate-100 dark:border-white/20 dark:text-white dark:hover:bg-white/5 transition">
-                {isPro ? (grace ? 'M’abonner pour la suite' : 'Prolonger mon abonnement') : PAYMENTS_OPEN ? 'Découvrir KONAN Pro' : 'Activer KONAN Pro (offert)'}
-              </button>
-            )}
-          </div>
-
-          <p className="px-2 text-center text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
-            {PAYMENTS_OPEN
-              ? 'Paiement sécurisé par mobile money (Wave, Orange Money, MTN, Moov ou Djamo). Sans engagement : tu paies seulement la période choisie.'
+          <p className="m-0 mt-2.5 text-center text-[12px] leading-snug text-slate-600 dark:text-slate-400">
+            {picked === 'famille' ? 'Le suivi des parents est en préparation : tu n’as rien à payer.'
+              : !action && picked === 'pro' && !proAvailable && !isPlus ? (unavailableText || 'Les cours de ta classe arrivent : tu n’as rien à payer.')
+              : PAYMENTS_OPEN ? 'Wave, Orange Money, MTN, Moov ou Djamo'
               : 'KONAN Pro est offert pendant le lancement.'}
           </p>
         </div>

@@ -137,7 +137,7 @@ import { tryResolveGradeLevel, canonicalGradeLevel, shouldLaunchInteractiveTutor
 import { isExamPrepOpenFor } from './lib/featureFlags';
 import { followsIvorianProgram, normalizeCountry } from './lib/country';
 import { setCurriculumCountry } from './lib/curriculum/subjectVisibility';
-import { PAYMENTS_OPEN, PLUS_VISIBLE, PRO_NO_COURSES_NOTICE, PRO_OUTSIDE_PROGRAM_NOTICE } from './lib/subscriptionPlans';
+import { PAYMENTS_OPEN, PRO_NO_COURSES_NOTICE, PRO_OUTSIDE_PROGRAM_NOTICE } from './lib/subscriptionPlans';
 import { gradeInLeague } from './lib/gamification/leagueGrades';
 import { clearAdminSession } from './lib/adminAuth';
 import { isLocalAdminEnvironment } from './lib/adminAccess';
@@ -145,7 +145,6 @@ import { isLocalAdminEnvironment } from './lib/adminAccess';
 const loadAuthPage = () => import('./features/auth/AuthPage').then(m => m.AuthPage);
 const loadPdfUploadView = () => import('./features/schedule/PdfUploadView').then(m => m.PdfUploadView);
 const loadSubjectManager = () => import('./features/subjects/SubjectManager').then(m => m.SubjectManager);
-const loadPlannerView = () => import('./features/planner/PlannerView').then(m => m.PlannerView);
 const loadStatsPageV2 = () => import('./features/v2/StudyStats').then(m => m.StatsPageV2);
 const loadFocusMode = () => import('./features/focus/FocusMode').then(m => m.FocusMode);
 const AvatarEditorModal = lazyView(() => import('./features/avatar/AvatarEditorModal').then((m) => m.AvatarEditorModal));
@@ -159,7 +158,6 @@ const StudyGoalSheet = lazyView(() => import('./features/plus/StudyGoalSheet').t
 const AuthPage = lazyView(loadAuthPage);
 const PdfUploadView = lazyView(loadPdfUploadView);
 const SubjectManager = lazyView(loadSubjectManager);
-const PlannerView = lazyView(loadPlannerView);
 const StatsPageV2 = lazyView(loadStatsPageV2);
 const FocusMode = lazyView(loadFocusMode);
 const PresetModal = lazyView(() => import('./features/onboarding/PresetModal').then(m => m.PresetModal));
@@ -1504,7 +1502,7 @@ export function App() {
   // pour qu'elles s'ouvrent instantanément. Seuls les cours guidés (trop lourds) attendent la séance.
   useEffect(() => {
     prefetchViews([
-      loadAuthPage, loadPlannerView,
+      loadAuthPage,
       loadSubjectManager, loadFocusMode, loadStatsPageV2, loadPdfUploadView,
       loadHomeV2, loadMatieresV2,
       // 2026-12-10 (« les sections durent à charger ») : onglets de la barre du bas et la leçon elle-même
@@ -2207,21 +2205,10 @@ export function App() {
   };
 
 
-  /**
-   * Instant and complete redirection to the pricing section:
-   * Closes any modals, switches to 'landing', and smoothly scrolls down to '#pricing'
-   */
+  /** Ouvre la page des formules (Pro, Plus, Famille). */
   const handleViewPricing = () => {
     setIsProModalOpen(false);
-    if (activeView !== 'landing') {
-      setActiveView('landing');
-    }
-    setTimeout(() => {
-      const pricingEl = document.getElementById('pricing') || document.querySelector('[data-section="pricing"]');
-      if (pricingEl) {
-        pricingEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }, 80);
+    setIsPlansOpen(true);
   };
 
   /**
@@ -2546,7 +2533,7 @@ export function App() {
       }
       return nextState;
     });
-    showToast('Matières mises à jour et planning recalculé !');
+    showToast('Matières enregistrées.');
   };
 
   /**
@@ -2570,23 +2557,6 @@ export function App() {
     });
     showToast('Planning réglé sur ton objectif : plus de séances là où tu gagnes le plus de points !');
     setActiveView('dashboard');
-  };
-
-  const handleUpdatePreferences = (newPrefs: StudyPreferences) => {
-    const updatedPlan = generateOptimizedStudyPlan(state.subjects, state.classSlots, newPrefs, effectivePlanTier);
-    setState(prev => {
-      const mergedSessions = mergePreservingCompletedSessions(prev.studySessions, updatedPlan);
-      const nextState: AppState = {
-        ...prev,
-        preferences: newPrefs,
-        studySessions: mergedSessions,
-      };
-      if (prev.userAccount?.googleId && !prev.isDemoMode) {
-        saveUserState(prev.userAccount.googleId, nextState);
-      }
-      return nextState;
-    });
-    showToast("Préférences d'étude enregistrées !");
   };
 
   /** « Ton rythme » (2026-12-28) : soir tenu ou non, ou 30 min plus tôt. Enregistré dans le compte, sans recalculer le planning. */
@@ -2690,22 +2660,6 @@ export function App() {
     });
 
     if (!blockedUntil) showToast(`Nom et filière enregistrés : ${safeData.name} (${updated.academicLevel})`);
-  };
-
-  const handleRegeneratePlan = () => {
-    setState(prev => {
-      const freshPlan = generateOptimizedStudyPlan(prev.subjects, prev.classSlots, prev.preferences, effectivePlanTier);
-      const mergedSessions = mergePreservingCompletedSessions(prev.studySessions, freshPlan);
-      const nextState: AppState = {
-        ...prev,
-        studySessions: mergedSessions,
-      };
-      if (prev.userAccount?.googleId && !prev.isDemoMode) {
-        saveUserState(prev.userAccount.googleId, nextState);
-      }
-      return nextState;
-    });
-    showToast('Votre planning d’étude a été réorganisé avec succès !');
   };
 
   const handleToggleSessionComplete = (sessionId: string, bypassDayCheck: boolean = false, mistakes?: number, noXp?: boolean) => {
@@ -3170,14 +3124,6 @@ export function App() {
     showToast('Révisions réactivées pour aujourd’hui !');
   };
 
-  const handleAddCustomSession = (session: StudySession) => {
-    setState(prev => ({
-      ...prev,
-      studySessions: [...prev.studySessions, session],
-    }));
-    showToast('Nouvelle session ajoutée au planning !');
-  };
-
   /**
    * Only allowed in Demo mode!
    */
@@ -3200,7 +3146,7 @@ export function App() {
     a.download = `konan-ai-backup-${new Date().toISOString().split('T')[0]}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    showToast('Export de vos données réussi !');
+    showToast('Copie téléchargée.');
   };
 
   const handleImportFile = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -3212,7 +3158,7 @@ export function App() {
       const imported = importStateFromJson(content);
       if (imported) {
         setState(imported);
-        showToast('Configuration importée avec succès !');
+        showToast('Copie remise en place.');
       } else {
         alert("Fichier JSON invalide pour l'import KONAN.");
       }
@@ -3222,7 +3168,7 @@ export function App() {
   };
 
   const handleResetData = () => {
-    if (confirm("Réinitialiser vos données actuelles aux paramètres par défaut ?")) {
+    if (confirm("Effacer tes matières, ton emploi du temps et tes séances ? Tu ne pourras pas revenir en arrière.")) {
       if (state.isDemoMode) {
         const initial = loadDemoState();
         setState(initial);
@@ -3230,7 +3176,7 @@ export function App() {
         const clean = createEmptyUserState(state.userAccount);
         setState(clean);
       }
-      showToast('Espace réinitialisé.');
+      showToast('C’est effacé.');
     }
   };
 
@@ -3381,14 +3327,11 @@ export function App() {
                   studentName={effectiveStudentName}
                   planTier={effectivePlanTier}
                   pdfImportsCount={state.pdfImportsCount || state.userAccount?.pdfImportsCount || 0}
-                  userEmail={state.userAccount?.email}
-                  userId={state.userAccount?.googleId}
                   initialAcademicLevel={state.userAccount?.academicLevel || state.academicLevel}
                   initialGradeLevel={(state.userAccount?.gradeLevel || state.preferences?.gradeLevel) as any}
                   onApplyExtractedSchedule={handleApplyExtractedSchedule}
                   onCancel={() => setActiveView(returnToEdtRef.current ? 'schedule' : 'dashboard')}
                   onViewPricing={handleViewPricing}
-                  onUpgradeToPro={() => handleSelectPlan('pro')}
                 />
               ) : state.isDemoMode ? (
                 <div className="text-center py-16 space-y-4 glass-panel max-w-md mx-auto p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-2xl">
@@ -3603,7 +3546,6 @@ export function App() {
                   country={studentCountry}
                   planTier={effectivePlanTier}
                   onUpdateSubjects={handleUpdateSubjects}
-                  onTriggerPlanner={() => setActiveView('planner')}
                   onViewPricing={handleViewPricing}
                   onUpgradeToPro={() => handleSelectPlan('pro')}
                   onOpenPresetModal={() => {
@@ -3613,38 +3555,6 @@ export function App() {
               ) : (
                 <div className="text-center py-16 space-y-4">
                   <p className="text-lg text-white font-bold">Connexion requise pour gérer vos matières.</p>
-                  <button
-                    onClick={() => setActiveView('auth')}
-                    className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
-                  >
-                    Se connecter avec Google
-                  </button>
-                </div>
-              )
-            )}
-
-            {/* Planner: STRICTLY PROTECTED */}
-            {activeView === 'planner' && (
-              (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-                <PlannerView
-                  subjects={state.subjects}
-                  classSlots={state.classSlots}
-                  studySessions={state.studySessions}
-                  preferences={state.preferences}
-                  planTier={effectivePlanTier}
-                  onRegeneratePlan={handleRegeneratePlan}
-                  onStartFocusSession={handleStartFocusSession}
-                  onAddCustomSession={handleAddCustomSession}
-                  onUpdatePreferences={handleUpdatePreferences}
-                  onViewPricing={handleViewPricing}
-                  onUpgradeToPro={() => handleSelectPlan('pro')}
-                  cycleCompletedDate={state.cycleCompletedDate}
-                  onStartNewCycleEarly={handleStartNewCycleEarly}
-                  studentName={state.studentName || state.userAccount?.name || 'Étudiant'}
-                />
-              ) : (
-                <div className="text-center py-16 space-y-4">
-                  <p className="text-lg text-white font-bold">Connexion requise pour accéder à votre planning personnalisé.</p>
                   <button
                     onClick={() => setActiveView('auth')}
                     className="px-5 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-bold text-xs"
@@ -4003,6 +3913,7 @@ export function App() {
           onOpenLeague={gradeIsInLeague ? () => { setProfileScreen(null); setActiveView('league'); } : undefined}
           onOpenStats={() => { setProfileScreen(null); setActiveView('analytics'); }}
           onOpenSubjectSettings={() => { setProfileScreen(null); setActiveView('subjects'); }}
+          onOpenGallery={state.userAccount?.isLoggedIn && !state.isDemoMode ? () => setGalleryOpen(true) : undefined}
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
             <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
@@ -4041,7 +3952,7 @@ export function App() {
         </Suspense>
       )}
 
-      {/* « Ma galerie » (Paramètres) : cadres, titres et fonds de profil */}
+      {/* « Ma galerie » (page Profil) : cadres, titres et fonds de profil */}
       {galleryOpen && (
         <Suspense fallback={null}>
           <GalleryPage api={holiday} studentName={effectiveStudentName} photoSrc={leagueAvatarSrc} onClose={() => setGalleryOpen(false)} onToast={(m) => showToast(m, 3000)} />
@@ -4115,7 +4026,6 @@ export function App() {
         planTier={effectivePlanTier}
         isDemoMode={state.isDemoMode}
         onLogout={() => { setProfileScreen(null); handleLogout(); }}
-        onOpenGallery={state.userAccount?.isLoggedIn && !state.isDemoMode ? () => { setIsSettingsOpen(false); setGalleryOpen(true); } : undefined}
         onDeleteAccount={!state.isDemoMode && state.userAccount?.isLoggedIn && state.userAccount?.googleId && state.userAccount.googleId !== 'guest'
           ? async (password?: string) => {
             await handleDeleteAccount(password);
@@ -4127,34 +4037,16 @@ export function App() {
         onUpdateProfile={handleUpdateProfile}
         country={studentCountry}
         nameChangedAt={state.nameChangedAt}
-        // Total de tous les XP : le plus grand entre le téléphone et le serveur de la ligue (tous appareils confondus)
-        totalXp={gamificationEnabled ? Math.max(gamificationOf(state.gamification).xp, leagueBoard?.totalXp ?? 0) : undefined}
         onExportData={handleExportData}
         onImportData={() => fileInputRef.current?.click()}
         onResetData={() => { setProfileScreen(null); handleResetData(); }}
-        onSelectPlan={(p) => { setProfileScreen(null); handleSelectPlan(p); }}
-        onUpgradeToPro={() => { setProfileScreen(null); handleSelectPlan('pro'); }}
         onOpenPlans={() => setIsPlansOpen(true)}
-        onOpenPlus={PLUS_VISIBLE ? () => { setProfileScreen(null); setSubscriptionTier('plus'); setIsSubscriptionOpen(true); } : undefined}
         adminTier={adminStatusTier === 'plus' ? 'plus' : 'pro'}
         onSetAdminTier={isAdminAccount ? (t) => { void handleSetAdminTier(t); } : undefined}
         onOpenAdmin={isAdminAccount ? () => { setProfileScreen(null); setIsSettingsOpen(false); setActiveView('admin'); } : undefined}
         subscriptionEndsAt={paidMode ? subscriptionInfo?.status?.endsAt : null}
-        invitedEmails={state.userAccount?.invitedEmails || []}
         academicGoal={studyGoal || undefined}
         showGoal={plusAccess}
-        onOpenGroupModal={() => {
-          if (effectivePlanTier !== 'plus') {
-            setWaitlistModalInfo({
-              isOpen: true,
-              featureTitle: 'Groupe & Partage (4 comptes inclus)',
-              featureDescription: 'Inviter jusqu\'à 4 camarades avec leurs propres comptes fait partie de l\'expérience KONAN PLUS.',
-              requiredTier: 'plus',
-            });
-            return;
-          }
-          setIsPlusGroupModalOpen(true);
-        }}
         onOpenGoalModal={() => {
           if (!plusAccess) {
             setWaitlistModalInfo({
@@ -4194,8 +4086,8 @@ export function App() {
             onChoosePlus={(period) => {
               setIsPlansOpen(false);
               setSubscriptionPeriod(period);
-              setSubscriptionTier('plus');
-              setIsSubscriptionOpen(true);
+              if (paidMode) { setSubscriptionTier('plus'); setIsSubscriptionOpen(true); }
+              else handleSelectPlan('plus');
             }}
           />
         </Suspense>
@@ -4251,15 +4143,14 @@ export function App() {
         userId={state.userAccount?.googleId}
       />
 
-      {/* Modale Waitlist d'accès verrouillé (Wave & Orange Money) */}
+      {/* « Cette option fait partie de KONAN Plus » → page des formules */}
       <WaitlistModal
         isOpen={waitlistModalInfo.isOpen}
         onClose={() => setWaitlistModalInfo(prev => ({ ...prev, isOpen: false }))}
         featureTitle={waitlistModalInfo.featureTitle}
         featureDescription={waitlistModalInfo.featureDescription}
         requiredTier={waitlistModalInfo.requiredTier}
-        userEmail={state.userAccount?.email}
-        userId={state.userAccount?.googleId}
+        onSeePlans={() => { setIsSettingsOpen(false); setIsPlansOpen(true); }}
       />
 
       {/* Duolingo Super-style Celebration Modal for KONAN PRO */}
