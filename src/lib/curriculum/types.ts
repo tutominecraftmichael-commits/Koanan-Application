@@ -1315,6 +1315,7 @@ export interface InteractiveExercise {
   /**
    * Une piste par proposition fausse, dans l'ordre de `options` (null pour la bonne réponse). À la première erreur
    * pendant la leçon, l'élève lit la piste de la réponse qu'il a choisie et réessaie une fois.
+   * Pas partout (fondateur) : 2 questions au maximum par mini-leçon, sur les calculs difficiles seulement.
    */
   wrongHints?: (string | null)[];
   /** Figure affichée dans la FICHE DE COURS de l'étape qui pose cette question (elle enseigne la notion). */

@@ -184,6 +184,9 @@ for (const c of seen.values()) {
     const steps = p.structuredSteps || [];
     for (const st of steps) { checkMath(`${c.id}/${p.id} carte`, st.paragraphText); checkDisplay(`${c.id}/${p.id} carte`, st.paragraphText); }
     const exercises = steps.length ? steps.map((st: any) => st.exercise) : p.exercises || [];
+    // Fondateur 2026-12-28 : « c'est pas dans tout qu'on va donner indice » : 2 questions à pistes au maximum par mini-leçon
+    const withHints = exercises.filter((e: any) => e?.wrongHints).length;
+    if (withHints > 2) problems.push(`TROP DE PISTES (${withHints}, 2 au maximum) : ${c.id}/${p.id}`);
     for (const raw of exercises) {
       nEx++;
       const w = `${c.id} › ${raw?.id}`;

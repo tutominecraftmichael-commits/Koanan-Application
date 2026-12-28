@@ -85,12 +85,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "$f$ n'est pas continue en $1$"
             ],
             "correctAnswerIndex": 2,
-            "wrongHints": [
-              "On ne fait pas la moyenne des deux nombres. Quelle condition doivent remplir $f_g'(1)$ et $f_d'(1)$ pour que $f$ soit dérivable en $1$ ?",
-              "$-1$ est seulement le nombre dérivé à gauche. Regarde aussi celui de droite : que faut-il pour que $f'(1)$ existe ?",
-              null,
-              "Un nombre dérivé fini de chaque côté montre au contraire que $f$ est continue en $1$. Compare plutôt $f_g'(1)$ et $f_d'(1)$."
-            ],
             "explanation": "Pour être dérivable en $1$, il faut $f_g'(1) = f_d'(1)$. Ici $-1 \\neq 1$ : $f$ n'est pas dérivable en $1$ (point anguleux)."
           }
         },
@@ -112,12 +106,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "$6$"
             ],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "$x^2$ et $x^3$ ont bien un nombre dérivé nul en $0$. Mais n'oublie pas le terme $3x$, présent dans chaque morceau.",
-              "$2$ est le coefficient de $2x$, la dérivée de $x^2$. Dérive aussi le terme $3x$, puis calcule au point demandé.",
-              "On n'ajoute pas le nombre dérivé à gauche et celui à droite. Calcule chacun, puis compare-les."
-            ],
             "explanation": "À gauche, le taux vaut $\\frac{x^2 + 3x}{x} = x + 3$, qui tend vers $3$ ; à droite, il vaut $\\frac{3x - x^3}{x} = 3 - x^2$, qui tend aussi vers $3$. Donc $f'(0) = 3$."
           }
         },
@@ -166,12 +154,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "$]0 ; +\\infty[$"
             ],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "C'est l'ensemble de définition. Et en $2$ ? Le taux vaut $\\frac{\\sqrt{x - 2}}{x - 2} = \\frac{1}{\\sqrt{x - 2}}$ : que devient-il quand $x$ se rapproche de $2$ ?",
-              "$\\sqrt{x - 2}$ existe-t-elle pour $x = 0$ ? Cherche d'abord l'ensemble de définition, puis vérifie ce qui se passe à sa borne.",
-              "Ce serait vrai pour $\\sqrt{x}$. Ici, c'est $x - 2$ qui est sous la racine : pour quels $x$ est-il strictement positif ?"
-            ],
             "explanation": "Il faut $x - 2 > 0$. En $2$, le taux $\\frac{\\sqrt{x - 2}}{x - 2} = \\frac{1}{\\sqrt{x - 2}}$ tend vers $+\\infty$ : pas de nombre dérivé."
           }
         },
@@ -253,12 +235,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "$f$ n'est pas continue en $1$"
           ],
           "correctAnswerIndex": 2,
-          "wrongHints": [
-            "On ne fait pas la moyenne des deux nombres. Quelle condition doivent remplir $f_g'(1)$ et $f_d'(1)$ pour que $f$ soit dérivable en $1$ ?",
-            "$-1$ est seulement le nombre dérivé à gauche. Regarde aussi celui de droite : que faut-il pour que $f'(1)$ existe ?",
-            null,
-            "Un nombre dérivé fini de chaque côté montre au contraire que $f$ est continue en $1$. Compare plutôt $f_g'(1)$ et $f_d'(1)$."
-          ],
           "explanation": "Pour être dérivable en $1$, il faut $f_g'(1) = f_d'(1)$. Ici $-1 \\neq 1$ : $f$ n'est pas dérivable en $1$ (point anguleux)."
         },
         {
@@ -272,12 +248,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "$6$"
           ],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "$x^2$ et $x^3$ ont bien un nombre dérivé nul en $0$. Mais n'oublie pas le terme $3x$, présent dans chaque morceau.",
-            "$2$ est le coefficient de $2x$, la dérivée de $x^2$. Dérive aussi le terme $3x$, puis calcule au point demandé.",
-            "On n'ajoute pas le nombre dérivé à gauche et celui à droite. Calcule chacun, puis compare-les."
-          ],
           "explanation": "À gauche, le taux vaut $\\frac{x^2 + 3x}{x} = x + 3$, qui tend vers $3$ ; à droite, il vaut $\\frac{3x - x^3}{x} = 3 - x^2$, qui tend aussi vers $3$. Donc $f'(0) = 3$."
         },
         {
@@ -310,12 +280,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "$]0 ; +\\infty[$"
           ],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "C'est l'ensemble de définition. Et en $2$ ? Le taux vaut $\\frac{\\sqrt{x - 2}}{x - 2} = \\frac{1}{\\sqrt{x - 2}}$ : que devient-il quand $x$ se rapproche de $2$ ?",
-            "$\\sqrt{x - 2}$ existe-t-elle pour $x = 0$ ? Cherche d'abord l'ensemble de définition, puis vérifie ce qui se passe à sa borne.",
-            "Ce serait vrai pour $\\sqrt{x}$. Ici, c'est $x - 2$ qui est sous la racine : pour quels $x$ est-il strictement positif ?"
-          ],
           "explanation": "Il faut $x - 2 > 0$. En $2$, le taux $\\frac{\\sqrt{x - 2}}{x - 2} = \\frac{1}{\\sqrt{x - 2}}$ tend vers $+\\infty$ : pas de nombre dérivé."
         },
         {
@@ -399,12 +363,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Soit $g(x) = x^2 + 1$ et $f(u) = \\sqrt{u}$. Que vaut $(f \\circ g)'(2)$ ?",
             "options": ["$\\frac{2}{\\sqrt{5}}$","$\\frac{1}{2\\sqrt{5}}$","$\\sqrt{2}$","$4$"],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "Tu as calculé $f'(g(2))$. Il manque un facteur : pour dériver $f \\circ g$, on multiplie aussi par $g'(2)$.",
-              "Utilise $(f \\circ g)'(2) = g'(2) \\times f'(g(2))$. Commence par calculer $g(2)$ et $g'(2)$.",
-              "$4$, c'est $g'(2)$ seulement. Il faut encore multiplier par $f'(g(2))$, avec $f'(u) = \\frac{1}{2\\sqrt{u}}$."
-            ],
             "explanation": "$(f \\circ g)'(2) = g'(2) \\times f'(g(2))$ avec $g'(2) = 4$, $g(2) = 5$ et $f'(5) = \\frac{1}{2\\sqrt{5}}$ : $4 \\times \\frac{1}{2\\sqrt{5}} = \\frac{2}{\\sqrt{5}}$."
           }
         },
@@ -440,12 +398,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "La dérivée de $f(x) = \\sin(3x^2)$ est $f'(x)$ = ___.",
             "options": ["$6x \\cos(3x^2)$","$\\cos(3x^2)$","$-6x \\cos(3x^2)$","$6x \\sin(3x^2)$"],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "Tu as bien dérivé le sinus. Il manque la dérivée de l'intérieur : $(\\sin u)' = u' \\cos u$, avec $u = 3x^2$.",
-              "$u'$ est bien calculé, mais revois le signe : laquelle apporte un signe moins, la dérivée de $\\sin$ ou celle de $\\cos$ ?",
-              "Le facteur $6x$ est juste. Mais quelle est la dérivée de $\\sin$ : est-ce encore $\\sin$ ?"
-            ],
             "explanation": "$(\\sin u)' = u' \\cos u$ avec $u = 3x^2$ et $u' = 6x$."
           }
         },
@@ -462,12 +414,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Pour $f(x) = (2x+5)\\sqrt{2x+5}$ et $x > -\\frac{5}{2}$, que vaut $f'(x)$ ?",
             "options": ["$2\\sqrt{2x+5}$","$3\\sqrt{2x+5}$","$\\frac{3}{2}\\sqrt{2x+5}$","$6\\sqrt{2x+5}$"],
             "correctAnswerIndex": 1,
-            "wrongHints": [
-              "$2$ est la dérivée de $2x + 5$. Écris $f(x) = (2x+5)^{\\frac{3}{2}}$ : quand on dérive, l'exposant $\\frac{3}{2}$ compte aussi.",
-              null,
-              "L'exposant $\\frac{3}{2}$ est bien descendu devant. Il manque la dérivée de l'intérieur, $2x + 5$.",
-              "Refais le calcul du coefficient : c'est l'exposant $\\frac{3}{2}$ multiplié par la dérivée de $2x + 5$."
-            ],
             "explanation": "$f(x) = (2x+5)^{\\frac{3}{2}}$ donc $f'(x) = \\frac{3}{2} \\times 2 \\times (2x+5)^{\\frac{1}{2}} = 3\\sqrt{2x+5}$."
           }
         },
@@ -565,12 +511,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Soit $g(x) = x^2 + 1$ et $f(u) = \\sqrt{u}$. Que vaut $(f \\circ g)'(2)$ ?",
           "options": ["$\\frac{2}{\\sqrt{5}}$","$\\frac{1}{2\\sqrt{5}}$","$\\sqrt{2}$","$4$"],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "Tu as calculé $f'(g(2))$. Il manque un facteur : pour dériver $f \\circ g$, on multiplie aussi par $g'(2)$.",
-            "Utilise $(f \\circ g)'(2) = g'(2) \\times f'(g(2))$. Commence par calculer $g(2)$ et $g'(2)$.",
-            "$4$, c'est $g'(2)$ seulement. Il faut encore multiplier par $f'(g(2))$, avec $f'(u) = \\frac{1}{2\\sqrt{u}}$."
-          ],
           "explanation": "$(f \\circ g)'(2) = g'(2) \\times f'(g(2))$ avec $g'(2) = 4$, $g(2) = 5$ et $f'(5) = \\frac{1}{2\\sqrt{5}}$ : $4 \\times \\frac{1}{2\\sqrt{5}} = \\frac{2}{\\sqrt{5}}$."
         },
         {
@@ -590,12 +530,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "La dérivée de $f(x) = \\sin(3x^2)$ est $f'(x)$ = ___.",
           "options": ["$6x \\cos(3x^2)$","$\\cos(3x^2)$","$-6x \\cos(3x^2)$","$6x \\sin(3x^2)$"],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "Tu as bien dérivé le sinus. Il manque la dérivée de l'intérieur : $(\\sin u)' = u' \\cos u$, avec $u = 3x^2$.",
-            "$u'$ est bien calculé, mais revois le signe : laquelle apporte un signe moins, la dérivée de $\\sin$ ou celle de $\\cos$ ?",
-            "Le facteur $6x$ est juste. Mais quelle est la dérivée de $\\sin$ : est-ce encore $\\sin$ ?"
-          ],
           "explanation": "$(\\sin u)' = u' \\cos u$ avec $u = 3x^2$ et $u' = 6x$."
         },
         {
@@ -604,12 +538,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Pour $f(x) = (2x+5)\\sqrt{2x+5}$ et $x > -\\frac{5}{2}$, que vaut $f'(x)$ ?",
           "options": ["$2\\sqrt{2x+5}$","$3\\sqrt{2x+5}$","$\\frac{3}{2}\\sqrt{2x+5}$","$6\\sqrt{2x+5}$"],
           "correctAnswerIndex": 1,
-          "wrongHints": [
-            "$2$ est la dérivée de $2x + 5$. Écris $f(x) = (2x+5)^{\\frac{3}{2}}$ : quand on dérive, l'exposant $\\frac{3}{2}$ compte aussi.",
-            null,
-            "L'exposant $\\frac{3}{2}$ est bien descendu devant. Il manque la dérivée de l'intérieur, $2x + 5$.",
-            "Refais le calcul du coefficient : c'est l'exposant $\\frac{3}{2}$ multiplié par la dérivée de $2x + 5$."
-          ],
           "explanation": "$f(x) = (2x+5)^{\\frac{3}{2}}$ donc $f'(x) = \\frac{3}{2} \\times 2 \\times (2x+5)^{\\frac{1}{2}} = 3\\sqrt{2x+5}$."
         },
         {
@@ -714,12 +642,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Si $f(x_0) = y_0$ et $f'(x_0) = 4$, alors $(f^{-1})'(y_0)$ vaut ___.",
             "options": ["$\\frac{1}{4}$","$4$","$-4$","$0$"],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "$4$, c'est $f'(x_0)$, la dérivée de $f$. Quelle formule relie $(f^{-1})'(y_0)$ à $f'(x_0)$ ?",
-              "Tu as pris l'opposé de $f'(x_0)$. La réciproque ne change pas le signe : quelle formule relie $(f^{-1})'(y_0)$ à $f'(x_0)$ ?",
-              "Une fraction dont le haut vaut $1$ n'est jamais nulle. Quelle formule relie $(f^{-1})'(y_0)$ à $f'(x_0)$ ?"
-            ],
             "explanation": "$(f^{-1})'(y_0) = \\frac{1}{f'(x_0)} = \\frac{1}{4}$."
           }
         },
@@ -790,12 +712,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "$0$"
             ],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "C'est la dérivée première, $f'(x)$. Pour avoir $f''(x)$, dérive encore une fois.",
-              "Une dérivation de trop : $12$, c'est la dérivée troisième. Arrête-toi à la deuxième.",
-              "Trop de dérivations. Dérive $2x^3 - 5x^2 + x$ une première fois, puis une seconde fois, et arrête-toi là."
-            ],
             "explanation": "$f'(x) = 6x^2 - 10x + 1$, puis $f''(x) = 12x - 10$."
           }
         },
@@ -828,12 +744,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Une bijection dérivable $f$ vérifie $f(2) = 5$ et $f'(2) = 4$. Que vaut $(f^{-1})'(5)$ ?",
             "options": ["$4$","$\\frac{1}{4}$","$\\frac{1}{5}$","$f^{-1}$ n'est pas dérivable en $5$"],
             "correctAnswerIndex": 1,
-            "wrongHints": [
-              "$4$, c'est $f'(2)$, la dérivée de $f$. Que faut-il faire de ce nombre pour obtenir la dérivée de $f^{-1}$ ?",
-              null,
-              "L'idée de l'inverse est bonne, mais $5$ est une valeur de $f$, pas de $f'$. Que vaut $f'$ au point qui a pour image $5$ ?",
-              "$f^{-1}$ n'est pas dérivable quand $f'$ s'annule au point correspondant. Ici, quel point a pour image $5$, et $f'$ y est-elle nulle ?"
-            ],
             "explanation": "$f'(2) \\neq 0$, donc $(f^{-1})'(5) = \\frac{1}{f'(2)} = \\frac{1}{4}$."
           }
         },
@@ -877,12 +787,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Si $f(x_0) = y_0$ et $f'(x_0) = 4$, alors $(f^{-1})'(y_0)$ vaut ___.",
           "options": ["$\\frac{1}{4}$","$4$","$-4$","$0$"],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "$4$, c'est $f'(x_0)$, la dérivée de $f$. Quelle formule relie $(f^{-1})'(y_0)$ à $f'(x_0)$ ?",
-            "Tu as pris l'opposé de $f'(x_0)$. La réciproque ne change pas le signe : quelle formule relie $(f^{-1})'(y_0)$ à $f'(x_0)$ ?",
-            "Une fraction dont le haut vaut $1$ n'est jamais nulle. Quelle formule relie $(f^{-1})'(y_0)$ à $f'(x_0)$ ?"
-          ],
           "explanation": "$(f^{-1})'(y_0) = \\frac{1}{f'(x_0)} = \\frac{1}{4}$."
         },
         {
@@ -929,12 +833,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "$0$"
           ],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "C'est la dérivée première, $f'(x)$. Pour avoir $f''(x)$, dérive encore une fois.",
-            "Une dérivation de trop : $12$, c'est la dérivée troisième. Arrête-toi à la deuxième.",
-            "Trop de dérivations. Dérive $2x^3 - 5x^2 + x$ une première fois, puis une seconde fois, et arrête-toi là."
-          ],
           "explanation": "$f'(x) = 6x^2 - 10x + 1$, puis $f''(x) = 12x - 10$."
         },
         {
@@ -951,12 +849,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Une bijection dérivable $f$ vérifie $f(2) = 5$ et $f'(2) = 4$. Que vaut $(f^{-1})'(5)$ ?",
           "options": ["$4$","$\\frac{1}{4}$","$\\frac{1}{5}$","$f^{-1}$ n'est pas dérivable en $5$"],
           "correctAnswerIndex": 1,
-          "wrongHints": [
-            "$4$, c'est $f'(2)$, la dérivée de $f$. Que faut-il faire de ce nombre pour obtenir la dérivée de $f^{-1}$ ?",
-            null,
-            "L'idée de l'inverse est bonne, mais $5$ est une valeur de $f$, pas de $f'$. Que vaut $f'$ au point qui a pour image $5$ ?",
-            "$f^{-1}$ n'est pas dérivable quand $f'$ s'annule au point correspondant. Ici, quel point a pour image $5$, et $f'$ y est-elle nulle ?"
-          ],
           "explanation": "$f'(2) \\neq 0$, donc $(f^{-1})'(5) = \\frac{1}{f'(2)} = \\frac{1}{4}$."
         },
         {
@@ -1029,11 +921,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Sur $[a ; b]$, on a $2 \\leq f'(x) \\leq 5$ et $b - a = 3$. On en déduit ___.",
             "options": ["$6 \\leq f(b) - f(a) \\leq 15$","$2 \\leq f(b) - f(a) \\leq 5$","$3 \\leq f(b) - f(a) \\leq 8$"],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "C'est l'encadrement de $f'(x)$. Pour $f(b) - f(a)$, il faut aussi tenir compte de la longueur $b - a = 3$.",
-              "Dans l'inégalité des accroissements finis, la longueur $b - a = 3$ ne s'ajoute pas. Quelle opération fait-on avec elle ?"
-            ],
             "explanation": "$2(b - a) \\leq f(b) - f(a) \\leq 5(b - a)$ avec $b - a = 3$."
           }
         },
@@ -1077,12 +964,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Si $|f'(x)| \\leq 2$ sur $\\mathbb{R}$, alors $|f(5) - f(2)|$ est inférieur ou égal à ___.",
             "options": ["$6$","$2$","$10$","$3$"],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "$2$ majore la dérivée. Il faut encore tenir compte de la distance entre $2$ et $5$.",
-              "As-tu multiplié par $5$ ? C'est l'écart entre les deux points, $2$ et $5$, qui compte.",
-              "$3$, c'est l'écart entre $2$ et $5$. Que faut-il en faire avec la majoration de $|f'(x)|$ ?"
-            ],
             "explanation": "$|f(5) - f(2)| \\leq 2 \\times |5 - 2| = 6$."
           }
         },
@@ -1104,12 +985,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "$|\\sin(3x) - \\sin(3y)| \\leq 1$"
             ],
             "correctAnswerIndex": 1,
-            "wrongHints": [
-              "Ce serait vrai pour $\\sin t$. Quelle est la dérivée de $\\sin(3t)$, et quel nombre majore sa valeur absolue ?",
-              null,
-              "Le coefficient est juste. L'inégalité utilise la distance entre $x$ et $y$ : s'écrit-elle avec une somme ou avec une différence ?",
-              "Avec $x = \\frac{\\pi}{6}$ et $y = -\\frac{\\pi}{6}$, cet écart vaut $2$ : il dépasse $1$. Il faut majorer la dérivée de $\\sin(3t)$, puis utiliser la distance entre $x$ et $y$."
-            ],
             "explanation": "$f'(t) = 3\\cos(3t)$, donc $|f'(t)| \\leq 3$ pour tout $t$. On en déduit $|\\sin(3x) - \\sin(3y)| \\leq 3|x - y|$."
           }
         },
@@ -1191,11 +1066,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Sur $[a ; b]$, on a $2 \\leq f'(x) \\leq 5$ et $b - a = 3$. On en déduit ___.",
           "options": ["$6 \\leq f(b) - f(a) \\leq 15$","$2 \\leq f(b) - f(a) \\leq 5$","$3 \\leq f(b) - f(a) \\leq 8$"],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "C'est l'encadrement de $f'(x)$. Pour $f(b) - f(a)$, il faut aussi tenir compte de la longueur $b - a = 3$.",
-            "Dans l'inégalité des accroissements finis, la longueur $b - a = 3$ ne s'ajoute pas. Quelle opération fait-on avec elle ?"
-          ],
           "explanation": "$2(b - a) \\leq f(b) - f(a) \\leq 5(b - a)$ avec $b - a = 3$."
         },
         {
@@ -1223,12 +1093,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Si $|f'(x)| \\leq 2$ sur $\\mathbb{R}$, alors $|f(5) - f(2)|$ est inférieur ou égal à ___.",
           "options": ["$6$","$2$","$10$","$3$"],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "$2$ majore la dérivée. Il faut encore tenir compte de la distance entre $2$ et $5$.",
-            "As-tu multiplié par $5$ ? C'est l'écart entre les deux points, $2$ et $5$, qui compte.",
-            "$3$, c'est l'écart entre $2$ et $5$. Que faut-il en faire avec la majoration de $|f'(x)|$ ?"
-          ],
           "explanation": "$|f(5) - f(2)| \\leq 2 \\times |5 - 2| = 6$."
         },
         {
@@ -1242,12 +1106,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "$|\\sin(3x) - \\sin(3y)| \\leq 1$"
           ],
           "correctAnswerIndex": 1,
-          "wrongHints": [
-            "Ce serait vrai pour $\\sin t$. Quelle est la dérivée de $\\sin(3t)$, et quel nombre majore sa valeur absolue ?",
-            null,
-            "Le coefficient est juste. L'inégalité utilise la distance entre $x$ et $y$ : s'écrit-elle avec une somme ou avec une différence ?",
-            "Avec $x = \\frac{\\pi}{6}$ et $y = -\\frac{\\pi}{6}$, cet écart vaut $2$ : il dépasse $1$. Il faut majorer la dérivée de $\\sin(3t)$, puis utiliser la distance entre $x$ et $y$."
-          ],
           "explanation": "$f'(t) = 3\\cos(3t)$, donc $|f'(t)| \\leq 3$ pour tout $t$. On en déduit $|\\sin(3x) - \\sin(3y)| \\leq 3|x - y|$."
         },
         {
@@ -1335,11 +1193,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "constante"
             ],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "C'est le cas quand $f'$ est strictement positive. Ici, quel est le signe de $f'(x)$ ?",
-              "C'est le cas quand $f'$ est nulle sur tout l'intervalle. Ici, quel est le signe de $f'(x)$ ?"
-            ],
             "explanation": "Le signe de la dérivée donne les variations : $f' < 0$ sur $]1 ; 4[$, donc $f$ est strictement décroissante sur $]1 ; 4[$."
           }
         },
@@ -1397,12 +1250,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "Pour $f(x) = \\tan(3x)$, que vaut $f'(x)$ ?",
             "options": ["$3(1 + \\tan^2(3x))$","$1 + \\tan^2(3x)$","$3\\tan(3x)$","$3$"],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "C'est la dérivée de $\\tan$, prise en $3x$. Il manque la dérivée de l'intérieur, $3x$.",
-              "Le facteur $3$ est juste. Mais la dérivée de $\\tan$ n'est pas $\\tan$ : quelle est sa formule ?",
-              "$3$ est la dérivée de l'intérieur, $3x$. Il faut encore la multiplier par la dérivée de $\\tan$, prise en $3x$."
-            ],
             "explanation": "Avec $(\\tan u)' = u'(1 + \\tan^2 u)$ et $u = 3x$, $u' = 3$ : $f'(x) = 3(1 + \\tan^2(3x))$."
           }
         },
@@ -1451,12 +1298,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "Non, car elle n'est pas continue"
             ],
             "correctAnswerIndex": 1,
-            "wrongHints": [
-              "Une fonction continue peut ne pas être dérivable, comme $|x|$ en $0$. Calcule le taux d'accroissement de chaque côté de $0$.",
-              null,
-              "$0$ est bien le nombre dérivé à droite. À gauche, le taux vaut $\\frac{x^2 - 2x}{x} = x - 2$ : vers quoi tend-il en $0$ ?",
-              "L'énoncé dit que $f$ est continue en $0$. Regarde plutôt le taux d'accroissement de chaque côté de $0$."
-            ],
             "explanation": "À gauche, le taux vaut $x - 2$ et tend vers $-2$ ; à droite, il vaut $x^2$ et tend vers $0$. Comme $-2 \\neq 0$, $f$ est continue en $0$ sans y être dérivable."
           }
         },
@@ -1504,11 +1345,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "constante"
           ],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "C'est le cas quand $f'$ est strictement positive. Ici, quel est le signe de $f'(x)$ ?",
-            "C'est le cas quand $f'$ est nulle sur tout l'intervalle. Ici, quel est le signe de $f'(x)$ ?"
-          ],
           "explanation": "Le signe de la dérivée donne les variations : $f' < 0$ sur $]1 ; 4[$, donc $f$ est strictement décroissante sur $]1 ; 4[$."
         },
         {
@@ -1542,12 +1378,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "Pour $f(x) = \\tan(3x)$, que vaut $f'(x)$ ?",
           "options": ["$3(1 + \\tan^2(3x))$","$1 + \\tan^2(3x)$","$3\\tan(3x)$","$3$"],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "C'est la dérivée de $\\tan$, prise en $3x$. Il manque la dérivée de l'intérieur, $3x$.",
-            "Le facteur $3$ est juste. Mais la dérivée de $\\tan$ n'est pas $\\tan$ : quelle est sa formule ?",
-            "$3$ est la dérivée de l'intérieur, $3x$. Il faut encore la multiplier par la dérivée de $\\tan$, prise en $3x$."
-          ],
           "explanation": "Avec $(\\tan u)' = u'(1 + \\tan^2 u)$ et $u = 3x$, $u' = 3$ : $f'(x) = 3(1 + \\tan^2(3x))$."
         },
         {
@@ -1580,12 +1410,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "Non, car elle n'est pas continue"
           ],
           "correctAnswerIndex": 1,
-          "wrongHints": [
-            "Une fonction continue peut ne pas être dérivable, comme $|x|$ en $0$. Calcule le taux d'accroissement de chaque côté de $0$.",
-            null,
-            "$0$ est bien le nombre dérivé à droite. À gauche, le taux vaut $\\frac{x^2 - 2x}{x} = x - 2$ : vers quoi tend-il en $0$ ?",
-            "L'énoncé dit que $f$ est continue en $0$. Regarde plutôt le taux d'accroissement de chaque côté de $0$."
-          ],
           "explanation": "À gauche, le taux vaut $x - 2$ et tend vers $-2$ ; à droite, il vaut $x^2$ et tend vers $0$. Comme $-2 \\neq 0$, $f$ est continue en $0$ sans y être dérivable."
         },
         {
@@ -1652,12 +1476,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "$-\\frac{2}{3}x^2 + 8$"
             ],
             "correctAnswerIndex": 0,
-            "wrongHints": [
-              null,
-              "$-2x^2$ est juste. Et la dérivée de $8x$ : est-elle positive ou négative ?",
-              "$8$ est juste. Pour $-\\frac{2}{3}x^3$, l'exposant $3$ descend devant et la puissance baisse de $1$.",
-              "La puissance a bien baissé de $1$. Mais l'exposant $3$ doit aussi descendre devant : que vaut $-\\frac{2}{3} \\times 3$ ?"
-            ],
             "explanation": "$\\left(-\\frac{2}{3}x^3\\right)' = -2x^2$, $(8x)' = 8$ et $(1)' = 0$."
           }
         },
@@ -1679,12 +1497,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
               "On ne peut pas savoir"
             ],
             "correctAnswerIndex": 1,
-            "wrongHints": [
-              "$x + 5$ est bien positif. Et $x - 2$, quel est son signe quand $x$ est entre $0$ et $2$ ?",
-              null,
-              "Sur $[0 ; 2]$, $C'(x)$ est nul seulement en $x = 2$. Essaie avec $x = 1$ : que trouves-tu ?",
-              "On peut le savoir : cherche le signe de $x - 2$ sur $[0 ; 2]$, puis celui de $x + 5$."
-            ],
             "explanation": "Pour $x \\in [0 ; 2]$, $x - 2 \\leq 0$ et $x + 5 > 0$ : $C'(x) \\leq 0$, donc $C$ est décroissante sur $[0 ; 2]$."
           }
         },
@@ -1750,12 +1562,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "prompt": "La fonction $g(x) = 1 + \\sqrt{\\frac{2-x}{x+3}}$ est continue et strictement décroissante sur $]-3 ; 2]$, avec $\\lim_{x \\to -3^+} g(x) = +\\infty$. Sur quel intervalle réalise-t-elle une bijection de $]-3 ; 2]$ ?",
             "options": ["Sur $[0 ; +\\infty[$","Sur $[1 ; +\\infty[$","Sur $]-3 ; 2]$","Sur $\\mathbb{R}$"],
             "correctAnswerIndex": 1,
-            "wrongHints": [
-              "$0$, c'est la valeur de la racine en $x = 2$. N'oublie pas le $1$ ajouté dans $g(x)$.",
-              null,
-              "$]-3 ; 2]$ est l'intervalle de départ. On cherche les valeurs prises par $g(x)$ : calcule $g(2)$ et sers-toi de la limite en $-3$.",
-              "Une racine carrée n'est jamais négative, donc $g(x)$ ne prend pas toutes les valeurs. Quelle est la plus petite ?"
-            ],
             "explanation": "$g(2) = 1 + 0 = 1$ et $\\lim_{x \\to -3^+} g(x) = +\\infty$ : $g(]-3 ; 2]) = [1 ; +\\infty[$."
           }
         },
@@ -1823,12 +1629,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "$-\\frac{2}{3}x^2 + 8$"
           ],
           "correctAnswerIndex": 0,
-          "wrongHints": [
-            null,
-            "$-2x^2$ est juste. Et la dérivée de $8x$ : est-elle positive ou négative ?",
-            "$8$ est juste. Pour $-\\frac{2}{3}x^3$, l'exposant $3$ descend devant et la puissance baisse de $1$.",
-            "La puissance a bien baissé de $1$. Mais l'exposant $3$ doit aussi descendre devant : que vaut $-\\frac{2}{3} \\times 3$ ?"
-          ],
           "explanation": "$\\left(-\\frac{2}{3}x^3\\right)' = -2x^2$, $(8x)' = 8$ et $(1)' = 0$."
         },
         {
@@ -1842,12 +1642,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "On ne peut pas savoir"
           ],
           "correctAnswerIndex": 1,
-          "wrongHints": [
-            "$x + 5$ est bien positif. Et $x - 2$, quel est son signe quand $x$ est entre $0$ et $2$ ?",
-            null,
-            "Sur $[0 ; 2]$, $C'(x)$ est nul seulement en $x = 2$. Essaie avec $x = 1$ : que trouves-tu ?",
-            "On peut le savoir : cherche le signe de $x - 2$ sur $[0 ; 2]$, puis celui de $x + 5$."
-          ],
           "explanation": "Pour $x \\in [0 ; 2]$, $x - 2 \\leq 0$ et $x + 5 > 0$ : $C'(x) \\leq 0$, donc $C$ est décroissante sur $[0 ; 2]$."
         },
         {
@@ -1889,12 +1683,6 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "prompt": "La fonction $g(x) = 1 + \\sqrt{\\frac{2-x}{x+3}}$ est continue et strictement décroissante sur $]-3 ; 2]$, avec $\\lim_{x \\to -3^+} g(x) = +\\infty$. Sur quel intervalle réalise-t-elle une bijection de $]-3 ; 2]$ ?",
           "options": ["Sur $[0 ; +\\infty[$","Sur $[1 ; +\\infty[$","Sur $]-3 ; 2]$","Sur $\\mathbb{R}$"],
           "correctAnswerIndex": 1,
-          "wrongHints": [
-            "$0$, c'est la valeur de la racine en $x = 2$. N'oublie pas le $1$ ajouté dans $g(x)$.",
-            null,
-            "$]-3 ; 2]$ est l'intervalle de départ. On cherche les valeurs prises par $g(x)$ : calcule $g(2)$ et sers-toi de la limite en $-3$.",
-            "Une racine carrée n'est jamais négative, donc $g(x)$ ne prend pas toutes les valeurs. Quelle est la plus petite ?"
-          ],
           "explanation": "$g(2) = 1 + 0 = 1$ et $\\lim_{x \\to -3^+} g(x) = +\\infty$ : $g(]-3 ; 2]) = [1 ; +\\infty[$."
         },
         {
