@@ -55,15 +55,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q1",
             "type": "mcq",
-            "prompt": "Comment est définie la fonction logarithme népérien $\\ln$ ?",
+            "prompt": "$F$ est la primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui vaut $5$ en $1$. Que vaut $F(x)$ ?",
             "options": [
-              "C'est la primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s'annule en $1$",
-              "C'est la dérivée de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$",
-              "C'est la primitive de $x \\mapsto \\frac{1}{x}$ sur $\\mathbb{R}$ qui s'annule en $0$",
-              "C'est la fonction réciproque de $x \\mapsto \\frac{1}{x}$"
+              "$\\ln x + 5$",
+              "$5\\ln x$",
+              "$\\ln(x + 5)$",
+              "$\\ln(5x)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, $\\ln$ est la primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s'annule en $1$."
+            "explanation": "Les primitives de $\\frac{1}{x}$ sur $]0 ; +\\infty[$ sont $\\ln x + c$. Comme $\\ln 1 = 0$, $F(1) = c = 5$."
           }
         },
         {
@@ -76,10 +76,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q2",
             "type": "fill_words",
-            "prompt": "Le nombre $\\ln 1$ est égal à ___.",
-            "options": ["$0$","$1$","$e$"],
+            "prompt": "L'ensemble de définition de la fonction $x \\mapsto \\ln(6 - 2x)$ est ___.",
+            "options": [
+              "$]-\\infty ; 3[$",
+              "$]3 ; +\\infty[$",
+              "$]0 ; +\\infty[$",
+              "$]-\\infty ; 3]$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln$ est la primitive de $\\frac{1}{x}$ qui s'annule en $1$."
+            "explanation": "Il faut $6 - 2x > 0$, soit $x < 3$. En $3$, on aurait $\\ln 0$, qui n'existe pas."
           }
         },
         {
@@ -92,15 +97,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q3",
             "type": "mcq",
-            "prompt": "Pourquoi la fonction $\\ln$ est-elle strictement croissante sur $]0 ; +\\infty[$ ?",
+            "prompt": "Laquelle de ces inégalités est vraie ?",
             "options": [
-              "Parce que $\\ln'(x) = \\frac{1}{x} > 0$ pour tout $x > 0$",
-              "Parce que $\\ln 1 = 0$",
-              "Parce que $\\ln$ est définie sur $]0 ; +\\infty[$",
-              "Parce que $\\ln x \\to +\\infty$ quand $x \\to +\\infty$"
+              "$\\ln 0{,}3 < \\ln 0{,}7$",
+              "$\\ln 5 < \\ln 4$",
+              "$\\ln 0{,}9 > \\ln 1$",
+              "$\\ln 0{,}2 > \\ln 0{,}5$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln'(x) = \\frac{1}{x} > 0$ pour tout $x > 0$ : la dérivée strictement positive donne la croissance stricte."
+            "explanation": "$\\ln$ est strictement croissante : elle garde l'ordre. Comme $0{,}3 < 0{,}7$, on a $\\ln 0{,}3 < \\ln 0{,}7$."
           }
         },
         {
@@ -113,10 +118,13 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q4",
             "type": "true_false",
-            "prompt": "Le nombre $e$ est l'unique réel tel que $\\ln(e) = 1$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : $\\ln$ est une bijection de $]0 ; +\\infty[$ sur $\\mathbb{R}$, donc $1$ a un unique antécédent, noté $e$."
+            "prompt": "On a $\\ln(e^3) - \\ln(e^{-2}) = 1$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $\\ln(e^3) = 3$ et $\\ln(e^{-2}) = -2$, donc la différence vaut $3 - (-2) = 5$."
           }
         },
         {
@@ -193,44 +201,52 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q1",
           "type": "mcq",
-          "prompt": "Comment est définie la fonction logarithme népérien $\\ln$ ?",
+          "prompt": "$F$ est la primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui vaut $5$ en $1$. Que vaut $F(x)$ ?",
           "options": [
-            "C'est la primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s'annule en $1$",
-            "C'est la dérivée de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$",
-            "C'est la primitive de $x \\mapsto \\frac{1}{x}$ sur $\\mathbb{R}$ qui s'annule en $0$",
-            "C'est la fonction réciproque de $x \\mapsto \\frac{1}{x}$"
+            "$\\ln x + 5$",
+            "$5\\ln x$",
+            "$\\ln(x + 5)$",
+            "$\\ln(5x)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, $\\ln$ est la primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s'annule en $1$."
+          "explanation": "Les primitives de $\\frac{1}{x}$ sur $]0 ; +\\infty[$ sont $\\ln x + c$. Comme $\\ln 1 = 0$, $F(1) = c = 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q2",
           "type": "fill_words",
-          "prompt": "Le nombre $\\ln 1$ est égal à ___.",
-          "options": ["$0$","$1$","$e$"],
+          "prompt": "L'ensemble de définition de la fonction $x \\mapsto \\ln(6 - 2x)$ est ___.",
+          "options": [
+            "$]-\\infty ; 3[$",
+            "$]3 ; +\\infty[$",
+            "$]0 ; +\\infty[$",
+            "$]-\\infty ; 3]$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln$ est la primitive de $\\frac{1}{x}$ qui s'annule en $1$."
+          "explanation": "Il faut $6 - 2x > 0$, soit $x < 3$. En $3$, on aurait $\\ln 0$, qui n'existe pas."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q3",
           "type": "mcq",
-          "prompt": "Pourquoi la fonction $\\ln$ est-elle strictement croissante sur $]0 ; +\\infty[$ ?",
+          "prompt": "Laquelle de ces inégalités est vraie ?",
           "options": [
-            "Parce que $\\ln'(x) = \\frac{1}{x} > 0$ pour tout $x > 0$",
-            "Parce que $\\ln 1 = 0$",
-            "Parce que $\\ln$ est définie sur $]0 ; +\\infty[$",
-            "Parce que $\\ln x \\to +\\infty$ quand $x \\to +\\infty$"
+            "$\\ln 0{,}3 < \\ln 0{,}7$",
+            "$\\ln 5 < \\ln 4$",
+            "$\\ln 0{,}9 > \\ln 1$",
+            "$\\ln 0{,}2 > \\ln 0{,}5$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln'(x) = \\frac{1}{x} > 0$ pour tout $x > 0$ : la dérivée strictement positive donne la croissance stricte."
+          "explanation": "$\\ln$ est strictement croissante : elle garde l'ordre. Comme $0{,}3 < 0{,}7$, on a $\\ln 0{,}3 < \\ln 0{,}7$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q4",
           "type": "true_false",
-          "prompt": "Le nombre $e$ est l'unique réel tel que $\\ln(e) = 1$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : $\\ln$ est une bijection de $]0 ; +\\infty[$ sur $\\mathbb{R}$, donc $1$ a un unique antécédent, noté $e$."
+          "prompt": "On a $\\ln(e^3) - \\ln(e^{-2}) = 1$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $\\ln(e^3) = 3$ et $\\ln(e^{-2}) = -2$, donc la différence vaut $3 - (-2) = 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q5",
@@ -319,10 +335,14 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q1",
             "type": "fill_words",
-            "prompt": "La somme $\\ln 8 + \\ln 10 + \\ln 40$ est égale à ___.",
-            "options": ["$\\ln 3200$","$\\ln 320$","$\\ln 58$"],
+            "prompt": "La somme $\\ln 5 + \\ln 6 + \\ln 2$ est égale à ___.",
+            "options": [
+              "$\\ln 60$",
+              "$\\ln 13$",
+              "$\\ln 32$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln a + \\ln b = \\ln(ab)$ : $8 \\times 10 \\times 40 = 3200$."
+            "explanation": "$\\ln a + \\ln b = \\ln(ab)$ : $5 \\times 6 \\times 2 = 60$."
           }
         },
         {
@@ -335,15 +355,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q2",
             "type": "mcq",
-            "prompt": "Pour $x > 0$, que vaut $\\ln 3x - \\ln 3$ ?",
+            "prompt": "Pour $x > 0$, que vaut $\\ln 12x - \\ln 4$ ?",
             "options": [
-              "$\\ln x$",
               "$\\ln 3x$",
-              "$\\ln(3x - 3)$",
-              "$0$"
+              "$\\ln(12x - 4)$",
+              "$\\ln 48x$",
+              "$\\frac{\\ln 12x}{\\ln 4}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln 3x - \\ln 3 = \\ln\\left(\\frac{3x}{3}\\right) = \\ln x$."
+            "explanation": "$\\ln 12x - \\ln 4 = \\ln\\left(\\frac{12x}{4}\\right) = \\ln 3x$."
           }
         },
         {
@@ -352,14 +372,25 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "stepTitle": "Le logarithme d'une puissance",
           "stepTheme": "Le logarithme d'une puissance",
           "stepBadge": "Le logarithme d'une puissance",
-          "paragraphText": "• Pour $a > 0$ et $r \\in \\mathbb{Q}$ : $\\ln(a^r) = r\\ln(a)$.\nExemples : $D = \\ln(7^{-3}) + 2\\ln 49 = \\ln(7^{-3}) + \\ln(49^2) = \\ln(7^{-3} \\times 7^4) = \\ln 7$.\n$E = 4\\ln 25 - 2\\ln 5 = 8\\ln 5 - \\ln 5 = 7\\ln 5 = \\ln(5^7)$.",
+          "paragraphText": "• Pour $a > 0$ et $r \\in \\mathbb{Q}$ : $\\ln(a^r) = r\\ln(a)$.\nExemples : $D = \\ln(7^{-3}) + 2\\ln 49 = \\ln(7^{-3}) + \\ln(49^2) = \\ln(7^{-3} \\times 7^4) = \\ln 7$.\n$E = 4\\ln 25 - 2\\ln 5 = 8\\ln 5 - 2\\ln 5 = 6\\ln 5 = \\ln(5^6)$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q3",
             "type": "fill_words",
-            "prompt": "L'expression $4\\ln 25 - 2\\ln 5$ est égale à ___.",
-            "options": ["$\\ln(5^6)$","$\\ln(5^7)$","$\\ln 20$","$2\\ln 5$"],
+            "prompt": "L'expression $3\\ln 4 - \\ln 8$ est égale à ___.",
+            "options": [
+              "$3\\ln 2$",
+              "$9\\ln 2$",
+              "$\\ln 4$",
+              "$-\\ln 2$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$4\\ln 25 = 4 \\times 2\\ln 5 = 8\\ln 5$, donc $8\\ln 5 - 2\\ln 5 = 6\\ln 5 = \\ln(5^6)$."
+            "wrongHints": [
+              null,
+              "$3\\ln 4 = 6\\ln 2$ et $\\ln 8 = \\ln(2^3)$ : les deux sont bons. Mais regarde le signe entre les deux.",
+              "$3\\ln 4$ n'est pas $\\ln 12$ : le nombre devant devient un exposant. Écris $4$ et $8$ comme des puissances de $2$.",
+              "Le facteur $3$ a disparu : $\\ln 4 = 2\\ln 2$, alors combien fait $3\\ln 4$ ?"
+            ],
+            "explanation": "$3\\ln 4 = 3 \\times 2\\ln 2 = 6\\ln 2$ et $\\ln 8 = 3\\ln 2$, donc $6\\ln 2 - 3\\ln 2 = 3\\ln 2$."
           }
         },
         {
@@ -372,15 +403,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q4",
             "type": "mcq",
-            "prompt": "Que vaut $\\ln(\\sqrt{a})$ pour $a > 0$ ?",
+            "prompt": "On sait que $a > 0$ et $\\ln a = 10$. Que vaut $\\ln(\\sqrt{a})$ ?",
             "options": [
-              "$2\\ln a$",
-              "$\\frac{1}{2}\\ln a$",
-              "$\\ln a$",
-              "$\\sqrt{\\ln a}$"
+              "$20$",
+              "$5$",
+              "$\\sqrt{10}$",
+              "$100$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$\\sqrt{a} = a^{\\frac{1}{2}}$ donc $\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln a$."
+            "explanation": "$\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln a = \\frac{10}{2} = 5$."
           }
         },
         {
@@ -393,15 +424,21 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q5",
             "type": "mcq",
-            "prompt": "Que vaut $\\ln(7^{-3}) + 2\\ln 49$ ?",
+            "prompt": "Que vaut $\\ln(5^{-2}) + 2\\ln 125$ ?",
             "options": [
-              "$\\ln 7$",
-              "$\\ln 49$",
-              "$0$",
-              "$\\ln(7^{-1})$"
+              "$4\\ln 5$",
+              "$\\ln 5$",
+              "$8\\ln 5$",
+              "$-12\\ln 5$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$2\\ln 49 = \\ln(49^2) = \\ln(7^4)$ donc $\\ln(7^{-3}) + \\ln(7^4) = \\ln(7^{-3} \\times 7^4) = \\ln 7$."
+            "wrongHints": [
+              null,
+              "Tu as oublié le $2$ devant $\\ln 125$ : $\\ln 125 = 3\\ln 5$, donc combien fait $2\\ln 125$ ?",
+              "Attention au signe : $\\ln(5^{-2}) = -2\\ln 5$.",
+              "Il y a un $+$ entre les deux termes : on additionne les nombres devant $\\ln 5$, on ne les multiplie pas."
+            ],
+            "explanation": "$\\ln(5^{-2}) = -2\\ln 5$ et $2\\ln 125 = 2 \\times 3\\ln 5 = 6\\ln 5$ : la somme vaut $4\\ln 5$."
           }
         },
         {
@@ -414,10 +451,13 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q6",
             "type": "true_false",
-            "prompt": "On a $\\ln(3 + 5) = \\ln 3 + \\ln 5$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : $\\ln 3 + \\ln 5 = \\ln 15$ ; le logarithme transforme les produits en sommes, pas les sommes. $\\ln(3 + 5) = \\ln 8$."
+            "prompt": "On a $\\ln 6 + \\ln 2 = \\ln(4 + 8)$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\ln 6 + \\ln 2 = \\ln(6 \\times 2) = \\ln 12$ et $\\ln(4 + 8) = \\ln 12$. Attention, ce n'est pas $\\ln 4 + \\ln 8$, qui vaut $\\ln 32$."
           }
         },
         {
@@ -457,65 +497,89 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q1",
           "type": "fill_words",
-          "prompt": "La somme $\\ln 8 + \\ln 10 + \\ln 40$ est égale à ___.",
-          "options": ["$\\ln 3200$","$\\ln 320$","$\\ln 58$"],
+          "prompt": "La somme $\\ln 5 + \\ln 6 + \\ln 2$ est égale à ___.",
+          "options": [
+            "$\\ln 60$",
+            "$\\ln 13$",
+            "$\\ln 32$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln a + \\ln b = \\ln(ab)$ : $8 \\times 10 \\times 40 = 3200$."
+          "explanation": "$\\ln a + \\ln b = \\ln(ab)$ : $5 \\times 6 \\times 2 = 60$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q2",
           "type": "mcq",
-          "prompt": "Pour $x > 0$, que vaut $\\ln 3x - \\ln 3$ ?",
+          "prompt": "Pour $x > 0$, que vaut $\\ln 12x - \\ln 4$ ?",
           "options": [
-            "$\\ln x$",
             "$\\ln 3x$",
-            "$\\ln(3x - 3)$",
-            "$0$"
+            "$\\ln(12x - 4)$",
+            "$\\ln 48x$",
+            "$\\frac{\\ln 12x}{\\ln 4}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln 3x - \\ln 3 = \\ln\\left(\\frac{3x}{3}\\right) = \\ln x$."
+          "explanation": "$\\ln 12x - \\ln 4 = \\ln\\left(\\frac{12x}{4}\\right) = \\ln 3x$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q3",
           "type": "fill_words",
-          "prompt": "L'expression $4\\ln 25 - 2\\ln 5$ est égale à ___.",
-          "options": ["$\\ln(5^6)$","$\\ln(5^7)$","$\\ln 20$","$2\\ln 5$"],
+          "prompt": "L'expression $3\\ln 4 - \\ln 8$ est égale à ___.",
+          "options": [
+            "$3\\ln 2$",
+            "$9\\ln 2$",
+            "$\\ln 4$",
+            "$-\\ln 2$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$4\\ln 25 = 4 \\times 2\\ln 5 = 8\\ln 5$, donc $8\\ln 5 - 2\\ln 5 = 6\\ln 5 = \\ln(5^6)$."
+          "wrongHints": [
+            null,
+            "$3\\ln 4 = 6\\ln 2$ et $\\ln 8 = \\ln(2^3)$ : les deux sont bons. Mais regarde le signe entre les deux.",
+            "$3\\ln 4$ n'est pas $\\ln 12$ : le nombre devant devient un exposant. Écris $4$ et $8$ comme des puissances de $2$.",
+            "Le facteur $3$ a disparu : $\\ln 4 = 2\\ln 2$, alors combien fait $3\\ln 4$ ?"
+          ],
+          "explanation": "$3\\ln 4 = 3 \\times 2\\ln 2 = 6\\ln 2$ et $\\ln 8 = 3\\ln 2$, donc $6\\ln 2 - 3\\ln 2 = 3\\ln 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q4",
           "type": "mcq",
-          "prompt": "Que vaut $\\ln(\\sqrt{a})$ pour $a > 0$ ?",
+          "prompt": "On sait que $a > 0$ et $\\ln a = 10$. Que vaut $\\ln(\\sqrt{a})$ ?",
           "options": [
-            "$2\\ln a$",
-            "$\\frac{1}{2}\\ln a$",
-            "$\\ln a$",
-            "$\\sqrt{\\ln a}$"
+            "$20$",
+            "$5$",
+            "$\\sqrt{10}$",
+            "$100$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$\\sqrt{a} = a^{\\frac{1}{2}}$ donc $\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln a$."
+          "explanation": "$\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln a = \\frac{10}{2} = 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q5",
           "type": "mcq",
-          "prompt": "Que vaut $\\ln(7^{-3}) + 2\\ln 49$ ?",
+          "prompt": "Que vaut $\\ln(5^{-2}) + 2\\ln 125$ ?",
           "options": [
-            "$\\ln 7$",
-            "$\\ln 49$",
-            "$0$",
-            "$\\ln(7^{-1})$"
+            "$4\\ln 5$",
+            "$\\ln 5$",
+            "$8\\ln 5$",
+            "$-12\\ln 5$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$2\\ln 49 = \\ln(49^2) = \\ln(7^4)$ donc $\\ln(7^{-3}) + \\ln(7^4) = \\ln(7^{-3} \\times 7^4) = \\ln 7$."
+          "wrongHints": [
+            null,
+            "Tu as oublié le $2$ devant $\\ln 125$ : $\\ln 125 = 3\\ln 5$, donc combien fait $2\\ln 125$ ?",
+            "Attention au signe : $\\ln(5^{-2}) = -2\\ln 5$.",
+            "Il y a un $+$ entre les deux termes : on additionne les nombres devant $\\ln 5$, on ne les multiplie pas."
+          ],
+          "explanation": "$\\ln(5^{-2}) = -2\\ln 5$ et $2\\ln 125 = 2 \\times 3\\ln 5 = 6\\ln 5$ : la somme vaut $4\\ln 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_q6",
           "type": "true_false",
-          "prompt": "On a $\\ln(3 + 5) = \\ln 3 + \\ln 5$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : $\\ln 3 + \\ln 5 = \\ln 15$ ; le logarithme transforme les produits en sommes, pas les sommes. $\\ln(3 + 5) = \\ln 8$."
+          "prompt": "On a $\\ln 6 + \\ln 2 = \\ln(4 + 8)$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\ln 6 + \\ln 2 = \\ln(6 \\times 2) = \\ln 12$ et $\\ln(4 + 8) = \\ln 12$. Attention, ce n'est pas $\\ln 4 + \\ln 8$, qui vaut $\\ln 32$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p02_relier",
@@ -579,10 +643,13 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q1",
             "type": "true_false",
-            "prompt": "Pour résoudre $\\ln u(x) = \\ln v(x)$, on commence par déterminer l'ensemble de validité : $u(x) > 0$ et $v(x) > 0$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Le nombre $-3$ est solution de l'équation $\\ln(x^2 - 6) = \\ln(-x)$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : $\\ln$ n'est définie que pour des nombres strictement positifs."
+            "explanation": "Vrai : pour $x = -3$, $x^2 - 6 = 3$ et $-x = 3$. Les deux sont strictement positifs et égaux. Une solution négative n'est pas toujours à rejeter."
           }
         },
         {
@@ -646,6 +713,12 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x^2 - 1) = \\ln(2x + 2)$ ?",
             "options": ["$\\{3\\}$","$\\{-1 ; 3\\}$","$\\{-1\\}$","$\\{1 ; 3\\}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie dans l'équation de départ : pour $x = -1$, combien valent $x^2 - 1$ et $2x + 2$ ? Peut-on en prendre le logarithme ?",
+              "Pour $x = -1$, on obtient $\\ln 0$ : cette valeur est-elle permise ? Cherche l'autre racine de $x^2 - 2x - 3 = 0$.",
+              "Remplace $x$ par $1$ dans $x^2 - 2x - 3$ : trouves-tu $0$ ?"
+            ],
             "explanation": "Il faut $x^2 - 1 > 0$ et $2x + 2 > 0$, soit $x > 1$. Puis $x^2 - 1 = 2x + 2$ donne $x^2 - 2x - 3 = 0$ : $x = -1$ (rejetée) ou $x = 3$ (acceptée)."
           }
         },
@@ -662,6 +735,12 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x + 5) \\geq \\ln(7 - x)$ ?",
             "options": ["$[1 ; 7[$","$[1 ; +\\infty[$","$]-5 ; 7[$","$[1 ; 7]$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Il manque une condition : $\\ln(7 - x)$ n'existe que si $7 - x > 0$.",
+              "C'est l'ensemble où l'inéquation a un sens. Il reste à résoudre $x + 5 \\geq 7 - x$.",
+              "Peut-on calculer $\\ln(7 - x)$ pour $x = 7$ ?"
+            ],
             "explanation": "Il faut $x + 5 > 0$ et $7 - x > 0$ : $E = ]-5 ; 7[$. Puis $x + 5 \\geq 7 - x$ donne $x \\geq 1$ : $S_{\\mathbb{R}} = [1 ; 7[$."
           }
         },
@@ -702,10 +781,13 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q1",
           "type": "true_false",
-          "prompt": "Pour résoudre $\\ln u(x) = \\ln v(x)$, on commence par déterminer l'ensemble de validité : $u(x) > 0$ et $v(x) > 0$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Le nombre $-3$ est solution de l'équation $\\ln(x^2 - 6) = \\ln(-x)$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : $\\ln$ n'est définie que pour des nombres strictement positifs."
+          "explanation": "Vrai : pour $x = -3$, $x^2 - 6 = 3$ et $-x = 3$. Les deux sont strictement positifs et égaux. Une solution négative n'est pas toujours à rejeter."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q2",
@@ -737,6 +819,12 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x^2 - 1) = \\ln(2x + 2)$ ?",
           "options": ["$\\{3\\}$","$\\{-1 ; 3\\}$","$\\{-1\\}$","$\\{1 ; 3\\}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie dans l'équation de départ : pour $x = -1$, combien valent $x^2 - 1$ et $2x + 2$ ? Peut-on en prendre le logarithme ?",
+            "Pour $x = -1$, on obtient $\\ln 0$ : cette valeur est-elle permise ? Cherche l'autre racine de $x^2 - 2x - 3 = 0$.",
+            "Remplace $x$ par $1$ dans $x^2 - 2x - 3$ : trouves-tu $0$ ?"
+          ],
           "explanation": "Il faut $x^2 - 1 > 0$ et $2x + 2 > 0$, soit $x > 1$. Puis $x^2 - 1 = 2x + 2$ donne $x^2 - 2x - 3 = 0$ : $x = -1$ (rejetée) ou $x = 3$ (acceptée)."
         },
         {
@@ -745,6 +833,12 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x + 5) \\geq \\ln(7 - x)$ ?",
           "options": ["$[1 ; 7[$","$[1 ; +\\infty[$","$]-5 ; 7[$","$[1 ; 7]$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Il manque une condition : $\\ln(7 - x)$ n'existe que si $7 - x > 0$.",
+            "C'est l'ensemble où l'inéquation a un sens. Il reste à résoudre $x + 5 \\geq 7 - x$.",
+            "Peut-on calculer $\\ln(7 - x)$ pour $x = 7$ ?"
+          ],
           "explanation": "Il faut $x + 5 > 0$ et $7 - x > 0$ : $E = ]-5 ; 7[$. Puis $x + 5 \\geq 7 - x$ donne $x \\geq 1$ : $S_{\\mathbb{R}} = [1 ; 7[$."
         },
         {
@@ -808,15 +902,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q1",
             "type": "mcq",
-            "prompt": "Que valent $\\lim_{x \\to +\\infty} \\ln x$ et $\\lim_{x \\to 0^+} \\ln x$ ?",
+            "prompt": "Que vaut $\\lim_{x \\to 3^+} \\ln(x - 3)$ ?",
             "options": [
-              "$+\\infty$ et $-\\infty$",
-              "$-\\infty$ et $+\\infty$",
-              "$+\\infty$ et $0$",
-              "$0$ et $-\\infty$"
+              "$-\\infty$",
+              "$+\\infty$",
+              "$0$",
+              "$\\ln 3$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln x \\to +\\infty$ quand $x \\to +\\infty$ et $\\ln x \\to -\\infty$ quand $x \\to 0^+$."
+            "explanation": "Quand $x \\to 3^+$, $x - 3 \\to 0^+$, et $\\ln X \\to -\\infty$ quand $X \\to 0^+$."
           }
         },
         {
@@ -829,10 +923,21 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q2",
             "type": "fill_words",
-            "prompt": "La tangente à la courbe de $\\ln$ au point d'abscisse $1$ a pour équation ___.",
-            "options": ["$y = x - 1$","$y = x + 1$","$y = x$"],
+            "prompt": "La tangente à la courbe de $\\ln$ au point d'abscisse $e$ a pour équation ___.",
+            "options": [
+              "$y = \\frac{x}{e}$",
+              "$y = x - 1$",
+              "$y = \\frac{x}{e} + 1$",
+              "$y = x - e$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$y = \\ln'(1)(x - 1) + \\ln 1 = 1 \\times (x - 1) + 0$."
+            "wrongHints": [
+              null,
+              "C'est la tangente au point d'abscisse $1$. Ici, le coefficient directeur est $\\ln'(e)$ : combien vaut-il ?",
+              "Le coefficient directeur est bon. Développe jusqu'au bout $\\frac{1}{e}(x - e) + \\ln e$.",
+              "Le coefficient directeur est $\\ln'(e)$, avec $\\ln'(x) = \\frac{1}{x}$. Vaut-il $1$ ?"
+            ],
+            "explanation": "$y = \\ln'(e)(x - e) + \\ln e = \\frac{1}{e}(x - e) + 1 = \\frac{x}{e}$."
           }
         },
         {
@@ -845,10 +950,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q3",
             "type": "fill_words",
-            "prompt": "La limite de $\\frac{\\ln x}{x}$ quand $x$ tend vers $+\\infty$ vaut ___.",
-            "options": ["$0$","$1$","$+\\infty$","$e$"],
+            "prompt": "La limite de $\\frac{x + 5\\ln x}{x}$ quand $x$ tend vers $+\\infty$ vaut ___.",
+            "options": [
+              "$1$",
+              "$0$",
+              "$5$",
+              "$+\\infty$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "En $+\\infty$, $x$ l'emporte sur $\\ln x$."
+            "explanation": "$\\frac{x + 5\\ln x}{x} = 1 + 5 \\times \\frac{\\ln x}{x}$, et $\\frac{\\ln x}{x} \\to 0$."
           }
         },
         {
@@ -861,15 +971,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q4",
             "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 0^+} x^3\\ln x$ ?",
+            "prompt": "Que vaut $\\lim_{x \\to 0^+} (3 - 2x\\ln x)$ ?",
             "options": [
-              "$0$",
-              "$-\\infty$",
+              "$3$",
               "$+\\infty$",
+              "$-\\infty$",
               "$1$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$x^3\\ln x = x^2 \\times x\\ln x$ : $x^2 \\to 0$ et $x\\ln x \\to 0$, donc la limite est $0$."
+            "explanation": "$x\\ln x \\to 0$ quand $x \\to 0^+$, donc $3 - 2x\\ln x \\to 3 - 0 = 3$."
           }
         },
         {
@@ -882,10 +992,13 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q5",
             "type": "true_false",
-            "prompt": "On a $\\lim_{x \\to +\\infty} x\\ln\\left(1 + \\frac{2}{x}\\right) = 0$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : avec $h = \\frac{2}{x}$, l'expression vaut $2 \\times \\frac{\\ln(1 + h)}{h}$, qui tend vers $2$."
+            "prompt": "On a $\\lim_{x \\to +\\infty} x\\ln\\left(1 + \\frac{5}{x}\\right) = 5$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : avec $h = \\frac{5}{x}$, l'expression vaut $5 \\times \\frac{\\ln(1 + h)}{h}$, qui tend vers $5 \\times 1 = 5$."
           }
         },
         {
@@ -898,15 +1011,21 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q6",
             "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} (2x - 3 - \\ln x)$ ?",
+            "prompt": "Que vaut $\\lim_{x \\to +\\infty} (\\ln x - 4x + 1)$ ?",
             "options": [
-              "$-\\infty$",
-              "$0$",
               "$+\\infty$",
-              "$2$"
+              "$0$",
+              "$-\\infty$",
+              "$-4$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "En factorisant par $x$ : $x\\left(2 - \\frac{3}{x} - \\frac{\\ln x}{x}\\right) \\to +\\infty \\times 2 = +\\infty$."
+            "wrongHints": [
+              "$\\ln x$ tend bien vers $+\\infty$, mais $4x$ grandit beaucoup plus vite. Factorise par $x$ et regarde le signe de la parenthèse.",
+              "Deux termes très grands ne se compensent pas forcément. Factorise par $x$ : $x\\left(\\frac{\\ln x}{x} - 4 + \\frac{1}{x}\\right)$.",
+              null,
+              "C'est la limite de la parenthèse une fois $x$ en facteur. N'oublie pas de la multiplier par $x$, qui tend vers $+\\infty$."
+            ],
+            "explanation": "$\\ln x - 4x + 1 = x\\left(\\frac{\\ln x}{x} - 4 + \\frac{1}{x}\\right)$ : la parenthèse tend vers $-4$ et $x$ vers $+\\infty$, donc la limite est $-\\infty$."
           }
         },
         {
@@ -946,65 +1065,90 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q1",
           "type": "mcq",
-          "prompt": "Que valent $\\lim_{x \\to +\\infty} \\ln x$ et $\\lim_{x \\to 0^+} \\ln x$ ?",
+          "prompt": "Que vaut $\\lim_{x \\to 3^+} \\ln(x - 3)$ ?",
           "options": [
-            "$+\\infty$ et $-\\infty$",
-            "$-\\infty$ et $+\\infty$",
-            "$+\\infty$ et $0$",
-            "$0$ et $-\\infty$"
+            "$-\\infty$",
+            "$+\\infty$",
+            "$0$",
+            "$\\ln 3$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln x \\to +\\infty$ quand $x \\to +\\infty$ et $\\ln x \\to -\\infty$ quand $x \\to 0^+$."
+          "explanation": "Quand $x \\to 3^+$, $x - 3 \\to 0^+$, et $\\ln X \\to -\\infty$ quand $X \\to 0^+$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q2",
           "type": "fill_words",
-          "prompt": "La tangente à la courbe de $\\ln$ au point d'abscisse $1$ a pour équation ___.",
-          "options": ["$y = x - 1$","$y = x + 1$","$y = x$"],
+          "prompt": "La tangente à la courbe de $\\ln$ au point d'abscisse $e$ a pour équation ___.",
+          "options": [
+            "$y = \\frac{x}{e}$",
+            "$y = x - 1$",
+            "$y = \\frac{x}{e} + 1$",
+            "$y = x - e$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$y = \\ln'(1)(x - 1) + \\ln 1 = 1 \\times (x - 1) + 0$."
+          "wrongHints": [
+            null,
+            "C'est la tangente au point d'abscisse $1$. Ici, le coefficient directeur est $\\ln'(e)$ : combien vaut-il ?",
+            "Le coefficient directeur est bon. Développe jusqu'au bout $\\frac{1}{e}(x - e) + \\ln e$.",
+            "Le coefficient directeur est $\\ln'(e)$, avec $\\ln'(x) = \\frac{1}{x}$. Vaut-il $1$ ?"
+          ],
+          "explanation": "$y = \\ln'(e)(x - e) + \\ln e = \\frac{1}{e}(x - e) + 1 = \\frac{x}{e}$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q3",
           "type": "fill_words",
-          "prompt": "La limite de $\\frac{\\ln x}{x}$ quand $x$ tend vers $+\\infty$ vaut ___.",
-          "options": ["$0$","$1$","$+\\infty$","$e$"],
+          "prompt": "La limite de $\\frac{x + 5\\ln x}{x}$ quand $x$ tend vers $+\\infty$ vaut ___.",
+          "options": [
+            "$1$",
+            "$0$",
+            "$5$",
+            "$+\\infty$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "En $+\\infty$, $x$ l'emporte sur $\\ln x$."
+          "explanation": "$\\frac{x + 5\\ln x}{x} = 1 + 5 \\times \\frac{\\ln x}{x}$, et $\\frac{\\ln x}{x} \\to 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q4",
           "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 0^+} x^3\\ln x$ ?",
+          "prompt": "Que vaut $\\lim_{x \\to 0^+} (3 - 2x\\ln x)$ ?",
           "options": [
-            "$0$",
-            "$-\\infty$",
+            "$3$",
             "$+\\infty$",
+            "$-\\infty$",
             "$1$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$x^3\\ln x = x^2 \\times x\\ln x$ : $x^2 \\to 0$ et $x\\ln x \\to 0$, donc la limite est $0$."
+          "explanation": "$x\\ln x \\to 0$ quand $x \\to 0^+$, donc $3 - 2x\\ln x \\to 3 - 0 = 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q5",
           "type": "true_false",
-          "prompt": "On a $\\lim_{x \\to +\\infty} x\\ln\\left(1 + \\frac{2}{x}\\right) = 0$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : avec $h = \\frac{2}{x}$, l'expression vaut $2 \\times \\frac{\\ln(1 + h)}{h}$, qui tend vers $2$."
+          "prompt": "On a $\\lim_{x \\to +\\infty} x\\ln\\left(1 + \\frac{5}{x}\\right) = 5$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : avec $h = \\frac{5}{x}$, l'expression vaut $5 \\times \\frac{\\ln(1 + h)}{h}$, qui tend vers $5 \\times 1 = 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p04_q6",
           "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} (2x - 3 - \\ln x)$ ?",
+          "prompt": "Que vaut $\\lim_{x \\to +\\infty} (\\ln x - 4x + 1)$ ?",
           "options": [
-            "$-\\infty$",
-            "$0$",
             "$+\\infty$",
-            "$2$"
+            "$0$",
+            "$-\\infty$",
+            "$-4$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "En factorisant par $x$ : $x\\left(2 - \\frac{3}{x} - \\frac{\\ln x}{x}\\right) \\to +\\infty \\times 2 = +\\infty$."
+          "wrongHints": [
+            "$\\ln x$ tend bien vers $+\\infty$, mais $4x$ grandit beaucoup plus vite. Factorise par $x$ et regarde le signe de la parenthèse.",
+            "Deux termes très grands ne se compensent pas forcément. Factorise par $x$ : $x\\left(\\frac{\\ln x}{x} - 4 + \\frac{1}{x}\\right)$.",
+            null,
+            "C'est la limite de la parenthèse une fois $x$ en facteur. N'oublie pas de la multiplier par $x$, qui tend vers $+\\infty$."
+          ],
+          "explanation": "$\\ln x - 4x + 1 = x\\left(\\frac{\\ln x}{x} - 4 + \\frac{1}{x}\\right)$ : la parenthèse tend vers $-4$ et $x$ vers $+\\infty$, donc la limite est $-\\infty$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p04_relier",
@@ -1071,10 +1215,13 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q1",
             "type": "true_false",
-            "prompt": "Si $u$ est dérivable et strictement positive sur $I$, alors $(\\ln u)' = \\frac{u'}{u}$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 0,
-            "explanation": "Vrai : c'est la dérivée d'une composée, avec $\\ln'(u) = \\frac{1}{u}$."
+            "prompt": "Sur $]0 ; +\\infty[$, la dérivée de $x \\mapsto \\ln(5x)$ est $x \\mapsto \\frac{5}{x}$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : avec $u = 5x$ et $u' = 5$, $\\frac{u'}{u} = \\frac{5}{5x} = \\frac{1}{x}$."
           }
         },
         {
@@ -1087,10 +1234,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q2",
             "type": "fill_words",
-            "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = \\ln(x^2 + 1)$ est $f'(x)$ = ___.",
-            "options": ["$\\frac{2x}{x^2+1}$","$\\frac{1}{x^2+1}$","$\\frac{2}{x^2+1}$","$\\frac{2x}{x^2-1}$"],
+            "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = \\ln(x^4 + 3)$ est $f'(x)$ = ___.",
+            "options": [
+              "$\\frac{4x^3}{x^4+3}$",
+              "$\\frac{1}{x^4+3}$",
+              "$\\frac{4}{x^4+3}$",
+              "$\\frac{4x^3}{(x^4+3)^2}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$(\\ln u)' = \\frac{u'}{u}$ avec $u = x^2 + 1$ et $u' = 2x$."
+            "explanation": "$(\\ln u)' = \\frac{u'}{u}$ avec $u = x^4 + 3$ et $u' = 4x^3$."
           }
         },
         {
@@ -1103,15 +1255,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q3",
             "type": "mcq",
-            "prompt": "Sur quel ensemble $f(x) = \\ln|2x - 1|$ est-elle dérivable, et que vaut $f'(x)$ ?",
+            "prompt": "Sur quel ensemble $f(x) = \\ln|3x + 6|$ est-elle dérivable, et que vaut $f'(x)$ ?",
             "options": [
-              "Sur $\\mathbb{R} \\setminus \\{\\frac{1}{2}\\}$ et $f'(x) = \\frac{2}{2x-1}$",
-              "Sur $\\mathbb{R}$ et $f'(x) = \\frac{2}{2x-1}$",
-              "Sur $\\mathbb{R} \\setminus \\{\\frac{1}{2}\\}$ et $f'(x) = \\frac{1}{2x-1}$",
-              "Sur $]0 ; +\\infty[$ et $f'(x) = \\frac{2}{2x-1}$"
+              "Sur $\\mathbb{R} \\setminus \\{-2\\}$ et $f'(x) = \\frac{3}{3x+6}$",
+              "Sur $\\mathbb{R}$ et $f'(x) = \\frac{3}{3x+6}$",
+              "Sur $\\mathbb{R} \\setminus \\{-2\\}$ et $f'(x) = \\frac{1}{3x+6}$",
+              "Sur $]0 ; +\\infty[$ et $f'(x) = \\frac{3}{3x+6}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$2x - 1$ s'annule en $\\frac{1}{2}$ : $f$ est dérivable sur $\\mathbb{R} \\setminus \\{\\frac{1}{2}\\}$ et $f'(x) = \\frac{2}{2x-1}$."
+            "explanation": "$3x + 6$ s'annule en $-2$ : $f$ est dérivable sur $\\mathbb{R} \\setminus \\{-2\\}$ et $f'(x) = \\frac{u'}{u} = \\frac{3}{3x+6}$."
           }
         },
         {
@@ -1143,6 +1295,12 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "prompt": "Quelle est une primitive sur $]2 ; +\\infty[$ de $f(x) = 4x + 1 + \\frac{3}{x-2}$ ?",
             "options": ["$2x^2 + x + 3\\ln|x - 2|$","$2x^2 + x + \\ln|x - 2|$","$4x^2 + x + 3\\ln|x - 2|$","$2x^2 - x + 3\\ln|x - 2|$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie en dérivant : la dérivée de $\\ln|x - 2|$ est $\\frac{1}{x-2}$. Il manque un facteur.",
+              "Vérifie en dérivant : la dérivée de $4x^2$ est-elle $4x$ ?",
+              "Regarde le terme $+1$ de $f$ : quelle est sa primitive, avec quel signe ?"
+            ],
             "explanation": "Terme à terme : $4x \\mapsto 2x^2$, $1 \\mapsto x$, $\\frac{3}{x-2} \\mapsto 3\\ln|x-2|$ (forme $\\frac{u'}{u}$ avec $u(x) = x - 2$)."
           }
         },
@@ -1152,19 +1310,25 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "stepTitle": "L'étude de $f(x) = \\frac{1 + \\ln x}{1 - \\ln x}$",
           "stepTheme": "L'étude de $f(x) = \\frac{1 + \\ln x}{1 - \\ln x}$",
           "stepBadge": "L'étude de $f(x) = \\frac{1 + \\ln x}{1 - \\ln x}$",
-          "paragraphText": "• Soit $f(x) = \\frac{1 + \\ln x}{1 - \\ln x}$ sur $]0 ; +\\infty[$. $f$ est dérivable sur $]0 ; +\\infty[$ et $f'(x) = \\frac{2}{x(1 - \\ln x)^2}$.\nComme $f'(x) > 0$ pour tout $x \\in ]0 ; +\\infty[$, $f$ est strictement croissante sur $]0 ; e[$ et sur $]e ; +\\infty[$.\nLe tableau de variation : $f$ croît de $-1$ à $+\\infty$ sur $]0 ; e[$, puis de $-\\infty$ à $-1$ sur $]e ; +\\infty[$.",
+          "paragraphText": "• Soit $f(x) = \\frac{1 + \\ln x}{1 - \\ln x}$ , définie pour $x > 0$ et $x \\neq e$ (car $\\ln e = 1$). $f$ est dérivable sur $]0 ; e[$ et sur $]e ; +\\infty[$, et $f'(x) = \\frac{2}{x(1 - \\ln x)^2}$.\nComme $f'(x) > 0$ sur ces deux intervalles, $f$ est strictement croissante sur $]0 ; e[$ et sur $]e ; +\\infty[$.\nLe tableau de variation : $f$ croît de $-1$ à $+\\infty$ sur $]0 ; e[$, puis de $-\\infty$ à $-1$ sur $]e ; +\\infty[$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q6",
             "type": "mcq",
-            "prompt": "Que vaut la dérivée de $f(x) = \\frac{1 + \\ln x}{1 - \\ln x}$ sur $]0 ; +\\infty[$ ?",
+            "prompt": "Que vaut la dérivée de $g(x) = \\frac{\\ln x + 2}{\\ln x - 1}$ sur $]e ; +\\infty[$ ?",
             "options": [
-              "$\\frac{2}{x(1 - \\ln x)^2}$",
-              "$\\frac{1}{x(1 - \\ln x)^2}$",
-              "$\\frac{2}{x(1 + \\ln x)^2}$",
-              "$\\frac{2}{(1 - \\ln x)^2}$"
+              "$-\\frac{3}{x(\\ln x - 1)^2}$",
+              "$\\frac{3}{x(\\ln x - 1)^2}$",
+              "$\\frac{2\\ln x + 1}{x(\\ln x - 1)^2}$",
+              "$-\\frac{3}{(\\ln x - 1)^2}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par la dérivée d'un quotient : $f'(x) = \\frac{\\frac{1}{x}(1 - \\ln x) + \\frac{1}{x}(1 + \\ln x)}{(1 - \\ln x)^2} = \\frac{2}{x(1 - \\ln x)^2}$."
+            "wrongHints": [
+              null,
+              "Vérifie l'ordre dans la formule : on commence par $u'v$, puis on soustrait $uv'$.",
+              "Au numérateur, tu as additionné. La dérivée d'un quotient a un signe $-$ entre $u'v$ et $uv'$.",
+              "Les dérivées de $\\ln x + 2$ et de $\\ln x - 1$ valent toutes les deux $\\frac{1}{x}$ : ce $\\frac{1}{x}$ a disparu."
+            ],
+            "explanation": "$g'(x) = \\frac{\\frac{1}{x}(\\ln x - 1) - \\frac{1}{x}(\\ln x + 2)}{(\\ln x - 1)^2} = -\\frac{3}{x(\\ln x - 1)^2}$."
           }
         },
         {
@@ -1204,31 +1368,39 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q1",
           "type": "true_false",
-          "prompt": "Si $u$ est dérivable et strictement positive sur $I$, alors $(\\ln u)' = \\frac{u'}{u}$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 0,
-          "explanation": "Vrai : c'est la dérivée d'une composée, avec $\\ln'(u) = \\frac{1}{u}$."
+          "prompt": "Sur $]0 ; +\\infty[$, la dérivée de $x \\mapsto \\ln(5x)$ est $x \\mapsto \\frac{5}{x}$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : avec $u = 5x$ et $u' = 5$, $\\frac{u'}{u} = \\frac{5}{5x} = \\frac{1}{x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q2",
           "type": "fill_words",
-          "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = \\ln(x^2 + 1)$ est $f'(x)$ = ___.",
-          "options": ["$\\frac{2x}{x^2+1}$","$\\frac{1}{x^2+1}$","$\\frac{2}{x^2+1}$","$\\frac{2x}{x^2-1}$"],
+          "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = \\ln(x^4 + 3)$ est $f'(x)$ = ___.",
+          "options": [
+            "$\\frac{4x^3}{x^4+3}$",
+            "$\\frac{1}{x^4+3}$",
+            "$\\frac{4}{x^4+3}$",
+            "$\\frac{4x^3}{(x^4+3)^2}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$(\\ln u)' = \\frac{u'}{u}$ avec $u = x^2 + 1$ et $u' = 2x$."
+          "explanation": "$(\\ln u)' = \\frac{u'}{u}$ avec $u = x^4 + 3$ et $u' = 4x^3$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q3",
           "type": "mcq",
-          "prompt": "Sur quel ensemble $f(x) = \\ln|2x - 1|$ est-elle dérivable, et que vaut $f'(x)$ ?",
+          "prompt": "Sur quel ensemble $f(x) = \\ln|3x + 6|$ est-elle dérivable, et que vaut $f'(x)$ ?",
           "options": [
-            "Sur $\\mathbb{R} \\setminus \\{\\frac{1}{2}\\}$ et $f'(x) = \\frac{2}{2x-1}$",
-            "Sur $\\mathbb{R}$ et $f'(x) = \\frac{2}{2x-1}$",
-            "Sur $\\mathbb{R} \\setminus \\{\\frac{1}{2}\\}$ et $f'(x) = \\frac{1}{2x-1}$",
-            "Sur $]0 ; +\\infty[$ et $f'(x) = \\frac{2}{2x-1}$"
+            "Sur $\\mathbb{R} \\setminus \\{-2\\}$ et $f'(x) = \\frac{3}{3x+6}$",
+            "Sur $\\mathbb{R}$ et $f'(x) = \\frac{3}{3x+6}$",
+            "Sur $\\mathbb{R} \\setminus \\{-2\\}$ et $f'(x) = \\frac{1}{3x+6}$",
+            "Sur $]0 ; +\\infty[$ et $f'(x) = \\frac{3}{3x+6}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$2x - 1$ s'annule en $\\frac{1}{2}$ : $f$ est dérivable sur $\\mathbb{R} \\setminus \\{\\frac{1}{2}\\}$ et $f'(x) = \\frac{2}{2x-1}$."
+          "explanation": "$3x + 6$ s'annule en $-2$ : $f$ est dérivable sur $\\mathbb{R} \\setminus \\{-2\\}$ et $f'(x) = \\frac{u'}{u} = \\frac{3}{3x+6}$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q4",
@@ -1244,20 +1416,32 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "prompt": "Quelle est une primitive sur $]2 ; +\\infty[$ de $f(x) = 4x + 1 + \\frac{3}{x-2}$ ?",
           "options": ["$2x^2 + x + 3\\ln|x - 2|$","$2x^2 + x + \\ln|x - 2|$","$4x^2 + x + 3\\ln|x - 2|$","$2x^2 - x + 3\\ln|x - 2|$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie en dérivant : la dérivée de $\\ln|x - 2|$ est $\\frac{1}{x-2}$. Il manque un facteur.",
+            "Vérifie en dérivant : la dérivée de $4x^2$ est-elle $4x$ ?",
+            "Regarde le terme $+1$ de $f$ : quelle est sa primitive, avec quel signe ?"
+          ],
           "explanation": "Terme à terme : $4x \\mapsto 2x^2$, $1 \\mapsto x$, $\\frac{3}{x-2} \\mapsto 3\\ln|x-2|$ (forme $\\frac{u'}{u}$ avec $u(x) = x - 2$)."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q6",
           "type": "mcq",
-          "prompt": "Que vaut la dérivée de $f(x) = \\frac{1 + \\ln x}{1 - \\ln x}$ sur $]0 ; +\\infty[$ ?",
+          "prompt": "Que vaut la dérivée de $g(x) = \\frac{\\ln x + 2}{\\ln x - 1}$ sur $]e ; +\\infty[$ ?",
           "options": [
-            "$\\frac{2}{x(1 - \\ln x)^2}$",
-            "$\\frac{1}{x(1 - \\ln x)^2}$",
-            "$\\frac{2}{x(1 + \\ln x)^2}$",
-            "$\\frac{2}{(1 - \\ln x)^2}$"
+            "$-\\frac{3}{x(\\ln x - 1)^2}$",
+            "$\\frac{3}{x(\\ln x - 1)^2}$",
+            "$\\frac{2\\ln x + 1}{x(\\ln x - 1)^2}$",
+            "$-\\frac{3}{(\\ln x - 1)^2}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par la dérivée d'un quotient : $f'(x) = \\frac{\\frac{1}{x}(1 - \\ln x) + \\frac{1}{x}(1 + \\ln x)}{(1 - \\ln x)^2} = \\frac{2}{x(1 - \\ln x)^2}$."
+          "wrongHints": [
+            null,
+            "Vérifie l'ordre dans la formule : on commence par $u'v$, puis on soustrait $uv'$.",
+            "Au numérateur, tu as additionné. La dérivée d'un quotient a un signe $-$ entre $u'v$ et $uv'$.",
+            "Les dérivées de $\\ln x + 2$ et de $\\ln x - 1$ valent toutes les deux $\\frac{1}{x}$ : ce $\\frac{1}{x}$ a disparu."
+          ],
+          "explanation": "$g'(x) = \\frac{\\frac{1}{x}(\\ln x - 1) - \\frac{1}{x}(\\ln x + 2)}{(\\ln x - 1)^2} = -\\frac{3}{x(\\ln x - 1)^2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_relier",
@@ -1321,10 +1505,13 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q1",
             "type": "true_false",
-            "prompt": "Pour $a > 0$ et $a \\neq 1$, le logarithme de base $a$ est défini par $\\log_a(x) = \\frac{\\ln a}{\\ln x}$.",
-            "options": ["Vrai","Faux"],
-            "correctAnswerIndex": 1,
-            "explanation": "Faux : c'est l'inverse, $\\log_a(x) = \\frac{\\ln x}{\\ln a}$."
+            "prompt": "On a $\\log_2(32) = 5$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\log_2(32) = \\frac{\\ln 32}{\\ln 2} = \\frac{5\\ln 2}{\\ln 2} = 5$."
           }
         },
         {
@@ -1337,10 +1524,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q2",
             "type": "fill_words",
-            "prompt": "Le logarithme décimal $\\log(1000)$ vaut ___.",
-            "options": ["$3$","$10$","$1000$","$\\ln 1000$"],
+            "prompt": "Le logarithme décimal $\\log(0{,}0001)$ vaut ___.",
+            "options": [
+              "$-4$",
+              "$4$",
+              "$-3$",
+              "$0{,}4$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\log(10^3) = 3$."
+            "explanation": "$0{,}0001 = 10^{-4}$ et $\\log(10^n) = n$."
           }
         },
         {
@@ -1353,15 +1545,21 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q3",
             "type": "mcq",
-            "prompt": "On veut $1 - (0{,}325)^n > 0{,}98$. Quel est le nombre minimum d'élèves $n$ à examiner ?",
+            "prompt": "On répète $n$ fois une expérience. La probabilité d'obtenir au moins un succès est $1 - (0{,}6)^n$. Quel est le plus petit $n$ pour que cette probabilité dépasse $0{,}95$ ?",
             "options": [
-              "$3$",
-              "$4$",
               "$5$",
-              "$10$"
+              "$6$",
+              "$7$",
+              "$2$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$(0{,}325)^n < 0{,}02$ donne $n > \\frac{\\ln(0{,}02)}{\\ln(0{,}325)} \\approx 3{,}48$ : le plus petit entier est $n = 4$."
+            "wrongHints": [
+              "Vérifie : $(0{,}6)^5 \\approx 0{,}078$. Est-ce plus petit que $0{,}05$ ?",
+              null,
+              "Cette valeur convient, mais est-ce la plus petite ? Calcule $\\frac{\\ln(0{,}05)}{\\ln(0{,}6)}$.",
+              "Vérifie : $1 - (0{,}6)^2 = 0{,}64$. On veut dépasser $0{,}95$ : écris $(0{,}6)^n < 0{,}05$ et prends le logarithme."
+            ],
+            "explanation": "$(0{,}6)^n < 0{,}05$ donne $n > \\frac{\\ln(0{,}05)}{\\ln(0{,}6)} \\approx 5{,}86$ : le plus petit entier est $6$."
           }
         },
         {
@@ -1374,10 +1572,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q4",
             "type": "fill_words",
-            "prompt": "Pour $r(x) = 3x - x\\ln\\left(\\frac{x}{2}\\right)$, la dérivée $r'(x)$ vaut ___.",
-            "options": ["$2 - \\ln\\frac{x}{2}$","$3 - \\ln\\frac{x}{2}$","$-\\ln\\frac{x}{2}$"],
+            "prompt": "Pour $r(x) = 5x - x\\ln\\left(\\frac{x}{4}\\right)$, la dérivée $r'(x)$ vaut ___.",
+            "options": [
+              "$4 - \\ln\\frac{x}{4}$",
+              "$5 - \\ln\\frac{x}{4}$",
+              "$6 - \\ln\\frac{x}{4}$",
+              "$5 - \\frac{4}{x}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$r'(x) = 3 - \\ln\\left(\\frac{x}{2}\\right) - x \\times \\frac{1}{x} = 2 - \\ln\\left(\\frac{x}{2}\\right)$."
+            "explanation": "$r'(x) = 5 - \\left[\\ln\\left(\\frac{x}{4}\\right) + x \\times \\frac{1}{x}\\right] = 4 - \\ln\\left(\\frac{x}{4}\\right)$."
           }
         },
         {
@@ -1390,15 +1593,21 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q5",
             "type": "mcq",
-            "prompt": "À partir de quel mois l'entreprise enregistre-t-elle une baisse de ses recettes ?",
+            "prompt": "Au mois numéro $x$, les recettes d'une entreprise sont $r(x)$, avec $r'(x) = 1 - \\ln\\left(\\frac{x}{3}\\right)$. À partir de quel mois baissent-elles ? (On donne $e \\approx 2{,}718$.)",
             "options": [
-              "À partir du $14$ème mois",
-              "À partir du $15$ème mois",
-              "À partir du $16$ème mois",
-              "À partir du $2$ème mois"
+              "À partir du $8$ème mois",
+              "À partir du $9$ème mois",
+              "À partir du $3$ème mois",
+              "À partir du $4$ème mois"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$r$ croît jusqu'à $x = 2e^2 \\approx 14{,}78$ puis décroît : la baisse commence à partir du $15$ème mois."
+            "wrongHints": [
+              "Le maximum est atteint pour $x = 3e$. Calcule cette valeur : le mois $8$ est-il avant ou après ?",
+              null,
+              "Pour $x = 3$, $\\ln\\left(\\frac{x}{3}\\right) = 0$, donc $r'(3) = 1$ : les recettes montent-elles ou baissent-elles ?",
+              "Résous $\\ln\\left(\\frac{x}{3}\\right) = 1$ : cela donne $\\frac{x}{3} = e$, et pas $x = 3 + 1$."
+            ],
+            "explanation": "$r'(x) > 0$ équivaut à $\\frac{x}{3} < e$, soit $x < 3e \\approx 8{,}15$. Les recettes montent jusque-là, puis baissent : la baisse commence à partir du $9$ème mois."
           }
         },
         {
@@ -1411,15 +1620,15 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q6",
             "type": "mcq",
-            "prompt": "Pourquoi l'inégalité $n\\ln(0{,}325) < \\ln(0{,}02)$ devient-elle $n > \\frac{\\ln(0{,}02)}{\\ln(0{,}325)}$ ?",
+            "prompt": "L'inégalité $n\\ln(0{,}7) < \\ln(0{,}1)$ équivaut à :",
             "options": [
-              "Parce que $\\ln(0{,}325) < 0$ : diviser par un nombre négatif inverse le sens",
-              "Parce que $\\ln$ est croissante",
-              "Parce que $n$ est un entier",
-              "Parce que $0{,}02 < 0{,}325$"
+              "$n > \\frac{\\ln(0{,}1)}{\\ln(0{,}7)}$",
+              "$n < \\frac{\\ln(0{,}1)}{\\ln(0{,}7)}$",
+              "$n > \\frac{\\ln(0{,}7)}{\\ln(0{,}1)}$",
+              "$n < \\ln(0{,}1) - \\ln(0{,}7)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On divise par $\\ln(0{,}325)$, qui est négatif (car $0 < 0{,}325 < 1$) : le sens de l'inégalité s'inverse."
+            "explanation": "$0 < 0{,}7 < 1$, donc $\\ln(0{,}7) < 0$ : en divisant par ce nombre négatif, le sens de l'inégalité s'inverse."
           }
         },
         {
@@ -1459,65 +1668,90 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q1",
           "type": "true_false",
-          "prompt": "Pour $a > 0$ et $a \\neq 1$, le logarithme de base $a$ est défini par $\\log_a(x) = \\frac{\\ln a}{\\ln x}$.",
-          "options": ["Vrai","Faux"],
-          "correctAnswerIndex": 1,
-          "explanation": "Faux : c'est l'inverse, $\\log_a(x) = \\frac{\\ln x}{\\ln a}$."
+          "prompt": "On a $\\log_2(32) = 5$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\log_2(32) = \\frac{\\ln 32}{\\ln 2} = \\frac{5\\ln 2}{\\ln 2} = 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q2",
           "type": "fill_words",
-          "prompt": "Le logarithme décimal $\\log(1000)$ vaut ___.",
-          "options": ["$3$","$10$","$1000$","$\\ln 1000$"],
+          "prompt": "Le logarithme décimal $\\log(0{,}0001)$ vaut ___.",
+          "options": [
+            "$-4$",
+            "$4$",
+            "$-3$",
+            "$0{,}4$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\log(10^3) = 3$."
+          "explanation": "$0{,}0001 = 10^{-4}$ et $\\log(10^n) = n$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q3",
           "type": "mcq",
-          "prompt": "On veut $1 - (0{,}325)^n > 0{,}98$. Quel est le nombre minimum d'élèves $n$ à examiner ?",
+          "prompt": "On répète $n$ fois une expérience. La probabilité d'obtenir au moins un succès est $1 - (0{,}6)^n$. Quel est le plus petit $n$ pour que cette probabilité dépasse $0{,}95$ ?",
           "options": [
-            "$3$",
-            "$4$",
             "$5$",
-            "$10$"
+            "$6$",
+            "$7$",
+            "$2$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$(0{,}325)^n < 0{,}02$ donne $n > \\frac{\\ln(0{,}02)}{\\ln(0{,}325)} \\approx 3{,}48$ : le plus petit entier est $n = 4$."
+          "wrongHints": [
+            "Vérifie : $(0{,}6)^5 \\approx 0{,}078$. Est-ce plus petit que $0{,}05$ ?",
+            null,
+            "Cette valeur convient, mais est-ce la plus petite ? Calcule $\\frac{\\ln(0{,}05)}{\\ln(0{,}6)}$.",
+            "Vérifie : $1 - (0{,}6)^2 = 0{,}64$. On veut dépasser $0{,}95$ : écris $(0{,}6)^n < 0{,}05$ et prends le logarithme."
+          ],
+          "explanation": "$(0{,}6)^n < 0{,}05$ donne $n > \\frac{\\ln(0{,}05)}{\\ln(0{,}6)} \\approx 5{,}86$ : le plus petit entier est $6$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q4",
           "type": "fill_words",
-          "prompt": "Pour $r(x) = 3x - x\\ln\\left(\\frac{x}{2}\\right)$, la dérivée $r'(x)$ vaut ___.",
-          "options": ["$2 - \\ln\\frac{x}{2}$","$3 - \\ln\\frac{x}{2}$","$-\\ln\\frac{x}{2}$"],
+          "prompt": "Pour $r(x) = 5x - x\\ln\\left(\\frac{x}{4}\\right)$, la dérivée $r'(x)$ vaut ___.",
+          "options": [
+            "$4 - \\ln\\frac{x}{4}$",
+            "$5 - \\ln\\frac{x}{4}$",
+            "$6 - \\ln\\frac{x}{4}$",
+            "$5 - \\frac{4}{x}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$r'(x) = 3 - \\ln\\left(\\frac{x}{2}\\right) - x \\times \\frac{1}{x} = 2 - \\ln\\left(\\frac{x}{2}\\right)$."
+          "explanation": "$r'(x) = 5 - \\left[\\ln\\left(\\frac{x}{4}\\right) + x \\times \\frac{1}{x}\\right] = 4 - \\ln\\left(\\frac{x}{4}\\right)$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q5",
           "type": "mcq",
-          "prompt": "À partir de quel mois l'entreprise enregistre-t-elle une baisse de ses recettes ?",
+          "prompt": "Au mois numéro $x$, les recettes d'une entreprise sont $r(x)$, avec $r'(x) = 1 - \\ln\\left(\\frac{x}{3}\\right)$. À partir de quel mois baissent-elles ? (On donne $e \\approx 2{,}718$.)",
           "options": [
-            "À partir du $14$ème mois",
-            "À partir du $15$ème mois",
-            "À partir du $16$ème mois",
-            "À partir du $2$ème mois"
+            "À partir du $8$ème mois",
+            "À partir du $9$ème mois",
+            "À partir du $3$ème mois",
+            "À partir du $4$ème mois"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$r$ croît jusqu'à $x = 2e^2 \\approx 14{,}78$ puis décroît : la baisse commence à partir du $15$ème mois."
+          "wrongHints": [
+            "Le maximum est atteint pour $x = 3e$. Calcule cette valeur : le mois $8$ est-il avant ou après ?",
+            null,
+            "Pour $x = 3$, $\\ln\\left(\\frac{x}{3}\\right) = 0$, donc $r'(3) = 1$ : les recettes montent-elles ou baissent-elles ?",
+            "Résous $\\ln\\left(\\frac{x}{3}\\right) = 1$ : cela donne $\\frac{x}{3} = e$, et pas $x = 3 + 1$."
+          ],
+          "explanation": "$r'(x) > 0$ équivaut à $\\frac{x}{3} < e$, soit $x < 3e \\approx 8{,}15$. Les recettes montent jusque-là, puis baissent : la baisse commence à partir du $9$ème mois."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p06_q6",
           "type": "mcq",
-          "prompt": "Pourquoi l'inégalité $n\\ln(0{,}325) < \\ln(0{,}02)$ devient-elle $n > \\frac{\\ln(0{,}02)}{\\ln(0{,}325)}$ ?",
+          "prompt": "L'inégalité $n\\ln(0{,}7) < \\ln(0{,}1)$ équivaut à :",
           "options": [
-            "Parce que $\\ln(0{,}325) < 0$ : diviser par un nombre négatif inverse le sens",
-            "Parce que $\\ln$ est croissante",
-            "Parce que $n$ est un entier",
-            "Parce que $0{,}02 < 0{,}325$"
+            "$n > \\frac{\\ln(0{,}1)}{\\ln(0{,}7)}$",
+            "$n < \\frac{\\ln(0{,}1)}{\\ln(0{,}7)}$",
+            "$n > \\frac{\\ln(0{,}7)}{\\ln(0{,}1)}$",
+            "$n < \\ln(0{,}1) - \\ln(0{,}7)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On divise par $\\ln(0{,}325)$, qui est négatif (car $0 < 0{,}325 < 1$) : le sens de l'inégalité s'inverse."
+          "explanation": "$0 < 0{,}7 < 1$, donc $\\ln(0{,}7) < 0$ : en divisant par ce nombre négatif, le sens de l'inégalité s'inverse."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p06_relier",
