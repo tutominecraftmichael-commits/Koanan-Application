@@ -84,10 +84,32 @@ export interface BlockedTimeSlot {
  * Rythme validé à l'accueil anti-burnout (2026-12-12). Heures en minutes depuis minuit ; le soir peut
  * dépasser 1440 (0 h 30 = 1470). Jours : 0 = lundi.
  */
+/**
+ * Suivi honnête du rythme (fondateur, 2026-12-28) : l'indice ne baisse que si l'élève tient vraiment ses soirs.
+ * Chaque matin, une question en un geste (« Hier soir, tu as fini à 2 h 30 au plus tard ? »).
+ */
+export interface BurnoutFollow {
+  /** Ce qui est demandé : fin des révisions, coucher, rythme en général ; « none » = rien n'a changé */
+  kind: 'end' | 'bed' | 'rhythm' | 'none';
+  /** Sommeil par nuit si l'élève tient ce rythme (heures) */
+  sleepHours: number;
+  /** Points de l'indice qui ne dépendent pas de l'heure (charge, pauses, coupure après les cours) */
+  otherPoints: number;
+  /** Pas de révision avant cette heure (minutes) */
+  earliestStart: number;
+  /** Soirs tenus et soirs non tenus, dits par l'élève (AAAA-MM-JJ, les plus récents) */
+  held: string[];
+  missed: string[];
+  /** L'élève a choisi de garder ces horaires : on ne lui propose plus d'avancer encore */
+  stay?: boolean;
+}
+
 export interface BurnoutPlan {
-  /** Indice au verdict, puis après la négociation (8-98) */
+  /** Indice au départ, puis indice visé si l'élève tient ce rythme (8-98) */
   initialScore: number;
   score: number;
+  /** Absent : rythme validé avant le 2026-12-28 (ancien calcul gardé) */
+  follow?: BurnoutFollow;
   /** Créneau de révision du soir */
   start: number;
   end: number;

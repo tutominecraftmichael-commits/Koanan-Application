@@ -53,6 +53,8 @@ interface Props {
   onAskKone?: () => void;
   /** Rythme validé à l'accueil anti-burnout : carte « Ton rythme » (règle du jour) */
   rhythmPlan?: BurnoutPlan;
+  /** Soir tenu ou non, ou horaire avancé : le rythme est enregistré dans le compte */
+  onRhythmChange?: (plan: BurnoutPlan) => void;
   /** Offre de l'élève : prénom doré (Pro) ou multicolore (Plus) dans l'en-tête */
   planTier?: 'free' | 'pro' | 'plus';
   /** Notification « Pour demain » touchée : matière dont la mini-leçon s'ouvre tout de suite */
@@ -97,7 +99,7 @@ function useNextHomework(userId: string): { next: HomeworkItem | null; ask: bool
 
 export const HomeV2: React.FC<Props> = ({
   userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, onToast, subjects, classSlots, onImportSchedule,
-  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, planTier, openQuestKey, onQuestKeyConsumed, notices,
+  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, onRhythmChange, planTier, openQuestKey, onQuestKeyConsumed, notices,
 }) => {
   const shape = useScreenShape();
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
@@ -158,7 +160,7 @@ export const HomeV2: React.FC<Props> = ({
   const hero = <HomeHero userId={userId} firstName={firstName} classLabel={classLabel} plan={planTier} shape={shape} />;
 
   // Ton rythme : indice du jour, séances ratées, rattrapage
-  const rhythm = rhythmPlan ? <RhythmCard userId={userId} plan={rhythmPlan} /> : null;
+  const rhythm = rhythmPlan ? <RhythmCard userId={userId} plan={rhythmPlan} onChange={onRhythmChange} /> : null;
 
   // À reprendre (fondateur 2026-12-26) : la carte partagée avec « Mes matières », un seul gros bouton
   const resume = (

@@ -14,11 +14,11 @@
 import type { ClassSlot } from '../../types';
 
 export type StartDelayChoice = 'immediate' | 'real_break' | 'late_evening';
-export type EndTimeChoice = 'before_2130' | '2130_2230' | '2230_2330' | 'after_2330';
+export type EndTimeChoice = 'before_2130' | '2130_2230' | '2230_2330' | 'midnight' | 'one' | 'two' | 'three';
 export type PauseStyle = 'marathon' | 'when_tired' | 'pomodoro_25_5' | 'blocks_50_10';
 
 export interface BurnoutInputs {
-  /** Heures de sommeil par nuit en semaine (4 à 9 ; 9 = « 9 h et plus ») */
+  /** Heures de sommeil par nuit en semaine (3 = « 3 h ou moins », 9 = « 9 h et plus ») */
   sleepHours: number;
   /** Heure de fin des révisions, en minutes depuis minuit (après minuit : 24 h + x, ex. 00 h 30 = 1470) */
   endMinutes: number;
@@ -55,7 +55,10 @@ export const END_TIME_MINUTES: Record<EndTimeChoice, number> = {
   before_2130: 21 * 60,
   '2130_2230': 22 * 60,
   '2230_2330': 23 * 60,
-  after_2330: 24 * 60,
+  midnight: 24 * 60,
+  one: 25 * 60,
+  two: 26 * 60,
+  three: 27 * 60,
 };
 
 /** Minutes représentatives de chaque réponse « Tu commences combien de temps après les cours ? » */
@@ -219,7 +222,7 @@ export function localCauses(inputs: BurnoutInputs, b: BurnoutBreakdown, loads: S
     items.push({ pts: b.sleep, max: FACTOR_MAX.sleep, text: `Tu dors environ ${formatHours(inputs.sleepHours)} par nuit : en dessous de 8 h, ta mémoire consolide moins bien ce que tu as appris dans la journée.` });
   }
   if (b.late > 0) {
-    items.push({ pts: b.late, max: FACTOR_MAX.late, text: `Tu révises jusqu’à ${formatClock(inputs.endMinutes)} : après 21 h 30, la concentration baisse et ton sommeil recule.` });
+    items.push({ pts: b.late, max: FACTOR_MAX.late, text: `Tu révises jusqu’à ${formatClock(inputs.endMinutes)}${inputs.endMinutes > 1440 ? ' du matin' : ''} : après 21 h 30, la concentration baisse et ton sommeil recule.` });
   }
   if (b.load > 0) {
     const total = inputs.schoolHours + inputs.revisionHours;

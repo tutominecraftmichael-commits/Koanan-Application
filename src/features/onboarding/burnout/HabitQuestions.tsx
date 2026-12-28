@@ -7,7 +7,7 @@ import React, { useState } from 'react';
 import { ArrowLeft, BedDouble, BookOpen, Check, Coffee, Hourglass, Moon } from 'lucide-react';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, TONES, type Tone } from './ui';
 import type { EndTimeChoice, PauseStyle, StartDelayChoice } from '../../../lib/burnout/burnoutScore';
-import { formatHours } from '../../../lib/burnout/burnoutScore';
+import { END_TIME_MINUTES, formatHours } from '../../../lib/burnout/burnoutScore';
 
 export interface HabitAnswers {
   startDelay: StartDelayChoice;
@@ -84,7 +84,10 @@ const QUESTIONS: Question[] = [
       { value: 'before_2130', label: 'Avant 21 h 30' },
       { value: '2130_2230', label: '21 h 30 – 22 h 30' },
       { value: '2230_2330', label: '22 h 30 – 23 h 30' },
-      { value: 'after_2330', label: 'Après 23 h 30' },
+      { value: 'midnight', label: 'Vers minuit' },
+      { value: 'one', label: 'Vers 1 h du matin' },
+      { value: 'two', label: 'Vers 2 h du matin' },
+      { value: 'three', label: '3 h du matin ou plus tard' },
     ],
   },
   {
@@ -105,16 +108,22 @@ const QUESTIONS: Question[] = [
     tone: 'teal',
     icon: BedDouble,
     title: 'En semaine, tu dors combien d’heures par nuit en moyenne ?',
-    min: 4,
+    min: 3,
     max: 9,
     step: 0.5,
-    format: (v) => (v >= 9 ? '9 h et plus' : formatHours(v)),
-    minLabel: '4 h',
+    format: (v) => (v >= 9 ? '9 h et plus' : v <= 3 ? '3 h ou moins' : formatHours(v)),
+    minLabel: '3 h',
     maxLabel: '9 h +',
   },
 ];
 
 export const HABIT_QUESTION_COUNT = QUESTIONS.length;
+
+/** Point de départ du curseur « sommeil » : cohérent avec l'heure de fin (réveil vers 6 h), 7 h au plus. */
+function likelySleep(endTime: EndTimeChoice): number {
+  const room = Math.floor(((30 * 60 - END_TIME_MINUTES[endTime] - 30) / 60) * 2) / 2;
+  return Math.min(7, Math.max(3, room));
+}
 
 export const HabitQuestions: React.FC<{
   initial?: Partial<HabitAnswers>;
@@ -137,6 +146,7 @@ export const HabitQuestions: React.FC<{
   const pick = (key: keyof HabitAnswers, value: HabitAnswers[keyof HabitAnswers]) => {
     if (leaving) return;
     const next = { ...answers, [key]: value } as HabitAnswers;
+    if (key === 'endTime' && !touched.has('sleepHours')) next.sleepHours = likelySleep(next.endTime);
     setAnswers(next);
     setTouched((s) => new Set(s).add(key));
     // La sélection reste visible pendant que la question s'efface, puis la suivante entre
@@ -175,7 +185,7 @@ export const HabitQuestions: React.FC<{
         <h1 className="m-0 mt-4 text-[23px] font-extrabold leading-snug tracking-tight text-[#0F172A]">{q.title}</h1>
 
         {q.kind === 'choice' ? (
-          <div className="kb-stagger mt-7 space-y-2.5">
+          <div className={`kb-stagger ${q.options.length > 5 ? 'mt-5 space-y-2' : 'mt-7 space-y-2.5'}`}>
             {q.options.map((opt) => {
               const selected = touched.has(q.key) && answers[q.key] === opt.value;
               return (
@@ -184,7 +194,7 @@ export const HabitQuestions: React.FC<{
                   type="button"
                   onClick={() => pick(q.key, opt.value)}
                   aria-pressed={selected}
-                  className={`flex w-full items-center justify-between gap-3 rounded-2xl border-2 px-4 py-4 text-left shadow-[0_2px_0_#E2E8F0] transition-colors cursor-pointer ${selected
+                  className={`flex w-full items-center justify-between gap-3 rounded-2xl border-2 px-4 ${q.options.length > 5 ? 'py-2.5' : 'py-4'} text-left shadow-[0_2px_0_#E2E8F0] transition-colors cursor-pointer ${selected
                     ? 'border-blue-600 bg-blue-50 shadow-[0_2px_0_#2563EB]'
                     : 'border-[#E2E8F0] bg-white hover:border-blue-300'}`}
                 >

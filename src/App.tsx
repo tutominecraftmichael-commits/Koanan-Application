@@ -45,6 +45,7 @@ import type {
   StudySession,
   StudyLog,
   StudyPreferences,
+  BurnoutPlan,
   UserAccount,
   Chronotype,
   AcademicGoal,
@@ -2588,6 +2589,15 @@ export function App() {
     showToast("Préférences d'étude enregistrées !");
   };
 
+  /** « Ton rythme » (2026-12-28) : soir tenu ou non, ou 30 min plus tôt. Enregistré dans le compte, sans recalculer le planning. */
+  const handleRhythmChange = (burnoutPlan: BurnoutPlan) => {
+    setState(prev => {
+      const next: AppState = { ...prev, preferences: { ...prev.preferences, burnoutPlan } };
+      if (prev.userAccount?.googleId && !prev.isDemoMode) saveUserState(prev.userAccount.googleId, next);
+      return next;
+    });
+  };
+
   // En quittant l'onglet EDT, il se rouvrira sur « Mes séances »
   useEffect(() => {
     if (activeView !== 'schedule' && activeView !== 'upload-schedule') returnToEdtRef.current = false;
@@ -3437,6 +3447,7 @@ export function App() {
                 classLabel={effectiveClassLabel}
                 onOpenSchedule={() => setActiveView('schedule')}
                 rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
+                onRhythmChange={handleRhythmChange}
                 planTier={effectivePlanTier}
                 league={leagueBoard?.eligible ? (() => {
                   const me = leagueBoard.rows.find((r) => r.me);

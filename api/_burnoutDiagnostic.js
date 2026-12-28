@@ -29,7 +29,7 @@ export function sanitizeDiagnosticInput(raw) {
   const p = f.points && typeof f.points === 'object' ? f.points : {};
   const out = {
     sleepHours: num(f.sleepHours, 3, 12),
-    endMinutes: num(f.endMinutes, 15 * 60, 26 * 60),
+    endMinutes: num(f.endMinutes, 15 * 60, 28 * 60),
     revisionHours: num(f.revisionHours, 0, 10),
     schoolHours: num(f.schoolHours, 0, 16),
     pauseStyle: Object.prototype.hasOwnProperty.call(PAUSE_LABEL, f.pauseStyle) ? f.pauseStyle : null,
@@ -83,7 +83,7 @@ export const DIAG_SYSTEM_INSTRUCTION = [
 export function buildDiagnosticPrompt(f) {
   const facts = {
     sleep: `Sommeil : environ ${hours(f.sleepHours)} par nuit${f.firstClass !== null ? `, premier cours vers ${clock(f.firstClass)}` : ''}`,
-    late: `Fin des révisions : vers ${clock(f.endMinutes)}`,
+    late: `Fin des révisions : vers ${clock(f.endMinutes)}${f.endMinutes > 1440 ? ' du matin' : ''}`,
     load: `Journées chargées : ${hours(f.schoolHours)} de cours + ${hours(f.revisionHours)} de révision le soir${f.heavyDays.length ? ` (jours les plus chargés : ${f.heavyDays.map((d) => `${DAY_NAMES[d.day]} ${hours(d.hours)}`).join(', ')})` : ''}`,
     pauses: `Pauses pendant les révisions : l’élève ${PAUSE_LABEL[f.pauseStyle]}`,
     decompression: `Pause après les cours : environ ${hours(f.decompressionMinutes / 60)} avant de se remettre au travail`,

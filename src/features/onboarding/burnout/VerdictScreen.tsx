@@ -6,7 +6,7 @@ import React, { useState } from 'react';
 import { AlertCircle, BedDouble, BookOpen, Clock, Coffee, Info, Sparkles, X } from 'lucide-react';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, TONES, type Tone } from './ui';
 import { KonanMascot } from '../../../components/common/KonanMascot';
-import { ZONE_STYLE, zoneOf, type BurnoutBreakdown } from '../../../lib/burnout/burnoutScore';
+import { FACTOR_MAX, ZONE_STYLE, zoneOf, type BurnoutBreakdown } from '../../../lib/burnout/burnoutScore';
 import { BurnoutRing } from './BurnoutRing';
 import { optimisationTips } from './model';
 
@@ -65,7 +65,7 @@ export const VerdictScreen: React.FC<{
           <div className={`kb-screen mt-2 p-4 text-[13.5px] leading-relaxed text-slate-600 ${KB_CARD}`}>
             <p className="m-0">C’est un indice de <b className="font-semibold text-[#0F172A]">risque de surcharge</b>, pas un diagnostic médical.</p>
             <p className="m-0 mt-1.5">Il mesure 4 facteurs étudiés par la recherche : ton <b className="font-semibold text-[#0F172A]">sommeil</b>, ta <b className="font-semibold text-[#0F172A]">charge de travail</b> (cours + révisions), le travail <b className="font-semibold text-[#0F172A]">tard le soir</b> (horloge biologique) et ta <b className="font-semibold text-[#0F172A]">récupération</b> (pauses).</p>
-            <p className="m-0 mt-1.5">Le calcul est fait sur ton téléphone et change dès que tu modifies ton rythme.</p>
+            <p className="m-0 mt-1.5">Le calcul est fait sur ton téléphone. Il ne baisse pas avec des promesses : il baisse quand tu tiens tes soirées.</p>
           </div>
         )}
 
@@ -83,7 +83,7 @@ export const VerdictScreen: React.FC<{
         <div className="kb-stagger">
           <div className="mt-5 flex items-center gap-3">
             <span className="kb-mascot-in inline-flex" style={{ animationDelay: '120ms' }}><KonanMascot pose={healthy ? 'done' : 'encourage'} size={66} /></span>
-            <p className={`m-0 flex-1 rounded-tl-sm px-3.5 py-2.5 text-[14.5px] font-semibold text-[#0F172A] ${KB_CARD}`}>{REACTION[zone]}</p>
+            <p className={`m-0 flex-1 rounded-tl-sm px-3.5 py-2.5 text-[14.5px] font-semibold text-[#0F172A] ${KB_CARD}`}>{!healthy && breakdown.sleep >= FACTOR_MAX.sleep ? 'Tu dors trop peu pour tenir longtemps. On commence par là.' : REACTION[zone]}</p>
           </div>
 
           <div className="mt-5">
@@ -111,7 +111,7 @@ export const VerdictScreen: React.FC<{
             onClick={healthy ? onContinue : onNegotiate}
             className={`kb-screen ${KB_PRIMARY}`}
           >
-            {healthy ? 'Continuer' : 'Faire baisser mon risque ensemble'}
+            {healthy ? 'Continuer' : 'Chercher un rythme plus tenable'}
           </button>
           )}
         </div>

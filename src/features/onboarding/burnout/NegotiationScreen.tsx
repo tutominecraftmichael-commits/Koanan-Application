@@ -1,7 +1,8 @@
 /**
  * Étape 4 de l'accueil anti-burnout : la négociation (l'écran clé).
- * - En haut, fixe : mini-cercle du risque, « 74 % → 42 % » et l'écart (−32 %), mis à jour à chaque geste ;
- * - des cartes d'ajustement avec leur gain exact : Accepter / Refuser / Modifier ;
+ * - En haut, fixe : l'indice d'AUJOURD'HUI (il ne bouge pas quand on accepte une carte : rien n'a encore changé dans
+ *   la vie de l'élève, fondateur 2026-12-28) et, à côté, « si tu tiens ce rythme : 42 % », mis à jour à chaque geste ;
+ * - des cartes d'ajustement avec leur gain exact, si l'élève tient : Accepter / Refuser / Modifier ;
  * - « Ton rythme » : réglage libre du créneau du soir ; si le risque remonte, la conséquence s'affiche ;
  * - « Valider mon rythme ».
  * Rien n'est imposé : aucune séance n'est placée sans l'accord de l'élève.
@@ -52,9 +53,10 @@ function replay(base: Rhythm, events: NegEvent[], ctx: NegotiationContext): { rh
   return { rhythm: r, gains };
 }
 
+/** Gain si l'élève tient ce changement ; 0 = premier petit pas, l'indice ne bouge pas encore. */
 const GainPill: React.FC<{ gain: number }> = ({ gain }) => (
-  <span className={`shrink-0 rounded-full px-2.5 py-1 text-[13px] font-semibold tabular-nums ${gain > 0 ? 'bg-emerald-50 text-emerald-700' : 'bg-red-50 text-red-700'}`}>
-    {gain > 0 ? `−${gain} %` : `+${-gain} %`}
+  <span className={`shrink-0 rounded-full px-2.5 py-1 text-[13px] font-semibold tabular-nums ${gain > 0 ? 'bg-emerald-50 text-emerald-700' : gain < 0 ? 'bg-red-50 text-red-700' : 'bg-blue-50 text-blue-700'}`}>
+    {gain > 0 ? `−${gain} %` : gain < 0 ? `+${-gain} %` : 'Premier pas'}
   </span>
 );
 
@@ -97,9 +99,14 @@ const ProposalCard: React.FC<{
   </li>
 );
 
-// Créneau du soir réglé à la main : début 16 h → 23 h, fin jusqu'à 1 h 30
-const START_STEPS = Array.from({ length: 15 }, (_, i) => 16 * 60 + i * 30);
-const END_STEPS = Array.from({ length: 20 }, (_, i) => 16 * 60 + 30 + i * 30);
+// Créneau du soir réglé à la main : début 16 h → 2 h, fin jusqu'à 3 h 30
+const START_STEPS = Array.from({ length: 21 }, (_, i) => 16 * 60 + i * 30);
+const END_STEPS = Array.from({ length: 23 }, (_, i) => 16 * 60 + 30 + i * 30);
+/** L'heure déjà choisie est visible à l'ouverture (la liste est longue). */
+const showPicked = (el: HTMLDivElement | null) => {
+  const on = el?.querySelector<HTMLElement>('[aria-pressed="true"]');
+  if (el && on) el.scrollLeft = on.offsetLeft - el.offsetLeft - 90;
+};
 
 const EveningSheet: React.FC<{
   rhythm: Rhythm;
@@ -119,9 +126,9 @@ const EveningSheet: React.FC<{
           <p className="m-0 text-[17px] font-semibold text-[#0F172A]">Mon créneau du soir</p>
           <button type="button" onClick={onClose} aria-label="Fermer" className="flex h-9 w-9 items-center justify-center rounded-full text-[#64748B] hover:bg-slate-100 cursor-pointer"><X className="h-5 w-5" /></button>
         </div>
-        <p className="m-0 mt-1 text-[14px] text-[#64748B]">{windowLabel(start, fixedEnd)} · {formatHours((fixedEnd - start) / 60)} · risque <b className="font-semibold" style={{ color: ZONE_STYLE[zoneOf(score)].color }}>{score} %</b></p>
+        <p className="m-0 mt-1 text-[14px] text-[#64748B]">{windowLabel(start, fixedEnd)} · {formatHours((fixedEnd - start) / 60)} · si tu tiens : <b className="font-semibold" style={{ color: ZONE_STYLE[zoneOf(score)].color }}>{score} %</b></p>
         <p className="m-0 mt-4 text-[13px] font-medium text-[#64748B]">Je commence à</p>
-        <div className="mt-2 flex gap-1.5 overflow-x-auto pb-1">
+        <div ref={showPicked} className="mt-2 flex gap-1.5 overflow-x-auto pb-1">
           {START_STEPS.map((m) => (
             <button key={m} type="button" onClick={() => { setStart(m); if (end <= m) setEnd(m + 60); }} aria-pressed={start === m}
               className={`h-10 shrink-0 rounded-full px-3.5 text-[14px] font-medium tabular-nums cursor-pointer ${start === m ? 'bg-blue-600 text-white' : 'bg-slate-100 text-[#0F172A]'}`}>
@@ -130,7 +137,7 @@ const EveningSheet: React.FC<{
           ))}
         </div>
         <p className="m-0 mt-4 text-[13px] font-medium text-[#64748B]">J’arrête à</p>
-        <div className="mt-2 flex gap-1.5 overflow-x-auto pb-1">
+        <div ref={showPicked} className="mt-2 flex gap-1.5 overflow-x-auto pb-1">
           {END_STEPS.filter((m) => m > start).map((m) => (
             <button key={m} type="button" onClick={() => setEnd(m)} aria-pressed={fixedEnd === m}
               className={`h-10 shrink-0 rounded-full px-3.5 text-[14px] font-medium tabular-nums cursor-pointer ${fixedEnd === m ? 'bg-blue-600 text-white' : 'bg-slate-100 text-[#0F172A]'}`}>
@@ -160,7 +167,6 @@ export const NegotiationScreen: React.FC<{
 
   const { rhythm, gains } = useMemo(() => replay(base, events, ctx), [base, events, ctx]);
   const score = scoreOf(rhythm, ctx).score;
-  const delta = score - initialScore;
   const accepted = events.map((e, i) => ({ e, gain: gains[i], i })).filter((x) => x.e.type === 'card');
   const acceptedIds = accepted.map((x) => (x.e as Extract<NegEvent, { type: 'card' }>).id);
   const cards = proposals(rhythm, ctx, choices, [...refused, ...acceptedIds]);
@@ -197,35 +203,27 @@ export const NegotiationScreen: React.FC<{
   const undo = (index: number) => commit(events.filter((_, i) => i !== index));
 
   const sleep = effectiveSleep(rhythm, ctx);
-  const deltaTone = delta < 0 ? 'bg-emerald-50 text-emerald-700' : delta > 0 ? 'bg-red-50 text-red-700' : 'bg-slate-100 text-[#64748B]';
 
   return (
     <div className={`min-h-[100dvh] ${KB_BG}`}>
-      {/* En-tête fixe : risque en direct */}
+      {/* En-tête fixe : l'indice d'aujourd'hui (il ne bouge pas) et l'indice visé, en direct */}
       <div className="fixed inset-x-0 top-0 z-30 border-b border-slate-100 bg-white/95 pt-[env(safe-area-inset-top)] backdrop-blur">
         <div className="mx-auto flex max-w-md items-center gap-3 px-5 py-2.5">
-          <BurnoutRing score={score} size={52} stroke={6} durationMs={650} fontSize={14} />
+          <BurnoutRing score={initialScore} size={52} stroke={6} durationMs={650} fontSize={14} />
           <div className="min-w-0 flex-1">
-            <p className="m-0 text-[12px] font-medium uppercase tracking-[0.08em] text-[#64748B]">Ton risque de surcharge</p>
-            <p className="m-0 text-[18px] font-semibold tabular-nums text-[#0F172A]">
-              {delta === 0 ? (
-                <span style={{ color: ZONE_STYLE[zoneOf(score)].color, transition: 'color 400ms' }}><AnimatedNumber value={score} durationMs={650} /> %</span>
-              ) : (
-                <>{initialScore} % <span className="text-[#64748B]">→</span> <span style={{ color: ZONE_STYLE[zoneOf(score)].color, transition: 'color 400ms' }}><AnimatedNumber value={score} startFrom={initialScore} durationMs={650} /> %</span></>
-              )}
-            </p>
+            <p className="m-0 text-[12px] font-medium text-[#64748B]">Aujourd’hui</p>
+            <p className="m-0 text-[14px] font-semibold leading-tight text-[#0F172A]">Ton indice de surcharge</p>
           </div>
-          {delta !== 0 && (
-            <span key={score} className={`kb-pop shrink-0 rounded-full px-2.5 py-1 text-[14px] font-semibold tabular-nums ${deltaTone}`}>
-              {delta < 0 ? `−${-delta} %` : `+${delta} %`}
-            </span>
-          )}
+          <div className="shrink-0 text-right">
+            <p className="m-0 text-[12px] font-medium text-[#64748B]">Si tu tiens ce rythme</p>
+            <p className="m-0 text-[18px] font-semibold tabular-nums" style={{ color: ZONE_STYLE[zoneOf(score)].color, transition: 'color 400ms' }}><AnimatedNumber value={score} startFrom={initialScore} durationMs={650} /> %</p>
+          </div>
         </div>
       </div>
 
       <div className="kb-stagger mx-auto max-w-md px-5 pb-36 pt-[calc(env(safe-area-inset-top)+5.5rem)]">
         <h1 className="m-0 text-[25px] font-extrabold leading-tight tracking-tight text-[#0F172A]">On l’ajuste ensemble</h1>
-        <p className="m-0 mt-1.5 text-[14.5px] text-[#64748B]">Accepte, refuse ou modifie chaque proposition. Rien n’est imposé.</p>
+        <p className="m-0 mt-1.5 text-[14.5px] text-[#64748B]">Un petit pas cette semaine, à partir de ta vraie heure de coucher. Accepter ne fait pas baisser ton indice : le tenir, si.</p>
 
         {consequence && (
           <p role="status" className="kb-screen m-0 mt-4 rounded-xl bg-red-50 px-3.5 py-2.5 text-[14px] font-medium text-red-700">{frPunct(consequence)}</p>
@@ -247,7 +245,7 @@ export const NegotiationScreen: React.FC<{
         </ul>
         {cards.length === 0 && (
           <p className={`m-0 mt-5 px-4 py-3.5 text-[14.5px] text-[#0F172A] ${KB_CARD}`}>
-            {score <= 35 ? 'Plus de proposition : ton rythme est bien réglé.' : 'Tu as vu toutes les propositions. Tu peux encore régler ton créneau ci-dessous.'}
+            C’est tout pour cette semaine. Tu peux encore régler ton créneau ci-dessous.
           </p>
         )}
         {refused.length > 0 && (
@@ -269,7 +267,7 @@ export const NegotiationScreen: React.FC<{
             {rhythm.heavyDayCap !== null && <div className="flex justify-between gap-3"><dt className="text-[#64748B]">Jours chargés</dt><dd className="m-0 text-right font-medium text-[#0F172A]">{formatHours(rhythm.heavyDayCap)} max</dd></div>}
             <div className="flex justify-between gap-3"><dt className="text-[#64748B]">Pauses</dt><dd className="m-0 text-right font-medium text-[#0F172A]">{METHOD_LABEL[rhythm.pauseStyle]}</dd></div>
             <div className="flex justify-between gap-3"><dt className="text-[#64748B]">Pause après les cours</dt><dd className="m-0 text-right font-medium text-[#0F172A]">{formatHours(rhythm.breakMinutes / 60)}</dd></div>
-            <div className="flex justify-between gap-3"><dt className="text-[#64748B]">Sommeil</dt><dd className="m-0 text-right font-medium text-[#0F172A]">{formatHours(Math.round(sleep * 2) / 2)}</dd></div>
+            <div className="flex justify-between gap-3"><dt className="text-[#64748B]">Sommeil</dt><dd className="m-0 text-right font-medium text-[#0F172A]">{formatHours(Math.round(sleep * 4) / 4)}{sleep > ctx.declaredSleep ? ` (${formatHours(ctx.declaredSleep)} aujourd’hui)` : ''}</dd></div>
           </dl>
         </section>
 
@@ -294,7 +292,7 @@ export const NegotiationScreen: React.FC<{
         <div className="fixed inset-x-0 bottom-28 z-40 flex justify-center px-5" role="status">
           <div className="kb-toast flex items-center gap-2.5 rounded-2xl border border-emerald-200 bg-white py-2 pl-2 pr-4 shadow-lg">
             <span className="kb-mascot-in inline-flex" style={{ animationDelay: '120ms' }}><KonanMascot pose="done" size={40} /></span>
-            <span className="text-[14.5px] font-medium text-[#0F172A]">Là, ton rythme devient tenable.</span>
+            <span className="text-[14.5px] font-medium text-[#0F172A]">Si tu tiens ça, ton rythme devient tenable.</span>
           </div>
         </div>
       )}
