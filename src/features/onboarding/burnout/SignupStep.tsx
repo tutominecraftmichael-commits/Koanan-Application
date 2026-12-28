@@ -1,18 +1,30 @@
 /**
- * Étape 5c de l'accueil anti-burnout : créer son compte (Google ou email) pour garder son rythme.
+ * Dernière étape de l'accueil : créer son compte (Google ou email) pour garder sa leçon d'essai et / ou son rythme.
  * Mêmes règles que l'ancien accueil : l'inscription refuse un compte qui existe déjà
  * (l'élève est alors invité à se connecter).
  */
 import React, { useState } from 'react';
-import { ArrowLeft, CalendarDays, Eye, EyeOff, HeartPulse, Mail, Smartphone } from 'lucide-react';
+import { ArrowLeft, BookOpen, CalendarDays, Eye, EyeOff, HeartPulse, Mail, RotateCcw, Smartphone, Zap } from 'lucide-react';
 import { KonanMascot } from '../../../components/common/KonanMascot';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, type Tone } from './ui';
 
-const BENEFITS: Array<{ icon: React.ElementType; tone: Tone; text: string }> = [
-  { icon: CalendarDays, tone: 'blue', text: 'Ton planning du soir, prêt chaque jour' },
-  { icon: HeartPulse, tone: 'rose', text: 'Ton indice de surcharge suivi semaine après semaine' },
-  { icon: Smartphone, tone: 'violet', text: 'Tout te suit sur tes appareils' },
-];
+type Benefit = { icon: React.ElementType; tone: Tone; text: string };
+const DEVICES: Benefit = { icon: Smartphone, tone: 'violet', text: 'Tout te suit sur tes appareils' };
+/** Seulement ce que l'élève a vraiment : sa leçon faite, son rythme réglé, ou les deux. */
+const benefitsOf = (trial: { firstTry: number; total: number; xp: number } | null, hasPlan: boolean): Benefit[] => {
+  const plan: Benefit[] = hasPlan ? [
+    { icon: CalendarDays, tone: 'blue', text: 'Ton planning du soir, prêt chaque jour' },
+    { icon: HeartPulse, tone: 'rose', text: 'Ton indice de surcharge suivi semaine après semaine' },
+  ] : [];
+  if (!trial) return [...plan, DEVICES];
+  const list: Benefit[] = [
+    { icon: Zap, tone: 'amber', text: `Tes ${trial.xp} XP et ta leçon déjà faite` },
+    ...(trial.firstTry < trial.total ? [{ icon: RotateCcw, tone: 'blue', text: 'Tes questions ratées, à revoir au bon moment' } as Benefit] : []),
+    ...(hasPlan ? plan : [{ icon: BookOpen, tone: 'emerald', text: 'Toutes les leçons de ta classe' } as Benefit]),
+    DEVICES,
+  ];
+  return list.slice(0, 4);
+};
 import type { UserAccount } from '../../../types';
 import { checkNewPassword, signInWithGoogleReal, signUpWithEmailReal } from '../../../lib/firebase';
 import { generateKonanId } from '../../../lib/konanId';
@@ -52,10 +64,16 @@ function profileOf(user: { uid: string; email: string | null; photoURL?: string 
 
 export const SignupStep: React.FC<{
   academicLevel: string;
+  /** Leçon d'essai faite avant de créer le compte (null : l'élève l'a passée) */
+  trial: { firstTry: number; total: number; xp: number } | null;
+  /** Rythme du soir négocié (faux : l'élève peut le régler maintenant, onArrange) */
+  hasPlan: boolean;
+  /** « Régler d'abord mes soirées » : le parcours anti-burnout, puis retour ici */
+  onArrange: () => void;
   onBack: () => void;
   onLogin: () => void;
   onRegistered: (profile: UserAccount) => Promise<void> | void;
-}> = ({ academicLevel, onBack, onLogin, onRegistered }) => {
+}> = ({ academicLevel, trial, hasPlan, onArrange, onBack, onLogin, onRegistered }) => {
   const [withEmail, setWithEmail] = useState(false);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -126,10 +144,14 @@ export const SignupStep: React.FC<{
       </div>
       <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3">
         <div className="flex justify-center"><span className="kb-mascot-in inline-flex"><KonanMascot pose="jump" size={96} /></span></div>
-        <h1 className="m-0 mt-2 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Garde ton rythme</h1>
-        <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Crée ton compte pour garder tout ce qu’on vient de régler.</p>
+        <h1 className="m-0 mt-2 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">{trial ? `Garde ta leçon et tes ${trial.xp} XP` : 'Garde ton rythme'}</h1>
+        <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">
+          {!trial ? 'Crée ton compte pour garder tout ce qu’on vient de régler.'
+            : hasPlan ? 'Crée ton compte pour garder ta leçon et le rythme qu’on vient de régler.'
+            : 'Première leçon terminée, bien joué ! Crée ton compte gratuit pour ne pas la perdre.'}
+        </p>
         <ul className="kb-stagger m-0 mt-4 list-none space-y-2 p-0">
-          {BENEFITS.map((b) => (
+          {benefitsOf(trial, hasPlan).map((b) => (
             <li key={b.text} className={`flex items-center gap-3 px-3.5 py-2.5 text-[14px] font-semibold text-[#0F172A] ${KB_CARD}`}>
               <IconTile tone={b.tone} icon={b.icon} size={36} />{b.text}
             </li>
@@ -173,6 +195,11 @@ export const SignupStep: React.FC<{
                 Continuer avec Google à la place
               </button>
             </form>
+          )}
+          {!hasPlan && !withEmail && (
+            <button type="button" disabled={busy} onClick={onArrange} className="h-11 w-full rounded-xl text-[14.5px] font-semibold text-blue-600 hover:bg-blue-50 disabled:opacity-60 cursor-pointer">
+              Régler d’abord mes soirées (2 min)
+            </button>
           )}
           <button type="button" onClick={onLogin} className="h-11 w-full rounded-xl text-[14px] font-medium text-[#64748B] hover:text-[#0F172A] cursor-pointer">
             J’ai déjà un compte

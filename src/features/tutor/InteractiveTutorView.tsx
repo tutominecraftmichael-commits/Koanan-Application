@@ -128,6 +128,8 @@ export interface InteractiveTutorViewProps {
   /** KONAN V2 : mini-leçon choisie sur la carte de la matière (séance d'une seule mini-leçon, sans échauffement). */
   focusPointId?: string;
   focusSubCategory?: StemSubCategory;
+  /** Leçon d'essai avant l'inscription (2026-12-28) : pas de compte, donc rien du nuage ni de l'entraide ; une seule leçon. */
+  trial?: boolean;
 }
 
 /** Questions « à revoir aujourd'hui » (révision espacée), posées au début de la séance. */
@@ -393,6 +395,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   onOpenMiniGames,
   focusPointId,
   focusSubCategory,
+  trial = false,
 }) => {
   const isHistoireGeo = stemSubjectId === 'histoire_geo';
   // Feynman à la demande (Pro) : mini-leçons déjà expliquées à KONAN pendant cette séance
@@ -635,6 +638,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           startLearningAt(0, res.payload.itemsToReview[0]?.point, false);
           return;
         }
+        // Leçon d'essai : première question tout de suite. L'écran d'accueil reste pour une explication animée
+        // (il prévient de mettre le son, et le son a besoin d'un toucher pour démarrer).
+        if (trial && !hasExplainer(res.payload.itemsToReview[0]?.point.id)) {
+          startLearningAt(0, res.payload.itemsToReview[0]?.point, false);
+          return;
+        }
         setPhase('intro');
         setExerciseIndex(0);
         setSelectedOptionIndex(null);
@@ -727,13 +736,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const [cloudReady, setCloudReady] = useState<boolean>(false);
   useEffect(() => {
     let alive = true;
-    startLearningSync();
+    if (!trial) startLearningSync();
     Promise.all([
-      pullLearning(userId).catch(() => {}),
+      trial ? undefined : pullLearning(userId).catch(() => {}),
       loadCurriculumFor(gradeLevel, [stemSubjectId]).catch(() => {}),
     ]).finally(() => { if (alive) setCloudReady(true); });
     return () => { alive = false; };
-  }, [userId, gradeLevel, stemSubjectId]);
+  }, [userId, gradeLevel, stemSubjectId, trial]);
 
   useEffect(() => {
     if (!cloudReady) return;
@@ -1097,6 +1106,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     try {
       soundFX.playClick();
     } catch {}
+    // Leçon d'essai : une seule leçon, puis la création du compte
+    if (trial) { notifySessionCompleted(); return; }
     // Fondateur, 2026-12-10 : d'abord la mini-leçon validée, PUIS, si le chapitre est fini, l'animation
     // « on passe au chapitre suivant »
     if (phase === 'point_celebration' && currentItem?.isLastPointOfChapter && !currentItem.isReview) {
@@ -1399,7 +1410,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       <div className="w-full max-w-sm rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 space-y-4 shadow-xl">
         <div className="space-y-1">
           <h3 id="quit-title" className="text-[18px] font-bold text-slate-900 dark:text-white">Quitter la leçon ?</h3>
-          <p className="text-[14px] text-slate-700 dark:text-slate-300">Ta place est gardée : tu reprendras à cette question la prochaine fois.</p>
+          <p className="text-[14px] text-slate-700 dark:text-slate-300">{trial ? 'Tu pourras choisir un autre sujet.' : 'Ta place est gardée : tu reprendras à cette question la prochaine fois.'}</p>
         </div>
         <div className="grid gap-2">
           <button
@@ -2146,12 +2157,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <div className="space-y-2">
           <button
             type="button"
+            disabled={trial}
             onClick={() => setShowChapterSelector(true)}
-            className="inline-flex items-center gap-2 text-left text-[13.5px] font-medium text-slate-700 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-300 cursor-pointer"
-            title="Changer de chapitre"
+            className="inline-flex items-center gap-2 text-left text-[13.5px] font-medium text-slate-700 enabled:hover:text-blue-600 dark:text-slate-300 dark:enabled:hover:text-blue-300 enabled:cursor-pointer"
+            title={trial ? undefined : 'Changer de chapitre'}
           >
             <span>Chapitre {currentItem.chapterOrder} : <MathRenderer text={cleanChapterTitle(currentItem.chapterTitle, currentItem.chapterOrder)} /></span>
-            <span className="text-[12.5px] text-blue-600 underline dark:text-blue-400">Changer</span>
+            {!trial && <span className="text-[12.5px] text-blue-600 underline dark:text-blue-400">Changer</span>}
           </button>
           <p className="k-label">
             Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter}
@@ -2525,7 +2537,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   </span>
                 )}
                 {/* Communauté d'entraide (étape 2) : montrer cette question (sans la réponse, personne n'y répond), la leçon continue */}
-                {userId && userId !== 'local_student' && (
+                {userId && userId !== 'local_student' && !trial && (
                   <AskCommunityButton
                     exercise={activeExercise}
                     subject={subjectTitle}
@@ -2978,12 +2990,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 onClick={afterShine(handleContinueToNextLesson)}
                 className="k-btn"
               >
-                {currentItem.isLastPointOfChapter && !currentItem.isReview
+                {trial
+                  ? 'Garder ma leçon et mes XP'
+                  : currentItem.isLastPointOfChapter && !currentItem.isReview
                   ? 'Continuer'
                   : !isLastOfSession
                     ? 'Leçon suivante'
                     : items.length > 1 ? `Terminer la séance (${items.length} leçons)` : 'Terminer'}
-                {(!isLastOfSession || (currentItem.isLastPointOfChapter && !currentItem.isReview)) && <ArrowRight className="w-4 h-4" aria-hidden="true" />}
+                {(trial || !isLastOfSession || (currentItem.isLastPointOfChapter && !currentItem.isReview)) && <ArrowRight className="w-4 h-4" aria-hidden="true" />}
               </button>
             </div>
             </Reveal>

@@ -7,6 +7,7 @@ import type { BurnoutPlan, ClassSlot, StudyPreferences, StudySession, Subject } 
 import { GRADE_LEVELS, STEM_SUBJECTS, type CurriculumGradeLevel, type StemSubjectId } from '../../../lib/curriculum/types';
 import { getLmdAllowedSubjects, isLmdTrackGrade } from '../../../lib/curriculum/lmdTracks';
 import { followsIvorianProgram } from '../../../lib/country';
+import type { TrialAward } from '../../../lib/trialLesson';
 import type { SchoolWeek } from './model';
 
 export const PENDING_ONBOARDING_PAYLOAD_KEY = 'konan_pending_onboarding_payload';
@@ -17,6 +18,8 @@ export interface OnboardingPayload {
   preferences: StudyPreferences;
   studySessions: StudySession[];
   planTier: 'free';
+  /** Leçon d'essai faite avant l'inscription : ses XP, comptés par l'appli à l'ouverture du compte */
+  trialAward?: TrialAward;
 }
 
 export function gradeLabel(grade: CurriculumGradeLevel): string {
@@ -73,24 +76,8 @@ export function weekSubjects(week: SchoolWeek | null, grade: CurriculumGradeLeve
   return { subjects: subjectsForClass(grade, country), slots: [] };
 }
 
-/** Classe écrite dans l'emploi du temps (« Tle D », « 2nde C »…), pour la proposer d'office. */
-export function detectGrade(text: string): CurriculumGradeLevel | null {
-  const t = text.toLowerCase();
-  const rules: Array<[RegExp, CurriculumGradeLevel]> = [
-    [/\b(?:ta1|tle\s*a1|terminale\s*a1)\b/, 'terminale_a1'],
-    [/\b(?:ta2|tle\s*a2|terminale\s*a2)\b/, 'terminale_a2'],
-    [/\b(?:1a1|1re\s*a1|1ère\s*a1|premi[eè]re\s*a1)\b/, 'premiere_a1'],
-    [/\b(?:1a2|1re\s*a2|1ère\s*a2|premi[eè]re\s*a2)\b/, 'premiere_a2'],
-    [/\b(?:tle\s*c|terminale\s*c)\b/, 'terminale_c'],
-    [/\b(?:tle\s*d|terminale\s*d)\b/, 'terminale_d'],
-    [/\b(?:1c|1re\s*c|1ère\s*c|premi[eè]re\s*c)\b/, 'premiere_c'],
-    [/\b(?:1d|1re\s*d|1ère\s*d|premi[eè]re\s*d)\b/, 'premiere_d'],
-    [/\b(?:2c|2nde\s*c|seconde\s*c)\b/, 'seconde_c'],
-    [/\b(?:2a|2nde\s*a|2de\s*a|seconde\s*a)\b/, 'seconde_a'],
-  ];
-  for (const [re, grade] of rules) if (re.test(t)) return grade;
-  return null;
-}
+/** Élève qui n'a pas réglé son rythme du soir : une heure par jour, 25/5 (il le change quand il veut). */
+const DEFAULT_DAILY_MINUTES = 60;
 
 const PACING_OF: Record<BurnoutPlan['pauseStyle'], { focus: number; pause: number }> = {
   pomodoro_25_5: { focus: 25, pause: 5 },
@@ -105,13 +92,14 @@ export async function buildOnboardingPayload(args: {
   week: SchoolWeek | null;
   grade: CurriculumGradeLevel;
   country: string;
-  plan: BurnoutPlan;
+  /** null : l'élève a créé son compte sans régler ses soirées */
+  plan: BurnoutPlan | null;
   studentName: string;
 }): Promise<OnboardingPayload> {
   const { week, grade, country, plan, studentName } = args;
   const label = gradeLabel(grade);
-  const rhythm = PACING_OF[plan.pauseStyle];
-  const daily = Math.max(30, Math.min(240, plan.end - plan.start));
+  const rhythm = PACING_OF[plan?.pauseStyle ?? 'pomodoro_25_5'];
+  const daily = plan ? Math.max(30, Math.min(240, plan.end - plan.start)) : DEFAULT_DAILY_MINUTES;
   const base: StudyPreferences = {
     studentName,
     academicLevel: label,
@@ -126,6 +114,7 @@ export async function buildOnboardingPayload(args: {
     weekendStudyEnabled: true,
     maxSessionsPerDay: 4,
     blockedSlots: [],
+    ...(plan ? { burnoutPlan: plan } : {}),
   };
 
   const { subjects, slots } = weekSubjects(week, grade, country);
@@ -139,15 +128,15 @@ export async function buildOnboardingPayload(args: {
       return {
         subjects: built.subjects,
         classSlots: built.classSlots,
-        preferences: { ...built.preferences, ...base, targetDailyStudyMinutes: daily, burnoutPlan: plan },
+        preferences: { ...built.preferences, ...base, targetDailyStudyMinutes: daily },
         studySessions: built.studySessions,
         planTier: 'free',
       };
     } catch (err) {
       // Le compte vient d'être créé : on n'échoue jamais ici (cours gardés, séances recalculées par l'appli)
       console.warn('[Accueil] Planning non construit :', (err as Error)?.message || err);
-      return { subjects, classSlots: slots, preferences: { ...base, burnoutPlan: plan }, studySessions: [], planTier: 'free' };
+      return { subjects, classSlots: slots, preferences: base, studySessions: [], planTier: 'free' };
     }
   }
-  return { subjects, classSlots: [], preferences: { ...base, burnoutPlan: plan }, studySessions: [], planTier: 'free' };
+  return { subjects, classSlots: [], preferences: base, studySessions: [], planTier: 'free' };
 }

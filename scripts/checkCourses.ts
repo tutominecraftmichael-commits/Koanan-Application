@@ -159,6 +159,19 @@ for (const s of ENTD_L2_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'l
 for (const s of SRIT_L1_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'lmd_srit_l1')) seen.set(c.id, c);
 for (const s of SRIT_L2_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'lmd_srit_l2')) seen.set(c.id, c);
 for (const s of DROIT_RDC_L1_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'lmd_droit_l1')) seen.set(c.id, c);
+// Leçon d'essai de l'accueil (2026-12-28) : chaque sujet proposé avant l'inscription doit ouvrir une vraie mini-leçon
+const { getVoletChapters } = await import('../src/lib/curriculum/studentProgressService');
+const { TRIAL_TOPICS } = await import('../src/features/onboarding/burnout/trialTopics');
+let nTrial = 0;
+for (const [grade, topics] of Object.entries(TRIAL_TOPICS)) {
+  if (!topics?.length) problems.push(`LEÇON D'ESSAI : AUCUN SUJET : ${grade}`);
+  for (const t of topics || []) {
+    nTrial++;
+    const chapter = getCurriculumChapters(t.subjectId, grade as any).find((c: any) => c.points.some((p: any) => p.id === t.pointId));
+    if (!chapter) problems.push(`LEÇON D'ESSAI INTROUVABLE : ${grade} › ${t.pointId}`);
+    else if (!getVoletChapters(t.subjectId, grade as any, t.volet).some((c) => c.id === chapter.id)) problems.push(`LEÇON D'ESSAI DANS UN AUTRE VOLET : ${grade} › ${t.pointId}`);
+  }
+}
 let nEx = 0;
 let nMatch = 0;
 const norm = (o: string) => String(o).toLowerCase().replace(/\s+/g, ' ').trim();
@@ -212,7 +225,7 @@ for (const c of seen.values()) {
   }
 }
 
-console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées.`);
+console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées, ${nTrial} sujets de leçon d'essai trouvés.`);
 if (problems.length) {
   console.log(`\n${problems.length} problème(s) :\n` + problems.join('\n'));
   process.exit(1);

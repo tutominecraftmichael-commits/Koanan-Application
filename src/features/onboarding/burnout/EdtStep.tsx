@@ -1,5 +1,5 @@
 /**
- * Étape 1 de l'accueil anti-burnout : « Montre-moi ta semaine ».
+ * Accueil anti-burnout, « régler mes soirées », page 1 : « Montre-moi ta semaine ».
  * - Prendre une photo / Importer une image (ou un PDF) → lecture par l'IA ;
  * - animation d'analyse (lecture des jours → journées chargées → rangement) ;
  * - tableau clair, chaque cours se corrige en 1 tap ;
@@ -58,8 +58,7 @@ const ImportScreen: React.FC<{
   onDemo?: () => void;
   onBack?: () => void;
   onLogin?: () => void;
-  onRequest?: () => void;
-}> = ({ format, error, onFormat, onFile, onManual, onDemo, onBack, onLogin, onRequest }) => {
+}> = ({ format, error, onFormat, onFile, onManual, onDemo, onBack, onLogin }) => {
   const cameraRef = useRef<HTMLInputElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const take = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -117,21 +116,9 @@ const ImportScreen: React.FC<{
           <button type="button" onClick={onManual} className="rounded-lg px-3 py-2 text-[14px] font-medium text-[#64748B] underline decoration-slate-300 underline-offset-4 hover:text-[#0F172A] cursor-pointer">
             Je n’ai pas mon emploi du temps sur moi
           </button>
-          {/* Dit dès la première page : un élève d'ailleurs ne doit pas faire tout le parcours pour rien */}
-          {onRequest && (
-            <p className="m-0 mt-3 text-[13.5px] leading-snug text-[#475569]">
-              Les cours suivent le programme de Côte d’Ivoire.{' '}
-              <button type="button" onClick={onRequest} className="min-h-11 font-semibold text-blue-600 underline underline-offset-4 cursor-pointer">Tu étudies ailleurs ?</button>
-            </p>
-          )}
           {onDemo && (
             <button type="button" onClick={onDemo} className="mt-1 block w-full text-[12px] text-slate-400 cursor-pointer">Exemple de test (développement)</button>
           )}
-          {/* Pied de page de la première page (auparavant dans App) */}
-          <footer className="mt-5 space-y-0.5 border-t border-slate-100 pt-3 text-[11.5px] text-slate-400">
-            <p className="m-0">KONAN - Anti-Burnout & Product Engineering d'Excellence</p>
-            <p className="m-0 font-medium text-[#64748B]">Conçu et développé par Christ Michaël Boni</p>
-          </footer>
         </div>
       </div>
     </div>
@@ -432,12 +419,12 @@ export const EdtStep: React.FC<{
   onBack?: () => void;
   /** Élève qui a déjà un compte : page de connexion */
   onLogin?: () => void;
-  /** Pays ou filière absents : « Demander mes cours » */
-  onRequest?: () => void;
+  /** Filière universitaire choisie avant : la photo est lue comme un emploi du temps LMD */
+  defaultFormat?: EdtFormat;
   onDone: (week: SchoolWeek) => void;
-}> = ({ initial, onBack, onLogin, onRequest, onDone }) => {
+}> = ({ initial, onBack, onLogin, defaultFormat = 'scolaire', onDone }) => {
   const [screen, setScreen] = useState<Screen>(initial?.mode === 'photo' ? 'review' : initial?.mode === 'manual' ? 'manual' : 'import');
-  const [format, setFormat] = useState<EdtFormat>(initial?.mode === 'photo' ? initial.format : 'scolaire');
+  const [format, setFormat] = useState<EdtFormat>(initial?.mode === 'photo' ? initial.format : defaultFormat);
   const [error, setError] = useState('');
   const [result, setResult] = useState<EdtReadResult | null>(initial?.mode === 'photo' ? { schedule: initial.schedule, ai: null } : null);
   const [chosenClass, setChosenClass] = useState(initial?.mode === 'photo' ? initial.chosenClass || '' : '');
@@ -502,7 +489,6 @@ export const EdtStep: React.FC<{
       onDemo={import.meta.env.DEV ? () => start(async () => { await new Promise((r) => setTimeout(r, 2500)); return demoEdt(); }) : undefined}
       onBack={onBack}
       onLogin={onLogin}
-      onRequest={onRequest}
     />
   );
 };

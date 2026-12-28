@@ -153,8 +153,11 @@ export function markPointDoneToday(uid: string, pointId: string): boolean {
   return first;
 }
 
-/** Une mini-leçon validée dans cette matière : la bougie monte d'un cran si la matière est nouvelle aujourd'hui. */
-export function recordCandleActivity(uid: string, subjectKey: string): { before: CandleLevel; after: CandleLevel } {
+/**
+ * Une mini-leçon validée dans cette matière : la bougie monte d'un cran si la matière est nouvelle aujourd'hui.
+ * `silent` : pas d'animation (leçon d'essai recopiée dans le nouveau compte, la bougie s'est déjà allumée à l'écran).
+ */
+export function recordCandleActivity(uid: string, subjectKey: string, silent = false): { before: CandleLevel; after: CandleLevel } {
   const before = getCandleSnapshot(uid).level;
   const log = readLog(uid);
   const today = localYmd();
@@ -170,7 +173,7 @@ export function recordCandleActivity(uid: string, subjectKey: string): { before:
   }
   const after = getCandleSnapshot(uid).level;
   try {
-    window.dispatchEvent(new CustomEvent(CANDLE_EVENT, { detail: { before, after } }));
+    window.dispatchEvent(new CustomEvent(CANDLE_EVENT, { detail: silent ? {} : { before, after } }));
   } catch {
     // pas de fenêtre (tests)
   }

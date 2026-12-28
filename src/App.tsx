@@ -1818,6 +1818,8 @@ export function App() {
           userState.completedOnboarding = true;
           userState.pdfImportsCount = Math.max(1, userState.pdfImportsCount || 0);
           onboardingPlanTier = parsedOnboarding.planTier;
+          // Leçon d'essai faite avant l'inscription (2026-12-28) : ses XP comptent dans le nouveau compte
+          if (parsedOnboarding.trialAward) userState.gamification = awardMiniLesson(userState.gamification, parsedOnboarding.trialAward).gamification;
         }
         sessionStorage.removeItem('konan_pending_onboarding_payload');
       }
