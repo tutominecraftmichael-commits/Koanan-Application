@@ -43,6 +43,7 @@ import { meiosisExplainer } from './meiosis';
 import { actionPotentialExplainer } from './actionPotential';
 import { synapseExplainer } from './synapse';
 import { contractionExplainer } from './contraction';
+import { junctionExplainer } from './junction';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -89,4 +90,5 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   actionPotentialExplainer,
   synapseExplainer,
   contractionExplainer,
+  junctionExplainer,
 ];

@@ -59,6 +59,8 @@ const LOADERS: Record<string, Loader> = {
   terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07: () => import('./lessons/synapse').then((m) => m.synapseExplainer),
   terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p02: () => import('./lessons/contraction').then((m) => m.contractionExplainer),
   terminale_d_svt_l03_fonctionnement_muscle_strie_p02: () => import('./lessons/contraction').then((m) => m.contractionExplainer),
+  // LMD (fondateur, 2026-12-28 : « commence les animations »)
+  lmd_srit_l1_pde_c3_p1: () => import('./lessons/junction').then((m) => m.junctionExplainer),
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
