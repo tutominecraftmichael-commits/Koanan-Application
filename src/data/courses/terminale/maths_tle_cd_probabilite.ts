@@ -58,6 +58,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "Si $P(A \\cap B) = 0{,}2$ et $P(B) = 0{,}5$, alors $P_B(A)$ vaut ___.",
             "options": ["$0{,}4$","$0{,}1$","$0{,}2$","$0{,}7$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Tu as multiplié. Pour « sachant $B$ », on se place dans $B$ : quelle opération fait-on avec $P(B)$ ?",
+              "$0{,}2$, c'est $P(A \\cap B)$. Il faut encore tenir compte de $P(B)$ : on se place dans $B$.",
+              "Tu as ajouté les deux nombres. La formule de $P_B(A)$ est une fraction : qu'est-ce qu'on met en bas ?"
+            ],
             "explanation": "$P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}2}{0{,}5} = 0{,}4$."
           }
         },
@@ -74,6 +80,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "Avec $p(E) = \\frac{2}{3}$, $p(F) = \\frac{1}{2}$ et $p(E \\cap F) = \\frac{1}{4}$, que vaut $P_E(F)$ ?",
             "options": ["$\\frac{1}{4}$","$\\frac{3}{8}$","$\\frac{1}{2}$","$\\frac{1}{6}$"],
             "correctAnswerIndex": 1,
+            "wrongHints": [
+              "$\\frac{1}{4}$, c'est $p(E \\cap F)$. Il faut encore la diviser par la probabilité de la condition.",
+              null,
+              "Tu as divisé par $p(F)$. Dans $P_E(F)$, quel événement est la condition ?",
+              "Tu as multiplié $p(E \\cap F)$ par $p(E)$. Pour une probabilité conditionnelle, quelle opération faut-il faire ?"
+            ],
             "explanation": "$P_E(F) = \\frac{p(E \\cap F)}{p(E)} = \\frac{1/4}{2/3} = \\frac{1}{4} \\times \\frac{3}{2} = \\frac{3}{8}$."
           }
         },
@@ -87,10 +99,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q3",
             "type": "fill_words",
-            "prompt": "Si $p(F) = 0{,}75$ et $p_F(I) = 0{,}45$, alors $p(F \\cap I)$ vaut ___.",
-            "options": ["$0{,}3375$","$0{,}3$","$0{,}45$","$0{,}75$"],
+            "prompt": "Si $p(F) = 0{,}6$ et $p_F(I) = 0{,}35$, alors $p(F \\cap I)$ vaut ___.",
+            "options": [
+              "$0{,}21$",
+              "$0{,}25$",
+              "$0{,}95$",
+              "$0{,}35$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$p(F \\cap I) = p(F) \\times p_F(I) = 0{,}75 \\times 0{,}45 = 0{,}3375$."
+            "wrongHints": [
+              null,
+              "Tu as fait une soustraction. Pour obtenir une intersection, on suit deux branches de l'arbre : quelle opération fait-on ?",
+              "Tu as ajouté les deux nombres. L'intersection ne peut pas être plus probable que $F$ lui-même : quelle opération faut-il ?",
+              "$0{,}35$, c'est la probabilité de $I$ sachant $F$. Il faut aussi que $F$ se réalise, avec la probabilité $0{,}6$."
+            ],
+            "explanation": "$p(F \\cap I) = p(F) \\times p_F(I) = 0{,}6 \\times 0{,}35 = 0{,}21$."
           }
         },
         {
@@ -103,15 +126,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q4",
             "type": "mcq",
-            "prompt": "65 % de la population est contre le barrage et, parmi ces opposants, 70 % sont des écologistes. Quelle est la probabilité qu'une personne soit contre le barrage ET écologiste ?",
+            "prompt": "Dans une boutique, 80 % des clients paient par téléphone et, parmi eux, 15 % demandent un reçu. Quelle est la probabilité qu'un client paie par téléphone ET demande un reçu ?",
             "options": [
-              "$0{,}07$",
-              "$0{,}35$",
-              "$0{,}455$",
-              "$0{,}65$"
+              "$0{,}15$",
+              "$0{,}65$",
+              "$0{,}12$",
+              "$0{,}95$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "$P(C \\cap E) = P(C) \\times P_C(E) = 0{,}65 \\times 0{,}70 = 0{,}455$."
+            "wrongHints": [
+              "$15$ %, c'est seulement parmi ceux qui paient par téléphone. Quelle part de tous les clients cela fait-il ?",
+              "Tu as fait une soustraction. On cherche $15$ % de $80$ % : quelle opération faut-il ?",
+              null,
+              "Tu as ajouté les deux pourcentages. Or « $15$ % » porte sur les $80$ %, pas sur tous les clients."
+            ],
+            "explanation": "Soit $T$ « paie par téléphone » et $R$ « demande un reçu » : $P(T \\cap R) = P(T) \\times P_T(R) = 0{,}80 \\times 0{,}15 = 0{,}12$."
           }
         },
         {
@@ -124,10 +153,13 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q5",
             "type": "true_false",
-            "prompt": "Si la probabilité d'une affluence est $0{,}6$ et que, s'il y a affluence, celle d'un bénéfice est $0{,}7$, alors la probabilité d'avoir affluence et bénéfice vaut $0{,}42$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Un élève prend le bus avec la probabilité $0{,}8$. Quand il prend le bus, il est en retard avec la probabilité $0{,}25$. La probabilité qu'il prenne le bus et soit en retard vaut $0{,}2$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : $0{,}6 \\times 0{,}7 = 0{,}42$."
+            "explanation": "Vrai : $0{,}8 \\times 0{,}25 = 0{,}2$."
           }
         },
         {
@@ -140,15 +172,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q6",
             "type": "mcq",
-            "prompt": "Mariam a réalisé un bénéfice un jour donné ($P(B) = 0{,}58$ et $P(A \\cap B) = 0{,}42$). Quelle est la probabilité qu'il y ait eu une affluence de clients ce jour-là ?",
+            "prompt": "Un matin, le car d'Awa est en retard. On note $L$ « il pleut » et $R$ « le car est en retard », avec $P(L) = 0{,}3$, $P(R) = 0{,}29$ et $P(L \\cap R) = 0{,}15$. Quelle est la probabilité qu'il ait plu ce matin-là ?",
             "options": [
-              "$0{,}42$",
-              "$\\frac{21}{29}$",
-              "$0{,}58$",
-              "$\\frac{29}{21}$"
+              "$0{,}15$",
+              "$\\frac{15}{29}$",
+              "$\\frac{1}{2}$",
+              "$\\frac{29}{15}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est $P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}42}{0{,}58} = \\frac{21}{29}$ : on divise par la probabilité de la condition, le bénéfice."
+            "wrongHints": [
+              "$0{,}15$, c'est la probabilité d'avoir la pluie et le retard, avant de savoir quoi que ce soit. Ici, on sait déjà que le car est en retard.",
+              null,
+              "Tu as divisé par $P(L)$ : c'est la probabilité d'un retard sachant qu'il pleut. Ici, qu'est-ce que l'on sait déjà ?",
+              "Une probabilité ne dépasse jamais $1$. Vérifie ce qui va en haut et ce qui va en bas de la fraction."
+            ],
+            "explanation": "C'est $P_R(L) = \\frac{P(L \\cap R)}{P(R)} = \\frac{0{,}15}{0{,}29} = \\frac{15}{29}$ : on divise par la probabilité de la condition, le retard."
           }
         },
         {
@@ -191,6 +229,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "Si $P(A \\cap B) = 0{,}2$ et $P(B) = 0{,}5$, alors $P_B(A)$ vaut ___.",
           "options": ["$0{,}4$","$0{,}1$","$0{,}2$","$0{,}7$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Tu as multiplié. Pour « sachant $B$ », on se place dans $B$ : quelle opération fait-on avec $P(B)$ ?",
+            "$0{,}2$, c'est $P(A \\cap B)$. Il faut encore tenir compte de $P(B)$ : on se place dans $B$.",
+            "Tu as ajouté les deux nombres. La formule de $P_B(A)$ est une fraction : qu'est-ce qu'on met en bas ?"
+          ],
           "explanation": "$P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}2}{0{,}5} = 0{,}4$."
         },
         {
@@ -199,49 +243,81 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "Avec $p(E) = \\frac{2}{3}$, $p(F) = \\frac{1}{2}$ et $p(E \\cap F) = \\frac{1}{4}$, que vaut $P_E(F)$ ?",
           "options": ["$\\frac{1}{4}$","$\\frac{3}{8}$","$\\frac{1}{2}$","$\\frac{1}{6}$"],
           "correctAnswerIndex": 1,
+          "wrongHints": [
+            "$\\frac{1}{4}$, c'est $p(E \\cap F)$. Il faut encore la diviser par la probabilité de la condition.",
+            null,
+            "Tu as divisé par $p(F)$. Dans $P_E(F)$, quel événement est la condition ?",
+            "Tu as multiplié $p(E \\cap F)$ par $p(E)$. Pour une probabilité conditionnelle, quelle opération faut-il faire ?"
+          ],
           "explanation": "$P_E(F) = \\frac{p(E \\cap F)}{p(E)} = \\frac{1/4}{2/3} = \\frac{1}{4} \\times \\frac{3}{2} = \\frac{3}{8}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q3",
           "type": "fill_words",
-          "prompt": "Si $p(F) = 0{,}75$ et $p_F(I) = 0{,}45$, alors $p(F \\cap I)$ vaut ___.",
-          "options": ["$0{,}3375$","$0{,}3$","$0{,}45$","$0{,}75$"],
+          "prompt": "Si $p(F) = 0{,}6$ et $p_F(I) = 0{,}35$, alors $p(F \\cap I)$ vaut ___.",
+          "options": [
+            "$0{,}21$",
+            "$0{,}25$",
+            "$0{,}95$",
+            "$0{,}35$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$p(F \\cap I) = p(F) \\times p_F(I) = 0{,}75 \\times 0{,}45 = 0{,}3375$."
+          "wrongHints": [
+            null,
+            "Tu as fait une soustraction. Pour obtenir une intersection, on suit deux branches de l'arbre : quelle opération fait-on ?",
+            "Tu as ajouté les deux nombres. L'intersection ne peut pas être plus probable que $F$ lui-même : quelle opération faut-il ?",
+            "$0{,}35$, c'est la probabilité de $I$ sachant $F$. Il faut aussi que $F$ se réalise, avec la probabilité $0{,}6$."
+          ],
+          "explanation": "$p(F \\cap I) = p(F) \\times p_F(I) = 0{,}6 \\times 0{,}35 = 0{,}21$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q4",
           "type": "mcq",
-          "prompt": "65 % de la population est contre le barrage et, parmi ces opposants, 70 % sont des écologistes. Quelle est la probabilité qu'une personne soit contre le barrage ET écologiste ?",
+          "prompt": "Dans une boutique, 80 % des clients paient par téléphone et, parmi eux, 15 % demandent un reçu. Quelle est la probabilité qu'un client paie par téléphone ET demande un reçu ?",
           "options": [
-            "$0{,}07$",
-            "$0{,}35$",
-            "$0{,}455$",
-            "$0{,}65$"
+            "$0{,}15$",
+            "$0{,}65$",
+            "$0{,}12$",
+            "$0{,}95$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "$P(C \\cap E) = P(C) \\times P_C(E) = 0{,}65 \\times 0{,}70 = 0{,}455$."
+          "wrongHints": [
+            "$15$ %, c'est seulement parmi ceux qui paient par téléphone. Quelle part de tous les clients cela fait-il ?",
+            "Tu as fait une soustraction. On cherche $15$ % de $80$ % : quelle opération faut-il ?",
+            null,
+            "Tu as ajouté les deux pourcentages. Or « $15$ % » porte sur les $80$ %, pas sur tous les clients."
+          ],
+          "explanation": "Soit $T$ « paie par téléphone » et $R$ « demande un reçu » : $P(T \\cap R) = P(T) \\times P_T(R) = 0{,}80 \\times 0{,}15 = 0{,}12$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q5",
           "type": "true_false",
-          "prompt": "Si la probabilité d'une affluence est $0{,}6$ et que, s'il y a affluence, celle d'un bénéfice est $0{,}7$, alors la probabilité d'avoir affluence et bénéfice vaut $0{,}42$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Un élève prend le bus avec la probabilité $0{,}8$. Quand il prend le bus, il est en retard avec la probabilité $0{,}25$. La probabilité qu'il prenne le bus et soit en retard vaut $0{,}2$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : $0{,}6 \\times 0{,}7 = 0{,}42$."
+          "explanation": "Vrai : $0{,}8 \\times 0{,}25 = 0{,}2$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q6",
           "type": "mcq",
-          "prompt": "Mariam a réalisé un bénéfice un jour donné ($P(B) = 0{,}58$ et $P(A \\cap B) = 0{,}42$). Quelle est la probabilité qu'il y ait eu une affluence de clients ce jour-là ?",
+          "prompt": "Un matin, le car d'Awa est en retard. On note $L$ « il pleut » et $R$ « le car est en retard », avec $P(L) = 0{,}3$, $P(R) = 0{,}29$ et $P(L \\cap R) = 0{,}15$. Quelle est la probabilité qu'il ait plu ce matin-là ?",
           "options": [
-            "$0{,}42$",
-            "$\\frac{21}{29}$",
-            "$0{,}58$",
-            "$\\frac{29}{21}$"
+            "$0{,}15$",
+            "$\\frac{15}{29}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{29}{15}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est $P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}42}{0{,}58} = \\frac{21}{29}$ : on divise par la probabilité de la condition, le bénéfice."
+          "wrongHints": [
+            "$0{,}15$, c'est la probabilité d'avoir la pluie et le retard, avant de savoir quoi que ce soit. Ici, on sait déjà que le car est en retard.",
+            null,
+            "Tu as divisé par $P(L)$ : c'est la probabilité d'un retard sachant qu'il pleut. Ici, qu'est-ce que l'on sait déjà ?",
+            "Une probabilité ne dépasse jamais $1$. Vérifie ce qui va en haut et ce qui va en bas de la fraction."
+          ],
+          "explanation": "C'est $P_R(L) = \\frac{P(L \\cap R)}{P(R)} = \\frac{0{,}15}{0{,}29} = \\frac{15}{29}$ : on divise par la probabilité de la condition, le retard."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p01_relier",
@@ -313,6 +389,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
               "On ne peut pas savoir"
             ],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$0{,}7$, c'est la somme $P(A) + P(B)$. Pour tester l'indépendance, utilise-t-on une somme ou un produit ?",
+              "$P(A \\cap B) \\neq 0$ montre seulement que $A$ et $B$ peuvent se réaliser ensemble. Compare plutôt $P(A \\cap B)$ avec $P(A) \\times P(B)$.",
+              "Les trois nombres suffisent : calcule $P(A) \\times P(B)$, puis compare avec $P(A \\cap B)$."
+            ],
             "explanation": "$P(A) \\times P(B) = 0{,}3 \\times 0{,}4 = 0{,}12 = P(A \\cap B)$ : les événements sont indépendants."
           }
         },
@@ -329,6 +411,11 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "Si $P(A) = 0{,}5$ et $P_B(A) = 0{,}5$, les événements $A$ et $B$ sont ___.",
             "options": ["indépendants","incompatibles","contraires"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Si $A$ et $B$ ne pouvaient pas se réaliser ensemble, on aurait $P_B(A) = 0$. Ici, savoir que $B$ est réalisé change-t-il la probabilité de $A$ ?",
+              "Si $B$ était le contraire de $A$, on aurait $P_B(A) = 0$. Ici, savoir que $B$ est réalisé change-t-il la probabilité de $A$ ?"
+            ],
             "explanation": "$P_B(A) = P(A)$ : savoir que $B$ est réalisé ne change pas la probabilité de $A$."
           }
         },
@@ -342,15 +429,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p02_q3",
             "type": "mcq",
-            "prompt": "Si $A$ et $B$ sont indépendants, que peut-on dire de $\\bar{A}$ et $B$ ?",
+            "prompt": "$A$ et $B$ sont indépendants, avec $P(A) = 0{,}3$ et $P(B) = 0{,}5$. Que vaut $P(\\bar{A} \\cap B)$ ?",
             "options": [
-              "Ils sont incompatibles",
-              "Ils sont indépendants",
-              "Ils sont égaux",
-              "Ils sont disjoints"
+              "$0{,}15$",
+              "$0{,}35$",
+              "$0{,}7$",
+              "$0{,}2$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Si $A$ et $B$ sont indépendants, alors $\\bar{A}$ et $B$ sont aussi indépendants : l'indépendance se conserve en prenant le contraire."
+            "wrongHints": [
+              "Tu as calculé $P(A \\cap B)$. Ici, c'est $\\bar{A}$ : combien vaut $P(\\bar{A})$ ?",
+              null,
+              "$0{,}7$, c'est $P(\\bar{A})$. Il faut aussi que $B$ se réalise.",
+              "Tu as fait $P(B) - P(A)$. Calcule d'abord $P(\\bar{A})$, puis utilise l'indépendance de $\\bar{A}$ et $B$."
+            ],
+            "explanation": "$\\bar{A}$ et $B$ sont aussi indépendants : $P(\\bar{A} \\cap B) = P(\\bar{A}) \\times P(B) = 0{,}7 \\times 0{,}5 = 0{,}35$."
           }
         },
         {
@@ -363,10 +456,13 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p02_q4",
             "type": "true_false",
-            "prompt": "Deux événements incompatibles, de probabilités non nulles, peuvent être indépendants.",
-            "options": ["Vrai","Faux"],
+            "prompt": "$A$ et $B$ sont incompatibles, avec $P(A) = 0{,}2$ et $P(B) = 0{,}6$. Alors $A$ et $B$ sont indépendants.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : $P(A \\cap B) = 0$, alors que $P(A) \\times P(B) > 0$."
+            "explanation": "Faux : $P(A \\cap B) = 0$, alors que $P(A) \\times P(B) = 0{,}2 \\times 0{,}6 = 0{,}12$."
           }
         },
         {
@@ -379,10 +475,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p02_q5",
             "type": "fill_words",
-            "prompt": "On lance deux fois une pièce équilibrée. La probabilité d'obtenir Face aux deux lancers est ___.",
-            "options": ["$\\frac{1}{4}$","$\\frac{1}{2}$","$\\frac{1}{3}$","$\\frac{3}{4}$"],
+            "prompt": "On lance deux fois un dé équilibré à six faces. La probabilité d'obtenir $6$ aux deux lancers est ___.",
+            "options": [
+              "$\\frac{1}{36}$",
+              "$\\frac{1}{6}$",
+              "$\\frac{1}{3}$",
+              "$\\frac{1}{12}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Les lancers sont indépendants : $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$."
+            "wrongHints": [
+              null,
+              "$\\frac{1}{6}$, c'est pour un seul lancer. Les deux lancers sont indépendants : que fait-on avec les deux probabilités ?",
+              "Tu as ajouté $\\frac{1}{6}$ et $\\frac{1}{6}$. Pour avoir $6$ au premier lancer ET au second, on n'ajoute pas.",
+              "Tu as compté $12$ cas. Un dé donne $6$ résultats au premier lancer, et encore $6$ pour chacun d'eux au second : combien de couples en tout ?"
+            ],
+            "explanation": "Les lancers sont indépendants : $\\frac{1}{6} \\times \\frac{1}{6} = \\frac{1}{36}$."
           }
         },
         {
@@ -403,6 +510,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
               "On ne peut pas savoir"
             ],
             "correctAnswerIndex": 1,
+            "wrongHints": [
+              "Vérifie par le calcul : que vaut $P(A) \\times P(B)$ ? Est-ce égal à $P(A \\cap B)$ ?",
+              null,
+              "L'énoncé donne $P(A \\cap B) = 0{,}2$, ce n'est pas $0$. Compare ce nombre avec $P(A) \\times P(B)$.",
+              "Les trois nombres suffisent : calcule $P(A) \\times P(B)$, puis compare avec $P(A \\cap B)$."
+            ],
             "explanation": "L'indépendance demanderait $P(A \\cap B) = P(A) \\times P(B) = 0{,}3$, or $P(A \\cap B) = 0{,}2$ : les événements ne sont pas indépendants."
           }
         },
@@ -451,6 +564,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "On ne peut pas savoir"
           ],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$0{,}7$, c'est la somme $P(A) + P(B)$. Pour tester l'indépendance, utilise-t-on une somme ou un produit ?",
+            "$P(A \\cap B) \\neq 0$ montre seulement que $A$ et $B$ peuvent se réaliser ensemble. Compare plutôt $P(A \\cap B)$ avec $P(A) \\times P(B)$.",
+            "Les trois nombres suffisent : calcule $P(A) \\times P(B)$, puis compare avec $P(A \\cap B)$."
+          ],
           "explanation": "$P(A) \\times P(B) = 0{,}3 \\times 0{,}4 = 0{,}12 = P(A \\cap B)$ : les événements sont indépendants."
         },
         {
@@ -459,36 +578,61 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "Si $P(A) = 0{,}5$ et $P_B(A) = 0{,}5$, les événements $A$ et $B$ sont ___.",
           "options": ["indépendants","incompatibles","contraires"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Si $A$ et $B$ ne pouvaient pas se réaliser ensemble, on aurait $P_B(A) = 0$. Ici, savoir que $B$ est réalisé change-t-il la probabilité de $A$ ?",
+            "Si $B$ était le contraire de $A$, on aurait $P_B(A) = 0$. Ici, savoir que $B$ est réalisé change-t-il la probabilité de $A$ ?"
+          ],
           "explanation": "$P_B(A) = P(A)$ : savoir que $B$ est réalisé ne change pas la probabilité de $A$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p02_q3",
           "type": "mcq",
-          "prompt": "Si $A$ et $B$ sont indépendants, que peut-on dire de $\\bar{A}$ et $B$ ?",
+          "prompt": "$A$ et $B$ sont indépendants, avec $P(A) = 0{,}3$ et $P(B) = 0{,}5$. Que vaut $P(\\bar{A} \\cap B)$ ?",
           "options": [
-            "Ils sont incompatibles",
-            "Ils sont indépendants",
-            "Ils sont égaux",
-            "Ils sont disjoints"
+            "$0{,}15$",
+            "$0{,}35$",
+            "$0{,}7$",
+            "$0{,}2$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Si $A$ et $B$ sont indépendants, alors $\\bar{A}$ et $B$ sont aussi indépendants : l'indépendance se conserve en prenant le contraire."
+          "wrongHints": [
+            "Tu as calculé $P(A \\cap B)$. Ici, c'est $\\bar{A}$ : combien vaut $P(\\bar{A})$ ?",
+            null,
+            "$0{,}7$, c'est $P(\\bar{A})$. Il faut aussi que $B$ se réalise.",
+            "Tu as fait $P(B) - P(A)$. Calcule d'abord $P(\\bar{A})$, puis utilise l'indépendance de $\\bar{A}$ et $B$."
+          ],
+          "explanation": "$\\bar{A}$ et $B$ sont aussi indépendants : $P(\\bar{A} \\cap B) = P(\\bar{A}) \\times P(B) = 0{,}7 \\times 0{,}5 = 0{,}35$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p02_q4",
           "type": "true_false",
-          "prompt": "Deux événements incompatibles, de probabilités non nulles, peuvent être indépendants.",
-          "options": ["Vrai","Faux"],
+          "prompt": "$A$ et $B$ sont incompatibles, avec $P(A) = 0{,}2$ et $P(B) = 0{,}6$. Alors $A$ et $B$ sont indépendants.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : $P(A \\cap B) = 0$, alors que $P(A) \\times P(B) > 0$."
+          "explanation": "Faux : $P(A \\cap B) = 0$, alors que $P(A) \\times P(B) = 0{,}2 \\times 0{,}6 = 0{,}12$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p02_q5",
           "type": "fill_words",
-          "prompt": "On lance deux fois une pièce équilibrée. La probabilité d'obtenir Face aux deux lancers est ___.",
-          "options": ["$\\frac{1}{4}$","$\\frac{1}{2}$","$\\frac{1}{3}$","$\\frac{3}{4}$"],
+          "prompt": "On lance deux fois un dé équilibré à six faces. La probabilité d'obtenir $6$ aux deux lancers est ___.",
+          "options": [
+            "$\\frac{1}{36}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{12}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Les lancers sont indépendants : $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$."
+          "wrongHints": [
+            null,
+            "$\\frac{1}{6}$, c'est pour un seul lancer. Les deux lancers sont indépendants : que fait-on avec les deux probabilités ?",
+            "Tu as ajouté $\\frac{1}{6}$ et $\\frac{1}{6}$. Pour avoir $6$ au premier lancer ET au second, on n'ajoute pas.",
+            "Tu as compté $12$ cas. Un dé donne $6$ résultats au premier lancer, et encore $6$ pour chacun d'eux au second : combien de couples en tout ?"
+          ],
+          "explanation": "Les lancers sont indépendants : $\\frac{1}{6} \\times \\frac{1}{6} = \\frac{1}{36}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p02_q6",
@@ -501,6 +645,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "On ne peut pas savoir"
           ],
           "correctAnswerIndex": 1,
+          "wrongHints": [
+            "Vérifie par le calcul : que vaut $P(A) \\times P(B)$ ? Est-ce égal à $P(A \\cap B)$ ?",
+            null,
+            "L'énoncé donne $P(A \\cap B) = 0{,}2$, ce n'est pas $0$. Compare ce nombre avec $P(A) \\times P(B)$.",
+            "Les trois nombres suffisent : calcule $P(A) \\times P(B)$, puis compare avec $P(A \\cap B)$."
+          ],
           "explanation": "L'indépendance demanderait $P(A \\cap B) = P(A) \\times P(B) = 0{,}3$, or $P(A \\cap B) = 0{,}2$ : les événements ne sont pas indépendants."
         },
         {
@@ -565,10 +715,13 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q1",
             "type": "true_false",
-            "prompt": "$B_1, B_2, \\dots, B_n$ forment une partition de $\\Omega$ lorsqu'ils sont deux à deux disjoints et que leur réunion est $\\Omega$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "On prend $\\Omega = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$. Les parties $\\{1 ; 2 ; 3\\}$, $\\{4\\}$ et $\\{5 ; 6\\}$ forment une partition de $\\Omega$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : chaque issue appartient alors à un et un seul $B_i$."
+            "explanation": "Vrai : elles sont deux à deux disjointes et leur réunion est $\\Omega$ : chaque nombre de $1$ à $6$ est dans une seule partie."
           }
         },
         {
@@ -581,15 +734,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q2",
             "type": "mcq",
-            "prompt": "Que vaut $P(A)$ avec une partition $B_1, B_2$ de $\\Omega$ ?",
+            "prompt": "$B_1$ et $B_2$ forment une partition de $\\Omega$. On sait que $P(A) = 0{,}4$ et $P(A \\cap B_1) = 0{,}25$. Que vaut $P(A \\cap B_2)$ ?",
             "options": [
-              "$P(A \\cap B_1) \\times P(A \\cap B_2)$",
-              "$P(A \\cap B_1) + P(A \\cap B_2)$",
-              "$P_{B_1}(A) - P_{B_2}(A)$",
-              "$P(A \\cap B_1)$ seulement"
+              "$0{,}65$",
+              "$0{,}15$",
+              "$0{,}1$",
+              "$0{,}75$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La formule des probabilités totales donne $P(A) = P(A \\cap B_1) + P(A \\cap B_2)$ : on somme sur les cas de la partition."
+            "wrongHints": [
+              "Tu as ajouté les deux nombres. Or $P(A)$ est déjà le total des deux morceaux de $A$.",
+              null,
+              "Tu as multiplié. Avec une partition, $P(A)$ est la somme de $P(A \\cap B_1)$ et de $P(A \\cap B_2)$ : que manque-t-il ?",
+              "Tu as calculé $1 - 0{,}25$. Les deux morceaux de $A$ ne font pas $1$ ensemble : quel est leur total ?"
+            ],
+            "explanation": "La formule des probabilités totales donne $P(A) = P(A \\cap B_1) + P(A \\cap B_2)$, donc $P(A \\cap B_2) = 0{,}4 - 0{,}25 = 0{,}15$."
           }
         },
         {
@@ -602,10 +761,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q3",
             "type": "fill_words",
-            "prompt": "La marque A fait $64\\%$ des ventes ($30\\%$ soldés), la marque N $36\\%$ ($60\\%$ soldés). La probabilité qu'un ordinateur vendu soit soldé est ___.",
-            "options": ["$0{,}408$","$0{,}192$","$0{,}216$","$0{,}90$"],
+            "prompt": "Dans une boutique, $70\\%$ des téléphones sont neufs ($10\\%$ d'entre eux sont soldés) et $30\\%$ sont d'occasion ($40\\%$ d'entre eux sont soldés). La probabilité qu'un téléphone pris au hasard soit soldé est ___.",
+            "options": [
+              "$0{,}19$",
+              "$0{,}07$",
+              "$0{,}12$",
+              "$0{,}5$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Probabilités totales : $0{,}64 \\times 0{,}3 + 0{,}36 \\times 0{,}6 = 0{,}192 + 0{,}216$."
+            "wrongHints": [
+              null,
+              "Tu as compté les téléphones neufs et soldés. D'autres téléphones sont soldés : lesquels ?",
+              "Tu as compté les téléphones d'occasion et soldés. D'autres téléphones sont soldés : lesquels ?",
+              "Tu as ajouté $10\\%$ et $40\\%$. Mais ces pourcentages portent sur deux groupes différents : multiplie d'abord chacun par la part de son groupe."
+            ],
+            "explanation": "Probabilités totales : $0{,}7 \\times 0{,}1 + 0{,}3 \\times 0{,}4 = 0{,}07 + 0{,}12 = 0{,}19$."
           }
         },
         {
@@ -618,15 +788,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q4",
             "type": "mcq",
-            "prompt": "Avec $P(C \\cap E) = 0{,}455$ et $P(\\bar{C} \\cap E) = 0{,}07$, que vaut $P(E)$ (la personne est écologiste) ?",
+            "prompt": "Dans un lycée, on choisit un élève au hasard. On note $F$ « c'est une fille » et $S$ « il fait du sport en club ». On sait que $P(F \\cap S) = 0{,}28$ et $P(\\bar{F} \\cap S) = 0{,}36$. Que vaut $P(S)$ ?",
             "options": [
-              "$0{,}385$",
-              "$0{,}455$",
-              "$0{,}525$",
-              "$0{,}65$"
+              "$0{,}08$",
+              "$0{,}28$",
+              "$0{,}64$",
+              "$0{,}36$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Par la formule des probabilités totales : $P(E) = 0{,}455 + 0{,}07 = 0{,}525$."
+            "wrongHints": [
+              "Tu as fait une soustraction. Les sportifs sont soit des filles, soit des garçons : comment obtenir leur total ?",
+              "$0{,}28$, ce sont seulement les filles qui font du sport en club. Qui d'autre en fait ?",
+              null,
+              "$0{,}36$, ce sont seulement les garçons qui font du sport en club. Qui d'autre en fait ?"
+            ],
+            "explanation": "$F$ et $\\bar{F}$ forment une partition : $P(S) = P(F \\cap S) + P(\\bar{F} \\cap S) = 0{,}28 + 0{,}36 = 0{,}64$."
           }
         },
         {
@@ -639,10 +815,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q5",
             "type": "fill_words",
-            "prompt": "Affluence avec la probabilité $0{,}6$ (bénéfice alors avec $0{,}7$), sinon bénéfice avec $0{,}4$. La probabilité d'un bénéfice est ___.",
-            "options": ["$0{,}58$","$0{,}42$","$0{,}7$","$0{,}16$"],
+            "prompt": "Il pleut avec la probabilité $0{,}3$. Le car est en retard avec la probabilité $0{,}5$ s'il pleut, et $0{,}2$ sinon. La probabilité que le car soit en retard est ___.",
+            "options": [
+              "$0{,}29$",
+              "$0{,}15$",
+              "$0{,}14$",
+              "$0{,}7$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$0{,}6 \\times 0{,}7 + 0{,}4 \\times 0{,}4 = 0{,}42 + 0{,}16 = 0{,}58$."
+            "wrongHints": [
+              null,
+              "Tu as compté les retards des jours de pluie. Le car peut aussi être en retard quand il ne pleut pas.",
+              "Tu as compté les retards des jours sans pluie. Il manque ceux des jours de pluie.",
+              "$0{,}7$, c'est la probabilité qu'il ne pleuve pas. Suis les deux branches de l'arbre qui mènent à un retard."
+            ],
+            "explanation": "$0{,}3 \\times 0{,}5 + 0{,}7 \\times 0{,}2 = 0{,}15 + 0{,}14 = 0{,}29$."
           }
         },
         {
@@ -658,6 +845,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "Une enquête révèle que 40 % des élèves de terminale C aiment jouer au damier, ainsi qu'un quart des élèves de terminale D. Au total, 34 élèves sur 100 aiment jouer au damier. Quelle est la proportion d'élèves de terminale D ?",
             "options": ["$\\frac{1}{4}$","$\\frac{2}{5}$","$\\frac{3}{5}$","$\\frac{17}{50}$"],
             "correctAnswerIndex": 1,
+            "wrongHints": [
+              "$\\frac{1}{4}$, c'est la part des élèves de terminale D qui aiment le damier. On cherche la part de la terminale D parmi tous les élèves : appelle-la $x$.",
+              null,
+              "Ton calcul a l'air bon, mais as-tu pris la bonne classe ? Relis ce que représente ton $x$.",
+              "$\\frac{17}{50}$, c'est $0{,}34$ : la part de tous les élèves qui aiment le damier. Écris $0{,}34 = \\frac{1}{4}x + 0{,}4(1 - x)$, puis cherche $x$."
+            ],
             "explanation": "Avec $x$ la proportion d'élèves de terminale D : $0{,}34 = \\frac{1}{4}x + 0{,}4(1 - x) = 0{,}4 - 0{,}15x$, d'où $x = \\frac{0{,}06}{0{,}15} = \\frac{2}{5}$, soit $40$ %."
           }
         },
@@ -698,52 +891,89 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q1",
           "type": "true_false",
-          "prompt": "$B_1, B_2, \\dots, B_n$ forment une partition de $\\Omega$ lorsqu'ils sont deux à deux disjoints et que leur réunion est $\\Omega$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "On prend $\\Omega = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$. Les parties $\\{1 ; 2 ; 3\\}$, $\\{4\\}$ et $\\{5 ; 6\\}$ forment une partition de $\\Omega$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : chaque issue appartient alors à un et un seul $B_i$."
+          "explanation": "Vrai : elles sont deux à deux disjointes et leur réunion est $\\Omega$ : chaque nombre de $1$ à $6$ est dans une seule partie."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q2",
           "type": "mcq",
-          "prompt": "Que vaut $P(A)$ avec une partition $B_1, B_2$ de $\\Omega$ ?",
+          "prompt": "$B_1$ et $B_2$ forment une partition de $\\Omega$. On sait que $P(A) = 0{,}4$ et $P(A \\cap B_1) = 0{,}25$. Que vaut $P(A \\cap B_2)$ ?",
           "options": [
-            "$P(A \\cap B_1) \\times P(A \\cap B_2)$",
-            "$P(A \\cap B_1) + P(A \\cap B_2)$",
-            "$P_{B_1}(A) - P_{B_2}(A)$",
-            "$P(A \\cap B_1)$ seulement"
+            "$0{,}65$",
+            "$0{,}15$",
+            "$0{,}1$",
+            "$0{,}75$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La formule des probabilités totales donne $P(A) = P(A \\cap B_1) + P(A \\cap B_2)$ : on somme sur les cas de la partition."
+          "wrongHints": [
+            "Tu as ajouté les deux nombres. Or $P(A)$ est déjà le total des deux morceaux de $A$.",
+            null,
+            "Tu as multiplié. Avec une partition, $P(A)$ est la somme de $P(A \\cap B_1)$ et de $P(A \\cap B_2)$ : que manque-t-il ?",
+            "Tu as calculé $1 - 0{,}25$. Les deux morceaux de $A$ ne font pas $1$ ensemble : quel est leur total ?"
+          ],
+          "explanation": "La formule des probabilités totales donne $P(A) = P(A \\cap B_1) + P(A \\cap B_2)$, donc $P(A \\cap B_2) = 0{,}4 - 0{,}25 = 0{,}15$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q3",
           "type": "fill_words",
-          "prompt": "La marque A fait $64\\%$ des ventes ($30\\%$ soldés), la marque N $36\\%$ ($60\\%$ soldés). La probabilité qu'un ordinateur vendu soit soldé est ___.",
-          "options": ["$0{,}408$","$0{,}192$","$0{,}216$","$0{,}90$"],
+          "prompt": "Dans une boutique, $70\\%$ des téléphones sont neufs ($10\\%$ d'entre eux sont soldés) et $30\\%$ sont d'occasion ($40\\%$ d'entre eux sont soldés). La probabilité qu'un téléphone pris au hasard soit soldé est ___.",
+          "options": [
+            "$0{,}19$",
+            "$0{,}07$",
+            "$0{,}12$",
+            "$0{,}5$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Probabilités totales : $0{,}64 \\times 0{,}3 + 0{,}36 \\times 0{,}6 = 0{,}192 + 0{,}216$."
+          "wrongHints": [
+            null,
+            "Tu as compté les téléphones neufs et soldés. D'autres téléphones sont soldés : lesquels ?",
+            "Tu as compté les téléphones d'occasion et soldés. D'autres téléphones sont soldés : lesquels ?",
+            "Tu as ajouté $10\\%$ et $40\\%$. Mais ces pourcentages portent sur deux groupes différents : multiplie d'abord chacun par la part de son groupe."
+          ],
+          "explanation": "Probabilités totales : $0{,}7 \\times 0{,}1 + 0{,}3 \\times 0{,}4 = 0{,}07 + 0{,}12 = 0{,}19$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q4",
           "type": "mcq",
-          "prompt": "Avec $P(C \\cap E) = 0{,}455$ et $P(\\bar{C} \\cap E) = 0{,}07$, que vaut $P(E)$ (la personne est écologiste) ?",
+          "prompt": "Dans un lycée, on choisit un élève au hasard. On note $F$ « c'est une fille » et $S$ « il fait du sport en club ». On sait que $P(F \\cap S) = 0{,}28$ et $P(\\bar{F} \\cap S) = 0{,}36$. Que vaut $P(S)$ ?",
           "options": [
-            "$0{,}385$",
-            "$0{,}455$",
-            "$0{,}525$",
-            "$0{,}65$"
+            "$0{,}08$",
+            "$0{,}28$",
+            "$0{,}64$",
+            "$0{,}36$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Par la formule des probabilités totales : $P(E) = 0{,}455 + 0{,}07 = 0{,}525$."
+          "wrongHints": [
+            "Tu as fait une soustraction. Les sportifs sont soit des filles, soit des garçons : comment obtenir leur total ?",
+            "$0{,}28$, ce sont seulement les filles qui font du sport en club. Qui d'autre en fait ?",
+            null,
+            "$0{,}36$, ce sont seulement les garçons qui font du sport en club. Qui d'autre en fait ?"
+          ],
+          "explanation": "$F$ et $\\bar{F}$ forment une partition : $P(S) = P(F \\cap S) + P(\\bar{F} \\cap S) = 0{,}28 + 0{,}36 = 0{,}64$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q5",
           "type": "fill_words",
-          "prompt": "Affluence avec la probabilité $0{,}6$ (bénéfice alors avec $0{,}7$), sinon bénéfice avec $0{,}4$. La probabilité d'un bénéfice est ___.",
-          "options": ["$0{,}58$","$0{,}42$","$0{,}7$","$0{,}16$"],
+          "prompt": "Il pleut avec la probabilité $0{,}3$. Le car est en retard avec la probabilité $0{,}5$ s'il pleut, et $0{,}2$ sinon. La probabilité que le car soit en retard est ___.",
+          "options": [
+            "$0{,}29$",
+            "$0{,}15$",
+            "$0{,}14$",
+            "$0{,}7$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$0{,}6 \\times 0{,}7 + 0{,}4 \\times 0{,}4 = 0{,}42 + 0{,}16 = 0{,}58$."
+          "wrongHints": [
+            null,
+            "Tu as compté les retards des jours de pluie. Le car peut aussi être en retard quand il ne pleut pas.",
+            "Tu as compté les retards des jours sans pluie. Il manque ceux des jours de pluie.",
+            "$0{,}7$, c'est la probabilité qu'il ne pleuve pas. Suis les deux branches de l'arbre qui mènent à un retard."
+          ],
+          "explanation": "$0{,}3 \\times 0{,}5 + 0{,}7 \\times 0{,}2 = 0{,}15 + 0{,}14 = 0{,}29$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q6",
@@ -751,6 +981,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "Une enquête révèle que 40 % des élèves de terminale C aiment jouer au damier, ainsi qu'un quart des élèves de terminale D. Au total, 34 élèves sur 100 aiment jouer au damier. Quelle est la proportion d'élèves de terminale D ?",
           "options": ["$\\frac{1}{4}$","$\\frac{2}{5}$","$\\frac{3}{5}$","$\\frac{17}{50}$"],
           "correctAnswerIndex": 1,
+          "wrongHints": [
+            "$\\frac{1}{4}$, c'est la part des élèves de terminale D qui aiment le damier. On cherche la part de la terminale D parmi tous les élèves : appelle-la $x$.",
+            null,
+            "Ton calcul a l'air bon, mais as-tu pris la bonne classe ? Relis ce que représente ton $x$.",
+            "$\\frac{17}{50}$, c'est $0{,}34$ : la part de tous les élèves qui aiment le damier. Écris $0{,}34 = \\frac{1}{4}x + 0{,}4(1 - x)$, puis cherche $x$."
+          ],
           "explanation": "Avec $x$ la proportion d'élèves de terminale D : $0{,}34 = \\frac{1}{4}x + 0{,}4(1 - x) = 0{,}4 - 0{,}15x$, d'où $x = \\frac{0{,}06}{0{,}15} = \\frac{2}{5}$, soit $40$ %."
         },
         {
@@ -819,6 +1055,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "On tire $4$ boules d'une urne de $3$ blanches et $5$ rouges ; $X$ compte les rouges. Alors $X(\\Omega)$ = ___.",
             "options": ["$\\{1 ; 2 ; 3 ; 4\\}$","$\\{0 ; 1 ; 2 ; 3 ; 4\\}$","$\\{0 ; 1 ; 2 ; 3\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5\\}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$X = 0$ voudrait dire que les $4$ boules tirées sont blanches. Combien y a-t-il de blanches dans l'urne ?",
+              "Ce sont les valeurs possibles du nombre de blanches. Ici, $X$ compte les rouges.",
+              "Peut-on avoir $5$ rouges en tirant $4$ boules ?"
+            ],
             "explanation": "Il n'y a que $3$ blanches : parmi les $4$ boules tirées, il y a au moins $1$ rouge, et au plus $4$."
           }
         },
@@ -832,15 +1074,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q2",
             "type": "mcq",
-            "prompt": "Que vaut la somme des probabilités d'une loi de probabilité ?",
+            "prompt": "$X$ prend les valeurs $0$, $1$ et $2$ avec les probabilités $0{,}2$ ; $0{,}5$ et $p$. Que vaut $p$ ?",
             "options": [
-              "$0$",
-              "$\\frac{1}{2}$",
+              "$0{,}7$",
               "$1$",
-              "Cela dépend de la loi"
+              "$0{,}3$",
+              "$0{,}1$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La somme des probabilités d'une loi de probabilité vaut toujours $1$."
+            "wrongHints": [
+              "$0{,}7$, c'est la somme des deux premières probabilités. Quel total faut-il atteindre avec $p$ ?",
+              "$1$, c'est le total des trois probabilités. Les deux premières en prennent déjà une partie.",
+              null,
+              "Tu as multiplié $0{,}2$ et $0{,}5$. Pense plutôt à la somme de toutes les probabilités de la loi."
+            ],
+            "explanation": "La somme des probabilités vaut $1$ : $0{,}2 + 0{,}5 + p = 1$, donc $p = 0{,}3$."
           }
         },
         {
@@ -856,6 +1104,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "Urne de 3 boules blanches et 5 rouges, tirage simultané de 3 boules. Que vaut $P(X = 1)$ où $X$ est le nombre de boules blanches ?",
             "options": ["$\\frac{15}{28}$","$\\frac{3}{8}$","$\\frac{5}{28}$","$\\frac{1}{56}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$\\frac{3}{8}$, c'est la probabilité de tirer une blanche quand on tire une seule boule. Ici on en tire $3$ : compte avec des combinaisons.",
+              "Tu as compté les façons de choisir les $2$ rouges, $C_5^2 = 10$. Il faut aussi compter les façons de choisir la blanche.",
+              "$\\frac{1}{56}$, c'est la probabilité de tirer les $3$ blanches. Ici $X = 1$ : une blanche, et combien de rouges ?"
+            ],
             "explanation": "$P(X = 1) = \\frac{C_3^1 \\times C_5^2}{C_8^3} = \\frac{3 \\times 10}{56} = \\frac{30}{56} = \\frac{15}{28}$."
           }
         },
@@ -869,15 +1123,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q4",
             "type": "mcq",
-            "prompt": "Urne de 3 boules blanches et 5 noires, tirage simultané de 3 boules. Une blanche rapporte $+1$, une noire $-1$. Quelles sont les valeurs prises par $X$ (points marqués) ?",
+            "prompt": "Urne de 2 boules blanches et 5 noires, tirage simultané de 3 boules. Une blanche rapporte $+2$, une noire $-1$. Quelles sont les valeurs prises par $X$ (points marqués) ?",
             "options": [
-              "$\\{-3 ; -1 ; 1 ; 3\\}$",
-              "$\\{0 ; 1 ; 2 ; 3\\}$",
               "$\\{-3 ; 0 ; 3\\}$",
-              "$\\{1 ; 2 ; 3\\}$"
+              "$\\{-3 ; 0 ; 3 ; 6\\}$",
+              "$\\{0 ; 1 ; 2\\}$",
+              "$\\{-1 ; 2\\}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "BBB donne $+3$, BBN $+1$, BNN $-1$ et NNN $-3$ : $X(\\Omega) = \\{-3 ; -1 ; 1 ; 3\\}$."
+            "wrongHints": [
+              null,
+              "Pour marquer $6$ points, il faudrait $3$ boules blanches. Combien y en a-t-il dans l'urne ?",
+              "Tu as compté les boules blanches. Ici, $X$ compte les points : chaque blanche rapporte $+2$ et chaque noire $-1$.",
+              "$-1$ et $2$ sont les points d'une seule boule. On tire $3$ boules : ajoute leurs points pour chaque tirage possible."
+            ],
+            "explanation": "Il n'y a que $2$ blanches : BBN donne $2 + 2 - 1 = 3$, BNN donne $2 - 1 - 1 = 0$ et NNN donne $-3$. Donc $X(\\Omega) = \\{-3 ; 0 ; 3\\}$."
           }
         },
         {
@@ -894,6 +1154,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "Une playlist a douze morceaux : cinq de $180$ s, quatre de $210$ s et trois de $300$ s, tous choisis avec la même probabilité. La probabilité de tomber sur un morceau de plus de $200$ s est ___.",
             "options": ["$\\frac{7}{12}$","$\\frac{1}{12}$","$\\frac{4}{12}$","$\\frac{5}{12}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$\\frac{1}{12}$, c'est la probabilité d'un morceau précis. Combien de morceaux durent plus de $200$ s ?",
+              "Tu as compté les morceaux de $210$ s. D'autres morceaux durent aussi plus de $200$ s.",
+              "Tu as compté les morceaux de $180$ s : durent-ils plus de $200$ s ?"
+            ],
             "explanation": "Les morceaux de $210$ s et de $300$ s conviennent : $4 + 3 = 7$ morceaux favorables sur $12$ équiprobables. On ne pondère pas par la durée."
           }
         },
@@ -907,10 +1173,13 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q6",
             "type": "true_false",
-            "prompt": "Pour un disque de dix morceaux (deux de $200$ s, trois de $240$ s, un de $260$ s, quatre de $280$ s) choisis au hasard, l'espérance du temps d'écoute vaut $260$ s.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Une playlist a cinq morceaux : deux de $180$ s et trois de $230$ s. On en choisit un au hasard. L'espérance du temps d'écoute vaut $205$ s.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : $\\frac{2 \\times 200 + 3 \\times 240 + 260 + 4 \\times 280}{10} = \\frac{2500}{10} = 250$ s."
+            "explanation": "Faux : $205$ est la moyenne de $180$ et $230$, sans tenir compte du nombre de morceaux. $\\frac{2 \\times 180 + 3 \\times 230}{5} = \\frac{1050}{5} = 210$ s."
           }
         },
         {
@@ -953,20 +1222,32 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "On tire $4$ boules d'une urne de $3$ blanches et $5$ rouges ; $X$ compte les rouges. Alors $X(\\Omega)$ = ___.",
           "options": ["$\\{1 ; 2 ; 3 ; 4\\}$","$\\{0 ; 1 ; 2 ; 3 ; 4\\}$","$\\{0 ; 1 ; 2 ; 3\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5\\}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$X = 0$ voudrait dire que les $4$ boules tirées sont blanches. Combien y a-t-il de blanches dans l'urne ?",
+            "Ce sont les valeurs possibles du nombre de blanches. Ici, $X$ compte les rouges.",
+            "Peut-on avoir $5$ rouges en tirant $4$ boules ?"
+          ],
           "explanation": "Il n'y a que $3$ blanches : parmi les $4$ boules tirées, il y a au moins $1$ rouge, et au plus $4$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q2",
           "type": "mcq",
-          "prompt": "Que vaut la somme des probabilités d'une loi de probabilité ?",
+          "prompt": "$X$ prend les valeurs $0$, $1$ et $2$ avec les probabilités $0{,}2$ ; $0{,}5$ et $p$. Que vaut $p$ ?",
           "options": [
-            "$0$",
-            "$\\frac{1}{2}$",
+            "$0{,}7$",
             "$1$",
-            "Cela dépend de la loi"
+            "$0{,}3$",
+            "$0{,}1$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La somme des probabilités d'une loi de probabilité vaut toujours $1$."
+          "wrongHints": [
+            "$0{,}7$, c'est la somme des deux premières probabilités. Quel total faut-il atteindre avec $p$ ?",
+            "$1$, c'est le total des trois probabilités. Les deux premières en prennent déjà une partie.",
+            null,
+            "Tu as multiplié $0{,}2$ et $0{,}5$. Pense plutôt à la somme de toutes les probabilités de la loi."
+          ],
+          "explanation": "La somme des probabilités vaut $1$ : $0{,}2 + 0{,}5 + p = 1$, donc $p = 0{,}3$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q3",
@@ -974,20 +1255,32 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "Urne de 3 boules blanches et 5 rouges, tirage simultané de 3 boules. Que vaut $P(X = 1)$ où $X$ est le nombre de boules blanches ?",
           "options": ["$\\frac{15}{28}$","$\\frac{3}{8}$","$\\frac{5}{28}$","$\\frac{1}{56}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$\\frac{3}{8}$, c'est la probabilité de tirer une blanche quand on tire une seule boule. Ici on en tire $3$ : compte avec des combinaisons.",
+            "Tu as compté les façons de choisir les $2$ rouges, $C_5^2 = 10$. Il faut aussi compter les façons de choisir la blanche.",
+            "$\\frac{1}{56}$, c'est la probabilité de tirer les $3$ blanches. Ici $X = 1$ : une blanche, et combien de rouges ?"
+          ],
           "explanation": "$P(X = 1) = \\frac{C_3^1 \\times C_5^2}{C_8^3} = \\frac{3 \\times 10}{56} = \\frac{30}{56} = \\frac{15}{28}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q4",
           "type": "mcq",
-          "prompt": "Urne de 3 boules blanches et 5 noires, tirage simultané de 3 boules. Une blanche rapporte $+1$, une noire $-1$. Quelles sont les valeurs prises par $X$ (points marqués) ?",
+          "prompt": "Urne de 2 boules blanches et 5 noires, tirage simultané de 3 boules. Une blanche rapporte $+2$, une noire $-1$. Quelles sont les valeurs prises par $X$ (points marqués) ?",
           "options": [
-            "$\\{-3 ; -1 ; 1 ; 3\\}$",
-            "$\\{0 ; 1 ; 2 ; 3\\}$",
             "$\\{-3 ; 0 ; 3\\}$",
-            "$\\{1 ; 2 ; 3\\}$"
+            "$\\{-3 ; 0 ; 3 ; 6\\}$",
+            "$\\{0 ; 1 ; 2\\}$",
+            "$\\{-1 ; 2\\}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "BBB donne $+3$, BBN $+1$, BNN $-1$ et NNN $-3$ : $X(\\Omega) = \\{-3 ; -1 ; 1 ; 3\\}$."
+          "wrongHints": [
+            null,
+            "Pour marquer $6$ points, il faudrait $3$ boules blanches. Combien y en a-t-il dans l'urne ?",
+            "Tu as compté les boules blanches. Ici, $X$ compte les points : chaque blanche rapporte $+2$ et chaque noire $-1$.",
+            "$-1$ et $2$ sont les points d'une seule boule. On tire $3$ boules : ajoute leurs points pour chaque tirage possible."
+          ],
+          "explanation": "Il n'y a que $2$ blanches : BBN donne $2 + 2 - 1 = 3$, BNN donne $2 - 1 - 1 = 0$ et NNN donne $-3$. Donc $X(\\Omega) = \\{-3 ; 0 ; 3\\}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q5",
@@ -995,15 +1288,24 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "Une playlist a douze morceaux : cinq de $180$ s, quatre de $210$ s et trois de $300$ s, tous choisis avec la même probabilité. La probabilité de tomber sur un morceau de plus de $200$ s est ___.",
           "options": ["$\\frac{7}{12}$","$\\frac{1}{12}$","$\\frac{4}{12}$","$\\frac{5}{12}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$\\frac{1}{12}$, c'est la probabilité d'un morceau précis. Combien de morceaux durent plus de $200$ s ?",
+            "Tu as compté les morceaux de $210$ s. D'autres morceaux durent aussi plus de $200$ s.",
+            "Tu as compté les morceaux de $180$ s : durent-ils plus de $200$ s ?"
+          ],
           "explanation": "Les morceaux de $210$ s et de $300$ s conviennent : $4 + 3 = 7$ morceaux favorables sur $12$ équiprobables. On ne pondère pas par la durée."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q6",
           "type": "true_false",
-          "prompt": "Pour un disque de dix morceaux (deux de $200$ s, trois de $240$ s, un de $260$ s, quatre de $280$ s) choisis au hasard, l'espérance du temps d'écoute vaut $260$ s.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Une playlist a cinq morceaux : deux de $180$ s et trois de $230$ s. On en choisit un au hasard. L'espérance du temps d'écoute vaut $205$ s.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : $\\frac{2 \\times 200 + 3 \\times 240 + 260 + 4 \\times 280}{10} = \\frac{2500}{10} = 250$ s."
+          "explanation": "Faux : $205$ est la moyenne de $180$ et $230$, sans tenir compte du nombre de morceaux. $\\frac{2 \\times 180 + 3 \\times 230}{5} = \\frac{1050}{5} = 210$ s."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_relier",
@@ -1076,10 +1378,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q1",
             "type": "fill_words",
-            "prompt": "$X$ prend les valeurs $-1000$, $100$, $300$ et $600$ avec les probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$. Alors $E(X)$ = ___.",
-            "options": ["$100$","$0$","$300$","$600$"],
+            "prompt": "$X$ prend les valeurs $-500$, $200$ et $400$ avec les probabilités $\\frac{1}{4}$, $\\frac{1}{2}$ et $\\frac{1}{4}$. Alors $E(X)$ = ___.",
+            "options": [
+              "$75$",
+              "$100$",
+              "$200$",
+              "$325$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$E(X) = \\frac{-1000 + 300 + 900 + 600}{8} = \\frac{800}{8} = 100$."
+            "wrongHints": [
+              null,
+              "Tu as ajouté les trois valeurs. Avant d'ajouter, multiplie chaque valeur par sa probabilité.",
+              "$200$ est la valeur la plus probable, pas la moyenne. Multiplie chaque valeur par sa probabilité, puis ajoute.",
+              "Attention au signe : $-500$ est une perte, elle fait baisser la moyenne."
+            ],
+            "explanation": "$E(X) = -500 \\times \\frac{1}{4} + 200 \\times \\frac{1}{2} + 400 \\times \\frac{1}{4} = -125 + 100 + 100 = 75$."
           }
         },
         {
@@ -1095,6 +1408,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "Si $E(X) = 30$ et $E(X^2) = 1300$, alors la variance $V(X)$ vaut ___.",
             "options": ["$400$","$1300$","$900$","$20$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "$1300$, c'est $E(X^2)$. Pour la variance, il faut encore enlever un nombre : lequel ?",
+              "$900$, c'est $30^2$, le carré de l'espérance. Dans la formule de $V(X)$, de quoi le soustrait-on ?",
+              "$20$, c'est l'écart type. La variance, c'est avant de prendre la racine carrée."
+            ],
             "explanation": "$V(X) = E(X^2) - E(X)^2 = 1300 - 30^2 = 1300 - 900 = 400$ (et l'écart type vaut $20$)."
           }
         },
@@ -1127,6 +1446,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "Dans un jeu, le joueur paie $S$ francs quand il perd, et on trouve $E(X) = \\frac{2400 - 3S}{6}$. Quelle valeur de $S$ rend le jeu équitable ?",
             "options": ["$2400$","$800$","$400$","$1200$"],
             "correctAnswerIndex": 1,
+            "wrongHints": [
+              "As-tu tenu compte du $3$ devant $S$ ? Le jeu est équitable quand $E(X) = 0$.",
+              null,
+              "Tu as divisé $2400$ par $6$. Mais une fraction est nulle quand son haut est nul : écris $2400 - 3S = 0$.",
+              "Vérifie : avec $S = 1200$, est-ce que $2400 - 3S$ vaut $0$ ?"
+            ],
             "explanation": "Le jeu est équitable quand $E(X) = 0$ : $2400 - 3S = 0$, donc $S = \\frac{2400}{3} = 800$ francs."
           }
         },
@@ -1140,15 +1465,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q5",
             "type": "mcq",
-            "prompt": "Dans le jeu de pile ou face (loi : $-1000$ : $\\frac{1}{8}$, $100$ : $\\frac{3}{8}$, $300$ : $\\frac{3}{8}$, $600$ : $\\frac{1}{8}$), quelle est la probabilité de gagner strictement moins de 300 F ?",
+            "prompt": "Le gain $X$ d'un joueur, en francs, a pour loi : $-500$ avec la probabilité $0{,}2$ ; $0$ avec $0{,}3$ ; $200$ avec $0{,}4$ et $1000$ avec $0{,}1$. Quelle est la probabilité de gagner au moins 200 F ?",
             "options": [
-              "$\\frac{1}{8}$",
-              "$\\frac{3}{8}$",
-              "$\\frac{1}{2}$",
-              "$\\frac{7}{8}$"
+              "$0{,}4$",
+              "$0{,}1$",
+              "$0{,}5$",
+              "$0{,}9$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Gagner moins de 300 F, c'est $X = -1000$ ou $X = 100$ : $\\frac{1}{8} + \\frac{3}{8} = \\frac{1}{2}$."
+            "wrongHints": [
+              "$0{,}4$, c'est pour un gain d'exactement $200$ F. « Au moins » comprend aussi les gains plus grands.",
+              "Tu as pris les gains strictement supérieurs à $200$ F. « Au moins $200$ F » comprend-il $200$ F ?",
+              null,
+              "Tu as compté les gains de $200$ F ou moins. « Au moins $200$ F » veut dire $200$ F ou plus."
+            ],
+            "explanation": "Gagner au moins $200$ F, c'est $X = 200$ ou $X = 1000$ : $0{,}4 + 0{,}1 = 0{,}5$."
           }
         },
         {
@@ -1161,15 +1492,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q6",
             "type": "mcq",
-            "prompt": "Urne de 2 boules blanches et 4 rouges, tirage de 3 boules. $X$ = nombre de boules blanches. Que vaut $E(X)$ ?",
+            "prompt": "Urne de 3 boules blanches et 2 rouges, tirage simultané de 2 boules. $X$ est le nombre de boules blanches tirées. Que vaut $E(X)$ ?",
             "options": [
-              "$0$",
               "$1$",
+              "$\\frac{6}{5}$",
               "$\\frac{3}{5}$",
               "$2$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$E(X) = 0 \\times \\frac{1}{5} + 1 \\times \\frac{3}{5} + 2 \\times \\frac{1}{5} = \\frac{3}{5} + \\frac{2}{5} = 1$."
+            "wrongHints": [
+              "$1$ est la moyenne de $0$, $1$ et $2$. Mais ces valeurs n'ont pas la même probabilité : calcule d'abord la loi de $X$, avec $C_5^2 = 10$ tirages.",
+              null,
+              "$\\frac{3}{5}$, c'est $P(X = 1)$. Dans $E(X)$, il faut aussi compter $X = 2$, multiplié par sa probabilité.",
+              "$2$ est la plus grande valeur de $X$, pas la moyenne. Calcule $P(X = 1)$ et $P(X = 2)$, puis multiplie chaque valeur par sa probabilité."
+            ],
+            "explanation": "Sur $C_5^2 = 10$ tirages : $P(X = 0) = \\frac{1}{10}$, $P(X = 1) = \\frac{3 \\times 2}{10} = \\frac{6}{10}$, $P(X = 2) = \\frac{3}{10}$. $E(X) = \\frac{6}{10} + 2 \\times \\frac{3}{10} = \\frac{12}{10} = \\frac{6}{5}$."
           }
         },
         {
@@ -1209,10 +1546,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q1",
           "type": "fill_words",
-          "prompt": "$X$ prend les valeurs $-1000$, $100$, $300$ et $600$ avec les probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$. Alors $E(X)$ = ___.",
-          "options": ["$100$","$0$","$300$","$600$"],
+          "prompt": "$X$ prend les valeurs $-500$, $200$ et $400$ avec les probabilités $\\frac{1}{4}$, $\\frac{1}{2}$ et $\\frac{1}{4}$. Alors $E(X)$ = ___.",
+          "options": [
+            "$75$",
+            "$100$",
+            "$200$",
+            "$325$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$E(X) = \\frac{-1000 + 300 + 900 + 600}{8} = \\frac{800}{8} = 100$."
+          "wrongHints": [
+            null,
+            "Tu as ajouté les trois valeurs. Avant d'ajouter, multiplie chaque valeur par sa probabilité.",
+            "$200$ est la valeur la plus probable, pas la moyenne. Multiplie chaque valeur par sa probabilité, puis ajoute.",
+            "Attention au signe : $-500$ est une perte, elle fait baisser la moyenne."
+          ],
+          "explanation": "$E(X) = -500 \\times \\frac{1}{4} + 200 \\times \\frac{1}{2} + 400 \\times \\frac{1}{4} = -125 + 100 + 100 = 75$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q2",
@@ -1220,6 +1568,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "Si $E(X) = 30$ et $E(X^2) = 1300$, alors la variance $V(X)$ vaut ___.",
           "options": ["$400$","$1300$","$900$","$20$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "$1300$, c'est $E(X^2)$. Pour la variance, il faut encore enlever un nombre : lequel ?",
+            "$900$, c'est $30^2$, le carré de l'espérance. Dans la formule de $V(X)$, de quoi le soustrait-on ?",
+            "$20$, c'est l'écart type. La variance, c'est avant de prendre la racine carrée."
+          ],
           "explanation": "$V(X) = E(X^2) - E(X)^2 = 1300 - 30^2 = 1300 - 900 = 400$ (et l'écart type vaut $20$)."
         },
         {
@@ -1236,33 +1590,51 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "Dans un jeu, le joueur paie $S$ francs quand il perd, et on trouve $E(X) = \\frac{2400 - 3S}{6}$. Quelle valeur de $S$ rend le jeu équitable ?",
           "options": ["$2400$","$800$","$400$","$1200$"],
           "correctAnswerIndex": 1,
+          "wrongHints": [
+            "As-tu tenu compte du $3$ devant $S$ ? Le jeu est équitable quand $E(X) = 0$.",
+            null,
+            "Tu as divisé $2400$ par $6$. Mais une fraction est nulle quand son haut est nul : écris $2400 - 3S = 0$.",
+            "Vérifie : avec $S = 1200$, est-ce que $2400 - 3S$ vaut $0$ ?"
+          ],
           "explanation": "Le jeu est équitable quand $E(X) = 0$ : $2400 - 3S = 0$, donc $S = \\frac{2400}{3} = 800$ francs."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q5",
           "type": "mcq",
-          "prompt": "Dans le jeu de pile ou face (loi : $-1000$ : $\\frac{1}{8}$, $100$ : $\\frac{3}{8}$, $300$ : $\\frac{3}{8}$, $600$ : $\\frac{1}{8}$), quelle est la probabilité de gagner strictement moins de 300 F ?",
+          "prompt": "Le gain $X$ d'un joueur, en francs, a pour loi : $-500$ avec la probabilité $0{,}2$ ; $0$ avec $0{,}3$ ; $200$ avec $0{,}4$ et $1000$ avec $0{,}1$. Quelle est la probabilité de gagner au moins 200 F ?",
           "options": [
-            "$\\frac{1}{8}$",
-            "$\\frac{3}{8}$",
-            "$\\frac{1}{2}$",
-            "$\\frac{7}{8}$"
+            "$0{,}4$",
+            "$0{,}1$",
+            "$0{,}5$",
+            "$0{,}9$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Gagner moins de 300 F, c'est $X = -1000$ ou $X = 100$ : $\\frac{1}{8} + \\frac{3}{8} = \\frac{1}{2}$."
+          "wrongHints": [
+            "$0{,}4$, c'est pour un gain d'exactement $200$ F. « Au moins » comprend aussi les gains plus grands.",
+            "Tu as pris les gains strictement supérieurs à $200$ F. « Au moins $200$ F » comprend-il $200$ F ?",
+            null,
+            "Tu as compté les gains de $200$ F ou moins. « Au moins $200$ F » veut dire $200$ F ou plus."
+          ],
+          "explanation": "Gagner au moins $200$ F, c'est $X = 200$ ou $X = 1000$ : $0{,}4 + 0{,}1 = 0{,}5$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q6",
           "type": "mcq",
-          "prompt": "Urne de 2 boules blanches et 4 rouges, tirage de 3 boules. $X$ = nombre de boules blanches. Que vaut $E(X)$ ?",
+          "prompt": "Urne de 3 boules blanches et 2 rouges, tirage simultané de 2 boules. $X$ est le nombre de boules blanches tirées. Que vaut $E(X)$ ?",
           "options": [
-            "$0$",
             "$1$",
+            "$\\frac{6}{5}$",
             "$\\frac{3}{5}$",
             "$2$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$E(X) = 0 \\times \\frac{1}{5} + 1 \\times \\frac{3}{5} + 2 \\times \\frac{1}{5} = \\frac{3}{5} + \\frac{2}{5} = 1$."
+          "wrongHints": [
+            "$1$ est la moyenne de $0$, $1$ et $2$. Mais ces valeurs n'ont pas la même probabilité : calcule d'abord la loi de $X$, avec $C_5^2 = 10$ tirages.",
+            null,
+            "$\\frac{3}{5}$, c'est $P(X = 1)$. Dans $E(X)$, il faut aussi compter $X = 2$, multiplié par sa probabilité.",
+            "$2$ est la plus grande valeur de $X$, pas la moyenne. Calcule $P(X = 1)$ et $P(X = 2)$, puis multiplie chaque valeur par sa probabilité."
+          ],
+          "explanation": "Sur $C_5^2 = 10$ tirages : $P(X = 0) = \\frac{1}{10}$, $P(X = 1) = \\frac{3 \\times 2}{10} = \\frac{6}{10}$, $P(X = 2) = \\frac{3}{10}$. $E(X) = \\frac{6}{10} + 2 \\times \\frac{3}{10} = \\frac{12}{10} = \\frac{6}{5}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_relier",
@@ -1336,10 +1708,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q1",
             "type": "fill_words",
-            "prompt": "On lance un dé cubique équilibré ; le succès est « obtenir $6$ ». La probabilité de succès est ___.",
-            "options": ["$\\frac{1}{6}$","$\\frac{1}{2}$","$\\frac{5}{6}$","$\\frac{1}{3}$"],
+            "prompt": "On lance un dé cubique équilibré ; le succès est « obtenir $5$ ou $6$ ». La probabilité de succès est ___.",
+            "options": [
+              "$\\frac{1}{3}$",
+              "$\\frac{1}{6}$",
+              "$\\frac{1}{2}$",
+              "$\\frac{2}{3}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Une seule face favorable sur six."
+            "wrongHints": [
+              null,
+              "$\\frac{1}{6}$, c'est pour une seule face. Combien de faces donnent un succès ici ?",
+              "Il y a deux issues, succès ou échec, mais elles n'ont pas la même probabilité. Compte les faces favorables sur les six.",
+              "$\\frac{2}{3}$, c'est la probabilité de l'échec : obtenir $1$, $2$, $3$ ou $4$."
+            ],
+            "explanation": "Deux faces favorables sur six : $\\frac{2}{6} = \\frac{1}{3}$."
           }
         },
         {
@@ -1352,15 +1735,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q2",
             "type": "mcq",
-            "prompt": "On lance 5 fois un dé équilibré. Quelle est la probabilité d'obtenir exactement 4 fois le chiffre 2 ?",
+            "prompt": "On lance 4 fois un dé équilibré. Quelle est la probabilité d'obtenir exactement 3 fois le chiffre 6 ?",
             "options": [
-              "$\\frac{5}{7776}$",
-              "$\\frac{25}{7776}$",
-              "$\\frac{1}{6}$",
-              "$\\frac{5}{6}$"
+              "$\\frac{5}{1296}$",
+              "$\\frac{20}{1296}$",
+              "$\\frac{4}{216}$",
+              "$\\frac{3}{4}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$P = C_5^4 (\\frac{1}{6})^4 (\\frac{5}{6}) = 5 \\times \\frac{5}{6^5} = \\frac{25}{7776}$."
+            "wrongHints": [
+              "C'est la probabilité d'une seule suite, par exemple $6$, $6$, $6$, puis autre chose. À combien de places peut se trouver le lancer raté ?",
+              null,
+              "Tu as bien compté les places et les trois $6$. Il manque le quatrième lancer, qui ne donne pas $6$ : quelle est sa probabilité ?",
+              "$\\frac{3}{4}$, c'est la part de $6$ voulue, pas une probabilité. Utilise $C_n^k p^k (1-p)^{n-k}$ avec $n = 4$, $k = 3$ et $p = \\frac{1}{6}$."
+            ],
+            "explanation": "$P = C_4^3 (\\frac{1}{6})^3 (\\frac{5}{6}) = 4 \\times \\frac{5}{6^4} = \\frac{20}{1296}$."
           }
         },
         {
@@ -1373,15 +1762,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q3",
             "type": "mcq",
-            "prompt": "Soit $X$ suivant la loi binomiale $\\mathcal{B}(5 ; \\frac{3}{4})$. Que valent $E(X)$ et $V(X)$ ?",
+            "prompt": "Soit $X$ suivant la loi binomiale $\\mathcal{B}(10 ; \\frac{2}{5})$. Que valent $E(X)$ et $V(X)$ ?",
             "options": [
-              "$E(X) = \\frac{15}{4}$ et $V(X) = \\frac{15}{16}$",
-              "$E(X) = \\frac{15}{16}$ et $V(X) = \\frac{15}{4}$",
-              "$E(X) = 5$ et $V(X) = \\frac{3}{4}$",
-              "$E(X) = \\frac{3}{4}$ et $V(X) = 5$"
+              "$E(X) = 4$ et $V(X) = \\frac{12}{5}$",
+              "$E(X) = \\frac{12}{5}$ et $V(X) = 4$",
+              "$E(X) = 10$ et $V(X) = \\frac{2}{5}$",
+              "$E(X) = 4$ et $V(X) = \\frac{8}{5}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$E(X) = np = 5 \\times \\frac{3}{4} = \\frac{15}{4}$ et $V(X) = np(1-p) = 5 \\times \\frac{3}{4} \\times \\frac{1}{4} = \\frac{15}{16}$."
+            "wrongHints": [
+              null,
+              "Les deux nombres sont justes, mais pas à leur place. Calcule $np$ : est-ce $E(X)$ ou $V(X)$ ?",
+              "$10$ et $\\frac{2}{5}$ sont les paramètres $n$ et $p$ de la loi. Utilise $E(X) = np$ et $V(X) = np(1-p)$.",
+              "L'espérance est juste. Pour la variance, on multiplie par $1 - p$, pas par $p$."
+            ],
+            "explanation": "$E(X) = np = 10 \\times \\frac{2}{5} = 4$ et $V(X) = np(1-p) = 10 \\times \\frac{2}{5} \\times \\frac{3}{5} = \\frac{12}{5}$."
           }
         },
         {
@@ -1394,10 +1789,13 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q4",
             "type": "true_false",
-            "prompt": "Un automobiliste passe $5$ fois à un feu, vert avec la probabilité $\\frac{3}{4}$ à chaque passage, de façon indépendante. La probabilité qu'il soit vert exactement $3$ fois vaut $\\frac{27}{1024}$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "On lance $4$ fois une pièce équilibrée. La probabilité d'obtenir exactement $2$ fois Face vaut $\\frac{1}{16}$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : il manque le coefficient $\\binom{5}{3} = 10$ : $10 \\times \\left(\\frac{3}{4}\\right)^3 \\times \\left(\\frac{1}{4}\\right)^2 = \\frac{270}{1024}$."
+            "explanation": "Faux : $\\frac{1}{16}$ est la probabilité d'une seule suite. Il manque le coefficient $\\binom{4}{2} = 6$ : $6 \\times \\left(\\frac{1}{2}\\right)^2 \\times \\left(\\frac{1}{2}\\right)^2 = \\frac{6}{16} = \\frac{3}{8}$."
           }
         },
         {
@@ -1413,6 +1811,12 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "prompt": "$X$ prend les valeurs $-2$, $0$, $3$ et $5$ avec les probabilités $0{,}1$ ; $0{,}4$ ; $0{,}3$ et $0{,}2$. Que vaut $F(4) = P(X \\leq 4)$ ?",
             "options": ["$0{,}5$","$0{,}8$","$0{,}3$","$1$"],
             "correctAnswerIndex": 1,
+            "wrongHints": [
+              "Tu as cumulé les probabilités de $-2$ et de $0$. Quelle autre valeur de $X$ est inférieure ou égale à $4$ ?",
+              null,
+              "$0{,}3$, c'est $P(X = 3)$ seulement. La fonction de répartition cumule toutes les valeurs inférieures ou égales à $4$.",
+              "Tu as cumulé toutes les valeurs. $5$ est-il inférieur ou égal à $4$ ?"
+            ],
             "explanation": "$F(4) = P(X = -2) + P(X = 0) + P(X = 3) = 0{,}1 + 0{,}4 + 0{,}3 = 0{,}8$ : on cumule les valeurs inférieures ou égales à $4$."
           }
         },
@@ -1426,10 +1830,21 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q6",
             "type": "fill_words",
-            "prompt": "Chaque jour, de façon indépendante, Mariam fait un bénéfice avec la probabilité $0{,}58$. Sur $3$ jours, l'espérance du nombre de jours avec bénéfice est ___.",
-            "options": ["$1{,}74$","$0{,}58$","$1{,}16$","$3$"],
+            "prompt": "Un joueur de basket réussit chaque lancer avec la probabilité $0{,}35$, de façon indépendante. Sur $20$ lancers, l'espérance du nombre de lancers réussis est ___.",
+            "options": [
+              "$7$",
+              "$0{,}35$",
+              "$13$",
+              "$20$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Loi binomiale $\\mathcal{B}(3 ; 0{,}58)$ : $E = 3 \\times 0{,}58 = 1{,}74$."
+            "wrongHints": [
+              null,
+              "$0{,}35$, c'est la probabilité de réussir un seul lancer. Il y en a $20$.",
+              "$13$, c'est le nombre moyen de lancers ratés. On cherche les lancers réussis.",
+              "$20$, c'est le nombre total de lancers. En moyenne, quelle part est réussie ?"
+            ],
+            "explanation": "Loi binomiale $\\mathcal{B}(20 ; 0{,}35)$ : $E = 20 \\times 0{,}35 = 7$."
           }
         },
         {
@@ -1469,44 +1884,70 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q1",
           "type": "fill_words",
-          "prompt": "On lance un dé cubique équilibré ; le succès est « obtenir $6$ ». La probabilité de succès est ___.",
-          "options": ["$\\frac{1}{6}$","$\\frac{1}{2}$","$\\frac{5}{6}$","$\\frac{1}{3}$"],
+          "prompt": "On lance un dé cubique équilibré ; le succès est « obtenir $5$ ou $6$ ». La probabilité de succès est ___.",
+          "options": [
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{2}{3}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Une seule face favorable sur six."
+          "wrongHints": [
+            null,
+            "$\\frac{1}{6}$, c'est pour une seule face. Combien de faces donnent un succès ici ?",
+            "Il y a deux issues, succès ou échec, mais elles n'ont pas la même probabilité. Compte les faces favorables sur les six.",
+            "$\\frac{2}{3}$, c'est la probabilité de l'échec : obtenir $1$, $2$, $3$ ou $4$."
+          ],
+          "explanation": "Deux faces favorables sur six : $\\frac{2}{6} = \\frac{1}{3}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q2",
           "type": "mcq",
-          "prompt": "On lance 5 fois un dé équilibré. Quelle est la probabilité d'obtenir exactement 4 fois le chiffre 2 ?",
+          "prompt": "On lance 4 fois un dé équilibré. Quelle est la probabilité d'obtenir exactement 3 fois le chiffre 6 ?",
           "options": [
-            "$\\frac{5}{7776}$",
-            "$\\frac{25}{7776}$",
-            "$\\frac{1}{6}$",
-            "$\\frac{5}{6}$"
+            "$\\frac{5}{1296}$",
+            "$\\frac{20}{1296}$",
+            "$\\frac{4}{216}$",
+            "$\\frac{3}{4}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$P = C_5^4 (\\frac{1}{6})^4 (\\frac{5}{6}) = 5 \\times \\frac{5}{6^5} = \\frac{25}{7776}$."
+          "wrongHints": [
+            "C'est la probabilité d'une seule suite, par exemple $6$, $6$, $6$, puis autre chose. À combien de places peut se trouver le lancer raté ?",
+            null,
+            "Tu as bien compté les places et les trois $6$. Il manque le quatrième lancer, qui ne donne pas $6$ : quelle est sa probabilité ?",
+            "$\\frac{3}{4}$, c'est la part de $6$ voulue, pas une probabilité. Utilise $C_n^k p^k (1-p)^{n-k}$ avec $n = 4$, $k = 3$ et $p = \\frac{1}{6}$."
+          ],
+          "explanation": "$P = C_4^3 (\\frac{1}{6})^3 (\\frac{5}{6}) = 4 \\times \\frac{5}{6^4} = \\frac{20}{1296}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q3",
           "type": "mcq",
-          "prompt": "Soit $X$ suivant la loi binomiale $\\mathcal{B}(5 ; \\frac{3}{4})$. Que valent $E(X)$ et $V(X)$ ?",
+          "prompt": "Soit $X$ suivant la loi binomiale $\\mathcal{B}(10 ; \\frac{2}{5})$. Que valent $E(X)$ et $V(X)$ ?",
           "options": [
-            "$E(X) = \\frac{15}{4}$ et $V(X) = \\frac{15}{16}$",
-            "$E(X) = \\frac{15}{16}$ et $V(X) = \\frac{15}{4}$",
-            "$E(X) = 5$ et $V(X) = \\frac{3}{4}$",
-            "$E(X) = \\frac{3}{4}$ et $V(X) = 5$"
+            "$E(X) = 4$ et $V(X) = \\frac{12}{5}$",
+            "$E(X) = \\frac{12}{5}$ et $V(X) = 4$",
+            "$E(X) = 10$ et $V(X) = \\frac{2}{5}$",
+            "$E(X) = 4$ et $V(X) = \\frac{8}{5}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$E(X) = np = 5 \\times \\frac{3}{4} = \\frac{15}{4}$ et $V(X) = np(1-p) = 5 \\times \\frac{3}{4} \\times \\frac{1}{4} = \\frac{15}{16}$."
+          "wrongHints": [
+            null,
+            "Les deux nombres sont justes, mais pas à leur place. Calcule $np$ : est-ce $E(X)$ ou $V(X)$ ?",
+            "$10$ et $\\frac{2}{5}$ sont les paramètres $n$ et $p$ de la loi. Utilise $E(X) = np$ et $V(X) = np(1-p)$.",
+            "L'espérance est juste. Pour la variance, on multiplie par $1 - p$, pas par $p$."
+          ],
+          "explanation": "$E(X) = np = 10 \\times \\frac{2}{5} = 4$ et $V(X) = np(1-p) = 10 \\times \\frac{2}{5} \\times \\frac{3}{5} = \\frac{12}{5}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q4",
           "type": "true_false",
-          "prompt": "Un automobiliste passe $5$ fois à un feu, vert avec la probabilité $\\frac{3}{4}$ à chaque passage, de façon indépendante. La probabilité qu'il soit vert exactement $3$ fois vaut $\\frac{27}{1024}$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "On lance $4$ fois une pièce équilibrée. La probabilité d'obtenir exactement $2$ fois Face vaut $\\frac{1}{16}$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : il manque le coefficient $\\binom{5}{3} = 10$ : $10 \\times \\left(\\frac{3}{4}\\right)^3 \\times \\left(\\frac{1}{4}\\right)^2 = \\frac{270}{1024}$."
+          "explanation": "Faux : $\\frac{1}{16}$ est la probabilité d'une seule suite. Il manque le coefficient $\\binom{4}{2} = 6$ : $6 \\times \\left(\\frac{1}{2}\\right)^2 \\times \\left(\\frac{1}{2}\\right)^2 = \\frac{6}{16} = \\frac{3}{8}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q5",
@@ -1514,15 +1955,32 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "prompt": "$X$ prend les valeurs $-2$, $0$, $3$ et $5$ avec les probabilités $0{,}1$ ; $0{,}4$ ; $0{,}3$ et $0{,}2$. Que vaut $F(4) = P(X \\leq 4)$ ?",
           "options": ["$0{,}5$","$0{,}8$","$0{,}3$","$1$"],
           "correctAnswerIndex": 1,
+          "wrongHints": [
+            "Tu as cumulé les probabilités de $-2$ et de $0$. Quelle autre valeur de $X$ est inférieure ou égale à $4$ ?",
+            null,
+            "$0{,}3$, c'est $P(X = 3)$ seulement. La fonction de répartition cumule toutes les valeurs inférieures ou égales à $4$.",
+            "Tu as cumulé toutes les valeurs. $5$ est-il inférieur ou égal à $4$ ?"
+          ],
           "explanation": "$F(4) = P(X = -2) + P(X = 0) + P(X = 3) = 0{,}1 + 0{,}4 + 0{,}3 = 0{,}8$ : on cumule les valeurs inférieures ou égales à $4$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q6",
           "type": "fill_words",
-          "prompt": "Chaque jour, de façon indépendante, Mariam fait un bénéfice avec la probabilité $0{,}58$. Sur $3$ jours, l'espérance du nombre de jours avec bénéfice est ___.",
-          "options": ["$1{,}74$","$0{,}58$","$1{,}16$","$3$"],
+          "prompt": "Un joueur de basket réussit chaque lancer avec la probabilité $0{,}35$, de façon indépendante. Sur $20$ lancers, l'espérance du nombre de lancers réussis est ___.",
+          "options": [
+            "$7$",
+            "$0{,}35$",
+            "$13$",
+            "$20$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Loi binomiale $\\mathcal{B}(3 ; 0{,}58)$ : $E = 3 \\times 0{,}58 = 1{,}74$."
+          "wrongHints": [
+            null,
+            "$0{,}35$, c'est la probabilité de réussir un seul lancer. Il y en a $20$.",
+            "$13$, c'est le nombre moyen de lancers ratés. On cherche les lancers réussis.",
+            "$20$, c'est le nombre total de lancers. En moyenne, quelle part est réussie ?"
+          ],
+          "explanation": "Loi binomiale $\\mathcal{B}(20 ; 0{,}35)$ : $E = 20 \\times 0{,}35 = 7$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_relier",
