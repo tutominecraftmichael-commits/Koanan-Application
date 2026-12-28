@@ -54,7 +54,7 @@ export const WeekCompareChart: React.FC<{ thisWeek: number[]; lastWeek: number[]
   const ticks = [0, step, step * 2, step * 3];
 
   return (
-    <figure className="m-0">
+    <figure className="m-0 flat:mx-auto flat:max-w-[440px]">
       {/* Légende (2 séries) */}
       <div className="mb-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] font-bold text-slate-700 dark:text-slate-200">
         <span className="inline-flex items-center gap-1.5"><span className="h-[3px] w-4 rounded-full" style={{ backgroundColor: color }} />Cette semaine</span>
@@ -191,7 +191,7 @@ export const SubjectStatsView: React.FC<{ card: SubjectCardModel; xp: number; xp
     : diff > 0 ? `${formatXp(diff)} de plus que la semaine dernière` : diff < 0 ? `${formatXp(-diff)} de moins que la semaine dernière` : 'Autant que la semaine dernière';
 
   return (
-    <div>
+    <div className="duo:mx-auto duo:max-w-3xl">
       <BackButton label={backLabel} onClick={onBack} />
       <header className="mb-3 px-1">
         <div className="min-w-0">
@@ -261,7 +261,8 @@ export const AllSubjectsStatsView: React.FC<{
       {onBack && <BackButton label="Matières" onClick={onBack} />}
       <header className="mb-3 flex items-end justify-between gap-3 px-1">
         <div>
-          <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">Mes statistiques</h1>
+          {/* Ordinateur et téléphone couché : le titre est déjà dans la barre du haut (page Statistiques du menu) */}
+          <h1 className={`text-[22px] font-bold tracking-tight text-slate-900 dark:text-white ${onBack ? '' : 'duo:hidden'}`}>Mes statistiques</h1>
           <p className="text-[13px] text-slate-600 dark:text-slate-400">XP gagnés dans chaque matière</p>
         </div>
         <div role="tablist" aria-label="Période" className="flex shrink-0 rounded-lg border border-slate-200 bg-slate-100 p-1 dark:border-slate-800 dark:bg-slate-800/70">
@@ -280,7 +281,8 @@ export const AllSubjectsStatsView: React.FC<{
         </div>
       </header>
 
-      <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+      <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 duo:grid duo:grid-cols-2 flat:gap-5 duo:rounded-[22px] lg:gap-8 lg:p-6">
+        <div>
         <p className="text-[13.5px] text-slate-700 dark:text-slate-300">
           Total : <span className="font-bold tabular-nums text-slate-900 dark:text-white">{formatXp(total)}</span>
         </p>
@@ -297,8 +299,10 @@ export const AllSubjectsStatsView: React.FC<{
             Importe ton emploi du temps (onglet EDT) : la figure montrera toutes tes matières, même celles pas encore travaillées.
           </p>
         )}
+        </div>
         {/* Détail (et vue lisible sans la figure) */}
-        <ul className="mt-3 divide-y divide-slate-100 dark:divide-slate-800">
+        <div>
+        <ul className="mt-3 divide-y divide-slate-100 dark:divide-slate-800 duo:mt-0">
           {ranked.map((r) => (
             <li key={r.key}>
               <button type="button" onClick={() => onOpenSubject(r.key)} className="group flex w-full items-center gap-2.5 px-1 py-2 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer">
@@ -311,6 +315,7 @@ export const AllSubjectsStatsView: React.FC<{
           ))}
         </ul>
         {ranked.length > 0 && <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Touche une matière pour voir sa courbe de la semaine.</p>}
+        </div>
       </section>
     </div>
   );
@@ -340,9 +345,9 @@ export const StatsPageV2: React.FC<{
   const box = 'mx-auto mt-10 max-w-sm rounded-2xl border border-slate-200 bg-white p-6 text-center text-[13.5px] font-semibold text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400';
   if (!grade) return <p className={box}>Indique ta classe dans ton profil pour voir tes statistiques.</p>;
   if (failed) return <p className={box}>Connexion trop faible : reviens ici dans un instant.</p>;
-  if (!cards) return <div className="mx-auto h-[420px] w-full max-w-xl animate-pulse rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" aria-busy="true" />;
+  if (!cards) return <div className="mx-auto h-[420px] w-full max-w-xl duo:max-w-none animate-pulse rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" aria-busy="true" />;
   return (
-    <div className="mx-auto w-full max-w-xl pb-28">
+    <div className="mx-auto w-full max-w-xl pb-28 duo:max-w-none duo:pb-4">
       {card ? (
         <SubjectStatsView card={card} xp={xpBySubject?.[card.key] || 0} xpDays={xpDays} backLabel="Statistiques" onBack={() => setKey(null)} />
       ) : (

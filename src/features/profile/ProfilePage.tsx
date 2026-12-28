@@ -7,6 +7,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, BarChart3, Camera, Check, ChevronRight, Copy, CreditCard, Moon, Search, Settings, Settings2, Shield, Sun, Trophy, UserCheck, UserPlus, Users, X } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
+import { useScreenShape } from '../../lib/useScreenShape';
 import { resizeImageToAvatar } from '../../lib/avatar';
 import { ProfilePhoto } from './ProfilePhoto';
 import { AvatarFrameWrapper } from '../../components/konan-holiday-event/AvatarFrameWrapper';
@@ -96,9 +97,12 @@ const ProfileHero: React.FC<{
   closeIcon?: 'x' | 'back';
   onSettings?: () => void;
   onChangePhoto?: (dataUrl: string) => void;
-}> = ({ name, photo, equippedFrame = null, title = null, background = null, konanId, classLabel, online, stats, onClose, closeIcon = 'x', onSettings, onChangePhoto }) => {
+  /** Ordinateur et téléphone couché : carte à gauche de la page, sans croix (le menu de gauche reste là). */
+  asCard?: boolean;
+}> = ({ name, photo, equippedFrame = null, title = null, background = null, konanId, classLabel, online, stats, onClose, closeIcon = 'x', onSettings, onChangePhoto, asCard = false }) => {
   const [copied, setCopied] = useState(false);
   const [photoMsg, setPhotoMsg] = useState('');
+  const photoSize = useScreenShape() === 'flat' && asCard ? 72 : 104;
   const [busy, setBusy] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
   const pickPhoto = async (file?: File | null) => {
@@ -134,7 +138,7 @@ const ProfileHero: React.FC<{
   };
   return (
     <>
-      <div className="relative border-b border-slate-200 bg-white px-4 pb-5 pt-[max(0.75rem,env(safe-area-inset-top))] dark:border-white/[0.08] dark:bg-[#0B1120]">
+      <div className={`relative border-b border-slate-200 bg-white px-4 pb-5 pt-[max(0.75rem,env(safe-area-inset-top))] dark:border-white/[0.08] dark:bg-[#0B1120] ${asCard ? 'duo:overflow-hidden duo:rounded-[22px] duo:border flat:pb-3' : ''}`}>
         {/* Fond de profil (Événement Fêtes) : derrière la barre du haut et la photo, fondu vers la page en bas */}
         {background && (
           <div className="pointer-events-none absolute inset-x-0 top-0 h-[calc(200px+env(safe-area-inset-top))] overflow-hidden">
@@ -142,7 +146,7 @@ const ProfileHero: React.FC<{
             <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-b from-transparent to-white dark:to-[#0B1120]" />
           </div>
         )}
-        <div className="relative flex items-center justify-between">
+        <div className={`relative flex items-center justify-between ${asCard ? 'duo:absolute duo:right-3 duo:top-3 duo:z-10 duo:[&>:not(:last-child)]:hidden' : ''}`}>
           <button type="button" onClick={onClose} aria-label={closeIcon === 'x' ? 'Fermer' : 'Retour'} className={`flex h-10 w-10 items-center justify-center rounded-xl cursor-pointer ${background ? 'bg-white/85 text-slate-700 shadow-sm hover:bg-white dark:bg-slate-900/75 dark:text-slate-100' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'}`}>
             {closeIcon === 'x' ? <X className="h-6 w-6" strokeWidth={2.2} /> : <ArrowLeft className="h-6 w-6" strokeWidth={2.2} />}
           </button>
@@ -153,10 +157,10 @@ const ProfileHero: React.FC<{
             </button>
           ) : <span className="w-10" />}
         </div>
-        <div className="relative mt-3 flex flex-col items-center text-center">
+        <div className={`relative mt-3 flex flex-col items-center text-center ${asCard ? 'flat:mt-0' : ''}`}>
           <span className="relative">
-            <AvatarFrameWrapper frameId={equippedFrame} size={104}>
-              <ProfilePhoto name={name} src={photo} size={104} />
+            <AvatarFrameWrapper frameId={equippedFrame} size={photoSize}>
+              <ProfilePhoto name={name} src={photo} size={photoSize} />
             </AvatarFrameWrapper>
             {online && <span aria-label="En ligne" title="En ligne" className="absolute bottom-1.5 right-1.5 z-20 h-5 w-5 rounded-full border-[3px] border-white bg-emerald-500 dark:border-[#0B1120]" />}
           </span>
@@ -194,7 +198,7 @@ const ProfileHero: React.FC<{
         </div>
       </div>
       {stats && (
-        <div className="flex gap-2.5 px-4 pt-4">
+        <div className={`flex gap-2.5 px-4 pt-4 ${asCard ? 'duo:px-0 flat:gap-1.5 flat:pt-2.5' : ''}`}>
           {stats.map((s) => <DuoStat key={s.label} value={s.value} label={s.label} />)}
         </div>
       )}
@@ -572,11 +576,15 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
   };
 
   return (
-    <div className={`fixed inset-0 z-[80] overflow-y-auto ${screen === 'menu' ? 'bg-white dark:bg-[#0B1120]' : 'bg-slate-50 dark:bg-[#0A0F1C]'}`}>
+    <div className={`fixed inset-y-0 right-0 left-[var(--k-side)] z-[80] overflow-y-auto ${screen === 'menu' ? 'bg-white dark:bg-[#0B1120] duo:bg-[#F7F9FC] dark:duo:bg-[#0A0F1C]' : 'bg-slate-50 dark:bg-[#0A0F1C]'}`}>
+      {/* Ordinateur et téléphone couché (fondateur 2026-12-28) : ma carte à gauche, le reste à droite */}
+      {screen === 'menu' && <h1 className="hidden px-8 pb-3 pt-7 font-display text-[27px] font-black leading-tight text-slate-900 dark:text-white lg:block">Profil</h1>}
+      <div className={screen === 'menu' ? 'duo:grid duo:grid-cols-[minmax(250px,34%)_minmax(0,1fr)] duo:items-start flat:gap-3 flat:p-3 lg:max-w-6xl lg:gap-6 lg:px-8 lg:pt-1' : ''}>
       {/* Mon profil, comme Duolingo : bandeau avec mon personnage, ID et classe, Classe · Amis · XP */}
       {screen === 'menu' && (
-        <div className="mx-auto max-w-xl">
+        <div className="mx-auto w-full max-w-xl duo:max-w-none">
           <ProfileHero
+            asCard
             name={name}
             photo={photo}
             equippedFrame={equippedFrame}
@@ -589,9 +597,16 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
             onSettings={onOpenSettings}
             onChangePhoto={onChangePhoto}
           />
+          <div className="flex gap-3 px-5 pt-5 duo:px-0 duo:pt-4 flat:gap-2 flat:pt-2.5">
+            <button type="button" onClick={() => setScreen('friends')} className={`${raisedButton} h-12 flex-1 text-[15px]`}>
+              <UserPlus className="h-5 w-5" /> Ajouter des amis
+              {incomingCount > 0 && <span className="rounded-full bg-red-600 px-2 py-0.5 text-[11px] font-semibold text-white">{incomingCount}</span>}
+            </button>
+            <KonanIdCopySquare id={konanId} />
+          </div>
         </div>
       )}
-      <div className={`max-w-xl mx-auto px-4 pb-24 space-y-5 ${screen === 'menu' ? 'pt-5' : 'pt-4'}`}>
+      <div className={`w-full max-w-xl mx-auto px-4 pb-24 space-y-5 ${screen === 'menu' ? 'pt-5 duo:max-w-none flat:space-y-3 duo:px-0 duo:pb-6 duo:pt-0 lg:space-y-4' : 'pt-4 duo:max-w-3xl duo:pb-6'}`}>
         {/* Barre du haut (écrans Amis et Confidentialité) */}
         {screen !== 'menu' && (
           <div className="flex items-center justify-between">
@@ -605,13 +620,6 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
 
         {screen === 'menu' && (
           <>
-            <div className="flex gap-3 px-1">
-              <button type="button" onClick={() => setScreen('friends')} className={`${raisedButton} h-12 flex-1 text-[15px]`}>
-                <UserPlus className="h-5 w-5" /> Ajouter des amis
-                {incomingCount > 0 && <span className="rounded-full bg-red-600 px-2 py-0.5 text-[11px] font-semibold text-white">{incomingCount}</span>}
-              </button>
-              <KonanIdCopySquare id={konanId} />
-            </div>
             {props.parentCard && <div id="parent-positivity-card">{props.parentCard}</div>}
             {ownedCosmetics.length > 0 && onEquipCosmetic && (
               <div className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] space-y-3">
@@ -851,6 +859,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
             </button>
           </div>
         )}
+      </div>
       </div>
 
       {openCard && <PublicProfileSheet konanId={openCard} onClose={() => setOpenCard(null)} onChanged={changed} />}

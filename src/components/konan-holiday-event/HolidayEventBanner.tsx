@@ -11,8 +11,10 @@ export const HolidayEventBanner: React.FC<{
   /** Une récompense attend (cadeau du jour, quête finie, cadre à prendre) */
   ready: boolean;
   onOpen: () => void;
-}> = ({ label, ready, onOpen }) => (
-  <div className="keep-dark mx-auto mb-3 w-full max-w-xl">
+  /** Place du bandeau (par défaut : centré en haut de la page) */
+  className?: string;
+}> = ({ label, ready, onOpen, className = 'mx-auto mb-3 max-w-xl' }) => (
+  <div className={`keep-dark w-full ${className}`}>
     <button
       type="button"
       onClick={onOpen}

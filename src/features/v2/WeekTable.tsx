@@ -25,10 +25,13 @@ import { addDays } from '../../lib/studyOrganizer';
 import { holidayOn } from '../../lib/schoolCalendar';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { toMinutes } from '../../lib/timetableLayout';
+import { useScreenShape } from '../../lib/useScreenShape';
 
 const DAY_SHORT = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 const DAY_LONG = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+/** Hauteur d'une heure ; sur ordinateur les cases sont plus grandes et portent le nom entier de la matière */
 const PX_PER_HOUR = 34;
+const PX_PER_HOUR_WIDE = 56;
 /** Hauteur d'une plage d'heures vides repliée */
 const FOLD_PX = 26;
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -52,6 +55,24 @@ function shortName(name: string): string {
     case 'eps': return 'EPS';
     case 'langue': return `${name.trim().slice(0, 4)}.`;
     default: return name.trim().split(/\s+/)[0].slice(0, 7);
+  }
+}
+
+/** Mot trop long pour la case (« Algorithmique ») : coupure permise après une syllabe, avec un tiret. */
+function softBreaks(name: string): string {
+  return name.replace(/[a-zà-ÿ]{12,}/gi, (word) => word.replace(/([aeiouyà-ÿ])(?=(?:[bcdfgklmnpqrstvz]|[cpt]h|[bcdfgpt][lr]|thm)[aeiouyà-ÿ]{1,2}[a-zà-ÿ])/gi, '$1\u00AD'));
+}
+/** Nom dans une grande case (ordinateur) : « Physique-Chimie », « Français », « SVT »… */
+function wideName(name: string): string {
+  switch (subjectFamily(name)) {
+    case 'maths': return 'Maths';
+    case 'pc': return /chimie/i.test(name) && !/phys/i.test(name) ? 'Chimie' : /chimie/i.test(name) ? 'Physique-Chimie' : 'Physique';
+    case 'svt': return 'SVT';
+    case 'francais': return 'Français';
+    case 'philo': return 'Philosophie';
+    case 'hg': return /edhc|civi/i.test(name) ? 'EDHC' : 'Histoire-Géo';
+    case 'eps': return 'EPS';
+    default: return softBreaks(name.trim());
   }
 }
 
@@ -101,6 +122,10 @@ export const WeekTable: React.FC<{
   homeworkDays: Set<number>;
 }> = ({ userId, grade, subjects, classSlots, cards, plan, today, weekStart, selected, onSelect, homeworkDays }) => {
   const tick = useTick();
+  const shape = useScreenShape();
+  const wide = shape === 'wide';
+  const hourPx = wide ? PX_PER_HOUR_WIDE : PX_PER_HOUR;
+  const gutter = wide ? 44 : 30;
   const todayIdx = (new Date(`${today}T12:00:00`).getDay() + 6) % 7;
   const subjectById = useMemo(() => new Map(subjects.map((s) => [s.id, s])), [subjects]);
   const showSunday = classSlots.some((c) => c.dayOfWeek === 6);
@@ -175,13 +200,13 @@ export const WeekTable: React.FC<{
         top += FOLD_PX;
         h = k;
       } else {
-        pieces.push({ start: h * 60, end: (h + 1) * 60, top, height: PX_PER_HOUR, folded: false });
-        top += PX_PER_HOUR;
+        pieces.push({ start: h * 60, end: (h + 1) * 60, top, height: hourPx, folded: false });
+        top += hourPx;
         h += 1;
       }
     }
     return { pieces, height: top };
-  }, [range, classSlots, evenings]);
+  }, [range, classSlots, evenings, hourPx]);
 
   if (!range || !axis) return null;
   const y = (m: number) => {
@@ -193,7 +218,7 @@ export const WeekTable: React.FC<{
   const dateOf = (d: number) => Number(addDays(weekStart, d).slice(8));
 
   return (
-    <section className="overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" aria-label="Ta semaine : cours et révisions avec KONAN">
+    <section className="overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 duo:rounded-[22px]" aria-label="Ta semaine : cours et révisions avec KONAN">
       <div className="flex items-baseline justify-between gap-3 px-4 pt-3.5">
         <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">Ta semaine</h2>
         {plan && <span className="text-[12.5px] text-slate-600 dark:text-slate-400">Risque validé {plan.score} %</span>}
@@ -208,7 +233,7 @@ export const WeekTable: React.FC<{
 
       <div className="px-2 pb-3">
         {/* En-têtes des jours : toucher = choisir le jour */}
-        <div className="grid" style={{ gridTemplateColumns: `30px repeat(${days.length}, minmax(0, 1fr))` }}>
+        <div className="grid" style={{ gridTemplateColumns: `${gutter}px repeat(${days.length}, minmax(0, 1fr))` }}>
           <span />
           {days.map((d) => {
             const on = d === selected;
@@ -220,29 +245,29 @@ export const WeekTable: React.FC<{
                 onClick={() => onSelect(d)}
                 aria-pressed={on}
                 aria-label={`${cap(DAY_LONG[d])} ${dateOf(d)}${isToday ? ' (aujourd’hui)' : ''}${homeworkDays.has(d) ? ', devoir' : ''}`}
-                className={`relative mx-0.5 flex min-h-[44px] flex-col items-center justify-center rounded-lg transition-colors cursor-pointer ${on ? 'bg-blue-600 text-white' : isToday ? 'bg-blue-50 text-blue-700 dark:bg-blue-950/40 dark:text-blue-300' : 'text-slate-700 hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-800'}`}
+                className={`relative mx-0.5 flex min-h-[44px] flex-col items-center justify-center rounded-lg transition-colors cursor-pointer lg:mx-1 lg:min-h-[54px] lg:rounded-xl ${on ? 'bg-blue-600 text-white' : isToday ? 'bg-blue-50 text-blue-700 dark:bg-blue-950/40 dark:text-blue-300' : 'text-slate-700 hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-800'}`}
               >
                 {homeworkDays.has(d) && <span aria-hidden="true" className={`absolute right-1 top-1 h-1.5 w-1.5 rounded-full ${on ? 'bg-white' : 'bg-amber-500'}`} />}
-                <span className="text-[11.5px] font-semibold">{DAY_SHORT[d]}</span>
-                <span className={`text-[11px] tabular-nums ${on ? 'text-blue-100' : 'text-slate-500 dark:text-slate-400'}`}>{dateOf(d)}</span>
+                <span className="text-[11.5px] font-semibold lg:text-[14.5px]">{DAY_SHORT[d]}</span>
+                <span className={`text-[11px] tabular-nums lg:text-[13.5px] ${on ? 'text-blue-100' : 'text-slate-500 dark:text-slate-400'}`}>{dateOf(d)}</span>
               </button>
             );
           })}
         </div>
 
         {/* Grille horaire */}
-        <div className="relative mt-1.5 grid" style={{ gridTemplateColumns: `30px repeat(${days.length}, minmax(0, 1fr))`, height }} aria-hidden="true">
+        <div className="relative mt-1.5 grid" style={{ gridTemplateColumns: `${gutter}px repeat(${days.length}, minmax(0, 1fr))`, height }} aria-hidden="true">
           {/* Lignes des heures ; bandes repliées (heures sans rien) */}
           {axis.pieces.map((p) => (
             <React.Fragment key={p.start}>
               <div className="pointer-events-none absolute inset-x-0" style={{ top: p.top }}>
-                <div className="ml-[30px] border-t border-slate-100 dark:border-slate-800" />
-                <span className="absolute -top-[7px] left-0 w-[26px] text-right text-[10px] tabular-nums text-slate-400 dark:text-slate-500">{p.start / 60}h</span>
+                <div className="border-t border-slate-100 dark:border-slate-800" style={{ marginLeft: gutter }} />
+                <span className="absolute -top-[7px] left-0 w-[26px] text-right text-[10px] tabular-nums text-slate-400 dark:text-slate-500 lg:-top-[9px] lg:w-[36px] lg:text-[12.5px] lg:text-slate-500 lg:dark:text-slate-400">{p.start / 60}h</span>
               </div>
               {p.folded && (
                 <div
-                  className="pointer-events-none absolute left-[30px] right-0 flex items-center justify-center rounded-md bg-slate-50 text-[10px] text-slate-400 dark:bg-slate-800/40 dark:text-slate-500"
-                  style={{ top: p.top + 3, height: p.height - 6, backgroundImage: 'repeating-linear-gradient(135deg, transparent 0 6px, rgba(148,163,184,0.14) 6px 8px)' }}
+                  className="pointer-events-none absolute right-0 flex items-center justify-center rounded-md bg-slate-50 text-[10px] lg:text-[12px] text-slate-400 dark:bg-slate-800/40 dark:text-slate-500"
+                  style={{ left: gutter, top: p.top + 3, height: p.height - 6, backgroundImage: 'repeating-linear-gradient(135deg, transparent 0 6px, rgba(148,163,184,0.14) 6px 8px)' }}
                 >
                   {p.start / 60} h – {p.end / 60} h
                 </div>
@@ -250,8 +275,8 @@ export const WeekTable: React.FC<{
             </React.Fragment>
           ))}
           <div className="pointer-events-none absolute inset-x-0" style={{ top: height }}>
-            <div className="ml-[30px] border-t border-slate-100 dark:border-slate-800" />
-            <span className="absolute -top-[7px] left-0 w-[26px] text-right text-[10px] tabular-nums text-slate-400 dark:text-slate-500">{range.to / 60}h</span>
+            <div className="border-t border-slate-100 dark:border-slate-800" style={{ marginLeft: gutter }} />
+            <span className="absolute -top-[7px] left-0 w-[26px] text-right text-[10px] tabular-nums text-slate-400 dark:text-slate-500 lg:-top-[9px] lg:w-[36px] lg:text-[12.5px] lg:text-slate-500 lg:dark:text-slate-400">{range.to / 60}h</span>
           </div>
           <span />
           {days.map((d) => {
@@ -260,7 +285,7 @@ export const WeekTable: React.FC<{
               <div
                 key={d}
                 onClick={() => onSelect(d)}
-                className={`relative mx-0.5 cursor-pointer rounded-md ${d === selected ? 'bg-blue-50/70 dark:bg-blue-950/20' : ''}`}
+                className={`relative mx-0.5 cursor-pointer rounded-md lg:mx-1 ${d === selected ? 'bg-blue-50/70 dark:bg-blue-950/20' : ''}`}
               >
                 {/* Cours (pâles pendant les vacances : la semaine habituelle reste visible et modifiable) */}
                 {classSlots.filter((c) => c.dayOfWeek === d).map((c, i) => {
@@ -270,20 +295,22 @@ export const WeekTable: React.FC<{
                   const subject = subjectById.get(c.subjectId);
                   const color = subject?.color || '#64748B';
                   const h = y(e) - y(s);
+                  // Vacances : cases pâles ; sur ordinateur et téléphone couché, chaque matière garde sa couleur (fondateur 2026-12-28)
+                  const off = shape === 'tall' && Boolean(holidayOn(addDays(weekStart, d)));
                   return (
                     <div
                       key={c.id}
-                      className={`kb-screen absolute inset-x-0 overflow-hidden rounded-[5px] border-l-[3px] px-1 py-0.5 ${holidayOn(addDays(weekStart, d)) ? 'grayscale' : ''}`}
-                      style={{ top: y(s) + 1, height: Math.max(12, h - 2), borderColor: color, background: `${color}${holidayOn(addDays(weekStart, d)) ? '12' : '26'}`, animationDelay: `${Math.min(400, i * 40)}ms` }}
+                      className={`kb-screen absolute inset-x-0 overflow-hidden rounded-[5px] border-l-[3px] px-1 py-0.5 lg:rounded-xl lg:border-l-[5px] lg:pl-2 lg:pr-1 lg:py-1.5 ${off ? 'grayscale' : ''}`}
+                      style={{ top: y(s) + 1, height: Math.max(12, h - 2), borderColor: color, background: `${color}${off ? '12' : wide ? '2E' : '26'}`, animationDelay: `${Math.min(400, i * 40)}ms` }}
                     >
-                      <span className="block truncate text-[10px] font-semibold leading-tight text-slate-900 dark:text-white">{shortName(subject?.name || 'Cours')}</span>
-                      {h >= 34 && <span className="block truncate text-[9.5px] leading-tight text-slate-600 dark:text-slate-300">{formatClock(s)}</span>}
+                      <span className="block truncate text-[10px] font-semibold leading-tight text-slate-900 dark:text-white lg:line-clamp-2 lg:whitespace-normal lg:font-display lg:text-[14.5px] lg:font-extrabold">{(wide ? wideName : shortName)(subject?.name || 'Cours')}</span>
+                      {h >= 34 && <span className="block truncate text-[9.5px] leading-tight text-slate-600 dark:text-slate-300 lg:mt-0.5 lg:text-[12.5px]">{formatClock(s)}</span>}
                     </div>
                   );
                 })}
                 {/* Séance KONAN du soir */}
                 {evening && (
-                  <EveningBlock evening={evening} pauseStyle={plan!.pauseStyle} top={y(evening.start)} pxPerMin={PX_PER_HOUR / 60} />
+                  <EveningBlock evening={evening} pauseStyle={plan!.pauseStyle} top={y(evening.start)} pxPerMin={hourPx / 60} />
                 )}
                 {/* Heure actuelle */}
                 {d === todayIdx && nowMin >= range.from && nowMin <= range.to && (

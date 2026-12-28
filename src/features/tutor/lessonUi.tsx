@@ -34,7 +34,7 @@ export const KonanSays: React.FC<{
     <span className="shrink-0 -mb-1">
       <KonanMascot pose={pose} size={size} react={react} reactKey={reactKey} />
     </span>
-    <div className="relative mb-3 min-w-0 flex-1 rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 shadow-[0_4px_14px_rgba(37,99,235,0.08)] dark:border-white/10 dark:bg-slate-900">
+    <div className="relative mb-3 min-w-0 flex-1 rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 flat:mb-1 flat:px-3 flat:py-2 shadow-[0_4px_14px_rgba(37,99,235,0.08)] dark:border-white/10 dark:bg-slate-900">
       <span
         aria-hidden="true"
         className="absolute -left-[9px] bottom-4 h-4 w-4 rotate-45 border-b-2 border-l-2 border-slate-200 bg-white dark:border-white/10 dark:bg-slate-900"

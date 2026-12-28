@@ -80,6 +80,7 @@ import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../co
 import { MatchPairsExercise } from './MatchPairsExercise';
 import { AskCommunityButton } from '../community/AskCommunity';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
+import { useScreenShape } from '../../lib/useScreenShape';
 import { FullscreenReturnIcon, KonanSays, LessonFlame, LessonLoading, LessonStreakLine } from './lessonUi';
 import { chapterCrumb, cleanChapterTitle, subjectCrumb } from './lessonCrumbs';
 import { deLabel } from '../../lib/frenchText';
@@ -845,6 +846,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // KONAN réagit au comportement de l'élève pendant les questions
   const questionPhase = phase === 'learning' || phase === 'catchup' || phase === 'warmup';
   const coach = useKonanCoach(questionPhase);
+  const screenShape = useScreenShape();
   const { questionShown } = coach;
   useEffect(() => {
     if (questionPhase && activeExercise) questionShown();
@@ -2099,10 +2101,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     ];
 
     return (
-      <div className="k-stagger max-w-2xl mx-auto py-3 sm:py-8 px-4 space-y-5 text-left">
+      <div className="k-stagger max-w-2xl mx-auto py-3 sm:py-8 px-4 space-y-5 text-left duo:grid duo:max-w-5xl duo:grid-cols-2 duo:content-start duo:items-start duo:gap-x-6 duo:gap-y-4 duo:space-y-0 flat:py-2 flat:pl-[max(1rem,env(safe-area-inset-left))]">
         {quitConfirm}
         {/* Design « aube » (lot 2) : fermer, matière et chapitre sur la même ligne (le X ne chevauche plus le texte) */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 duo:col-span-2">
           {quitButton}
           <span className="min-w-0 flex-1 text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
             {subjectCrumb(subjectTitle, subCategoryLabel)} · Ch. {currentItem.chapterOrder}
@@ -2114,14 +2116,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
         {/* Reprise : la séance précédente de ce volet s'était arrêtée au milieu de cette mini-leçon */}
         {resumeRef.current && resumeRef.current.pointId === currentPoint.id && (
-          <div className="px-4 py-3 rounded-lg bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800/60 text-[14px] text-slate-900 dark:text-slate-100">
+          <div className="px-4 py-3 rounded-lg bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800/60 text-[14px] text-slate-900 dark:text-slate-100 duo:col-span-2">
             Tu reprends là où tu t’étais arrêté : étape {Math.min(resumeRef.current.exerciseIndex + 1, numQuestions)} sur {numQuestions}.
           </div>
         )}
 
         {/* Pomodoro / Time Blocking : la règle du jeu en une ligne */}
         {workLimitSec && activeItemIndex === 0 && (
-          <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed">
+          <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed duo:col-span-2">
             <strong>{isTimeBlocking ? 'Séance Time Blocking :' : 'Séance Pomodoro :'}</strong>{' '}
             {pomo && pomo.breaksAtWorkMinutes.length > 0
               ? <>{pomo.breaksAtWorkMinutes.length + 1} blocs de travail (25 min au plus) séparés par {POMODORO_BREAK_MIN} minutes de pause, soit {pomo.workMinutes} minutes de vrai travail, puis {POMODORO_PAUSE_SEC / 60} minutes de pause à la fin.</>
@@ -2133,13 +2135,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
         {/* Feynman : la règle du jeu en une ligne */}
         {isFeynman && activeItemIndex === 0 && (
-          <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed">
+          <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed duo:col-span-2">
             <strong>Séance Feynman :</strong> à la fin de chaque leçon, tu l’expliques avec tes mots, à l’oral ou par écrit. KONE, le meilleur ami de KONAN, te dit si c’est juste, clair et simple.
           </div>
         )}
 
 
-        {/* Titres */}
+        {/* Titres (ordinateur et téléphone couché : à gauche avec KONAN ; les objectifs et le bouton à droite) */}
+        <div className="space-y-5 flat:space-y-3">
         <div className="space-y-2">
           <button
             type="button"
@@ -2153,13 +2156,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <p className="k-label">
             Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter}
           </p>
-          <h1 className="font-display text-[27px] sm:text-[32px] font-black text-slate-900 dark:text-white tracking-tight leading-[1.12]">
+          <h1 className="font-display text-[27px] sm:text-[32px] flat:text-[22px] font-black text-slate-900 dark:text-white tracking-tight leading-[1.12]">
             <MathRenderer text={currentPoint.title} />
           </h1>
         </div>
 
         {/* KONAN accueille l'élève : c'est lui qui explique la leçon (fondateur 2026-12-14) */}
-        <KonanSays pose={activeItemIndex === 0 && !currentItem.isReview ? 'wave' : 'explain'} size={92}>
+        <KonanSays pose={activeItemIndex === 0 && !currentItem.isReview ? 'wave' : 'explain'} size={screenShape === 'flat' ? 64 : 92}>
           <p className="text-[15px] font-semibold leading-snug text-slate-900 dark:text-white">
             {/* Fondateur 2026-12-14 : plus aucun nom de méthode (« Rappel actif »…), des phrases simples */}
             {currentItem.isReview
@@ -2177,8 +2180,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           </p>
         )}
 
+        </div>
+
         {/* Objectifs clés */}
-        <div className="k-card p-5 space-y-3.5">
+        <div className="space-y-5 flat:space-y-3">
+        <div className="k-card p-5 space-y-3.5 flat:space-y-2.5 flat:p-3.5">
           <h2 className="k-label">
             Objectifs de la leçon
           </h2>
@@ -2194,7 +2200,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         </div>
 
         {/* Bouton d'action rebondissant */}
-        <div className="pt-2">
+        <div className="pt-2 duo:pt-0 flat:min-h-14">
           <button
             type="button"
             onClick={() => {
@@ -2206,11 +2212,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
               })();
             }}
-            className="k-btn"
+            className="k-btn flat:fixed flat:bottom-2.5 flat:right-[max(1rem,env(safe-area-inset-right))] flat:z-10 flat:!w-[calc(50vw-2.6rem)]"
           >
             <span>Commencer la leçon</span>
             <ArrowRight className="w-5 h-5" aria-hidden="true" />
           </button>
+        </div>
         </div>
       </div>
     );
@@ -2300,8 +2307,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     );
   }
 
+  // Ordinateur et téléphone couché (fondateur 2026-12-28) : deux colonnes. Avec la fiche : la fiche à gauche, la
+  // question et ses réponses à droite. Sans fiche (de mémoire, Histoire-Géo) : la question à gauche, les réponses à
+  // droite ; la fiche qui revient après une erreur se met alors sous la question, rien ne change de place.
+  const sideBySide = retrievalMode || isHistoireGeo;
+
   return (
-    <div className="max-w-2xl mx-auto py-3 sm:py-6 px-4 sm:px-6 space-y-4">
+    <div className={`max-w-2xl mx-auto py-3 sm:py-6 px-4 sm:px-6 space-y-4 flat:space-y-2 flat:py-2 flat:pl-[max(3.2rem,calc(env(safe-area-inset-left)+2.2rem))] flat:pr-[max(1rem,env(safe-area-inset-right))] ${questionPhase ? 'duo:max-w-6xl' : 'flat:max-w-none'}`}>
       {/* KONAN réagit (inactivité, réponses au hasard…) */}
       <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
       {kickPrompt}
@@ -2319,7 +2331,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           </span>
           <FullscreenReturnIcon />
         </div>
-        <div className="mt-3 flex items-start gap-2">
+        {/* Téléphone couché : la place est pour la question, le titre est déjà sur l'écran d'avant */}
+        <div className="mt-3 flex items-start gap-2 flat:hidden">
         <div className="min-w-0 flex-1">
           {/* Une seule ligne propre (fondateur 2026-12-26 : plus de « Intro au Management · Intro au Management · Chapitre 2 : Chapitre 2 ») */}
           <p className="line-clamp-1 text-[12px] font-semibold text-slate-500 dark:text-slate-400">
@@ -2345,7 +2358,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       {/* MODE DUOLINGO : 1 SEUL POINT DE COURS -> 1 QCM -> SUIVANT           */}
       {/* =================================================================== */}
       {questionPhase && activeExercise && activeCourseSlice && (
-        <div className="space-y-4">
+        <div className="space-y-4 duo:grid duo:grid-cols-2 duo:grid-rows-[auto_auto_1fr] duo:items-start flat:gap-x-4 duo:space-y-0 lg:gap-x-7">
+          <div className="space-y-4 empty:hidden duo:col-start-1 duo:row-start-1 duo:mb-3">
           {/* Question DE MÉMOIRE : la fiche reste cachée tant que l'élève n'a pas répondu */}
           {/* Fondateur 2026-12-26 : ton joueur et encourageant (avant : « Tu t'étais trompé ici : réessaie sans la fiche… ») */}
           {/* Deuxième chance : bandeau orange à chaque question rattrapée, fiche visible ou non */}
@@ -2386,14 +2400,17 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             </div>
           )}
 
+          </div>
+
+          <div className={`space-y-4 empty:hidden duo:col-start-1 ${sideBySide ? 'duo:row-start-3' : 'duo:row-start-2'}`}>
           {/* PARTIE 1 : LA CARTE DE COURS PROGRESSIVE (1 POINT À LA FOIS OU ÉNONCÉ D'EXERCICE) */}
           {showCourseCard && (
-          <div className={`k-card p-4 sm:p-6 space-y-4 ${
+          <div className={`k-card p-4 sm:p-6 space-y-4 flat:space-y-2.5 flat:p-3.5 ${
             activeCourseSlice.stepKind === 'piege' ? '!bg-orange-50 !border-orange-300 dark:!bg-orange-950/30 dark:!border-orange-800/70' : ''
           }`}>
             {/* KONAN explique la fiche (fondateur 2026-12-14) : sa pose suit le type d'étape */}
             <div className="flex items-end gap-3">
-            <span className="shrink-0 -mb-1 -ml-1">
+            <span className="shrink-0 -mb-1 -ml-1 flat:hidden">
               <KonanMascot
                 pose={retrievalMode ? 'explain' : activeCourseSlice.stepKind === 'exemple' ? 'encourage' : activeCourseSlice.stepKind === 'piege' ? 'whoa' : 'explain'}
                 size={60}
@@ -2410,7 +2427,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 {retrievalMode ? 'Rappel du cours' : activeCourseSlice.stepKind ? STEP_KIND_STYLE[activeCourseSlice.stepKind].label : 'Cours'}
               </p>
               {activeCourseSlice.stepTitle && (
-                <h2 className="font-display text-[20px] font-extrabold leading-snug text-slate-900 dark:text-white break-words">
+                <h2 className="font-display text-[20px] font-extrabold leading-snug text-slate-900 dark:text-white break-words flat:text-[17px]">
                   {phase !== 'warmup' ? `${activeStepIndex + 1}. ` : ''}<MathRenderer text={activeCourseSlice.stepTitle} />
                 </h2>
               )}
@@ -2487,8 +2504,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             </button>
           )}
 
+          </div>
+
           {/* PARTIE 2 (maquette « KONAN sérieux ») : la question, posée simplement, puis les réponses */}
-          <div className="space-y-4 pt-2">
+          <div className={`space-y-4 pt-2 duo:pt-0 ${sideBySide ? 'duo:contents' : 'duo:col-start-2 duo:row-start-1 duo:row-end-4'}`}>
+            <div className={`space-y-4 flat:space-y-2.5 ${sideBySide ? 'duo:col-start-1 duo:row-start-2 duo:mb-4' : ''}`}>
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="k-label">
                 {phase === 'warmup'
@@ -2520,16 +2540,19 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 d'affilée, petite mine penchée et bienveillante sur une erreur ; un mot à mi-parcours. Calme au repos. */}
             <KonanSays
               pose={!isAnswerChecked ? 'notes' : isAnswerCorrect ? (isComboCheer(correctStreak) ? 'jump' : 'done') : 'encourage'}
-              size={76}
+              size={screenShape === 'flat' ? 50 : 76}
               react={!isAnswerChecked ? null : isAnswerCorrect ? (isComboCheer(correctStreak) ? 'cheer' : 'hop') : 'nod'}
               reactKey={totalExercisesAnswered}
               cheer={phase === 'learning' && !isAnswerChecked && totalSteps >= 4 && activeStepIndex === Math.floor(totalSteps / 2) ? 'Déjà la moitié, continue !' : null}
             >
-              <p className="text-[17px] leading-relaxed font-semibold text-slate-900 dark:text-white">
+              <p className="text-[17px] leading-relaxed font-semibold text-slate-900 dark:text-white flat:text-[15.5px] flat:leading-snug">
                 {isFillWords ? 'Complète la phrase avec le bon mot.' : <MathRenderer text={activeExercise.prompt} />}
               </p>
             </KonanSays>
 
+            </div>
+
+            <div className={`space-y-4 flat:space-y-3 ${sideBySide ? 'duo:col-start-2 duo:row-start-1 duo:row-end-4' : ''}`}>
             {/* Phrase à compléter : le mot choisi se place dans le trou ; les mots proposés en étiquettes */}
             {isFillWords && (() => {
               const [before, ...rest] = activeExercise.prompt.split('___');
@@ -2633,7 +2656,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
             {/* Réponses : grosses tuiles à relief */}
             {!isMatchExercise && !isFillWords && !isTrueFalse && activeExercise.options && activeExercise.options.length > 0 && (
-              <div role="radiogroup" aria-label="Réponses" className="grid gap-2.5">
+              <div role="radiogroup" aria-label="Réponses" className="grid gap-2.5 flat:gap-2">
                 {activeExercise.options.map((opt, oIdx) => {
                   const isSelected = selectedOptionIndex === oIdx;
                   const letter = String.fromCharCode(65 + oIdx);
@@ -2664,7 +2687,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       aria-checked={isSelected}
                       disabled={isAnswerChecked}
                       onClick={() => handleSelectOption(oIdx)}
-                      className={`w-full min-h-[54px] flex items-center gap-3 px-3.5 py-3 rounded-2xl text-left text-[15.5px] cursor-pointer disabled:cursor-default select-none touch-manipulation ${tile}`}
+                      className={`w-full min-h-[54px] flex items-center gap-3 px-3.5 py-3 flat:min-h-[42px] flat:py-1 flat:text-[14.5px] rounded-2xl text-left text-[15.5px] cursor-pointer disabled:cursor-default select-none touch-manipulation ${tile}`}
                     >
                       <span className={`w-8 h-8 rounded-xl border font-display text-[14px] font-black flex items-center justify-center shrink-0 pointer-events-none ${key}`}>
                         {isRight ? <CheckCircle2 className="w-4 h-4 stroke-[2.5]" /> : letter}
@@ -2682,9 +2705,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 type="button"
                 disabled={selectedOptionIndex === null}
                 onClick={handleVerifyAnswer}
+                // Téléphone couché : dès qu'une réponse est choisie, le bouton reste visible en bas de l'écran
                 className={selectedOptionIndex !== null
-                  ? 'k-btn select-none'
-                  : 'w-full min-h-[54px] rounded-2xl font-display text-[16px] font-extrabold flex items-center justify-center select-none bg-slate-200/80 text-slate-500 dark:bg-white/[0.06] dark:text-slate-500 cursor-not-allowed'}
+                  ? 'k-btn select-none flat:fixed flat:bottom-2.5 flat:right-[max(1rem,env(safe-area-inset-right))] flat:z-10 flat:!w-[calc(50vw-2.6rem)]'
+                  : 'w-full min-h-[54px] flat:min-h-[46px] rounded-2xl font-display text-[16px] font-extrabold flex items-center justify-center select-none bg-slate-200/80 text-slate-500 dark:bg-white/[0.06] dark:text-slate-500 cursor-not-allowed'}
               >
                 {selectedOptionIndex === null
                   ? (isFillWords ? 'Choisis un mot' : 'Choisis une réponse')
@@ -2694,8 +2718,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               </button>
             )}
 
+            {!isAnswerChecked && !isMatchExercise && selectedOptionIndex !== null && <div aria-hidden="true" className="hidden h-12 flat:block" />}
+
             {/* Après la réponse : place réservée pour le bandeau du bas */}
-            {isAnswerChecked && <div aria-hidden="true" className="h-64" />}
+            {isAnswerChecked && <div aria-hidden="true" className="h-64 duo:h-40" />}
+            </div>
           </div>
 
           {/* Correction en bas de l'écran : bordure verte si juste, orange sinon ; des mots variés et encourageants */}
@@ -2721,7 +2748,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     : 'bg-[#FFF1E6] border-orange-300 dark:bg-[#2E1708] dark:border-orange-500/40'
                 }`}
               >
-                <div className="max-w-2xl mx-auto px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] space-y-3">
+                <div className="max-w-2xl mx-auto px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] space-y-3 duo:grid duo:max-w-6xl duo:grid-cols-[minmax(0,1fr)_minmax(210px,300px)] duo:items-center duo:gap-x-6 duo:space-y-0 flat:pb-[max(0.6rem,env(safe-area-inset-bottom))] flat:pt-2">
                   <div className="flex items-center gap-2.5">
                     <span className="relative shrink-0">
                       <span data-kfx-check="" className={`k-pop flex h-9 w-9 items-center justify-center rounded-full text-white ${isAnswerCorrect ? (correctStreak >= COMBO_MIN ? 'bg-amber-500' : 'bg-emerald-600') : 'bg-orange-500'}`} aria-hidden="true">
@@ -2749,7 +2776,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       </span>
                     )}
                   </div>
-                  <div className={`text-[14px] leading-relaxed max-h-44 overflow-y-auto ${isAnswerCorrect ? 'text-emerald-950 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
+                  <div className={`text-[14px] leading-relaxed max-h-44 overflow-y-auto duo:col-start-1 duo:row-start-2 duo:mt-2 lg:text-[15px] flat:mt-1 flat:max-h-[30vh] flat:leading-snug ${isAnswerCorrect ? 'text-emerald-950 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
                     {fixedMatch && (
                       <p className="font-semibold mb-1">
                         {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier. Tu t’es corrigé, la question est faite.
@@ -2763,7 +2790,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   <button
                     type="button"
                     onClick={handleContinueAfterFeedback}
-                    className={`k-btn select-none ${isAnswerCorrect ? 'k-btn-green' : 'k-btn-orange'}`}
+                    className={`k-btn select-none duo:col-start-2 duo:row-start-1 duo:row-end-3 ${isAnswerCorrect ? 'k-btn-green' : 'k-btn-orange'}`}
                   >
                     {label}
                   </button>
@@ -2849,7 +2876,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           // Design « aube » (lot 2, 2026-12-14) : le moment « film » de la fin de leçon, la flamme bleue s'allume
           // Fondateur 2026-12-25 : d'abord la bougie s'allume (éclat, rayons, vibration), ENSUITE le bilan apparaît
           // et ses chiffres montent (premier coup, XP, erreurs), le téléphone vibrant pendant le comptage.
-          <div className="k-stagger space-y-5 pt-2">
+          <div className="k-stagger space-y-5 pt-2 flat:grid flat:grid-cols-[170px_minmax(0,1fr)] flat:items-start flat:gap-x-4 flat:space-y-0 flat:pt-0">
             <LessonFxStyles />
             <div className="space-y-3 text-center">
               <div className="relative">
@@ -2858,16 +2885,16 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               </div>
               <Reveal afterMs={CANDLE_IGNITE_MS + 50}><LessonStreakLine uid={userId} /></Reveal>
             </div>
-            <Reveal afterMs={RESULTS_AFTER_MS} className="k-stagger space-y-5">
-            <div className="space-y-3 text-center">
+            <Reveal afterMs={RESULTS_AFTER_MS} className="k-stagger space-y-5 flat:space-y-3">
+            <div className="space-y-3 text-center flat:space-y-1">
               <p className="flex items-center justify-center gap-1.5 text-[12px] font-black uppercase tracking-[0.09em] text-emerald-700 dark:text-emerald-300">
                 <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                 Leçon terminée{items.length > 1 ? ` · ${activeItemIndex + 1} sur ${items.length} de la séance` : ''}
               </p>
-              <h2 className="font-display text-[25px] font-black leading-tight text-slate-900 dark:text-white">
+              <h2 className="font-display text-[25px] font-black leading-tight text-slate-900 dark:text-white flat:text-[19px]">
                 <MathRenderer text={currentPoint?.title || ''} />
               </h2>
-              <p className="text-[14px] text-slate-600 dark:text-slate-300">
+              <p className="text-[14px] text-slate-600 dark:text-slate-300 flat:hidden">
                 {currentItem.isLastPointOfChapter
                   ? `C’était la dernière leçon du chapitre « ${cleanChapterTitle(currentItem.chapterTitle, currentItem.chapterOrder)} ».`
                   : `Il reste ${remainingInChapter} leçon${remainingInChapter > 1 ? 's' : ''} dans le chapitre « ${cleanChapterTitle(currentItem.chapterTitle, currentItem.chapterOrder)} ».`}
@@ -2875,7 +2902,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             </div>
 
             {/* KONAN félicite (fondateur 2026-12-14 : il est là souvent) */}
-            <KonanSays pose={missedCount === 0 ? 'jump' : 'done'} size={84} react="cheer" reactKey={currentPoint?.id || 'fin'}>
+            <KonanSays pose={missedCount === 0 ? 'jump' : 'done'} size={screenShape === 'flat' ? 48 : 84} react="cheer" reactKey={currentPoint?.id || 'fin'}>
               <p className="text-[15px] font-semibold leading-snug text-slate-900 dark:text-white">
                 {missedCount === 0
                   ? 'Sans faute ! Tu maîtrises cette leçon, bravo !'

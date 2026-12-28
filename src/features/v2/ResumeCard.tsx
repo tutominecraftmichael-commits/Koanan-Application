@@ -27,13 +27,37 @@ export const ResumeCard: React.FC<{
   buttonDecor?: React.ReactNode;
   /** Lien sous le bouton (« Voir toutes les leçons du chapitre »). */
   footer?: React.ReactNode;
-}> = ({ target, onLaunch, onAskProf, label = 'À reprendre', ctaLabel, buttonDecor, footer }) => {
+  /** Une seule ligne (« Mes matières » sur ordinateur, au-dessus de la grille des matières) */
+  compact?: boolean;
+}> = ({ target, onLaunch, onAskProf, label = 'À reprendre', ctaLabel, buttonDecor, footer, compact = false }) => {
   const { card, track, chapter, point } = target;
   const { ref: mascotRef, hop: mascotHop } = useMascotCheer<HTMLButtonElement>();
   // Volet (« Numérique ») sur la ligne du chapitre : « Mathématiques · Numérique » se coupait en deux lignes
   const voletPrefix = card.tracks.length > 1 && track.positioned ? `${track.name} · ` : '';
+  if (compact) {
+    const ready = track.positioned && chapter && point;
+    return (
+      <section className="k-card relative flex h-full items-center gap-4 overflow-hidden px-5 py-4" aria-label={label}>
+        <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5" style={{ background: card.color }} />
+        <SubjectTile glyph={card.glyph} color={card.color} size={58} />
+        <div className="min-w-0 flex-1">
+          <p className="k-label">{label}</p>
+          <p className="mt-0.5 line-clamp-1 font-display text-[19px] font-black leading-tight text-slate-900 dark:text-white">
+            {ready ? <MathRenderer text={point.title} /> : card.title}
+          </p>
+          <p className="mt-0.5 line-clamp-1 text-[13px] text-slate-600 dark:text-slate-400">
+            {ready ? <>{card.title} · Leçon {point.index + 1} sur {chapter.points.length}</> : 'Ton prof en est à quel chapitre ?'}
+          </p>
+        </div>
+        <button type="button" onClick={() => (ready ? onLaunch(point.id) : onAskProf())} className="k-btn !w-auto shrink-0 !px-6">
+          {ready && <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />}
+          {ready ? ctaLabel || 'C’est parti !' : 'Répondre'}
+        </button>
+      </section>
+    );
+  }
   return (
-    <section className="k-card relative overflow-hidden p-5" aria-label={label}>
+    <section className="k-card relative overflow-hidden p-5 lg:p-6 flat:px-4 flat:pb-3.5 flat:pt-4" aria-label={label}>
       {/* Bande de couleur de la matière, en haut de la carte */}
       <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5" style={{ background: card.color }} />
       <div className="flex items-center gap-3.5">
@@ -49,17 +73,17 @@ export const ResumeCard: React.FC<{
       </div>
       {track.positioned && chapter ? (
         <>
-          <p className="mt-4 text-[12.5px] font-bold text-slate-500 dark:text-slate-400">{voletPrefix}Chapitre {chapter.number}</p>
-          <h2 className="mt-0.5 font-display text-[20px] font-extrabold leading-snug text-slate-900 dark:text-white">
+          <p className="mt-4 flat:mt-2 text-[12.5px] font-bold text-slate-500 dark:text-slate-400">{voletPrefix}Chapitre {chapter.number}</p>
+          <h2 className="mt-0.5 font-display text-[20px] font-extrabold leading-snug text-slate-900 dark:text-white lg:text-[23px] flat:line-clamp-2 flat:text-[17.5px]">
             <MathRenderer text={cleanChapterTitle(chapter.title, chapter.number)} />
           </h2>
           {point && (
-            <p className="mt-1.5 text-[14px] leading-snug text-slate-600 dark:text-slate-300">
+            <p className="mt-1.5 flat:mt-0.5 flat:line-clamp-1 text-[14px] flat:text-[13px] leading-snug text-slate-600 dark:text-slate-300">
               Leçon {point.index + 1} sur {chapter.points.length} · <MathRenderer text={point.title} />
             </p>
           )}
           {point && (
-            <div className="mt-3 flex flex-wrap gap-2">
+            <div className="mt-3 flat:hidden flex flex-wrap gap-2">
               <span className="inline-flex items-center gap-1 rounded-full bg-sky-100 px-2.5 py-1 text-[12.5px] font-bold text-sky-800 dark:bg-sky-400/15 dark:text-sky-200">
                 <Clock3 className="h-3.5 w-3.5" aria-hidden="true" /> ≈ 3 min
               </span>
@@ -68,14 +92,14 @@ export const ResumeCard: React.FC<{
               </span>
             </div>
           )}
-          <div className="mt-4 flex items-center gap-3">
+          <div className="mt-4 flat:mt-2 flex items-center gap-3">
             <div className="k-bar flex-1" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={chapter.percent} aria-label="Maîtrise du chapitre">
               {chapter.percent > 0 && <i style={{ width: `${chapter.percent}%`, background: card.color }} />}
             </div>
             <span className="shrink-0 font-display text-[15px] font-black tabular-nums dark:brightness-150" style={{ color: card.color }}>{chapter.percent} %</span>
           </div>
           {point ? (
-            <button type="button" onClick={() => onLaunch(point.id)} className="k-btn relative mt-5">
+            <button type="button" onClick={() => onLaunch(point.id)} className="k-btn relative mt-5 flat:mt-3.5 flat:!min-h-[46px]">
               {buttonDecor}
               <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />
               {ctaLabel || 'C’est parti !'}
