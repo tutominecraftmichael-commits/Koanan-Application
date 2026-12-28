@@ -128,17 +128,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un **MAN** interconnecte des LAN au sein d’une même ville ($5$–$50\\text{ km}$), tandis qu’un **WAN** interconnecte des LAN et des MAN à l’échelle d’un pays ou des continents ($> 50\\text{ km}$).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p1_q2',
-              type: 'mcq',
-              prompt: 'Dans quelle catégorie classe-t-on le réseau **RITER** (interconnectant les universités de Côte d’Ivoire) et le **WACREN** (universités d’Afrique de l’Ouest et du Centre) ?',
-              options: [
-                'PAN',
-                'LAN',
-                'MAN',
-                'WAN',
-              ],
-              correctAnswerIndex: 3,
+              type: 'fill_words',
+              prompt:
+                'Un réseau qui relie des universités dans plusieurs pays d’Afrique de l’Ouest est un ___.',
+              options: ['WAN', 'LAN', 'MAN', 'PAN'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le RITER (échelle nationale ivoirienne) et le WACREN (échelle régionale africaine) couvrent des distances bien supérieures à $50\\text{ km}$ pour interconnecter des campus distants : ce sont des **WAN** (*Wide Area Networks*).',
+                'Un WAN couvre un pays, un continent ou le monde. Un LAN reste dans un bâtiment ou un site, un MAN dans une grande ville.',
             },
           },
           {
@@ -188,17 +184,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Périphériques + Supports forment la couche physique/matérielle du réseau ; Services + Processus forment sa couche logicielle communicante.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p1_q4',
-              type: 'mcq',
-              prompt: 'Parmi les équipements suivants, lequel est un **périphérique final (terminal)** et NON un périphérique intermédiaire ?',
-              options: [
-                'Un commutateur (switch)',
-                'Un routeur',
-                'Un téléphone IP',
-                'Un pare-feu (firewall)',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Un switch, un routeur et un pare-feu sont des équipements ___ : ils font passer les données des autres.',
+              options: ['finaux', 'terminaux', 'intermédiaires'],
               correctAnswerIndex: 2,
               explanation:
-                'Le téléphone IP est la source et la destination des communications vocales de l’utilisateur : c’est un périphérique final (terminal). Le switch, le routeur et le pare-feu sont des périphériques intermédiaires.',
+                'Les périphériques finaux (ordinateur, téléphone IP, imprimante) sont la source ou la destination des données. Les intermédiaires les acheminent.',
             },
           },
           {
@@ -219,17 +211,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens ce cas d’école : Ethernet sur Hub = **étoile physique** + **bus logique** ; Ethernet sur Switch = **étoile physique** + **commutation point-à-point** (Ethernet commuté).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p1_q5',
-              type: 'mcq',
-              prompt: 'Quelle définition correspond exactement à la **topologie logique** d’un réseau ?',
-              options: [
-                'La photographie aérienne de la disposition matérielle des câbles dans les murs.',
-                'La manière dont les informations circulent entre les nœuds et la méthode d’accès au support.',
-                'La distance en kilomètres séparant deux bâtiments.',
-                'Le nombre total d’imprimantes partagées sur le LAN.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'La topologie physique décrit l’emplacement des câbles et des appareils.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La topologie physique décrit l’agencement matériel des câbles et équipements ; la topologie logique décrit le mode de circulation des informations et la méthode d’accès au média.',
+                'La topologie **logique**, elle, décrit comment les données circulent et comment les appareils accèdent au support.',
             },
           },
           {
@@ -260,6 +248,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Interconnecter plusieurs LAN au sein d’une même métropole sur une distance comprise entre $5\\text{ km}$ et $50\\text{ km}$ (ici $15\\text{ km}$) définit précisément un **MAN** (*Metropolitan Area Network*).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : types de réseaux',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque réseau à sa taille ou à son organisation.',
+              pairs: [
+                { left: 'PAN', right: 'quelques mètres autour d’une personne' },
+                { left: 'MAN', right: 'plusieurs sites d’une même ville' },
+                { left: 'Client/serveur', right: 'un poste central rend des services aux autres' },
+                { left: 'Pair-à-pair', right: 'chaque poste est à la fois client et serveur' },
+              ],
+              explanation:
+                'On classe un réseau de deux façons : par la distance couverte et par le rôle des machines.',
             },
           },
         ],
@@ -369,17 +379,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La topologie physique fixe la géométrie du câblage : en étoile, toute communication passe obligatoirement par l’équipement central.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p2_q1',
-              type: 'mcq',
-              prompt: 'Dans quelle topologie physique les nœuds sont-ils tous raccordés à un câble unique partagé, où chaque paquet envoyé est reçu par tous les nœuds ?',
-              options: [
-                'Topologie en étoile',
-                'Topologie en bus',
-                'Topologie maillée',
-                'Topologie en anneau',
-              ],
+              type: 'true_false',
+              prompt:
+                'Dans une topologie en étoile, tous les postes partagent un seul câble.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La topologie en bus repose sur un câble unique (dorsale) auquel se raccordent toutes les stations : chaque paquet est diffusé sur le bus et seul le destinataire reconnaissant son adresse le conserve.',
+                'Un câble unique partagé, c’est la topologie en **bus**. En étoile, chaque poste a son propre câble vers un équipement central, comme un switch.',
             },
           },
           {
@@ -461,17 +467,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès que tu vois « topologie maillée complète à $n$ nœuds », applique immédiatement $\\frac{n(n-1)}{2}$ pour trouver le nombre de câbles.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p2_q4',
-              type: 'mcq',
-              prompt: 'Combien de câbles sont nécessaires pour relier **10 routeurs** selon une topologie **maillée complète** ?',
-              options: [
-                '10 câbles',
-                '45 câbles',
-                '90 câbles',
-                '100 câbles',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Pour relier `6` routeurs en maillage complet, il faut ___ liaisons.',
+              options: ['15', '6', '30', '36'],
+              correctAnswerIndex: 0,
               explanation:
-                'On applique la formule $L = \\frac{n(n - 1)}{2}$ avec $n = 10$ : $L = \\frac{10 \\times 9}{2} = \\frac{90}{2} = 45$ câbles (et chaque routeur possède 9 interfaces).',
+                '$\\frac{n(n - 1)}{2} = \\frac{6 \\times 5}{2} = 15$. On divise par $2$ pour ne pas compter deux fois la même liaison.',
             },
           },
           {
@@ -495,17 +497,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En étoile, ajouter un nœud coûte $1$ câble ; en maillage complet de $n$ nœuds, ajouter un $(n+1)$-ième nœud coûte $n$ nouveaux câbles !',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p2_q5',
-              type: 'mcq',
-              prompt: 'Un réseau en topologie maillée complète comporte déjà `7` nœuds (`21` câbles). Combien de câbles SUPPLÉMENTAIRES faut-il ajouter pour intégrer un 8e nœud tout en conservant un maillage complet ?',
-              options: [
-                '1 câble',
-                '7 câbles',
-                '8 câbles',
-                '14 câbles',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Un maillage complet relie déjà `9` nœuds. Pour ajouter un 10e nœud, il faut ___ câbles de plus.',
+              options: ['1', '9', '10', '45'],
               correctAnswerIndex: 1,
               explanation:
-                'Le 8e nœud doit être connecté directement à chacun des 7 nœuds déjà présents : il faut exactement `7` câbles supplémentaires (total : `21 + 7 = 28 = 8 × 7 / 2`).',
+                'Le nouveau nœud doit être relié directement à chacun des `9` nœuds existants. `45` serait le nombre total de câbles après l’ajout.',
             },
           },
           {
@@ -535,6 +533,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Pour seulement 4 sites critiques, le maillage complet ne demande que $4 \\times 3 / 2 = 6$ liaisons et offre un chemin direct entre toute paire ainsi qu’une tolérance maximale aux pannes.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : topologies physiques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque topologie à sa faiblesse ou à sa force.',
+              pairs: [
+                { left: 'Bus', right: 'une coupure du câble principal arrête tout' },
+                { left: 'Étoile', right: 'si l’équipement central tombe, tout s’arrête' },
+                { left: 'Anneau', right: 'les données passent de poste en poste, dans un sens' },
+                { left: 'Maillage complet', right: 'très sûr, mais beaucoup de câbles' },
+              ],
+              explanation:
+                'Dans une étoile, la coupure du câble d’un poste n’isole que ce poste : c’est pour cela qu’on l’utilise dans les réseaux locaux.',
             },
           },
         ],
@@ -623,17 +643,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Fibre optique = lumière (très haut débit, longue distance, immunité totale aux interférences électriques) ; Sans-fil = ondes radio (mobilité, mais support partagé à sécuriser).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p3_q2',
-              type: 'mcq',
-              prompt: 'Quel support de transmission est totalement insensible aux interférences électromagnétiques industrielles et permet des liaisons de plusieurs kilomètres à très haut débit ?',
-              options: [
-                'Le câble à paires torsadées non blindées (UTP)',
-                'La fibre optique',
-                'Le câble coaxial fin',
-                'La liaison Bluetooth WPAN',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Les signaux d’une fibre optique ne sont pas gênés par les machines électriques.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La fibre optique transporte des signaux lumineux (photons) dans du verre : elle est totalement immune aux perturbations électromagnétiques et offre une atténuation extrêmement faible sur de longues distances.',
+                'La fibre transporte de la lumière, pas de l’électricité : les interférences électromagnétiques ne l’atteignent pas.',
             },
           },
           {
@@ -656,17 +672,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un mot binaire de $n$ bits code exactement $2^n$ configurations distinctes, numérotées de $0$ à $2^n - 1$.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p3_q3',
-              type: 'mcq',
-              prompt: 'Combien de caractères distincts un code binaire de longueur fixe de **8 bits** (1 octet) permet-il de représenter au maximum ?',
-              options: [
-                '16 caractères',
-                '64 caractères',
-                '128 caractères',
-                '256 caractères',
-              ],
-              correctAnswerIndex: 3,
+              type: 'fill_words',
+              prompt:
+                'Un code binaire à longueur fixe de `6` bits permet de représenter ___ caractères différents.',
+              options: ['64', '12', '36', '32'],
+              correctAnswerIndex: 0,
               explanation:
-                'Un code sur $n = 8$ bits offre exactement $2^8 = 256$ configurations distinctes (numérotées de `0` à `255`).',
+                'Chaque bit a deux valeurs possibles : $2^6 = 64$. Un bit de plus double ce nombre.',
             },
           },
           {
@@ -719,17 +731,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les tailles de fichiers s’expriment en **octets (Mo/Go)**, les débits réseau en **bits par seconde (Mbit/s)** : toujours multiplier les octets par `8` avant de diviser par le débit !',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch1_p3_q5',
-              type: 'mcq',
-              prompt: 'Combien de secondes faut-il (au minimum théorique) pour télécharger un fichier de **25 Mo** (mégaoctets) sur une liaison dont le débit utile est de **20 Mbit/s** ?',
-              options: [
-                '1,25 seconde',
-                '10 secondes',
-                '8 secondes',
-                '500 secondes',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un fichier de `90` Mo (mégaoctets) est téléchargé à `60` Mbit/s. Il faut au moins ___ secondes.',
+              options: ['12', '1,5', '96', '5 400'],
+              correctAnswerIndex: 0,
               explanation:
-                'On convertit d’abord la taille en mégabits : $25\\text{ Mo} \\times 8 = 200\\text{ Mbits}$. Puis $t = \\frac{200\\text{ Mbits}}{20\\text{ Mbit/s}} = 10\\text{ secondes}$.',
+                'On convertit les octets en bits : $90 \\times 8 = 720$ Mbits. Puis $720 / 60 = 12$ secondes. Oublier le facteur $8$ donne $1{,}5$ s.',
             },
           },
           {
@@ -759,6 +767,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Le mode **Full-Duplex** utilise des voies séparées pour l’émission et la réception simultanées, ce qui élimine totalement les collisions sur les liaisons Ethernet commutées.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : supports et modes de transmission',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: 'Paire torsadée', right: 'fils de cuivre enroulés pour limiter les parasites' },
+                { left: 'Simplex', right: 'les données vont dans un seul sens' },
+                { left: 'Half-duplex', right: 'dans les deux sens, mais chacun son tour' },
+                { left: 'Full-duplex', right: 'dans les deux sens en même temps' },
+              ],
+              explanation:
+                'Un talkie-walkie est en half-duplex, un appel téléphonique en full-duplex, et la télévision hertzienne en simplex.',
             },
           },
         ],
@@ -865,17 +895,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À l’émission on **encapsule** (de la couche 7 vers la couche 1 en ajoutant des en-têtes) ; à la réception on **désencapsule** (de la couche 1 vers la couche 7 en retirant les en-têtes).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p1_q2',
-              type: 'mcq',
-              prompt: 'Comment nomme-t-on le processus inverse de l’encapsulation, réalisé par l’hôte destinataire lorsqu’il retire successivement les en-têtes pour extraire le message d’origine ?',
-              options: [
-                'La segmentation',
-                'La désencapsulation',
-                'La commutation',
-                'Le multiplexage',
-              ],
+              type: 'fill_words',
+              prompt:
+                'L’émetteur ajoute des en-têtes au message ; le récepteur les retire un par un : c’est la ___.',
+              options: ['segmentation', 'désencapsulation', 'commutation', 'synchronisation'],
               correctAnswerIndex: 1,
               explanation:
-                'L’émetteur encapsule les données en ajoutant des en-têtes couche par couche ; le récepteur effectue la **désencapsulation** en retirant chaque en-tête pour remonter les données jusqu’à l’application.',
+                'L’encapsulation se fait à l’envoi, couche après couche. La désencapsulation se fait à la réception, dans l’ordre inverse.',
             },
           },
           {
@@ -952,17 +978,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Unicast = 1 → 1 ; Multicast = 1 → groupe abonné ; Broadcast = 1 → tous les hôtes du même LAN (arrêté par les routeurs).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p1_q5',
-              type: 'mcq',
-              prompt: 'Un hôte envoie une requête destinée simultanément à un **groupe spécifique** de 35 récepteurs abonnés à un flux vidéo interne, sans déranger les 200 autres PC du réseau. De quel mode de remise s’agit-il ?',
-              options: [
-                'Unicast',
-                'Multicast',
-                'Broadcast',
-                'Simplex',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Envoyer un même flux vidéo à un groupe d’abonnés, sans déranger les autres postes, c’est du ___.',
+              options: ['broadcast', 'multicast', 'unicast', 'full-duplex'],
               correctAnswerIndex: 1,
               explanation:
-                'La remise **Multicast** (1 vers un groupe sélectionné) délivre un flux unique uniquement aux hôtes abonnés au groupe, contrairement à l’Unicast (1 seul hôte) et au Broadcast (tous les hôtes sans exception).',
+                'Unicast : un seul destinataire. Multicast : un groupe. Broadcast : tous les postes du réseau local.',
             },
           },
           {
@@ -981,17 +1003,35 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Hub = 1 domaine de collision, 1 domaine de broadcast ; Switch = 1 domaine de collision par port, 1 domaine de broadcast (par VLAN) ; Routeur = sépare à la fois domaines de collision ET domaines de broadcast.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p1_q6',
-              type: 'mcq',
-              prompt: 'Quel équipement réseau délimite et bloque par défaut la propagation des trames de **Broadcast** entre deux réseaux locaux distincts ?',
-              options: [
-                'Le répéteur',
-                'Le concentrateur (Hub)',
-                'Le routeur',
-                'Le câble à paire torsadée',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Un routeur bloque les messages de broadcast d’un réseau local.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le **routeur** (couche 3) ne transfère pas les broadcasts locaux d’une interface vers une autre : chaque interface de routeur définit un domaine de broadcast distinct.',
+                'Chaque interface délimite un domaine de broadcast. Sans cela, un seul message pourrait inonder tous les réseaux.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : règles de communication',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque mécanisme à son utilité.',
+              pairs: [
+                { left: 'Segmentation', right: 'couper un long message en petits morceaux' },
+                { left: 'Multiplexage', right: 'faire partager un canal à plusieurs conversations' },
+                { left: 'Contrôle de flux', right: 'ne pas envoyer trop vite pour le récepteur' },
+                { left: 'Délai d’attente', right: 'renvoyer si aucune réponse n’arrive à temps' },
+              ],
+              explanation:
+                'Grâce à la segmentation, on ne renvoie que le morceau perdu, et non le message entier.',
             },
           },
         ],
@@ -1093,17 +1133,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Couche 1 = Bit, Hub/Répéteur (aucune adresse) ; Couche 2 = Trame, Switch/Carte réseau (adresse physique MAC).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p2_q2',
-              type: 'mcq',
-              prompt: 'Quelle est l’unité de données (PDU) de la **couche Liaison de données (couche 2)** et quel équipement d’interconnexion majeur y opère ?',
-              options: [
-                'Le bit — le répéteur',
-                'La trame — le switch (commutateur)',
-                'Le paquet — le routeur',
-                'Le segment — le pare-feu applicatif',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'À la couche 2 du modèle OSI, l’unité de données s’appelle ___.',
+              options: ['le paquet', 'le segment', 'la trame', 'le bit'],
+              correctAnswerIndex: 2,
               explanation:
-                'La couche 2 (Liaison de données) manipule la **trame** (avec adresses MAC et contrôle d’erreur) et héberge le **switch (commutateur)** ainsi que la carte réseau.',
+                'La couche 2 (Liaison de données) met les paquets dans des trames, avec les adresses MAC et un contrôle d’erreur. Le switch travaille à ce niveau.',
             },
           },
           {
@@ -1121,17 +1157,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Couche 3 = acheminement réseau à réseau (IP, Routeur, Paquet) ; Couche 4 = livraison bout en bout application à application (TCP/UDP, Ports, Segment).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p2_q3',
-              type: 'mcq',
-              prompt: 'Quelle couche du modèle OSI assure la **sélection du chemin (routage)** et l’**adressage logique** entre réseaux géographiquement éloignés ?',
-              options: [
-                'Couche 2 — Liaison de données',
-                'Couche 3 — Réseau',
-                'Couche 4 — Transport',
-                'Couche 6 — Présentation',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'L’adressage IP et le choix du chemin entre réseaux éloignés sont assurés par la couche ___.',
+              options: ['3 (Réseau)', '2 (Liaison)', '4 (Transport)', '6 (Présentation)'],
+              correctAnswerIndex: 0,
               explanation:
-                'La **couche 3 (Réseau)** est responsable de l’adressage logique (IP) et du routage des **paquets** à travers les routeurs entre réseaux distincts.',
+                'La couche 3 achemine les paquets d’un réseau à l’autre : c’est le routage, réalisé par les routeurs.',
             },
           },
           {
@@ -1210,17 +1242,35 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Encapsulation (émission) : `Données → Segment → Paquet → Trame → Bits`. Désencapsulation (réception) : `Bits → Trame → Paquet → Segment → Données`.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p2_q6',
-              type: 'mcq',
-              prompt: 'Dans quel ordre exact les PDU sont-elles transformées lors de l’**encapsulation** (de l’application vers le câble physique) ?',
-              options: [
-                'Bits → Trame → Paquet → Segment → Données',
-                'Données → Segment → Paquet → Trame → Bits',
-                'Données → Paquet → Segment → Trame → Bits',
-                'Données → Trame → Paquet → Segment → Bits',
-              ],
+              type: 'true_false',
+              prompt:
+                'Lors de l’encapsulation, les données deviennent d’abord des trames, puis des paquets.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Lors de l’encapsulation descendante (L7 → L1), les **Données** (L7–L5) sont découpées en **Segments** (L4), encapsulées en **Paquets** (L3), puis en **Trames** (L2), et enfin transmises en **Bits** (L1).',
+                'En descendant les couches, l’ordre est : données, segments, **paquets**, puis **trames**, et enfin bits.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : couches OSI',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque couche à son rôle.',
+              pairs: [
+                { left: 'Physique', right: 'transmettre des bits sur le support' },
+                { left: 'Transport', right: 'livrer les données à la bonne application' },
+                { left: 'Présentation', right: 'mettre en forme, compresser et chiffrer' },
+                { left: 'Session', right: 'ouvrir, gérer et fermer le dialogue' },
+              ],
+              explanation:
+                'De bas en haut : Physique, Liaison, Réseau, Transport, Session, Présentation, Application.',
             },
           },
         ],
@@ -1279,17 +1329,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'TCP/IP repose sur la **commutation de paquets** : les paquets circulent indépendamment les uns des autres sur des liens partagés, sans réservation préalable d’un circuit physique exclusif.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p3_q1',
-              type: 'mcq',
-              prompt: 'Quelle technique de transfert de données constitue le fondement du réseau ARPANET et du modèle TCP/IP ?',
-              options: [
-                'La commutation de circuits analogiques dédiés',
-                'La commutation de paquets en mode sans connexion au niveau IP',
-                'La transmission exclusive par câble coaxial en bus',
-                'Le passage de jeton déterministe mondial',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Dans la commutation de paquets, les paquets d’un même message peuvent suivre des chemins différents.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'TCP/IP a été conçu pour interconnecter des réseaux hétérogènes grâce à la **commutation de paquets** : chaque paquet IP est acheminé indépendamment vers sa destination.',
+                'Chaque paquet est acheminé seul, selon l’état du réseau. S’il arrive dans le désordre, c’est TCP, à l’arrivée, qui remet les morceaux dans l’ordre.',
             },
           },
           {
@@ -1323,17 +1369,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas la couche « Internet » (couche 2 de TCP/IP = couche 3 OSI) avec le réseau mondial Internet !',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p3_q2',
-              type: 'mcq',
-              prompt: 'Quelles couches du modèle OSI correspondent ensemble à la couche **Accès réseau** du modèle TCP/IP ?',
-              options: [
-                'Couches 5, 6 et 7',
-                'Couches 3 et 4',
-                'Couches 1 (Physique) et 2 (Liaison de données)',
-                'Couches 2 et 3',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Le modèle TCP/IP compte ___ couches.',
+              options: ['4', '7', '5', '3'],
+              correctAnswerIndex: 0,
               explanation:
-                'La couche **Accès réseau** de TCP/IP regroupe les fonctions des couches **1 (Physique)** et **2 (Liaison de données)** du modèle OSI (support physique, trames, adresses MAC).',
+                'Accès réseau, Internet, Transport et Application. Le modèle OSI en a $7$ : TCP/IP en regroupe plusieurs.',
             },
           },
           {
@@ -1382,17 +1424,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Structure emboîtée sur le fil : `[En-tête Ethernet | En-tête IP | En-tête TCP | Données Applicatives | FCS Ethernet]`.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch2_p3_q4',
-              type: 'mcq',
-              prompt: 'Quel champ de l’en-tête **Transport** permet d’identifier précisément l’application destinataire (par exemple le serveur web vs le serveur mail) sur une même machine ?',
-              options: [
-                'L’adresse MAC de 48 bits',
-                'Le numéro de port (source et destination)',
-                'Le masque de sous-réseau',
-                'Le champ FCS de fin de trame',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Une machine reçoit des données pour son serveur web et pour son serveur mail. C’est le ___ qui permet de les distinguer.',
+              options: ['masque de sous-réseau', 'champ FCS', 'numéro de port', 'nom de la machine'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’adresse IP identifie la machine sur le réseau, mais c’est le **numéro de port** (couche Transport) qui identifie précisément le processus applicatif cible sur cette machine (ex. 80/443 pour le Web, 25 pour SMTP).',
+                'L’adresse IP désigne la machine ; le port désigne l’application sur cette machine, par exemple `443` pour le web sécurisé.',
             },
           },
           {
@@ -1452,6 +1490,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 '`HTTP`, `DNS`, `DHCP` et `SSH` sont tous des protocoles de couche Application. Les autres options mélangent Transport (`TCP, UDP`), Internet (`IP, ICMP`) ou Accès réseau (`Ethernet, Wi-Fi`).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : protocoles et couches TCP/IP',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque couche à deux de ses protocoles ou technologies.',
+              pairs: [
+                { left: 'Application', right: 'HTTP et DNS' },
+                { left: 'Transport', right: 'TCP et UDP' },
+                { left: 'Internet', right: 'IP et ICMP' },
+                { left: 'Accès réseau', right: 'Ethernet et Wi-Fi' },
+              ],
+              explanation:
+                'C’est le modèle du « sablier » : beaucoup d’applications en haut, beaucoup de technologies en bas, et un seul protocole au milieu, IP.',
             },
           },
         ],
@@ -1524,17 +1584,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'IEEE 802 couvre uniquement les couches **1 (Physique)** et **2 (Liaison = LLC + MAC)** du modèle OSI.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p1_q1',
-              type: 'mcq',
-              prompt: 'Quelles sont les deux sous-couches dans lesquelles le comité **IEEE 802** divise la couche Liaison de données (couche 2 OSI) ?',
-              options: [
-                'TCP et UDP',
-                'LLC (Logical Link Control) et MAC (Medium Access Control)',
-                'IP et ICMP',
-                'Session et Présentation',
-              ],
+              type: 'fill_words',
+              prompt:
+                'L’IEEE 802 divise la couche Liaison en deux sous-couches : LLC en haut et ___ en bas.',
+              options: ['TCP', 'MAC', 'IP', 'FCS'],
               correctAnswerIndex: 1,
               explanation:
-                'Le comité IEEE 802 divise la couche 2 en deux sous-couches : la sous-couche supérieure logicielle **LLC (802.2)** et la sous-couche inférieure matérielle **MAC**.',
+                'MAC (Medium Access Control) gère l’accès au support et les adresses physiques. LLC fait le lien avec la couche Réseau.',
             },
           },
           {
@@ -1606,17 +1662,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ethernet partagé (802.3) → **CSMA/CD** (détection) ; Wi-Fi (802.11) → **CSMA/CA** (évitement + acquittement ACK).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p1_q4',
-              type: 'mcq',
-              prompt: 'Quelle variante de la méthode d’accès CSMA est spécifiquement utilisée par les réseaux locaux sans fil **Wi-Fi (IEEE 802.11)** ?',
-              options: [
-                'CSMA/CD (Collision Detection)',
-                'CSMA/CA (Collision Avoidance)',
-                'Token Ring (IEEE 802.5)',
-                'Token Bus (IEEE 802.4)',
-              ],
+              type: 'true_false',
+              prompt:
+                'Le Wi-Fi utilise CSMA/CD, qui détecte les collisions pendant l’émission.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Les réseaux Wi-Fi (IEEE 802.11) emploient **CSMA/CA** (*Collision Avoidance* — évitement de collision) car un émetteur radio ne peut pas détecter fiablement une collision pendant qu’il émet.',
+                'Un émetteur radio ne peut pas écouter une collision pendant qu’il émet. Le Wi-Fi utilise donc **CSMA/CA**, qui cherche à les éviter.',
             },
           },
           {
@@ -1635,17 +1687,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Token Ring (802.5) et Token Bus (802.4) sont des méthodes **déterministes sans collision** ; Ethernet (802.3) s’est imposé grâce à son coût réduit et à la commutation Full-Duplex.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p1_q5',
-              type: 'mcq',
-              prompt: 'Dans la méthode d’accès **Token Ring (IEEE 802.5)**, quelle condition est nécessaire pour qu’une station ait le droit d’émettre sur le réseau ?',
-              options: [
-                'Détecter deux collisions consécutives sur le câble.',
-                'Recevoir et capturer le jeton (*Token*) lorsqu’il est à l’état libre.',
-                'Attendre l’autorisation d’un serveur DNS externe.',
-                'Envoyer une trame broadcast simultanément avec toutes les autres stations.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'En Token Ring, une station ne peut émettre que si elle possède ___.',
+              options: ['l’adresse IP', 'le jeton', 'le plus gros débit', 'le câble principal'],
               correctAnswerIndex: 1,
               explanation:
-                'En Token Ring (méthode déterministe), seul le poste en possession du jeton libre a le droit d’émettre ; il le marque « occupé » le temps de sa transmission, empêchant toute collision.',
+                'Le jeton circule de station en station. Comme il n’y en a qu’un, deux stations n’émettent jamais en même temps.',
             },
           },
           {
@@ -1676,6 +1724,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Après la conception initiale d’Ethernet par Robert Metcalfe chez Xerox (1973), le consortium **DIX (DEC, Intel, Xerox)** publia Ethernet I puis **Ethernet II** en 1980, normalisé en **IEEE 802.3** en 1983.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : normes IEEE et méthodes d’accès',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: '802.3', right: 'Ethernet' },
+                { left: '802.11', right: 'Wi-Fi' },
+                { left: '802.5', right: 'Token Ring' },
+                { left: '802.2', right: 'sous-couche LLC' },
+              ],
+              explanation:
+                'CSMA laisse chacun tenter sa chance quand le support est libre ; le jeton donne la parole à tour de rôle.',
             },
           },
         ],
@@ -1735,17 +1805,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une adresse MAC est codée sur **48 bits (6 octets)** en hexadécimal (`0–9, A–F`) : toute lettre au-delà de `F` (comme `G` ou `Z`) rend immédiatement une adresse MAC invalide !',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p2_q1',
-              type: 'mcq',
-              prompt: 'Parmi ces quatre chaînes, laquelle est une **adresse MAC valide** sur 48 bits ?',
-              options: [
-                '192.168.1.45',
-                '00:1A:2B:3C:4D:5G',
-                'A4:5E:60:C1:8F:09',
-                'A4:5E:60:C1',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Une adresse MAC est composée de ___ bits.',
+              options: ['32', '48', '128', '64'],
+              correctAnswerIndex: 1,
               explanation:
-                '`A4:5E:60:C1:8F:09` comporte bien 6 octets (12 chiffres) uniquement en hexadécimal (`0–9`, `A–F`). `192.168.1.45` est une IPv4 ; `5G` contient un caractère non hexadécimal (`G`) ; `A4:5E:60:C1` n’a que 4 octets (32 bits).',
+                'Elle s’écrit avec $6$ octets en hexadécimal, comme `3C:52:82:0B:7E:1D`. `32` bits, c’est une adresse IPv4 ; `128` bits, une adresse IPv6.',
             },
           },
           {
@@ -1837,17 +1903,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Hub (L1) = diffusion électrique aveugle, débit partagé, 1 seul domaine de collision ; Switch (L2) = aiguillage ciblé par adresse MAC, débit dédié Full-Duplex, 1 domaine de collision par port.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p2_q4',
-              type: 'mcq',
-              prompt: 'Sur un **switch** à 24 ports (sans VLAN) relié à 24 ordinateurs, combien compte-t-on de **domaines de collision** et de **domaines de broadcast** ?',
-              options: [
-                '1 domaine de collision et 24 domaines de broadcast',
-                '24 domaines de collision et 1 domaine de broadcast',
-                '1 domaine de collision et 1 domaine de broadcast',
-                '24 domaines de collision et 24 domaines de broadcast',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Un switch à `16` ports, sans VLAN, est relié à `16` ordinateurs. Il forme ___ domaines de collision et un seul domaine de broadcast.',
+              options: ['1', '16', '8', '32'],
               correctAnswerIndex: 1,
               explanation:
-                'Chaque port d’un switch isole son propre **domaine de collision** (donc 24 domaines de collision), mais un switch sans VLAN propage les trames de diffusion sur tous ses ports (donc **1 seul domaine de broadcast**).',
+                'Chaque port du switch est séparé des autres pour les collisions. Mais un broadcast est envoyé sur tous les ports.',
             },
           },
           {
@@ -1866,17 +1928,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Adresse MAC = identité matérielle locale (saut par saut sur un LAN) ; Adresse IP = localisation logique hiérarchique globale (bout en bout à travers les routeurs).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p2_q5',
-              type: 'mcq',
-              prompt: 'Si tu emportes ton ordinateur portable de ton domicile à Abidjan vers une salle de travail universitaire et que tu te connectes au réseau local du campus, que deviennent ton adresse MAC et ton adresse IP ?',
-              options: [
-                'L’adresse MAC change automatiquement et l’adresse IP reste identique.',
-                'L’adresse MAC reste identique (liée à la carte réseau) tandis que l’adresse IP change pour s’adapter au réseau du campus.',
-                'Les deux adresses disparaissent.',
-                'Ni l’adresse MAC ni l’adresse IP ne changent jamais.',
-              ],
+              type: 'true_false',
+              prompt:
+                'Quand tu passes du réseau de la maison à celui du campus, l’adresse MAC de ton ordinateur change.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’adresse MAC est liée physiquement à la carte réseau et demeure inchangée ; l’adresse IP est logique et est réattribuée (par DHCP) dans la plage du nouveau réseau local rejoint.',
+                'L’adresse MAC est liée à la carte réseau : elle reste la même. C’est l’adresse **IP** qui change, car elle dépend du réseau où tu te trouves.',
             },
           },
           {
@@ -1906,6 +1964,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La plage `≤ 1500` est réservée à la longueur (IEEE 802.3) et la plage `≥ 1536 (0x0600)` est réservée aux codes EtherType d’Ethernet II (`0x0800` IPv4, `0x0806` ARP, `0x86DD` IPv6).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : Ethernet et ses équipements',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'Hub', right: 'répète le signal sur tous les ports' },
+                { left: 'Switch', right: 'envoie la trame sur le bon port grâce à l’adresse MAC' },
+                { left: 'Champ FCS', right: 'vérifie que la trame n’est pas abîmée' },
+                { left: 'Champ EtherType', right: 'indique le protocole transporté, comme IPv4' },
+              ],
+              explanation:
+                'Une trame dont le FCS est faux est simplement détruite : ce n’est pas la couche 2 qui la redemande.',
             },
           },
         ],
@@ -1963,17 +2043,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un switch apprend sur l’adresse **MAC source**, aiguille sur l’adresse **MAC destination**, et ne renvoie jamais une trame par le port sur lequel elle vient d’arriver.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p3_q1',
-              type: 'mcq',
-              prompt: 'Un switch reçoit sur son **Port 3** une trame envoyée par `MAC_X` à destination de `MAC_Y`. Sa table MAC est vide. Que fait exactement le switch ?',
-              options: [
-                'Il détruit la trame car sa table est vide.',
-                'Il apprend `MAC_X → Port 3`, puis diffuse (*flood*) la trame sur tous les autres ports (sauf le Port 3).',
-                'Il apprend `MAC_Y → Port 3` et renvoie la trame sur le Port 3.',
-                'Il demande l’adresse MAC à un serveur DNS.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un switch reçoit une trame dont il ne connaît pas l’adresse de destination. Il l’envoie ___.',
+              options: ['sur tous les autres ports', 'sur le port d’arrivée', 'sur le premier port libre', 'à la poubelle'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le switch apprend toujours l’adresse **MAC source** (`MAC_X`) sur le port d’entrée (`Port 3`). Comme la destination (`MAC_Y`) est absente de sa table, il inonde tous les ports sauf le port d’entrée.',
+                'Il ne connaît pas le bon port, donc il diffuse la trame partout sauf d’où elle vient. En même temps, il apprend l’adresse **source**.',
             },
           },
           {
@@ -2050,12 +2126,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Port Access = 1 seul VLAN (trames normales vers les PC) ; Port Trunk = multi-VLANs entre switches/routeur grâce au tag **IEEE 802.1Q** (4 octets).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p3_q4',
-              type: 'mcq',
-              prompt: "Une trame Ethernet de 1 400 octets part d’un port Access et passe sur un lien Trunk IEEE 802.1Q. Quelle est sa taille sur le lien Trunk ?",
-              options: ["1 404 octets","1 400 octets","1 412 octets","1 522 octets"],
+              type: 'fill_words',
+              prompt:
+                'Une trame de `1 000` octets passe sur un lien Trunk 802.1Q. Avec l’étiquette du VLAN, elle fait ___ octets.',
+              options: ['1 004', '1 000', '1 012', '1 008'],
               correctAnswerIndex: 0,
               explanation:
-                "Sur le Trunk, le switch insère l’étiquette 802.1Q de 4 octets : 1 400 + 4 = 1 404 octets. Le switch d’arrivée la retire avant de livrer la trame au port Access. 1 522 octets est seulement la taille maximale.",
+                'L’étiquette 802.1Q ajoute $4$ octets, qui contiennent le numéro du VLAN. Elle est retirée avant l’arrivée sur le poste.',
             },
           },
           {
@@ -2074,17 +2151,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Deux hôtes dans le **même VLAN** communiquent directement en couche 2 (Switch) ; deux hôtes dans des **VLANs différents** doivent obligatoirement passer par un **routeur (couche 3)**.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p3_q5',
-              type: 'mcq',
-              prompt: 'De quel équipement a-t-on obligatoirement besoin pour permettre à un ordinateur du **VLAN 10** (`192.168.10.5/24`) de communiquer avec un serveur du **VLAN 20** (`192.168.20.10/24`) ?',
-              options: [
-                'Un répéteur de couche 1',
-                'Un concentrateur (Hub)',
-                'Un équipement de couche 3 (routeur ou switch L3) assurant le routage inter-VLAN',
-                'Un câble droit Cat 6 supplémentaire entre les deux PC',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Deux postes de VLAN différents, branchés sur le même switch de couche 2, ne communiquent pas directement.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Chaque VLAN correspondant à un réseau logique IP distinct, seule une fonction de **routage de couche 3** (routeur ou switch L3) peut acheminer des paquets d’un VLAN vers un autre.',
+                'Chaque VLAN est un réseau séparé. Pour passer de l’un à l’autre, il faut un équipement de couche 3 : un routeur ou un switch de niveau 3.',
             },
           },
           {
@@ -2114,6 +2187,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un attaquant peut écouter les adresses MAC autorisées qui transitent en clair dans les en-têtes radio et cloner l’une d’elles sur sa carte (*MAC Spoofing*). Le chiffrement WPA2/WPA3 est indispensable.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : réseaux locaux et sécurité',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: 'Mode infrastructure', right: 'les appareils passent par un point d’accès' },
+                { left: 'Mode ad hoc', right: 'les appareils se parlent directement' },
+                { left: 'Port Access', right: 'transporte un seul VLAN' },
+                { left: 'Port Trunk', right: 'transporte plusieurs VLAN avec des étiquettes' },
+              ],
+              explanation:
+                'Pour protéger un Wi-Fi, on choisit WPA2 ou WPA3 : filtrer les adresses MAC ne suffit pas, car elles se copient facilement.',
             },
           },
         ],
@@ -2233,17 +2328,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Unicast = Classes A, B, C ; Multicast = Classe D (`224–239`) ; Réservée = Classe E (`240–255`).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p1_q2',
-              type: 'mcq',
-              prompt: 'Une adresse IPv4 commence en binaire par les bits **`110...`** (par exemple `200.14.8.1`). À quelle classe appartient-elle et quel est son masque par défaut ?',
-              options: [
-                'Classe A — 255.0.0.0',
-                'Classe B — 255.255.0.0',
-                'Classe C — 255.255.255.0',
-                'Classe D — Multicast sans masque de classe',
-              ],
+              type: 'fill_words',
+              prompt:
+                'L’adresse `130.20.5.8` appartient à la classe ___.',
+              options: ['A', 'C', 'B', 'D'],
               correctAnswerIndex: 2,
               explanation:
-                'Les préfixes binaires du 1er octet sont `0` (A), `10` (B), `110` (C, `192–223`), `1110` (D), `1111` (E). `200` est bien entre `192` et `223` : **Classe C**, masque par défaut `255.255.255.0`.',
+                'Le premier octet donne la classe : `1` à `126` pour A, `128` à `191` pour B, `192` à `223` pour C, `224` à `239` pour D.',
             },
           },
           {
@@ -2262,17 +2353,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En classe B privée (`172.16.0.0` à `172.31.255.255`), vérifie impérativement que le **2e octet** est compris entre **16 et 31 inclus** !',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p1_q3',
-              type: 'mcq',
-              prompt: 'Parmi ces quatre adresses IPv4, laquelle est une **adresse PUBLIQUE** (et NON une adresse privée RFC 1918) ?',
-              options: [
-                '10.250.14.2',
-                '172.24.10.5',
-                '172.35.10.5',
-                '192.168.100.1',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'L’adresse `172.20.1.5` est une adresse publique.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                '`10.250.14.2` (dans `10.0.0.0/8`), `172.24.10.5` (dans `172.16–31.x.x`) et `192.168.100.1` (dans `192.168.0.0/16`) sont privées. `172.35.10.5` a un 2e octet égal à `35 > 31` : c’est donc une adresse **publique** !',
+                'Les adresses privées sont `10.x.x.x`, `172.16.x.x` à `172.31.x.x` et `192.168.x.x`. `172.20` est entre `172.16` et `172.31` : elle est **privée**.',
             },
           },
           {
@@ -2356,17 +2443,35 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un masque IPv4 valide a ses bits à `1` strictement contigus à gauche : chaque octet appartient à `{0, 128, 192, 224, 240, 248, 252, 254, 255}` et aucun octet non nul ne peut suivre un octet `< 255`.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p1_q6',
-              type: 'mcq',
-              prompt: 'Parmi ces quatre propositions, laquelle est un **masque de sous-réseau IPv4 VALIDE** ?',
-              options: [
-                '255.128.255.0',
-                '255.0.224.0',
-                '255.255.224.0',
-                '255.255.255.100',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Un masque IPv4 peut se terminer par `255.240`, `255.224` ou `255.192`, mais pas par ___.',
+              options: ['`255.128`', '`255.248`', '`255.100`', '`255.252`'],
               correctAnswerIndex: 2,
               explanation:
-                'Dans `255.255.224.0`, en binaire `11111111.11111111.11100000.00000000` (`/19`), tous les bits à `1` sont strictement contigus à gauche suivis de `0`. Les options A et B rompent la contiguïté ; `100` (`01100100`) n’est pas contigu.',
+                'En binaire, un masque est une suite de `1` puis une suite de `0`. `100` s’écrit `01100100` : les `1` et les `0` sont mélangés, donc il est invalide.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : adresses IPv4 particulières',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque adresse à son usage.',
+              pairs: [
+                { left: '`127.0.0.1`', right: 'la machine elle-même' },
+                { left: '`255.255.255.255`', right: 'tous les postes du réseau local' },
+                { left: '`169.254.x.x`', right: 'adresse automatique quand le DHCP ne répond pas' },
+                { left: '`192.168.x.x`', right: 'réseau privé de la maison ou du bureau' },
+              ],
+              explanation:
+                'Une adresse `169.254` sur un poste est un bon indice de panne : il n’a pas réussi à joindre le serveur DHCP.',
             },
           },
         ],
@@ -2436,17 +2541,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un lien point-à-point entre 2 routeurs nécessite 2 adresses IP utiles → masque optimal **`/30`** (`255.255.255.252`).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p2_q1',
-              type: 'mcq',
-              prompt: 'Quel masque en notation décimale pointée correspond au préfixe CIDR **`/27`** et combien d’hôtes utilisables offre-t-il ?',
-              options: [
-                '255.255.255.192 — 62 hôtes',
-                '255.255.255.224 — 30 hôtes',
-                '255.255.255.240 — 14 hôtes',
-                '255.255.255.224 — 32 hôtes',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un sous-réseau `/23` offre ___ adresses utilisables pour des machines.',
+              options: ['512', '254', '510', '23'],
+              correctAnswerIndex: 2,
               explanation:
-                '`/27` = 24 bits + 3 bits dans le 4e octet (`128 + 64 + 32 = 224`) → `255.255.255.224`. Il reste `h = 32 - 27 = 5` bits hôtes, soit $2^5 - 2 = 32 - 2 = 30$ hôtes utilisables.',
+                'Il reste $32 - 23 = 9$ bits, donc $2^9 = 512$ adresses. On en retire deux : l’adresse du réseau et celle de broadcast.',
             },
           },
           {
@@ -2467,17 +2568,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : deux adresses dans la même plage `192.168.5.x` ne sont PAS forcément dans le même réseau si le masque est plus long que `/24` (ex. `/26` ou `/27`) !',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p2_q2',
-              type: 'mcq',
-              prompt: 'Quelles sont l’**adresse réseau** et l’**adresse de broadcast** du sous-réseau contenant l’hôte **`192.168.20.75/26`** (`255.255.255.192`) ?',
-              options: [
-                'Réseau 192.168.20.0 — Broadcast 192.168.20.255',
-                'Réseau 192.168.20.64 — Broadcast 192.168.20.127',
-                'Réseau 192.168.20.64 — Broadcast 192.168.20.128',
-                'Réseau 192.168.20.72 — Broadcast 192.168.20.79',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'L’hôte `192.168.5.100/27` appartient au réseau ___.',
+              options: ['`192.168.5.96`', '`192.168.5.64`', '`192.168.5.0`', '`192.168.5.100`'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour `/26` (`.192`), le pas vaut $256 - 192 = 64$. Les multiples sont `0, 64, 128, 192`. `75` tombe entre `64` et `127` : adresse réseau = **`192.168.20.64`**, broadcast = **`192.168.20.127`** (hôtes utiles `.65` à `.126`).',
+                'Le masque `/27` se termine par `224` : le pas est $256 - 224 = 32$. Les réseaux commencent en `0`, `32`, `64`, `96`, `128`… et `100` est entre `96` et `127`.',
             },
           },
           {
@@ -2544,17 +2641,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En VLSM, on choisit pour chaque besoin $H$ le plus petit $h$ tel que $2^h - 2 \\ge H$ (masque `/(32 - h)`), en allouant **impérativement du plus grand sous-réseau vers le plus petit** pour respecter l’alignement binaire.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p2_q4',
-              type: 'mcq',
-              prompt: 'Dans un plan d’adressage **VLSM** sur `192.168.1.0/24`, LAN-A (`100` hôtes) prend `192.168.1.0/25` (`.0–.127`) et LAN-B (`25` hôtes) prend `192.168.1.128/27` (`.128–.159`). Quelle est la plage du 3e sous-réseau LAN-C nécessitant **10 hôtes** ?',
-              options: [
-                '192.168.1.160/28 (adresses .160 à .175, 14 hôtes utiles)',
-                '192.168.1.160/29 (adresses .160 à .167, 6 hôtes utiles)',
-                '192.168.1.159/28 (adresses .159 à .174)',
-                '192.168.1.160/27 (adresses .160 à .191)',
-              ],
+              type: 'true_false',
+              prompt:
+                'En VLSM, les sous-réseaux peuvent avoir des tailles différentes.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Pour `10` hôtes, $2^3 - 2 = 6 < 10$ (insuffisant) et $2^4 - 2 = 14 \\ge 10$ → $h = 4$, masque `32 - 4 = /28` (pas de `16`). Démarrant immédiatement après `.159` à `.160` (multiple de 16), on obtient **`192.168.1.160/28`** (`.160` à `.175`).',
+                'On adapte chaque taille au besoin, en commençant par le plus grand. Le **FLSM**, lui, donne la même taille à tous.',
             },
           },
           {
@@ -2608,6 +2701,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'En binaire, `4 = 00000100` et `5 = 00000101` partagent les **7 premiers bits** du 3e octet (`16 + 7 = 23` bits communs). Les deux `/24` s’agrègent donc exactement en **`192.168.4.0/23`**.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : préfixes et masques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque préfixe à son masque.',
+              pairs: [
+                { left: '`/24`', right: '255.255.255.0' },
+                { left: '`/25`', right: '255.255.255.128' },
+                { left: '`/26`', right: '255.255.255.192' },
+                { left: '`/30`', right: '255.255.255.252' },
+              ],
+              explanation:
+                'Chaque bit ajouté au préfixe divise la taille du réseau par deux. Un `/30`, avec $2$ adresses utiles, convient à une liaison entre deux routeurs.',
             },
           },
         ],
@@ -2664,17 +2779,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'ARP Request = **Broadcast** ; ARP Reply = **Unicast** ; portée strictement limitée au réseau local (ne traverse jamais un routeur).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p3_q1',
-              type: 'mcq',
-              prompt: 'Comment s’effectuent respectivement l’envoi d’une **requête ARP** et celui de la **réponse ARP** sur un réseau local Ethernet ?',
-              options: [
-                'Requête en Unicast et Réponse en Broadcast',
-                'Requête en Broadcast (`FF:FF:FF:FF:FF:FF`) et Réponse en Unicast',
-                'Requête en Multicast et Réponse en Broadcast',
-                'Les deux circulent exclusivement sur Internet via DNS',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Une requête ARP est envoyée en ___ , et la réponse revient en unicast.',
+              options: ['unicast', 'broadcast', 'multicast'],
               correctAnswerIndex: 1,
               explanation:
-                'L’émetteur ignorant la MAC de sa cible, il envoie la **requête ARP en Broadcast** à tout le LAN ; la machine cible, connaissant la MAC source de l’émetteur, lui répond directement en **Unicast**.',
+                'Le poste ne connaît pas encore l’adresse MAC cherchée : il pose la question à tout le réseau local. Seul le poste concerné répond, directement.',
             },
           },
           {
@@ -2723,17 +2834,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La passerelle par défaut d’un hôte appartient **obligatoirement au même sous-réseau IP** que cet hôte : c’est la porte de sortie vers tous les autres réseaux.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p3_q3',
-              type: 'mcq',
-              prompt: 'Un poste `192.168.10.20/24` (passerelle `192.168.10.1`) envoie un paquet au serveur `10.50.0.8`. Quelle adresse **IP destination** et quelle adresse **MAC destination** figurent dans la trame quittant le poste ?',
-              options: [
-                'IP Dst = 192.168.10.1 ; MAC Dst = MAC du serveur 10.50.0.8',
-                'IP Dst = 10.50.0.8 ; MAC Dst = MAC de la passerelle 192.168.10.1',
-                'IP Dst = 10.50.0.8 ; MAC Dst = FF:FF:FF:FF:FF:FF',
-                'IP Dst = 192.168.10.1 ; MAC Dst = MAC de la passerelle 192.168.10.1',
-              ],
+              type: 'true_false',
+              prompt:
+                'Pour joindre un serveur situé sur un autre réseau, la trame porte l’adresse MAC de ce serveur.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’adresse **IP destination** reste toujours celle du destinataire final (`10.50.0.8`). Mais comme il est sur un autre réseau, la trame L2 est adressée au prochain saut local : la **MAC destination** est celle de la passerelle (`192.168.10.1`).',
+                'La trame porte l’adresse MAC de la **passerelle**, car une adresse MAC ne sert que dans le réseau local. L’adresse IP de destination reste celle du serveur.',
             },
           },
           {
@@ -2752,17 +2859,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un routeur ne choisit pas la première ligne de sa table : il applique systématiquement le **Longest Prefix Match** (le masque `/n` le plus grand qui englobe l’IP cible).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p3_q4',
-              type: 'mcq',
-              prompt: 'La table d’un routeur contient : (1) `172.16.0.0/16 → eth0`, (2) `172.16.4.0/24 → eth1`, (3) `172.16.4.128/25 → eth2`, (4) `0.0.0.0/0 → eth3`. Par quelle interface sortira un paquet destiné à **`172.16.4.150`** ?',
-              options: [
-                'eth0 (/16)',
-                'eth1 (/24)',
-                'eth2 (/25)',
-                'eth3 (route par défaut)',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Une table de routage contient `10.0.0.0/8 → eth0`, `10.1.0.0/16 → eth1` et `10.1.2.0/24 → eth2`. Un paquet pour `10.1.5.7` sort par ___.',
+              options: ['`eth0`', '`eth2`', '`eth1`', 'aucune interface'],
               correctAnswerIndex: 2,
               explanation:
-                '`172.16.4.150` appartient aux quatre préfixes, mais `172.16.4.128/25` (`.128` à `.255`) possède le **préfixe le plus long** (`/25 > /24 > /16 > /0`) : le paquet sort donc par **`eth2`**.',
+                'On garde le préfixe le plus long **parmi ceux qui conviennent**. `10.1.5.7` n’est pas dans `10.1.2.0/24`, mais il est dans `10.1.0.0/16`.',
             },
           },
           {
@@ -2823,6 +2926,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Puisque `ping 1.1.1.1` (IP publique externe) répond, les couches 1, 2, 3 et l’accès Internet fonctionnent parfaitement. L’échec sur le nom de domaine prouve une panne de résolution **DNS**.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : protocoles et diagnostic',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: '`ping`', right: 'vérifier qu’une machine répond' },
+                { left: '`traceroute`', right: 'afficher les routeurs traversés' },
+                { left: 'BGP', right: 'routage entre les opérateurs d’Internet' },
+                { left: 'OSPF', right: 'routage à l’intérieur d’une organisation' },
+              ],
+              explanation:
+                'Si `ping 1.1.1.1` marche mais qu’aucun nom de site ne s’ouvre, le problème vient presque toujours du DNS.',
             },
           },
         ],
@@ -2961,17 +3086,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ordre immuable du *3-Way Handshake* TCP : **`SYN`** (client) → **`SYN-ACK`** (serveur) → **`ACK`** (client).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p1_q2',
-              type: 'mcq',
-              prompt: 'Quelle est la séquence exacte des trois drapeaux échangés lors de l’établissement d’une connexion **TCP** (*3-Way Handshake*) ?',
-              options: [
-                'ACK → SYN → FIN',
-                'SYN → SYN-ACK → ACK',
-                'FIN → FIN-ACK → ACK',
-                'SYN → ACK → SYN-ACK',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Pour ouvrir une connexion TCP, le client envoie `SYN`, le serveur répond ___ , puis le client envoie `ACK`.',
+              options: ['`FIN`', '`ACK`', '`RST`', '`SYN-ACK`'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le client envoie `SYN`, le serveur répond `SYN-ACK` (synchronisation + acquittement), puis le client confirme par `ACK` pour ouvrir la connexion TCP.',
+                'En un seul message, le serveur accuse réception (`ACK`) et propose à son tour sa synchronisation (`SYN`). C’est la poignée de main en trois temps.',
             },
           },
           {
@@ -2991,17 +3112,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'TCP transforme un réseau IP non fiable en un tuyau d’octets ordonné, sans perte et sans doublon grâce à `SEQ + ACK + Retransmission + Fenêtre glissante`.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p1_q3',
-              type: 'mcq',
-              prompt: 'Quel mécanisme de **TCP** permet au destinataire d’indiquer à l’émetteur la quantité maximale d’octets qu’il est capable de recevoir avant saturation de sa mémoire tampon ?',
-              options: [
-                'Le champ TTL',
-                'Le contrôle de flux par fenêtre glissante (*Window Size*)',
-                'La requête ARP Broadcast',
-                'Le mode Ad hoc',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Le champ `Window Size` de TCP sert au contrôle ___ : le récepteur annonce ce qu’il peut encore recevoir.',
+              options: ['d’erreur', 'de flux', 'd’accès', 'd’identité'],
               correctAnswerIndex: 1,
               explanation:
-                'TCP assure le **contrôle de flux** grâce au champ *Window Size* (fenêtre glissante) annoncé par le récepteur, limitant la quantité de données en transit non acquittées.',
+                'Si la mémoire du récepteur se remplit, il annonce une fenêtre plus petite et l’émetteur ralentit.',
             },
           },
           {
@@ -3021,17 +3138,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'UDP = en-tête minimal de **8 octets**, sans connexion, sans ACK, latence minimale — idéal pour le temps réel (VoIP/vidéo) et les requêtes-réponses brèves (DNS/DHCP).',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p1_q4',
-              type: 'mcq',
-              prompt: 'Pourquoi les applications de **téléphonie IP (VoIP)** et de **visioconférence en direct** privilégient-elles **UDP** plutôt que **TCP** ?',
-              options: [
-                'Parce qu’UDP garantit la retransmission de 100 % des paquets perdus.',
-                'Parce qu’UDP élimine la latence de connexion et des retransmissions tardives, privilégiant la fluidité temps réel.',
-                'Parce qu’UDP utilise des adresses MAC au lieu d’adresses IP.',
-                'Parce que TCP ne peut pas transporter de données multimédias.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'La visioconférence en direct utilise surtout UDP, même si quelques données se perdent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'En audio/vidéo temps réel, un paquet arrivé en retard est inutile et dégrade la conversation. UDP offre une surcharge minimale (8 octets) et zéro délai de retransmission.',
+                'Une image qui arrive en retard ne sert plus à rien : on préfère la **rapidité**. TCP renvoie les données perdues, mais il fait attendre.',
             },
           },
           {
@@ -3092,6 +3205,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'L’état `LISTEN` indique qu’un service (ici SSH sur le port standard `22`) écoute activement les demandes de connexion (`SYN`) sur toutes les adresses IPv4 locales (`0.0.0.0`).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : TCP et UDP',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch5_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: 'TCP', right: 'livraison sûre et dans l’ordre' },
+                { left: 'UDP', right: 'envoi rapide, sans connexion' },
+                { left: 'Port `0` à `1023`', right: 'services connus, comme le web' },
+                { left: 'État `LISTEN`', right: 'un service attend des connexions' },
+              ],
+              explanation:
+                'L’en-tête d’UDP fait $8$ octets, celui de TCP au moins $20$ : la fiabilité a un prix.',
             },
           },
         ],
@@ -3169,17 +3304,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Mémorise les 4 services en **UDP** du tableau : **DNS (53)**, **DHCP (67/68)** et **TFTP (69)** — tous les autres services classiques (HTTP/S, SSH, FTP, SMTP, IMAP) reposent sur **TCP** !',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p2_q1',
-              type: 'mcq',
-              prompt: 'Quelle association `(Protocole — Transport — Port standard)` est STRICTEMENT EXACTE ?',
-              options: [
-                'HTTPS — UDP — 80',
-                'SSH — TCP — 22',
-                'DNS — TCP uniquement — 443',
-                'DHCP — TCP — 25',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Le protocole SSH utilise TCP et le port ___.',
+              options: ['`22`', '`80`', '`443`', '`25`'],
+              correctAnswerIndex: 0,
               explanation:
-                '**SSH** utilise **TCP sur le port 22**. HTTPS utilise TCP 443 (et HTTP TCP 80) ; DNS utilise surtout UDP 53 ; DHCP utilise UDP 67/68 ; SMTP utilise TCP 25.',
+                '`80` est le port de HTTP, `443` celui de HTTPS et `25` celui de SMTP.',
             },
           },
           {
@@ -3198,17 +3329,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Enregistrements DNS clés : **`A`** = IPv4, **`AAAA`** = IPv6, **`MX`** = serveur mail, **`CNAME`** = alias de nom.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p2_q2',
-              type: 'mcq',
-              prompt: 'Quel type d’enregistrement **DNS** associe un nom de domaine à son **adresse IPv4**, et lequel désigne le **serveur de messagerie** du domaine ?',
-              options: [
-                'MX pour IPv4 et A pour la messagerie',
-                'A pour IPv4 et MX pour la messagerie',
-                'AAAA pour IPv4 et CNAME pour la messagerie',
-                'DHCP pour IPv4 et HTTP pour la messagerie',
-              ],
+              type: 'true_false',
+              prompt:
+                'Dans le DNS, l’enregistrement `MX` donne l’adresse IPv4 d’un site.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’enregistrement **`A`** mappe un nom vers une adresse **IPv4** (`AAAA` vers IPv6), tandis que **`MX`** (*Mail Exchanger*) désigne les serveurs chargés de recevoir les e-mails du domaine.',
+                'L’adresse IPv4 est donnée par l’enregistrement `A` (et l’IPv6 par `AAAA`). `MX` indique le serveur qui reçoit les **e-mails** du domaine.',
             },
           },
           {
@@ -3286,17 +3413,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '**SMTP** = Envoi d’e-mails ; **POP3** = Réception/téléchargement mono-poste ; **IMAP** = Réception/synchronisation multi-appareils sur le serveur.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p2_q5',
-              type: 'mcq',
-              prompt: 'Un cadre commercial veut que ses e-mails, ses dossiers et le statut « lu / non lu » restent automatiquement synchronisés entre son smartphone, son ordinateur portable et sa tablette. Quel couple de protocoles doit-il configurer ?',
-              options: [
-                'SMTP pour l’envoi et IMAP (sécurisé) pour la réception/synchronisation',
-                'POP3 pour l’envoi et FTP pour la réception',
-                'DHCP pour l’envoi et DNS pour la réception',
-                'TFTP pour l’envoi et Telnet pour la réception',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'Pour lire les mêmes e-mails sur un téléphone et un ordinateur, avec le statut « lu » synchronisé, on choisit ___.',
+              options: ['POP3', 'SMTP', 'FTP', 'IMAP'],
+              correctAnswerIndex: 3,
               explanation:
-                '**SMTP** assure l’envoi des messages, tandis qu’**IMAP** conserve et synchronise l’état complet de la boîte aux lettres sur le serveur pour tous les appareils connectés.',
+                'IMAP garde les messages sur le serveur. POP3 les télécharge en général sur un seul appareil. SMTP ne sert qu’à envoyer.',
             },
           },
           {
@@ -3325,6 +3448,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Telnet envoie mots de passe et commandes en clair (facilement interceptables par Wireshark) ; **SSH** établit un canal entièrement chiffré et authentifié sur TCP port 22.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : protocoles d’application',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch5_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque protocole à son utilité.',
+              pairs: [
+                { left: 'DNS', right: 'trouver l’adresse IP d’un nom de site' },
+                { left: 'DHCP', right: 'donner une adresse IP automatiquement' },
+                { left: 'HTTPS', right: 'consulter un site avec des échanges chiffrés' },
+                { left: 'SFTP', right: 'transférer des fichiers de façon chiffrée' },
+              ],
+              explanation:
+                'Telnet, FTP et HTTP envoient tout en clair, mots de passe compris : on les remplace par SSH, SFTP et HTTPS.',
             },
           },
         ],
@@ -3380,17 +3525,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sans le **PAT** (traduction simultanée de l’IP ET du numéro de port), plusieurs machines d’un LAN ne pourraient pas partager en même temps une seule adresse IP publique.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p3_q1',
-              type: 'mcq',
-              prompt: 'Comment le routeur d’une entreprise utilisant le **PAT (NAT surchargé)** avec une unique IP publique `41.202.18.5` sait-il à quel PC interne (`192.168.1.10` ou `192.168.1.11`) remettre une réponse web entrante ?',
-              options: [
-                'En diffusant la réponse en Broadcast à tous les PC du LAN.',
-                'En associant dans sa table PAT un **numéro de port source unique** à chaque connexion interne, ce qui identifie exactement le PC d’origine sur le paquet retour.',
-                'En changeant l’adresse MAC du serveur web distant.',
-                'En demandant au serveur DNS quel PC a effectué la requête.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Avec le PAT, plusieurs ordinateurs partagent une seule adresse IP publique. Le routeur les distingue grâce au ___.',
+              options: ['nom du poste', 'masque', 'numéro de port', 'câble utilisé'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le PAT maintient une table liant `(IP privée, port privé) ↔ (IP publique, port public unique)`. Le port destination du paquet retour lui indique exactement vers quelle IP privée effectuer la traduction inverse.',
+                'Le routeur note dans une table : adresse privée et port d’un côté, adresse publique et port unique de l’autre. Au retour, le port indique le bon ordinateur.',
             },
           },
           {
@@ -3469,17 +3610,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une **DMZ** sert de sas de sécurité : même si un serveur public en DMZ est compromis depuis Internet, le pare-feu bloque tout mouvement latéral vers le **LAN interne**.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p3_q4',
-              type: 'mcq',
-              prompt: 'Quel est l’objectif de sécurité principal d’une **DMZ (Zone Démilitarisée)** dans l’architecture réseau d’une entreprise ?',
-              options: [
-                'Accélérer le débit Wi-Fi des smartphones des visiteurs.',
-                'Isoler les serveurs accessibles depuis Internet (Web, Mail, DNS public) dans un sous-réseau tampon afin de protéger le LAN interne en cas de compromission.',
-                'Remplacer tous les switches par des hubs.',
-                'Désactiver tout chiffrement HTTPS pour simplifier la maintenance.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un serveur web ouvert à Internet se place dans la ___ , séparée du réseau interne.',
+              options: ['NAT', 'table ARP', 'passerelle', 'DMZ'],
+              correctAnswerIndex: 3,
               explanation:
-                'La DMZ cloisonne les serveurs exposés à Internet entre deux barrières de filtrage : si l’un d’eux est piraté, l’attaquant reste confiné dans la DMZ sans accès direct au LAN interne.',
+                'Si le serveur est piraté, l’attaquant reste dans la zone démilitarisée : un pare-feu le sépare encore du réseau interne.',
             },
           },
           {
@@ -3499,17 +3636,13 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans un pare-feu / ACL, l’évaluation s’arrête à la **première règle qui correspond** : place toujours les règles spécifiques AVANT les règles générales, et termine par `DENY ALL`.',
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch5_p3_q5',
-              type: 'mcq',
-              prompt: 'Un administrateur veut bloquer l’accès web (`TCP 80/443`) pour le seul poste `192.168.1.40` tout en l’autorisant pour le reste du réseau `192.168.1.0/24`. Dans quel ordre doit-il écrire ses règles de pare-feu ?',
-              options: [
-                'Ligne 1 : ALLOW 192.168.1.0/24 → 80/443 ; Ligne 2 : DENY 192.168.1.40 → 80/443',
-                'Ligne 1 : DENY 192.168.1.40 → 80/443 ; Ligne 2 : ALLOW 192.168.1.0/24 → 80/443 ; Ligne 3 : DENY ALL',
-                'L’ordre des règles n’a aucune importance sur un pare-feu.',
-                'Ligne 1 : DENY ALL ; Ligne 2 : ALLOW 192.168.1.0/24 → 80/443',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Dans un pare-feu, une règle précise doit être placée avant une règle générale.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Parce que le pare-feu s’arrête à la première règle correspondante (*First Match*), la règle spécifique `DENY 192.168.1.40` doit obligatoirement être placée AVANT la règle générale `ALLOW 192.168.1.0/24`, sinon `192.168.1.40` serait autorisé dès la ligne 1 !',
+                'Le pare-feu applique la **première** règle qui correspond. Si « autoriser tout le réseau » est écrite avant « bloquer le poste 40 », le poste 40 n’est jamais bloqué.',
             },
           },
           {
@@ -3539,6 +3672,28 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un **VPN** (IPsec, WireGuard, OpenVPN) encapsule et chiffre l’ensemble du trafic dans un tunnel sécurisé traversant Internet, garantissant confidentialité et intégrité jusqu’au réseau privé du siège.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : sécurité du réseau',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_reseaux_ch5_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'Redirection de port', right: 'faire entrer une demande vers un serveur interne' },
+                { left: 'Pare-feu à états', right: 'se souvenir des connexions ouvertes de l’intérieur' },
+                { left: 'VPN', right: 'créer un tunnel chiffré à travers Internet' },
+                { left: 'Règle finale « tout refuser »', right: 'bloquer ce qui n’est pas autorisé' },
+              ],
+              explanation:
+                'On combine plusieurs protections : si l’une cède, les autres tiennent encore. C’est la défense en profondeur.',
             },
           },
         ],

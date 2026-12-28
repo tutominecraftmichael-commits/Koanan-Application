@@ -92,17 +92,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
           keyRule: 'Un compte Caisse créditeur est impossible : il révèle un oubli d’entrée ou une sortie enregistrée deux fois.',
           konanTip: 'À l’examen, si ton compte Caisse devient créditeur à une date, reprends tes écritures : c’est toujours une erreur.',
           exercise: {
-            id: `${ID}_p1_q2`,
-            type: 'mcq',
-            prompt: 'En fin de mois, un étudiant obtient un solde CRÉDITEUR de 120 000 F pour le compte 571 Caisse. Que faut-il en conclure ?',
-            options: [
-              'La caisse a un découvert autorisé de 120 000 F',
-              'L’entreprise doit 120 000 F à son caissier',
-              'Il y a une erreur d’enregistrement : une caisse ne peut pas avoir un solde créditeur',
-              'C’est normal si les ventes au comptant ont été faibles',
-            ],
-            correctAnswerIndex: 2,
-            explanation: 'La caisse ne peut pas sortir plus d’espèces qu’elle n’en a reçu : son solde est toujours débiteur ou nul. Un solde créditeur signale une erreur.',
+            id: 'lmd_entd_l1_compta_generale_ch5_p1_q2',
+            type: 'true_false',
+            prompt:
+              'Le solde du compte Caisse n’est jamais créditeur.',
+            options: ['Vrai', 'Faux'],
+            correctAnswerIndex: 0,
+            explanation:
+              'On ne peut pas sortir des billets qu’on n’a pas. Le découvert existe seulement pour la **banque**.',
           },
         },
         {
@@ -118,13 +115,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• Solde : 2 175 000 − 1 800 000 = **375 000 F**, débiteur.',
           formula: { name: 'Solde de caisse', formula: '\\text{Solde} = \\text{Total débit} - \\text{Total crédit}' },
           exercise: {
-            id: `${ID}_p1_q3`,
-            type: 'mcq',
+            id: 'lmd_entd_l1_compta_generale_ch5_p1_q3',
+            type: 'fill_words',
             prompt:
-              'La caisse contient 675 000 F au 01/02/N. Le 03/02 : achat au comptant de marchandises 500 000 F. Le 04/02 : vente au comptant 1 500 000 F. Le 05/02 : salaires payés en espèces 1 300 000 F. Quel est le solde de la caisse au 05/02/N ?',
-            options: ['375 000 F débiteur', '1 675 000 F débiteur', '425 000 F créditeur', '2 175 000 F débiteur'],
-            correctAnswerIndex: 0,
-            explanation: 'Débits : 675 000 + 1 500 000 = 2 175 000 F. Crédits : 500 000 + 1 300 000 = 1 800 000 F. Solde : 2 175 000 − 1 800 000 = 375 000 F, débiteur.',
+              'La caisse contient 240 000 F. On vend pour 380 000 F en espèces, puis on paie 170 000 F de salaire. Il reste ___ F.',
+            options: ['790 000', '30 000', '310 000', '450 000'],
+            correctAnswerIndex: 3,
+            explanation:
+              '240 000 + 380 000 − 170 000 = **450 000** F, solde débiteur.',
           },
         },
         {
@@ -167,17 +165,36 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
           keyRule: 'Aucune charge ni aucun produit dans un dépôt ou un retrait : seulement deux comptes de trésorerie.',
           konanTip: 'Piège classique : enregistrer le retrait comme une vente (C 701). Un retrait n’est jamais un produit !',
           exercise: {
-            id: `${ID}_p1_q5`,
-            type: 'mcq',
-            prompt: 'Le 27/02/N, l’entreprise retire 3 000 000 F en espèces de son compte bancaire pour alimenter sa caisse. Quelle écriture passer ?',
-            options: [
-              'D 521 Banque / C 571 Caisse : 3 000 000',
-              'D 571 Caisse / C 701 Ventes : 3 000 000',
-              'D 571 Caisse / C 521 Banque : 3 000 000',
-              'D 631 Frais bancaires / C 521 Banque : 3 000 000',
+            id: 'lmd_entd_l1_compta_generale_ch5_p1_q5',
+            type: 'fill_words',
+            prompt:
+              'Déposer à la banque des espèces de la caisse : on débite 521 Banque et on crédite ___.',
+            options: ['571 Caisse', '701 Ventes', '401 Fournisseurs', '162 Emprunts'],
+            correctAnswerIndex: 0,
+            explanation:
+              'L’argent change seulement de place, entre deux comptes de trésorerie. Il n’y a ni charge ni produit.',
+          },
+        },
+        {
+          stepNumber: 6,
+          stepKind: 'methode',
+          stepBadge: 'Retenir',
+          stepTheme: 'Règlements',
+          stepTitle: 'Retenir : opérations de caisse',
+          paragraphText:
+            'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+          exercise: {
+            id: 'lmd_entd_l1_compta_generale_ch5_p1_relier',
+            type: 'match',
+            prompt: 'Associe chaque opération à son effet.',
+            pairs: [
+              { left: 'Vente en espèces', right: 'débit du 571' },
+              { left: 'Achat payé en espèces', right: 'crédit du 571' },
+              { left: 'Retrait à la banque pour la caisse', right: 'crédit du 521' },
+              { left: 'Solde créditeur de la caisse', right: 'erreur à rechercher' },
             ],
-            correctAnswerIndex: 2,
-            explanation: 'Le retrait fait entrer des espèces en caisse (débit 571) et diminue l’avoir en banque (crédit 521). Aucun produit ni charge n’apparaît.',
+            explanation:
+              'Pour la caisse : ce qui **entre** va au débit, ce qui **sort** va au crédit.',
           },
         },
       ],
@@ -219,12 +236,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• Pourquoi ce sens « inversé » ? La banque parle de SES livres, où le compte du client est une dette ; l’entreprise, elle, voit son avoir comme un actif.',
           keyRule: 'Avis de débit de la banque = crédit du 521 chez l’entreprise, et inversement.',
           exercise: {
-            id: `${ID}_p2_q1`,
-            type: 'mcq',
-            prompt: 'L’entreprise reçoit de sa banque un AVIS DE DÉBIT de 18 000 F pour frais d’escompte d’effets. Comment le compte 521 Banque est-il mouvementé chez l’entreprise ?',
-            options: ['Débité de 18 000 F', 'Crédité de 18 000 F', 'Il n’est pas mouvementé', 'Débité de 36 000 F'],
+            id: 'lmd_entd_l1_compta_generale_ch5_p2_q1',
+            type: 'fill_words',
+            prompt:
+              'La banque envoie un avis de crédit de 60 000 F. Dans l’entreprise, le compte 521 est ___.',
+            options: ['crédité', 'débité', 'fermé', 'annulé'],
             correctAnswerIndex: 1,
-            explanation: 'Un avis de débit annonce une diminution de l’avoir en banque : chez l’entreprise, le 521 est crédité (et le 631 Frais bancaires débité).',
+            explanation:
+              'Avis de **crédit** : l’argent augmente, donc on débite 521. C’est l’inverse du mot utilisé par la banque.',
           },
         },
         {
@@ -239,17 +258,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• **Solde débiteur** : avoir en banque (actif). **Solde créditeur** : découvert, l’entreprise **doit** de l’argent à la banque (trésorerie-passif).',
           keyRule: 'Contrairement à la caisse, la banque peut avoir un solde créditeur : c’est un découvert.',
           exercise: {
-            id: `${ID}_p2_q2`,
-            type: 'mcq',
-            prompt: 'Au 31/12/N, le compte 521 Banque de la société KADI présente un solde CRÉDITEUR de 2 400 000 F. Que signifie ce solde ?',
-            options: [
-              'La société a 2 400 000 F disponibles en banque',
-              'La société doit 2 400 000 F à sa banque (découvert)',
-              'La société a fait une erreur, car un compte Banque ne peut pas être créditeur',
-              'La banque doit 2 400 000 F de frais à la société',
-            ],
-            correctAnswerIndex: 1,
-            explanation: 'Un solde créditeur du compte Banque est un découvert : c’est une dette envers la banque, classée en trésorerie-passif.',
+            id: 'lmd_entd_l1_compta_generale_ch5_p2_q2',
+            type: 'true_false',
+            prompt:
+              'Un solde créditeur du compte 521 veut dire que l’entreprise doit de l’argent à la banque.',
+            options: ['Vrai', 'Faux'],
+            correctAnswerIndex: 0,
+            explanation:
+              'C’est un **découvert**. Au Bilan, il se place en trésorerie-passif.',
           },
         },
         {
@@ -264,13 +280,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• Débits : 35 000 000 F. Crédits : 250 000 + 2 000 000 + 75 000 = 2 325 000 F.\n' +
             '• Solde : 35 000 000 − 2 325 000 = **32 675 000 F**, débiteur.',
           exercise: {
-            id: `${ID}_p2_q3`,
-            type: 'mcq',
+            id: 'lmd_entd_l1_compta_generale_ch5_p2_q3',
+            type: 'fill_words',
             prompt:
-              'Avoir en banque au 01/03/N : 30 000 000 F. Ensuite : avis de crédit pour un emprunt de 5 000 000 F ; chèque n° 18 émis à BEDA 250 000 F ; retrait d’espèces 2 000 000 F ; avis de débit pour la facture CIE 75 000 F. Quel est le solde du compte 521 ?',
-            options: ['32 675 000 F débiteur', '37 325 000 F débiteur', '27 675 000 F débiteur', '35 000 000 F débiteur'],
-            correctAnswerIndex: 0,
-            explanation: 'Débits : 30 000 000 + 5 000 000 = 35 000 000 F. Crédits : 250 000 + 2 000 000 + 75 000 = 2 325 000 F. Solde : 32 675 000 F, débiteur.',
+              'On a 4 000 000 F en banque. On reçoit 1 500 000 F d’un client, puis un avis de débit de 25 000 F. Le solde est de ___ F.',
+            options: ['5 525 000', '2 475 000', '5 475 000', '5 500 000'],
+            correctAnswerIndex: 2,
+            explanation:
+              '4 000 000 + 1 500 000 − 25 000 = **5 475 000** F. L’avis de débit retire de l’argent.',
           },
         },
         {
@@ -342,6 +359,28 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             ],
             correctAnswerIndex: 1,
             explanation: 'L’avis de débit diminue l’avoir en banque : crédit 521. Les frais sont une charge : débit 631.',
+          },
+        },
+        {
+          stepNumber: 7,
+          stepKind: 'methode',
+          stepBadge: 'Retenir',
+          stepTheme: 'Débit / Crédit',
+          stepTitle: 'Retenir : compte Banque',
+          paragraphText:
+            'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+          exercise: {
+            id: 'lmd_entd_l1_compta_generale_ch5_p2_relier',
+            type: 'match',
+            prompt: 'Associe chaque évènement à l’écriture de l’entreprise.',
+            pairs: [
+              { left: 'Emprunt reçu', right: 'débit 521, crédit 162' },
+              { left: 'Frais prélevés', right: 'débit 631, crédit 521' },
+              { left: 'Client qui paie par virement', right: 'débit 521, crédit 411' },
+              { left: 'Fournisseur payé par chèque', right: 'débit 401, crédit 521' },
+            ],
+            explanation:
+              'La banque tient **ses** comptes, toi les tiens : le même mouvement a deux sens opposés.',
           },
         },
       ],
@@ -428,18 +467,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• **D 514** Chèques à l’encaissement / **C 513** Chèques à encaisser.\n' +
             '• Exemple : chèques n° 1 à 4 : 5 000 000 + 1 000 000 + 3 000 000 + 1 500 000 = **10 500 000 F**.',
           exercise: {
-            id: `${ID}_p3_q3`,
-            type: 'mcq',
+            id: 'lmd_entd_l1_compta_generale_ch5_p3_q3',
+            type: 'fill_words',
             prompt:
-              'Le 16/02/N, l’entreprise remet à l’encaissement 4 chèques reçus : TOURE 5 000 000 F, BOUBA 1 000 000 F, KONAN 3 000 000 F et YEO 1 500 000 F. Quelle écriture passer ?',
-            options: [
-              'D 514 / C 513 : 10 500 000',
-              'D 513 / C 514 : 10 500 000',
-              'D 521 / C 513 : 10 500 000',
-              'D 514 / C 513 : 9 500 000',
-            ],
-            correctAnswerIndex: 0,
-            explanation: 'Total remis : 5 000 000 + 1 000 000 + 3 000 000 + 1 500 000 = 10 500 000 F. Les chèques passent de « à encaisser » (crédit 513) à « à l’encaissement » (débit 514).',
+              'On remet à la banque deux chèques de 700 000 F et 450 000 F. Le compte 514 est débité de ___ F.',
+            options: ['250 000', '700 000', '1 050 000', '1 150 000'],
+            correctAnswerIndex: 3,
+            explanation:
+              '700 000 + 450 000 = **1 150 000** F. Le compte 513 est crédité du même montant.',
           },
         },
         {
@@ -454,18 +489,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• Exemple : remis 10 500 000 F, avis de crédit net 10 490 000 F → frais = **10 000 F**.',
           formula: { name: 'Frais bancaires', formula: '\\text{Frais} = \\text{Montant remis} - \\text{Net crédité}' },
           exercise: {
-            id: `${ID}_p3_q4`,
-            type: 'mcq',
+            id: 'lmd_entd_l1_compta_generale_ch5_p3_q4',
+            type: 'fill_words',
             prompt:
-              'Chèques remis à l’encaissement le 16/02/N : 10 500 000 F. Le 19/02/N, avis de crédit de la banque : net 10 490 000 F. Quelle écriture passer ?',
-            options: [
-              'D 521 10 500 000 / C 514 10 500 000',
-              'D 521 10 490 000 ; D 631 10 000 / C 514 10 500 000',
-              'D 521 10 490 000 / C 514 10 490 000',
-              'D 514 10 500 000 / C 521 10 490 000 ; C 631 10 000',
-            ],
+              'On a remis 2 000 000 F de chèques et la banque crédite 1 994 000 F. Les frais sont de ___ F.',
+            options: ['3 994 000', '6 000', '60 000', '1 994 000'],
             correctAnswerIndex: 1,
-            explanation: 'Frais = 10 500 000 − 10 490 000 = 10 000 F (charge 631). La banque reçoit le net (débit 521) et le compte 514 est soldé pour le montant remis.',
+            explanation:
+              '2 000 000 − 1 994 000 = **6 000** F, au débit du compte 631.',
           },
         },
         {
@@ -498,13 +529,36 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• Le **créancier** n’enregistre le règlement qu’à la **réception de l’avis de crédit**, même s’il a été prévenu avant par son client : **D 521** / **C 411**.',
           keyRule: 'Pas d’avis de crédit, pas d’écriture chez celui qui reçoit le virement.',
           exercise: {
-            id: `${ID}_p3_q6`,
-            type: 'mcq',
+            id: 'lmd_entd_l1_compta_generale_ch5_p3_q6',
+            type: 'true_false',
             prompt:
-              'Le 08/03/N, le client YAO téléphone : « J’ai donné l’ordre de virer 1 500 000 F sur votre compte. » L’avis de crédit de la banque n’arrive que le 11/03/N. Quand l’entreprise enregistre-t-elle D 521 / C 411 YAO ?',
-            options: ['Le 08/03/N, dès l’appel du client', 'Le 11/03/N, à la réception de l’avis de crédit', 'À la fin du mois, lors du rapprochement', 'Jamais : un virement ne s’enregistre pas'],
+              'On enregistre le virement d’un client dès qu’il téléphone pour l’annoncer.',
+            options: ['Vrai', 'Faux'],
             correctAnswerIndex: 1,
-            explanation: 'Le créancier enregistre le virement à la réception de l’avis de crédit, qui est la pièce justificative.',
+            explanation:
+              'On attend l’**avis de crédit** de la banque : c’est la pièce justificative.',
+          },
+        },
+        {
+          stepNumber: 7,
+          stepKind: 'methode',
+          stepBadge: 'Retenir',
+          stepTheme: 'Comptes de transition',
+          stepTitle: 'Retenir : comptes de transition',
+          paragraphText:
+            'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+          exercise: {
+            id: 'lmd_entd_l1_compta_generale_ch5_p3_relier',
+            type: 'match',
+            prompt: 'Associe chaque compte à la situation.',
+            pairs: [
+              { left: '513', right: 'chèque reçu, encore dans l’entreprise' },
+              { left: '514', right: 'chèque remis à la banque, pas encore crédité' },
+              { left: '515', right: 'paiement par carte à encaisser' },
+              { left: '521', right: 'argent déjà disponible en banque' },
+            ],
+            explanation:
+              'Un chèque avance étape par étape : 513, puis 514, puis 521.',
           },
         },
       ],
@@ -569,12 +623,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• **C 521** Banque : total payé.\n' +
             '• Exemple : 200 actions à 15 000 F, frais 50 000 F → D 50 3 000 000 ; D 6311 50 000 ; C 521 3 050 000.',
           exercise: {
-            id: `${ID}_p4_q2`,
-            type: 'mcq',
-            prompt: 'Le 03/03/N, NIM & Cie achète par banque 200 actions ABICI au prix unitaire de 15 000 F ; les frais d’achat s’élèvent à 50 000 F. Quel montant porter au DÉBIT du compte 50 Titres de placement ?',
-            options: ['3 050 000 F', '3 000 000 F', '2 950 000 F', '50 000 F'],
-            correctAnswerIndex: 1,
-            explanation: 'Le compte 50 reçoit le prix d’achat seul : 200 × 15 000 = 3 000 000 F. Les 50 000 F de frais vont au 6311.',
+            id: 'lmd_entd_l1_compta_generale_ch5_p4_q2',
+            type: 'fill_words',
+            prompt:
+              'On achète 80 actions à 12 500 F, avec 20 000 F de frais. Le compte 50 est débité de ___ F.',
+            options: ['1 020 000', '980 000', '1 000 000', '20 000'],
+            correctAnswerIndex: 2,
+            explanation:
+              '80 × 12 500 = **1 000 000** F. Les frais vont au 6311, une charge.',
           },
         },
         {
@@ -588,12 +644,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• Plus-value = prix de cession − coût historique → **C 777** Gains sur cessions de titres de placement.\n' +
             '• Exemple : 150 actions achetées 15 000 F vendues 2 505 000 F : coût 2 250 000 F ; plus-value **255 000 F** → D 521 2 505 000 / C 50 2 250 000 / C 777 255 000.',
           exercise: {
-            id: `${ID}_p4_q3`,
-            type: 'mcq',
-            prompt: 'NIM & Cie a acheté des actions ABICI à 15 000 F l’une. Le 30/03/N, elle vend 150 de ces actions pour un prix global de 2 505 000 F. Quel est le résultat de cession ?',
-            options: ['Plus-value de 255 000 F (compte 777)', 'Moins-value de 255 000 F (compte 677)', 'Plus-value de 2 505 000 F (compte 777)', 'Plus-value de 205 000 F (compte 777)'],
-            correctAnswerIndex: 0,
-            explanation: 'Coût historique : 150 × 15 000 = 2 250 000 F. Plus-value : 2 505 000 − 2 250 000 = 255 000 F, au crédit du 777.',
+            id: 'lmd_entd_l1_compta_generale_ch5_p4_q3',
+            type: 'fill_words',
+            prompt:
+              'On a acheté 60 actions à 8 000 F et on les revend toutes pour 540 000 F. La plus-value est de ___ F.',
+            options: ['540 000', '480 000', '60 000', '9 000'],
+            correctAnswerIndex: 2,
+            explanation:
+              'Coût d’achat : 60 × 8 000 = 480 000. Plus-value : 540 000 − 480 000 = **60 000** F.',
           },
         },
         {
@@ -630,12 +688,36 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• **Erreur 2** : créditer le compte 50 du **prix de vente**. Non : on le crédite du **prix d’achat** des titres vendus ; l’écart va au 777 ou au 677.\n' +
             '• Vérification : après la vente de tous les titres, le compte 50 doit être **soldé**.',
           exercise: {
-            id: `${ID}_p4_q5`,
-            type: 'mcq',
-            prompt: 'Lors de la vente de titres de placement achetés 15 000 F l’un et revendus 16 700 F l’un, de quel montant unitaire le compte 50 doit-il être crédité ?',
-            options: ['16 700 F, le prix de vente', '15 000 F, le prix d’achat (coût historique)', '1 700 F, la plus-value', '31 700 F, la somme des deux prix'],
-            correctAnswerIndex: 1,
-            explanation: 'Le compte 50 est toujours crédité au coût historique (15 000 F par titre) ; la plus-value de 1 700 F par titre va au 777.',
+            id: 'lmd_entd_l1_compta_generale_ch5_p4_q5',
+            type: 'true_false',
+            prompt:
+              'Quand on vend des titres avec un gain, le compte 50 est crédité du prix d’achat.',
+            options: ['Vrai', 'Faux'],
+            correctAnswerIndex: 0,
+            explanation:
+              'Le compte 50 sort à la valeur où il est **entré**. Le gain va à part, au compte 777.',
+          },
+        },
+        {
+          stepNumber: 6,
+          stepKind: 'methode',
+          stepBadge: 'Retenir',
+          stepTheme: 'Placement',
+          stepTitle: 'Retenir : titres de placement',
+          paragraphText:
+            'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+          exercise: {
+            id: 'lmd_entd_l1_compta_generale_ch5_p4_relier',
+            type: 'match',
+            prompt: 'Associe chaque compte à son rôle.',
+            pairs: [
+              { left: '50', right: 'titres gardés peu de temps' },
+              { left: '6311', right: 'frais d’achat des titres' },
+              { left: '777', right: 'gain à la vente' },
+              { left: '677', right: 'perte à la vente' },
+            ],
+            explanation:
+              'Des titres achetés pour rester longtemps dans une société sont, eux, au compte 26 Titres de participation.',
           },
         },
       ],
@@ -676,12 +758,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• Exemples en Côte d’Ivoire : Orange Money, MTN MoMo, Moov Money, Wave, cartes carburant prépayées.\n' +
             '• Compte SYSCOHADA : **55 Instruments de monnaie électronique** (classe 5, trésorerie).',
           exercise: {
-            id: `${ID}_p5_q1`,
-            type: 'mcq',
-            prompt: 'Une entreprise ivoirienne détient 450 000 F sur son compte marchand Wave. Dans quel compte SYSCOHADA cette somme est-elle enregistrée ?',
-            options: ['571 Caisse', '521 Banque', '55 Instruments de monnaie électronique', '411 Clients'],
-            correctAnswerIndex: 2,
-            explanation: 'Les fonds stockés sur un portefeuille de monnaie électronique (Wave, Orange Money, MTN MoMo…) sont enregistrés au compte 55.',
+            id: 'lmd_entd_l1_compta_generale_ch5_p5_q1',
+            type: 'fill_words',
+            prompt:
+              'L’argent placé sur le compte Mobile Money d’une entreprise est enregistré au compte ___.',
+            options: ['55', '571', '521', '401'],
+            correctAnswerIndex: 0,
+            explanation:
+              'Compte **55** : instruments de monnaie électronique. Ce n’est ni la caisse ni la banque.',
           },
         },
         {
@@ -719,17 +803,14 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• **D 6317** Frais sur instruments de monnaie électronique / **C 52**, **C 53** ou **C 57** selon le moyen de paiement.\n' +
             '• Exemple : frais de 1 500 F payés en espèces → D 6317 / C 571 : 1 500.',
           exercise: {
-            id: `${ID}_p5_q3`,
-            type: 'mcq',
-            prompt: 'Pour charger son compte Mobile Money, l’entreprise paie 1 500 F de frais en espèces. Quelle écriture passer ?',
-            options: [
-              'D 55 / C 571 : 1 500',
-              'D 6317 Frais sur instruments de monnaie électronique / C 571 Caisse : 1 500',
-              'D 571 / C 6317 : 1 500',
-              'D 631 Frais bancaires / C 55 : 1 500',
-            ],
-            correctAnswerIndex: 1,
-            explanation: 'Les frais de chargement sont une charge propre à la monnaie électronique (6317), payée ici en espèces (crédit 571).',
+            id: 'lmd_entd_l1_compta_generale_ch5_p5_q3',
+            type: 'true_false',
+            prompt:
+              'Les frais de chargement Mobile Money sont une charge.',
+            options: ['Vrai', 'Faux'],
+            correctAnswerIndex: 0,
+            explanation:
+              'Ils vont au compte **6317**. Ils n’augmentent pas le solde du compte 55.',
           },
         },
         {
@@ -768,18 +849,36 @@ export const COMPTA_TRESORERIE_ENTD_L1_CHAPTER: CurriculumChapter = {
             '• Un écart révèle un oubli : frais prélevés non enregistrés, paiement reçu sans écriture…\n' +
             '• Exemple : chargement 300 000 F, paiement 120 000 F → solde comptable 180 000 F. Si l’opérateur affiche 179 000 F, il manque 1 000 F de frais à enregistrer au 6317.',
           exercise: {
-            id: `${ID}_p5_q5`,
-            type: 'mcq',
+            id: 'lmd_entd_l1_compta_generale_ch5_p5_q5',
+            type: 'fill_words',
             prompt:
-              'Le compte 55 de l’entreprise présente un solde comptable de 180 000 F (chargement 300 000 F, paiement fournisseur 120 000 F). Le relevé de l’opérateur affiche 179 000 F, car des frais de transfert ont été prélevés. Que faire ?',
-            options: [
-              'Rien : l’écart est trop petit pour être enregistré',
-              'Enregistrer les frais de 1 000 F : D 6317 / C 55',
-              'Enregistrer un produit de 1 000 F : D 55 / C 758 Produits divers',
-              'Modifier le solde initial du compte 55',
+              'On charge 200 000 F, puis on paie 75 000 F et 500 F de frais, avec le même compte Mobile Money. Il reste ___ F.',
+            options: ['124 500', '125 000', '125 500', '124 000'],
+            correctAnswerIndex: 0,
+            explanation:
+              '200 000 − 75 000 − 500 = **124 500** F. Si l’on oublie les frais, le solde ne correspond plus à celui de l’opérateur.',
+          },
+        },
+        {
+          stepNumber: 6,
+          stepKind: 'methode',
+          stepBadge: 'Retenir',
+          stepTheme: 'Monnaie électronique',
+          stepTitle: 'Retenir : monnaie électronique',
+          paragraphText:
+            'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+          exercise: {
+            id: 'lmd_entd_l1_compta_generale_ch5_p5_relier',
+            type: 'match',
+            prompt: 'Associe chaque opération à l’écriture.',
+            pairs: [
+              { left: 'Charger le compte avec des espèces', right: 'débit 55, crédit 571' },
+              { left: 'Payer un fournisseur', right: 'débit 401, crédit 55' },
+              { left: 'Encaisser un client', right: 'débit 55, crédit 411' },
+              { left: 'Frais prélevés sur le compte', right: 'débit 6317, crédit 55' },
             ],
-            correctAnswerIndex: 1,
-            explanation: 'Le rapprochement révèle 1 000 F de frais non enregistrés : on les comptabilise (D 6317 / C 55) pour retrouver le solde confirmé par l’émetteur.',
+            explanation:
+              'Compare régulièrement avec le relevé de l’opérateur : un petit écart cache souvent des frais oubliés.',
           },
         },
       ],

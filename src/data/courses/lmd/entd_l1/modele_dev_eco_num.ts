@@ -84,13 +84,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens les trois verbes d’Osterwalder dans l’ordre exact : CRÉER la valeur, DÉLIVRER la valeur, CAPTURER une part de cette valeur.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon Osterwalder & Pigneur (2010), à quelle question fondamentale du modèle économique correspondent les ressources, activités et partenariats clés ?',
-              options: ['Qui ?', 'Quoi ?', 'Comment ?', 'Combien ?'],
-              correctAnswerIndex: 2,
+                'Dans un modèle économique, la question « ___ ? » concerne les coûts et les revenus.',
+              options: ['Qui', 'Quoi', 'Comment', 'Combien'],
+              correctAnswerIndex: 3,
               explanation:
-                'La question « Comment ? » recouvre la chaîne de valeur opérationnelle : ressources clés, activités clés et partenariats permettant de créer et délivrer l’offre.',
+                '**Qui** : les clients. **Quoi** : la proposition de valeur. **Comment** : les ressources et les activités. **Combien** : l’argent.',
             },
           },
           {
@@ -142,18 +142,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention à ne pas tout lister dans « Activités clés » : ne retiens que les 2 ou 3 activités sans lesquelles le modèle s’effondre (ex. gestion de plateforme, matching, sécurité).',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour une start-up SaaS ou une marketplace, à quel bloc du Business Model Canvas appartiennent les bases de données clients, le code propriétaire et la marque ?',
-              options: [
-                'Les sources de revenus',
-                'Les ressources clés',
-                'Les relations clients',
-                'Les segments de marché',
-              ],
-              correctAnswerIndex: 1,
+                'Dans le Business Model Canvas, « développer et entretenir l’application » est une ___ clé.',
+              options: ['activité', 'ressource', 'relation', 'dépense'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les actifs stratégiques nécessaires au fonctionnement du modèle (code, données, talents, marque) relèvent des Ressources clés.',
+                'Une **activité** clé est ce que l’on fait. Une **ressource** clé est ce que l’on possède : le code, la marque, les données.',
             },
           },
           {
@@ -192,18 +187,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle particularité caractérise généralement le bloc « Structure de coûts » d’une entreprise numérique logicielle par rapport à une usine industrielle ?',
-              options: [
-                'Des coûts fixes initiaux importants (R&D, ingénierie) combinés à un coût marginal de reproduction quasi nul',
-                'L’absence totale de coûts de développement logiciel',
-                'Des coûts de matières premières physiques proportionnels à chaque nouveau téléchargement',
-                'L’impossibilité de connaître ses coûts d’hébergement cloud',
-              ],
+                'Pour une entreprise de logiciels, un utilisateur de plus ne coûte presque rien.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Les modèles logiciels supportent d’importants coûts fixes de conception et d’acquisition, mais un coût variable quasi nul lors de l’ajout d’utilisateurs.',
+                'Créer le logiciel coûte cher (**coûts fixes**), mais le coût marginal est très faible.',
             },
           },
           {
@@ -270,6 +260,28 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Le choix du modèle économique détermine les besoins en capitaux, le rythme de croissance, la valorisation par les investisseurs et la capacité de résistance aux chocs.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: '4 questions clés',
+            stepTitle: 'Retenir : Business Model Canvas',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Pour une application de livraison de repas, associe chaque exemple à son bloc.',
+              pairs: [
+                { left: 'Les étudiants pressés', right: 'segments de clients' },
+                { left: 'Un repas chaud en 30 minutes', right: 'proposition de valeur' },
+                { left: 'Les restaurants du quartier', right: 'partenaires clés' },
+                { left: '15 % prélevés sur chaque commande', right: 'sources de revenus' },
+              ],
+              explanation:
+                'Commence toujours par les clients et la proposition de valeur : les autres blocs en découlent.',
+            },
+          },
         ],
       }),
 
@@ -328,18 +340,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Formule d’examen : Proposition de valeur = « Pour [segment cible], notre offre apporte [bénéfice mesurable] mieux que [alternative actuelle] ».',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quelle question centrale répond la « proposition de valeur » d’une entreprise numérique ?',
-              options: [
-                'Quel est le taux d’imposition des sociétés dans le pays ?',
-                'Pourquoi un client choisirait-il cette offre plutôt qu’une autre, et quel bénéfice concret en retire-t-il ?',
-                'Combien de serveurs physiques possède l’hébergeur cloud ?',
-                'Quel langage de programmation utiliser pour le back-end ?',
-              ],
-              correctAnswerIndex: 1,
+                'La proposition de valeur explique ___ un client choisirait cette offre plutôt qu’une autre.',
+              options: ['quand', 'où', 'combien de fois', 'pourquoi'],
+              correctAnswerIndex: 3,
               explanation:
-                'La proposition de valeur exprime la promesse faite au client : le bénéfice distinctif qui motive sa préférence face aux concurrents.',
+                'Elle promet un **bénéfice** clair : gagner du temps, économiser, être rassuré…',
             },
           },
           {
@@ -390,18 +397,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un mode de paiement oblige à dégrader la qualité ou à trahir la confiance qui fait venir l’utilisateur, il y a rupture d’alignement fonctionnel !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lequel de ces cas illustre une rupture grave d’« alignement fonctionnel » entre proposition de valeur et modèle économique ?',
-              options: [
-                'Une plateforme de streaming vidéo sans publicité financée par un abonnement mensuel',
-                'Une messagerie promettant la confidentialité totale des échanges mais financée par le profilage publicitaire des messages',
-                'Une API de paiement B2B facturée au pourcentage de chaque transaction réussie',
-                'Un logiciel de comptabilité en ligne vendu par licence annuelle aux PME',
-              ],
+                'Une messagerie qui promet le secret total peut très bien vivre de la vente des données de ses utilisateurs.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Financer par le pistage publicitaire un outil dont la promesse centrale est la confidentialité contredit directement la proposition de valeur.',
+                'Sa façon de gagner de l’argent **détruit** sa promesse. C’est une rupture de l’alignement fonctionnel.',
             },
           },
           {
@@ -421,18 +423,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans les marchés africains sensibles au risque, le paiement à l’usage ou à la transaction réussie respecte souvent mieux l’alignement temporel qu’un gros engagement annuel d’avance.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que vérifie l’« alignement temporel » entre proposition de valeur et modèle économique ?',
-              options: [
-                'Que tous les employés travaillent exactement aux mêmes horaires de bureau',
-                'Que le moment où l’entreprise capture ses revenus correspond au moment où le client reçoit effectivement la valeur du service',
-                'Que le prix double chaque trimestre automatiquement',
-                'Que la publicité soit diffusée uniquement la nuit',
-              ],
-              correctAnswerIndex: 1,
+                'Faire payer le client au moment où il profite vraiment du service, c’est l’alignement ___.',
+              options: ['temporel', 'fonctionnel', 'incitatif', 'vertical'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’alignement temporel exige que la facturation intervienne en phase avec la réalisation concrète du bénéfice pour l’utilisateur.',
+                'Un client accepte mieux de payer quand il vient de voir l’utilité du service.',
             },
           },
           {
@@ -497,6 +494,28 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Le Freemium exige un très vaste marché adressable et un faible coût d’acquisition pour qu’un petit pourcentage de convertis (2–5 %) finance toute la base.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Proposition de valeur',
+            stepTitle: 'Retenir : trois alignements',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'On gagne seulement si le client gagne aussi.', right: 'alignement incitatif' },
+                { left: 'On fait payer quand le service est rendu.', right: 'alignement temporel' },
+                { left: 'La façon de gagner respecte la promesse.', right: 'alignement fonctionnel' },
+                { left: 'La messagerie secrète vend les données.', right: 'rupture d’alignement' },
+              ],
+              explanation:
+                'Avant de fixer un prix, vérifie ces trois points : la promesse, le moment et les intérêts.',
+            },
+          },
         ],
       }),
 
@@ -559,18 +578,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens les exemples de référence : Apple Hardware & Amazon Retail pour la vente ; Netflix, Spotify & Salesforce pour l’abonnement.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle différence essentielle distingue la « vente directe de biens/services » de « l’abonnement » dans le numérique ?',
-              options: [
-                'L’abonnement interdit toute mise à jour du service',
-                'La vente directe repose sur un achat ponctuel, tandis que l’abonnement instaure un paiement récurrent pour un accès continu',
-                'La vente directe est réservée aux services publics non marchands',
-                'L’abonnement ne peut jamais s’appliquer aux logiciels B2B',
-              ],
+                'Payer une somme fixe chaque mois pour garder l’accès à un service, c’est ___.',
+              options: ['une vente directe', 'un abonnement', 'un don', 'une commission'],
               correctAnswerIndex: 1,
               explanation:
-                'L’abonnement substitue un flux récurrent d’accès temporaire à la transaction unique d’achat.',
+                'La **vente directe** se paie une seule fois. L’abonnement donne un revenu régulier à l’entreprise.',
             },
           },
           {
@@ -590,18 +604,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention à ne pas confondre : dans le Freemium, c’est le même utilisateur qui peut payer pour passer en Premium ; dans la Publicité, un tiers (l’annonceur) paie pour toucher l’utilisateur gratuit.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quels services numériques illustrent typiquement le modèle « Freemium » (gratuit de base + fonctionnalités payantes) ?',
-              options: [
-                'Dropbox, Canva et LinkedIn Premium',
-                'Bloomberg Terminal et Stripe API uniquement',
-                'La vente exclusive de smartphones en magasin',
-                'Uniquement les banques centrales nationales',
-              ],
+                'Dans le modèle freemium, la version de base reste gratuite sans limite de temps.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Dropbox, Canva et LinkedIn Premium proposent un socle gratuit utilisable durablement tout en monétisant des fonctions avancées (stockage, design pro, recrutement/réseau).',
+                'Seules les fonctions avancées se paient. Si tout s’arrête après quelques jours, c’est un **essai gratuit**.',
             },
           },
           {
@@ -716,18 +725,35 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Évite le piège inverse au lancement : proposer 5 modes de facturation compliqués dès le jour 1 trouble les clients. Commence simple, puis hybride avec la croissance !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle trajectoire est recommandée entre le lancement d’une start-up et sa phase de maturité concernant ses sources de revenus ?',
-              options: [
-                'Ne jamais facturer aucun client avant dix ans d’existence',
-                'Valider d’abord un moteur de revenus principal simple et lisible, puis diversifier progressivement vers un modèle hybride résilient',
-                'Imposer six tarifs différents incompatibles dès le premier jour',
-                'Supprimer toute source de revenus dès que la base d’utilisateurs grandit',
-              ],
-              correctAnswerIndex: 1,
+                'Vivre d’une seule source de revenus est risqué : c’est la ___.',
+              options: ['mono-dépendance', 'scalabilité', 'portabilité', 'non-rivalité'],
+              correctAnswerIndex: 0,
               explanation:
-                'La simplicité initiale facilite la compréhension par le marché et les tests PMF, puis l’ajout progressif de revenus complémentaires réduit le risque de mono-dépendance.',
+                'Au lancement, une source simple suffit. Ensuite, on en ajoute d’autres pour mieux résister à un imprévu.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Vente & Abonnement',
+            stepTitle: 'Retenir : sources de revenus',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple à sa source de revenus.',
+              pairs: [
+                { left: 'Faire payer l’usage de son API', right: 'licence' },
+                { left: 'Vendre des analyses à des banques', right: 'données agrégées' },
+                { left: 'Prélever 5 % sur chaque vente', right: 'commission' },
+                { left: 'Afficher des annonces à côté des vidéos', right: 'publicité' },
+              ],
+              explanation:
+                'Un modèle qui réunit plusieurs de ces moteurs est dit **hybride**, comme celui d’Amazon.',
             },
           },
         ],
@@ -835,18 +861,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens ces 5 maillons dans l’ordre de flux financier : l’argent part de l’Annonceur, traverse Agence & AdTech (qui prennent une commission), et rémunère l’Éditeur pour l’audience de l’Internaute.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel rôle jouent les « éditeurs » dans l’écosystème de la publicité en ligne ?',
-              options: [
-                'Ils fabriquent uniquement les écrans de smartphones',
-                'Ils produisent des contenus ou services numériques attirant des internautes et mettent à disposition leurs espaces publicitaires pour se financer',
-                'Ils interdisent aux annonceurs d’acheter de la visibilité',
-                'Ils collectent exclusivement les impôts de l’État',
-              ],
+                'Dans la publicité en ligne, l’éditeur est celui qui paie pour diffuser son annonce.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Les éditeurs (médias, sites, applis, plateformes vidéo) attirent l’audience et vendent l’accès à leurs inventaires publicitaires.',
+                'Celui qui paie est l’**annonceur**. L’**éditeur** possède le site ou l’application et loue ses espaces publicitaires.',
             },
           },
           {
@@ -866,18 +887,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Distingue Search (pull : l’utilisateur cherche activement et clique) vs Display/Vidéo (push : on interrompt ou on accompagne sa navigation pour susciter l’intérêt).',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel mécanisme déclenche l’affichage d’une annonce publicitaire de type « Search » (Google Ads, Bing Ads) ?',
-              options: [
-                'Le hasard complet sans lien avec la page visitée',
-                'La saisie de mots-clés spécifiques traduisant l’intention de recherche de l’internaute',
-                'L’achat préalable d’un journal papier',
-                'La fermeture du navigateur web',
-              ],
-              correctAnswerIndex: 1,
+                'Une annonce qui apparaît parce qu’on a tapé « réparer téléphone » est une publicité ___.',
+              options: ['Search', 'Display', 'vidéo', 'papier'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les annonces Search (liens sponsorisés, Shopping Ads) sont déclenchées en temps réel par les mots-clés saisis dans le moteur de recherche.',
+                'Elle répond à une **intention** : la personne cherche déjà quelque chose. Le **Display** s’affiche pendant qu’on lit autre chose.',
             },
           },
           {
@@ -960,18 +976,35 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Distingue « First-party data » (données collectées directement par le site auprès de ses propres utilisateurs inscrits — très résilientes) et « Third-party cookies » (pisteurs tiers en voie de disparition).',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi de nombreux médias en ligne cherchent-ils à compléter la publicité par des abonnements payants ?',
-              options: [
-                'Parce que la publicité en ligne est interdite pour les journaux',
-                'En raison de la baisse de rendement liée aux bloqueurs de publicité, aux restrictions sur les cookies tiers et à la captation des budgets par les grandes plateformes',
-                'Parce que les abonnements ne nécessitent aucune qualité éditoriale',
-                'Pour réduire volontairement leur nombre de lecteurs à zéro',
-              ],
-              correctAnswerIndex: 1,
+                'Les ___ empêchent l’affichage des annonces et réduisent les revenus des sites.',
+              options: ['bloqueurs de publicité', 'moteurs de recherche', 'abonnements', 'régies'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’essor des adblockers, la restriction du pistage tiers et le duopole Google/Meta fragilisent la rentabilité publicitaire des éditeurs moyens.',
+                'C’est une raison pour laquelle beaucoup de médias proposent aussi un abonnement payant.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Marché biface',
+            stepTitle: 'Retenir : formats de publicité',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque description au format.',
+              pairs: [
+                { left: 'Une vidéo de quelques secondes', right: 'Bumper' },
+                { left: 'Une annonce qui ressemble à un article', right: 'Native Ad' },
+                { left: 'Un rectangle en haut d’une page', right: 'bannière' },
+                { left: 'Un lien sponsorisé dans les résultats', right: 'Search Ad' },
+              ],
+              explanation:
+                'Le bon format dépend du but : faire connaître une marque (vidéo) ou répondre à une recherche précise (Search).',
             },
           },
         ],
@@ -1042,13 +1075,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au M de CPM : il signifie « Mille » (chiffre romain M = 1 000), et non « Million » !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise règle une campagne publicitaire 450 000 FCFA pour obtenir 300 000 affichages. Quel est son CPM (Coût Pour Mille) ?',
-              options: ['150 FCFA', '1 500 FCFA', '3 000 FCFA', '15 000 FCFA'],
-              correctAnswerIndex: 1,
+                'Une campagne coûte 240 000 FCFA pour 80 000 affichages. Son CPM est de ___ FCFA.',
+              options: ['3 000', '300', '30 000', '192'],
+              correctAnswerIndex: 0,
               explanation:
-                'CPM = (450 000 / 300 000) × 1 000 = 1,5 × 1 000 = 1 500 FCFA pour 1 000 impressions.',
+                'CPM = 240 000 ÷ 80 000 × 1 000 = 3 × 1 000 = **3 000** FCFA pour mille affichages.',
             },
           },
           {
@@ -1176,13 +1209,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un e-commerçant paie ses annonces au CPC à 120 FCFA par clic. Si 4 % des visiteurs qui cliquent finalisent un achat, quel est son CPA (Coût Par Acquisition) effectif ?',
-              options: ['480 FCFA', '1 200 FCFA', '3 000 FCFA', '4 800 FCFA'],
-              correctAnswerIndex: 2,
+                'Un clic coûte 90 FCFA et 3 % des clics donnent une vente. Le coût d’une vente (CPA) est de ___ FCFA.',
+              options: ['270', '3 000', '2 700', '30'],
+              correctAnswerIndex: 1,
               explanation:
-                'Pour obtenir 1 achat avec un taux de conversion de 4 % (0,04), il faut en moyenne 1 / 0,04 = 25 clics. CPA = 25 × 120 = 3 000 FCFA.',
+                'Il faut environ 1 ÷ 0,03 ≈ 33,3 clics pour une vente, et 90 ÷ 0,03 = **3 000** FCFA.',
             },
           },
           {
@@ -1202,18 +1235,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est grâce à la puissance prédictive de l’IA sur les données utilisateurs que Meta ou Google peuvent facturer au CPA/CPI tout en restant ultra-rentables !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans quel modèle de facturation publicitaire le risque financier d’inefficacité de la campagne pèse-t-il au maximum sur l’annonceur ?',
-              options: [
-                'Au CPA (Coût Par Acquisition)',
-                'Au CPM (Coût Pour Mille impressions)',
-                'Au CPL (Coût Par Lead qualifié)',
-                'Au CPI (Coût Par Installation)',
-              ],
-              correctAnswerIndex: 1,
+                'Au CPM, l’annonceur paie même si personne n’achète.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Au CPM, l’annonceur paie pour les affichages même s’il n’obtient ni clic ni vente ; il assume donc l’intégralité du risque de non-conversion.',
+                'Au **CPM**, il paie l’affichage, avec ou sans résultat. Au **CPA**, il paie seulement quand l’action voulue a lieu.',
             },
           },
           {
@@ -1245,6 +1273,28 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Bloomberg et Experian vendent directement l’accès à des données structurées, agrégées et analytiques indispensables aux décisions financières B2B.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'CPM & CPV',
+            stepTitle: 'Retenir : tarifs publicitaires',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque sigle à ce que l’on paie.',
+              pairs: [
+                { left: 'CPM', right: 'mille affichages' },
+                { left: 'CPC', right: 'un clic' },
+                { left: 'CPI', right: 'une installation d’application' },
+                { left: 'CPL', right: 'un contact intéressé' },
+              ],
+              explanation:
+                'Plus on avance vers l’action finale, plus le risque passe de l’annonceur à celui qui diffuse la publicité.',
             },
           },
         ],
@@ -1304,18 +1354,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’exemple historique à retenir : iTunes (achat définitif à 0,99 dollar par titre) supplanté par Spotify (abonnement mensuel donnant accès à tout le catalogue).',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle opposition caractérise le passage du modèle transactionnel (iTunes) au modèle par abonnement (Spotify) ?',
-              options: [
-                'Le passage de la gratuité absolue à l’interdiction d’Internet',
-                'Le transfert de la propriété définitive d’un bien acheté à l’unité vers la location d’un accès continu à un service',
-                'Le passage du streaming en ligne à la gravure de CD physiques',
-                'La suppression totale de toute rémunération des éditeurs',
-              ],
-              correctAnswerIndex: 1,
+                'Avec l’abonnement, le client ne paie plus pour posséder un bien, mais pour y avoir ___.',
+              options: ['droit de vote', 'part', 'intérêt', 'accès'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le modèle transactionnel transfère la propriété d’une unité achetée définitivement, alors que l’abonnement donne un accès temporaire récurrent sans transfert de propriété.',
+                'On passe de la **propriété** à l’**accès**. Si l’on arrête de payer, on perd l’accès.',
             },
           },
           {
@@ -1411,18 +1456,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un modèle Freemium typique (Spotify, Dropbox, Zoom), quelle proportion approximative d’utilisateurs payants permet généralement de subventionner la masse gratuite ?',
-              options: [
-                'Entre 2 % et 5 % des utilisateurs',
-                'Au moins 95 % des utilisateurs',
-                'Exactement 0 % des utilisateurs',
-                'Strictement 75 % des utilisateurs',
-              ],
-              correctAnswerIndex: 0,
+                'Un service freemium doit convaincre au moins la moitié de ses utilisateurs de payer.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Dans le Freemium, la conversion de 2 % à 5 % vers les offres payantes suffit généralement à financer l’ensemble du service lorsque le coût marginal est quasi nul.',
+                'En général, **2 à 5 %** d’abonnés payants suffisent, car servir un utilisateur gratuit de plus coûte presque rien.',
             },
           },
           {
@@ -1442,18 +1482,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce prix : afficher un abonnement annuel à « -20 % vs tarif mensuel » ancre le client sur le prix mensuel élevé et sécurise la trésorerie sur 12 mois.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’objectif économique principal du « versioning » (proposer des paliers Essentiel, Standard et Premium comme Netflix) ?',
-              options: [
-                'Empêcher tous les étudiants de s’abonner au service',
-                'Capturer le surplus des différents segments de clientèle selon leur disposition à payer et leurs besoins',
-                'Rendre la facturation impossible à comprendre pour la comptabilité',
-                'Éliminer le coût fixe des serveurs informatiques',
-              ],
-              correctAnswerIndex: 1,
+                'Proposer trois formules, Essentiel, Standard et Premium, s’appelle le ___.',
+              options: ['versioning', 'lock-in', 'churn', 'streaming'],
+              correctAnswerIndex: 0,
               explanation:
-                'En différenciant qualité, écrans ou capacités selon des paliers tarifaires, l’entreprise adapte le prix à la disposition à payer de chaque segment.',
+                'Chacun choisit selon ses besoins et son budget. L’entreprise touche ainsi plus de clients.',
             },
           },
           {
@@ -1485,6 +1520,28 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'En mutualisant un catalogue massif pour un forfait mensuel accessible, le streaming offre beaucoup plus de valeur perçue par franc dépensé que l’achat à l’unité.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Transactionnel vs Récurrent',
+            stepTitle: 'Retenir : formes de tarification',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque description au terme.',
+              pairs: [
+                { left: 'Un seul prix fixe pour tout', right: 'Flat Rate' },
+                { left: 'On paie selon ce que l’on consomme', right: 'Pay-per-use' },
+                { left: 'Plusieurs formules à des prix différents', right: 'versioning' },
+                { left: 'Base gratuite, options payantes', right: 'freemium' },
+              ],
+              explanation:
+                'Pour l’entreprise, l’abonnement apporte des revenus prévisibles ; pour le client, un petit prix au départ et des mises à jour.',
             },
           },
         ],
@@ -1546,18 +1603,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Cite toujours les deux exemples phares de bouquets : Apple One (musique + cloud + TV + jeux) et Google One (stockage + services IA/cloud).',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle stratégie les géants du numérique (Apple One, Google One, Amazon Prime) déploient-ils face à la « fatigue de l’abonnement » des consommateurs ?',
-              options: [
-                'Multiplier par dix le prix de chaque service séparément',
-                'Regrouper plusieurs services numériques complémentaires en un bouquet unique (« bundle ») à tarif avantageux',
-                'Supprimer tous leurs services cloud et musicaux',
-                'Obliger les utilisateurs à payer chaque seconde d’écoute au guichet',
-              ],
-              correctAnswerIndex: 1,
+                'Regrouper musique, vidéo et stockage en une seule offre moins chère s’appelle un ___.',
+              options: ['churn', 'cookie', 'pivot', 'bundle'],
+              correctAnswerIndex: 3,
               explanation:
-                'Les offres groupées (bouquets) réduisent la sensation de prélèvements éparpillés, augmentent la valeur perçue et freinent les résiliations.',
+                'En français : un **bouquet**. Il répond à la fatigue des clients qui ont trop d’abonnements à payer.',
             },
           },
           {
@@ -1577,18 +1629,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Distingue deux formes de lock-in : le lock-in technique/contractuel (format propriétaire, engagement 12 mois) et le lock-in psychologique/usage (historiques, playlists, habitudes).',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p4_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que désigne le « lock-in » (coût de changement / enfermement) dans l’économie de l’abonnement ?',
-              options: [
-                'La fermeture physique des magasins le dimanche',
-                'La difficulté et le coût psychologique ou technique pour un usager de quitter une plateforme où il a accumulé historiques, playlists et configurations',
-                'L’impossibilité de créer un mot de passe sécurisé',
-                'La gratuité à vie d’un service public',
-              ],
-              correctAnswerIndex: 1,
+                'Rester chez un service parce qu’il serait trop pénible d’en changer, c’est le ___.',
+              options: ['cash-flow', 'bundle', 'lock-in', 'spam'],
+              correctAnswerIndex: 2,
               explanation:
-                'Plus l’usager personnalise le service et y accumule de données (playlists, historiques), plus le coût perçu de migration vers un concurrent augmente.',
+                'Plus on y a mis de listes, de photos ou de réglages, plus le départ paraît difficile.',
             },
           },
           {
@@ -1670,18 +1717,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège de dépendance : certains logiciels SaaS de création bloquent l’ouverture de vos anciens fichiers dès que vous arrêtez de payer — exigez toujours un export en format ouvert (PDF, CSV, PNG) !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p4_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel risque fondamental résume la notion de « dépossession » dans l’économie de l’abonnement ?',
-              options: [
-                'L’obligation de revendre ses disques vinyles en brocante',
-                'Le fait que l’utilisateur perde immédiatement l’accès à ses contenus, outils ou productions en cas de non-paiement ou de fermeture de la plateforme',
-                'L’impossibilité de résilier un abonnement gratuit',
-                'Le paiement en double de la TVA par les opérateurs télécoms',
-              ],
+                'Quand on arrête un abonnement à un service de musique, on garde tous ses morceaux.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Puisque l’usager loue un accès plutôt qu’il n’acquiert un bien, toute interruption d’abonnement ou fermeture du service entraîne la perte d’accès.',
+                'On payait un **accès**, pas les morceaux : tout disparaît. C’est le risque de dépossession.',
             },
           },
           {
@@ -1713,6 +1755,28 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'L’illimité pousse à une consommation plus intensive (streaming continu, stockage massif), augmentant l’empreinte énergétique des infrastructures réseau et cloud.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Fatigue & Bouquets',
+            stepTitle: 'Retenir : limites de l’abonnement',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch2_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque limite à son exemple.',
+              pairs: [
+                { left: 'Fatigue de l’abonnement', right: 'trop de petits prélèvements chaque mois' },
+                { left: 'Exclusion', right: 'pas de carte bancaire, donc pas d’accès' },
+                { left: 'Surconsommation', right: 'regarder sans arrêt pour rentabiliser le forfait' },
+                { left: 'Barrière à l’entrée', right: 'un géant qui a déjà des millions d’abonnés' },
+              ],
+              explanation:
+                'Payer à la semaine ou par Mobile Money permet de toucher les personnes sans carte bancaire.',
             },
           },
         ],
@@ -1791,18 +1855,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Relie cette évolution à la théorie des coûts de transaction (Ronald Coase) : quand coordonner des acteurs externes sur une appli coûte moins cher que tout produire en interne, la plateforme bat le pipeline !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel facteur économique explique principalement l’essor mondial des plateformes numériques par rapport aux circuits traditionnels ?',
-              options: [
-                'L’augmentation massive des coûts de communication et de papier',
-                'L’effondrement des coûts de transaction, de distribution et de mise en relation grâce à Internet, au mobile et au cloud',
-                'La disparition complète de la demande des consommateurs',
-                'L’interdiction légale des entreprises linéaires',
-              ],
+                'Internet a fait augmenter le coût de mise en relation entre vendeurs et acheteurs.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Internet, le mobile et le cloud ont réduit les coûts de distribution et de transaction, rendant possible la coordination automatisée à grande échelle.',
+                'Il l’a fait **chuter** : trouver, comparer et payer se fait en quelques secondes. C’est ce qui a permis l’essor des plateformes.',
             },
           },
           {
@@ -1864,18 +1923,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le modèle pipeline contrôle la production en interne (CAPEX élevés) ; la plateforme asset-light orchestre une offre externe à coût marginal quasi nul.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que signifie le caractère « asset-light » (léger en actifs) d’une plateforme comme Airbnb ou Uber par rapport à une entreprise linéaire ?',
-              options: [
-                'Elle n’a besoin d’aucun ingénieur informatique ni serveur',
-                'Elle ne possède pas les actifs physiques de l’offre (chambres, véhicules), ce qui lui permet de croître très vite sans investissements immobiliers ou matériels lourds',
-                'Elle vend exclusivement des produits pesant moins de 1 kilogramme',
-                'Elle refuse tout paiement électronique',
-              ],
-              correctAnswerIndex: 1,
+                'Une plateforme qui ne possède ni voitures ni logements est dite « ___ ».',
+              options: ['asset-light', 'offline', 'flat rate', 'low-code'],
+              correctAnswerIndex: 0,
               explanation:
-                'Asset-light signifie que la plateforme n’immobilise pas de capitaux dans la propriété des logements ou véhicules : elle mobilise la capacité déjà existante des offreurs partenaires.',
+                '« Légère en actifs » : elle grandit vite, car ce sont les membres qui apportent les voitures ou les logements.',
             },
           },
           {
@@ -1892,18 +1946,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour résoudre le problème de l’œuf et de la poule au lancement, les plateformes commencent souvent **hyper-localement** (un seul quartier ou une seule ville comme Cocody/Plateau à Abidjan) afin d’y concentrer une liquidité immédiate !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle stratégie classique utilisent les plateformes bifaces pour surmonter le problème de l’œuf et de la poule et atteindre la taille critique ?',
-              options: [
-                'Facturer immédiatement des frais d’entrée très élevés aux deux côtés simultanément',
-                'Subventionner ou rendre gratuit l’accès au côté le plus sensible au prix (ou lancer sur une zone géographique restreinte) pour attirer rapidement l’autre côté',
-                'Interdire aux utilisateurs de laisser des avis',
-                'Construire d’abord des magasins physiques dans chaque village',
-              ],
-              correctAnswerIndex: 1,
+                'Au lancement, une plateforme rend souvent son service gratuit pour le groupe le plus ___ au prix.',
+              options: ['indifférent', 'éloigné', 'riche', 'sensible'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le subventionnement croisé (gratuité d’un côté financée par l’autre) et le lancement hyper-local permettent de créer rapidement la liquidité nécessaire à la taille critique.',
+                'Ce groupe vient en nombre, ce qui attire l’autre groupe, prêt à payer. On sort ainsi du problème de l’œuf et de la poule.',
             },
           },
           {
@@ -1967,6 +2016,28 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Un agrégateur (comme Google, Uber ou Booking) capte directement la relation client et modularise les fournisseurs en arrière-plan.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Coûts de transaction',
+            stepTitle: 'Retenir : entreprises et plateformes',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Entreprise pipeline', right: 'acheter, produire, puis vendre' },
+                { left: 'Marketplace', right: 'un lieu où plusieurs vendeurs proposent leurs produits' },
+                { left: 'Agrégateur', right: 'une interface unique qui maîtrise la relation client' },
+                { left: 'Effet de réseau négatif', right: 'trop de monde ou d’abus dégrade le service' },
+              ],
+              explanation:
+                'Une plateforme réunit cinq éléments : des règles, des données, une interface, un paiement et de la confiance.',
+            },
+          },
         ],
       }),
 
@@ -2023,18 +2094,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avant Internet : pouvoir = contrôler la distribution rare. Avec Internet : pouvoir = contrôler la demande et l’expérience utilisateur.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon la théorie de l’agrégation, où se situe désormais le principal levier de pouvoir économique sur Internet ?',
-              options: [
-                'Dans la possession exclusive d’imprimeries papier',
-                'Dans le contrôle de la demande et de l’expérience utilisateur à grande échelle, qui permet de modulariser les fournisseurs',
-                'Dans l’interdiction faite aux fournisseurs de créer un site web',
-                'Dans l’augmentation manuelle des délais de livraison',
-              ],
-              correctAnswerIndex: 1,
+                'Selon la théorie de l’agrégation, le pouvoir appartient à celui qui contrôle la relation avec ___.',
+              options: ['les usines', 'les imprimeurs', 'les utilisateurs', 'les transporteurs'],
+              correctAnswerIndex: 2,
               explanation:
-                'La distribution numérique étant devenue abondante, la valeur et le pouvoir migrent vers l’agrégateur qui contrôle la relation directe avec les utilisateurs.',
+                'Distribuer ne coûte presque plus rien. Ce qui est rare, c’est l’attention du client : celui qui l’a choisit ses fournisseurs.',
             },
           },
           {
@@ -2141,18 +2207,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le mécanisme d’**escrow (paiement séquestre)** : en e-commerce africain, c’est l’arme absolue contre la peur de l’arnaque en ligne !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel mécanisme de confiance numérique consiste pour une plateforme à bloquer temporairement l’argent de l’acheteur et à ne le libérer au vendeur qu’une fois la livraison confirmée ?',
-              options: [
-                'Le paiement séquestre (escrow)',
-                'La publicité au CPM',
-                'La tarification au forfait illimité',
-                'Le blocage des cookies tiers',
-              ],
+                'Garder l’argent de l’acheteur jusqu’à la livraison est un paiement ___.',
+              options: ['séquestre', 'comptant', 'gratuit', 'anonyme'],
               correctAnswerIndex: 0,
               explanation:
-                'Le paiement séquestre (escrow) sécurise les transactions entre inconnus en conditionnant le versement au vendeur à la bonne réception du bien ou service.',
+                'L’acheteur est protégé contre un vendeur malhonnête, et le vendeur sait que l’argent est bien là.',
             },
           },
           {
@@ -2200,18 +2261,35 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au taux de commission (*take rate*) trop élevé : s’il dépasse la valeur perçue de la plateforme, vendeurs et acheteurs contournent l’application pour traiter directement hors plateforme !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel risque majeur court une plateforme de mise en relation si elle fixe un taux de commission (take rate) excessif par rapport à la valeur qu’elle apporte ?',
-              options: [
-                'Les utilisateurs vont lui verser des dons supplémentaires',
-                'Le contournement de la plateforme (désintermédiation sauvage : offreurs et clients concluent la transaction hors plateforme pour éviter la commission)',
-                'La suppression automatique de ses coûts de serveurs',
-                'La transformation immédiate en entreprise industrielle',
-              ],
-              correctAnswerIndex: 1,
+                'Une plateforme qui augmente trop sa commission peut perdre de l’argent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Une commission disproportionnée incite fortement les deux parties à se contacter hors plateforme après la première mise en relation.',
+                'Vendeurs et clients s’arrangent alors **hors de la plateforme**, et elle ne touche plus rien.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Renversement de valeur',
+            stepTitle: 'Retenir : agrégation et gouvernance',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Matching', right: 'proposer la bonne offre à la bonne personne' },
+                { left: 'Curation', right: 'trier et contrôler la qualité des offres' },
+                { left: 'Volant de croissance', right: 'plus d’usagers, donc plus d’offres, et ainsi de suite' },
+                { left: 'Take rate', right: 'la part que garde la plateforme' },
+              ],
+              explanation:
+                'Les avis, les notes et les sanctions protègent la confiance : sans elle, les acheteurs partent.',
             },
           },
         ],
@@ -2270,18 +2348,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Phrase d’or à retenir pour tes analyses stratégiques : « La technologie est un moyen au service du modèle économique, jamais une fin en soi. »',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que signifie le principe « la technologie soutient le modèle économique, elle ne le remplace pas » ?',
-              options: [
-                'Qu’une plateforme numérique peut fonctionner sans aucun serveur ni logiciel',
-                'Qu’une infrastructure technique avancée ne garantit pas le succès commercial si la proposition de valeur, la demande client et la monétisation ne sont pas solides',
-                'Que les entreprises numériques doivent renoncer au Cloud',
-                'Que les ingénieurs ne doivent pas travailler avec les économistes',
-              ],
+                'Une excellente technologie suffit pour réussir, même sans clients intéressés.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La technologie permet d’exécuter et de scaler un modèle économique pertinent, mais ne peut se substituer à l’adéquation produit-marché ni à la capture de valeur.',
+                'La technologie **soutient** le modèle économique, elle ne le remplace pas. Il faut d’abord un vrai besoin et un client prêt à payer.',
             },
           },
           {
@@ -2299,18 +2372,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le Cloud convertit une charge fixe lourde (CAPEX) en charge variable élastique (OPEX), alignée sur la courbe de croissance de la plateforme.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel avantage financier majeur le Cloud computing (facturé à l’usage) procure-t-il à une jeune plateforme numérique en forte croissance ?',
-              options: [
-                'Il l’oblige à acheter immédiatement un immeuble de serveurs physiques',
-                'Il remplace un investissement initial lourd (CAPEX) par des coûts variables élastiques (OPEX) capables d’absorber automatiquement les pics de trafic',
-                'Il garantit que les concurrents ne pourront jamais utiliser Internet',
-                'Il supprime l’obligation de payer les taxes locales',
-              ],
-              correctAnswerIndex: 1,
+                'Louer des serveurs dans le Cloud remplace un gros achat de départ par des dépenses ___.',
+              options: ['secrètes', 'irréversibles', 'fiscales', 'variables'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’élasticité du Cloud évite le surinvestissement initial (CAPEX) et adapte dynamiquement la capacité et la facture au trafic réel (OPEX).',
+                'On passe du **CAPEX** (investir au départ) à l’**OPEX** (payer selon l’usage).',
             },
           },
           {
@@ -2415,18 +2483,35 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Construis d’abord un MVP léger pour prouver la demande, puis investis dans la scalabilité technique à mesure que le volume de transactions le justifie.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Avant de financer une architecture cloud distribuée très coûteuse, quelle étape une start-up numérique doit-elle prioritairement réussir ?',
-              options: [
-                'Construire son propre datacenter privé',
-                'Valider la demande client et le modèle économique à travers un Produit Minimum Viable (MVP) léger et peu coûteux',
-                'Recruter 200 commerciaux avant d’avoir un produit',
-                'Lancer une campagne publicitaire mondiale à la télévision',
-              ],
+                'Une première version très simple, faite pour tester l’idée, est un ___.',
+              options: ['CPM', 'MVP', 'ERP', 'KPI'],
               correctAnswerIndex: 1,
               explanation:
-                'Un MVP permet de tester la proposition de valeur et la disposition à payer des clients à moindre risque avant d’investir lourdement dans l’infrastructure de passage à l’échelle.',
+                'MVP : produit minimum viable. On vérifie que l’idée plaît avant de dépenser beaucoup.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Tech ≠ Modèle',
+            stepTitle: 'Retenir : technique et argent',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son effet.',
+              pairs: [
+                { left: 'Latence élevée', right: 'le client abandonne avant de payer' },
+                { left: 'Vendor lock-in', right: 'dépendre d’un seul fournisseur technique' },
+                { left: 'API', right: 'ajouter vite une fonction déjà prête' },
+                { left: 'Élasticité', right: 'suivre les pics de visites automatiquement' },
+              ],
+              explanation:
+                'Sur un réseau mobile lent, une application légère peut faire vendre davantage qu’une application très belle.',
             },
           },
         ],
@@ -2548,18 +2633,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Yahoo = portail média, bannières, coûts de contenu élevés, logique d’audience ; Google = recherche simple, mots-clés aux enchères, CPC, publicité mesurable.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle combinaison caractérise le modèle économique qui a permis à Google de dominer Yahoo ?',
-              options: [
-                'Portail média encombré, bannières au CPM et coûts éditoriaux élevés',
-                'Recherche simple, vente de mots-clés aux enchères, facturation au CPC et publicité mesurable',
-                'Vente de journaux papier par abonnement postal',
-                'Suppression totale de toute publicité sur son moteur de recherche',
-              ],
-              correctAnswerIndex: 1,
+                'Contrairement à Yahoo, Google a misé sur une page simple et une publicité payée ___.',
+              options: ['au clic', 'à la minute', 'au mois', 'au kilo'],
+              correctAnswerIndex: 0,
               explanation:
-                'Google a combiné interface simple, enchères sur mots-clés intentionnels et facturation mesurable au CPC, tout en évitant les lourds coûts de production de contenu de Yahoo.',
+                'L’annonceur ne paie que si l’internaute clique : le résultat est facile à mesurer. Yahoo vendait surtout des bannières sur un portail très chargé.',
             },
           },
           {
@@ -2606,18 +2686,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un effet de réseau **global** (Airbnb) est plus défendable qu’un effet de réseau **local** (VTC), où un concurrent bien financé peut attaquer ville par ville.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi la concurrence entre applications VTC (Uber, Yango, Bolt) reste-t-elle souvent plus intense localement que celle autour d’Airbnb ?',
-              options: [
-                'Parce que les voitures n’ont pas de GPS',
-                'Parce que les effets de réseau du VTC sont essentiellement locaux (ville par ville), permettant à un nouvel entrant de conquérir une ville sans être leader mondial',
-                'Parce que le VTC est gratuit pour les passagers',
-                'Parce qu’Airbnb possède tous les hôtels du monde',
-              ],
+                'Un passager d’une ville profite directement du nombre de chauffeurs d’une autre ville.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Dans le VTC, un passager à Abidjan se soucie uniquement de la densité de chauffeurs à Abidjan (effet de réseau local), ce qui facilite l’entrée d’un challenger localement bien financé.',
+                'Pour le transport, l’effet de réseau est **local** : seuls comptent les chauffeurs de sa propre ville. Un nouveau concurrent peut donc attaquer ville par ville.',
             },
           },
           {
@@ -2692,18 +2767,35 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Sous-estimation de la croissance exponentielle** : au début, une plateforme semble petite et peu rentable ; quand ses effets de réseau explosent, il est déjà trop tard pour la rattraper.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi un leader historique rentable hésite-t-il souvent à adopter un nouveau modèle numérique (comme l’abonnement streaming ou la plateforme asset-light) ?',
-              options: [
-                'Parce qu’il ne dispose d’aucun client existant',
-                'Par crainte de cannibaliser ses revenus historiques à court terme et en raison de l’inertie liée à ses actifs physiques lourds',
-                'Parce que la loi interdit aux grandes entreprises de créer des sites web',
-                'Parce que les modèles numériques sont toujours moins rentables à long terme',
-              ],
-              correctAnswerIndex: 1,
+                'Un leader hésite parfois à innover, car il a peur de ___ ses propres ventes.',
+              options: ['subventionner', 'publier', 'cannibaliser', 'automatiser'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le « dilemme de l’innovateur » pousse souvent les acteurs installés à protéger leurs marges traditionnelles plutôt que de se transformer avant qu’un entrant ne capte le marché.',
+                'C’est le **dilemme de l’innovateur** : protéger les gains d’aujourd’hui fait parfois perdre le marché de demain.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Cas d’école',
+            stepTitle: 'Retenir : études de cas',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque entreprise à son choix principal.',
+              pairs: [
+                { left: 'iTunes', right: 'vendre la musique morceau par morceau' },
+                { left: 'Spotify', right: 'donner accès à tout le catalogue' },
+                { left: 'Airbnb', right: 'proposer des logements sans les posséder' },
+                { left: 'Jumia', right: 'accepter le paiement à la livraison' },
+              ],
+              explanation:
+                'Ce n’est pas toujours la meilleure technologie qui gagne : c’est souvent le modèle économique le mieux adapté au client.',
             },
           },
         ],
@@ -2767,13 +2859,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une start-up numérique dépense 4 500 000 FCFA en marketing et force de vente au cours d’un mois pour recruter 300 nouveaux clients payants. Quel est son CAC ?',
-              options: ['1 500 FCFA', '15 000 FCFA', '45 000 FCFA', '150 000 FCFA'],
-              correctAnswerIndex: 1,
+                'Une start-up dépense 2 400 000 FCFA et gagne 160 clients. Son CAC est de ___ FCFA.',
+              options: ['1 500', '24 000', '15 000', '384 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'CAC = 4 500 000 / 300 = 15 000 FCFA par nouveau client payant acquis.',
+                'CAC = 2 400 000 ÷ 160 = **15 000** FCFA par client gagné.',
             },
           },
           {
@@ -2791,13 +2883,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Diviser son taux de churn mensuel par 2 double mécaniquement la durée de vie moyenne client et la Lifetime Value (LTV).',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si un service d’abonnement numérique affiche un taux de résiliation (churn) mensuel moyen de 4 %, quelle est la durée de vie moyenne estimée d’un abonné ?',
-              options: ['4 mois', '10 mois', '25 mois', '40 mois'],
-              correctAnswerIndex: 2,
+                'Avec un churn mensuel de 8 %, un abonné reste en moyenne ___ mois.',
+              options: ['8', '80', '25', '12,5'],
+              correctAnswerIndex: 3,
               explanation:
-                'Durée de vie moyenne = 1 / Churn = 1 / 0,04 = 25 mois.',
+                'Durée de vie = 1 ÷ churn = 1 ÷ 0,08 = **12,5** mois. Plus le churn est petit, plus le client reste.',
             },
           },
           {
@@ -2921,18 +3013,35 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne jamais accélérer les dépenses publicitaires tant que la rentabilité unitaire ($\\text{LTV} > \\text{CAC}$, idéalement $\\ge 3$) n’est pas prouvée.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une start-up constate que son CAC vaut 25 000 FCFA alors que sa LTV n’est que de 15 000 FCFA. Que doit-elle faire en priorité ?',
-              options: [
-                'Multiplier par dix son budget publicitaire pour perdre plus vite sur chaque client',
-                'Freiner l’acquisition payante pour améliorer d’abord la rétention (réduire le churn), augmenter la valeur client (ARPU) et abaisser le CAC',
-                'Supprimer toute mesure de ses indicateurs financiers',
-                'Rendre son service payant totalement gratuit sans aucun autre revenu',
-              ],
+                'Si un client coûte 18 000 FCFA à gagner et rapporte 11 000 FCFA, il faut vite en recruter davantage.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Avec LTV < CAC, chaque nouveau client creuse le déficit. Il faut impérativement assainir les unit economics (rétention, ARPU, acquisition organique) avant de scaler.',
+                'Chaque nouveau client fait **perdre** 7 000 FCFA. Il faut d’abord mieux garder les clients et réduire le coût d’acquisition.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Acquisition & Revenu',
+            stepTitle: 'Retenir : indicateurs',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque sigle ou terme à son sens.',
+              pairs: [
+                { left: 'CAC', right: 'ce que coûte un nouveau client' },
+                { left: 'LTV', right: 'ce que rapporte un client pendant toute sa vie' },
+                { left: 'ARPU', right: 'le revenu moyen par utilisateur' },
+                { left: 'Churn', right: 'la part des clients qui partent' },
+              ],
+              explanation:
+                'On vise souvent une LTV au moins **trois fois** plus grande que le CAC.',
             },
           },
         ],
@@ -2997,18 +3106,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les autorités de concurrence surveillent l’auto-préférence et garantissent un accès équitable aux marchés numériques pour les PME.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle pratique anticoncurrentielle appelle-t-on « auto-préférence » (self-preferencing) sur une grande plateforme numérique ?',
-              options: [
-                'Le fait pour un utilisateur de choisir son mot de passe préféré',
-                'Le fait pour une plateforme dominante de favoriser algorithmiquement ses propres produits ou services au détriment des vendeurs tiers concurrents',
-                'La baisse volontaire des commissions pour aider les petites entreprises',
-                'L’obligation d’afficher le prix TTC',
-              ],
-              correctAnswerIndex: 1,
+                'Une plateforme place toujours ses propres produits en premier : c’est de l’ ___.',
+              options: ['auto-préférence', 'interopérabilité', 'inclusion', 'élasticité'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’auto-préférence consiste pour une plateforme agissant comme intermédiaire dominant à avantager ses propres offres dans les résultats ou l’interface.',
+                'Les vendeurs tiers sont désavantagés sans le savoir. Quand la plateforme est dominante, c’est un abus.',
             },
           },
           {
@@ -3025,18 +3129,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La régulation économique des plateformes doit moderniser à la fois la fiscalité transfrontalière et la protection sociale des travailleurs indépendants pilotés par algorithme.',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi la fiscalité des grandes plateformes numériques internationales pose-t-elle un défi particulier aux États ?',
-              options: [
-                'Parce que les plateformes refusent d’utiliser des ordinateurs',
-                'Parce qu’elles génèrent d’importants revenus dans un pays sans y avoir nécessairement d’établissement physique traditionnel, ce qui complique l’imposition classique',
-                'Parce que le numérique est exonéré d’impôt par la Constitution mondiale',
-                'Parce que les utilisateurs paient uniquement en troc',
-              ],
-              correctAnswerIndex: 1,
+                'Il est difficile de faire payer des impôts à une plateforme sans bureau dans le pays.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La dématérialisation permet de monétiser des millions d’utilisateurs locaux depuis l’étranger sans présence physique, obligeant les États à adapter leurs règles fiscales.',
+                'Les règles fiscales classiques sont fondées sur la **présence physique** : elles s’appliquent mal au numérique.',
             },
           },
           {
@@ -3111,18 +3210,13 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’interopérabilité est un levier pro-concurrence puissant : quand tu peux transférer ton argent ou tes données d’une appli à une autre sans friction, les plateformes doivent mériter ta fidélité par la qualité !',
             exercise: {
               id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel effet économique majeur produit l’interopérabilité des services de paiement mobile dans l’espace UEMOA ?',
-              options: [
-                'Elle empêche les utilisateurs de transférer de l’argent entre deux opérateurs différents',
-                'Elle réduit les coûts de changement (lock-in), stimule la concurrence sur la qualité et les prix, et renforce l’inclusion financière',
-                'Elle augmente artificiellement le coût marginal des transactions',
-                'Elle oblige chaque citoyen à utiliser uniquement des chèques papier',
-              ],
-              correctAnswerIndex: 1,
+                'Envoyer de l’argent d’un opérateur mobile à un autre est possible grâce à l’ ___.',
+              options: ['exclusivité', 'obsolescence', 'asymétrie', 'interopérabilité'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’interopérabilité supprime les silos fermés, facilite les paiements universels entre acteurs et encourage une concurrence saine au bénéfice des usagers.',
+                'Les services communiquent entre eux. Le client n’est plus enfermé, et la concurrence se fait sur le prix et la qualité.',
             },
           },
           {
@@ -3154,6 +3248,28 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le succès durable repose sur l’adéquation au contexte local (besoin + Mobile Money), la rigueur des métriques unitaires, une tech agile et la confiance réglementaire.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Concurrence & PME',
+            stepTitle: 'Retenir : réguler les plateformes',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_modele_dev_eco_num_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque enjeu à l’action adaptée.',
+              pairs: [
+                { left: 'Vie privée', right: 'protéger les données personnelles' },
+                { left: 'Algorithmes opaques', right: 'exiger de la transparence' },
+                { left: 'Contenus dangereux', right: 'imposer une modération' },
+                { left: 'Dépendance à l’étranger', right: 'créer des centres de données locaux' },
+              ],
+              explanation:
+                'Réguler, c’est trouver un équilibre : protéger les utilisateurs sans empêcher les nouvelles entreprises de se lancer.',
             },
           },
         ],

@@ -70,17 +70,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Facteur fixe** : sa quantité **ne peut pas être modifiée à court terme**, même si la production doit changer (bâtiments, équipements lourds).\n' +
               '• **Facteur variable** : sa quantité peut être ajustée presque immédiatement (heures de travail, certaines matières premières).',
             exercise: {
-              id: `${C5}_p1_q1`,
-              type: 'mcq',
-              prompt: 'En théorie du producteur, qu’est-ce qu’un facteur de production fixe ?',
-              options: [
-                'Un facteur dont le prix ne change jamais',
-                'Un facteur dont la quantité ne peut pas être modifiée à court terme',
-                'Un facteur qui produit toujours la même quantité d’output',
-                'Un facteur qui ne sert à rien dans la production',
-              ],
+              id: 'lmd_entd_l1_microeconomie_ch5_p1_q1',
+              type: 'fill_words',
+              prompt:
+                'Le bâtiment d’une boulangerie, qu’on ne peut pas agrandir ce mois-ci, est un facteur ___.',
+              options: ['variable', 'fixe', 'gratuit', 'marginal'],
               correctAnswerIndex: 1,
-              explanation: 'Un facteur fixe est un facteur dont la quantité utilisée ne peut pas varier à court terme (par exemple la taille de l’usine).',
+              explanation:
+                'La farine, au contraire, est un facteur **variable** : on en change la quantité chaque jour.',
             },
           },
           {
@@ -138,17 +135,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Adaptabilité** : possibilité d’**associer différentes quantités d’autres facteurs** à une quantité donnée de ce facteur.\n' +
               '• **Substituabilité** : un facteur peut en **remplacer un autre à production constante** (plus de machines, moins de travail).',
             exercise: {
-              id: `${C5}_p1_q4`,
-              type: 'mcq',
-              prompt: 'En théorie de la production, que signifie la substituabilité des facteurs de production ?',
-              options: [
-                'Que les facteurs sont identiques',
-                'Qu’un facteur peut en remplacer un autre à production constante',
-                'Que tous les facteurs sont fixes',
-                'Que les facteurs ont le même prix',
-              ],
+              id: 'lmd_entd_l1_microeconomie_ch5_p1_q4',
+              type: 'fill_words',
+              prompt:
+                'Remplacer des ouvriers par une machine sans changer la production, c’est possible si les facteurs sont ___.',
+              options: ['fixes', 'substituables', 'indivisibles', 'identiques'],
               correctAnswerIndex: 1,
-              explanation: 'Deux facteurs sont substituables quand on peut diminuer l’un et augmenter l’autre sans changer la quantité produite.',
+              explanation:
+                'L’un remplace l’autre à production constante. Si les facteurs doivent aller ensemble, ils sont **complémentaires**.',
             },
           },
           {
@@ -188,18 +182,36 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Long terme** : période où **tous les facteurs sont variables** : $y = F(x_1, x_2, \\dots, x_n)$.\n' +
               '• Piège d’examen : « on suppose $y_2 = 1$ » ou « le capital est fixé à $\\bar{K}$ » signifie **court terme**.',
             exercise: {
-              id: `${C5}_p1_q6`,
-              type: 'mcq',
+              id: 'lmd_entd_l1_microeconomie_ch5_p1_q6',
+              type: 'true_false',
               prompt:
-                'Soit la fonction de production $y(y_1, y_2) = (y_1 - \\alpha)^{1/2} y_2^{1/4}$. On suppose, pour cette seule question, que $y_2 = 1$. À quel horizon temporel cette hypothèse fait-elle référence ?',
-              options: [
-                'Au long terme, car tous les facteurs sont variables',
-                'Au court terme, car le facteur 2 est fixe',
-                'À la très longue période, car la technologie change',
-                'À aucun horizon, c’est une simple normalisation des prix',
+                'Quand une seule quantité de facteur est bloquée, on raisonne à court terme.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Un seul facteur **fixe** suffit. À long terme, plus rien n’est bloqué.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Fixe ou variable',
+            stepTitle: 'Retenir : vocabulaire de la production',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch5_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Technique', right: 'une façon de combiner les facteurs' },
+                { left: 'Technologie', right: 'toutes les techniques connues' },
+                { left: 'Ensemble de production', right: 'tout ce qu’il est possible de produire' },
+                { left: 'Fonction de production', right: 'la production maximale possible' },
               ],
-              correctAnswerIndex: 1,
-              explanation: 'Fixer $y_2 = 1$ bloque la quantité du facteur 2 : un facteur est fixe, c’est donc la courte période.',
+              explanation:
+                'La **fonction** de production est la frontière de l’**ensemble** de production.',
             },
           },
         ],
@@ -268,12 +280,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• $PM = 12x - x^2$ et $Pm = 24x - 3x^2$.\n' +
               '• Pour $x = 2$ : $PM = 24 - 4 = 20$ et $Pm = 48 - 12 = 36$.',
             exercise: {
-              id: `${C5}_p2_q2`,
-              type: 'mcq',
-              prompt: 'La production d’une entreprise est $PT(x) = 12x^2 - x^3$, où $x$ est le facteur variable. Que valent la productivité moyenne et la productivité marginale pour $x = 2$ ?',
-              options: ['$PM = 20$ et $Pm = 36$', '$PM = 36$ et $Pm = 20$', '$PM = 40$ et $Pm = 36$', '$PM = 20$ et $Pm = 24$'],
-              correctAnswerIndex: 0,
-              explanation: '$PM = 12x - x^2 = 24 - 4 = 20$ ; $Pm = 24x - 3x^2 = 48 - 12 = 36$.',
+              id: 'lmd_entd_l1_microeconomie_ch5_p2_q2',
+              type: 'fill_words',
+              prompt:
+                'Pour $PT(x) = 15x^2 - x^3$, la productivité moyenne en $x = 5$ est de ___.',
+              options: ['75', '250', '50', '10'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$PM = 15x - x^2 = 75 - 25 = 50$. On divise la production totale par la quantité de facteur.',
             },
           },
           {
@@ -312,12 +326,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               },
             },
             exercise: {
-              id: `${C5}_p2_q3`,
-              type: 'mcq',
-              prompt: 'À court terme, avec un seul facteur variable, que vaut la productivité marginale au point où la productivité moyenne est maximale ?',
-              options: ['Elle est nulle', 'Elle est égale à la productivité moyenne', 'Elle est maximale', 'Elle est négative'],
-              correctAnswerIndex: 1,
-              explanation: 'La courbe de Pm coupe la courbe de PM en son maximum : à ce point, $Pm = PM$.',
+              id: 'lmd_entd_l1_microeconomie_ch5_p2_q3',
+              type: 'true_false',
+              prompt:
+                'Quand la productivité moyenne est maximale, elle est égale à la productivité marginale.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'La courbe marginale coupe la courbe moyenne à son **sommet**. La productivité marginale est nulle quand c’est la production **totale** qui est maximale.',
             },
           },
           {
@@ -351,12 +367,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• Exemple : $Pm = 24x - 3x^2 = 3x(8 - x) = 0$ donc $x = 8$.\n' +
               '• $PT(8) = 12 \\times 64 - 512 = 768 - 512 = 256$.',
             exercise: {
-              id: `${C5}_p2_q5`,
-              type: 'mcq',
-              prompt: 'La production d’une firme est $PT(x) = 12x^2 - x^3$ ($x$ = facteur variable). Quelle est la production maximale que la firme peut atteindre ?',
-              options: ['$256$, pour $x = 8$', '$216$, pour $x = 6$', '$128$, pour $x = 4$', '$288$, pour $x = 12$'],
-              correctAnswerIndex: 0,
-              explanation: 'PT est maximal quand $Pm = 24x - 3x^2 = 0$, soit $x = 8$ ; $PT(8) = 768 - 512 = 256$.',
+              id: 'lmd_entd_l1_microeconomie_ch5_p2_q5',
+              type: 'fill_words',
+              prompt:
+                'Pour $PT(x) = 18x^2 - x^3$, la production est maximale quand x vaut ___.',
+              options: ['9', '18', '12', '6'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$Pm = 36x - 3x^2 = 3x(12 - x)$ s’annule pour $x = 12$. Pour $x = 9$, c’est la productivité **moyenne** qui est maximale.',
             },
           },
           {
@@ -381,6 +399,28 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               ],
               correctAnswerIndex: 1,
               explanation: 'La productivité marginale est une dérivée : la pente de la tangente. La pente du rayon issu de l’origine donne la productivité moyenne.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Définitions',
+            stepTitle: 'Retenir : lire la courbe du produit total',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch5_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque grandeur à sa lecture.',
+              pairs: [
+                { left: 'Produit total', right: 'hauteur du point' },
+                { left: 'Productivité moyenne', right: 'pente du rayon parti de l’origine' },
+                { left: 'Productivité marginale', right: 'pente de la tangente' },
+                { left: 'Production maximale', right: 'tangente horizontale' },
+              ],
+              explanation:
+                'La productivité marginale est la **dérivée** du produit total.',
             },
           },
         ],
@@ -444,17 +484,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Phase III** : au-delà du maximum de PT, $Pm < 0$ : on produirait plus avec moins de facteur. Le producteur n’y va jamais.',
             keyRule: 'Le producteur rationnel produit uniquement en phase II.',
             exercise: {
-              id: `${C5}_p3_q2`,
-              type: 'mcq',
-              prompt: 'À court terme, dans quelle phase de la production un producteur rationnel choisit-il de se situer ?',
-              options: [
-                'Phase I, où la productivité moyenne augmente',
-                'Phase II, entre le maximum de la productivité moyenne et le maximum du produit total',
-                'Phase III, où la productivité marginale est négative',
-                'Indifféremment dans n’importe quelle phase',
-              ],
+              id: 'lmd_entd_l1_microeconomie_ch5_p3_q2',
+              type: 'true_false',
+              prompt:
+                'Un producteur rationnel choisit la phase où la productivité marginale est négative.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
-              explanation: 'En phase III la Pm est négative (gaspillage) ; en phase I la PM croît encore (le coût unitaire baisse). La zone efficiente est la phase II.',
+              explanation:
+                'Dans cette phase III, ajouter un facteur **fait baisser** la production : c’est du gaspillage. Il choisit la phase II.',
             },
           },
           {
@@ -468,12 +505,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• Exemple : $PT(x) = 12x^2 - x^3$ ; max de PM en $x = 6$ ; $Pm = 0$ en $x = 8$.\n' +
               '• Zone efficiente : $6 \\leq x \\leq 8$.',
             exercise: {
-              id: `${C5}_p3_q3`,
-              type: 'mcq',
-              prompt: 'Pour $PT(x) = 12x^2 - x^3$, on a $PM = 12x - x^2$ (maximale en $x = 6$) et $Pm = 24x - 3x^2$. Quelle est la zone de production efficiente (phase II) ?',
-              options: ['$0 \\leq x \\leq 6$', '$4 \\leq x \\leq 6$', '$6 \\leq x \\leq 8$', '$x \\geq 8$'],
-              correctAnswerIndex: 2,
-              explanation: 'La phase II va du maximum de PM ($x = 6$) au maximum de PT, où $Pm = 3x(8 - x) = 0$, soit $x = 8$.',
+              id: 'lmd_entd_l1_microeconomie_ch5_p3_q3',
+              type: 'fill_words',
+              prompt:
+                'Pour $PT = 9x^2 - x^3$, la phase II commence à $x = 4,5$ et finit quand $Pm = 18x - 3x^2$ s’annule, à x égal à ___.',
+              options: ['9', '3', '18', '6'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$18x - 3x^2 = 3x(6 - x)$ s’annule pour $x = 6$. Après, chaque unité de facteur fait baisser la production.',
             },
           },
           {
@@ -488,12 +527,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• Exemple : $PT(x) = 12x^2 - x^3$, en $x = 4$ : $Pm = 96 - 48 = 48$ et $PM = 48 - 16 = 32$, donc $e = \\dfrac{48}{32} = 1{,}5$ : +1 % de facteur donne +1,5 % de production.',
             formula: { name: 'Élasticité', formula: 'e = \\dfrac{Pm}{PM}' },
             exercise: {
-              id: `${C5}_p3_q4`,
-              type: 'mcq',
-              prompt: 'Pour $PT(x) = 12x^2 - x^3$, on a $Pm = 24x - 3x^2$ et $PM = 12x - x^2$. Que vaut l’élasticité de la production par rapport à $x$ pour $x = 2$ ?',
-              options: ['$1{,}8$', '$0{,}56$', '$36$', '$20$'],
-              correctAnswerIndex: 0,
-              explanation: 'En $x = 2$ : $Pm = 48 - 12 = 36$ et $PM = 24 - 4 = 20$ ; $e = Pm/PM = 36/20 = 1{,}8$ : +1 % de facteur donne +1,8 % de production.',
+              id: 'lmd_entd_l1_microeconomie_ch5_p3_q4',
+              type: 'fill_words',
+              prompt:
+                'La productivité marginale est de 12 et la productivité moyenne de 16. L’élasticité de la production est de ___.',
+              options: ['1,33', '0,75', '28', '4'],
+              correctAnswerIndex: 1,
+              explanation:
+                '12 ÷ 16 = **0,75** : 1 % de facteur en plus donne 0,75 % de production en plus.',
             },
           },
           {
@@ -532,6 +573,28 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               options: ['$0$', '$\\dfrac{1}{2}$', '$+\\infty$', '$\\alpha$'],
               correctAnswerIndex: 2,
               explanation: 'Le numérateur tend vers $\\alpha > 0$ et le dénominateur $2(y_1 - \\alpha)$ tend vers $0$ par valeurs positives : $e \\to +\\infty$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Rendements décroissants',
+            stepTitle: 'Retenir : phases de la production',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch5_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque phase ou valeur à son sens.',
+              pairs: [
+                { left: 'Phase I', right: 'la productivité moyenne augmente encore' },
+                { left: 'Phase II', right: 'la zone efficace pour produire' },
+                { left: 'Phase III', right: 'la productivité marginale est négative' },
+                { left: 'Élasticité de 2', right: '1 % de facteur en plus donne 2 % de production' },
+              ],
+              explanation:
+                'Exemple : trop de cuisiniers dans une petite cuisine se gênent, et l’on produit moins.',
             },
           },
         ],
@@ -613,12 +676,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Ne se coupent pas**.\n' +
               '• Plus une isoquante est **haute et à droite**, plus le niveau de production est **élevé**.',
             exercise: {
-              id: `${C6}_p1_q2`,
-              type: 'mcq',
-              prompt: 'Quelle forme ont généralement les isoquantes d’une fonction de production à deux facteurs ?',
-              options: ['Horizontale', 'Verticale', 'Convexe par rapport à l’origine', 'Croissante'],
-              correctAnswerIndex: 2,
-              explanation: 'Les isoquantes sont décroissantes et convexes par rapport à l’origine, car le TMST diminue quand on substitue $x_1$ à $x_2$.',
+              id: 'lmd_entd_l1_microeconomie_ch6_p1_q2',
+              type: 'true_false',
+              prompt:
+                'Une isoquante monte quand on utilise plus du facteur 1.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Elle **descend** : pour garder la même production, plus de facteur 1 veut dire moins de facteur 2.',
             },
           },
           {
@@ -631,12 +696,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Substituts parfaits** : $f(x_1, x_2) = a x_1 + b x_2$ ; isoquantes **droites**, TMST constant égal à $a/b$.\n' +
               '• **Léontief (proportions fixes)** : $f(x_1, x_2) = \\min\\{a x_1, b x_2\\}$ ; isoquantes **en L**, **une seule** combinaison efficace pour chaque niveau de production (exemple : 1 chauffeur pour 1 taxi).',
             exercise: {
-              id: `${C6}_p1_q3`,
-              type: 'mcq',
-              prompt: 'Une entreprise de transport utilise exactement 1 chauffeur par véhicule : sa production est $y = \\min\\{x_1, x_2\\}$ ($x_1$ = chauffeurs, $x_2$ = véhicules). Quelle forme ont ses isoquantes ?',
-              options: ['Des droites décroissantes', 'Des courbes en forme de L', 'Des droites horizontales', 'Des courbes concaves'],
-              correctAnswerIndex: 1,
-              explanation: 'C’est une technologie de Léontief (proportions fixes) : ajouter un facteur seul n’augmente pas la production, d’où des isoquantes en L.',
+              id: 'lmd_entd_l1_microeconomie_ch6_p1_q3',
+              type: 'fill_words',
+              prompt:
+                'Un taxi a besoin d’un chauffeur et d’une voiture. Les isoquantes sont en forme de ___.',
+              options: ['L', 'U', 'S', 'cercle'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Un deuxième chauffeur sans voiture ne produit rien de plus : les proportions sont **fixes** (Léontief).',
             },
           },
           {
@@ -674,12 +741,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• $y = x_1^{1/2} x_2^{1/2}$ : $Pm_1 = \\dfrac{1}{2} x_1^{-1/2} x_2^{1/2}$ et $Pm_2 = \\dfrac{1}{2} x_1^{1/2} x_2^{-1/2}$.\n' +
               '• $TMST = \\dfrac{x_2}{x_1}$ ; au point $(4, 16)$, $TMST = 4$.',
             exercise: {
-              id: `${C6}_p1_q5`,
-              type: 'mcq',
-              prompt: 'La fonction de production est $y = x_1^{1/2} x_2^{1/2}$. Que vaut le TMST de $x_1$ à $x_2$ au point $(x_1, x_2) = (4, 16)$ ?',
-              options: ['$4$', '$\\dfrac{1}{4}$', '$8$', '$1$'],
+              id: 'lmd_entd_l1_microeconomie_ch6_p1_q5',
+              type: 'fill_words',
+              prompt:
+                'Pour $y = x_1^{1/2} x_2^{1/2}$, le TMST vaut $x_2 / x_1$. Au point $x_1 = 3$, $x_2 = 18$, il est de ___.',
+              options: ['6', '0,17', '54', '15'],
               correctAnswerIndex: 0,
-              explanation: '$TMST = \\dfrac{Pm_1}{Pm_2} = \\dfrac{x_2}{x_1} = \\dfrac{16}{4} = 4$.',
+              explanation:
+                '18 ÷ 3 = **6** : une unité du facteur 1 remplace 6 unités du facteur 2.',
             },
           },
           {
@@ -698,6 +767,28 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               options: ['Il augmente', 'Il diminue', 'Il reste constant', 'Il devient négatif'],
               correctAnswerIndex: 1,
               explanation: 'Plus on utilise de $x_1$, plus $Pm_1$ baisse ; moins on utilise de $x_2$, plus $Pm_2$ monte : le rapport diminue (TMST décroissant).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Définition',
+            stepTitle: 'Retenir : isoquantes',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch6_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Isoquante', right: 'même quantité produite partout' },
+                { left: 'TMST', right: 'combien d’un facteur remplace l’autre' },
+                { left: 'TMST constant', right: 'facteurs parfaitement substituables' },
+                { left: 'TMST décroissant', right: 'remplacer devient de plus en plus difficile' },
+              ],
+              explanation:
+                'Le TMST est égal au rapport $Pm_1 / Pm_2$ : le facteur 1 est **en haut**.',
             },
           },
         ],
@@ -763,12 +854,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• Exemple : $C = 400$, $w_1 = 4$, $w_2 = 2$ : la droite coupe l’axe de $x_2$ en 200 et l’axe de $x_1$ en 100 ; pente $-2$.\n' +
               '• Si $C$ augmente, la droite se **déplace parallèlement** vers le haut.',
             exercise: {
-              id: `${C6}_p2_q2`,
-              type: 'mcq',
-              prompt: 'Une firme dispose d’un budget $C = 400$ ; les prix des facteurs sont $w_1 = 4$ et $w_2 = 2$. Quelle est la pente de sa droite d’isocoût dans le repère $(x_1, x_2)$ ?',
-              options: ['$-2$', '$-\\dfrac{1}{2}$', '$-100$', '$-200$'],
-              correctAnswerIndex: 0,
-              explanation: 'La pente de l’isocoût est $-\\dfrac{w_1}{w_2} = -\\dfrac{4}{2} = -2$.',
+              id: 'lmd_entd_l1_microeconomie_ch6_p2_q2',
+              type: 'fill_words',
+              prompt:
+                'Avec $w_1 = 6$ et $w_2 = 2$, la pente de la droite d’isocoût est ___.',
+              options: ['−0,33', '−3', '−4', '−12'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$-w_1 / w_2 = -6/2 = -3$ : une unité du facteur 1 coûte autant que 3 unités du facteur 2.',
             },
           },
           {
@@ -782,17 +875,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• $TMST = \\dfrac{Pm_1}{Pm_2} = \\dfrac{w_1}{w_2}$, ou encore $\\dfrac{Pm_1}{w_1} = \\dfrac{Pm_2}{w_2}$ : le dernier franc dépensé rapporte autant de production dans chaque facteur.',
             keyRule: 'Isoquante tangente à l’isocoût ⇔ TMST = rapport des prix des facteurs.',
             exercise: {
-              id: `${C6}_p2_q3`,
-              type: 'mcq',
-              prompt: 'Graphiquement, quand l’optimum du producteur (deux facteurs, prix donnés) est-il atteint ?',
-              options: [
-                'Quand l’isocoût coupe plusieurs isoquantes',
-                'Quand l’isocoût est tangent à l’isoquante',
-                'Quand les coûts fixes sont nuls',
-                'Quand le produit marginal est nul',
-              ],
+              id: 'lmd_entd_l1_microeconomie_ch6_p2_q3',
+              type: 'true_false',
+              prompt:
+                'À l’optimum du producteur, l’isocoût coupe l’isoquante en deux points.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
-              explanation: 'À l’optimum, l’isocoût touche l’isoquante la plus haute possible en un seul point : la tangence, où TMST = $w_1/w_2$.',
+              explanation:
+                'Il la **touche en un seul point** : c’est la tangence. À ce point, TMST = $w_1 / w_2$.',
             },
           },
           {
@@ -808,12 +898,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• 3) calculer $x_1$, $x_2$ puis $y$.\n' +
               '• Exemple : $y = x_1 x_2$, $w_1 = 4$, $w_2 = 2$, $C = 400$ → $x_2 = 2x_1$ ; $8x_1 = 400$ ; $x_1 = 50$, $x_2 = 100$, $y = 5000$.',
             exercise: {
-              id: `${C6}_p2_q4`,
-              type: 'mcq',
-              prompt: 'Une firme produit selon $y = x_1 x_2$ avec $w_1 = 4$, $w_2 = 2$ et un budget $C = 400$. Quelle est la combinaison optimale de facteurs ?',
-              options: ['$x_1 = 50$ et $x_2 = 100$', '$x_1 = 100$ et $x_2 = 50$', '$x_1 = 50$ et $x_2 = 50$', '$x_1 = 25$ et $x_2 = 150$'],
-              correctAnswerIndex: 0,
-              explanation: '$TMST = \\dfrac{x_2}{x_1} = \\dfrac{4}{2}$ donne $x_2 = 2x_1$ ; $4x_1 + 2 \\times 2x_1 = 400$ donne $x_1 = 50$ et $x_2 = 100$.',
+              id: 'lmd_entd_l1_microeconomie_ch6_p2_q4',
+              type: 'fill_words',
+              prompt:
+                'Pour $y = x_1 x_2$, avec $w_1 = 5$, $w_2 = 1$ et un budget de 300, la quantité optimale du facteur 1 est ___.',
+              options: ['60', '150', '50', '30'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$x_2 / x_1 = 5$ donne $x_2 = 5x_1$. Puis $5x_1 + 5x_1 = 300$, donc $x_1 = 30$ et $x_2 = 150$.',
             },
           },
           {
@@ -856,6 +948,28 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               options: ['$160$', '$120$', '$200$', '$800$'],
               correctAnswerIndex: 0,
               explanation: 'Tangence : $x_2 = 2x_1$ ; $x_1 \\times 2x_1 = 800$ donne $x_1 = 20$, $x_2 = 40$ ; $C = 4 \\times 20 + 2 \\times 40 = 160$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Contrainte de coût',
+            stepTitle: 'Retenir : optimum du producteur',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch6_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Droite d’isocoût', right: 'même dépense partout' },
+                { left: 'Pente de l’isocoût', right: 'rapport des prix des facteurs' },
+                { left: 'Optimum', right: 'isocoût et isoquante se touchent en un point' },
+                { left: 'Sentier d’expansion', right: 'les optimums quand le budget augmente' },
+              ],
+              explanation:
+                'Produire le plus possible avec un budget, ou dépenser le moins possible pour une production : la **même** condition.',
             },
           },
         ],
@@ -923,12 +1037,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• Attention : c’est la comparaison de $k$ avec **1** qui compte, pas avec 0.',
             formula: { name: 'Homogénéité', formula: 'F(tx_1, tx_2) = t^k F(x_1, x_2)' },
             exercise: {
-              id: `${C6}_p3_q2`,
-              type: 'mcq',
-              prompt: 'Une fonction de production vérifie $F(t x_1, t x_2) = t F(x_1, x_2)$ pour tout $t > 0$. Quelle est la nature de ses rendements d’échelle ?',
-              options: ['Croissants', 'Constants', 'Décroissants', 'On ne peut pas savoir'],
-              correctAnswerIndex: 1,
-              explanation: 'Elle est homogène de degré $k = 1$ : multiplier les facteurs par $t$ multiplie la production par $t$, les rendements sont constants.',
+              id: 'lmd_entd_l1_microeconomie_ch6_p3_q2',
+              type: 'fill_words',
+              prompt:
+                'Une fonction de production est homogène de degré 1. Si l’on double tous les facteurs, la production est multipliée par ___.',
+              options: ['4', '1', '3', '2'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$2^1 = 2$ : les rendements d’échelle sont constants. Avec un degré 2, elle serait multipliée par 4.',
             },
           },
           {
@@ -942,12 +1058,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• Exemple : $y = x_1^{1/2} x_2^{1/4}$ : $k = \\dfrac{1}{2} + \\dfrac{1}{4} = \\dfrac{3}{4} < 1$, rendements **décroissants**.\n' +
               '• Autre exemple : $y = 2 x_1^{0{,}6} x_2^{0{,}6}$ : $k = 1{,}2 > 1$, rendements **croissants**.',
             exercise: {
-              id: `${C6}_p3_q3`,
-              type: 'mcq',
-              prompt: 'Quelle est la nature des rendements d’échelle de la fonction de production $y = x_1^{1/2} x_2^{1/4}$ ?',
-              options: ['Croissants, car $k = 2$', 'Constants, car $k = 1$', 'Décroissants, car $k = \\dfrac{3}{4}$', 'Croissants, car $k = \\dfrac{3}{4}$'],
-              correctAnswerIndex: 2,
-              explanation: 'Pour une Cobb-Douglas, $k$ = somme des exposants $= \\dfrac{1}{2} + \\dfrac{1}{4} = \\dfrac{3}{4} < 1$ : rendements décroissants.',
+              id: 'lmd_entd_l1_microeconomie_ch6_p3_q3',
+              type: 'fill_words',
+              prompt:
+                'Pour $y = x_1^{1/3} x_2^{1/3}$, les rendements d’échelle sont ___.',
+              options: ['décroissants', 'constants', 'croissants', 'négatifs'],
+              correctAnswerIndex: 0,
+              explanation:
+                'La somme des exposants vaut $\\frac{2}{3}$, plus petite que 1.',
             },
           },
           {
@@ -1005,17 +1123,36 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Rendements d’échelle** : **tous** les facteurs augmentent dans la même proportion → **long terme**.\n' +
               '• Une firme peut avoir des rendements marginaux décroissants pour chaque facteur **et** des rendements d’échelle constants (exemple : $y = x_1^{1/2} x_2^{1/2}$).',
             exercise: {
-              id: `${C6}_p3_q6`,
-              type: 'mcq',
-              prompt: 'Pour $y = x_1^{1/2} x_2^{1/2}$, la productivité marginale de chaque facteur diminue quand on l’augmente seul. Peut-on en conclure que les rendements d’échelle sont décroissants ?',
-              options: [
-                'Oui, les deux notions sont identiques',
-                'Non : les rendements d’échelle sont constants, car le degré d’homogénéité vaut 1',
-                'Oui, car la Pm décroît',
-                'Non : les rendements d’échelle sont croissants',
+              id: 'lmd_entd_l1_microeconomie_ch6_p3_q6',
+              type: 'true_false',
+              prompt:
+                'Chaque facteur ajouté seul peut rapporter de moins en moins, avec des rendements d’échelle constants.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Ce sont deux idées différentes : **un seul** facteur change, ou **tous** changent ensemble.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Tous les facteurs',
+            stepTitle: 'Retenir : rendements d’échelle',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch6_p3_relier',
+              type: 'match',
+              prompt: 'La fonction de production est homogène de degré k. Associe chaque élément à son sens.',
+              pairs: [
+                { left: 'k = 1,3', right: 'rendements croissants' },
+                { left: 'k = 1', right: 'rendements constants' },
+                { left: 'k = 0,8', right: 'rendements décroissants' },
+                { left: 'Théorème d’Euler', right: '$Pm_1 x_1 + Pm_2 x_2 = k \\, y$' },
               ],
-              correctAnswerIndex: 1,
-              explanation: 'La décroissance de la Pm concerne un seul facteur (court terme). Les rendements d’échelle portent sur tous les facteurs : ici $k = \\dfrac{1}{2} + \\dfrac{1}{2} = 1$, rendements constants.',
+              explanation:
+                'Quand $k = 1$, payer chaque facteur à sa productivité marginale distribue **exactement** toute la production.',
             },
           },
         ],
@@ -1153,12 +1290,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               },
             },
             exercise: {
-              id: `${C7}_p1_q4`,
-              type: 'mcq',
-              prompt: 'Pour une entreprise dont la courbe de coût moyen est en forme de U, en quel point la courbe de coût marginal coupe-t-elle la courbe de coût moyen ?',
-              options: ['Au minimum du coût moyen', 'Au maximum du coût moyen', 'À l’origine', 'Elle ne la coupe jamais'],
-              correctAnswerIndex: 0,
-              explanation: 'Tant que $Cm < CM$, le coût moyen baisse ; dès que $Cm > CM$, il monte : l’égalité a lieu au minimum de CM.',
+              id: 'lmd_entd_l1_microeconomie_ch7_p1_q4',
+              type: 'true_false',
+              prompt:
+                'Tant que le coût marginal est plus petit que le coût moyen, le coût moyen augmente.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Il **diminue** : chaque nouvelle unité coûte moins que la moyenne. Il augmente seulement quand le coût marginal passe au-dessus.',
             },
           },
           {
@@ -1172,12 +1311,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• $CM = y + 3 + \\dfrac{4}{y}$ ; $CM\' = 1 - \\dfrac{4}{y^2} = 0$ donc $y = 2$.\n' +
               '• $CM(2) = 2 + 3 + 2 = 7$, et $Cm(2) = 2 \\times 2 + 3 = 7$ : on retrouve bien $Cm = CM$.',
             exercise: {
-              id: `${C7}_p1_q5`,
-              type: 'mcq',
-              prompt: 'Le coût total d’une entreprise est $C(y) = y^2 + 3y + 4$, donc $CM = y + 3 + \\dfrac{4}{y}$. Pour quelle quantité le coût moyen est-il minimal, et que vaut-il ?',
-              options: ['$y = 2$ et $CM = 7$', '$y = 4$ et $CM = 8$', '$y = 1$ et $CM = 8$', '$y = 2$ et $CM = 5$'],
-              correctAnswerIndex: 0,
-              explanation: '$CM\' = 1 - \\dfrac{4}{y^2} = 0$ pour $y = 2$ ; $CM(2) = 2 + 3 + 2 = 7$ (et $Cm(2) = 7$).',
+              id: 'lmd_entd_l1_microeconomie_ch7_p1_q5',
+              type: 'fill_words',
+              prompt:
+                'Pour $C(y) = y^2 + 2y + 9$, le coût moyen est minimal quand y vaut ___.',
+              options: ['9', '2', '8', '3'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$CM = y + 2 + 9/y$. Sa dérivée $1 - 9/y^2$ s’annule pour $y = 3$, et le coût moyen vaut alors 8.',
             },
           },
           {
@@ -1191,13 +1332,36 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Coûts implicites** : ce que l’entrepreneur aurait gagné en utilisant ailleurs son temps et ses fonds propres (salaire auquel il renonce, intérêts perdus).\n' +
               '• **Profit comptable** = recettes − coûts explicites ; **profit économique** = recettes − (coûts explicites + implicites).',
             exercise: {
-              id: `${C7}_p1_q6`,
-              type: 'mcq',
+              id: 'lmd_entd_l1_microeconomie_ch7_p1_q6',
+              type: 'fill_words',
               prompt:
-                'Awa ouvre un cybercafé à Bouaké. Recettes annuelles : 9 000 000 F ; dépenses payées (loyer, connexion, salaires) : 6 000 000 F. En restant salariée, elle aurait gagné 2 400 000 F, et ses fonds propres placés auraient rapporté 300 000 F. Quel est son profit économique ?',
-              options: ['300 000 F', '3 000 000 F', '2 700 000 F', '−300 000 F'],
+                'Un atelier encaisse 5 000 000 F et dépense 3 200 000 F. Son patron renonce à un salaire de 1 400 000 F. Le profit économique est de ___ F.',
+              options: ['400 000', '1 800 000', '3 600 000', '6 400 000'],
               correctAnswerIndex: 0,
-              explanation: 'Profit comptable : 9 000 000 − 6 000 000 = 3 000 000 F. Coûts implicites : 2 400 000 + 300 000 = 2 700 000 F. Profit économique : 3 000 000 − 2 700 000 = 300 000 F.',
+              explanation:
+                '5 000 000 − 3 200 000 − 1 400 000 = **400 000** F. Le salaire perdu est un coût implicite.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Coût total',
+            stepTitle: 'Retenir : coûts d’une entreprise',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch7_p1_relier',
+              type: 'match',
+              prompt: 'Le coût total est $C(y) = y^2 + 6y + 20$. Associe chaque coût à sa valeur.',
+              pairs: [
+                { left: 'Coût fixe', right: '$20$' },
+                { left: 'Coût variable', right: '$y^2 + 6y$' },
+                { left: 'Coût variable moyen', right: '$y + 6$' },
+                { left: 'Coût marginal', right: '$2y + 6$' },
+              ],
+              explanation:
+                'Le coût fixe ne dépend pas de $y$. Le coût marginal est la **dérivée** du coût total.',
             },
           },
         ],
@@ -1290,12 +1454,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• $C(y) = y^2 + 3y + 4$ : $CVM = y + 3$ est croissant, son minimum est $3$ (quand $y$ tend vers 0) → **seuil de fermeture : $P = 3$**.\n' +
               '• $CM = y + 3 + \\dfrac{4}{y}$ est minimal en $y = 2$, où $CM = 7$ → **seuil de rentabilité : $P = 7$, $y = 2$**.',
             exercise: {
-              id: `${C7}_p2_q3`,
-              type: 'mcq',
-              prompt: 'Une entreprise en concurrence parfaite a pour coût total $C(y) = y^2 + 3y + 4$. Quel est son seuil de rentabilité ?',
-              options: ['$P = 7$, atteint pour $y = 2$', '$P = 3$, atteint pour $y = 0$', '$P = 4$, atteint pour $y = 1$', '$P = 9$, atteint pour $y = 3$'],
-              correctAnswerIndex: 0,
-              explanation: 'Le seuil de rentabilité est le minimum de $CM = y + 3 + \\dfrac{4}{y}$ : $CM\' = 0$ pour $y = 2$, et $CM(2) = 7$.',
+              id: 'lmd_entd_l1_microeconomie_ch7_p2_q3',
+              type: 'fill_words',
+              prompt:
+                'Pour $C(y) = y^2 + 4y + 25$, le coût moyen est minimal en $y = 5$. Le seuil de rentabilité est un prix de ___.',
+              options: ['5', '4', '14', '25'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$CM(5) = 5 + 4 + 5 = 14$. À ce prix, la firme couvre tous ses coûts et son profit est nul.',
             },
           },
           {
@@ -1309,12 +1475,14 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• $P = 2y + 3$ donc $y = \\dfrac{P - 3}{2}$ pour $P \\geq 3$.\n' +
               '• $y = 0$ si $P < 3$.',
             exercise: {
-              id: `${C7}_p2_q4`,
-              type: 'mcq',
-              prompt: 'Une entreprise en concurrence parfaite a pour coût total $C(y) = 2y^2 + 5y + 18$, et donc $Cm = 4y + 5$. Quelle est sa fonction d’offre pour un prix $P \\geq 5$ ?',
-              options: ['$y = \\dfrac{P - 5}{4}$', '$y = 4P + 5$', '$y = \\dfrac{P}{4} + 5$', '$y = P - 9$'],
+              id: 'lmd_entd_l1_microeconomie_ch7_p2_q4',
+              type: 'fill_words',
+              prompt:
+                'En concurrence parfaite, le coût marginal est $2y + 6$ et le prix 16. La firme produit ___ unités.',
+              options: ['5', '11', '38', '8'],
               correctAnswerIndex: 0,
-              explanation: 'On égalise prix et coût marginal : $P = 4y + 5$, d’où $y = \\dfrac{P - 5}{4}$ (et $y = 0$ sous le seuil de fermeture $P = 5$, minimum du $CVM = 2y + 5$).',
+              explanation:
+                '$2y + 6 = 16$ donne $y = 5$. On produit jusqu’à ce que le coût marginal soit égal au prix.',
             },
           },
           {
@@ -1347,18 +1515,36 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• Entre le seuil de fermeture et le seuil de rentabilité, la firme fait une perte… mais **moins grande** que si elle fermait (elle paierait quand même ses coûts fixes).\n' +
               '• Exemple : $C(y) = y^2 + 3y + 4$, $P = 5$ : $y = \\dfrac{5 - 3}{2} = 1$ ; recette $5$ ; coût $1 + 3 + 4 = 8$ ; perte $3$, inférieure au coût fixe $4$ → **elle produit**.',
             exercise: {
-              id: `${C7}_p2_q6`,
-              type: 'mcq',
+              id: 'lmd_entd_l1_microeconomie_ch7_p2_q6',
+              type: 'true_false',
               prompt:
-                'Une entreprise en concurrence parfaite a pour coût total $C(y) = y^2 + 3y + 4$ (seuil de fermeture $P = 3$, seuil de rentabilité $P = 7$). Le prix du marché est $P = 5$. Que doit-elle faire à court terme ?',
-              options: [
-                'Produire $y = 1$ : elle perd 3, moins que ses coûts fixes de 4',
-                'Fermer, car elle fait une perte',
-                'Produire $y = 2$ pour atteindre le seuil de rentabilité',
-                'Produire le plus possible pour couvrir ses coûts fixes',
-              ],
+                'À court terme, une entreprise peut avoir raison de produire même si elle perd de l’argent.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
-              explanation: '$P = Cm$ donne $y = 1$ ; profit $= 5 - (1 + 3 + 4) = -3$. En fermant, elle perdrait ses coûts fixes, soit 4. Produire limite la perte.',
+              explanation:
+                'Si le prix couvre les coûts **variables**, produire réduit la perte : en fermant, elle paierait quand même tous ses coûts fixes.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Profit maximal',
+            stepTitle: 'Retenir : décision de la firme',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_microeconomie_ch7_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque niveau du prix à sa conséquence à court terme.',
+              pairs: [
+                { left: 'Au-dessus du minimum du coût moyen', right: 'profit positif' },
+                { left: 'Égal au minimum du coût moyen', right: 'profit nul' },
+                { left: 'Entre les deux minimums (CVM et CM)', right: 'perte, mais on produit' },
+                { left: 'Sous le minimum du CVM', right: 'on arrête de produire' },
+              ],
+              explanation:
+                '**CVM** : coût variable moyen, seuil de fermeture. **CM** : coût moyen, seuil de rentabilité.',
             },
           },
         ],

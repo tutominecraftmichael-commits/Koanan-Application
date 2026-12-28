@@ -76,18 +76,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas donnée anonyme (irréversible, hors champ de la loi) et donnée pseudonymisée (ré-identifiable via une clé, qui reste soumise à la loi).',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une start-up abidjanaise stocke uniquement l’identifiant publicitaire du smartphone (IMEI) et les coordonnées GPS quotidiennes d’un utilisateur sans enregistrer son nom. Ces informations sont-elles des données à caractère personnel ?',
-              options: [
-                'Non, car le nom et le prénom ne figurent pas dans la base',
-                'Oui, car elles permettent d’identifier indirectement une personne physique par recoupement',
-                'Non, car les coordonnées GPS sont des données purement géographiques',
-                'Oui, uniquement si l’utilisateur possède un passeport biométrique',
-              ],
-              correctAnswerIndex: 1,
+                'Des trajets GPS sans nom restent des données personnelles, car ils identifient une personne ___.',
+              options: ['indirectement', 'jamais', 'gratuitement', 'par hasard'],
+              correctAnswerIndex: 0,
               explanation:
-                'La définition légale englobe toute personne identifiable directement OU indirectement : l’IMEI combiné aux trajets GPS permet d’individualiser une personne physique précise.',
+                'Le domicile et le lieu de travail se devinent vite. La loi protège toute personne identifiable, directement ou **indirectement**.',
             },
           },
           {
@@ -104,18 +99,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : si un hébergeur revend ou exploite les e-mails hébergés pour sa propre publicité, il perd le statut de simple sous-traitant et devient responsable illégal.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une entreprise e-commerce ivoirienne confie à un prestataire externe l’envoi automatisé de ses factures clients en lui fournissant la base d’adresses. Que se passe-t-il si ce prestataire utilise la base pour promouvoir ses propres produits ?',
-              options: [
-                'C’est légal car il héberge techniquement le fichier',
-                'L’entreprise cliente est automatiquement dissoute',
-                'Le prestataire outrepasse son mandat de sous-traitant et devient responsable illicite d’un traitement détourné',
-                'L’ARTCI valide automatiquement ce nouvel usage commercial',
-              ],
-              correctAnswerIndex: 2,
+                'Un sous-traitant ne peut pas utiliser pour lui-même les données que son client lui confie.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le sous-traitant ne peut agir que sur instructions du responsable du traitement ; en détournant le fichier à ses propres fins, il commet une violation de finalité et engage sa responsabilité.',
+                'Il agit seulement sur **instructions** du responsable du traitement. S’il s’en sert pour lui, il commet une faute et devient responsable à son tour.',
             },
           },
           {
@@ -202,18 +192,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans un audit logiciel, l’absence de chiffrement des mots de passe (hachage salé type bcrypt/Argon2) constitue un manquement direct à l’obligation de sécurité.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lors du lancement d’un réseau social étudiant, tous les profils sont configurés automatiquement comme « visibles uniquement par les amis validés » et la géolocalisation est désactivée au départ. Quel principe illustre ce choix ?',
-              options: [
-                'La réquisition judiciaire automatique',
-                'Le Privacy by Default (protection des données par défaut)',
-                'Le cybersquatting préventif',
-                'La liberté de piratage éthique',
-              ],
-              correctAnswerIndex: 1,
+                'Un réseau social règle tous les nouveaux profils sur « privé » dès l’inscription. C’est le Privacy by ___.',
+              options: ['Default', 'Night', 'Email', 'Force'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le Privacy by Default garantit que, sans intervention de l’utilisateur, seuls les paramètres les plus respectueux de la vie privée et les données strictement nécessaires sont activés.',
+                '**By Default** : le réglage le plus protecteur est actif au départ. **By Design** : on pense à la protection dès la conception.',
             },
           },
           {
@@ -240,6 +225,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Les traitements à risque élevé (biométrie, surveillance systématique, profilage ou données de santé à grande échelle) exigent une évaluation préalable des risques et des garanties de sécurité.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Périmètre de la Loi n° 2013-450',
+            stepTitle: 'Retenir : acteurs et outils',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son rôle.',
+              pairs: [
+                { left: 'Responsable du traitement', right: 'décider pourquoi et comment on utilise les données' },
+                { left: 'Sous-traitant', right: 'traiter les données pour le compte d’un autre' },
+                { left: 'Correspondant (DPO)', right: 'conseiller et contrôler dans l’entreprise' },
+                { left: 'AIPD', right: 'étudier les risques avant de commencer' },
+              ],
+              explanation:
+                'En Côte d’Ivoire, le profil du correspondant est fixé par l’arrêté n° 511 du 11 novembre 2014.',
             },
           },
         ],
@@ -315,18 +322,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Obtenir un récépissé de déclaration auprès de l’ARTCI ne constitue ni un brevet d’impunité ni une dispense de respecter la sécurité et les droits des usagers.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une PME déclare son fichier clients auprès de l’ARTCI et reçoit un récépissé. Est-elle pour autant exonérée de recueillir le consentement de ses clients pour de la prospection commerciale ?',
-              options: [
-                'Oui, le récépissé vaut autorisation de tout faire',
-                'Oui, pendant les cinq premières années',
-                'Non, le récépissé confirme l’enregistrement de droit commun mais n’exonère jamais du respect des principes directeurs de la loi',
-                'Oui, si la PME emploie moins de dix salariés',
-              ],
-              correctAnswerIndex: 2,
+                'Pour un simple fichier de clients, la formalité ordinaire auprès de l’ARTCI est la ___ préalable.',
+              options: ['dispense', 'déclaration', 'condamnation', 'traduction'],
+              correctAnswerIndex: 1,
               explanation:
-                'La déclaration préalable est la formalité de droit commun ; le récépissé délivré par l’ARTCI ne dispense jamais le responsable de respecter le consentement, la finalité, la proportionnalité et la sécurité.',
+                'L’**autorisation** est réservée aux cas plus sensibles : biométrie, santé, interconnexion de fichiers, transfert hors de la région…',
             },
           },
           {
@@ -448,18 +450,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours la localisation physique des datacenters de tes fournisseurs SaaS ou cloud avant la mise en production d’une application en Côte d’Ivoire.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une start-up basée à Yamoussoukro utilise un serveur cloud hébergé en Amérique du Nord pour stocker les profils de ses utilisateurs ivoiriens. Sur le plan juridique, de quoi s’agit-il ?',
-              options: [
-                'D’un simple traitement local dispensé de toute règle sur les flux transfrontaliers',
-                'D’un transfert international de données vers un pays tiers soumis à autorisation préalable de l’ARTCI et à des garanties de protection',
-                'D’une infraction criminelle automatiquement passible de perpétuité',
-                'D’une activité relevant uniquement du droit maritime',
-              ],
+                'Stocker les données de ses clients sur un serveur d’un autre continent n’est pas un transfert international.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Dès que des données personnelles franchissent les frontières vers un serveur situé dans un pays tiers, il y a transfert international soumis à l’exigence d’un niveau de protection adéquat et à l’autorisation préalable de l’ARTCI.',
+                'Dès que les données **quittent** l’espace protégé pour un pays tiers, c’est un transfert. Il faut une autorisation et des garanties.',
             },
           },
           {
@@ -474,18 +471,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Contrôle a priori = autoriser/refuser avant mise en œuvre ; Contrôle a posteriori = auditer les systèmes, enquêter sur plainte et sanctionner les manquements.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le cadre de son contrôle a posteriori, de quel pouvoir d’investigation technique dispose l’ARTCI auprès d’un responsable de traitement ?',
-              options: [
-                'Elle ne peut envoyer qu’un courrier amical sans pouvoir vérifier les serveurs',
-                'Elle dispose d’un droit d’accès aux systèmes informatiques, d’un pouvoir d’enquête et de sanction administrative',
-                'Elle doit demander l’autorisation écrite du hacker avant d’auditer',
-                'Elle ne peut contrôler que les journaux papier',
-              ],
-              correctAnswerIndex: 1,
+                'Quand l’ARTCI enquête après le début du traitement, elle fait un contrôle a ___.',
+              options: ['priori', 'minima', 'posteriori', 'capella'],
+              correctAnswerIndex: 2,
               explanation:
-                'Pour vérifier la conformité réelle des traitements, l’ARTCI dispose d’un droit d’accès aux systèmes informatiques, d’un pouvoir d’enquête, d’injonction et de sanction administrative.',
+                '**A priori** : avant, avec les déclarations et autorisations. **A posteriori** : après, avec les enquêtes et les sanctions.',
             },
           },
           {
@@ -514,6 +506,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'L’ARTCI étant une autorité administrative, elle ne prononce pas de peine privative de liberté ; elle sanctionne administrativement et saisit le Procureur de la République pour les infractions graves.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Cas de dispense de formalités',
+            stepTitle: 'Retenir : formalités',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch1_p2_relier',
+              type: 'match',
+              prompt: 'En Côte d’Ivoire, associe chaque fichier à la formalité.',
+              pairs: [
+                { left: 'Un carnet d’adresses personnel', right: 'dispense' },
+                { left: 'Un fichier de clients ordinaire', right: 'déclaration' },
+                { left: 'Un contrôle d’accès par empreinte digitale', right: 'autorisation' },
+                { left: 'Un recensement fait par l’État', right: 'décret après avis de l’ARTCI' },
+              ],
+              explanation:
+                'Plus le risque pour les personnes est grand, plus la formalité est exigeante. Dans tous les cas, les principes de la loi s’appliquent.',
             },
           },
         ],
@@ -563,18 +577,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas le droit d’opposition général (qui peut exiger un motif légitime hors prospection) avec le droit spécifique de refuser d’être soumis à un profilage automatisé.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une plateforme de microcrédit rejette automatiquement la demande d’un commerçant par simple scoring algorithmique, sans qu’aucun humain n’examine son dossier. Quel droit fondamental le client peut-il invoquer ?',
-              options: [
-                'Le droit au refus de profilage et de décision entièrement automatisée (exigence d’examen humain)',
-                'Le droit au cybersquatting commercial',
-                'Le droit à la licence GPL',
-                'Le droit au service universel des fréquences',
-              ],
-              correctAnswerIndex: 0,
+                'Un algorithme refuse seul un crédit. Le client peut demander l’examen de son dossier par ___.',
+              options: ['un autre robot', 'un humain', 'un voisin', 'une imprimante'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le droit de refus de profilage protège la personne contre l’évaluation comportementale abusive et les décisions produisant des effets juridiques fondées exclusivement sur un algorithme.',
+                'Une décision importante ne peut pas être prise **uniquement** par une machine : c’est la protection contre le profilage.',
             },
           },
           {
@@ -617,18 +626,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Question fréquente d’examen : « le déréférencement supprime-t-il l’article du site web d’origine ? » Réponse : NON, il coupe seulement le pont depuis le moteur de recherche.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un citoyen obtient d’un moteur de recherche qu’un lien vers un ancien article de presse n’apparaisse plus lorsqu’on tape son nom et prénom. Quel droit vient-il d’exercer ?',
-              options: [
-                'Le droit à la portabilité bancaire',
-                'Le droit de rectification fiscale',
-                'Le droit au déréférencement',
-                'Le droit d’auteur sur les logiciels',
-              ],
-              correctAnswerIndex: 2,
+                'Après un déréférencement, l’article existe toujours sur le site du journal.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le déréférencement vise spécifiquement à faire retirer des résultats d’un moteur de recherche un lien associé au nom d’une personne, sans effacer le contenu du site source.',
+                'On retire seulement le **lien** des résultats du moteur de recherche associés au nom.',
             },
           },
           {
@@ -674,18 +678,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Interdiction de collecter « au cas où » : chaque champ d’un formulaire doit être justifié par la finalité et doté d’une durée de vie maximale.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch1_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une application de livraison de repas exige obligatoirement lors de l’inscription le numéro de carte d’identité des parents, la religion et le relevé bancaire complet de l’utilisateur. Quel principe directeur est directement violé ?',
-              options: [
-                'Le principe de proportionnalité (minimisation des données collectées)',
-                'Le principe de libre concurrence des fréquences',
-                'Le principe d’imprescriptibilité des noms de domaine',
-                'Le principe de territorialité des brevets',
-              ],
-              correctAnswerIndex: 0,
+                'Demander la religion d’un client pour lui livrer un repas viole le principe de ___.',
+              options: ['portabilité', 'proportionnalité', 'traçabilité', 'publicité'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le principe de proportionnalité impose que les données collectées soient adéquates, pertinentes et strictement limitées à ce qui est nécessaire à la livraison de repas.',
+                'On ne collecte que ce qui est **nécessaire** au service. Ici, une adresse et un téléphone suffisent.',
             },
           },
           {
@@ -714,6 +713,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le responsable du traitement doit pouvoir identifier avec certitude qui accède aux données personnelles à tout moment ; un compte partagé empêche toute traçabilité nominative.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Refus de profilage algorithmique',
+            stepTitle: 'Retenir : droits de la personne',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque demande au droit.',
+              pairs: [
+                { left: '« Donnez-moi mes données pour changer de service. »', right: 'portabilité' },
+                { left: '« Ce lien ne doit plus sortir avec mon nom. »', right: 'déréférencement' },
+                { left: '« Corrigez ma date de naissance. »', right: 'rectification' },
+                { left: '« Plus de publicité, merci. »', right: 'opposition' },
+              ],
+              explanation:
+                'En face, l’entreprise doit pouvoir dire **qui** a consulté les données : chaque employé a donc son propre compte.',
             },
           },
         ],
@@ -818,18 +839,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En examen, piège classique : « faut-il obligatoirement déposer une œuvre au BURIDA pour être protégé ? » Réponse : NON, la protection est automatique ; le dépôt sert à prouver la date de création.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un étudiant expose oralement son idée d’application de livraison de repas à un ami, qui code ensuite une application originale sur le même concept. Peut-il poursuivre son ami pour contrefaçon de droit d’auteur sur la seule idée ?',
-              options: [
-                'Oui, toute idée évoquée à l’oral est protégée pendant 70 ans par le BURIDA',
-                'Non, car les idées sont de libre parcours : le droit d’auteur exige une matérialisation sous une forme originale',
-                'Oui, à condition d’avoir publié un statut sur un réseau social',
-                'Non, uniquement parce que les applications mobiles ne sont jamais protégées',
-              ],
-              correctAnswerIndex: 1,
+                'Le droit d’auteur protège une œuvre mise en forme, mais jamais une simple ___.',
+              options: ['chanson', 'photo', 'idée', 'vidéo'],
+              correctAnswerIndex: 2,
               explanation:
-                'La Loi n° 2016-555 ne protège que la mise en forme originale et matérialisée d’une œuvre, jamais une idée abstraite (pour protéger un concept lors de discussions, on utilise un accord de confidentialité / NDA).',
+                '« Une application pour trouver un taxi » est une idée : tout le monde peut la reprendre. Le code et les dessins, eux, sont protégés.',
             },
           },
           {
@@ -893,18 +909,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'BURIDA = gestion collective du droit d’auteur en Côte d’Ivoire ; OAPI = enregistrement régional des marques, brevets et dessins/modèles ; OMPI = organisation mondiale.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Auprès de quelle organisation régionale une entreprise ivoirienne doit-elle déposer sa marque et son logo pour obtenir un titre exclusif de propriété industrielle valable dans 17 États africains ?',
-              options: [
-                'L’OAPI (Organisation Africaine de la Propriété Intellectuelle)',
-                'La PLCC (Plateforme de Lutte Contre la Cybercriminalité)',
-                'Le Trésor Public municipal',
-                'Le protocole HTTPS',
-              ],
+                'Une marque se dépose à l’ ___ , qui couvre 17 États africains.',
+              options: ['OAPI', 'ARTCI', 'UEMOA', 'OMS'],
               correctAnswerIndex: 0,
               explanation:
-                'L’OAPI délivre des titres uniques de propriété industrielle (marques, brevets, dessins et modèles) valables dans l’ensemble de ses 17 États membres dont la Côte d’Ivoire.',
+                'Pour une œuvre, comme une musique ou un logiciel, on s’adresse au **BURIDA**. Pour une marque ou un brevet, à l’**OAPI**.',
             },
           },
           {
@@ -975,18 +986,35 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un simple envoi de fichier par e-mail à soi-même a une force probante faible ; privilégie le dépôt BURIDA, l’horodatage qualifié ou le procès-verbal de commissaire de justice.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p1_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Bien que le droit d’auteur naisse automatiquement dès la création, pourquoi recommande-t-on à un développeur d’effectuer un dépôt au BURIDA ou un horodatage électronique qualifié ?',
-              options: [
-                'Parce que sans dépôt, le logiciel appartient automatiquement à l’hébergeur cloud',
-                'Pour se ménager une preuve certaine d’antériorité et d’intégrité opposable en cas de litige pour contrefaçon',
-                'Pour transformer le code source en brevet d’invention de 50 ans',
-                'Pour être dispensé de payer tout impôt sur les sociétés',
-              ],
+                'Sans dépôt au BURIDA, un logiciel n’a aucune protection.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le dépôt BURIDA, l’horodatage qualifié ou l’ancrage blockchain ne créent pas le droit d’auteur, mais fournissent la preuve irréfutable de la date de création et de la paternité en cas de procès.',
+                'La protection naît dès la **création**. Le dépôt sert à **prouver** la date, en cas de conflit.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Notion et catégories',
+            stepTitle: 'Retenir : protections',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque création à sa protection.',
+              pairs: [
+                { left: 'Le code source d’un jeu', right: 'droit d’auteur' },
+                { left: 'Le logo d’une marque de savon', right: 'dépôt de marque à l’OAPI' },
+                { left: 'Un grand annuaire vérifié', right: 'droit sui generis des bases de données' },
+                { left: 'Une idée racontée à un ami', right: 'aucune protection' },
+              ],
+              explanation:
+                'Le droit sui generis récompense l’**investissement** : le temps et l’argent mis pour réunir et vérifier les données.',
             },
           },
         ],
@@ -1036,18 +1064,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le principe de spécialité permet à deux marques identiques de coexister dans des secteurs totalement différents (sauf marque notoire), alors qu’un nom de domaine exact est techniquement unique au monde.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle affirmation distingue correctement une marque OAPI d’un nom de domaine ?',
-              options: [
-                'Le nom de domaine est valable à vie sans renouvellement tandis que la marque dure 1 an',
-                'La marque est un titre de propriété industrielle soumis au principe de spécialité (classes de produits/services), alors que le nom de domaine est une adresse technique unique attribuée au premier demandeur',
-                'Un nom de domaine donne automatiquement le droit d’interdire toutes les marques antérieures dans le monde',
-                'L’OAPI gère exclusivement les adresses IP et jamais les marques',
-              ],
-              correctAnswerIndex: 1,
+                'Une marque déposée à l’OAPI est protégée pendant ___ ans, renouvelables.',
+              options: ['10', '1', '3', '70'],
+              correctAnswerIndex: 0,
               explanation:
-                'La marque OAPI confère un monopole sur des produits/services désignés (10 ans renouvelables), tandis que le nom de domaine est une ressource d’adressage unique soumise au respect des droits antérieurs.',
+                'Elle protège des produits ou services précis : c’est le principe de **spécialité**. Le nom de domaine, lui, se loue le plus souvent chaque année.',
             },
           },
           {
@@ -1121,18 +1144,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Stratégie défensive courante des grandes entreprises : enregistrer préventivement les principales variantes orthographiques et extensions (.ci, .com, .net) de leur marque.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un fraudeur crée le site « jumiaa-ci.com » reprenant la charte graphique d’une grande place de marché pour dérober les codes Mobile Money des acheteurs. De quelle pratique s’agit-il ?',
-              options: [
-                'De typosquatting couplé à de l’hameçonnage (phishing) et à de la contrefaçon de marque',
-                'D’une interconnexion autorisée par l’ARTCI',
-                'D’un droit de rétractation électronique',
-                'D’une exception de copie privée',
-              ],
+                'Créer « gooogle » avec un « o » de trop pour piéger les internautes, c’est du ___.',
+              options: ['typosquatting', 'streaming', 'leasing', 'versioning'],
               correctAnswerIndex: 0,
               explanation:
-                'L’ajout d’une lettre doublée (« jumiaa ») pour tromper l’internaute constitue du typosquatting, aggravé ici par une escroquerie par hameçonnage et une contrefaçon.',
+                'Le fraudeur compte sur une faute de frappe. Vérifie toujours l’adresse avant de donner un code.',
             },
           },
           {
@@ -1147,18 +1165,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'UDRP (OMPI) = rapide (≈ 2 mois), en ligne, ordonne le transfert ou la radiation du domaine, mais n’accorde pas de dommages-intérêts (réservés au juge judiciaire).',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel est l’avantage principal et la limite principale de la procédure UDRP devant l’OMPI face à un cybersquatteur en « .com » ?',
-              options: [
-                'Elle prononce des peines de prison mais dure 10 ans',
-                'Elle permet d’obtenir rapidement le transfert ou la radiation du domaine, mais ne permet pas d’allouer de dommages-intérêts financiers',
-                'Elle s’applique uniquement aux marques non déposées',
-                'Elle remplace définitivement tous les tribunaux nationaux en matière pénale',
-              ],
-              correctAnswerIndex: 1,
+                'La procédure UDRP ne donne pas droit à une réparation en argent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’UDRP est une procédure administrative internationale rapide et efficace pour récupérer un nom de domaine, mais seule une juridiction étatique peut condamner à des dommages-intérêts ou à des peines pénales.',
+                'Elle permet seulement de **récupérer** ou de supprimer le nom de domaine. Pour des dommages-intérêts, il faut saisir un tribunal.',
             },
           },
           {
@@ -1185,6 +1198,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le droit des marques et de la concurrence déloyale sanctionne tout usage en ligne susceptible de tromper l’internaute normalement attentif sur l’identité réelle de l’entreprise.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Distinction juridique',
+            stepTitle: 'Retenir : noms et marques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Réserver le nom d’une marque pour le revendre cher', right: 'cybersquatting' },
+                { left: 'Imiter un site pour voler des codes', right: 'hameçonnage' },
+                { left: 'Une annonce qui fait croire à une autre marque', right: 'risque de confusion' },
+                { left: 'Un nom qui se termine par « .ci »', right: 'domaine géré sous l’autorité de l’ARTCI' },
+              ],
+              explanation:
+                'Trois critères du cybersquatting : un nom qui ressemble à la marque, aucun intérêt légitime et de la mauvaise foi.',
             },
           },
         ],
@@ -1248,18 +1283,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au contresens classique : un logiciel Open Source PEUT parfaitement être vendu ou exploité commercialement ; « libre » renvoie à la liberté du code, pas à la gratuité obligatoire.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise veut intégrer une bibliothèque Open Source dans un logiciel commercial dont elle souhaite garder le code source strictement fermé. Quelle licence est juridiquement compatible avec cet objectif ?',
-              options: [
-                'Une licence permissive comme MIT ou Apache 2.0 (en respectant la mention d’attribution)',
-                'Une licence copyleft forte comme GNU GPL v3 sans autorisation spécifique',
-                'Aucune licence Open Source ne permet un usage commercial',
-                'Une copie piratée d’un logiciel propriétaire',
-              ],
-              correctAnswerIndex: 0,
+                'On modifie un programme sous licence GPL et on le distribue. Le nouveau code doit rester ___.',
+              options: ['secret', 'ouvert', 'payant', 'anonyme'],
+              correctAnswerIndex: 1,
               explanation:
-                'Les licences permissives (MIT, BSD, Apache 2.0) autorisent la réutilisation du code dans un produit commercial propriétaire, contrairement à la licence GNU GPL qui impose le partage à l’identique du code dérivé.',
+                'La GPL est une licence **copyleft** : la liberté se transmet. La licence MIT, elle, permet de fermer son code.',
             },
           },
           {
@@ -1274,18 +1304,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Open Source ≠ domaine public : le non-respect des clauses d’une licence libre (attribution, partage du code) engage la responsabilité pour contrefaçon.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un développeur copie du code placé sous licence MIT sur GitHub, efface le nom de l’auteur d’origine et le texte de la licence, puis le vend comme sa propre création exclusive. A-t-il commis une faute juridique ?',
-              options: [
-                'Non, car tout code publié sur GitHub appartient automatiquement au domaine public',
-                'Oui, car la licence MIT repose sur le droit d’auteur et impose de conserver la notice de copyright et le texte de la licence',
-                'Non, tant que le code comporte moins de 500 lignes',
-                'Oui, uniquement si le code est écrit en Java',
-              ],
+                'Un code publié en Open Source n’a plus d’auteur.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une licence Open Source n’est pas un abandon des droits d’auteur : ne pas respecter ses obligations (ici la mention de paternité/licence) constitue une atteinte au droit d’auteur.',
+                'L’auteur garde ses droits et fixe des **conditions**, par exemple conserver son nom et le texte de la licence.',
             },
           },
           {
@@ -1328,18 +1353,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour sécuriser les projets assistés par IA, documente toujours les étapes de création, les choix artistiques humains et les retouches manuelles effectuées.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch2_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sur quel critère juridique majeur détermine-t-on si une création numérique réalisée à l’aide d’une intelligence artificielle générative peut être protégée par le droit d’auteur ?',
-              options: [
-                'Le prix de l’abonnement mensuel payé à la plateforme d’IA',
-                'Le degré d’intervention créative et de choix originaux réalisés par un être humain',
-                'La vitesse de calcul du processeur graphique utilisé',
-                'L’attribution automatique de la personnalité juridique à l’algorithme',
-              ],
+                'Une image faite avec une IA peut être protégée si un humain y a apporté de vrais choix ___.',
+              options: ['techniques', 'créatifs', 'bancaires', 'automatiques'],
               correctAnswerIndex: 1,
               explanation:
-                'Une IA n’ayant pas de personnalité juridique, le droit d’auteur ne peut naître que si un créateur humain démontre un apport créatif original et maîtrisé au-delà d’une simple commande générique.',
+                'Une IA n’est pas une personne : elle ne peut pas être auteur. On regarde donc la part de création **humaine**.',
             },
           },
           {
@@ -1392,6 +1412,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La contrefaçon numérique expose son auteur au cumul de la responsabilité pénale (répression du délit) et de la responsabilité civile (indemnisation du préjudice subi par les créateurs et éditeurs).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Propriétaire vs Open Source',
+            stepTitle: 'Retenir : clauses Creative Commons',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque clause à sa règle.',
+              pairs: [
+                { left: 'BY', right: 'citer l’auteur' },
+                { left: 'NC', right: 'pas d’usage commercial' },
+                { left: 'ND', right: 'ne pas modifier l’œuvre' },
+                { left: 'SA', right: 'partager sous la même licence' },
+              ],
+              explanation:
+                'Une musique « BY-NC » ne peut donc pas servir dans une publicité sans l’accord de l’auteur.',
             },
           },
         ],
@@ -1476,18 +1518,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Réseau public + ressources rares = Licence individuelle ; Fourniture de services encadrés = Autorisation/Déclaration ; Réseau privé interne = Régime libre.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel régime juridique s’applique à un opérateur souhaitant exploiter un réseau de téléphonie mobile 5G ouvert au public en Côte d’Ivoire ?',
-              options: [
-                'Le régime de liberté totale sans autorisation',
-                'Le régime de la licence individuelle assortie d’un cahier des charges',
-                'Une simple déclaration au BURIDA',
-                'Un dépôt de marque à l’OAPI uniquement',
-              ],
-              correctAnswerIndex: 1,
+                'Pour exploiter un réseau mobile ouvert au public, il faut une ___ individuelle.',
+              options: ['facture', 'marque', 'assurance', 'licence'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’exploitation d’un réseau mobile ouvert au public mobilisant des fréquences rares relève du régime le plus strict : la licence individuelle.',
+                'C’est le régime le plus strict, avec un cahier des charges, car les fréquences sont rares.',
             },
           },
           {
@@ -1504,18 +1541,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens que l’opérateur n’est jamais « propriétaire » de ses fréquences : il n’en est que le titulaire d’un droit d’usage contrôlé.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel est le statut juridique du spectre des fréquences radioélectriques utilisées par les opérateurs mobiles en Côte d’Ivoire ?',
-              options: [
-                'Il appartient définitivement en pleine propriété au premier opérateur qui l’utilise',
-                'Il constitue une ressource rare appartenant au domaine public de l’État, attribuée sous forme de droit d’usage contrôlé',
-                'Il appartient aux fabricants de smartphones',
-                'Il est librement appropriable sans autorisation ni redevance',
-              ],
-              correctAnswerIndex: 1,
+                'Les fréquences utilisées par un opérateur mobile appartiennent à l’État.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le spectre radioélectrique relève du domaine public de l’État ; les opérateurs obtiennent un droit d’usage temporaire et réglementé.',
+                'Elles font partie du **domaine public**. L’opérateur a seulement un droit d’usage, limité dans le temps.',
             },
           },
           {
@@ -1582,18 +1614,35 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Neutralité du net = égalité de traitement du trafic sans discrimination arbitraire ; Qualité de service = indicateurs mesurés et sanctionnés par l’ARTCI.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que garantit le principe de neutralité du net dans les communications électroniques ?',
-              options: [
-                'Que tous les fournisseurs d’accès Internet soient gratuits',
-                'Que les opérateurs traitent l’ensemble du trafic Internet de manière égale, sans bloquer ni ralentir arbitrairement des contenus ou services légaux',
-                'Que les États ne puissent jamais poursuivre la cybercriminalité',
-                'Que les sites web soient dispensés de mentions légales',
-              ],
+                'Un fournisseur ne peut pas ralentir un site légal pour en favoriser un autre : c’est la ___ du net.',
+              options: ['rapidité', 'neutralité', 'gratuité', 'fiscalité'],
               correctAnswerIndex: 1,
               explanation:
-                'La neutralité du net interdit aux fournisseurs d’accès de discriminer, ralentir ou bloquer arbitrairement certains flux ou applications légales sur leurs réseaux.',
+                'Tous les contenus légaux doivent circuler de la **même façon**, quel que soit leur propriétaire.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Cadre des communications électroniques',
+            stepTitle: 'Retenir : communications électroniques',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque règle à son but.',
+              pairs: [
+                { left: 'Interconnexion', right: 'appeler un abonné d’un autre réseau' },
+                { left: 'Portabilité du numéro', right: 'garder son numéro en changeant d’opérateur' },
+                { left: 'Service universel', right: 'couvrir aussi les villages' },
+                { left: 'Contrôle de la qualité', right: 'obtenir le débit promis' },
+              ],
+              explanation:
+                'L’ARTCI veille à ces quatre règles et peut sanctionner un opérateur qui ne les respecte pas.',
             },
           },
         ],
@@ -1651,18 +1700,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un document numérique vaut écrit papier dès lors qu’il remplit les deux exigences cumulatives : identification de l’auteur + intégrité garantie.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon la Loi n° 2013-546 relative aux transactions électroniques, quelles sont les deux conditions cumulatives pour qu’un écrit électronique ait la même force probante qu’un écrit papier ?',
-              options: [
-                'Être imprimé en couleur et envoyé par courrier postal',
-                'Permettre d’identifier dûment la personne dont il émane et être établi/conservé dans des conditions garantissant son intégrité',
-                'Être rédigé exclusivement en anglais et peser moins de 1 Mo',
-                'Être publié publiquement sur un réseau social',
-              ],
-              correctAnswerIndex: 1,
+                'Un écrit électronique vaut un papier si l’on identifie son auteur et si l’on garantit son ___.',
+              options: ['originalité', 'poids', 'intégrité', 'prix'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’équivalence fonctionnelle entre écrit électronique et écrit papier repose sur l’identification fiable de son auteur et la garantie d’intégrité du document.',
+                '**Intégrité** : le texte n’a pas été modifié depuis sa signature.',
             },
           },
           {
@@ -1679,18 +1723,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une signature électronique qualifiée est invisible comme dessin mais infalsifiable mathématiquement : modifier une seule virgule du contrat brise immédiatement le sceau cryptographique.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi le simple fait de coller l’image scannée de sa signature manuscrite dans un document numérique ne constitue-t-il pas une signature électronique qualifiée ?',
-              options: [
-                'Parce que la loi interdit toute signature dans les fichiers numériques',
-                'Parce qu’une image collée est facilement reproductible par un tiers et ne garantit ni le lien fiable avec le signataire ni l’intégrité du document',
-                'Parce qu’elle coûte trop cher en certification',
-                'Parce qu’elle ne fonctionne que sur téléphone mobile',
-              ],
+                'Coller l’image scannée de sa signature vaut une signature électronique qualifiée.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une simple image scannée ne repose sur aucun procédé cryptographique liant le signataire à l’intégrité de l’acte et ne bénéficie donc pas de la présomption de fiabilité.',
+                'N’importe qui peut **copier** cette image. Une vraie signature électronique utilise la cryptographie, liée à la personne et au document.',
             },
           },
           {
@@ -1747,18 +1786,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'PSCE agréé par l’ARTCI = tiers de confiance qui garantit l’identité du titulaire du certificat et confère à la signature qualifiée sa présomption de fiabilité.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le rôle juridique d’un Prestataire de Services de Certification Électronique (PSCE) agréé par l’ARTCI ?',
-              options: [
-                'Rédiger les conditions générales de vente de toutes les boutiques en ligne',
-                'Vérifier l’identité du signataire, délivrer et gérer les certificats électroniques qualifiés garantissant la fiabilité des signatures',
-                'Héberger gratuitement les réseaux sociaux',
-                'Prononcer des peines de prison contre les cybercriminels',
-              ],
+                'Le tiers de confiance qui vérifie l’identité et délivre les certificats est le ___.',
+              options: ['SEO', 'PSCE', 'CGV', 'GPS'],
               correctAnswerIndex: 1,
               explanation:
-                'Le PSCE agit comme tiers de confiance agréé : il atteste le lien entre une clé cryptographique et l’identité réelle d’une personne via un certificat qualifié.',
+                'PSCE : prestataire de services de certification électronique, agréé par l’ARTCI.',
             },
           },
           {
@@ -1837,6 +1871,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le recours à un prestataire de paiement agréé utilisant HTTPS/TLS et une authentification forte protège les fonds et limite la responsabilité du marchand.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Écrit papier vs Écrit électronique',
+            stepTitle: 'Retenir : confiance numérique',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque outil à son utilité.',
+              pairs: [
+                { left: 'Horodatage', right: 'prouver la date d’un document' },
+                { left: 'Archivage électronique', right: 'conserver sans modification' },
+                { left: 'HTTPS', right: 'chiffrer les échanges avec un site' },
+                { left: 'Code OTP', right: 'confirmer un paiement une seule fois' },
+              ],
+              explanation:
+                'Un code OTP ne se communique jamais, même à une personne qui dit travailler pour ta banque.',
             },
           },
         ],
@@ -1931,18 +1987,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sans écran récapitulatif permettant de corriger les erreurs entre le 1er et le 2nd clic, le contrat en ligne ne respecte pas le formalisme légal.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quoi sert l’étape obligatoire située entre le premier clic et le second clic dans la conclusion d’un contrat électronique ?',
-              options: [
-                'À augmenter artificiellement le prix de la livraison',
-                'À permettre au consommateur de vérifier le détail de sa commande, son prix total TTC et de corriger d’éventuelles erreurs avant confirmation définitive',
-                'À obliger le consommateur à créer un compte sur trois réseaux sociaux',
-                'À supprimer le droit de rétractation',
-              ],
-              correctAnswerIndex: 1,
+                'Entre les deux clics d’une commande, le client peut vérifier et ___ sa commande.',
+              options: ['corriger', 'revendre', 'publier', 'oublier'],
+              correctAnswerIndex: 0,
               explanation:
-                'La règle du double clic protège le consentement en offrant au client une étape récapitulative de vérification et de correction avant son engagement définitif.',
+                'Premier clic : je choisis. Récapitulatif avec le prix total. **Second clic** : je m’engage.',
             },
           },
           {
@@ -2013,18 +2064,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le vendeur reste l’interlocuteur juridique unique du consommateur, même s’il confie la livraison à une société externe.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un client commande un ordinateur sur un site marchand ivoirien ; le colis est perdu pendant le transport par le prestataire de livraison choisi par le site. Qui est directement responsable face au client ?',
-              options: [
-                'Le client, qui devait surveiller le camion de livraison',
-                'Le vendeur en ligne, responsable de plein droit de la bonne exécution de la commande (à charge pour lui de se retourner contre son livreur)',
-                'L’opérateur télécom qui a fourni le réseau 4G',
-                'Personne, car les achats en ligne sont toujours aux risques de l’acheteur',
-              ],
-              correctAnswerIndex: 1,
+                'Si le livreur perd le colis, c’est le vendeur en ligne qui est responsable devant le client.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le e-commerçant est responsable de plein droit de la bonne exécution du contrat jusqu’à la livraison effective au consommateur, même si un prestataire tiers assure le transport.',
+                'Il est responsable de **plein droit** jusqu’à la livraison. C’est à lui, ensuite, de se retourner contre le transporteur.',
             },
           },
           {
@@ -2039,18 +2085,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Publicité en ligne = transparence obligatoire de l’annonceur + Opt-in préalable pour la prospection directe + lien de désinscription gratuit.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch3_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle règle encadre légalement l’envoi de SMS ou d’e-mails promotionnels massifs à des particuliers en Côte d’Ivoire ?',
-              options: [
-                'L’envoi libre sans aucun accord tant que le message est envoyé la nuit',
-                'L’exigence d’un consentement préalable (Opt-in), l’identification de l’annonceur et la possibilité simple et gratuite de s’opposer/se désinscrire',
-                'L’obligation de payer une taxe au BURIDA par SMS envoyé',
-                'L’interdiction absolue de toute publicité sur Internet',
-              ],
-              correctAnswerIndex: 1,
+                'Pour envoyer des publicités par SMS, il faut l’accord du client avant : c’est l’ ___.',
+              options: ['opt-out', 'OTP', 'URL', 'opt-in'],
+              correctAnswerIndex: 3,
               explanation:
-                'La prospection commerciale directe par voie électronique requiert le consentement préalable du destinataire, la transparence sur l’émetteur et un moyen gratuit de désinscription.',
+                '**Opt-in** : accord avant l’envoi. **Opt-out** : possibilité de se désinscrire après. Il faut garantir les deux.',
             },
           },
           {
@@ -2077,6 +2118,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le délai de rétractation de 7 jours (pour changement d’avis) est totalement distinct des garanties légales de conformité et contre les vices cachés, qui protègent l’acheteur contre les produits défectueux.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Formation du contrat en ligne',
+            stepTitle: 'Retenir : recours du client',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la solution.',
+              pairs: [
+                { left: 'J’ai changé d’avis après trois jours.', right: 'droit de rétractation' },
+                { left: 'La panne existait déjà à la livraison.', right: 'garanties légales' },
+                { left: 'Je veux connaître les règles d’usage du site.', right: 'CGU' },
+                { left: 'Je cherche un accord sans procès.', right: 'médiation' },
+              ],
+              explanation:
+                'Les garanties légales existent même quand le délai de rétractation est terminé.',
             },
           },
         ],
@@ -2226,18 +2289,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'UEMOA = harmonisation des télécoms et de l’espace économique commun ; BCEAO = régulation de la monnaie électronique et des paiements numériques.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans l’espace UEMOA, quelle institution encadre spécifiquement l’émission de monnaie électronique (Mobile Money) et la sécurité des systèmes de paiement numériques ?',
-              options: [
-                'Le BURIDA',
-                'La BCEAO (Banque Centrale des États de l’Afrique de l’Ouest)',
-                'L’OAPI',
-                'Le Centre d’arbitrage de l’OMPI',
-              ],
+                'Dans l’UEMOA, le Mobile Money est encadré par la ___.',
+              options: ['BAD', 'BCEAO', 'OMS', 'CNUCED'],
               correctAnswerIndex: 1,
               explanation:
-                'La BCEAO régule les établissements émetteurs de monnaie électronique, les prestataires de paiement et l’interopérabilité financière dans les huit États de l’UEMOA.',
+                'La banque centrale fixe les règles de la monnaie électronique et veille à la sécurité des paiements.',
             },
           },
           {
@@ -2280,18 +2338,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Convention de Malabo (UA, 2014) = traité africain global couvrant à la fois transactions électroniques, données personnelles et cybersécurité (CERT).',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle particularité distingue la Convention de Malabo (Union africaine, 2014) de la Convention de Budapest (2001) ?',
-              options: [
-                'Malabo traite dans un seul texte des transactions électroniques, de la protection des données personnelles et de la cybersécurité/cybercriminalité, alors que Budapest porte spécifiquement sur la cybercriminalité',
-                'Malabo interdit le commerce électronique en Afrique',
-                'Budapest concerne uniquement le droit d’auteur musical',
-                'Malabo remplace le Code civil de tous les pays européens',
-              ],
-              correctAnswerIndex: 0,
+                'La Convention de Malabo ne parle que de cybercriminalité.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La Convention de Malabo adopte une approche globale réunissant e-commerce, protection des données et cybersécurité/cybercriminalité au niveau de l’Union africaine.',
+                'Elle traite aussi des **transactions électroniques** et des **données personnelles**. C’est la Convention de Budapest qui porte sur la cybercriminalité.',
             },
           },
           {
@@ -2306,18 +2359,35 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Face à une cyberattaque transfrontalière, la rapidité de la conservation des traces numériques (logs) via les réseaux de coopération 24/7 est décisive avant leur effacement.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi le principe de « double incrimination » rend-il indispensable l’harmonisation des lois sur la cybercriminalité entre États ?',
-              options: [
-                'Parce qu’il impose de juger deux fois la même personne dans le même pays',
-                'Parce que la coopération pénale internationale (extradition, saisie) exige généralement que l’acte cybercriminel soit qualifié d’infraction dans les deux États concernés',
-                'Parce qu’il double automatiquement le tarif des connexions Internet',
-                'Parce qu’il supprime le rôle des juges nationaux',
-              ],
-              correctAnswerIndex: 1,
+                'Pour extrader un pirate, l’acte doit souvent être puni dans les deux pays : c’est la double ___.',
+              options: ['signature', 'facturation', 'incrimination', 'nationalité'],
+              correctAnswerIndex: 2,
               explanation:
-                'Sans incriminations harmonisées (double incrimination), un cybercriminel pourrait se réfugier dans un pays ne réprimant pas l’acte et échapper à l’extradition et aux poursuites.',
+                'Si les lois sont trop différentes, le pirate peut se réfugier là où son acte n’est pas puni. D’où l’intérêt d’harmoniser.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Pyramide des normes numériques',
+            stepTitle: 'Retenir : textes et institutions',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: 'Convention de Budapest', right: 'traité de 2001 sur la cybercriminalité' },
+                { left: 'Convention de Malabo', right: 'texte de l’Union africaine, 2014' },
+                { left: 'Actes additionnels', right: 'règles communes de la CEDEAO' },
+                { left: 'PLCC', right: 'enquêtes cyber en Côte d’Ivoire' },
+              ],
+              explanation:
+                'Trois niveaux s’emboîtent : le pays, la région (CEDEAO, UEMOA) et le monde.',
             },
           },
         ],
@@ -2375,18 +2445,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour qualifier une infraction en contravention, délit ou crime, on regarde toujours le MAXIMUM de la peine encourue fixé par la loi.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon l’article 3 du Code pénal ivoirien, comment qualifie-t-on une infraction informatique passible au maximum de 5 ans d’emprisonnement et de 5 000 000 FCFA d’amende ?',
-              options: [
-                'Une simple contravention',
-                'Un délit',
-                'Un crime',
-                'Une faute purement civile sans sanction pénale',
-              ],
+                'En droit ivoirien, une infraction punie au maximum de 5 ans de prison est un ___.',
+              options: ['crime', 'délit', 'usage', 'contrat'],
               correctAnswerIndex: 1,
               explanation:
-                'La peine maximale encourue (5 ans et 5 000 000 FCFA) est supérieure à 2 mois / 360 000 FCFA et inférieure ou égale à 10 ans : il s’agit donc d’un délit.',
+                'Les trois niveaux, du moins grave au plus grave : contravention, **délit**, crime.',
             },
           },
           {
@@ -2429,18 +2494,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une simple capture d’écran faite par un particulier peut être contestée ; pour des contenus web ou messages menaçants, un constat de commissaire de justice ou une réquisition PLCC offre une force probante supérieure.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quoi sert le calcul d’une empreinte cryptographique (hash SHA-256) lors de la saisie d’un ordinateur ou d’un serveur dans une enquête cyber ?',
-              options: [
-                'À effacer automatiquement les fichiers compromettants',
-                'À prouver de manière mathématique que les données numériques copiées n’ont subi aucune altération entre la saisie et le procès',
-                'À accélérer la connexion Wi-Fi du commissariat',
-                'À convertir un délit en contravention',
-              ],
-              correctAnswerIndex: 1,
+                'Une empreinte ___ prouve qu’une copie de disque dur n’a pas été modifiée.',
+              options: ['digitale', 'de pas', 'carbone', 'cryptographique'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’empreinte cryptographique garantit l’intégrité de la preuve numérique tout au long de la chaîne de conservation : la moindre modification d’un bit changerait complètement le hash.',
+                'On calcule un code, par exemple SHA-256. Si un seul caractère change, le code change complètement.',
             },
           },
           {
@@ -2481,18 +2541,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'On ne combat pas une infraction numérique par une autre infraction : le contre-piratage privé (hack-back) et l’espionnage clandestin des salariés sont illégaux.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une entreprise victime d’un vol de fichiers décide, sans saisir la police, de pirater l’ordinateur personnel de son ancien salarié pour récupérer les preuves. Quelle est la conséquence juridique de cet acte ?',
-              options: [
-                'C’est une légitime défense informatique pleinement autorisée',
-                'L’entreprise commet à son tour une infraction d’accès frauduleux et risque l’annulation/rejet de cette preuve déloyale',
-                'Cela oblige automatiquement l’ARTCI à verser une prime à l’entreprise',
-                'Cela efface la dette fiscale de l’entreprise',
-              ],
+                'Une entreprise volée peut pirater l’ordinateur du voleur pour récupérer ses fichiers.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le « hack-back » privé est illégal : seul l’État (autorité judiciaire et PLCC) dispose des pouvoirs coercitifs d’investigation et de perquisition numérique.',
+                'Elle commettrait elle-même un **accès frauduleux**, et la preuve pourrait être rejetée. Il faut porter plainte.',
             },
           },
           {
@@ -2519,6 +2574,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Les articles 7 à 10 du Code pénal et la Loi 2013-451 prévoient des peines complémentaires dissuasives, notamment la confiscation des équipements et des produits de l’infraction.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Crimes, délits, contraventions',
+            stepTitle: 'Retenir : enquête numérique',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'Réquisition judiciaire', right: 'obtenir le nom lié à une adresse IP' },
+                { left: 'Perquisition', right: 'saisir le matériel avec l’accord de la justice' },
+                { left: 'Confiscation', right: 'retirer définitivement l’ordinateur au coupable' },
+                { left: 'Chaîne de conservation', right: 'suivre la preuve de la saisie au procès' },
+              ],
+              explanation:
+                'Une preuve n’est utile que si elle a été obtenue **légalement** et gardée intacte.',
             },
           },
         ],
@@ -2628,18 +2705,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un hébergeur qui refuse de retirer promptement un contenu manifestement illicite dûment notifié perd sa protection légale et devient co-responsable.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À partir de quel moment un hébergeur technique engage-t-il sa responsabilité à raison d’un contenu manifestement illicite publié par un utilisateur ?',
-              options: [
-                'Dès la seconde de publication, même s’il ignore totalement l’existence du contenu',
-                'Dès lors qu’il a eu connaissance effective du contenu manifestement illicite (par notification précise) et n’a pas agi promptement pour le retirer ou le bloquer',
-                'Jamais, même après une décision de justice définitive',
-                'Uniquement si le contenu dépasse 100 mégaoctets',
-              ],
-              correctAnswerIndex: 1,
+                'Un hébergeur prévenu d’un contenu clairement illicite doit le retirer ___.',
+              options: ['chaque année', 'après un procès', 'promptement', 'jamais'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’hébergeur n’est pas tenu d’une surveillance générale a priori, mais sa responsabilité est engagée s’il tarde à retirer un contenu manifestement illicite après en avoir reçu connaissance effective.',
+                'Il n’a pas à tout surveiller à l’avance. Sa responsabilité commence quand il **sait** et ne fait rien.',
             },
           },
           {
@@ -2656,18 +2728,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur les réseaux sociaux et messageries (WhatsApp, TikTok, Facebook), le « simple transfert » d’une vidéo diffamatoire ou intime volée peut suffire à caractériser une infraction de diffusion.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un internaute reçoit sur WhatsApp la photo intime volée d’une camarade et la transfère dans trois groupes étudiants en affirmant qu’il n’en est pas l’auteur initial. Encourt-il une responsabilité pénale ?',
-              options: [
-                'Non, car seul le premier auteur de la photo est punissable',
-                'Oui, car la diffusion ou rediffusion non consentie d’images portant atteinte à l’intimité de la vie privée constitue une infraction pénale',
-                'Non, car WhatsApp est un espace totalement hors-la-loi',
-                'Uniquement si les groupes comptent plus de 10 000 membres',
-              ],
+                'Partager une photo intime volée n’est pas grave si l’on n’est pas le premier à la publier.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La loi réprime non seulement la captation illicite mais aussi toute diffusion ou transmission non consentie d’images portant atteinte à la vie privée ou à la dignité.',
+                '**Rediffuser** est aussi puni par la loi. Le bon réflexe : ne pas partager, supprimer et signaler.',
             },
           },
           {
@@ -2682,18 +2749,13 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un deepfake utilisé pour tromper, nuire ou extorquer cumule atteinte au droit à l’image/voix, usurpation d’identité numérique et escroquerie.',
             exercise: {
               id: 'lmd_entd_l1_droit_numerique_ch4_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un fraudeur utilise un logiciel d’IA pour cloner la voix et le visage d’un banquier dans une vidéo incitant les citoyens à envoyer de l’argent sur un compte Mobile Money frauduleux. Quelles qualifications juridiques s’appliquent ?',
-              options: [
-                'Une œuvre parodique protégée par le droit d’auteur',
-                'Une usurpation d’identité numérique, une atteinte au droit à l’image et une escroquerie informatique pénalement réprimées',
-                'Une pratique commerciale loyale',
-                'Une simple erreur de formatage informatique',
-              ],
+                'Une vidéo où une IA imite le visage et la voix de quelqu’un est un ___.',
+              options: ['backlog', 'deepfake', 'bundle', 'firewall'],
               correctAnswerIndex: 1,
               explanation:
-                'L’utilisation d’un deepfake à des fins de tromperie financière réunit l’usurpation d’identité numérique, l’atteinte à l’image/voix et l’escroquerie informatique.',
+                'Utilisé pour tromper, il réunit plusieurs infractions : usurpation d’identité, atteinte à l’image, escroquerie.',
             },
           },
           {
@@ -2748,6 +2810,28 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Une conformité numérique complète articule protection des données (ARTCI), propriété intellectuelle (OAPI/BURIDA/licences), loyauté contractuelle e-commerce (Loi 2013-546) et cybersécurité (Loi 2013-451).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Rôle passif vs Rôle actif',
+            stepTitle: 'Retenir : conformité d’une start-up',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_droit_numerique_ch4_p3_relier',
+              type: 'match',
+              prompt: 'En Côte d’Ivoire, associe chaque besoin à la démarche.',
+              pairs: [
+                { left: 'Protéger les données des clients', right: 'formalités auprès de l’ARTCI' },
+                { left: 'Protéger le nom de la marque', right: 'dépôt à l’OAPI' },
+                { left: 'Vendre en ligne dans les règles', right: 'CGV et double clic' },
+                { left: 'Réagir aux contenus signalés', right: 'procédure de modération' },
+              ],
+              explanation:
+                'Il faut y penser **avant** le lancement : corriger après une plainte coûte beaucoup plus cher.',
             },
           },
         ],

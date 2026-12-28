@@ -87,18 +87,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Test de substitution : remplacez mentalement le mot dans la phrase par votre équivalent ; si la phrase reste grammaticalement correcte, votre classe grammaticale est juste.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi ces définitions de l’adjectif « pérenne », laquelle respecte rigoureusement la classe grammaticale ?',
-              options: [
-                'Pérenne, c’est quand une entreprise dure longtemps.',
-                'Pérenne signifie la durée dans le temps.',
-                'Pérenne signifie durable, qui se maintient solidement dans le temps.',
-                'Pérenne veut dire durer sans jamais s’arrêter.',
-              ],
-              correctAnswerIndex: 2,
+                '« Pérenne : durable, qui se maintient dans le temps » est une bonne définition de l’adjectif « pérenne ».',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '« Pérenne » est un adjectif qualificatif : il doit être défini par un adjectif (« durable ») ou une expansion adjectivale, et non par un nom (« la durée »), un verbe (« durer ») ou la tournure incorrecte « c’est quand ».',
+                'Un adjectif se définit par un **adjectif**. La tournure « c’est quand… » est toujours à éviter.',
             },
           },
           {
@@ -115,18 +110,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier un antonyme, vérifiez qu’il fonctionne dans le même contexte : le contraire de « frais » est « tiède » pour une boisson, « sec » pour du pain, et « fatigué » pour un étudiant.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la phrase « Cette plateforme connaît une croissance timide », quel antonyme convient le mieux au contexte et au registre ?',
-              options: [
-                'Bavarde',
-                'Vigoureuse',
-                'Courageuse',
-                'Amicale',
-              ],
-              correctAnswerIndex: 1,
+                'Dans « Les ventes ont connu une hausse modeste », le contraire de « modeste » est ___.',
+              options: ['orgueilleuse', 'vaniteuse', 'humble', 'spectaculaire'],
+              correctAnswerIndex: 3,
               explanation:
-                'Dans ce contexte économique, « timide » signifie faible ou hésitante ; son antonyme contextuel exact est « vigoureuse » (forte, soutenue), et non un antonyme du sens psychologique courant.',
+                'Ici, « modeste » veut dire « faible », et non « sans orgueil ». Le contraire dépend toujours du sens du mot dans la phrase.',
             },
           },
           {
@@ -143,18 +133,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Mémorisez les paires paronymiques classiques d’examen : « collision / collusion », « conjoncture / conjecture », « éminent / imminent », « allocation / allocution », « infecter / infester ».',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complétez correctement : « Le ministre a prononcé une ___ remarquée avant l’annonce d’une ___ financière pour les jeunes entrepreneurs. »',
-              options: [
-                'allocation / allocution',
-                'allocution / allocation',
-                'conjecture / conjoncture',
-                'élocution / location',
-              ],
+                'Le directeur a prononcé une ___ devant tout le personnel réuni.',
+              options: ['allocation', 'allocution', 'élocution', 'location'],
               correctAnswerIndex: 1,
               explanation:
-                'Une « allocution » est un bref discours prononcé en public, tandis qu’une « allocation » est une aide financière versée par un organisme.',
+                'Une **allocution** est un petit discours. Une **allocation** est une somme d’argent versée. L’**élocution** est la manière de parler.',
             },
           },
           {
@@ -209,6 +194,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Expliquer « mondialisation » par « mondialiser » est une tautologie (définition circulaire) qui n’apporte aucune explication réelle ni aucune mise en contexte.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Sens général et contextuel',
+            stepTitle: 'Retenir : relations entre les mots',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque relation à son exemple.',
+              pairs: [
+                { left: 'Synonymes', right: 'rapide / prompt' },
+                { left: 'Antonymes', right: 'croissance / déclin' },
+                { left: 'Homonymes', right: 'conte / compte' },
+                { left: 'Paronymes', right: 'conjecture / conjoncture' },
+              ],
+              explanation:
+                'Les homonymes se prononcent de la même façon ; les paronymes se ressemblent seulement, et c’est pour cela qu’on les confond.',
             },
           },
         ],
@@ -322,18 +329,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confondez pas « quoique » en un mot (= bien que : « quoiqu’il soit tard ») et « quoi que » en deux mots (= quelle que soit la chose que : « quoi qu’il dise »).',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle phrase exprime correctement une concession en français soutenu ?',
-              options: [
-                'Malgré qu’il a peu de temps, il termine son rapport.',
-                'Bien qu’il dispose de peu de temps, il termine son rapport avec rigueur.',
-                'Bien qu’il a peu de temps, il termine son rapport.',
-                'Quoi qu’il est fatigué, il continue sa révision.',
-              ],
-              correctAnswerIndex: 1,
+                '___ le réseau soit lent, l’équipe a terminé la visioconférence.',
+              options: ['Malgré que', 'Parce que', 'Quoi que', 'Bien que'],
+              correctAnswerIndex: 3,
               explanation:
-                '« Bien que » est suivi du subjonctif présent (« dispose »). « Malgré que » est incorrect (il faut « malgré + nom »), et « bien que » ou « quoique » ne se construisent jamais avec l’indicatif.',
+                '« Bien que » introduit une concession et demande le subjonctif (« soit »). « Malgré » s’emploie avec un nom : « malgré la lenteur du réseau ».',
             },
           },
           {
@@ -378,18 +380,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Test rapide : si vous pouvez remplacer par « d’un autre côté / sur un autre point », utilisez « par ailleurs » ; si vous pouvez remplacer par « ce qui le prouve / du reste », utilisez « d’ailleurs ».',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans « Nous hésitions à lancer l’application en mars, mais ___ nous avons choisi avril », quel connecteur est le plus exact ?',
-              options: [
-                'enfin',
-                'finalement',
-                'par ailleurs',
-                'd’ailleurs',
-              ],
-              correctAnswerIndex: 1,
+                'Elle voulait d’abord prendre le bus ; ___ , elle est venue en taxi.',
+              options: ['finalement', 'enfin', 'par ailleurs', 'd’ailleurs'],
+              correctAnswerIndex: 0,
               explanation:
-                '« Finalement » signifie « en fin de compte » et traduit le dénouement après une hésitation ou un changement de décision, contrairement à « enfin » qui termine une énumération.',
+                '« Finalement » marque un changement de décision : « en fin de compte ». « Enfin » annonce le dernier élément d’une liste ou un soulagement.',
             },
           },
           {
@@ -406,18 +403,35 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avant d’écrire « en fait », vérifiez que vous corrigez vraiment une idée précédente ; si vous donnez une preuve qui confirme, c’est « en effet » qu’il faut employer.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Complétez : « Ce logiciel semble gratuit ; ___, ses fonctions clés sont payantes. Il coûte ___ 15 000 FCFA par mois. »',
-              options: [
-                'en effet / du moins',
-                'en fait / au moins',
-                'en effet / au moins',
-                'en fait / du moins',
-              ],
+                '« En effet » sert à corriger une apparence trompeuse.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La seconde proposition corrige l’apparence de gratuité → « en fait » (= en réalité). Le montant représente un minimum quantitatif → « au moins ».',
+                '« En effet » **confirme** et explique ce qu’on vient de dire. Pour corriger une apparence, on écrit « en fait » : « Il semble gratuit ; en fait, il est payant ».',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Rôle et familles',
+            stepTitle: 'Retenir : connecteurs logiques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque connecteur à la relation qu’il exprime.',
+              pairs: [
+                { left: '« puisque »', right: 'cause' },
+                { left: '« si bien que »', right: 'conséquence' },
+                { left: '« afin que »', right: 'but' },
+                { left: '« en revanche »', right: 'opposition' },
+              ],
+              explanation:
+                'Demande-toi quelle idée arrive en premier dans la réalité : la cause vient avant la conséquence, le but est visé avant d’être atteint.',
             },
           },
         ],
@@ -467,18 +481,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En cas de doute sur la terminaison muette d’un participe passé (écrit / pris / couvert), mettez-le mentalement au féminin : « écrite, prise, couverte » révèle aussitôt la consonne finale.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle phrase présente des accords de participes passés entièrement corrects ?',
-              options: [
-                'La note et le rapport ont été validées ce matin.',
-                'Épuisée par la réunion, la directrice est rentré tôt.',
-                'La note et le rapport ont été validés ce matin.',
-                'Les serveurs sont protégé par un pare-feu.',
-              ],
-              correctAnswerIndex: 2,
+                'Les factures et le devis ont été ___ hier soir.',
+              options: ['envoyées', 'envoyé', 'envoyer', 'envoyés'],
+              correctAnswerIndex: 3,
               explanation:
-                'Les sujets coordonnés « la note » (fém.) et « le rapport » (masc.) imposent l’accord au masculin pluriel avec l’auxiliaire « être » : « ont été validés ».',
+                'Avec « être », le participe s’accorde avec le sujet. Un nom féminin et un nom masculin ensemble donnent le masculin pluriel.',
             },
           },
           {
@@ -555,18 +564,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '« Se rendre compte » est toujours invariable (« Elles se sont rendu compte de l’erreur »), car « compte » est le C.O.D. placé après le verbe.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Choisissez la phrase parfaitement orthographiée :',
-              options: [
-                'Elles se sont rendues compte de leur oubli.',
-                'Ils se sont succédés à la tête du service.',
-                'Elles se sont écrit de longues lettres pendant le stage.',
-                'Elles se sont téléphonées hier soir.',
-              ],
+                'Elles se sont ___ pendant une heure au téléphone.',
+              options: ['parlées', 'parlés', 'parlé', 'parlée'],
               correctAnswerIndex: 2,
               explanation:
-                'Dans « Elles se sont écrit de longues lettres », le C.O.D. (« de longues lettres ») est placé après et « se » est C.O.S. (« à elles »), donc « écrit » est invariable. « Se rendre compte », « se succéder » et « se téléphoner » restent également invariables.',
+                'On parle **à** quelqu’un : « se » est un complément indirect, donc le participe ne s’accorde pas. De même : « elles se sont écrit, téléphoné, succédé ».',
             },
           },
           {
@@ -609,18 +613,35 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Relisez vos phrases longues à voix basse : si vous perdez le fil avant le point final, coupez en deux phrases nettes ou utilisez un point-virgule.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p3_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle phrase est correctement ponctuée selon les règles de syntaxe française ?',
-              options: [
-                'La transformation digitale des PME ivoiriennes, exige des compétences nouvelles.',
-                'La transformation digitale des PME ivoiriennes exige, des compétences nouvelles.',
-                'La transformation digitale, véritable levier de croissance, exige des compétences nouvelles.',
-                'La transformation digitale, véritable levier de croissance exige des compétences nouvelles.',
-              ],
-              correctAnswerIndex: 2,
+                'La phrase « Les étudiants, très motivés, ont rendu leur devoir. » est bien ponctuée.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’apposition « véritable levier de croissance » est correctement encadrée par deux virgules ; aucune virgule unique ne sépare le sujet de son verbe ni le verbe de son C.O.D.',
+                'Deux virgules encadrent une précision. En revanche, on ne sépare jamais le sujet de son verbe par **une seule** virgule.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Bases du participe passé',
+            stepTitle: 'Retenir : accords du participe passé',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque phrase à la règle appliquée.',
+              pairs: [
+                { left: '« La lettre que j’ai écrite »', right: 'le complément direct est placé avant' },
+                { left: '« J’ai écrit une lettre »', right: 'le complément direct est placé après' },
+                { left: '« Des conseils, j’en ai reçu »', right: 'avec « en », pas d’accord' },
+                { left: '« Elle est arrivée »', right: 'avec « être », accord avec le sujet' },
+              ],
+              explanation:
+                'Avec « avoir », pose la question « quoi ? » après le verbe, puis regarde si la réponse est placée avant ou après.',
             },
           },
         ],
@@ -688,18 +709,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Traquez les mots « valises » comme « chose », « truc », « problème », « faire » ou « il y a » : les remplacer par un terme précis élève immédiatement la qualité de votre copie.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p4_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle reformulation améliore le mieux la phrase « L’entreprise a fait une nouvelle stratégie pour avoir plus de clients » ?',
-              options: [
-                'L’entreprise a monté un super plan pour choper plus de clients.',
-                'L’entreprise a élaboré une nouvelle stratégie afin d’accroître sa clientèle.',
-                'L’entreprise a mis en place une chose stratégique pour faire des clients.',
-                'L’entreprise a causé une stratégie pour posséder des clients.',
-              ],
-              correctAnswerIndex: 1,
+                'Pour remplacer « faire une enquête » par un verbe plus précis, on écrit « ___ une enquête ».',
+              options: ['mener', 'poser', 'causer', 'prendre'],
+              correctAnswerIndex: 0,
               explanation:
-                '« Élaborer une stratégie » et « accroître sa clientèle » remplacent les verbes passe-partout « faire » et « avoir » par des termes précis de registre courant-soutenu.',
+                'Chaque nom a son verbe : mener une enquête, élaborer une stratégie, commettre une erreur, relever un défi.',
             },
           },
           {
@@ -716,18 +732,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Lors de la relecture, surveillez systématiquement les préfixes « pré- », « co- », « re- » et « entre- » : ils trahissent souvent un pléonasme caché juste après le verbe.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p4_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces expressions ne contient AUCUN pléonasme ?',
-              options: [
-                'Voire même impossible',
-                'S’entraider mutuellement',
-                'Anticiper les risques',
-                'Au jour d’aujourd’hui',
-              ],
-              correctAnswerIndex: 2,
+                'L’expression « s’entraider mutuellement » est correcte et sans répétition.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                '« Anticiper les risques » est parfaitement correct et concis. Les trois autres expressions répètent inutilement une idée déjà contenue dans le mot principal.',
+                'C’est un pléonasme : « s’entraider » veut déjà dire « s’aider l’un l’autre ». On écrit seulement « s’entraider ». De même, on évite « monter en haut » et « prévoir à l’avance ».',
             },
           },
           {
@@ -772,18 +783,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce mémo : « pallier » = « remplacer/compenser » (direct, sans « à ») ; « se rappeler » = « rappeler à soi quelque chose » (direct, sans « de »).',
             exercise: {
               id: 'lmd_entd_l1_tef_ch1_p4_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle phrase utilise correctement la construction verbale et le pronom relatif ?',
-              options: [
-                'C’est une faille à laquelle nous devons pallier rapidement.',
-                'Je me rappelle parfaitement de la conférence dont vous m’en avez parlé.',
-                'Nous devons pallier cette insuffisance et nous rappeler les consignes.',
-                'Nous devons pallier à cette insuffisance et nous souvenir les consignes.',
-              ],
-              correctAnswerIndex: 2,
+                'Il faut ___ des vivres par une aide rapide.',
+              options: ['pallier le manque', 'pallier au manque', 'pallier du manque'],
+              correctAnswerIndex: 0,
               explanation:
-                '« Pallier » et « se rappeler » sont tous deux transitifs directs : ils se construisent sans préposition (« pallier cette insuffisance », « nous rappeler les consignes »).',
+                '« Pallier » se construit **sans** préposition. De même, on dit « se rappeler un nom », mais « se souvenir **d’**un nom ».',
             },
           },
           {
@@ -810,6 +816,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La voix active (« La direction a signé le partenariat ») supprime les lourdeurs « au niveau de » et « il a été procédé à », tout en conservant 100 % de l’information avec un maximum de clarté.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Registres',
+            stepTitle: 'Retenir : registres de langue',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch1_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque mot à son registre ou à son équivalent.',
+              pairs: [
+                { left: '« bosser » (familier)', right: '« travailler » (courant)' },
+                { left: '« voiture » (courant)', right: '« automobile » (soutenu)' },
+                { left: '« se marrer » (familier)', right: '« rire » (courant)' },
+                { left: '« peur » (courant)', right: '« effroi » (soutenu)' },
+              ],
+              explanation:
+                'Dans une copie d’examen ou un courrier, on évite le registre familier. Le registre courant, précis et correct, suffit très souvent.',
             },
           },
         ],
@@ -910,18 +938,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Gardez vos propres arguments et votre esprit critique pour la question de discussion ou la dissertation qui suit souvent le résumé, jamais dans le résumé lui-même.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un texte affirme : « Le télétravail risque d’isoler certains salariés. » Quelle reformulation respecte la fidélité absolue ?',
-              options: [
-                'Le télétravail isole systématiquement tous les employés, ce qui est regrettable.',
-                'Le travail à distance peut favoriser l’isolement de quelques travailleurs.',
-                'Le télétravail isole certains salariés, mais les outils collaboratifs résolvent ce souci.',
-                'L’auteur exagère en affirmant que le télétravail isole les travailleurs.',
-              ],
+                '« Certaines entreprises risquent de fermer » se résume fidèlement par : « Des entreprises ___ disparaître ».',
+              options: ['vont', 'pourraient', 'doivent', 'refusent de'],
               correctAnswerIndex: 1,
               explanation:
-                '« Peut favoriser l’isolement de quelques travailleurs » respecte exactement la nuance (« risque de » → « peut », « certains » → « quelques ») sans rien ajouter ni juger.',
+                '« Risquent de » exprime une possibilité. « Vont » ou « doivent » en feraient une certitude : on changerait la pensée de l’auteur.',
             },
           },
           {
@@ -938,18 +961,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce de relecture : vérifiez que les mots « auteur », « texte », « paragraphe » ou « article » n’apparaissent NULLE PART dans votre résumé.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces phrases est conforme aux règles de rédaction du résumé de texte ?',
-              options: [
-                'Dans le deuxième paragraphe, l’auteur dénonce la fracture numérique en zone rurale.',
-                'L’article nous apprend que la fracture numérique pénalise les zones rurales.',
-                'La fracture numérique pénalise lourdement les zones rurales.',
-                'Selon l’auteur du texte, les campagnes souffrent du manque d’accès à Internet.',
-              ],
-              correctAnswerIndex: 2,
+                'Dans un résumé, on peut écrire « L’auteur affirme que les villes grandissent ».',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Seule la phrase « La fracture numérique pénalise lourdement les zones rurales » énonce directement l’idée sans métadiscours ni référence extérieure au texte ou à son auteur.',
+                'On donne directement l’idée : « Les villes grandissent ». Le résumé parle à la place de l’auteur, sans dire « l’auteur pense que… ».',
             },
           },
           {
@@ -966,18 +984,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Encadrez dès la première lecture le pronom dominant de l’auteur (« je », « nous » ou 3e personne) en haut de votre brouillon pour ne jamais glisser vers un autre système.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si le texte source est rédigé à la première personne du pluriel (« Nous constatons que nos villes se digitalisent rapidement »), comment le résumé doit-il être rédigé ?',
-              options: [
-                'À la troisième personne (« Les citoyens constatent que leurs villes… »).',
-                'À la première personne du pluriel (« Nous observons une numérisation rapide de nos villes »).',
-                'À la deuxième personne du pluriel (« Vous constatez que vos villes… »).',
-                'À l’impératif uniquement.',
-              ],
-              correctAnswerIndex: 1,
+                'Un texte est écrit avec « nous ». Son résumé s’écrit avec ___.',
+              options: ['nous', 'il', 'on', 'vous'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le résumé conserve le système d’énonciation du texte initial : un texte en « nous » se résume en « nous », afin de maintenir la posture exacte de l’auteur.',
+                'Le résumé garde la même personne et la même situation que le texte de départ.',
             },
           },
           {
@@ -1036,6 +1049,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Le résumé se présente en un seul bloc de phrases complètes, nettes et articulées par des mots-liens, sans style télégraphique, sans sous-titres, sans parenthèses ni « etc. ».',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Processus en 5 étapes',
+            stepTitle: 'Retenir : règles du résumé',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque règle à ce qu’elle demande.',
+              pairs: [
+                { left: 'Fidélité', right: 'ne rien ajouter et ne pas donner son avis' },
+                { left: 'Ordre', right: 'suivre l’enchaînement des idées du texte' },
+                { left: 'Autonomie', right: 'être compris sans avoir lu le texte' },
+                { left: 'Reformulation', right: 'employer ses propres mots' },
+              ],
+              explanation:
+                'Le résumé s’écrit en phrases complètes, reliées entre elles, sans tirets ni style télégraphique.',
+            },
+          },
         ],
       },
       {
@@ -1075,18 +1110,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Observez le titre, le premier paragraphe et le dernier paragraphe du texte : dans 80 % des cas, la thèse directrice y est annoncée ou récapitulée.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle différence existe-t-il entre le thème et la thèse d’un texte argumentatif ?',
-              options: [
-                'Le thème est la conclusion du texte ; la thèse est son titre.',
-                'Le thème est le sujet général abordé ; la thèse est la prise de position défendue par l’auteur sur ce sujet.',
-                'Le thème regroupe les exemples ; la thèse regroupe les connecteurs.',
-                'Il n’y a aucune différence, les deux mots sont strictement synonymes.',
-              ],
-              correctAnswerIndex: 1,
+                '« Le téléphone chez les jeunes » est un thème. « Le téléphone nuit au sommeil des jeunes » est une ___.',
+              options: ['consigne', 'problématique', 'amorce', 'thèse'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le thème répond à « de quoi parle-t-on ? » (un sujet neutre), tandis que la thèse répond à « que soutient l’auteur sur ce sujet ? » (un point de vue défendu).',
+                'Le thème dit de quoi on parle. La thèse dit ce que l’auteur en pense : on peut être d’accord ou non.',
             },
           },
           {
@@ -1127,18 +1157,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une idée est directrice si sa suppression brise la logique du raisonnement ; elle est secondaire si elle ne fait que détailler ou répéter une idée déjà posée.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment savoir rapidement si une phrase du texte est une idée secondaire à éliminer dans un résumé ?',
-              options: [
-                'Elle est toujours placée au début du texte.',
-                'Si on la supprime, la progression logique du raisonnement reste intacte et compréhensible.',
-                'Elle contient obligatoirement un verbe au futur.',
-                'Elle comporte moins de dix mots.',
-              ],
-              correctAnswerIndex: 1,
+                'Si l’on peut enlever une phrase sans gêner le raisonnement, l’idée qu’elle contient est ___.',
+              options: ['directrice', 'fausse', 'secondaire', 'principale'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le test de suppression est décisif : un élément dont le retrait n’altère ni la thèse ni l’enchaînement des arguments est secondaire.',
+                'C’est le test de suppression. Une idée directrice, elle, laisse un trou dans le raisonnement quand on l’enlève.',
             },
           },
           {
@@ -1155,18 +1180,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Méfiez-vous des formules « C’est-à-dire », « Autrement dit » ou « Par exemple » dans le texte source : ce qui suit est très souvent une redite ou une illustration à écarter.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un texte source, l’auteur développe longuement l’exemple d’une start-up de livraison à Abidjan pour prouver que le numérique crée des emplois locaux. Que doit faire le résumé ?',
-              options: [
-                'Raconter toute l’histoire de la start-up de livraison en citant son fondateur.',
-                'Conserver uniquement l’idée générale que le numérique génère des emplois locaux.',
-                'Remplacer cet exemple par celui d’une autre entreprise connue du candidat.',
-                'Supprimer à la fois l’exemple et l’idée générale sur l’emploi.',
-              ],
+                'Quand un texte illustre une idée par une longue anecdote, le résumé doit raconter l’anecdote.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'On élimine l’exemple purement illustratif (la start-up particulière) tout en conservant impérativement l’idée directrice qu’il illustre (la création d’emplois locaux par le numérique).',
+                'On garde l’**idée** que l’anecdote illustre et on laisse l’anecdote. Exception : un exemple qui porte à lui seul un argument.',
             },
           },
           {
@@ -1219,6 +1239,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Rédiger depuis son squelette logique empêche de coller bout à bout des morceaux de phrases du texte source et oblige à produire une formulation personnelle cohérente.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Thème, thèse et visée',
+            stepTitle: 'Retenir : repères dans un texte',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque indice à ce qu’il annonce souvent.',
+              pairs: [
+                { left: '« Par exemple »', right: 'une illustration, à supprimer le plus souvent' },
+                { left: '« Cependant »', right: 'une opposition, un nouveau mouvement' },
+                { left: '« Donc »', right: 'une conclusion, souvent importante' },
+                { left: 'Les parenthèses', right: 'une précision, à supprimer le plus souvent' },
+              ],
+              explanation:
+                'Repère d’abord ces mots au crayon : ils dessinent le plan du texte.',
             },
           },
         ],
@@ -1296,18 +1338,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À chaque fois que vous voyez trois éléments séparés par des virgules dans le texte original, cherchez immédiatement le nom générique qui les englobe tous.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel hyperonyme résume le plus exactement l’énumération « les routes, les ponts, les ports, les chemins de fer et les réseaux électriques » ?',
-              options: [
-                'Les transports',
-                'Les infrastructures',
-                'Les machines',
-                'Les commerces',
-              ],
-              correctAnswerIndex: 1,
+                '« Les tomates, les oignons, les aubergines et les carottes » se résume par le mot ___.',
+              options: ['fruits', 'aliments', 'légumes', 'plantes'],
+              correctAnswerIndex: 2,
               explanation:
-                '« Les transports » oublierait les réseaux électriques ; « les infrastructures » englobe exactement l’ensemble des équipements routiers, portuaires, ferroviaires et énergétiques.',
+                'On choisit le mot le plus précis qui englobe toute la liste. « Aliments » ou « plantes » seraient trop larges.',
             },
           },
           {
@@ -1340,18 +1377,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour compter vite sans erreur au brouillon, tracez une petite barre verticale tous les 10 mots et vérifiez le total final deux fois.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon la règle standard du comptage typographique, combien de mots compte le segment : « L’essor des PME en 2026 » ?',
-              options: [
-                '4 mots',
-                '5 mots',
-                '6 mots',
-                '7 mots',
-              ],
-              correctAnswerIndex: 2,
+                'Dans un comptage standard, « L’essor de l’Afrique » compte ___ mots.',
+              options: ['3', '5', '4', '6'],
+              correctAnswerIndex: 1,
               explanation:
-                'Décompte : L’ (1) + essor (2) + des (3) + PME (4, sigle = 1 mot) + en (5) + 2026 (6, nombre en chiffres = 1 mot) = 6 mots au total.',
+                'L’ (1), essor (2), de (3), l’ (4), Afrique (5). Un article avec apostrophe compte pour un mot.',
             },
           },
           {
@@ -1403,18 +1435,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne mentez jamais sur le nombre de mots indiqué en fin de résumé : les correcteurs vérifient systématiquement et sanctionnent doublement un décompte falsifié.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch2_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour un résumé exigé en 180 mots avec une marge de tolérance de ±10 %, quel décompte final est HORS LIMITE (sanctionné) ?',
-              options: [
-                '162 mots',
-                '178 mots',
-                '198 mots',
-                '202 mots',
-              ],
-              correctAnswerIndex: 3,
+                'Pour un résumé de 120 mots avec une tolérance de 10 %, une copie de 130 mots est acceptée.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La marge vaut 10 % de 180 = 18 mots. L’intervalle autorisé est [180 − 18 ; 180 + 18] = [162 ; 198] mots. Avec 202 mots, le résumé dépasse la borne supérieure de 4 mots.',
+                '10 % de 120 font 12 mots : la copie doit avoir entre 108 et **132** mots.',
             },
           },
           {
@@ -1441,6 +1468,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'On ne triche jamais sur le décompte et on ne coupe jamais la conclusion : on resserre le style (nominalisations, hyperonymes, suppression des mots superflus) pour rentrer dans [135 ; 165] mots.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Condensation syntaxique',
+            stepTitle: 'Retenir : raccourcir une phrase',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque passage à sa version courte.',
+              pairs: [
+                { left: '« les personnes qui vivent en ville »', right: 'les citadins' },
+                { left: '« parce que les prix ont augmenté »', right: 'à cause de la hausse des prix' },
+                { left: '« d’une manière très rapide »', right: 'rapidement' },
+                { left: '« ceux qui achètent »', right: 'les acheteurs' },
+              ],
+              explanation:
+                'Remplace une proposition par un nom ou un adjectif, et une expression longue par un seul adverbe.',
             },
           },
         ],
@@ -1542,18 +1591,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Entourez le verbe de la consigne en rouge au brouillon : « Discutez » ≠ « Montrez » ≠ « Comparez » — un seul verbe mal lu peut orienter vers le mauvais plan.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p1_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans le sujet « L’intelligence artificielle menace-t-elle l’emploi humain ? Vous répondrez à cette question de façon argumentée », quel rôle joue la seconde phrase ?',
-              options: [
-                'C’est l’Information qui présente le thème.',
-                'C’est la Consigne qui oriente la démarche rédactionnelle attendue.',
-                'C’est une amorce d’introduction à recopier telle quelle.',
-                'C’est une citation d’auteur à réfuter obligatoirement.',
-              ],
+                'Dans un sujet, « Discutez cette affirmation » est une information sur le thème.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La consigne, souvent à l’impératif ou au futur simple (« Vous répondrez… »), précise la tâche à accomplir et oriente le mode de traitement du sujet.',
+                'C’est la **consigne** : elle dit ce qu’il faut faire. L’information est la phrase ou la question qui présente le thème.',
             },
           },
           {
@@ -1570,18 +1614,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Au brouillon, soulignez chaque mot-clé et notez en dessous ses synonymes, ses contraires et ses champs d’application (économique, social, culturel, éthique).',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le sujet « Critiquer l’idée que la liberté numérique est absolue », quel mot constitue le pivot critique le plus décisif ?',
-              options: [
-                'L’idée',
-                'Absolue',
-                'Que',
-                'Est',
-              ],
-              correctAnswerIndex: 1,
+                'Dans le sujet « Le progrès technique rend-il toujours l’homme heureux ? », le mot qui invite le plus à nuancer est ___.',
+              options: ['toujours', 'progrès', 'technique', 'homme'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’adjectif « absolue » (= sans aucune limite ni règle) est le pivot critique : la réflexion doit montrer pourquoi la liberté numérique nécessite un encadrement (droits d’autrui, cybersécurité, données personnelles).',
+                '« Toujours » est un mot absolu : il suffit de quelques cas contraires pour le contester. Cherche aussi « seulement », « tous » et « jamais ».',
             },
           },
           {
@@ -1624,18 +1663,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pensez à l’acronyme « ÉSÉTEC » (Économique, Social, Éducatif, Technologique, Éthique/Juridique, Culturel) au brouillon : il vous garantit de ne jamais manquer d’idées.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle différence distingue un argument d’un exemple dans une dissertation ?',
-              options: [
-                'L’argument est une anecdote personnelle ; l’exemple est une définition.',
-                'L’argument est une idée générale qui justifie une position ; l’exemple est un fait concret et précis qui illustre et prouve cet argument.',
-                'L’argument se place en conclusion ; l’exemple se place en introduction.',
-                'Il n’y a aucune différence : un exemple suffit toujours à remplacer un argument.',
-              ],
-              correctAnswerIndex: 1,
+                '« L’école en ligne réduit les distances » est un argument. « Des cours suivis depuis un village » est ___.',
+              options: ['un exemple', 'une thèse', 'une problématique', 'une consigne'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’argument fournit la raison logique générale, tandis que l’exemple (historique, économique, littéraire ou d’actualité) l’ancre dans le réel pour emporter la conviction.',
+                'L’argument est une idée générale. L’exemple est un fait précis qui la rend concrète.',
             },
           },
           {
@@ -1662,6 +1696,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La progression du plus évident vers le plus profond crée une dynamique démonstrative qui retient l’attention du lecteur et évite l’effet de retombée.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Attentes universitaires',
+            stepTitle: 'Retenir : préparer une dissertation',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque étape à son rôle.',
+              pairs: [
+                { left: 'Analyser les mots-clés', right: 'comprendre exactement le sujet' },
+                { left: 'Trouver la problématique', right: 'poser la question qui guide le devoir' },
+                { left: 'Chercher les idées', right: 'réunir des arguments et des exemples' },
+                { left: 'Faire le plan', right: 'classer les idées, de la plus simple à la plus forte' },
+              ],
+              explanation:
+                'Une bonne problématique montre une tension : elle ne se répond pas par un simple oui ou non.',
             },
           },
         ],
@@ -1747,18 +1803,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avant de bâtir vos parties, vérifiez si la consigne vous demande de débattre (dialectique), d’explorer (thématique), de diagnostiquer (analytique) ou de confronter (comparatif).',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle consigne oriente prioritairement vers un plan dialectique ?',
-              options: [
-                '« Retracez l’évolution de l’informatique depuis 1950. »',
-                '« Partagez-vous l’idée selon laquelle le livre papier est condamné à disparaître ? »',
-                '« Quelles sont les principales causes de l’exode rural ? »',
-                '« Comparez le commerce traditionnel et le commerce électronique. »',
-              ],
+                'Le sujet « Pensez-vous que l’argent fasse le bonheur ? » appelle surtout un plan ___.',
+              options: ['chronologique', 'dialectique', 'comparatif', 'alphabétique'],
               correctAnswerIndex: 1,
               explanation:
-                'La question « Partagez-vous l’idée selon laquelle… ? » invite explicitement à examiner une opinion controversée, à la soutenir puis à la nuancer/dépasser : c’est la marque du plan dialectique.',
+                'On demande d’examiner une opinion : on la défend, on montre ses limites, puis on la dépasse.',
             },
           },
           {
@@ -1803,18 +1854,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Posez-vous la question : « À quelles conditions concrètes peut-on profiter des atouts de la Partie I tout en évitant les dérives de la Partie II ? » Vous tenez votre synthèse !',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi la phrase « En somme, le numérique a des avantages et des inconvénients » ne constitue-t-elle PAS une bonne synthèse dialectique ?',
-              options: [
-                'Parce qu’elle est trop longue.',
-                'Parce qu’elle juxtapose platement la thèse et l’antithèse sans proposer de dépassement ni d’idée nouvelle.',
-                'Parce qu’elle contient le mot « numérique ».',
-                'Parce qu’une synthèse doit toujours refuser les avantages.',
-              ],
+                '« Le téléphone a des avantages et des inconvénients » est une bonne synthèse.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une véritable synthèse ne se contente pas d’un « compromis mou » : elle surmonte la contradiction en montrant à quelles conditions ou à quel niveau supérieur le problème se résout.',
+                'Cette phrase répète seulement les deux premières parties. Une synthèse apporte une idée **nouvelle** : par exemple, à quelle condition le téléphone devient vraiment utile.',
             },
           },
           {
@@ -1855,18 +1901,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifiez toujours la symétrie entre votre Partie II (Causes) et votre Partie III (Solutions) : chaque grande cause identifiée doit trouver sa réponse dans les solutions.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle trilogie caractérise le plan analytique en dissertation d’ordre général ?',
-              options: [
-                'Thèse / Antithèse / Synthèse',
-                'Passé / Présent / Futur',
-                'Manifestations (ou constat) / Causes / Solutions',
-                'Ressemblances / Différences / Exemple',
-              ],
-              correctAnswerIndex: 2,
+                'Constat, puis causes, puis solutions : c’est le plan ___.',
+              options: ['dialectique', 'comparatif', 'chronologique', 'analytique'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le plan analytique examine un problème de société en étudiant ses manifestations (et conséquences), ses causes profondes, puis les solutions envisageables.',
+                'Il convient aux problèmes de société : on décrit le problème, on cherche d’où il vient, puis on propose des remèdes.',
             },
           },
           {
@@ -1893,6 +1934,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un vrai plan comparatif établit un parallèle constant entre les deux réalités ; traiter A puis B isolément détruit la comparaison.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Choix stratégique',
+            stepTitle: 'Retenir : types de plans',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque consigne au plan adapté.',
+              pairs: [
+                { left: '« Partagez-vous cette opinion ? »', right: 'plan dialectique' },
+                { left: '« Montrez l’importance de l’eau. »', right: 'plan thématique' },
+                { left: '« Quelles causes et quels remèdes à l’exode rural ? »', right: 'plan analytique' },
+                { left: '« Comparez la ville et le village. »', right: 'plan comparatif' },
+              ],
+              explanation:
+                'Dans un plan comparatif, on compare critère par critère : on ne fait pas un exposé sur l’un, puis un exposé sur l’autre.',
             },
           },
         ],
@@ -1955,18 +2018,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Rédigez votre introduction intégralement au brouillon avant de passer au propre : une entrée en matière nette donne immédiatement confiance au lecteur.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’ordre exact des trois étapes d’une introduction de dissertation ?',
-              options: [
-                'Annonce du plan → Amorce → Problématique',
-                'Problématique → Annonce du plan → Amorce',
-                'Amorce (perspective générale) → Rappel du sujet et Problématique → Annonce du plan',
-                'Définition du dictionnaire → Exemple → Conclusion provisoire',
-              ],
-              correctAnswerIndex: 2,
+                'L’introduction commence par ___ , puis pose la problématique et annonce le plan.',
+              options: ['une amorce', 'un exemple détaillé', 'un bilan', 'une transition'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’introduction suit toujours le mouvement en entonnoir : perspective générale (amorce), intégration du sujet suivie de la problématique, puis annonce des grandes articulations du plan.',
+                'L’amorce part d’un fait ou d’une idée générale et conduit le lecteur jusqu’au sujet.',
             },
           },
           {
@@ -1981,18 +2039,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Remplacez toujours les clichés vagues (« Depuis la nuit des temps ») par un constat précis, un paradoxe ou un fait d’actualité directement lié au thème.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi ces quatre phrases d’amorce sur le thème du travail à distance, laquelle est la plus efficace et académique ?',
-              options: [
-                'Depuis la nuit des temps, les hommes travaillent pour gagner leur vie.',
-                'Au jour d’aujourd’hui, beaucoup de gens travaillent sur leur ordinateur à la maison.',
-                'Accéléré par la crise sanitaire de 2020 et la généralisation du haut débit, le télétravail redessine durablement l’organisation des entreprises.',
-                'Nous allons voir dans ce devoir si le télétravail est bien ou mal.',
-              ],
-              correctAnswerIndex: 2,
+                '« De tout temps, les hommes ont travaillé » est une bonne amorce.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Cette amorce est ancrée dans un fait précis et daté (2020, haut débit), évite tout cliché bateau et conduit directement au cœur du sujet dans un registre soutenu.',
+                'Cette formule est vague et sert à tous les sujets. Une bonne amorce part d’un fait **précis** : une date, un événement, un chiffre vérifié.',
             },
           },
           {
@@ -2078,18 +2131,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne terminez jamais par une question vague ou hors-sujet : votre ouverture doit prolonger naturellement la réflexion vers un enjeu voisin pertinent.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch3_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que faut-il absolument éviter dans la conclusion d’une dissertation ?',
-              options: [
-                'Reformuler le bilan du développement avec d’autres mots que l’introduction.',
-                'Apporter une réponse directe et nuancée à la problématique.',
-                'Introduire un nouvel argument important oublié dans le développement.',
-                'Proposer une ouverture pertinente vers un enjeu connexe.',
-              ],
+                'Dans la conclusion, on fait le bilan, on répond à la problématique, puis on propose ___.',
+              options: ['un nouvel argument', 'un plan', 'une ouverture', 'une définition'],
               correctAnswerIndex: 2,
               explanation:
-                'La conclusion clôt et synthétise le raisonnement : y introduire un nouvel argument non traité dans le développement trahit un défaut d’organisation.',
+                'L’ouverture élargit le sujet en une phrase. Un argument oublié ne se glisse jamais dans la conclusion.',
             },
           },
           {
@@ -2118,6 +2166,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Contrairement à un rapport professionnel, la dissertation ne comporte ni titres ni numéros apparents : sa lisibilité repose sur les sauts de ligne, les alinéas et les transitions rédigées.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Entonnoir logique',
+            stepTitle: 'Retenir : construire un paragraphe',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'Affirmation', right: 'énoncer l’idée du paragraphe' },
+                { left: 'Argumentation', right: 'expliquer pourquoi l’idée est juste' },
+                { left: 'Illustration', right: 'donner un exemple précis' },
+                { left: 'Transition', right: 'relier deux grandes parties' },
+              ],
+              explanation:
+                'Sur la copie, on n’écrit pas de titres : on saute une ligne entre les parties et on fait un alinéa à chaque paragraphe.',
             },
           },
         ],
@@ -2227,18 +2297,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Relisez et complétez vos notes dans les 24 heures qui suivent la réunion ou la conférence : après 48 heures, plus de la moitié des implicites s’effacent de la mémoire.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lors d’une conférence orale fluide où l’orateur ne dicte pas, sur quels indices devez-vous principalement vous appuyer pour repérer les idées essentielles ?',
-              options: [
-                'Uniquement sur les anecdotes humoristiques racontées au début.',
-                'Sur les phrases d’annonce et de transition, les variations de ton, les pauses et les répétitions d’insistance.',
-                'Sur la vitesse à laquelle l’orateur marche dans la salle.',
-                'Sur la transcription mot à mot de toutes ses phrases d’introduction.',
-              ],
-              correctAnswerIndex: 1,
+                'À l’oral, une idée importante est souvent annoncée par ___.',
+              options: ['une pause ou une répétition', 'une anecdote amusante', 'un mot difficile', 'un débit très rapide'],
+              correctAnswerIndex: 0,
               explanation:
-                'À l’oral, les annonces de plan, transitions, pauses marquées, intonations appuyées et répétitions signalent précisément les idées majeures à capturer.',
+                'L’orateur insiste : il ralentit, il répète, il change de ton, ou il dit « retenez que… ».',
             },
           },
           {
@@ -2253,18 +2318,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À l’écrit, ne notez jamais dès la première lecture : parcourez d’abord tout le texte et ses titres/intertitres avant de sélectionner et noter.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi est-il fortement déconseillé de prendre des notes ou de surligner au fur et à mesure de la première lecture d’un document écrit ?',
-              options: [
-                'Parce que cela abîme l’encre du stylo.',
-                'Parce que le sens complet et la hiérarchie réelle du texte n’apparaissent qu’à la fin de la lecture : on risque de noter des détails sans importance.',
-                'Parce qu’il est interdit d’utiliser des surligneurs à l’université.',
-                'Parce qu’on ne doit jamais lire les titres et sous-titres d’un texte.',
-              ],
-              correctAnswerIndex: 1,
+                'À la première lecture d’un texte, il vaut mieux ne rien surligner.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Tant qu’on ne connaît pas le point d’arrivée de l’auteur, on ne peut pas évaluer l’importance relative de chaque passage : on surcharge ses notes d’éléments secondaires.',
+                'On ne sait pas encore ce qui est important. On lit d’abord **en entier**, puis on note à la deuxième lecture.',
             },
           },
           {
@@ -2307,18 +2367,35 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Privilégiez les symboles logiques universels (⇒, ⇐, ≠, ↑, ↓) et un petit jeu d’abréviations constantes plutôt que d’abréger au hasard.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que traduit fidèlement la note schématique suivante : « ↑ coût énergie ⇒ ↓ marges PME ≠ grandes ent. » ?',
-              options: [
-                'La baisse du coût de l’énergie augmente les marges des PME comme celles des grandes entreprises.',
-                'La hausse du coût de l’énergie entraîne une baisse des marges des PME, contrairement aux grandes entreprises.',
-                'Le coût de l’énergie est égal aux marges des PME et des grandes entreprises.',
-                'Les PME produisent plus d’énergie que les grandes entreprises.',
-              ],
-              correctAnswerIndex: 1,
+                'La note « ↓ pluies ⇒ ↑ prix » signifie : « La baisse des pluies ___ une hausse des prix ».',
+              options: ['entraîne', 'empêche', 'ressemble à', 'suit'],
+              correctAnswerIndex: 0,
               explanation:
-                '↑ = hausse, ⇒ = entraîne/donc, ↓ = baisse, ≠ = à la différence de / contrairement à : la note condense 19 mots en 7 signes sans perte de sens.',
+                '↓ veut dire « baisse », ↑ « hausse » et ⇒ « entraîne ». La cause est à gauche, la conséquence à droite.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Pourquoi noter ?',
+            stepTitle: 'Retenir : signes et abréviations',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque signe à son sens.',
+              pairs: [
+                { left: '`≠`', right: 'différent de' },
+                { left: '`⇒`', right: 'entraîne, donc' },
+                { left: '`>`', right: 'supérieur à' },
+                { left: '`qqn`', right: 'quelqu’un' },
+              ],
+              explanation:
+                'Garde toujours les mêmes signes : une abréviation que tu ne comprends plus une semaine après ne sert à rien.',
             },
           },
         ],
@@ -2358,18 +2435,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le compte rendu obéit à quatre qualités : exactitude, objectivité, clarté et concision, dans un style narratif neutre.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle formulation respecte la neutralité et l’objectivité exigées dans un compte rendu professionnel ?',
-              options: [
-                'Le directeur commercial a tenu des propos brillants qui ont écrasé l’argumentation faible du service informatique.',
-                'Deux points de vue se sont exprimés : la direction commerciale a demandé un déploiement immédiat, tandis que le service informatique a souligné la nécessité d’un test de sécurité préalable.',
-                'La réunion a été beaucoup trop longue et ennuyeuse pour aboutir à une bonne idée.',
-                'À mon avis, nous aurions dû valider la proposition du marketing sans perdre de temps.',
-              ],
+                'Un compte rendu neutre écrit : « Le chef de service ___ un report de la date ».',
+              options: ['a osé demander', 'a demandé', 'a bêtement demandé', 'a exigé à tort'],
               correctAnswerIndex: 1,
               explanation:
-                'Seule la deuxième formulation restitue fidèlement et impartialement les positions exprimées sans jugement de valeur ni prise de position personnelle du rédacteur.',
+                'On rapporte les faits sans juger : pas d’adverbe ni de verbe qui montre l’avis du rédacteur.',
             },
           },
           {
@@ -2386,18 +2458,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si votre supérieur vous demande des recommandations d’action en fin de document, il s’agit d’un rapport de mission, et non d’un simple compte rendu d’activité.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que doit contenir la conclusion d’un compte rendu d’activité (ou de mission) selon la norme administrative ?',
-              options: [
-                'Un plan d’action détaillé assorti de propositions de réformes budgétaires.',
-                'Un résumé des points présentés et éventuellement une appréciation générale de la situation, sans formulation de propositions de solutions.',
-                'Des remerciements personnels et des anecdotes de voyage.',
-                'Une nouvelle série de faits non mentionnés dans le développement.',
-              ],
+                'Dans la conclusion d’un compte rendu, le rédacteur propose ses solutions.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Par définition, le compte rendu d’activité informe fidèlement sur ce qui a été réalisé et observé ; sa conclusion synthétise sans formuler de propositions de solutions.',
+                'Le compte rendu **informe** : il rapporte les faits. Les propositions ont leur place dans un rapport.',
             },
           },
           {
@@ -2511,18 +2578,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le CR informe librement ; le PV authentifie officiellement avec valeur juridique (quorum, votes exacts, heures d’ouverture/clôture et signatures conjointes).',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi le procès-verbal d’une assemblée générale obéit-il à un formalisme plus strict qu’un simple compte rendu de réunion interne ?',
-              options: [
-                'Parce qu’il doit être rédigé en vers.',
-                'Parce qu’il possède une valeur juridique officielle (acte qui fait foi) exigeant quorum, résultats exacts des votes et signatures.',
-                'Parce qu’il ne mentionne jamais la date ni le lieu de la séance.',
-                'Parce qu’il est toujours rédigé avant la réunion.',
-              ],
+                'Le document officiel d’une assemblée générale, signé et utilisable comme preuve, est le ___.',
+              options: ['résumé', 'procès-verbal', 'courriel', 'mémo'],
               correctAnswerIndex: 1,
               explanation:
-                'Le procès-verbal est un acte authentifiant les délibérations et décisions officielles : sa valeur juridique impose des mentions strictes (quorum, décompte des voix, heures, signatures).',
+                'Il indique le nombre de présents, le résultat des votes et les décisions. Il a une valeur juridique.',
             },
           },
           {
@@ -2549,6 +2611,28 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Selon la présentation professionnelle standard, le lieu et la date de rédaction se placent indifféremment en haut à droite de la première page ou en fin de texte avant la signature.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Exigence d’objectivité',
+            stepTitle: 'Retenir : types de comptes rendus',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque écrit à sa description.',
+              pairs: [
+                { left: 'Compte rendu intégral', right: 'reprend les paroles mot à mot' },
+                { left: 'Compte rendu analytique', right: 'résume chaque intervention' },
+                { left: 'Compte rendu d’événement', right: 'raconte les faits dans l’ordre, avec les heures' },
+                { left: 'Compte rendu de mission', right: 'décrit ce qui a été fait sur le terrain' },
+              ],
+              explanation:
+                'Dans tous les cas, on sépare ce qu’on a vu de ce que des témoins racontent.',
             },
           },
         ],
@@ -2618,18 +2702,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Privilégiez des verbes d’action précis et évitez le conditionnel mou dans une instruction : écrivez « Chaque agent doit changer son mot de passe » plutôt que « Il serait souhaitable que… ».',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour annoncer simultanément de nouveaux horaires de badgeage et une panne d’imprimante au 2e étage, quelle est la meilleure pratique ?',
-              options: [
-                'Rédiger deux notes de service distinctes (règle d’un seul sujet par note).',
-                'Mélanger les deux sujets dans un long paragraphe sans objet.',
-                'Envoyer un message vocal sur un groupe privé.',
-                'Ajouter les deux sujets en post-scriptum d’un procès-verbal.',
-              ],
-              correctAnswerIndex: 0,
+                'Une note de service peut annoncer trois sujets différents pour gagner du temps.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La règle d’efficacité et d’archivage impose un seul sujet par note de service : cela garantit un objet exact, une diffusion ciblée et une lecture immédiate.',
+                'La règle est : **un seul sujet** par note. Le personnel comprend mieux, et on retrouve la note facilement.',
             },
           },
           {
@@ -2644,18 +2723,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '« À » = qui doit agir ; « Cc » = qui doit être informé ; « Cci » = protège la confidentialité des adresses lors d’un envoi multiple externe.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vous devez envoyer une invitation commerciale à 50 clients différents qui ne se connaissent pas. Dans quel champ devez-vous placer leurs adresses e-mail ?',
-              options: [
-                'Dans le champ « À » pour que chacun voie tous les autres clients.',
-                'Dans le champ « Cc » pour montrer le nombre de destinataires.',
-                'Dans le champ « Cci » (copie cachée) afin de préserver la confidentialité des adresses.',
-                'Dans le champ « Objet » séparées par des virgules.',
-              ],
+                'Pour écrire à 40 clients sans montrer leurs adresses aux autres, on les met dans le champ ___.',
+              options: ['Cc', 'À', 'Cci', 'Objet'],
               correctAnswerIndex: 2,
               explanation:
-                'Le champ « Cci » masque les adresses des destinataires entre eux, ce qui protège leurs données personnelles et respecte la confidentialité commerciale.',
+                'Cci veut dire « copie carbone invisible ». Avec « À » ou « Cc », tout le monde verrait toutes les adresses.',
             },
           },
           {
@@ -2722,18 +2796,35 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Écrivez toujours : « À l’attention de » (destinataire), « Je vous saurais gré » (verbe savoir, pas être), et « Vous trouverez ci-joint » (invariable devant le nom).',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle phrase professionnelle est entièrement correcte sur le plan orthographique et lexical ?',
-              options: [
-                'À l’intention du Directeur, je vous serais gré de trouver ci-jointe le rapport.',
-                'À l’attention du Directeur, je vous saurais gré de bien vouloir trouver ci-joint le rapport.',
-                'À l’attention du Directeur, je vous serais gré de trouver ci-joint le rapport.',
-                'À l’intention du Directeur, je vous saurais gré de trouver ci-jointe la note.',
-              ],
+                'Je vous ___ gré de bien vouloir me répondre avant vendredi.',
+              options: ['serais', 'saurais', 'serai', 'aurais'],
               correctAnswerIndex: 1,
               explanation:
-                '« À l’attention de » désigne le destinataire ; « je vous saurais gré » vient du verbe « savoir » ; et « ci-joint » placé devant le nom (« ci-joint le rapport ») reste invariable.',
+                'L’expression est « **savoir** gré », c’est-à-dire être reconnaissant. On écrit donc « je vous saurais gré ».',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Communication descendante',
+            stepTitle: 'Retenir : écrits professionnels',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son usage.',
+              pairs: [
+                { left: 'Objet du courriel', right: 'dire en quelques mots le sujet du message' },
+                { left: '« À l’attention de »', right: 'indiquer le destinataire' },
+                { left: '« À l’intention de »', right: 'en faveur de, pour quelqu’un' },
+                { left: '« ci-joint »', right: 'annoncer un document ajouté au message' },
+              ],
+              explanation:
+                'Avant d’envoyer, vérifie trois choses : le destinataire, la pièce jointe et l’orthographe de l’objet.',
             },
           },
         ],
@@ -2785,18 +2876,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne rédigez intégralement que l’introduction et la conclusion ; utilisez des fiches-repères structurées et colorées pour le développement.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi est-il conseillé de n’écrire entièrement que l’introduction et la conclusion d’un exposé oral, tout en gardant un plan détaillé pour le développement ?',
-              options: [
-                'Parce que le développement n’a pas besoin d’être préparé.',
-                'Pour éviter d’endormir l’auditoire en lisant tout son texte, tout en sécurisant le démarrage (sans bafouiller) et la sortie (avec fermeté).',
-                'Parce que les fiches sont interdites pendant le développement.',
-                'Pour réduire le temps de préparation à zéro.',
-              ],
-              correctAnswerIndex: 1,
+                'Pour un exposé, on conseille de rédiger en entier seulement ___.',
+              options: ['l’introduction et la conclusion', 'le développement', 'les exemples', 'les transitions'],
+              correctAnswerIndex: 0,
               explanation:
-                'Lire un texte intégral coupe le regard et rend le débit monocorde ; sécuriser l’introduction et la conclusion par écrit tout en parlant à partir d’un plan hiérarchisé assure naturel et maîtrise.',
+                'On commence et on finit ainsi avec assurance. Pour le reste, un plan détaillé suffit : on parle au lieu de lire.',
             },
           },
           {
@@ -2837,18 +2923,13 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Debout : appui stable sur les deux jambes, buste ouvert vers l’auditoire. Assis : dos droit, bras ouverts sur la table, jamais croisés ni noués.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p4_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'En position debout face à un jury, quelle attitude corporelle risque de donner une impression d’arrogance ou de fermeture ?',
-              options: [
-                'Répartir son poids équitablement sur ses deux jambes face au public.',
-                'Croiser les bras sur la poitrine ou rejeter la tête en arrière avec le menton relevé.',
-                'Se pencher légèrement vers l’auditoire pour marquer son engagement.',
-                'Garder les mains disponibles au-dessus de la ceinture.',
-              ],
+                'Croiser les bras devant un jury donne une image d’ouverture.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Croiser les bras sur la poitrine renvoie une image de distance/fermeture, et rejeter la tête en arrière avec le menton haut donne un air arrogant.',
+                'Les bras croisés donnent une impression de **fermeture**. Garde les mains libres, au-dessus de la ceinture, et tiens-toi bien droit sur tes deux pieds.',
             },
           },
           {
@@ -2917,18 +2998,35 @@ export const TEF_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Écoutez toujours la question jusqu’au bout, répondez de façon structurée et honnête, et ne lisez jamais vos diapositives dos au public.',
             exercise: {
               id: 'lmd_entd_l1_tef_ch4_p4_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lors de la séance de questions-réponses, un membre du jury vous pose une question technique très pointue dont vous ne connaissez pas la réponse exacte. Quelle est la meilleure attitude ?',
-              options: [
-                'Inventer rapidement un chiffre au hasard pour ne pas perdre la face.',
-                'Couper la parole au jury pour changer de sujet.',
-                'Reconnaître honnêtement et calmement ne pas disposer de cette donnée précise, tout en reliant la question à un élément pertinent que vous maîtrisez.',
-                'Rester totalement silencieux en regardant vos chaussures.',
-              ],
+                'Si tu ne connais pas la réponse à une question du jury, le mieux est de ___.',
+              options: ['inventer un chiffre', 'changer de sujet', 'le dire calmement', 'te taire'],
               correctAnswerIndex: 2,
               explanation:
-                'L’honnêteté intellectuelle alliée au sang-froid est toujours valorisée par un jury, contrairement à l’improvisation hasardeuse qui détruit la crédibilité de tout l’exposé.',
+                'Ajoute ensuite ce que tu sais sur un point proche. Un jury apprécie l’honnêteté et repère vite une réponse inventée.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Gestion du temps',
+            stepTitle: 'Retenir : réussir un exposé',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_tef_ch4_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque geste à son effet.',
+              pairs: [
+                { left: 'Annoncer le plan', right: 'aider le public à suivre' },
+                { left: 'Ralentir sur une idée clé', right: 'montrer qu’elle est importante' },
+                { left: 'Regarder toute la salle', right: 'garder l’attention de chacun' },
+                { left: 'Faire une courte pause', right: 'laisser le temps de comprendre' },
+              ],
+              explanation:
+                'Entraîne-toi à voix haute avec un chronomètre : on parle toujours plus vite le jour de l’exposé.',
             },
           },
         ],

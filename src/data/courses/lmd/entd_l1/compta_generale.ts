@@ -77,18 +77,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours si l’entreprise transforme le bien acheté : ce détail change immédiatement les numéros de comptes utilisés au journal.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une société achète des tablettes numériques auprès d’un fabricant et les revend telles quelles à des lycées et entreprises. Dans quelle catégorie se classe-t-elle ?',
-              options: [
-                'Une entreprise industrielle',
-                'Une entreprise commerciale',
-                'Une entreprise agricole',
-                'Une administration publique',
-              ],
-              correctAnswerIndex: 1,
+                'Un atelier achète du bois et en fait des portes à vendre. C’est une entreprise ___.',
+              options: ['commerciale', 'administrative', 'bancaire', 'industrielle'],
+              correctAnswerIndex: 3,
               explanation:
-                'Acheter des biens (marchandises) pour les revendre sans transformation physique caractérise l’entreprise commerciale.',
+                'Elle **transforme** des matières premières. Une entreprise commerciale, elle, revend sans transformer.',
             },
           },
           {
@@ -169,18 +164,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Selon le principe du coût historique et de prudence, les biens entrent à leur coût d’acquisition et les risques probables sont immédiatement provisionnés.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un client conteste une créance et risque de devenir insolvable à 50 %. Quel principe oblige l’entreprise à constater dès la clôture cette perte probable ?',
-              options: [
-                'Le principe de permanence des méthodes',
-                'Le principe de prudence',
-                'Le principe de l’entité',
-                'Le principe du nominalisme monétaire',
-              ],
-              correctAnswerIndex: 1,
+                'Le principe de prudence demande d’enregistrer une perte probable, mais jamais un gain seulement espéré.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le principe de prudence impose d’anticiper les pertes probables (dépréciations, provisions) sans jamais anticiper les gains latents.',
+                'On anticipe les pertes (dépréciations, provisions). Un gain, lui, attend d’être réellement obtenu.',
             },
           },
           {
@@ -200,18 +190,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Lors d’un examen de journal comptable, recopie toujours dans le libellé le numéro de la pièce justificative (Fre n°..., Chèque n°..., Avis de crédit n°...).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la durée légale minimale de conservation des livres comptables et pièces justificatives dans l’espace OHADA ?',
-              options: [
-                '2 ans',
-                '5 ans',
-                '10 ans',
-                '25 ans',
-              ],
-              correctAnswerIndex: 2,
+                'Dans l’espace OHADA, une facture de 2026 doit être conservée au moins ___ ans.',
+              options: ['10', '2', '5', '30'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’Acte uniforme OHADA impose la conservation des livres comptables obligatoires et des pièces justificatives pendant au moins 10 ans.',
+                'Les livres comptables et les pièces justificatives se gardent au moins **10 ans**.',
             },
           },
           {
@@ -241,6 +226,28 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'En vertu du principe de l’entité, une dépense strictement privée du dirigeant ne peut pas être comptabilisée en charge d’exploitation de la société.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Classification des entreprises',
+            stepTitle: 'Retenir : flux et principes',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Des cartons de papier arrivent au bureau.', right: 'flux réel entrant' },
+                { left: 'On paie le fournisseur en espèces.', right: 'flux financier sortant' },
+                { left: 'Un client règle sa facture.', right: 'flux financier entrant' },
+                { left: 'On sépare l’argent du patron et celui de la société.', right: 'principe de l’entité' },
+              ],
+              explanation:
+                'Demande-toi d’abord si c’est un bien, un service ou de l’argent, puis s’il **entre** ou s’il **sort**.',
             },
           },
         ],
@@ -299,18 +306,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La liquidité mesure la rapidité avec laquelle un actif peut se transformer en monnaie : terrain (faible liquidité) → stock → créance client → caisse (liquidité immédiate).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Parmi les éléments suivants du Bilan, lequel est classé en haut de l’Actif car il est le moins liquide ?',
-              options: [
-                'Les disponibilités en caisse',
-                'Les créances sur les clients à 30 jours',
-                'Un logiciel métier acquis pour 5 ans et un bâtiment d’exploitation',
-                'Le stock de marchandises destinées à la vente immédiate',
-              ],
+                'À l’Actif, plus un élément est placé bas, plus il est ___.',
+              options: ['ancien', 'cher', 'liquide', 'exigible'],
               correctAnswerIndex: 2,
               explanation:
-                'L’Actif étant classé par ordre croissant de liquidité, les immobilisations durables (logiciel, bâtiment) figurent tout en haut dans l’Actif immobilisé.',
+                'L’Actif va du moins liquide (bâtiments) au plus liquide (caisse).',
             },
           },
           {
@@ -362,18 +364,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Lorsque la Situation nette devient négative (Total Dettes > Total Actif), l’entreprise est en situation nette déficitaire (insolvabilité patrimoniale).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une start-up possède 18 000 000 FCFA d’actifs totaux et doit 6 500 000 FCFA à la banque ainsi que 2 500 000 FCFA à ses fournisseurs. Quelle est sa situation nette ?',
-              options: [
-                '9 000 000 FCFA',
-                '11 500 000 FCFA',
-                '15 500 000 FCFA',
-                '27 000 000 FCFA',
-              ],
-              correctAnswerIndex: 0,
+                'Une boutique possède 7 400 000 FCFA d’actifs et doit 2 900 000 FCFA. Sa situation nette est de ___ FCFA.',
+              options: ['10 300 000', '4 500 000', '2 900 000', '5 400 000'],
+              correctAnswerIndex: 1,
               explanation:
-                'Total Dettes = 6 500 000 + 2 500 000 = 9 000 000 FCFA. Situation nette = Total Actif − Total Dettes = 18 000 000 − 9 000 000 = 9 000 000 FCFA.',
+                'Situation nette = total de l’Actif − total des dettes = 7 400 000 − 2 900 000 = **4 500 000** FCFA.',
             },
           },
           {
@@ -470,18 +467,35 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Teste toujours mentalement les deux faces d’une opération : si les deux mouvements touchent uniquement l’Actif en sens opposé (+ et −), le total du Bilan ne varie pas.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une entreprise paie 1 200 000 FCFA par virement bancaire pour régler intégralement une dette fournisseur. Quel est l’effet sur le Total du Bilan ?',
-              options: [
-                'Le Total du Bilan augmente de 1 200 000 FCFA',
-                'Le Total du Bilan diminue de 1 200 000 FCFA',
-                'Le Total du Bilan reste inchangé',
-                'Le Résultat net diminue de 1 200 000 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Acheter un ordinateur payé comptant ne change pas le total du Bilan.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le paiement diminue la Trésorerie-Actif (−1 200 000 F) et diminue simultanément la dette Fournisseur au Passif (−1 200 000 F) : les deux côtés du Bilan baissent de 1 200 000 FCFA.',
+                'Le matériel augmente et la trésorerie diminue du même montant. Les deux sont à l’**Actif**.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Structure de l’Actif',
+            stepTitle: 'Retenir : postes du Bilan',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa place au Bilan.',
+              pairs: [
+                { left: 'Camion de livraison', right: 'Actif immobilisé' },
+                { left: 'Stock de marchandises', right: 'Actif circulant' },
+                { left: 'Argent en caisse', right: 'Trésorerie-Actif' },
+                { left: 'Capital apporté par les associés', right: 'Capitaux propres' },
+              ],
+              explanation:
+                'L’**Actif** montre à quoi sert l’argent, le **Passif** montre d’où il vient. Les deux totaux sont toujours égaux.',
             },
           },
         ],
@@ -540,18 +554,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'On dit toujours « Bilan au 31 décembre N » (photo à une date), mais « Compte de résultat de l’exercice N » (film d’une année).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle affirmation distingue correctement le Compte de résultat du Bilan ?',
-              options: [
-                'Le Compte de résultat décrit le patrimoine à une date précise, le Bilan décrit les flux d’une période',
-                'Le Compte de résultat récapitule les charges et produits d’une période pour expliquer la formation du résultat',
-                'Le Compte de résultat ne concerne que les entreprises publiques',
-                'Le Bilan et le Compte de résultat donnent des résultats nets différents',
-              ],
+                'Le Compte de résultat est une photo du patrimoine à une date précise.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le Compte de résultat explique la formation du résultat sur toute la durée de l’exercice (Produits − Charges), résultat qui s’inscrit ensuite au Bilan.',
+                'La photo, c’est le **Bilan**. Le Compte de résultat raconte toute une période : les produits moins les charges.',
             },
           },
           {
@@ -647,18 +656,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Souviens-toi de la logique économique : en fin d’année, ce qui reste en stock (SF) n’a pas encore été vendu ou consommé, il faut donc le soustraire des charges !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise a acheté pour 12 000 000 F de marchandises durant l’année. Son stock initial était de 1 500 000 F et son stock final est de 2 500 000 F. Quel est le montant des achats consommés ?',
-              options: [
-                '13 000 000 FCFA',
-                '11 000 000 FCFA',
-                '14 500 000 FCFA',
-                '9 500 000 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Le stock initial est de 800 000 F, les achats de 5 000 000 F et le stock final de 600 000 F. Les achats consommés valent ___ F.',
+              options: ['5 200 000', '4 800 000', '6 400 000', '5 000 000'],
+              correctAnswerIndex: 0,
               explanation:
-                'Variation de stock 6031 = SI − SF = 1 500 000 − 2 500 000 = −1 000 000 F (stockage, solde créditeur). Achats consommés = 12 000 000 − 1 000 000 = 11 000 000 FCFA.',
+                'Achats + stock initial − stock final = 5 000 000 + 800 000 − 600 000 = **5 200 000** F.',
             },
           },
           {
@@ -711,18 +715,35 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais que l’impôt sur les sociétés (compte 891) est comptabilisé en classe 8 et se soustrait tout en bas du Compte de résultat !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch1_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise réalise un Résultat des Activités Ordinaires (RAO) de +10 000 000 F, un Résultat HAO de +1 000 000 F et supporte un Impôt sur les sociétés (891) de 2 750 000 F. Quel est son Résultat net ?',
-              options: [
-                '11 000 000 FCFA',
-                '8 250 000 FCFA',
-                '6 250 000 FCFA',
-                '13 750 000 FCFA',
-              ],
+                'Avec un RAO de 6 000 000 F, un résultat HAO de −500 000 F et un impôt de 1 375 000 F, le résultat net est de ___ F.',
+              options: ['5 125 000', '4 125 000', '5 500 000', '7 875 000'],
               correctAnswerIndex: 1,
               explanation:
-                'Résultat net = RAO (10 000 000) + RHAO (1 000 000) − IS (2 750 000) = 8 250 000 FCFA.',
+                '6 000 000 − 500 000 − 1 375 000 = **4 125 000** F. Un résultat HAO négatif se retire.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Bilan vs Compte de résultat',
+            stepTitle: 'Retenir : classes du SYSCOHADA',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque classe à son contenu.',
+              pairs: [
+                { left: 'Classe 2', right: 'l’actif immobilisé' },
+                { left: 'Classe 4', right: 'les tiers : clients et fournisseurs' },
+                { left: 'Classe 5', right: 'la trésorerie' },
+                { left: 'Classe 6', right: 'les charges des activités ordinaires' },
+              ],
+              explanation:
+                'Le **premier chiffre** du compte donne sa classe : 411 est en classe 4, 521 en classe 5, 601 en classe 6.',
             },
           },
         ],
@@ -794,18 +815,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne prête jamais de sens moral aux mots « Débit » et « Crédit » : Débit signifie simplement colonne de gauche et Crédit colonne de droite.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que signifie précisément l’expression « créditer le compte 401 Fournisseurs de 600 000 F » ?',
-              options: [
-                'Inscrire 600 000 F dans la colonne de gauche du compte 401',
-                'Inscrire 600 000 F dans la colonne de droite du compte 401',
-                'Effacer une dette de 600 000 F envers le fournisseur',
-                'Verser immédiatement 600 000 F en espèces au fournisseur',
-              ],
+                'Débiter un compte, c’est écrire une somme dans sa colonne de ___.',
+              options: ['droite', 'gauche', 'solde', 'total'],
               correctAnswerIndex: 1,
               explanation:
-                'Créditer un compte consiste toujours à porter une somme dans sa colonne de droite (Crédit). Pour le compte 401 (Passif), cela traduit une augmentation de la dette fournisseur.',
+                '**Débit** : à gauche. **Crédit** : à droite. Débiter ne veut pas toujours dire « augmenter » : cela dépend du compte.',
             },
           },
           {
@@ -866,18 +882,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Actif et Charges s’enregistrent au Débit quand ils augmentent ; Passif et Produits s’enregistrent au Crédit quand ils augmentent.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lequel de ces comptes présente normalement un solde créditeur en fin d’exercice ?',
-              options: [
-                '601 Achats de marchandises',
-                '245 Matériel de transport',
-                '706 Services vendus',
-                '571 Caisse',
-              ],
-              correctAnswerIndex: 2,
+                'Un compte de charges augmente au débit.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '706 Services vendus est un compte de Produits (classe 7) : il augmente au Crédit et présente donc normalement un solde créditeur (SC).',
+                'Les charges (classe 6) augmentent au **débit**, comme les comptes d’Actif. Les produits augmentent au crédit, comme les comptes de Passif.',
             },
           },
           {
@@ -900,18 +911,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : quand un solde est écrit du côté Crédit pour fermer le tableau, c’est bien un solde DÉBITEUR (car c’est le total Débit qui l’emporte) !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Le compte 401 Fournisseur Yao présente 1 900 000 F au Crédit (factures reçues) et 1 150 000 F au Débit (règlements effectués). Quel est son solde et que signifie-t-il ?',
-              options: [
-                'Solde débiteur de 750 000 F : Yao nous doit 750 000 F',
-                'Solde créditeur de 750 000 F : l’entreprise doit encore 750 000 F à Yao',
-                'Solde débiteur de 3 050 000 F',
-                'Solde nul car le compte est soldé',
-              ],
-              correctAnswerIndex: 1,
+                'Un compte Client a 2 300 000 F au débit et 1 450 000 F au crédit. Son solde est débiteur de ___ F.',
+              options: ['3 750 000', '1 450 000', '950 000', '850 000'],
+              correctAnswerIndex: 3,
               explanation:
-                'Total Crédit (1 900 000) > Total Débit (1 150 000) : le solde est créditeur de 750 000 F, ce qui représente la dette restant à payer au fournisseur Yao.',
+                '2 300 000 − 1 450 000 = **850 000** F. Le client doit encore cette somme à l’entreprise.',
             },
           },
           {
@@ -973,6 +979,28 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'On ne peut pas décaisser physiquement plus d’espèces qu’on n’en détient : un solde créditeur en caisse signale nécessairement une omission d’entrée ou une erreur d’imputation.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Débit, Crédit et imputation',
+            stepTitle: 'Retenir : sens des comptes',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque évènement à son effet sur le compte.',
+              pairs: [
+                { left: 'La banque verse un emprunt.', right: '521 Banque au débit' },
+                { left: 'On reçoit une facture à payer plus tard.', right: '401 Fournisseurs au crédit' },
+                { left: 'On paie un achat en espèces.', right: '571 Caisse au crédit' },
+                { left: 'On vend à crédit.', right: '411 Clients au débit' },
+              ],
+              explanation:
+                'Actif et charges augmentent au débit ; Passif et produits augmentent au crédit.',
+            },
+          },
         ],
       }),
 
@@ -1029,18 +1057,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un article du journal n’est jamais valide tant que le total de sa colonne Débit ne correspond pas exactement au total de sa colonne Crédit.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une facture d’achat de marchandises de 750 000 F est réglée pour 250 000 F en espèces et le reste à crédit. Si on débite 601 pour 750 000 F et on crédite 571 Caisse pour 250 000 F, quel compte complète l’article ?',
-              options: [
-                'Débit 401 Fournisseurs : 500 000 F',
-                'Crédit 401 Fournisseurs : 500 000 F',
-                'Crédit 411 Clients : 500 000 F',
-                'Crédit 701 Ventes : 500 000 F',
-              ],
-              correctAnswerIndex: 1,
+                'On achète 900 000 F de marchandises : 350 000 F payés en espèces, le reste à crédit. Le compte 401 est crédité de ___ F.',
+              options: ['550 000', '350 000', '900 000', '1 250 000'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour équilibrer le Débit (750 000 F), il manque 500 000 F au Crédit : la dette envers le fournisseur augmente, donc Crédit 401 Fournisseurs pour 500 000 F.',
+                '900 000 − 350 000 = **550 000** F. Le total des débits est toujours égal au total des crédits.',
             },
           },
           {
@@ -1131,18 +1154,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une écriture comptable validée est irréversible : toute erreur détectée après validation se corrige exclusivement par une nouvelle écriture datée du jour de la constatation.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un logiciel comptable conforme au SYSCOHADA, comment doit-on corriger une écriture erronée qui a déjà été définitivement validée ?',
-              options: [
-                'En la supprimant directement dans la base de données',
-                'En modifiant le montant d’origine avec un éditeur de texte',
-                'En enregistrant une écriture de contrepassation / régularisation à la date de découverte de l’erreur',
-                'En laissant l’erreur jusqu’à l’exercice suivant sans rien faire',
-              ],
-              correctAnswerIndex: 2,
+                'Une écriture validée mais fausse se corrige avec une nouvelle écriture.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le principe d’inaltérabilité interdit de supprimer ou modifier une écriture validée ; on passe une nouvelle écriture rectificative (contrepassation ou complément).',
+                'Une écriture validée est **inaltérable** : on ne l’efface pas. On passe par exemple une contrepassation.',
             },
           },
           {
@@ -1190,18 +1208,35 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La charge (classe 6) ou le produit (classe 7) naît à la date de facturation/livraison, jamais une seconde fois lors du paiement.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Le 02/04, une entreprise achète des marchandises à crédit (800 000 F). Le 02/05, elle règle cette facture par virement. Quel compte est débité le 02/05 ?',
-              options: [
-                '601 Achats de marchandises',
-                '521 Banques',
-                '401 Fournisseurs',
-                '411 Clients',
-              ],
-              correctAnswerIndex: 2,
+                'Régler par virement une facture déjà enregistrée revient à débiter le compte ___.',
+              options: ['601 Achats', '521 Banque', '701 Ventes', '401 Fournisseurs'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le compte 601 a déjà été débité le 02/04 lors de la réception de la facture. Le 02/05, le paiement solde la dette en débitant 401 Fournisseurs par le crédit de 521 Banques.',
+                'La charge est déjà passée le jour de la facture. Le paiement éteint seulement la **dette**.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Règle d’équilibre',
+            stepTitle: 'Retenir : chaîne comptable',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque document à son rôle.',
+              pairs: [
+                { left: 'Pièce justificative', right: 'prouver l’opération' },
+                { left: 'Livre-Journal', right: 'enregistrer dans l’ordre des dates' },
+                { left: 'Grand-Livre', right: 'regrouper compte par compte' },
+                { left: 'Balance', right: 'vérifier que les totaux sont égaux' },
+              ],
+              explanation:
+                'Dans l’ordre : pièce, Journal, Grand-Livre, Balance, puis états financiers.',
             },
           },
         ],
@@ -1286,18 +1321,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelles colonnes chiffrées composent une balance comptable à 4 colonnes ?',
-              options: [
-                'Actif, Passif, Charges, Produits',
-                'Soldes initiaux (SD, SC) et Soldes finaux (SD, SC)',
-                'Sommes (Débit, Crédit) et Soldes (Débiteur, Créditeur)',
-                'Date, Libellé, Montant HT, TVA',
-              ],
+                'Une balance à 4 colonnes donne les sommes et les ___ de chaque compte.',
+              options: ['dates', 'libellés', 'soldes', 'prix'],
               correctAnswerIndex: 2,
               explanation:
-                'La balance à 4 colonnes présente pour chaque compte les sommes totales (Débit et Crédit) suivies des soldes résultants (SD et SC).',
+                'Deux colonnes de sommes (débit, crédit) et deux colonnes de soldes (débiteur, créditeur).',
             },
           },
           {
@@ -1333,18 +1363,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la balance à 6 colonnes, le solde final d’un compte d’Actif/Charges s’obtient par : $\\text{SD}_1 = \\text{SD}_0 + \\text{Mvt D} - \\text{Mvt C}$ (et symétriquement pour SC).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une balance à 6 colonnes (en milliers de F), le compte 401 Fournisseurs a un solde d’ouverture créditeur de 1 200, des mouvements débit de 800 et des mouvements crédit de 1 500. Comment retrouve-t-on son solde final créditeur de 1 900 ?',
-              options: [
-                '1 200 + 800 − 1 500 = 500',
-                '1 200 (SC ouv.) + 1 500 (Mvt C) − 800 (Mvt D) = 1 900',
-                '1 500 + 800 = 2 300',
-                '1 500 − 1 200 = 300',
-              ],
+                'Un compte Fournisseur commence avec 700 au crédit. Il reçoit 900 au crédit et 1 100 au débit. Son solde final créditeur est de ___.',
+              options: ['900', '500', '1 600', '2 700'],
               correctAnswerIndex: 1,
               explanation:
-                'Pour un compte à solde d’ouverture créditeur, le nouveau solde créditeur vaut SC_initial + Mouvement Crédit − Mouvement Débit = 1 200 + 1 500 − 800 = 1 900.',
+                '700 + 900 − 1 100 = **500**. On part du solde créditeur, on ajoute les crédits, on retire les débits.',
             },
           },
           {
@@ -1392,18 +1417,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La Balance prouve l’équilibre arithmétique des reports, mais seule la révision (lettrage et rapprochement bancaire) détecte les erreurs d’imputation ou les omissions.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch2_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces erreurs passe INAPERÇUE lors du simple contrôle d’égalité des colonnes de la Balance ?',
-              options: [
-                'Reporter 50 000 F au Débit du Grand-Livre au lieu de 500 000 F',
-                'Oublier de reporter le Crédit d’une écriture du Journal',
-                'Enregistrer une facture d’entretien (624) dans le compte d’assurance (625) pour le même montant',
-                'Additionner incorrectement la colonne Débit de la Balance',
-              ],
-              correctAnswerIndex: 2,
+                'Si les totaux de la Balance sont égaux, il n’y a sûrement aucune erreur.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Confondre deux comptes de même sens (624 et 625) pour le même montant laisse Σ Débits = Σ Crédits et Σ Mouvements = Total Journal : la Balance reste parfaitement équilibrée.',
+                'Une facture mise dans un **mauvais compte** ne se voit pas : les totaux restent égaux. Il faut contrôler les comptes un par un.',
             },
           },
           {
@@ -1433,6 +1453,28 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'F1 (300 000 F) est soldée par le virement (lettre A). Sur F2 (450 000 F), l’avoir de 50 000 F vient en déduction : il reste 400 000 FCFA à encaisser.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Report du Journal',
+            stepTitle: 'Retenir : contrôler les comptes',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Lettrage', right: 'relier une facture à son règlement' },
+                { left: 'Mouvements', right: 'sommes enregistrées pendant la période' },
+                { left: 'Solde d’ouverture', right: 'solde au début de la période' },
+                { left: 'Solde créditeur', right: 'crédits plus grands que les débits' },
+              ],
+              explanation:
+                'Après le lettrage, les lignes sans lettre montrent ce qui reste à payer.',
             },
           },
         ],
@@ -1561,18 +1603,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Rabais = défaut ou retard ; Remise = quantité ou qualité de l’acheteur ; Ristourne = volume cumulé sur une période donnée.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un grossiste accorde en fin d’année 3 % de réduction à son client fidèle parce que le chiffre d’affaires cumulé de l’année a dépassé 10 000 000 FCFA. De quelle réduction s’agit-il ?',
-              options: [
-                'Un rabais',
-                'Une remise',
-                'Une ristourne',
-                'Un escompte de règlement',
-              ],
+                'Une réduction accordée pour un défaut de qualité s’appelle un ___.',
+              options: ['escompte', 'acompte', 'rabais', 'boni'],
               correctAnswerIndex: 2,
               explanation:
-                'Une réduction calculée a posteriori sur l’ensemble des opérations (chiffre d’affaires cumulé) d’une période est une ristourne.',
+                '**Rabais** : défaut ou retard. **Remise** : grande quantité ou bon client. **Ristourne** : total des achats d’une période.',
             },
           },
           {
@@ -1594,18 +1631,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier rapidement ton calcul en cascade, multiplie le Brut par $(1-r_1)(1-r_2)\\dots$ : tu obtiens directement le dernier Net Commercial !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un lot de matelas de 900 000 FCFA brut bénéficie d’une première remise de 5 % et d’une deuxième remise de 3 %. Quel est le Net Commercial final ?',
-              options: [
-                '828 000 FCFA',
-                '829 350 FCFA',
-                '855 000 FCFA',
-                '873 000 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Un lot à 400 000 FCFA reçoit une remise de 10 %, puis une autre de 5 %. Le net commercial est de ___ FCFA.',
+              options: ['340 000', '360 000', '380 000', '342 000'],
+              correctAnswerIndex: 3,
               explanation:
-                '1er Net = 900 000 × (1 − 0,05) = 855 000 F. 2e Net = 855 000 × (1 − 0,03) = 855 000 − 25 650 = 829 350 FCFA (et non 900 000 × 0,92 = 828 000 F).',
+                '400 000 × 0,90 = 360 000, puis 360 000 × 0,95 = **342 000** FCFA. On n’additionne jamais les deux pourcentages.',
             },
           },
           {
@@ -1623,18 +1655,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur facture de Doit : RRR = non comptabilisés (on retient uniquement le dernier Net Commercial).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une facture de Doit indique : Brut 2 000 000 F, remise 10 % (200 000 F), Net Commercial 1 800 000 F (exonéré de TVA). Quel montant le vendeur inscrit-il au Crédit du compte 701 ?',
-              options: [
-                '2 000 000 F (avec 200 000 F au Débit d’un compte de remise)',
-                '1 800 000 F directement, sans comptabiliser la remise de 200 000 F',
-                '200 000 F',
-                '2 200 000 F',
-              ],
-              correctAnswerIndex: 1,
+                'Une remise écrite sur la facture de Doit ne s’enregistre dans aucun compte séparé.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les réductions commerciales figurant sur la facture de Doit ne se comptabilisent jamais séparément : le compte 701 (et 601 chez l’acheteur) enregistre directement le Net Commercial de 1 800 000 F.',
+                'On enregistre directement le **net commercial**, au 701 chez le vendeur et au 601 chez l’acheteur.',
             },
           },
           {
@@ -1665,6 +1692,28 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Des rames de papier et stylos consommés en interne ne sont ni destinés à la revente (601) ni des immobilisations durables (244) : ce sont des fournitures de bureau enregistrées en 6055 (ou 6047 si stockées).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'La facture commerciale',
+            stepTitle: 'Retenir : quel compte débiter',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque achat au compte de l’acheteur.',
+              pairs: [
+                { left: 'Chaussures à revendre', right: '601 Achats de marchandises' },
+                { left: 'Stylos pour le bureau', right: '6055 Fournitures de bureau' },
+                { left: 'Ordinateur utilisé cinq ans', right: '244 Matériel de bureau' },
+                { left: 'Entretien de la climatisation', right: '624 Entretien' },
+              ],
+              explanation:
+                'Le même objet change de compte selon son **usage** : à revendre, à consommer ou à garder.',
             },
           },
         ],
@@ -1724,18 +1773,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '673 = Escompte accordé (charge financière du vendeur, au Débit) ; 773 = Escompte obtenu (produit financier de l’acheteur, au Crédit).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Sur une facture de Doit comportant un escompte de règlement de 15 000 FCFA, dans quel compte et de quel côté le client acheteur enregistre-t-il cet escompte ?',
-              options: [
-                'Il ne le comptabilise pas',
-                'Au Débit du compte 673 Escomptes accordés',
-                'Au Crédit du compte 773 Escomptes obtenus',
-                'En diminution directe du compte 601 Achats',
-              ],
-              correctAnswerIndex: 2,
+                'L’escompte de règlement récompense un client qui achète en grande quantité.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Pour l’acheteur qui paie plus tôt, l’escompte obtenu est un gain financier comptabilisé au Crédit du compte 773 Escomptes obtenus.',
+                'Pour une grande quantité, c’est une **remise**. L’escompte récompense un paiement rapide.',
             },
           },
           {
@@ -1861,18 +1905,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la formule express : $\\text{Base TVA} = \\text{Net Financier}$ (plus port facturé s’il y en a). Jamais le Net Commercial lorsqu’il y a un escompte !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une facture affiche Net Commercial = 500 000 F, escompte = 10 000 F (2 %), TVA = 18 %. Quel est le montant exact de la TVA ?',
-              options: [
-                '90 000 F',
-                '88 200 F',
-                '91 800 F',
-                '86 400 F',
-              ],
+                'Le net commercial est de 300 000 F et l’escompte de 2 %. La TVA de 18 % se calcule sur ___ F.',
+              options: ['300 000', '294 000', '306 000', '354 000'],
               correctAnswerIndex: 1,
               explanation:
-                'Net Financier = 500 000 − 10 000 = 490 000 F. TVA = 18 % × 490 000 = 88 200 FCFA.',
+                '300 000 − 6 000 = **294 000** F : c’est le net financier. La TVA vaut donc 52 920 F.',
             },
           },
           {
@@ -1895,18 +1934,35 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour passer du TTC au HT au taux de 18 %, on divise par 1,18 (on ne multiplie jamais par 0,82 !).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une prestation d’entretien d’ordinateur est facturée 59 000 FCFA TTC (TVA 18 %). Quel est son montant Hors Taxes (HT) ?',
-              options: [
-                '48 380 FCFA',
-                '50 000 FCFA',
-                '49 560 FCFA',
-                '10 620 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Un service coûte 141 600 FCFA TTC, avec une TVA de 18 %. Son prix hors taxes est de ___ FCFA.',
+              options: ['116 112', '21 600', '167 088', '120 000'],
+              correctAnswerIndex: 3,
               explanation:
-                'HT = TTC / 1,18 = 59 000 / 1,18 = 50 000 FCFA (et TVA = 50 000 × 18 % = 9 000 FCFA).',
+                '141 600 ÷ 1,18 = **120 000** FCFA. On divise : retirer 18 % du TTC donnerait un résultat faux.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Réduction financière',
+            stepTitle: 'Retenir : de la facture brute au net à payer',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque montant à son calcul.',
+              pairs: [
+                { left: 'Net commercial', right: 'brut moins les réductions commerciales' },
+                { left: 'Net financier', right: 'net commercial moins l’escompte' },
+                { left: 'Net à payer', right: 'net financier plus la TVA' },
+                { left: 'TVA due à l’État', right: 'TVA collectée moins TVA récupérable' },
+              ],
+              explanation:
+                'Garde toujours cet ordre. Pour l’entreprise, la TVA n’est ni une charge ni un produit.',
             },
           },
         ],
@@ -1958,18 +2014,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Port facturé (forfaitaire) = avant la TVA sur la facture, compte 7071 chez le vendeur et 6015 (ou 611) chez l’acheteur.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise vend des marchandises (Net Financier 2 592 810 F) et livre avec son propre camion en facturant 100 000 F de port forfaitaire (TVA 18 %). Quel est le montant de la TVA ?',
-              options: [
-                '466 706 F (18 % de 2 592 810)',
-                '484 706 F (18 % de 2 692 810)',
-                '18 000 F uniquement',
-                '448 706 F',
-              ],
-              correctAnswerIndex: 1,
+                'Le net financier est de 800 000 F et le port facturé de 50 000 F. La TVA de 18 % est de ___ F.',
+              options: ['144 000', '9 000', '153 000', '135 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le port est assuré par le vendeur (port facturé) : il intègre la base taxable = 2 592 810 + 100 000 = 2 692 810 F. TVA = 18 % × 2 692 810 = 484 705,8 ≈ 484 706 F.',
+                'Le port fait par le vendeur entre dans la base : 850 000 × 18 % = **153 000** F.',
             },
           },
           {
@@ -2061,18 +2112,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au numéro : 4091 (Fournisseurs, avances versées) est un compte d’ACTIF (solde débiteur), et 4191 (Clients, avances reçues) est un compte de PASSIF (solde créditeur) — le « 9 » en 3e position signale le sens inversé !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un client verse 500 000 F d’acompte par chèque à la commande. Sur la facture définitive, le total TTC s’élève à 2 500 000 F. Quel reste net le client doit-il encore payer ?',
-              options: [
-                '3 000 000 F',
-                '2 500 000 F',
-                '2 000 000 F',
-                '500 000 F',
-              ],
-              correctAnswerIndex: 2,
+                'La facture est de 1 750 000 F TTC et le client a déjà versé un acompte de 600 000 F. Il doit encore ___ F.',
+              options: ['2 350 000', '1 750 000', '600 000', '1 150 000'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’acompte déjà versé de 500 000 F vient en déduction du total TTC (2 500 000 F) : le solde restant dû au fournisseur 401 est de 2 000 000 F.',
+                '1 750 000 − 600 000 = **1 150 000** F. L’acompte est déjà payé.',
             },
           },
           {
@@ -2090,18 +2136,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ordre immuable : Net Commercial → Escompte → Net Financier → Port facturé → Base HT → TVA → Port débours → Net à Payer !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une facture comporte : Marchandises NC = 2 000 000 F, Port facturé = 100 000 F, Escompte = 2 %. Quel est le montant de l’escompte ?',
-              options: [
-                '42 000 F (2 % de 2 100 000)',
-                '40 000 F (2 % de 2 000 000)',
-                '2 000 F (2 % de 100 000)',
-                '38 000 F',
-              ],
+                'L’escompte se calcule aussi sur le port facturé.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’escompte de règlement se calcule exclusivement sur le Net Commercial des marchandises (2 000 000 × 2 % = 40 000 F), avant d’ajouter le port.',
+                'Il se calcule seulement sur le net commercial des **marchandises**, avant d’ajouter le port.',
             },
           },
           {
@@ -2131,6 +2172,28 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Pour l’acheteur, les frais de transport liés à l’acquisition des marchandises constituent des frais accessoires enregistrés en 6015 (ou 611).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Livraison par le vendeur',
+            stepTitle: 'Retenir : port et acompte',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son traitement.',
+              pairs: [
+                { left: 'Port facturé', right: 'ajouté avant la TVA' },
+                { left: 'Port avancé (débours)', right: 'ajouté après la TVA' },
+                { left: 'Port payé pour le client', right: 'compte 613 chez le vendeur' },
+                { left: 'Port supporté par l’acheteur', right: 'compte 6015 chez l’acheteur' },
+              ],
+              explanation:
+                'La vraie question : **qui** transporte ? Si c’est le vendeur, il vend un service, donc il y a de la TVA.',
             },
           },
         ],
@@ -2184,18 +2247,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur une facture d’Avoir, les comptes de tiers fonctionnent en sens inverse de la facture de Doit : Crédit 411 chez le vendeur, Débit 401 chez l’acheteur.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p4_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lorsque le fournisseur envoie une facture d’Avoir à son client, dans quel sens le compte 411 Client est-il mouvementé chez le fournisseur ?',
-              options: [
-                'Au Débit, car la créance augmente',
-                'Au Crédit, car la créance sur le client diminue',
-                'Dans aucun sens, car un avoir est hors bilan',
-                'Au Débit du compte 601',
-              ],
-              correctAnswerIndex: 1,
+                'Chez le fournisseur, une facture d’avoir fait baisser ce que doit le client.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Une facture d’Avoir réduit ce que le client doit au fournisseur : chez ce dernier, le compte 411 Client (Actif) diminue donc au Crédit.',
+                'La créance diminue : le compte 411 Clients est **crédité**.',
             },
           },
           {
@@ -2213,18 +2271,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour ne jamais te tromper sur l’écriture d’un retour, écris d’abord mentalement la facture de Doit pour le lot retourné, puis retourne simplement le Débit et le Crédit !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p4_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un client avait acheté des marchandises avec 10 % de remise et 18 % de TVA. Il retourne un lot de 200 000 F prix brut. Quel est le montant Net Commercial HT à créditer dans son compte 601 Achats ?',
-              options: [
-                '200 000 F',
-                '180 000 F',
-                '212 400 F',
-                '162 000 F',
-              ],
-              correctAnswerIndex: 1,
+                'Un client rend 150 000 F de marchandises (prix brut) achetées avec 20 % de remise. Le net commercial du retour est de ___ F.',
+              options: ['120 000', '150 000', '30 000', '180 000'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le retour s’effectue aux conditions initiales : 200 000 − 10 % = 180 000 F de Net Commercial HT (plus 32 400 F de TVA = 212 400 F TTC sur le compte 401).',
+                'On garde les conditions de l’achat : 150 000 × 0,80 = **120 000** F.',
             },
           },
           {
@@ -2273,18 +2326,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch3_p4_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une facture s’élève à 1 000 000 F HT + 180 000 F TVA = 1 180 000 F TTC. Le client obtient un escompte hors facture de 2 % sur le HT pour règlement anticipé. Quel montant paie-t-il réellement par chèque ?',
-              options: [
-                '1 160 000 F',
-                '1 156 400 F',
-                '1 180 000 F',
-                '980 000 F',
-              ],
-              correctAnswerIndex: 1,
+                'Une facture est de 590 000 F TTC. Le client reçoit ensuite un escompte de 11 800 F TTC. Il paie ___ F.',
+              options: ['578 200', '601 800', '580 000', '588 200'],
+              correctAnswerIndex: 0,
               explanation:
-                'Escompte HT = 2 % × 1 000 000 = 20 000 F. TVA sur escompte = 18 % × 20 000 = 3 600 F. Escompte TTC = 23 600 F. Chèque à verser = 1 180 000 − 23 600 = 1 156 400 FCFA.',
+                '590 000 − 11 800 = **578 200** F. Hors facture, l’escompte entraîne aussi une baisse de la TVA.',
             },
           },
           {
@@ -2343,6 +2391,28 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Sur la facture de Doit, on enregistre directement le Net Commercial sans isoler les RRR ; sur une facture d’Avoir (hors facture), les RRR doivent être comptabilisés.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Objet de l’avoir',
+            stepTitle: 'Retenir : factures d’avoir',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch3_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à l’écriture de l’acheteur.',
+              pairs: [
+                { left: 'Il rend des marchandises.', right: 'crédit du 601 Achats' },
+                { left: 'Il reçoit une ristourne annuelle.', right: 'crédit du 6019 RRR obtenus' },
+                { left: 'Il obtient un escompte.', right: 'crédit du 773 Escomptes obtenus' },
+                { left: 'Il doit moins au fournisseur.', right: 'débit du 401 Fournisseurs' },
+              ],
+              explanation:
+                'Un avoir est une facture **à l’envers** : on inverse le sens des comptes de la facture de Doit.',
             },
           },
         ],
@@ -2444,18 +2514,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le « 9 » en 3e position qui inverse le sens du tiers : 4094 est un compte à solde DÉBITEUR (créance sur le fournisseur), et 4194 est un compte à solde CRÉDITEUR (dette envers le client) !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lors d’une livraison, SOLIBRA consigne 4 000 casiers à 1 000 F l’unité (4 000 000 F) à son client G&B Sarl. Comment G&B Sarl enregistre-t-il cette consignation ?',
-              options: [
-                'Débit 6082 (4 000 000) / Crédit 401 (4 000 000)',
-                'Débit 4094 Fournisseurs, emballages à rendre (4 000 000) / Crédit 401 (4 000 000)',
-                'Débit 401 (4 000 000) / Crédit 4194 (4 000 000)',
-                'Débit 4452 TVA (720 000) et Débit 4094 (4 000 000)',
-              ],
-              correctAnswerIndex: 1,
+                'Un fournisseur consigne 250 casiers à 1 200 F l’unité. La consignation totale est de ___ F.',
+              options: ['354 000', '1 450', '30 000', '300 000'],
+              correctAnswerIndex: 3,
               explanation:
-                'Pour l’acheteur G&B Sarl, la consignation est une créance de restitution d’emballages sur le fournisseur : Débit 4094 (4 000 000) et intégration dans la dette globale Crédit 401.',
+                '250 × 1 200 = **300 000** F. On n’ajoute pas de TVA : c’est une garantie remboursable, pas une vente.',
             },
           },
           {
@@ -2505,18 +2570,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Des casiers consignés pour 900 000 F sont repris par le fournisseur pour 800 000 F seulement. Comment le client comptabilise-t-il l’écart de 100 000 F ?',
-              options: [
-                'Au Crédit du compte 7074 Bonis sur emballages',
-                'Au Débit du compte 6224 Malis sur emballages (charge)',
-                'Au Crédit du compte 4094 sans autre compte',
-                'En augmentation du compte 601 Achats de marchandises',
-              ],
+                'Des casiers consignés 500 000 F sont repris pour 430 000 F. Le client subit un ___ de 70 000 F.',
+              options: ['boni', 'mali', 'escompte', 'rabais'],
               correctAnswerIndex: 1,
               explanation:
-                'Le client récupère 100 000 F de moins que sa caution versée : il subit une perte (mali) portée au Débit du 6224 Malis sur emballages.',
+                'Il récupère moins que sa caution : c’est une charge pour lui, et un **boni** pour le fournisseur.',
             },
           },
           {
@@ -2562,18 +2622,35 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Additionne toujours les colonnes de ton écriture : Débit (2 800 000 + 300 000 + 493 920 + 900 000 = 4 493 920) = Crédit (56 000 + 4 437 920 = 4 493 920) !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p1_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une facture comporte : Net Financier 2 744 000 F, TVA 18 % = 493 920 F, port débours 300 000 F et consignation de 1 000 casiers à 900 F (900 000 F). Pourquoi la TVA de 493 920 F n’inclut-elle pas les 900 000 F d’emballages ?',
-              options: [
-                'Parce que les casiers consignés sont prêtés et restent la propriété du fournisseur (pas une vente)',
-                'Parce que les emballages sont taxés à 50 %',
-                'Parce que le client a payé un acompte',
-                'Par erreur de calcul du fournisseur',
-              ],
+                'Un emballage consigné reste la propriété du fournisseur.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'La consignation étant une simple garantie remboursable et non une vente définitive, elle n’est pas soumise à la TVA et s’ajoute après la TVA.',
+                'Il est seulement **prêté**. Le client le rend et récupère sa caution.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Perdus vs récupérables',
+            stepTitle: 'Retenir : emballages',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque compte à son rôle.',
+              pairs: [
+                { left: '4094', right: 'emballages à rendre, chez le client' },
+                { left: '4194', right: 'dette de consignation, chez le fournisseur' },
+                { left: '6224', right: 'mali, une charge du client' },
+                { left: '7074', right: 'boni, un produit du fournisseur' },
+              ],
+              explanation:
+                'Le client utilise 4094, le fournisseur utilise 4194 : le même casier, vu des deux côtés.',
             },
           },
         ],
@@ -2626,18 +2703,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un effet de commerce transforme un simple crédit commercial immobilisé en un titre financier liquide et négociable.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel avantage majeur offre une lettre de change acceptée par rapport à une simple facture à crédit à 60 jours ?',
-              options: [
-                'Elle supprime la TVA de 18 %',
-                'Elle permet au fournisseur de mobiliser sa créance avant l’échéance (escompte bancaire ou endossement)',
-                'Elle dispense le client de payer à l’échéance',
-                'Elle annule les remises commerciales',
-              ],
-              correctAnswerIndex: 1,
+                'Une lettre de change acceptée peut servir à payer un autre fournisseur.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’effet de commerce est négociable : il permet au bénéficiaire d’obtenir des liquidités immédiatement via l’escompte bancaire ou de régler un tiers par endossement.',
+                'On l’**endosse** : on écrit au dos l’ordre de payer le nouveau bénéficiaire.',
             },
           },
           {
@@ -2655,18 +2727,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique : le tirEUR écrit la traite (c’est le vendeur) ; le tirÉ doit payer (c’est le client). Dans le Billet à ordre, le client « souscrit » sa propre promesse de payer.',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une lettre de change tirée par la société SOLIBRA sur son client DASI et domiciliée à la SGCI, qui est le « tiré » ?',
-              options: [
-                'La société SOLIBRA',
-                'Le client DASI qui doit payer à l’échéance',
-                'La banque SGCI',
-                'L’administration fiscale',
-              ],
-              correctAnswerIndex: 1,
+                'Dans une lettre de change, celui qui doit payer à l’échéance est le ___.',
+              options: ['tiré', 'tireur', 'bénéficiaire', 'porteur'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le tireur est SOLIBRA (créancier qui émet l’ordre), le tiré est DASI (client débiteur qui accepte de payer) et la SGCI est le domiciliataire (banque payeuse).',
+                'Le **tireur** est le créancier qui donne l’ordre. Le **tiré** est le débiteur qui accepte de payer.',
             },
           },
           {
@@ -2782,18 +2849,35 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours le solde exact du compte 411 (ou 401) avant de fixer le nominal de la lettre de change : le tirage doit solder le compte ordinaire !',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un client doit 1 200 000 F suite à une facture de Doit, mais reçoit le lendemain un avoir de 150 000 F pour retour de marchandises. Pour quel montant le fournisseur tire-t-il la lettre de change pour solde ?',
-              options: [
-                '1 200 000 F',
-                '1 350 000 F',
-                '1 050 000 F',
-                '150 000 F',
-              ],
-              correctAnswerIndex: 2,
+                'Un client doit 860 000 F, puis il reçoit un avoir de 90 000 F. La lettre de change est tirée pour ___ F.',
+              options: ['860 000', '770 000', '950 000', '90 000'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le solde restant dû par le client après l’avoir est 1 200 000 − 150 000 = 1 050 000 F : c’est exactement le montant de la lettre de change à tirer.',
+                '860 000 − 90 000 = **770 000** F. L’effet couvre seulement ce qui reste dû.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Fonctions des effets',
+            stepTitle: 'Retenir : effets de commerce',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Lettre de change', right: 'le créancier ordonne de payer' },
+                { left: 'Billet à ordre', right: 'le débiteur promet de payer' },
+                { left: '412 Effets à recevoir', right: 'compte du fournisseur' },
+                { left: '402 Effets à payer', right: 'compte du client' },
+              ],
+              explanation:
+                'L’effet remplace la créance ordinaire : 411 devient 412 chez le vendeur, et 401 devient 402 chez l’acheteur.',
             },
           },
         ],
@@ -2852,18 +2936,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À l’encaissement simple (à l’échéance), il n’y a PAS d’intérêt d’escompte (675), uniquement une commission de service bancaire (6312).',
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une entreprise remet une traite de 1 000 000 F à l’encaissement à son échéance. La banque lui envoie un avis de crédit net de 995 000 F (commission 5 000 F). Quel compte de charges enregistre les 5 000 F ?',
-              options: [
-                '675 Escompte des effets de commerce',
-                '6312 Frais sur effets (services bancaires)',
-                '601 Achats de marchandises',
-                '773 Escomptes obtenus',
-              ],
+                'Remettre un effet à l’encaissement, c’est recevoir l’argent avant l’échéance.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Il s’agit d’une simple remise à l’encaissement à l’échéance (sans avance de fonds) : les frais retenus par la banque sont des services bancaires (6312 Frais sur effets).',
+                'Avant l’échéance, c’est l’**escompte**. À l’encaissement, la banque présente l’effet à la date prévue.',
             },
           },
           {
@@ -2884,18 +2963,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une traite de 1 800 000 F est remise à l’escompte 60 jours avant son échéance au taux de 9 % l’an, avec 5 000 F de commissions fixes (sans taxe). Quel est le montant net crédité en banque ?',
-              options: [
-                '1 773 000 F',
-                '1 768 000 F',
-                '1 795 000 F',
-                '1 638 000 F',
-              ],
+                'Une traite de 1 200 000 F est escomptée 45 jours avant l’échéance, à 8 % par an. L’escompte est de ___ F.',
+              options: ['96 000', '12 000', '8 000', '1 200'],
               correctAnswerIndex: 1,
               explanation:
-                'Escompte = (1 800 000 × 9 × 60) / 36 000 = 27 000 F. Agios totaux = 27 000 + 5 000 = 32 000 F. Net porté en banque = 1 800 000 − 32 000 = 1 768 000 FCFA.',
+                '1 200 000 × 8 × 45 ÷ 36 000 = **12 000** F. On divise par 36 000 : 360 jours et 100 pour le pourcentage.',
             },
           },
           {
@@ -2973,18 +3047,13 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_generale_ch4_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une traite de 1 200 000 F est prorogée de 30 jours au taux de 12 % l’an, avec 500 F de timbre fiscal et 500 F de frais de correspondance. Quel est le montant de la nouvelle traite ?',
-              options: [
-                '1 212 000 F',
-                '1 213 000 F',
-                '1 201 000 F',
-                '1 344 000 F',
-              ],
-              correctAnswerIndex: 1,
+                'Une traite de 600 000 F est reportée de 60 jours, à 10 % par an, sans autres frais. La nouvelle traite est de ___ F.',
+              options: ['660 000', '601 000', '610 000', '590 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'Intérêts = (1 200 000 × 12 × 30) / 36 000 = 12 000 F. Nouveau nominal = 1 200 000 + 12 000 + 500 + 500 = 1 213 000 FCFA.',
+                'Intérêts : 600 000 × 10 × 60 ÷ 36 000 = 10 000. Nouvelle traite : **610 000** F.',
             },
           },
           {
@@ -3029,6 +3098,28 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'BROU enregistre 14 160 F en produits financiers (intérêts de retard facturés à Kouamé) et 22 460 F en charges financières (escompte/agios bancaires), soit un solde net de 14 160 − 22 460 = −8 300 FCFA.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Remise à l’échéance',
+            stepTitle: 'Retenir : vie d’un effet',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_generale_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'La banque avance l’argent.', right: 'escompte bancaire' },
+                { left: 'La banque retient ses intérêts et ses frais.', right: 'agios' },
+                { left: 'Le client ne paie pas le jour prévu.', right: 'effet impayé' },
+                { left: 'On reporte la date avec une nouvelle traite.', right: 'renouvellement' },
+              ],
+              explanation:
+                'Les agios sont une charge. Les intérêts de retard facturés au client sont un produit.',
             },
           },
         ],

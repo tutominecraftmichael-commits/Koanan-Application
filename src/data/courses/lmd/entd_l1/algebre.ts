@@ -100,18 +100,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En Côte d’Ivoire, la ville « ABIDJAN » a $6$ lettres distinctes ($\\{\\text{A}, \\text{B}, \\text{I}, \\text{D}, \\text{J}, \\text{N}\\}$) et « GUIGLO » en a $5$ ($\\{\\text{G}, \\text{U}, \\text{I}, \\text{L}, \\text{O}\\}$) : supprime toujours les doublons avant de compter !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit $E = \\{a, b, c\\}$. Laquelle des quatre affirmations suivantes est **fausse** ?',
-              options: [
-                '$\\emptyset \\subset E$',
-                '$\\{a, c\\} \\subset E$',
-                '$a \\subset E$',
-                '$\\{b\\} \\in \\mathcal{P}(E)$',
-              ],
-              correctAnswerIndex: 2,
+                'Soit $E = \\{a, b, c\\}$. L’écriture $\\{a\\} \\subset E$ est correcte.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '$a$ est un élément de $E$ (et non un sous-ensemble), donc on écrit $a \\in E$ ou $\\{a\\} \\subset E$, mais jamais $a \\subset E$. Les trois autres affirmations sont parfaitement exactes.',
+                '$\\{a\\}$ est un **ensemble** dont le seul élément, $a$, est dans $E$. En revanche, on écrit $a \\in E$, et non $a \\subset E$.',
             },
           },
           {
@@ -167,11 +162,11 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En informatique, chaque sous-ensemble d’un ensemble à $n$ éléments est codé par un **masque binaire** (bitmask) sur $n$ bits : c’est exactement la bijection entre $\\mathcal{P}(E)$ et $\\{0, 1\\}^n$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un serveur gère $5$ droits d’accès distincts. Combien existe-t-il de profils d’accès **non vides** (contenant au moins un droit) ?',
-              options: ['$25$', '$32$', '$31$', '$30$'],
-              correctAnswerIndex: 2,
+                'Un serveur gère $5$ droits d’accès distincts. Il existe ___ profils d’accès non vides (contenant au moins un droit).',
+              options: ['$25$', '$31$', '$32$', '$30$'],
+              correctAnswerIndex: 1,
               explanation:
                 'Le nombre total de parties d’un ensemble à $5$ éléments est $2^5 = 32$. En retirant la partie vide $\\emptyset$ (aucun droit), il reste $32 - 1 = 31$ profils non vides.',
             },
@@ -290,18 +285,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le produit cartésien est distributif par rapport à $\\cup$ et $\\cap$ : $E \\times (F \\cup G) = (E \\times F) \\cup (E \\times G)$.',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une plaque d’identifiant numérique comporte $2$ lettres choisies parmi $26$, suivies de $3$ chiffres choisis parmi $10$ (avec répétitions autorisées). Quel est le cardinal de l’ensemble des identifiants possibles ?',
-              options: [
-                '$26 \\times 2 + 10 \\times 3 = 82$',
-                '$26^2 + 10^3 = 1\\,676$',
-                '$26^2 \\times 10^3 = 676\\,000$',
-                '$26 \\times 25 \\times 10 \\times 9 \\times 8 = 468\\,000$',
-              ],
-              correctAnswerIndex: 2,
+                'Un code est formé de $2$ lettres choisies parmi $26$, suivies de $1$ chiffre choisi parmi $10$ (répétitions autorisées). Il existe ___ codes possibles.',
+              options: ['$62$', '$6\\,760$', '$686$', '$6\\,500$'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’ensemble des identifiants est le produit cartésien $L^2 \\times C^3$ avec $|L| = 26$ et $|C| = 10$. Son cardinal vaut donc $26^2 \\times 10^3 = 676 \\times 1\\,000 = 676\\,000$.',
+                'L’ensemble des codes est un produit cartésien : on **multiplie** les cardinaux. $26 \\times 26 \\times 10 = 6\\,760$. Le nombre $6\\,500$ serait la réponse avec deux lettres différentes.',
             },
           },
           {
@@ -338,6 +328,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 3,
               explanation:
                 'Dans D, les trois blocs sont non vides, deux à deux disjoints et leur réunion vaut exactement $\\{1,2,3,4,5\\}$. A oublie l’élément $5$ ; B répète l’élément $2$ ; C contient $\\emptyset$ (interdit dans une partition).',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : opérations sur les ensembles',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Soient $A = \\{1, 2, 3\\}$ et $B = \\{3, 4\\}$. Associe chaque ensemble à ses éléments.',
+              pairs: [
+                { left: '$A \\cup B$', right: '$\\{1, 2, 3, 4\\}$' },
+                { left: '$A \\cap B$', right: '$\\{3\\}$' },
+                { left: '$A \\setminus B$', right: '$\\{1, 2\\}$' },
+                { left: '$A \\Delta B$', right: '$\\{1, 2, 4\\}$' },
+              ],
+              explanation:
+                'L’élément $3$ est dans les deux ensembles : il est dans $A \\cap B$ et il disparaît de $A \\setminus B$ et de $A \\Delta B$.',
             },
           },
         ],
@@ -482,13 +494,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En SQL, la clause `GROUP BY colonne` réalise exactement le passage à l’ensemble quotient : elle partitionne les lignes d’une table en classes d’équivalence ayant la même valeur sur `colonne` !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On définit sur $E = \\{0, 1, 2, \\dots, 11\\}$ la relation $a \\mathcal{R} b \\iff a \\text{ et } b \\text{ ont le même reste modulo } 4$. Quel est le cardinal de l’ensemble quotient $E / \\mathcal{R}$ ?',
-              options: ['$3$', '$4$', '$12$', '$6$'],
+                'On définit sur $E = \\{0, 1, 2, \\dots, 14\\}$ la relation « avoir le même reste dans la division par $5$ ». L’ensemble quotient contient ___ classes d’équivalence.',
+              options: ['$3$', '$5$', '$15$', '$4$'],
               correctAnswerIndex: 1,
               explanation:
-                'Les restes possibles dans la division par $4$ sont $0, 1, 2, 3$ : on obtient exactement $4$ classes d’équivalence ($\\{0,4,8\\}$, $\\{1,5,9\\}$, $\\{2,6,10\\}$ et $\\{3,7,11\\}$), donc $|E/\\mathcal{R}| = 4$.',
+                'Les restes possibles dans la division par $5$ sont $0, 1, 2, 3, 4$ : il y a $5$ classes, de $3$ éléments chacune (par exemple $\\{0, 5, 10\\}$).',
             },
           },
           {
@@ -549,16 +561,11 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans $(\\mathbb{N}^*, \\mid)$, la borne inférieure de $\\{a, b\\}$ est $\\operatorname{pgcd}(a, b)$ et sa borne supérieure est $\\operatorname{ppcm}(a, b)$ : tout l’édifice algébrique est relié !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On munit $A = \\{2, 3, 5, 6, 10, 15\\}$ de la relation de divisibilité $\\mid$. Quels sont les éléments **maximaux** de $A$ ?',
-              options: [
-                'Uniquement $15$',
-                '$6$, $10$ et $15$',
-                '$2$, $3$ et $5$',
-                'Il n’y en a aucun',
-              ],
-              correctAnswerIndex: 1,
+                'Dans $A = \\{2, 3, 5, 6, 10, 15\\}$ muni de la divisibilité, les éléments maximaux sont ___.',
+              options: ['$15$ seulement', '$2$, $3$ et $5$', '$10$ et $15$', '$6$, $10$ et $15$'],
+              correctAnswerIndex: 3,
               explanation:
                 'Aucun élément de $A$ n’est multiple strict de $6$, de $10$ ou de $15$ (car $30 \\notin A$), donc $6, 10$ et $15$ sont les $3$ éléments maximaux (et $A$ n’a pas de plus grand élément). Les éléments minimaux sont $2, 3$ et $5$.',
             },
@@ -601,18 +608,35 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est l’unique relation binaire sur un ensemble $E$ qui soit à la fois une **relation d’équivalence** et une **relation d’ordre** ?',
-              options: [
-                'La relation vide',
-                'La relation pleine ($E \\times E$)',
-                'La relation d’égalité ($x \\mathcal{R} y \\iff x = y$)',
-                'La relation d’inclusion',
-              ],
-              correctAnswerIndex: 2,
+                'L’égalité ($x \\mathcal{R} y \\iff x = y$) est à la fois une relation d’équivalence et une relation d’ordre.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Si $\\mathcal{R}$ est symétrique et antisymétrique, alors $x \\mathcal{R} y \\implies y \\mathcal{R} x \\implies x = y$. Comme elle est aussi réflexive ($x \\mathcal{R} x$ pour tout $x$), on a exactement $x \\mathcal{R} y \\iff x = y$.',
+                'L’égalité est réflexive, symétrique, antisymétrique et transitive. C’est la seule relation qui soit à la fois une équivalence et un ordre : symétrie et antisymétrie ensemble obligent $x = y$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : propriétés d’une relation',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque propriété à sa définition.',
+              pairs: [
+                { left: 'Réflexivité', right: 'pour tout $x$, $x \\mathcal{R} x$' },
+                { left: 'Symétrie', right: '$x \\mathcal{R} y$ entraîne $y \\mathcal{R} x$' },
+                { left: 'Antisymétrie', right: '$x \\mathcal{R} y$ et $y \\mathcal{R} x$ entraînent $x = y$' },
+                { left: 'Transitivité', right: '$x\\mathcal{R}y$, $y\\mathcal{R}z$ donc $x\\mathcal{R}z$' },
+              ],
+              explanation:
+                'Une relation d’équivalence est réflexive, **symétrique** et transitive. Une relation d’ordre est réflexive, **antisymétrique** et transitive.',
             },
           },
         ],
@@ -686,18 +710,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier que $f : E \\to F$ est une bijection de réciproque $g : F \\to E$, il suffit de vérifier les deux égalités $g \\circ f = \\operatorname{Id}_E$ **et** $f \\circ g = \\operatorname{Id}_F$ (les deux sont nécessaires !).',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soient $f : \\mathbb{R} \\to \\mathbb{R},\\ x \\mapsto 2x - 3$ et $g : \\mathbb{R} \\to \\mathbb{R},\\ x \\mapsto x^2 + 1$. Que vaut $(f \\circ g)(x)$ ?',
-              options: [
-                '$(2x - 3)^2 + 1 = 4x^2 - 12x + 10$',
-                '$2(x^2 + 1) - 3 = 2x^2 - 1$',
-                '$2x^2 + 1$',
-                '$2x^2 - 2$',
-              ],
-              correctAnswerIndex: 1,
+                'Soient $f(x) = 3x - 1$ et $g(x) = x^2 + 2$, définies sur $\\mathbb{R}$. On a $(f \\circ g)(x) =$ ___.',
+              options: ['$9x^2 - 6x + 3$', '$3x^2 + 1$', '$3x^2 + 6$', '$3x^2 + 5$'],
+              correctAnswerIndex: 3,
               explanation:
-                '$(f \\circ g)(x) = f(g(x)) = f(x^2 + 1) = 2(x^2 + 1) - 3 = 2x^2 + 2 - 3 = 2x^2 - 1$. Attention à ne pas inverser avec $(g \\circ f)(x) = 4x^2 - 12x + 10$ !',
+                '$(f \\circ g)(x) = f(g(x)) = 3(x^2 + 2) - 1 = 3x^2 + 5$. L’autre ordre donne $(g \\circ f)(x) = (3x - 1)^2 + 2 = 9x^2 - 6x + 3$.',
             },
           },
           {
@@ -794,18 +813,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais de vérifier que la formule trouvée pour $x$ appartient bien à l’ensemble de départ $E$ (ex : $x \\neq 2$ pour $E = \\mathbb{R} \\setminus \\{2\\}$) !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit $f : \\mathbb{R} \\to ]0, +\\infty[$ définie par $f(x) = e^{2x - 1}$. Quelle est son application réciproque $f^{-1}(y)$ pour tout $y > 0$ ?',
-              options: [
-                '$f^{-1}(y) = \\frac{\\ln(y) - 1}{2}$',
-                '$f^{-1}(y) = \\frac{\\ln(y) + 1}{2}$',
-                '$f^{-1}(y) = 2\\ln(y) + 1$',
-                '$f^{-1}(y) = e^{(y+1)/2}$',
-              ],
+                'Soit $f : \\mathbb{R} \\to ]0, +\\infty[$ définie par $f(x) = e^{3x + 2}$. Sa réciproque est $f^{-1}(y) =$ ___.',
+              options: ['$\\frac{\\ln(y) + 2}{3}$', '$\\frac{\\ln(y) - 2}{3}$', '$3\\ln(y) + 2$', '$\\frac{\\ln(y)}{3} - 2$'],
               correctAnswerIndex: 1,
               explanation:
-                'Pour $y > 0$, $e^{2x - 1} = y \\iff 2x - 1 = \\ln(y) \\iff 2x = \\ln(y) + 1 \\iff x = \\frac{\\ln(y) + 1}{2} \\in \\mathbb{R}$. Cette solution existe et est unique, donc $f$ est bijective et $f^{-1}(y) = \\frac{\\ln(y) + 1}{2}$.',
+                'Pour $y > 0$ : $e^{3x + 2} = y \\iff 3x + 2 = \\ln(y) \\iff x = \\frac{\\ln(y) - 2}{3}$.',
             },
           },
           {
@@ -874,18 +888,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_algebre_ch1_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soient $E$ un ensemble à $4$ éléments et $F$ un ensemble à $3$ éléments. Quelle affirmation est **nécessairement vraie** pour toute application $f : E \\to F$ ?',
-              options: [
-                '$f$ est surjective',
-                '$f$ ne peut PAS être injective',
-                '$f$ peut être bijective',
-                'Il existe $3^4 = 81$ bijections de $E$ dans $F$',
-              ],
-              correctAnswerIndex: 1,
+                'Si $E$ a $4$ éléments et $F$ a $3$ éléments, aucune application de $E$ dans $F$ n’est injective.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Comme $|E| = 4 > 3 = |F|$, aucune application de $E$ dans $F$ ne peut être injective (il y a plus d’éléments au départ qu’à l’arrivée, donc au moins deux éléments auront la même image). Elle n’est pas forcément surjective (par exemple une fonction constante).',
+                'Il y a plus d’éléments au départ qu’à l’arrivée : deux éléments de $E$ ont forcément la même image. C’est le principe des tiroirs.',
             },
           },
           {
@@ -922,6 +931,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Il n’existe que $7$ restes possibles modulo $7$ ($\\{0, 1, 2, 3, 4, 5, 6\\}$). L’application qui associe à chacun des $8$ entiers son reste modulo $7$ va d’un ensemble de cardinal $8$ dans un ensemble de cardinal $7$ : elle n’est donc pas injective, ce qui garantit que deux entiers distincts ont le même reste modulo $7$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : injection, surjection, bijection',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque fait à sa description.',
+              pairs: [
+                { left: 'Injective', right: 'chaque $y$ de $F$ a au plus un antécédent' },
+                { left: 'Surjective', right: 'chaque $y$ de $F$ a au moins un antécédent' },
+                { left: 'Bijective', right: 'chaque $y$ de $F$ a exactement un antécédent' },
+                { left: 'Image réciproque $f^{-1}(B)$', right: 'l’ensemble des $x$ dont l’image est dans $B$' },
+              ],
+              explanation:
+                'L’image réciproque d’une partie existe toujours, même quand $f$ n’est pas bijective.',
             },
           },
         ],
@@ -1012,18 +1043,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour trouver les entiers $n$ tels que $(n + 1) \\mid (3n + 11)$, élimine $n$ par combinaison linéaire : comme $(n+1) \\mid (n+1)$, on a $(n+1) \\mid (3n + 11) - 3(n+1) = 8$, donc $n + 1 \\in \\mathcal{D}(8) = \\{\\pm 1, \\pm 2, \\pm 4, \\pm 8\\}$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour quels entiers relatifs $a \\in \\mathbb{Z}$ l’affirmation « $0 \\mid a$ » est-elle vraie ?',
-              options: [
-                'Pour tout entier $a \\in \\mathbb{Z}$',
-                'Pour tout entier $a \\neq 0$',
-                'Uniquement pour $a = 0$',
-                'Pour aucun entier $a$',
-              ],
-              correctAnswerIndex: 2,
+                'L’affirmation « $0$ divise $a$ » n’est vraie que pour $a = 0$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Par définition, $0 \\mid a \\iff \\exists q \\in \\mathbb{Z},\\ a = 0 \\times q = 0 \\iff a = 0$. À l’inverse, $a \\mid 0$ est vraie pour tout $a \\in \\mathbb{Z}$ (avec $q = 0$).',
+                '$0$ divise $a$ s’il existe un entier $q$ tel que $a = 0 \\times q = 0$. À l’inverse, tout entier $a$ divise $0$.',
             },
           },
           {
@@ -1080,18 +1106,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si tu trouves un reste négatif $r’ < 0$ avec $b > 0$, ajoute $b$ au reste et retire $1$ au quotient : $b q’ + r’ = b(q’ - 1) + (r’ + b)$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le couple $(q, r)$ (quotient et reste) de la division euclidienne de $a = -37$ par $b = 6$ dans $\\mathbb{Z}$ ?',
-              options: [
-                '$q = -6$ et $r = -1$',
-                '$q = -7$ et $r = 5$',
-                '$q = -6$ et $r = 1$',
-                '$q = 7$ et $r = -5$',
-              ],
-              correctAnswerIndex: 1,
+                'Dans la division euclidienne de $-29$ par $6$, le quotient est $q = -5$ et le reste est $r =$ ___.',
+              options: ['$-5$', '$5$', '$-1$', '$1$'],
+              correctAnswerIndex: 3,
               explanation:
-                'On cherche $q \\in \\mathbb{Z}$ et $r \\in \\{0, 1, 2, 3, 4, 5\\}$ tels que $-37 = 6q + r$. Comme $6 \\times (-7) = -42$ et $-42 + 5 = -37$, on obtient $q = -7$ et $r = 5$ (tandis que $q = -6$ donne un reste négatif $-1$, interdit).',
+                '$6 \\times (-5) = -30$ et $-30 + 1 = -29$, donc $r = 1$. Le reste est toujours compris entre $0$ et $5$ ; il n’est jamais négatif.',
             },
           },
           {
@@ -1183,18 +1204,35 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour factoriser rapidement un nombre se terminant par des zéros comme $15\\,200$, sépare d’abord les $10 = 2 \\times 5$ : $15\\,200 = 152 \\times 10^2 = (8 \\times 19) \\times 2^2 \\times 5^2 = 2^5 \\times 5^2 \\times 19$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la décomposition en facteurs premiers de $360$, et combien $360$ possède-t-il de diviseurs positifs ?',
-              options: [
-                '$360 = 2^2 \\times 3^2 \\times 10$ ; $18$ diviseurs positifs',
-                '$360 = 2^3 \\times 3^2 \\times 5$ ; $24$ diviseurs positifs',
-                '$360 = 2^3 \\times 3 \\times 5^2$ ; $24$ diviseurs positifs',
-                '$360 = 2^3 \\times 3^2 \\times 5$ ; $6$ diviseurs positifs',
-              ],
-              correctAnswerIndex: 1,
+                'La décomposition $200 = 2^3 \\times 5^2$ montre que $200$ possède ___ diviseurs positifs.',
+              options: ['$6$', '$5$', '$12$', '$10$'],
+              correctAnswerIndex: 2,
               explanation:
-                '$360 = 36 \\times 10 = (2^2 \\times 3^2) \\times (2 \\times 5) = 2^3 \\times 3^2 \\times 5^1$. Le nombre de diviseurs positifs vaut $(3 + 1)(2 + 1)(1 + 1) = 4 \\times 3 \\times 2 = 24$.',
+                'On ajoute $1$ à chaque exposant et on multiplie : $(3 + 1)(2 + 1) = 12$ diviseurs positifs.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : critères de divisibilité',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque diviseur à son critère.',
+              pairs: [
+                { left: 'par $3$', right: 'la somme des chiffres est un multiple de $3$' },
+                { left: 'par $4$', right: 'les deux derniers chiffres forment un multiple de $4$' },
+                { left: 'par $5$', right: 'le dernier chiffre est $0$ ou $5$' },
+                { left: 'par $12$', right: 'divisible à la fois par $3$ et par $4$' },
+              ],
+              explanation:
+                'Pour $12$, on combine deux critères de nombres premiers entre eux. $2$ et $6$ ne suffiraient pas : $18$ est divisible par $2$ et par $6$, mais pas par $12$.',
             },
           },
         ],
@@ -1268,13 +1306,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens $\\operatorname{pgcd}(0, a) = |a|$ (car tout diviseur de $a$ divise aussi $0$, donc le plus grand diviseur commun est $|a|$).',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sachant que $\\operatorname{pgcd}(a, b) = 14$, que vaut $\\operatorname{pgcd}(5a, -5b)$ ?',
-              options: ['$-70$', '$70$', '$14$', '$350$'],
-              correctAnswerIndex: 1,
+                'Si $\\operatorname{pgcd}(a, b) = 12$, alors $\\operatorname{pgcd}(3a, -3b) =$ ___.',
+              options: ['$36$', '$-36$', '$12$', '$108$'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le PGCD est toujours positif et homogène : $\\operatorname{pgcd}(5a, -5b) = \\operatorname{pgcd}(5a, 5b) = |5|\\operatorname{pgcd}(a, b) = 5 \\times 14 = 70$.',
+                'Le PGCD est toujours positif et se multiplie par le facteur commun : $3 \\times 12 = 36$.',
             },
           },
           {
@@ -1382,18 +1420,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si ta combinaison linéaire donne $2$ au lieu de $1$ (par ex : $3(2n+1) - 2(3n+2) = -1$ donne $1$, mais $2(n+1) - (2n) = 2$), tu sais que le PGCD divise $2$, donc vaut $1$ ou $2$ (selon la parité de $n$) !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'On sait que deux entiers $a$ et $b$ vérifient $5a - 3b = 2$. Que peut-on affirmer avec certitude sur $d = \\operatorname{pgcd}(a, b)$ ?',
-              options: [
-                '$d = 2$ obligatoirement',
-                '$d = 1$ obligatoirement',
-                '$d \\mid 2$, donc $d = 1$ ou $d = 2$',
-                'On ne peut rien dire sur $d$',
-              ],
-              correctAnswerIndex: 2,
+                'Si $5a - 3b = 2$, alors $\\operatorname{pgcd}(a, b)$ vaut forcément $2$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Comme $d \\mid a$ et $d \\mid b$, $d$ divise toute combinaison linéaire $5a - 3b = 2$. Les diviseurs positifs de $2$ étant $1$ et $2$, on a $d \\in \\{1, 2\\}$. Par exemple $(a, b) = (1, 1)$ donne $5 - 3 = 2$ avec $d = 1$, tandis que $(a, b) = (2, 2)$ donne $10 - 6 = 4$ — ou $(a, b) = (4, 6)$ donne $20 - 18 = 2$ avec $d = 2$.',
+                'Le PGCD divise $5a - 3b = 2$ : il vaut $1$ **ou** $2$. Pour $a = b = 1$, il vaut $1$ ; pour $a = 4$ et $b = 6$, il vaut $2$. Seule une égalité à $1$ (Bézout) permet de conclure.',
             },
           },
           {
@@ -1454,13 +1487,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Divise d’abord $a$ par $d$ AVANT de multiplier par $b$ : cela garde des nombres plus petits et évite tout dépassement de calcul mental ou informatique (`overflow`) !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sachant que $\\operatorname{pgcd}(84, 126) = 42$, quelle est la valeur de $\\operatorname{ppcm}(84, 126)$ ?',
-              options: ['$126$', '$252$', '$504$', '$420$'],
-              correctAnswerIndex: 1,
+                'Sachant que $\\operatorname{pgcd}(60, 84) = 12$, on trouve $\\operatorname{ppcm}(60, 84) =$ ___.',
+              options: ['$420$', '$5\\,040$', '$144$', '$840$'],
+              correctAnswerIndex: 0,
               explanation:
-                'Par la relation $\\operatorname{pgcd}(a, b) \\times \\operatorname{ppcm}(a, b) = |ab|$, on obtient $\\operatorname{ppcm}(84, 126) = \\frac{84}{42} \\times 126 = 2 \\times 126 = 252$.',
+                '$\\operatorname{pgcd} \\times \\operatorname{ppcm} = 60 \\times 84 = 5\\,040$, donc $\\operatorname{ppcm} = 5\\,040 / 12 = 420$.',
             },
           },
           {
@@ -1497,6 +1530,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'En écrivant les facteurs absents avec l’exposant $0$ ($a = 2^4 3^2 5^1 7^0$ et $b = 2^2 3^3 5^0 7^1$), on prend le $\\min$ pour le PGCD ($2^2 \\times 3^2 = 36$) et le $\\max$ pour le PPCM ($2^4 \\times 3^3 \\times 5 \\times 7 = 15\\,120$).',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : PGCD, PPCM, Bézout et Gauss',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque outil à ce qu’il dit.',
+              pairs: [
+                { left: 'Algorithme d’Euclide', right: 'le PGCD est le dernier reste non nul' },
+                { left: 'Théorème de Bézout', right: '$au + bv = 1$ : $a$ et $b$ sont premiers entre eux' },
+                { left: 'Lemme de Gauss', right: '$a$ divise $bc$, premier avec $b$ : il divise $c$' },
+                { left: 'PPCM par décomposition', right: 'on prend le plus grand exposant de chaque facteur' },
+              ],
+              explanation:
+                'Pour le PGCD, on prend au contraire le plus **petit** exposant de chaque facteur premier.',
             },
           },
         ],
@@ -1565,18 +1620,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $a$ et $b$ sont tous les deux pairs et que $c$ est impair (ex : $14x + 8y = 51$), tu vois immédiatement sans aucun calcul que $\\mathcal{S} = \\emptyset$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les équations diophantiennes suivantes, laquelle possède des solutions dans $\\mathbb{Z}^2$ ?',
-              options: [
-                '$12x + 18y = 25$',
-                '$14x - 21y = 35$',
-                '$15x + 25y = 42$',
-                '$8x + 12y = 14$',
-              ],
-              correctAnswerIndex: 1,
+                'L’équation $12x + 18y = 25$ n’a aucune solution entière.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour $14x - 21y = 35$, $\\operatorname{pgcd}(14, 21) = 7$ divise bien $35 = 7 \\times 5$. Pour les trois autres : $\\operatorname{pgcd}(12, 18) = 6 \\nmid 25$ ; $\\operatorname{pgcd}(15, 25) = 5 \\nmid 42$ ; $\\operatorname{pgcd}(8, 12) = 4 \\nmid 14$.',
+                '$\\operatorname{pgcd}(12, 18) = 6$ ne divise pas $25$. En effet, $12x + 18y$ est toujours un multiple de $6$.',
             },
           },
           {
@@ -1601,18 +1651,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas $ax + by = d$ (qui demande juste Bézout) et $ax + by = c$ (où il faut **multiplier** les coefficients de Bézout par $c’ = c/d$) !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On sait que $5 \\times (-2) + 11 \\times 1 = 1$. Quelle solution particulière $(x_0, y_0)$ en déduit-on immédiatement pour $5x + 11y = 7$ ?',
-              options: [
-                '$(-2, 1)$',
-                '$(-14, 7)$',
-                '$(14, -7)$',
-                '$(-9, 8)$',
-              ],
-              correctAnswerIndex: 1,
+                'On sait que $7 \\times (-2) + 5 \\times 3 = 1$. Pour l’équation $7x + 5y = 4$, on en déduit la solution particulière ___.',
+              options: ['$(-8, 12)$', '$(-2, 3)$', '$(8, -12)$', '$(2, 7)$'],
+              correctAnswerIndex: 0,
               explanation:
-                'En multipliant les deux membres de $5(-2) + 11(1) = 1$ par $7$, on obtient $5(-14) + 11(7) = 7$, donc $(x_0, y_0) = (-14, 7)$ est une solution particulière.',
+                'On multiplie toute l’égalité par $4$ : $7 \\times (-8) + 5 \\times 12 = -56 + 60 = 4$.',
             },
           },
           {
@@ -1637,18 +1682,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne jamais oublier la phrase de réciproque en fin de preuve (« Réciproquement, pour tout $k \\in \\mathbb{Z}$, on vérifie que $a(x_0 - kb’) + b(y_0 + ka’) = c$ ») : c’est un point classique du barème !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch2_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On considère l’équation $3x - 5y = 1$, qui admet $(x_0, y_0) = (2, 1)$ comme solution particulière. Quel est l’ensemble de toutes les solutions dans $\\mathbb{Z}^2$ ?',
-              options: [
-                '$\\{(2 + 5k,\\ 1 - 3k) \\mid k \\in \\mathbb{Z}\\}$',
-                '$\\{(2 + 5k,\\ 1 + 3k) \\mid k \\in \\mathbb{Z}\\}$',
-                '$\\{(2 + 3k,\\ 1 + 5k) \\mid k \\in \\mathbb{Z}\\}$',
-                '$\\{(2 - 3k,\\ 1 + 5k) \\mid k \\in \\mathbb{Z}\\}$',
-              ],
-              correctAnswerIndex: 1,
+                'L’équation $4x - 7y = 1$ admet la solution $(2, 1)$. Ses solutions sont les couples ___ avec $k \\in \\mathbb{Z}$.',
+              options: ['$(2 + 4k,\\ 1 + 7k)$', '$(2 + 7k,\\ 1 - 4k)$', '$(2 + 7k,\\ 1 + 4k)$', '$(2 - 4k,\\ 1 + 7k)$'],
+              correctAnswerIndex: 2,
               explanation:
-                'Soustraction : $3(x - 2) = 5(y - 1)$. Comme $\\operatorname{pgcd}(3, 5) = 1$, Gauss donne $x - 2 = 5k$ et $y - 1 = 3k$, soit $(x, y) = (2 + 5k,\\ 1 + 3k)$. Vérification : $3(2 + 5k) - 5(1 + 3k) = 6 + 15k - 5 - 15k = 1$.',
+                'Par soustraction : $4(x - 2) = 7(y - 1)$. Comme $\\operatorname{pgcd}(4, 7) = 1$, Gauss donne $x - 2 = 7k$, puis $y - 1 = 4k$.',
             },
           },
           {
@@ -1805,6 +1845,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Les solutions dans $\\mathbb{N}^2$ sont $(x, y) = (27 - 5k,\\ 1 + 2k)$ pour $k \\in \\{0, 1, 2, 3, 4, 5\\}$, soit $x \\in \\{27, 22, 17, 12, 7, 2\\}$ et $y \\in \\{1, 3, 5, 7, 9, 11\\}$. Ainsi $x = 12$ est possible ($k = 3$, avec $y = 7$), mais $x = 10$ est **impossible** (il resterait $59 - 20 = 39$, non divisible par $5$).',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : résoudre $ax + by = c$',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque étape à ce qu’on y fait.',
+              pairs: [
+                { left: 'Existence', right: 'vérifier que $\\operatorname{pgcd}(a, b)$ divise $c$' },
+                { left: 'Simplification', right: 'diviser $a$, $b$ et $c$ par le PGCD' },
+                { left: 'Solution particulière', right: 'remonter l’algorithme d’Euclide' },
+                { left: 'Toutes les solutions', right: 'soustraire, puis utiliser le lemme de Gauss' },
+              ],
+              explanation:
+                'Oublier la simplification fait perdre des solutions. Quand on veut $x$ et $y$ positifs, on ajoute à la fin un encadrement de $k$.',
+            },
+          },
         ],
       }),
     ],
@@ -1893,13 +1955,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas le « reste » (toujours dans $\\{0, \\dots, n-1\\}$) et un « nombre congru » (qui peut être négatif) : à la fin d’un calcul où tu trouves $-3 \\pmod{11}$, ajoute $11$ pour donner le reste exact $8$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le reste de la division euclidienne de $12^{2025}$ par $13$ ?',
-              options: ['$1$', '$12$', '$0$', '$5$'],
-              correctAnswerIndex: 1,
+                'Le reste de la division euclidienne de $22^{75}$ par $23$ est ___.',
+              options: ['$1$', '$0$', '$11$', '$22$'],
+              correctAnswerIndex: 3,
               explanation:
-                'On remarque que $12 \\equiv -1 \\pmod{13}$. Donc $12^{2025} \\equiv (-1)^{2025} = -1 \\equiv 12 \\pmod{13}$ (car $2025$ est impair). Comme $0 \\leqslant 12 < 13$, le reste exact est $12$.',
+                '$22 \\equiv -1 \\pmod{23}$ et $75$ est impair, donc $22^{75} \\equiv -1 \\equiv 22 \\pmod{23}$.',
             },
           },
           {
@@ -1955,18 +2017,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $a \\equiv b \\pmod{12}$ et $c = 3$ dans $3x \\equiv 6 \\pmod{12}$, divise TOUT par $3$ (y compris le module !) : tu obtiens $x \\equiv 2 \\pmod 4$, ce qui donne bien les $3$ solutions modulo $12$ : $2, 6, 10$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'À quelle congruence la relation $6x \\equiv 12 \\pmod{18}$ est-elle **strictement équivalente** ?',
-              options: [
-                '$x \\equiv 2 \\pmod{18}$',
-                '$x \\equiv 2 \\pmod{3}$',
-                '$x \\equiv 2 \\pmod{6}$',
-                '$x \\equiv 0 \\pmod{3}$',
-              ],
+                'La relation $6x \\equiv 12 \\pmod{18}$ équivaut à $x \\equiv 2 \\pmod{18}$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'On a $6x \\equiv 6 \\times 2 \\pmod{18}$ avec $d = \\operatorname{pgcd}(6, 18) = 6$. En divisant par $6$ y compris le module ($18/6 = 3$), on obtient $x \\equiv 2 \\pmod 3$ (soit $x \\in \\{2, 5, 8, 11, 14, 17\\} \\pmod{18}$).',
+                'En divisant par $6$, on divise aussi le module par $\\operatorname{pgcd}(6, 18) = 6$ : on obtient $x \\equiv 2 \\pmod 3$. Par exemple $x = 5$ convient : $6 \\times 5 = 30 \\equiv 12 \\pmod{18}$.',
             },
           },
           {
@@ -2007,13 +2064,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Combien d’éléments **inversibles** possède l’anneau $\\mathbb{Z}/12\\mathbb{Z}$ ?',
-              options: ['$11$', '$6$', '$4$', '$2$'],
+                'L’anneau $\\mathbb{Z}/10\\mathbb{Z}$ possède ___ éléments inversibles.',
+              options: ['$9$', '$5$', '$4$', '$2$'],
               correctAnswerIndex: 2,
               explanation:
-                'Les éléments inversibles de $\\mathbb{Z}/12\\mathbb{Z}$ sont les classes $\\bar{a}$ avec $0 \\leqslant a < 12$ et $\\operatorname{pgcd}(a, 12) = 1$, soit $\\bar{1}, \\bar{5}, \\bar{7}, \\overline{11}$. Il y en a exactement $4$ ($\\varphi(12) = 4$).',
+                'Ce sont les classes de $1$, $3$, $7$ et $9$, les seuls entiers de $1$ à $9$ premiers avec $10$.',
             },
           },
           {
@@ -2076,6 +2133,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Décalages annuels modulo $7$ : 2007 ($+1$), 2008 bissextile ($+2$), 2009 ($+1$). Total : $+1 + 2 + 1 = +4$ jours après lundi : mardi ($+1$), mercredi ($+2$), jeudi ($+3$), **vendredi** ($+4$).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : congruences',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque nombre à son reste modulo $7$.',
+              pairs: [
+                { left: '$-1$', right: '$6$' },
+                { left: '$15$', right: '$1$' },
+                { left: '$2^4$', right: '$2$' },
+                { left: '$365$', right: '$1$, car $365 = 7 \\times 52 + 1$' },
+              ],
+              explanation:
+                'C’est pour cela qu’une date avance d’un jour de semaine après une année ordinaire, et de deux après une année bissextile.',
             },
           },
         ],
@@ -2179,13 +2258,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour un petit module comme $26$ ou $35$, cherche d’abord s’il existe un multiple de $n$ juste à côté d’un multiple de $a$ ($12 \\times 3 = 36 = 35 + 1 \\implies 12^{-1} = 3 \\bmod 35$ en deux secondes) !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’inverse modulaire de $9$ modulo $26$ (dans $\\{1, \\dots, 25\\}$) ?',
-              options: ['$3$', '$9$', '$17$', '$23$'],
-              correctAnswerIndex: 0,
+                'L’inverse de $7$ modulo $20$ (entre $1$ et $19$) est ___.',
+              options: ['$13$', '$3$', '$7$', '$17$'],
+              correctAnswerIndex: 1,
               explanation:
-                'On cherche $u \\in \\{1, \\dots, 25\\}$ tel que $9u \\equiv 1 \\pmod{26}$. Or $9 \\times 3 = 27 = 26 + 1 \\equiv 1 \\pmod{26}$ ! L’inverse de $9$ modulo $26$ est donc tout simplement $3$.',
+                '$7 \\times 3 = 21 \\equiv 1 \\pmod{20}$. Vérification des autres : $7 \\times 13 = 91 \\equiv 11$ et $7 \\times 7 = 49 \\equiv 9$.',
             },
           },
           {
@@ -2211,18 +2290,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Fermat implique immédiatement que pour tout entier $a$, $a^5 - a$ est divisible par $5$, et même par $30$ (car $a^5 - a = a(a^2 - 1)(a^2 + 1)$ est divisible par $2$, par $3$ et par $5$, deux à deux premiers entre eux) !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Sachant que $13$ est premier, quelle est la valeur de $5^{12} \\bmod 13$ et celle de $26^{12} \\bmod 13$ ?',
-              options: [
-                '$1$ et $1$',
-                '$1$ et $0$',
-                '$5$ et $0$',
-                '$0$ et $1$',
-              ],
+                'Comme $13$ est premier, on a $26^{12} \\equiv 1 \\pmod{13}$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                '$13$ est premier et $13 \\nmid 5$, donc par le corollaire de Fermat, $5^{12} = 5^{13-1} \\equiv 1 \\pmod{13}$. En revanche, $13 \\mid 26$ ($26 \\equiv 0 \\pmod{13}$), donc $26^{12} \\equiv 0^{12} = 0 \\pmod{13}$ (le corollaire ne s’applique pas quand $p \\mid a$ !).',
+                'La forme $a^{p-1} \\equiv 1 \\pmod p$ demande que $p$ ne divise pas $a$. Ici $26 = 2 \\times 13$, donc $26^{12} \\equiv 0 \\pmod{13}$.',
             },
           },
           {
@@ -2278,13 +2352,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour un système à seulement **2 congruences** ($x \\equiv a_1 \\pmod{n_1}$ et $x \\equiv a_2 \\pmod{n_2}$), la méthode par substitution est souvent encore plus rapide : pose $x = a_1 + n_1 k$, substitue dans la 2e congruence pour trouver $k \\bmod n_2$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’unique solution modulo $35$ du système $\\begin{cases} x \\equiv 2 \\pmod 5 \\\\ x \\equiv 3 \\pmod 7 \\end{cases}$ ?',
-              options: ['$x \\equiv 12 \\pmod{35}$', '$x \\equiv 17 \\pmod{35}$', '$x \\equiv 22 \\pmod{35}$', '$x \\equiv 31 \\pmod{35}$'],
-              correctAnswerIndex: 1,
+                'L’unique solution modulo $15$ du système $x \\equiv 2 \\pmod 3$ et $x \\equiv 4 \\pmod 5$ est $x \\equiv$ ___ $\\pmod{15}$.',
+              options: ['$11$', '$8$', '$9$', '$14$'],
+              correctAnswerIndex: 3,
               explanation:
-                'Écrivons $x = 2 + 5k$ (1re équation). La 2e devient $2 + 5k \\equiv 3 \\pmod 7 \\iff 5k \\equiv 1 \\pmod 7$. Or $5 \\times 3 = 15 \\equiv 1 \\pmod 7$, donc $k \\equiv 3 \\pmod 7$, soit $k = 3 + 7m$. Ainsi $x = 2 + 5(3 + 7m) = 17 + 35m \\equiv 17 \\pmod{35}$. Vérification : $17 = 5(3)+2$ et $17 = 7(2)+3$.',
+                'Les nombres congrus à $4$ modulo $5$ sont $4$, $9$ et $14$. Seul $14 = 3 \\times 4 + 2$ a pour reste $2$ dans la division par $3$.',
             },
           },
           {
@@ -2359,6 +2433,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 '$\\operatorname{pgcd}(6, 15) = 3$ divise $4 - 1 = 3$, donc le système est compatible et admet une unique solution modulo $\\operatorname{ppcm}(6, 15) = 30$. En testant $x \\equiv 4 \\pmod{15}$ : $4 \\equiv 4 \\neq 1 \\pmod 6$, mais $19 = 6(3) + 1 \\equiv 1 \\pmod 6$ et $19 = 15(1) + 4 \\equiv 4 \\pmod{15}$ ! Donc $x \\equiv 19 \\pmod{30}$.',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : congruences et théorèmes',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à l’outil adapté.',
+              pairs: [
+                { left: 'Résoudre $12x \\equiv 5 \\pmod{35}$', right: 'l’inverse de $12$ modulo $35$' },
+                { left: 'Calculer $3^{103} \\bmod 11$', right: 'le petit théorème de Fermat' },
+                { left: 'Un système de modulos premiers entre eux', right: 'le théorème des restes chinois' },
+                { left: 'Un système de modulos $6$ et $15$', right: 'vérifier que $3$ divise l’écart des restes' },
+              ],
+              explanation:
+                'Quand les modulos ne sont pas premiers entre eux, le système n’a de solution que si leur PGCD divise la différence des restes ; elle est alors unique modulo le PPCM.',
+            },
+          },
         ],
       }),
 
@@ -2425,18 +2521,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un cas particulier célèbre utilisé sur Internet pour masquer les spoilers est `ROT13` ($k = 13$) : comme $13 + 13 = 26 \\equiv 0 \\pmod{26}$, `ROT13` est **involutif** (chiffrer et déchiffrer sont la même opération) !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Avec le codage `A`=0, `B`=1, …, `Z`=25 et le chiffre de César de décalage $k = 5$, en quelle lettre est chiffrée la lettre `Y` (rang $24$) ?',
-              options: [
-                '`C` (rang $2$)',
-                '`D` (rang $3$)',
-                '`E` (rang $4$)',
-                '`T` (rang $19$)',
-              ],
-              correctAnswerIndex: 1,
+                'Avec `A`=0, `B`=1, …, `Z`=25 et le chiffre de César de décalage $k = 6$, la lettre `X` (rang $23$) devient ___.',
+              options: ['`C` (rang $2$)', '`E` (rang $4$)', '`R` (rang $17$)', '`D` (rang $3$)'],
+              correctAnswerIndex: 3,
               explanation:
-                'On calcule $(24 + 5) \\bmod 26 = 29 \\bmod 26 = 3$. Comme `A`=0, `B`=1, `C`=2, `D`=3, la lettre chiffrée est `D`.',
+                '$23 + 6 = 29$ et $29 \\bmod 26 = 3$ : c’est la lettre `D`.',
             },
           },
           {
@@ -2492,18 +2583,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention : le paramètre $b$ peut prendre **n’importe quelle** des $26$ valeurs de $0$ à $25$ (y compris $b = 0$ ou $b$ pair) ; seule la pente $a$ subit la contrainte $\\operatorname{pgcd}(a, 26) = 1$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les fonctions affines suivantes sur $\\mathbb{Z}/26\\mathbb{Z}$, laquelle définit un chiffrement **valide (bijectif)** ?',
-              options: [
-                '$y \\equiv 4x + 7 \\pmod{26}$',
-                '$y \\equiv 13x + 5 \\pmod{26}$',
-                '$y \\equiv 11x + 6 \\pmod{26}$',
-                '$y \\equiv 6x + 1 \\pmod{26}$',
-              ],
-              correctAnswerIndex: 2,
+                'La fonction $y \\equiv 11x + 6 \\pmod{26}$ définit un chiffrement affine valide.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Il faut $\\operatorname{pgcd}(a, 26) = 1$. Or $\\operatorname{pgcd}(4, 26) = 2$, $\\operatorname{pgcd}(13, 26) = 13$ et $\\operatorname{pgcd}(6, 26) = 2$. Seule $a = 11$ vérifie $\\operatorname{pgcd}(11, 26) = 1$ (la valeur paire $b = 6$ ne pose aucun problème).',
+                '$\\operatorname{pgcd}(11, 26) = 1$ : $11$ est inversible modulo $26$, donc on peut déchiffrer. Avec un coefficient pair ou égal à $13$, plusieurs lettres auraient le même code.',
             },
           },
           {
@@ -2564,18 +2650,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'RSA permet aussi la **signature électronique** en inversant les rôles : Alice signe un condensat $H$ en calculant $S = H^d \\bmod n$ (avec sa clé privée), et n’importe qui vérifie $S^e \\equiv H \\pmod n$ avec sa clé publique !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch3_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans un mini-système RSA avec $p = 7$, $q = 11$ et exposant public $e = 13$, quelles sont les valeurs de $n$, $\\varphi(n)$ et de la clé privée $d$ ?',
-              options: [
-                '$n = 77$, $\\varphi(n) = 60$, $d = 37$',
-                '$n = 77$, $\\varphi(n) = 76$, $d = 37$',
-                '$n = 77$, $\\varphi(n) = 60$, $d = 13$',
-                '$n = 77$, $\\varphi(n) = 60$, $d = 7$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans un mini-système RSA avec $p = 5$ et $q = 13$, on obtient $\\varphi(n) =$ ___.',
+              options: ['$65$', '$64$', '$18$', '$48$'],
+              correctAnswerIndex: 3,
               explanation:
-                '$n = 7 \\times 11 = 77$ et $\\varphi(n) = (7 - 1)(11 - 1) = 6 \\times 10 = 60$. On cherche $d$ tel que $13d \\equiv 1 \\pmod{60}$. Or $13 \\times 37 = 481 = 8 \\times 60 + 1 \\equiv 1 \\pmod{60}$ (par Euclide : $60 = 13(4) + 8$, $13 = 8(1) + 5$, $8 = 5(1) + 3$, $5 = 3(1) + 2$, $3 = 2(1) + 1 \\implies -23 \\equiv 37 \\pmod{60}$).',
+                '$n = 5 \\times 13 = 65$ et $\\varphi(n) = (5 - 1)(13 - 1) = 4 \\times 12 = 48$.',
             },
           },
           {
@@ -2612,6 +2693,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Dès que $p$ et $q$ sont connus, le calcul de $\\varphi(n) = (p - 1)(q - 1)$ est instantané, et l’algorithme d’Euclide étendu fournit en quelques millisecondes l’inverse modulaire $d = e^{-1} \\bmod \\varphi(n)$, qui permet de déchiffrer tous les messages !',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : chiffrements',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'César de décalage $k$', right: '$y \\equiv x + k \\pmod{26}$' },
+                { left: 'Chiffrement affine', right: '$y \\equiv ax + b$, avec $a$ premier avec $26$' },
+                { left: 'Clé publique RSA', right: '$(n, e)$, connue de tous' },
+                { left: 'Clé privée RSA', right: '$d$, l’inverse de $e$ modulo $\\varphi(n)$' },
+              ],
+              explanation:
+                'Celui qui sait factoriser $n = pq$ peut calculer $\\varphi(n)$, puis $d$ : la sécurité de RSA repose sur la difficulté de cette factorisation.',
             },
           },
         ],
@@ -2702,18 +2805,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour calculer $i^n$ instantanément, regarde uniquement les deux derniers chiffres de $n$ (critère de divisibilité par $4$) : pour $i^{1975}$, comme $75 = 4 \\times 18 + 3$, on obtient $i^3 = -i$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la forme algébrique de $z = (2 - 3i)^2 + i^{2027}$ ?',
-              options: [
-                '$-5 - 13i$',
-                '$-5 - 11i$',
-                '$13 - 13i$',
-                '$4 - 13i$',
-              ],
-              correctAnswerIndex: 0,
+                'La forme algébrique de $z = (1 + 2i)^2 + i^{102}$ est ___.',
+              options: ['$-2 + 4i$', '$4 + 4i$', '$-4 + 4i$', '$-3 + 5i$'],
+              correctAnswerIndex: 2,
               explanation:
-                '$(2 - 3i)^2 = 4 - 12i + 9i^2 = 4 - 9 - 12i = -5 - 12i$. Comme $2027 = 4 \\times 506 + 3$, $i^{2027} = i^3 = -i$. D’où $z = -5 - 12i - i = -5 - 13i$.',
+                '$(1 + 2i)^2 = 1 + 4i - 4 = -3 + 4i$. Comme $102 = 4 \\times 25 + 2$, $i^{102} = i^2 = -1$. Donc $z = -4 + 4i$.',
             },
           },
           {
@@ -2775,18 +2873,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le triplet pythagoricien $(3, 4, 5)$ : $|3 + 4i| = 5$, $|5 + 12i| = 13$, $|1 + i| = \\sqrt{2}$, $|1 + i\\sqrt{3}| = 2$. Tu gagneras de précieuses minutes en examen !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est le module du nombre complexe $Z = \\frac{(3 - 4i)^2}{(1 + i\\sqrt{3})^3}$ ?',
-              options: [
-                '$\\frac{25}{8}$',
-                '$\\frac{5}{2}$',
-                '$\\frac{25}{4}$',
-                '$\\frac{7}{8}$',
-              ],
-              correctAnswerIndex: 0,
+                'Le module de $Z = \\frac{(6 - 8i)^2}{(1 + i)^2}$ est ___.',
+              options: ['$5$', '$50$', '$100$', '$25$'],
+              correctAnswerIndex: 1,
               explanation:
-                'On utilise les propriétés du module : $|3 - 4i| = \\sqrt{3^2 + (-4)^2} = 5$ et $|1 + i\\sqrt{3}| = \\sqrt{1 + 3} = 2$. Donc $|Z| = \\frac{|3 - 4i|^2}{|1 + i\\sqrt{3}|^3} = \\frac{5^2}{2^3} = \\frac{25}{8}$.',
+                '$|6 - 8i| = \\sqrt{36 + 64} = 10$ et $|1 + i| = \\sqrt{2}$. Donc $|Z| = \\frac{10^2}{(\\sqrt{2})^2} = \\frac{100}{2} = 50$.',
             },
           },
           {
@@ -2886,18 +2979,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Mémorise les 4 axes cardinaux en exponentielle : $1 = e^{i0}$, $i = e^{i\\pi/2}$, $-1 = e^{i\\pi}$, $-i = e^{-i\\pi/2}$. Cela permet de corriger instantanément tout facteur $\\pm 1$ ou $\\pm i$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la forme exponentielle correcte (avec module positif et argument principal dans $]-\\pi, \\pi]$) de $z = -3 e^{i\\pi/4}$ ?',
-              options: [
-                '$3 e^{-i\\pi/4}$',
-                '$3 e^{-3i\\pi/4}$',
-                '$3 e^{3i\\pi/4}$',
-                '$-3 e^{i 5\\pi/4}$',
-              ],
+                'Le nombre $z = -3 e^{i\\pi/4}$ a pour argument $\\frac{\\pi}{4}$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'On écrit $-3 e^{i\\pi/4} = 3 \\cdot e^{i\\pi} \\cdot e^{i\\pi/4} = 3 e^{i 5\\pi/4}$. Pour ramener l’argument dans $]-\\pi, \\pi]$, on retranche $2\\pi$ : $\\frac{5\\pi}{4} - 2\\pi = -\\frac{3\\pi}{4}$, donc $z = 3 e^{-3i\\pi/4}$.',
+                'Un module est toujours positif : $-3 = 3 e^{i\\pi}$, donc $z = 3 e^{i 5\\pi/4} = 3 e^{-3i\\pi/4}$. Son argument principal est $-\\frac{3\\pi}{4}$.',
             },
           },
           {
@@ -2973,6 +3061,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Calculons $Z = \\frac{z_C - z_A}{z_B - z_A} = \\frac{-2 + 2i}{2 + 2i} = \\frac{-1 + i}{1 + i} = \\frac{(-1 + i)(1 - i)}{2} = \\frac{2i}{2} = i = e^{i\\pi/2}$. Comme $|Z| = 1$ ($AC = AB$) et $\\arg(Z) = \\frac{\\pi}{2}$ ($(AB) \\perp (AC)$), le triangle $ABC$ est rectangle et isocèle en $A$.',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : formes d’un nombre complexe',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque nombre à sa forme exponentielle.',
+              pairs: [
+                { left: '$1 + i$', right: '$\\sqrt{2}\\, e^{i\\pi/4}$' },
+                { left: '$-2$', right: '$2 e^{i\\pi}$' },
+                { left: '$3i$', right: '$3 e^{i\\pi/2}$' },
+                { left: '$1 - i\\sqrt{3}$', right: '$2 e^{-i\\pi/3}$' },
+              ],
+              explanation:
+                'On calcule d’abord le module, puis on place le point dans le plan pour trouver l’argument.',
+            },
+          },
         ],
       }),
 
@@ -3043,18 +3153,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un réel positif $(r e^{i\\theta})^n$ est réel ssi $n\\theta \\equiv 0 \\pmod{\\pi}$, et imaginaire pur ssi $n\\theta \\equiv \\frac{\\pi}{2} \\pmod{\\pi}$.',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur de $Z = (\\sqrt{3} + i)^9$ ?',
-              options: [
-                '$512i$',
-                '$-512i$',
-                '$512$',
-                '$-512$',
-              ],
-              correctAnswerIndex: 1,
+                'On a $1 + i = \\sqrt{2}\\, e^{i\\pi/4}$. La formule de Moivre donne $(1 + i)^{10} =$ ___.',
+              options: ['$-32i$', '$32$', '$32i$', '$-32$'],
+              correctAnswerIndex: 2,
               explanation:
-                '$\\sqrt{3} + i = 2\\left(\\frac{\\sqrt{3}}{2} + \\frac{1}{2}i\\right) = 2 e^{i\\pi/6}$. Par la formule de Moivre, $Z = 2^9 e^{i \\cdot 9\\pi/6} = 512 e^{i 3\\pi/2} = 512(-i) = -512i$.',
+                'Module : $(\\sqrt{2})^{10} = 2^5 = 32$. Argument : $\\frac{10\\pi}{4} = \\frac{5\\pi}{2}$, égal à $\\frac{\\pi}{2}$ à $2\\pi$ près. Donc $(1 + i)^{10} = 32i$.',
             },
           },
           {
@@ -3115,18 +3220,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour retrouver les formules trigonométriques d’addition $\\cos(a+b)$ et $\\sin(a+b)$, écris simplement $e^{i(a+b)} = e^{ia} e^{ib}$ et développe $(\\cos a + i\\sin a)(\\cos b + i\\sin b)$ : fini le par-cœur fragile !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quoi est égale l’expression $E = \\frac{e^{i 3\\theta} - e^{-i 3\\theta}}{2}$ (attention au dénominateur !) ?',
-              options: [
-                '$\\sin(3\\theta)$',
-                '$\\cos(3\\theta)$',
-                '$i\\sin(3\\theta)$',
-                '$-i\\sin(3\\theta)$',
-              ],
-              correctAnswerIndex: 2,
+                'L’expression $\\frac{e^{5i\\theta} + e^{-5i\\theta}}{2}$ est égale à ___.',
+              options: ['$\\sin(5\\theta)$', '$2\\cos(5\\theta)$', '$i\\sin(5\\theta)$', '$\\cos(5\\theta)$'],
+              correctAnswerIndex: 3,
               explanation:
-                'D’après Euler, $e^{i3\\theta} - e^{-i3\\theta} = 2i\\sin(3\\theta)$. En divisant par $2$ (et non par $2i$), il reste $i\\sin(3\\theta)$.',
+                'C’est la formule d’Euler pour le cosinus, avec l’angle $5\\theta$. Le sinus s’obtient avec un signe moins et un dénominateur $2i$.',
             },
           },
           {
@@ -3188,13 +3288,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais de traiter séparément le cas $q = 1$ (ici $\\theta \\equiv 0 \\pmod{2\\pi}$), sinon tu divises par $\\sin(0) = 0$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p2_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'En utilisant $Z = \\sum_{k=0}^{4} e^{ik \\cdot 2\\pi/5}$, que vaut la somme $\\sum_{k=0}^{4} \\cos\\!\\left(\\frac{2k\\pi}{5}\\right)$ ?',
-              options: ['$1$', '$0$', '$-1$', '$5$'],
-              correctAnswerIndex: 1,
+                'La somme $\\sum_{k=0}^{4} \\cos\\left(\\frac{2k\\pi}{5}\\right)$ est nulle.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La raison est $q = e^{i 2\\pi/5} \\neq 1$, et $q^5 = e^{i 2\\pi} = 1$. Donc $Z = \\frac{1 - q^5}{1 - q} = \\frac{1 - 1}{1 - q} = 0$. Sa partie réelle $\\sum_{k=0}^4 \\cos(2k\\pi/5)$ vaut donc exactement $0$ !',
+                'C’est la partie réelle de $1 + q + q^2 + q^3 + q^4$ avec $q = e^{2i\\pi/5} \\neq 1$ et $q^5 = 1$. Cette somme vaut $\\frac{1 - q^5}{1 - q} = 0$.',
             },
           },
           {
@@ -3231,6 +3331,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Comme $q = 2$ est pair, $f$ est paire : seules des fonctions $\\cos$ apparaissent (A est éliminée). Calcul : $\\cos\\theta\\sin^2\\theta = \\cos\\theta \\cdot \\frac{1 - \\cos(2\\theta)}{2} = \\frac{1}{2}\\cos\\theta - \\frac{1}{2}\\cos\\theta\\cos(2\\theta) = \\frac{1}{2}\\cos\\theta - \\frac{1}{4}(\\cos(3\\theta) + \\cos\\theta) = \\frac{1}{4}\\cos\\theta - \\frac{1}{4}\\cos(3\\theta)$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : Moivre, Euler et linéarisation',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque expression à son égalité.',
+              pairs: [
+                { left: '$(\\cos\\theta + i\\sin\\theta)^n$', right: '$\\cos(n\\theta) + i\\sin(n\\theta)$' },
+                { left: '$e^{i\\theta} - e^{-i\\theta}$', right: '$2i\\sin\\theta$' },
+                { left: '$\\cos^2\\theta$', right: '$\\frac{1 + \\cos(2\\theta)}{2}$' },
+                { left: '$\\sin^2\\theta$', right: '$\\frac{1 - \\cos(2\\theta)}{2}$' },
+              ],
+              explanation:
+                'Moivre sert à passer de $\\cos(n\\theta)$ aux puissances ; Euler sert à linéariser, c’est-à-dire à faire le chemin inverse.',
             },
           },
         ],
@@ -3304,18 +3426,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les triplets pythagoriciens $(3, 4, 5)$, $(5, 12, 13)$, $(8, 15, 17)$ apparaissent très souvent dans les discriminants complexes pour que $\\sqrt{A^2 + B^2}$ tombe juste !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelles sont les deux racines carrées complexes de $Z = 8 - 6i$ ?',
-              options: [
-                '$3 + i$ et $-3 - i$',
-                '$3 - i$ et $-3 + i$',
-                '$1 - 3i$ et $-1 + 3i$',
-                '$4 - 3i$ et $-4 + 3i$',
-              ],
-              correctAnswerIndex: 1,
+                'Les racines carrées complexes de $Z = 5 + 12i$ sont ___.',
+              options: ['$3 + 2i$ et $-3 - 2i$', '$3 - 2i$ et $-3 + 2i$', '$2 + 3i$ et $-2 - 3i$', '$4 + 3i$ et $-4 - 3i$'],
+              correctAnswerIndex: 0,
               explanation:
-                '$|Z| = \\sqrt{8^2 + (-6)^2} = 10$. On résout $x^2 - y^2 = 8$ et $x^2 + y^2 = 10$, soit $x^2 = 9 \\implies x = \\pm 3$ et $y^2 = 1 \\implies y = \\pm 1$. Comme $2xy = -6 < 0$, $x$ et $y$ sont de signes contraires : $\\pm(3 - i)$. Vérification : $(3 - i)^2 = 9 - 6i - 1 = 8 - 6i$.',
+                '$|Z| = 13$ ; $x^2 - y^2 = 5$ et $x^2 + y^2 = 13$ donnent $x^2 = 9$ et $y^2 = 4$. Comme $2xy = 12 > 0$, $x$ et $y$ ont le même signe.',
             },
           },
           {
@@ -3376,13 +3493,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En physique et génie électrique, les trois phases du courant triphasé équilibré sont déphasées de $\\frac{2\\pi}{3}$ ($1, j, j^2$) : la relation $1 + j + j^2 = 0$ signifie exactement que la somme des trois courants instantanés est nulle sur le fil neutre !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Soit $j = e^{2i\\pi/3}$. Que vaut l’expression $(1 + j)^{2024}$ ?",
-              options: ["$1$","$-1$","$j$","$-j^2$"],
+                'Soit $j = e^{2i\\pi/3}$. On a $j^{100} =$ ___.',
+              options: ['$1$', '$j^2$', '$j$', '$-j$'],
               correctAnswerIndex: 2,
               explanation:
-                "$1 + j + j^2 = 0$ donne $1 + j = -j^2$. Donc $(1 + j)^{2024} = (-1)^{2024} j^{4048} = j^{4048}$. Or $4048 = 3 \\times 1349 + 1$, donc $j^{4048} = (j^3)^{1349} \\times j = j$.",
+                '$j^3 = 1$ et $100 = 3 \\times 33 + 1$, donc $j^{100} = (j^3)^{33} \\times j = j$.',
             },
           },
           {
@@ -3524,18 +3641,13 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un polynôme $P(z)$ à coefficients **réels** admet une racine complexe $z_0$, alors son conjugué $\\overline{z_0}$ est automatiquement racine de $P$, ce qui permet de factoriser par le trinôme réel $(z - z_0)(z - \\overline{z_0}) = z^2 - 2\\operatorname{Re}(z_0)z + |z_0|^2$ !',
             exercise: {
               id: 'lmd_entd_l1_algebre_ch4_p3_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Combien de solutions complexes possède l’équation $\\left(\\frac{z - 1}{z + 1}\\right)^4 = 1$ ?',
-              options: [
-                '$4$ solutions : $0, i, -i, 1$',
-                '$3$ solutions : $0, i, -i$',
-                '$2$ solutions : $i$ et $-i$',
-                'Aucune solution dans $\\mathbb{C}$',
-              ],
-              correctAnswerIndex: 1,
+                'L’équation $\\left(\\frac{z - 1}{z + 1}\\right)^4 = 1$ possède seulement $3$ solutions complexes.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Posons $u = \\frac{z - 1}{z + 1}$ ($z \\neq -1$). L’équation $u^4 = 1$ donne $u \\in \\{1, i, -1, -i\\}$. Le cas $u = 1$ donne $z - 1 = z + 1$ (impossible !). Pour $u = -1$ : $z - 1 = -z - 1 \\implies z = 0$. Pour $u = i$ : $z = \\frac{1 + i}{1 - i} = i$. Pour $u = -i$ : $z = -i$. Il y a donc exactement $3$ solutions : $0, i, -i$.',
+                'On pose $u = \\frac{z - 1}{z + 1}$ : $u$ peut valoir $1$, $i$, $-1$ ou $-i$. Mais $u = 1$ donne $z - 1 = z + 1$, impossible. Il reste $3$ solutions : $0$, $i$ et $-i$.',
             },
           },
           {
@@ -3574,6 +3686,28 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Ici $a = i = e^{i\\pi/2} \\neq 1$, avec $|a| = 1$ et $\\arg(a) = \\frac{\\pi}{2}$ : c’est donc une rotation d’angle $\\frac{\\pi}{2}$. Son centre est l’unique point fixe $\\omega = \\frac{b}{1 - a} = \\frac{1 - i}{1 - i} = 1$.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : nombres complexes et géométrie',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algebre_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque transformation $z\' = az + b$ à sa nature.',
+              pairs: [
+                { left: '$z\' = z + 2i$', right: 'translation' },
+                { left: '$z\' = 3z$', right: 'homothétie de centre $O$ et de rapport $3$' },
+                { left: '$z\' = iz$', right: 'rotation de centre $O$ et d’angle $\\frac{\\pi}{2}$' },
+                { left: '$z\' = -z$', right: 'rotation de centre $O$ et d’angle $\\pi$' },
+              ],
+              explanation:
+                'Si $a = 1$, c’est une translation. Si $|a| = 1$ avec $a \\neq 1$, c’est une rotation d’angle $\\arg(a)$. Si $a$ est réel, différent de $0$ et de $1$, c’est une homothétie.',
             },
           },
         ],

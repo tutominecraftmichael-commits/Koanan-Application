@@ -81,18 +81,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Repère d’examen : « prix du cacao » = microéconomie ; « niveau général des prix / inflation » = macroéconomie !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle thématique relève spécifiquement du champ d’étude de la MACROÉCONOMIE plutôt que de la microéconomie ?',
-              options: [
-                'La maximisation de l’utilité d’un étudiant entre repas et forfaits data',
-                'Le calcul du coût marginal d’une boulangerie artisanale',
-                'L’analyse des causes de l’inflation, du chômage national et de la croissance du PIB',
-                'La tarification d’un monopole sur le marché des logiciels comptables',
-              ],
-              correctAnswerIndex: 2,
+                'L’inflation d’un pays s’étudie en ___ ; le prix fixé par un boulanger, en microéconomie.',
+              options: ['macroéconomie', 'comptabilité', 'marketing', 'démographie'],
+              correctAnswerIndex: 0,
               explanation:
-                'La macroéconomie étudie les grands agrégats nationaux (PIB, inflation, chômage, politiques budgétaire et monétaire) et leurs interactions globales.',
+                'La macroéconomie regarde le pays entier : PIB, inflation, chômage. La microéconomie regarde les choix d’un ménage ou d’une entreprise.',
             },
           },
           {
@@ -142,18 +137,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Repère immédiatement les verbes normatifs en QCM : « devrait », « il faut », « juste », « préférable », « injuste ».',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces propositions relève de l’analyse macroéconomique NORMATIVE ?',
-              options: [
-                'Une augmentation des dépenses publiques financée par emprunt tend à accroître la demande globale à court terme',
-                'Le taux d’inflation mesure la variation relative de l’indice des prix à la consommation',
-                'Le gouvernement devrait consacrer au moins 20 % du budget national aux infrastructures numériques et à l’éducation',
-                'En économie ouverte, la hausse des importations réduit la valeur du multiplicateur keynésien',
-              ],
-              correctAnswerIndex: 2,
+                '« L’État devrait augmenter les bourses » est une proposition normative.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’énoncé contenant « devrait » formule une prescription politique fondée sur des choix de valeurs prioritaires : c’est une proposition normative.',
+                'Le mot « devrait » donne un avis sur ce qu’il faut faire. Une proposition **positive** décrit les faits et peut être vérifiée.',
             },
           },
           {
@@ -276,18 +266,35 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas « récession » (baisse du PIB réel, croissance négative) et « ralentissement » (croissance toujours positive, ex. passant de +6 % à +3 %).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment qualifie-t-on une politique économique qui augmente les dépenses publiques et baisse les taux d’intérêt pendant une récession, puis freine l’activité en période de surchauffe ?',
-              options: [
-                'Une politique procyclique',
-                'Une politique contracyclique (de stabilisation conjoncturelle)',
-                'Une politique autarcique',
-                'Une politique de planification intégrale',
-              ],
-              correctAnswerIndex: 1,
+                'Augmenter les dépenses publiques pendant une récession est une politique ___.',
+              options: ['procyclique', 'neutre', 'autarcique', 'contracyclique'],
+              correctAnswerIndex: 3,
               explanation:
-                'Une politique contracyclique compense les creux (relance en récession) et modère les pics (freinage en surchauffe) afin d’atténuer l’amplitude des cycles.',
+                'Elle va **contre** le cycle : elle soutient l’activité quand elle est faible, et la freine quand elle s’emballe.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Agrégats globaux',
+            stepTitle: 'Retenir : carré magique de Kaldor',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque indicateur au but visé.',
+              pairs: [
+                { left: 'Croissance du PIB', right: 'produire davantage' },
+                { left: 'Taux de chômage', right: 'assurer le plein emploi' },
+                { left: 'Taux d’inflation', right: 'garder des prix stables' },
+                { left: 'Solde extérieur', right: 'équilibrer les échanges avec l’étranger' },
+              ],
+              explanation:
+                'On parle de carré « magique » car les quatre buts sont très difficiles à atteindre en même temps.',
             },
           },
         ],
@@ -354,18 +361,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : une filiale d’une multinationale étrangère installée durablement à Abidjan appartient aux SNF résidentes (pas au Reste du Monde !).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'À quel secteur institutionnel appartient une association caritative locale financée par les cotisations volontaires et dons des ménages ?',
-              options: [
-                'Aux Administrations Publiques (APu)',
-                'Aux Sociétés Financières (SF)',
-                'Aux Institutions Sans But Lucratif au Service des Ménages (ISBLSM)',
-                'Aux Sociétés Non Financières (SNF)',
-              ],
-              correctAnswerIndex: 2,
+                'Une banque appartient au secteur des sociétés non financières.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Contrairement aux APu financées par prélèvements obligatoires (impôts), les ISBLSM fournissent des services non marchands financés par des contributions volontaires.',
+                'Une banque ou une assurance est une **société financière**. Une société non financière vend des biens ou des services ordinaires.',
             },
           },
           {
@@ -430,18 +432,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la représentation graphique d’un circuit économique entre ménages et entreprises, pourquoi deux flèches de sens opposés relient-elles généralement ces deux agents pour une même opération ?',
-              options: [
-                'Parce que les entreprises et les ménages se font des dons gratuits mutuels',
-                'Parce qu’un flux réel (biens, services ou force de travail) va dans un sens et sa contrepartie monétaire (paiement ou salaire) circule en sens inverse',
-                'Parce que la moitié des opérations se fait en euros et l’autre moitié en FCFA',
-                'Parce que les flux s’annulent toujours pour donner une production nulle',
-              ],
-              correctAnswerIndex: 1,
+                'Quand un ménage reçoit un salaire, il s’agit d’un flux ___.',
+              options: ['réel', 'physique', 'gratuit', 'monétaire'],
+              correctAnswerIndex: 3,
               explanation:
-                'En économie monétaire, toute cession réelle (travail fourni, marchandise livrée) est compensée par un flux monétaire de sens opposé (salaire versé, prix payé).',
+                'Le travail fourni est le flux **réel**. Le salaire versé en échange est le flux **monétaire**, qui circule en sens inverse.',
             },
           },
           {
@@ -523,18 +520,35 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la magnifique identité $(S - I) + (T - G) = X - M$ : elle relie d’un seul trait l’épargne privée, le budget de l’État et la balance extérieure !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie ouverte où l’épargne privée vaut $S = 1\\,200$, l’investissement $I = 1\\,000$, les impôts $T = 800$ et les dépenses publiques $G = 1\\,100$, que vaut le solde extérieur $(X - M)$ ?',
-              options: [
-                '$+500$ (excédent)',
-                '$-100$ (déficit extérieur)',
-                '$+100$ (excédent)',
-                '$-500$ (déficit extérieur)',
-              ],
+                'Avec $S = 900$, $I = 700$, $T = 500$ et $G = 600$, le solde extérieur $X - M$ vaut ___.',
+              options: ['−100', '100', '300', '1 700'],
               correctAnswerIndex: 1,
               explanation:
-                '$(S - I) + (T - G) = (1\\,200 - 1\\,000) + (800 - 1\\,100) = +200 - 300 = -100 = X - M$. Le déficit public (−300) dépasse l’excédent privé (+200), créant un besoin de financement externe de 100.',
+                '$X - M = (S - I) + (T - G) = 200 + (-100) = 100$. L’excédent privé dépasse le déficit public : le pays a un **excédent** extérieur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Comptabilité nationale',
+            stepTitle: 'Retenir : opérations et marchés',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple au terme qui convient.',
+              pairs: [
+                { left: 'Acheter du pain', right: 'opération sur biens et services' },
+                { left: 'Payer un impôt', right: 'opération de répartition' },
+                { left: 'Obtenir un prêt', right: 'opération financière' },
+                { left: 'Vendre des actions', right: 'marché des capitaux' },
+              ],
+              explanation:
+                'La répartition partage les revenus (salaires, impôts). Les opérations financières font passer l’argent de ceux qui en ont trop à ceux qui en manquent.',
             },
           },
         ],
@@ -599,18 +613,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple classique : un ordinateur acheté par un étudiant pour ses loisirs = $CF$ ; le même ordinateur acheté par une entreprise pour 4 ans = $FBCF$ ; des puces achetées pour assembler l’ordinateur = $CI$ !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une agence web achète de l’électricité pour faire tourner ses bureaux et un logiciel de comptabilité utilisable pendant 5 ans. Comment classe-t-on ces deux achats en comptabilité nationale ?',
-              options: [
-                'Électricité = Consommation Intermédiaire ($CI$) ; Logiciel durable = Formation Brute de Capital Fixe ($FBCF$)',
-                'Les deux sont des Consommations Finales ($CF$)',
-                'Électricité = $FBCF$ ; Logiciel = Exportation ($X$)',
-                'Les deux sont des Variations de Stocks ($\\Delta S$)',
-              ],
-              correctAnswerIndex: 0,
+                'Pour un restaurant, l’huile de cuisson utilisée est une consommation ___.',
+              options: ['finale', 'intermédiaire', 'collective', 'fixe'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’électricité est détruite immédiatement au cours de la production ($CI$), alors qu’un logiciel utilisé durablement sur plusieurs exercices est un investissement immatériel ($FBCF$).',
+                'Elle disparaît dans la production. Le four, qui sert plusieurs années, entre dans la **FBCF**.',
             },
           },
           {
@@ -630,18 +639,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Cette distinction tombe très régulièrement en QCM de comptabilité nationale : garde en tête « FBCF ménages = Logement uniquement ».',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lequel de ces achats effectués par un ménage salarié est comptabilisé en Formation Brute de Capital Fixe ($FBCF$) en comptabilité nationale ?',
-              options: [
-                'L’achat d’un smartphone haut de gamme',
-                'L’achat d’un appartement neuf pour y habiter',
-                'L’achat d’une voiture de tourisme personnelle',
-                'L’achat d’actions cotées à la BRVM',
-              ],
+                'Quand un ménage achète une voiture, la comptabilité nationale compte un investissement (FBCF).',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'En comptabilité nationale, la FBCF des ménages se limite à l’acquisition de logements (les biens durables courants sont de la CF, et les actions sont des placements financiers hors FBCF).',
+                'C’est de la **consommation finale**. Pour un ménage, seul l’achat d’un logement neuf compte en FBCF.',
             },
           },
           {
@@ -693,18 +697,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pourquoi soustrait-on $M$ dans $Y = C + I + X - M$ ? Si un ménage achète un iPhone importé de 500 000 FCFA, $C$ augmente de $+500\\,000$ et $M$ de $+500\\,000$ : l’effet net sur le PIB local $Y$ est bien $0$ !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch1_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie ouverte : $C = 6\\,500$, $FBCF = 2\\,100$, $\\Delta S = -100$, $X = 1\\,900$ et $M = 2\\,400$. Quelle est la valeur de la production finale $Y$ ?',
-              options: [
-                '9 000',
-                '8 200',
-                '8 000',
-                '10 400',
-              ],
-              correctAnswerIndex: 2,
+                'Avec $C = 4\\,200$, $I = 1\\,300$, $X = 900$ et $M = 1\\,100$, la production $Y$ vaut ___.',
+              options: ['5 700', '5 300', '7 500', '5 500'],
+              correctAnswerIndex: 1,
               explanation:
-                '$I = 2\\,100 - 100 = 2\\,000$ ; solde externe $= 1\\,900 - 2\\,400 = -500$. Donc $Y = 6\\,500 + 2\\,000 - 500 = 8\\,000$.',
+                '$Y = C + I + X - M = 4\\,200 + 1\\,300 + 900 - 1\\,100 = 5\\,300$.',
             },
           },
           {
@@ -763,6 +762,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Ressources $= Y + M = 19\\,000$. Emplois $= 11\\,500 + 3\\,800 + 3\\,900 + \\Delta S = 19\\,200 + \\Delta S$. Donc $\\Delta S = 19\\,000 - 19\\,200 = -200$ Mds FCFA (déstockage).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: '5 emplois',
+            stepTitle: 'Retenir : équilibre emplois-ressources',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à sa conséquence.',
+              pairs: [
+                { left: 'On vend plus que l’on ne produit.', right: 'les stocks diminuent' },
+                { left: 'On produit plus que l’on ne vend.', right: 'les stocks augmentent' },
+                { left: 'Le pays dépense plus qu’il ne produit.', right: 'déficit extérieur' },
+                { left: 'Le pays dépense moins qu’il ne produit.', right: 'excédent extérieur' },
+              ],
+              explanation:
+                'L’égalité $Y + M = C + FBCF + \\Delta S + X$ est toujours vraie : la variation de stocks la fait tomber juste.',
             },
           },
         ],
@@ -846,18 +867,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : la vente d’une maison construite il y a 10 ans n’entre PAS dans le PIB de cette année, MAIS la commission perçue par l’agent immobilier aujourd’hui Y ENTRE car c’est un service nouveau !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces transactions est INCLUSE dans le calcul du PIB de l’année en cours ?',
-              options: [
-                'La revente entre particuliers d’un ordinateur portable acheté il y a trois ans',
-                'L’achat sur la BRVM de 100 actions d’une banque cotée',
-                'La rémunération facturée cette année par une start-up ivoirienne pour développer une application mobile',
-                'Le versement d’une bourse universitaire par l’État à un étudiant',
-              ],
-              correctAnswerIndex: 2,
+                'La vente d’une voiture d’occasion entre deux particuliers augmente le PIB du montant de la voiture.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le développement d’une nouvelle application est une création de service final au cours de l’année ; biens d’occasion, achats d’actions et transferts sont exclus du PIB.',
+                'La voiture a déjà été comptée l’année où elle a été **fabriquée**. Le PIB mesure seulement la production nouvelle.',
             },
           },
           {
@@ -880,13 +896,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour calculer la contribution d’une filière entière au PIB, additionne les Valeurs Ajoutées de chaque maillon (ou prends directement la valeur finale vendue aux ménages).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une filière comprend une scierie (ventes = 200, CI = 0), un menuisier (ventes = 550, CI = 200) et un distributeur (ventes = 750, CI = 550). Hors taxes, quelle est la contribution totale de cette filière au PIB ?',
-              options: ['1 500', '750', '550', '950'],
-              correctAnswerIndex: 1,
+                'Un agriculteur vend son blé 80. Le meunier vend la farine 130. Le boulanger vend le pain 210. Sans autres achats, la filière ajoute ___ au PIB.',
+              options: ['420', '130', '340', '210'],
+              correctAnswerIndex: 3,
               explanation:
-                '$VA_1 = 200$, $VA_2 = 550 - 200 = 350$, $VA_3 = 750 - 550 = 200$. Somme des VA $= 200 + 350 + 200 = 750$ (= valeur du produit final vendu au consommateur).',
+                'Valeurs ajoutées : 80 + 50 + 80 = **210**, soit la valeur du pain. Additionner toutes les ventes compterait plusieurs fois le blé.',
             },
           },
           {
@@ -967,18 +983,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas $PNB < PIB$ (rapatriement net de profits/intérêts vers l’étranger) avec un déficit commercial ($X < M$) : ce sont deux postes distincts de la balance des paiements !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans un pays où le PIB vaut 40 000 Mds FCFA, les revenus primaires reçus du RDM valent 900 Mds FCFA et les revenus primaires versés au RDM valent 2 700 Mds FCFA, que vaut le PNB ?',
-              options: [
-                '41 800 Mds FCFA',
-                '38 200 Mds FCFA',
-                '43 600 Mds FCFA',
-                '37 300 Mds FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Le PIB vaut 12 000. Le pays reçoit 300 de l’étranger et lui verse 850 de revenus. Son PNB est de ___.',
+              options: ['12 550', '13 150', '10 850', '11 450'],
+              correctAnswerIndex: 3,
               explanation:
-                '$PNB = 40\\,000 + 900 - 2\\,700 = 38\\,200$ Mds FCFA.',
+                'PNB = PIB + revenus reçus − revenus versés = 12 000 + 300 − 850 = **11 450**.',
             },
           },
           {
@@ -1011,6 +1022,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Créé en 1990 sous l’impulsion d’Amartya Sen et Mahbub ul Haq, l’IDH synthétise santé, éducation et revenu par habitant sur une échelle de 0 à 1.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Biens finaux & Territoire',
+            stepTitle: 'Retenir : trois optiques et IDH',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à ce que l’on additionne ou mesure.',
+              pairs: [
+                { left: 'Optique production', right: 'les valeurs ajoutées' },
+                { left: 'Optique dépense', right: 'consommation, investissement, solde extérieur' },
+                { left: 'Optique revenu', right: 'salaires, EBE, revenu mixte, impôts nets' },
+                { left: 'IDH', right: 'santé, éducation et niveau de vie' },
+              ],
+              explanation:
+                'Les trois optiques donnent le même PIB : ce qui est produit est vendu, puis distribué en revenus.',
             },
           },
         ],
@@ -1092,18 +1125,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Entre 2023 et 2024, les quantités produites dans un pays restent strictement identiques, mais tous les prix augmentent de 8 %. Que deviennent le PIB nominal et le PIB réel ?',
-              options: [
-                'Le PIB nominal augmente de 8 % et le PIB réel reste strictement inchangé (+0 %)',
-                'Le PIB nominal et le PIB réel augmentent tous les deux de 8 %',
-                'Le PIB réel augmente de 8 % et le PIB nominal reste inchangé',
-                'Les deux diminuent de 8 %',
-              ],
-              correctAnswerIndex: 0,
+                'Le PIB ___ utilise les prix d’une année de base, pour ne montrer que les quantités.',
+              options: ['nominal', 'courant', 'potentiel', 'réel'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le PIB nominal intègre la hausse de 8 % des prix courants, tandis que le PIB réel garde les prix constants de l’année de base et ne change donc pas quand les quantités sont fixes.',
+                'Le PIB **nominal** utilise les prix de l’année en cours : il peut monter seulement parce que les prix montent.',
             },
           },
           {
@@ -1178,18 +1206,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un pays affiche en 2024 un PIB nominal de 6 600 Mds FCFA et un déflateur du PIB égal à 120 (base 100 en 2020). Quel est son PIB réel en FCFA constants de 2020 ?',
-              options: [
-                '7 920 Mds FCFA',
-                '5 400 Mds FCFA',
-                '5 500 Mds FCFA',
-                '6 480 Mds FCFA',
-              ],
-              correctAnswerIndex: 2,
+                'Un pays a un PIB nominal de 9 200 et un déflateur de 115. Son PIB réel vaut ___.',
+              options: ['10 580', '8 000', '9 085', '7 820'],
+              correctAnswerIndex: 1,
               explanation:
-                '$PIB_{\\text{réel}} = (6\\,600 / 120) \\times 100 = 55 \\times 100 = 5\\,500$ Mds FCFA. Vérification : $(6\\,600 / 5\\,500) \\times 100 = 120$.',
+                'PIB réel = 9 200 ÷ 115 × 100 = 80 × 100 = **8 000**.',
             },
           },
           {
@@ -1241,18 +1264,35 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Entre deux années quelconques $t-1$ et $t$, le taux d’inflation vaut toujours $\\frac{I_t - I_{t-1}}{I_{t-1}} \\times 100$, JAMAIS simplement $I_t - I_{t-1}$ !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Le déflateur du PIB (base 100 en 2020) vaut 125 en 2023 et 135 en 2024. Quel est le taux d’inflation entre 2023 et 2024 ?',
-              options: [
-                '$10\\,\\%$',
-                '$7,4\\,\\%$',
-                '$35\\,\\%$',
-                '$8\\,\\%$',
-              ],
-              correctAnswerIndex: 3,
+                'Si le déflateur passe de 150 à 159, l’inflation est de 6 %.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                '$\\pi = \\frac{135 - 125}{125} \\times 100 = \\frac{10}{125} \\times 100 = 8\\,\\%$ (et non $10\\,\\%$ !).',
+                'On divise par la valeur de **départ** : (159 − 150) ÷ 150 = 6 %. L’écart de 9 points n’est pas un pourcentage.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Effet prix vs volume',
+            stepTitle: 'Retenir : croissance et prix',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à sa conclusion.',
+              pairs: [
+                { left: 'PIB nominal +6 %, prix +6 %', right: 'PIB réel stable' },
+                { left: 'PIB nominal +3 %, prix +7 %', right: 'PIB réel en baisse' },
+                { left: 'PIB nominal +9 %, prix +4 %', right: 'PIB réel en hausse' },
+                { left: 'Croissance réelle de 5 % par an', right: 'doublement en 14 ans environ' },
+              ],
+              explanation:
+                'Règle de 70 : on divise 70 par le taux de croissance. Avec 5 %, on trouve 70 ÷ 5 = 14 ans.',
             },
           },
         ],
@@ -1321,18 +1361,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En zone UEMOA, la norme communautaire vise une inflation annuelle inférieure ou égale à 3 % (IHPC — Indice Harmonisé des Prix à la Consommation).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Si le taux d’inflation annuel d’un pays passe de $+7\\,\\%$ en 2023 à $+3\\,\\%$ en 2024, comment qualifie-t-on ce phénomène ?',
-              options: [
-                'Une déflation',
-                'Une désinflation (ralentissement de la hausse des prix, qui restent toutefois en hausse)',
-                'Une hyperinflation',
-                'Une baisse du niveau général des prix de 4 %',
-              ],
+                'Quand l’inflation passe de 6 % à 2 %, les prix baissent.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Puisque l’inflation reste positive (+3 %), le niveau général des prix continue de monter, mais à un rythme ralenti : c’est exactement la désinflation.',
+                'Les prix montent encore, mais **moins vite** : c’est la désinflation. Une baisse générale des prix s’appelle la **déflation**.',
             },
           },
           {
@@ -1354,13 +1389,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un panier fixe contient 10 sacs de riz et 5 forfaits data. En 2023 (base), le riz coûte 15 000 FCFA et le forfait 10 000 FCFA. En 2024, le riz passe à 18 000 FCFA et le forfait baisse à 8 000 FCFA. Quel est l’IPC 2024 ?',
-              options: ['110', '100', '105', '120'],
+                'Un panier coûtait 40 000 FCFA l’année de base. Il coûte maintenant 46 000 FCFA. L’IPC vaut ___.',
+              options: ['115', '106', '87', '146'],
               correctAnswerIndex: 0,
               explanation:
-                'Coût 2023 $= 10(15\\,000) + 5(10\\,000) = 150\\,000 + 50\\,000 = 200\\,000$. Coût 2024 $= 10(18\\,000) + 5(8\\,000) = 180\\,000 + 40\\,000 = 220\\,000$. $IPC = (220\\,000/200\\,000)\\times 100 = 110$ (+10 %).',
+                'IPC = 46 000 ÷ 40 000 × 100 = **115** : les prix du panier ont augmenté de 15 %.',
             },
           },
           {
@@ -1438,18 +1473,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'D’où l’importance de regarder le TAUX D’EMPLOI ($E/PAT$) en complément du taux de chômage : les travailleurs découragés ne faussent pas le taux d’emploi !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch2_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie, $PAT = 2\\,000$, l’emploi vaut $E = 1\\,350$, le nombre de chômeurs vaut $U = 150$ et les inactifs en âge de travailler sont $500$. Quels sont le taux de chômage et le taux d’activité ?',
-              options: [
-                'Taux de chômage = 7,5 % ; Taux d’activité = 67,5 %',
-                'Taux de chômage = 11,1 % ; Taux d’activité = 75 %',
-                'Taux de chômage = 10 % ; Taux d’activité = 67,5 %',
-                'Taux de chômage = 10 % ; Taux d’activité = 75 %',
-              ],
-              correctAnswerIndex: 3,
+                'Un pays compte 920 personnes qui travaillent et 80 chômeurs. Son taux de chômage est de ___ %.',
+              options: ['8', '8,7', '80', '92'],
+              correctAnswerIndex: 0,
               explanation:
-                '$PA = E + U = 1\\,350 + 150 = 1\\,500$. Taux de chômage $= 150 / 1\\,500 = 10\\,\\%$. Taux d’activité $= 1\\,500 / 2\\,000 = 75\\,\\%$ (et taux d’emploi $= 1\\,350 / 2\\,000 = 67,5\\,\\%$).',
+                'Population active = 920 + 80 = 1 000. Taux = 80 ÷ 1 000 = **8 %**. On divise par les actifs, pas par ceux qui travaillent.',
             },
           },
           {
@@ -1479,6 +1509,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La coexistence durable d’emplois non pourvus et de chômeurs dont les compétences ne correspondent pas aux besoins technologiques définit exactement le chômage structurel.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Inflation / Déflation',
+            stepTitle: 'Retenir : types de chômage',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Il cherche son premier poste depuis un mois.', right: 'chômage frictionnel' },
+                { left: 'Son métier a disparu avec les machines.', right: 'chômage structurel' },
+                { left: 'L’usine manque de commandes.', right: 'chômage conjoncturel' },
+                { left: 'Elle étudie et ne cherche pas d’emploi.', right: 'personne inactive' },
+              ],
+              explanation:
+                'Pour être chômeur au sens du BIT, il faut être sans emploi, disponible et chercher vraiment un travail.',
             },
           },
         ],
@@ -1596,18 +1648,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La loi psychologique de Keynes se résume par l’encadrement strict $0 < PmC < 1$ : consommer davantage quand le revenu monte, mais toujours moins que la hausse du revenu.',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un salarié reçoit une hausse de revenu disponible mensuel de $+50\\,000$ FCFA et augmente sa consommation de $+35\\,000$ FCFA. Que valent sa $PmC$ et sa $PmS$ ?',
-              options: [
-                '$PmC = 0,30$ et $PmS = 0,70$',
-                '$PmC = 0,70$ et $PmS = 0,30$',
-                '$PmC = 1,43$ et $PmS = -0,43$',
-                '$PmC = 0,70$ et $PmS = 0,70$',
-              ],
+                'Un revenu augmente de 20 000 FCFA et la consommation augmente de 13 000 FCFA. La propension marginale à consommer est de ___.',
+              options: ['0,35', '0,65', '1,54', '0,13'],
               correctAnswerIndex: 1,
               explanation:
-                '$PmC = \\Delta C / \\Delta Y_d = 35\\,000 / 50\\,000 = 0,70 \\in ]0;1[$. L’épargne supplémentaire vaut $15\\,000$ FCFA, soit $PmS = 1 - 0,70 = 0,30$.',
+                '$PmC = 13\\,000 / 20\\,000 = 0,65$. Le reste, 0,35, est la propension marginale à épargner.',
             },
           },
           {
@@ -1625,18 +1672,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Conséquence sociale directe : une redistribution de revenus des ménages aisés (faible $PmC$) vers les ménages modestes (forte $PmC$) tend à stimuler la consommation globale !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour la fonction de consommation keynésienne $C = 0,75 Y_d + 100$, que vaut la $PMC$ lorsque $Y_d = 500$, et comment évolue-t-elle si $Y_d$ passe à $2\\,000$ ?',
-              options: [
-                '$PMC = 0,95$ à $Y_d = 500$, puis elle décroît à $0,80$ à $Y_d = 2\\,000$',
-                '$PMC = 0,75$ quel que soit le revenu',
-                '$PMC = 0,80$ à $Y_d = 500$, puis elle augmente à $0,95$ à $Y_d = 2\\,000$',
-                '$PMC = 0,25$ à $Y_d = 500$',
-              ],
+                'Avec $C = 0,7\\,Y_d + 200$, la propension moyenne à consommer diminue quand le revenu augmente.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'À $Y_d = 500$ : $PMC = 0,75 + 100/500 = 0,95$. À $Y_d = 2\\,000$ : $PMC = 0,75 + 100/2\\,000 = 0,80$ (décroissante vers $c = 0,75$).',
+                '$PMC = 0,7 + 200/Y_d$, et la fraction $200/Y_d$ devient de plus en plus **petite**.',
             },
           },
           {
@@ -1656,18 +1698,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Test éclair : à $Y_d = 0$, $C + S = C_0 + (-C_0) = 0$. Si tu trouves $+C_0$ dans $S$, c’est que tu as oublié de distribuer le signe « − » dans $Y_d - (cY_d + C_0)$ !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Si la fonction de consommation est $C = 0,8 Y_d + 120$, quelle est la fonction d’épargne $S$ et à quel niveau de revenu disponible l’épargne est-elle exactement nulle ($S = 0$) ?',
-              options: [
-                '$S = 0,2 Y_d + 120$ et seuil à $Y_d = 600$',
-                '$S = 0,8 Y_d - 120$ et seuil à $Y_d = 150$',
-                '$S = 0,2 Y_d - 120$ et seuil de rupture à $Y_d = 600$',
-                '$S = 0,2 Y_d - 120$ et seuil de rupture à $Y_d = 120$',
-              ],
-              correctAnswerIndex: 2,
+                'Avec $C = 0,75\\,Y_d + 90$, l’épargne est nulle quand le revenu disponible vaut ___.',
+              options: ['120', '360', '90', '270'],
+              correctAnswerIndex: 1,
               explanation:
-                '$S = Y_d - (0,8 Y_d + 120) = 0,2 Y_d - 120$. $S = 0 \\iff 0,2 Y_d = 120 \\iff Y_d = 120 / 0,2 = 600$.',
+                '$S = 0,25\\,Y_d - 90$. Donc $S = 0$ quand $Y_d = 90 / 0,25 = 360$.',
             },
           },
           {
@@ -1731,6 +1768,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 '$c = (1\\,300 - 900)/(1\\,500 - 1\\,000) = 400/500 = 0,8$. Puis $C_0 = 900 - 0,8(1\\,000) = 100$. Vérification : $0,8(1\\,500) + 100 = 1\\,300$.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Formes de consommation',
+            stepTitle: 'Retenir : fonction de consommation',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Avec $C = 0,8\\,Y_d + 150$, associe chaque élément à sa valeur.',
+              pairs: [
+                { left: 'Propension marginale à consommer', right: '0,8' },
+                { left: 'Propension marginale à épargner', right: '0,2' },
+                { left: 'Consommation incompressible', right: '150' },
+                { left: 'Revenu où l’épargne est nulle', right: '750' },
+              ],
+              explanation:
+                'L’épargne vaut $0,2\\,Y_d - 150$ ; elle est nulle pour $Y_d = 150 / 0,2 = 750$.',
+            },
+          },
         ],
       }),
 
@@ -1790,18 +1849,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Énigme de Kuznets : $PMC$ décroissante en coupe instantanée / court terme, mais $PMC$ constante sur longue période ($C_0 = 0$ à long terme).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle observation empirique de Simon Kuznets a contredit la prédiction de long terme de la fonction de consommation keynésienne simple ?',
-              options: [
-                'Sur longue période, la propension moyenne à consommer (PMC) reste globalement constante au lieu de décroître avec la hausse du revenu national',
-                'Les ménages ne consomment plus rien lorsque leur revenu double',
-                'L’épargne est toujours strictement négative dans tous les pays',
-                'La consommation ne dépend que des exportations',
-              ],
-              correctAnswerIndex: 0,
+                'Pour Friedman, la consommation dépend du revenu ___ , et non d’une prime reçue une seule fois.',
+              options: ['transitoire', 'national', 'permanent', 'fiscal'],
+              correctAnswerIndex: 2,
               explanation:
-                'Kuznets a démontré que la PMC de long terme est stable (droite passant par l’origine), ce qui a motivé les théories intertemporelles de Friedman et Modigliani.',
+                'Les ménages **lissent** leur consommation : ils épargnent l’essentiel d’un gain exceptionnel.',
             },
           },
           {
@@ -1884,18 +1938,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur le graphique célèbre de Modigliani, la courbe du PATRIMOINE monte pendant toute la vie active, atteint son pic exact à l’âge de la retraite, puis redescend durant la retraite !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans la théorie du cycle de vie de Modigliani et Brumberg, à quel moment de l’existence le patrimoine accumulé par un individu atteint-il typiquement son MAXIMUM ?',
-              options: [
-                'À la naissance',
-                'À la fin des études universitaires',
-                'Au moment de la cessation d’activité (entrée à la retraite)',
-                'Juste avant le décès',
-              ],
-              correctAnswerIndex: 2,
+                'Dans la théorie du cycle de vie, on épargne surtout pendant la retraite.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’individu accumule de l’épargne durant toute sa vie active pour culminer au départ à la retraite, puis consomme (désépargne) ce patrimoine pendant sa retraite.',
+                'On épargne pendant la vie **active**, puis on dépense cette épargne à la retraite. Le patrimoine est donc maximal au départ à la retraite.',
             },
           },
           {
@@ -1913,18 +1962,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie l’exemple chiffré : $40 \\times 2\\text{ M}$ épargnés $= 80\\text{ M} = 20 \\times 4\\text{ M}$ consommés à la retraite ! C’est l’équation exacte du lissage de Modigliani.',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sans patrimoine initial et à taux d’intérêt nul, un travailleur prévoit 30 ans de vie active à 10 millions FCFA/an suivis de 20 ans de retraite (revenu nul). Selon Modigliani, quelle consommation annuelle constante choisit-il ?',
-              options: [
-                '10 millions FCFA/an',
-                '6 millions FCFA/an (épargnant 4 M/an en activité pour financer sa retraite)',
-                '5 millions FCFA/an',
-                '8 millions FCFA/an',
-              ],
-              correctAnswerIndex: 1,
+                'Un travailleur gagne 8 millions FCFA par an pendant 30 ans, puis vit 10 ans à la retraite sans revenu. Selon Modigliani, il consomme ___ millions FCFA par an.',
+              options: ['6', '8', '4', '5'],
+              correctAnswerIndex: 0,
               explanation:
-                'Ressources totales sur la vie $= 30 \\times 10 = 300$ millions FCFA à répartir sur $30 + 20 = 50$ ans ⇒ $C = 300 / 50 = 6$ millions FCFA/an.',
+                'Ressources : 30 × 8 = 240 millions, à partager sur 40 ans : 240 ÷ 40 = **6** millions par an (taux d’intérêt nul).',
             },
           },
           {
@@ -1954,6 +1998,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Une baisse fiscale explicitement ponctuelle accroît $Y_t$ sans changer significativement $Y_p$ : les ménages rationnels lissent leur consommation et épargnent l’essentiel du gain temporaire.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Court vs Long terme',
+            stepTitle: 'Retenir : théories de la consommation',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque auteur à son idée.',
+              pairs: [
+                { left: 'Keynes', right: 'on consomme selon son revenu actuel' },
+                { left: 'Kuznets', right: 'à long terme, la PMC reste stable' },
+                { left: 'Friedman', right: 'on consomme selon son revenu permanent' },
+                { left: 'Modigliani', right: 'on répartit ses ressources sur toute sa vie' },
+              ],
+              explanation:
+                'Voilà pourquoi une baisse d’impôt annoncée pour un an seulement relance peu la consommation.',
             },
           },
         ],
@@ -2050,18 +2116,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise possède un stock de capital initial $K_{t-1} = 5\\,000$ M FCFA qui se déprécie au taux $\\delta = 8\\,\\%$ par an. Elle réalise un investissement brut de $I_b = 700$ M FCFA. Quel est son investissement net $I_n$ et son nouveau stock $K_t$ ?',
-              options: [
-                '$I_n = 700$ et $K_t = 5\\,700$',
-                '$I_n = 300$ et $K_t = 5\\,300$',
-                '$I_n = 400$ et $K_t = 5\\,400$',
-                '$I_n = -100$ et $K_t = 4\\,900$',
-              ],
-              correctAnswerIndex: 1,
+                'Le capital vaut 2 000 et s’use de 10 % par an. Avec un investissement brut de 350, l’investissement net est de ___.',
+              options: ['350', '550', '200', '150'],
+              correctAnswerIndex: 3,
               explanation:
-                'Amortissement $A = 0,08 \\times 5\\,000 = 400$. Donc $I_n = I_b - A = 700 - 400 = 300$, et $K_t = 5\\,000 + 300 = 5\\,300$ M FCFA.',
+                'L’usure vaut 0,10 × 2 000 = 200. Investissement net = 350 − 200 = **150** : le capital passe à 2 150.',
             },
           },
           {
@@ -2110,18 +2171,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $r$ augmente, le dénominateur $(1+r)^t$ grossit ⇒ la $VAN$ de tous les projets baisse ⇒ moins de projets vérifient $TRI > r$ ⇒ l’investissement global $I$ recule.',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise compare quatre projets : A ($I_0 = 40\\text{ M}$, $TRI = 13\\,\\%$), B ($60\\text{ M}$, $9\\,\\%$), C ($50\\text{ M}$, $11\\,\\%$), D ($80\\text{ M}$, $7\\,\\%$). Quel montant total investit-elle si le taux d’intérêt de marché est $r = 10\\,\\%$ ?',
-              options: [
-                '90 M FCFA (projets A et C uniquement)',
-                '150 M FCFA',
-                '40 M FCFA',
-                '230 M FCFA',
-              ],
-              correctAnswerIndex: 0,
+                'Le taux d’intérêt est de 8 %. Un projet dont le TRI est de 11 % est donc ___.',
+              options: ['non rentable', 'sans effet', 'rentable', 'impossible'],
+              correctAnswerIndex: 2,
               explanation:
-                'Seuls les projets dont $TRI > 10\\,\\%$ sont rentables : A (13 %) et C (11 %), soit $40 + 50 = 90$ M FCFA.',
+                'On compare le TRI au taux d’intérêt : 11 % > 8 %, le projet rapporte plus qu’il ne coûte. Si le taux monte à 12 %, on l’abandonne.',
             },
           },
           {
@@ -2144,18 +2200,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie le calcul du coefficient de capital : s’il faut 200 de capital pour produire 100, alors $v = K / Y = 200 / 100 = 2$ (toujours Capital AU NUMÉRATEUR !).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch3_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans une économie sans capital oisif où $v = 3$, la demande passe de $300$ (période 0) à $400$ (période 1), puis à $440$ (période 2). Comment évolue l’investissement net $I_n$ entre la période 1 et la période 2 ?',
-              options: [
-                'Il augmente de 300 à 420',
-                'Il chute de 300 à 120 bien que la demande continue d’augmenter',
-                'Il reste constant à 300',
-                'Il passe de 100 à 40',
-              ],
-              correctAnswerIndex: 1,
+                'Selon l’accélérateur, l’investissement peut baisser même si la demande augmente encore.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Période 1 : $\\Delta Y_1 = 100 \\implies I_{n,1} = 3 \\times 100 = 300$. Période 2 : $\\Delta Y_2 = 40 \\implies I_{n,2} = 3 \\times 40 = 120$. Le ralentissement de la demande contracte brutalement l’investissement.',
+                'L’investissement suit la **variation** de la demande. Si la demande augmente moins vite qu’avant, l’investissement baisse.',
             },
           },
           {
@@ -2185,6 +2236,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'L’accélérateur fixe suppose le plein usage du capital existant ; s’il existe des capacités oisives, la production augmente d’abord par hausse du taux d’utilisation sans nécessiter d’investissement net immédiat.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Matériel, immatériel, exclusions',
+            stepTitle: 'Retenir : investissement',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'VAN', right: 'gains actualisés moins coût du projet' },
+                { left: 'TRI', right: 'taux pour lequel la VAN est nulle' },
+                { left: 'Amortissement', right: 'usure du capital en un an' },
+                { left: 'Capacités oisives', right: 'machines que l’on n’utilise pas' },
+              ],
+              explanation:
+                'S’il reste des machines inutilisées, l’entreprise peut produire plus sans investir : l’accélérateur joue moins.',
             },
           },
         ],
@@ -2263,18 +2336,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens l’expression exacte : « équilibre de sous-emploi » signifie qu’il y a équilibre sur le marché des BIENS ($Y = DG$), mais déséquilibre (chômage) sur le marché du TRAVAIL !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon le principe keynésien de la demande effective, quelle est la relation de causalité qui détermine le niveau de production et d’emploi à court terme ?',
-              options: [
-                'L’offre de travail des salariés force automatiquement les entreprises à tout produire',
-                'Ce sont les anticipations de demande globale des entrepreneurs qui déterminent la production et donc le volume d’emploi',
-                'La baisse des prix élimine instantanément tout stock invendu sans toucher aux quantités',
-                'Les exportations fixent toujours 100 % du niveau d’emploi',
-              ],
-              correctAnswerIndex: 1,
+                'Pour Keynes, c’est la ___ prévue par les entreprises qui décide de la production.',
+              options: ['météo', 'monnaie étrangère', 'démographie', 'demande'],
+              correctAnswerIndex: 3,
               explanation:
-                'Keynes inverse la loi de Say : les entreprises n’embauchent et ne produisent qu’à hauteur des débouchés qu’elles anticipent (la demande effective).',
+                'C’est la **demande effective**. Les entreprises n’embauchent que si elles pensent vendre.',
             },
           },
           {
@@ -2295,13 +2363,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie fermée sans État, on donne $C = 0,8Y + 50$ et $I = 150$. Quel est le revenu d’équilibre $Y^*$ ?',
-              options: ['1 000', '800', '250', '1 200'],
-              correctAnswerIndex: 0,
+                'Dans une économie fermée sans État, $C = 0,75Y + 80$ et $I = 120$. Le revenu d’équilibre vaut ___.',
+              options: ['200', '267', '800', '600'],
+              correctAnswerIndex: 2,
               explanation:
-                '$Y^* = (C_0 + I_0)/(1 - c) = (50 + 150)/(1 - 0,8) = 200 / 0,2 = 1\\,000$. Vérification : $C = 850$, $C + I = 1\\,000$ et $S = 150 = I$.',
+                '$Y = (80 + 120)/(1 - 0,75) = 200 / 0,25 = 800$. Vérification : $C = 680$ et $680 + 120 = 800$.',
             },
           },
           {
@@ -2409,18 +2477,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Hors équilibre : $Y - DG = \\Delta S_{\\text{involontaire}}$. L’équilibre est atteint lorsque les stocks involontaires sont exactement nuls !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Si la production courante vaut $Y = 1\\,200$ et que la demande globale planifiée vaut $DG = 1\\,050$, que se passe-t-il sur le marché des biens selon le modèle keynésien ?',
-              options: [
-                'Les entreprises subissent un déstockage involontaire de 150 et augmentent leur production',
-                'L’économie est déjà en équilibre parfait',
-                'Les entreprises subissent une accumulation involontaire de stocks de $+150$ et réduisent leur production',
-                'Le taux d’épargne devient immédiatement nul',
-              ],
-              correctAnswerIndex: 2,
+                'Quand la production dépasse la demande, les stocks diminuent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                '$Y > DG$ laisse $1\\,200 - 1\\,050 = +150$ d’invendus non désirés (stockage involontaire), incitant les producteurs à contracter leur production.',
+                'Les invendus **s’accumulent** : les stocks augmentent. Les entreprises réduisent ensuite leur production.',
             },
           },
           {
@@ -2452,6 +2515,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 '$Y^* = (C_0 + I_0)/(1-c)$ diminue quand $C_0$ baisse, tandis qu’à l’équilibre $S^* = I_0$ demeure strictement inchangée : c’est le paradoxe de l’épargne.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Inversion loi de Say',
+            stepTitle: 'Retenir : diagramme à 45°',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à ce qu’il représente.',
+              pairs: [
+                { left: 'Pente de la droite de demande', right: 'propension marginale à consommer' },
+                { left: 'Ordonnée à l’origine', right: 'dépenses autonomes' },
+                { left: 'Droite à 45°', right: 'production égale à la demande' },
+                { left: 'Point d’intersection', right: 'revenu d’équilibre' },
+              ],
+              explanation:
+                'Si tous les ménages veulent épargner plus, la demande baisse, donc le revenu aussi : c’est le paradoxe de l’épargne.',
             },
           },
         ],
@@ -2534,18 +2619,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie fermée où la propension marginale à épargner vaut $s = 0,25$, de combien varie le PIB d’équilibre suite à une hausse d’investissement $\\Delta I = +60$ Mds FCFA ?',
-              options: [
-                '$+15$ Mds FCFA',
-                '$+80$ Mds FCFA',
-                '$+240$ Mds FCFA',
-                '$+180$ Mds FCFA',
-              ],
-              correctAnswerIndex: 2,
+                'Si la propension marginale à consommer est 0,6, le multiplicateur d’investissement vaut ___.',
+              options: ['2,5', '0,6', '1,67', '4'],
+              correctAnswerIndex: 0,
               explanation:
-                'Puisque $s = 1 - c = 0,25$, le multiplicateur vaut $k_I = 1/s = 1/0,25 = 4$. Donc $\\Delta Y = 4 \\times 60 = +240$ Mds FCFA.',
+                '$k = 1/(1 - 0,6) = 1/0,4 = 2,5$. Une dépense de 100 augmente donc le revenu de 250.',
             },
           },
           {
@@ -2590,18 +2670,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Théorème d’Haavelmo : en économie fermée avec impôts forfaitaires, $k_{BE} = 1$ **indépendamment de la valeur de $c$** ($\\Delta Y = \\Delta G = \\Delta T$).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans une économie fermée où $c = 0,65$, le gouvernement finance une hausse de dépenses publiques de $+120$ Mds FCFA par une hausse équivalente des impôts forfaitaires ($\\Delta G = \\Delta T = +120$). Quelle est la variation nette du PIB $\\Delta Y$ ?',
-              options: [
-                '$0$ Md FCFA (les effets s’annulent)',
-                '$+120$ Mds FCFA',
-                '$+343$ Mds FCFA',
-                '$-78$ Mds FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'D’après Haavelmo, augmenter de 50 les dépenses et les impôts fait monter le PIB de 50.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Par le théorème d’Haavelmo, quelle que soit $c \\in ]0;1[$, le multiplicateur du budget équilibré vaut exactement $1$, donc $\\Delta Y = +120$ Mds FCFA.',
+                'Le multiplicateur du budget équilibré vaut **1** : l’État dépense tout, alors que les ménages auraient épargné une partie.',
             },
           },
           {
@@ -2679,18 +2754,35 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Le PIB actuel vaut $Y^* = 1\\,800$ et le PIB de plein emploi vaut $Y_{PE} = 2\\,300$ (écart de 500). Si $c = 0,8$ ($k_G = 5$), quelle hausse des dépenses publiques $\\Delta G$ suffit exactement pour atteindre $Y_{PE}$ ?',
-              options: [
-                '$\\Delta G = +500$',
-                '$\\Delta G = +400$',
-                '$\\Delta G = +100$',
-                '$\\Delta G = +125$',
-              ],
-              correctAnswerIndex: 2,
+                'Il manque 600 pour atteindre le plein emploi et le multiplicateur vaut 4. L’État doit dépenser ___ de plus.',
+              options: ['600', '150', '2 400', '604'],
+              correctAnswerIndex: 1,
               explanation:
-                '$\\Delta G = (Y_{PE} - Y^*) / k_G = 500 / 5 = +100$. Grâce au multiplicateur de 5, ces $+100$ génèrent exactement $+500$ de PIB supplémentaire.',
+                '$\\Delta G = 600 / 4 = 150$. Le multiplicateur fait le reste.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Vagues du multiplicateur',
+            stepTitle: 'Retenir : multiplicateurs',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Avec une propension marginale à consommer de 0,8 et des impôts fixes, associe chaque multiplicateur à sa valeur.',
+              pairs: [
+                { left: 'Dépenses publiques', right: '5' },
+                { left: 'Impôts', right: '−4' },
+                { left: 'Transferts', right: '4' },
+                { left: 'Budget équilibré', right: '1' },
+              ],
+              explanation:
+                '$1/(1-0,8) = 5$ et $-0,8/0,2 = -4$. En additionnant 5 et −4, on retrouve bien 1.',
             },
           },
         ],
@@ -2754,18 +2846,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention : le chèque ou la carte bancaire ne sont PAS de la monnaie en soi ! Ce sont de simples **instruments de circulation** de la monnaie scripturale inscrite sur ton compte courant.',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lorsqu’un commerçant compare le prix d’un ordinateur ($450\\,000$ FCFA) à celui d’une imprimante ($90\\,000$ FCFA) pour évaluer leur valeur relative (rapport de 5 à 1), quelle fonction de la monnaie utilise-t-il principalement ?',
-              options: [
-                'La fonction de réserve de valeur',
-                'La fonction d’unité de compte',
-                'La fonction de création de crédit',
-                'La fonction de spéculation obligataire',
-              ],
-              correctAnswerIndex: 1,
+                'Garder des billets pour les dépenser le mois prochain utilise la monnaie comme ___.',
+              options: ['unité de compte', 'moyen de production', 'impôt', 'réserve de valeur'],
+              correctAnswerIndex: 3,
               explanation:
-                'Mesurer et comparer les valeurs relatives des biens et services dans une même unité de référence (le FCFA) correspond précisément à la fonction d’unité de compte.',
+                'Les trois fonctions : **unité de compte** (comparer les prix), **intermédiaire des échanges** (payer), **réserve de valeur** (garder).',
             },
           },
           {
@@ -2791,18 +2878,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En zone UEMOA, la statistique monétaire suit de très près $M_2$, qui inclut l’épargne liquide mobilisable rapidement en complément des dépôts à vue.',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie, les billets et pièces valent $600$, les dépôts à vue $900$, les dépôts à terme $350$ et les livrets d’épargne $250$ (en Mds FCFA). Que valent respectivement $M_1$ et $M_2$ ?',
-              options: [
-                '$M_1 = 600$ et $M_2 = 1\\,500$',
-                '$M_1 = 1\\,500$ et $M_2 = 2\\,100$',
-                '$M_1 = 1\\,500$ et $M_2 = 1\\,850$',
-                '$M_1 = 1\\,250$ et $M_2 = 2\\,100$',
-              ],
-              correctAnswerIndex: 1,
+                'Les billets valent 400, les dépôts à vue 700 et les livrets d’épargne 300. La masse monétaire M1 vaut ___.',
+              options: ['1 100', '1 400', '700', '400'],
+              correctAnswerIndex: 0,
               explanation:
-                '$M_1 = \\text{Billets} + \\text{Dépôts à vue} = 600 + 900 = 1\\,500$ Mds FCFA. La quasi-monnaie regroupe les dépôts à terme ($350$) et les livrets d’épargne ($250$), soit $600$, d’où $M_2 = 1\\,500 + 600 = 2\\,100$ Mds FCFA.',
+                'M1 = billets + dépôts à vue = 400 + 700 = **1 100**. Avec les livrets, on obtient M2 = 1 400.',
             },
           },
           {
@@ -2863,18 +2945,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention à l’open market : quand la Banque Centrale **achète** des bons du Trésor aux banques, elle leur verse des liquidités en échange ⇒ l’offre de monnaie **augmente** (politique expansive) !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle décision de la Banque Centrale correspond à une politique monétaire **expansive** (accroissement de l’offre de monnaie) ?',
-              options: [
-                'Augmenter le taux de réserves obligatoires imposé aux banques',
-                'Relever son taux directeur de refinancement',
-                'Baisser le taux de réserves obligatoires et acheter des titres sur le marché interbancaire (open market)',
-                'Vendre massivement des obligations aux banques commerciales pour absorber leurs liquidités',
-              ],
-              correctAnswerIndex: 2,
+                'Pour augmenter la quantité de monnaie, la banque centrale relève son taux directeur.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Réduire les réserves obligatoires $r$ augmente le multiplicateur de crédit $m$, et acheter des titres en open market injecte de la base monétaire $BM$ dans le système bancaire : les deux mesures augmentent l’offre de monnaie.',
+                'Elle le **baisse** : les banques empruntent moins cher et prêtent davantage. Relever le taux freine le crédit.',
             },
           },
           {
@@ -2948,6 +3025,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Pour $M_0^o/P = 400$ : $400 = 200 + 500 - 5\\,000i \\implies 5\\,000i = 300 \\implies i^* = 0,06 = 6\\%$. Pour $M_0^o/P = 500$ : $500 = 700 - 5\\,000i \\implies 5\\,000i = 200 \\implies i^* = 0,04 = 4\\%$. Le taux baisse donc de $6\\%$ à $4\\%$.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Monnaie & Paiements',
+            stepTitle: 'Retenir : motifs de demande de monnaie',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Garder de quoi payer ses courses', right: 'motif de transaction' },
+                { left: 'Garder de quoi payer un imprévu', right: 'motif de précaution' },
+                { left: 'Attendre un meilleur placement', right: 'motif de spéculation' },
+                { left: 'Banques obligées de garder une part des dépôts', right: 'réserves obligatoires' },
+              ],
+              explanation:
+                'Le motif de spéculation dépend du taux d’intérêt : quand il est très bas, on préfère garder sa monnaie.',
+            },
+          },
         ],
       }),
 
@@ -3015,18 +3114,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Tout point situé **à droite/au-dessus** de IS correspond à une offre excédentaire de biens ($Y > DG$, accumulation de stocks) ; tout point **à gauche/en dessous** correspond à une demande excédentaire ($DG > Y$).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p4_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On donne $C = 0,75Y + 50$, $I = 250 - 500i$ et $G = 100$. Quelle est l’équation de la courbe IS ?',
-              options: [
-                '$Y = 1\\,600 - 2\\,000i$',
-                '$Y = 400 - 500i$',
-                '$Y = 1\\,600 + 2\\,000i$',
-                '$Y = 1\\,200 - 1\\,500i$',
-              ],
-              correctAnswerIndex: 0,
+                'La courbe IS décrit l’équilibre du marché des ___.',
+              options: ['billets', 'emplois publics', 'biens et services', 'devises'],
+              correctAnswerIndex: 2,
               explanation:
-                '$Y = 0,75Y + 50 + 250 - 500i + 100 = 0,75Y + 400 - 500i \\implies 0,25Y = 400 - 500i$. En multipliant par $4$, on obtient $Y = 1\\,600 - 2\\,000i$.',
+                '**IS** : biens et services (investissement = épargne). **LM** : monnaie (demande de monnaie = offre de monnaie).',
             },
           },
           {
@@ -3119,18 +3213,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p4_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soient les courbes $\\text{IS} : Y = 1\\,400 - 2\\,000i$ et $\\text{LM} : Y = 800 + 4\\,000i$. Quel est l’équilibre simultané $(Y^*, i^*)$ ?',
-              options: [
-                '$i^* = 10\\%$ et $Y^* = 1\\,200$',
-                '$i^* = 5\\%$ et $Y^* = 1\\,300$',
-                '$i^* = 15\\%$ et $Y^* = 1\\,100$',
-                '$i^* = 10\\%$ et $Y^* = 1\\,000$',
-              ],
-              correctAnswerIndex: 0,
+                'Avec IS : $Y = 900 - 1\\,000i$ et LM : $Y = 600 + 5\\,000i$, le revenu d’équilibre vaut ___.',
+              options: ['900', '600', '750', '850'],
+              correctAnswerIndex: 3,
               explanation:
-                'On égalise IS et LM : $1\\,400 - 2\\,000i = 800 + 4\\,000i \\implies 6\\,000i = 600 \\implies i^* = 0,10 = 10\\%$. En remplaçant dans IS : $Y^* = 1\\,400 - 2\\,000(0,10) = 1\\,200$ (et dans LM : $800 + 400 = 1\\,200$).',
+                '$900 - 1\\,000i = 600 + 5\\,000i$ donne $6\\,000i = 300$, donc $i = 5\\,\\%$. Puis $Y = 900 - 50 = 850$.',
             },
           },
           {
@@ -3154,18 +3243,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Comment l’État et la Banque Centrale peuvent-ils éviter l’effet d’éviction lors d’une grande relance ? En accompagnant la hausse de $G$ d’une création monétaire $\\Delta M > 0$ (LM glisse aussi à droite pour maintenir $i$ stable) : c’est la monétisation ou relance coordonnée !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch4_p4_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel enchaînement décrit fidèlement l’**effet d’éviction** (*crowding-out*) dans le modèle IS-LM ?',
-              options: [
-                'Une hausse des impôts fait baisser les taux d’intérêt et stimule l’investissement',
-                'Une relance budgétaire ($\\Delta G > 0$) accroît le revenu $Y$ et la demande de monnaie, ce qui fait monter le taux d’intérêt $i$ et décourage l’investissement privé $I$',
-                'Une politique monétaire expansive provoque la faillite des banques commerciales',
-                'Une hausse des exportations réduit immédiatement la consommation des ménages',
-              ],
-              correctAnswerIndex: 1,
+                'L’effet d’éviction affaiblit une relance budgétaire.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'À offre de monnaie $M$ constante, l’expansion budgétaire stimule $Y$, donc $L_1(Y)$, provoquant une tension à la hausse sur $i$, qui réduit l’investissement privé $I(i)$ et limite la hausse finale du PIB.',
+                'La relance fait monter le **taux d’intérêt**, donc des entreprises renoncent à investir.',
             },
           },
           {
@@ -3233,6 +3317,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Une hausse de l’offre de monnaie déplace LM vers la droite : le taux d’intérêt d’équilibre $i^*$ diminue, ce qui relance l’investissement privé $I^*(i)$ et accroît le PIB d’équilibre $Y^*$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Marché des biens',
+            stepTitle: 'Retenir : déplacements IS-LM',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch4_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à son effet.',
+              pairs: [
+                { left: 'Hausse des dépenses publiques', right: 'IS vers la droite' },
+                { left: 'Hausse de l’offre de monnaie', right: 'LM vers la droite' },
+                { left: 'Hausse des impôts', right: 'IS vers la gauche' },
+                { left: 'Trappe à liquidité', right: 'politique monétaire sans effet' },
+              ],
+              explanation:
+                'Dans la trappe à liquidité, le taux d’intérêt est déjà au plus bas : seule la politique budgétaire relance l’activité.',
             },
           },
         ],
@@ -3321,18 +3427,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un énoncé te donne $W = 3\\,000$ FCFA/h et $P = 1,5$, le salaire réel horaire vaut $3\\,000 / 1,5 = 2\\,000$ FCFA constants. Pour $16$ h de travail par jour, le revenu réel quotidien vaut $16 \\times 2\\,000 = 32\\,000$ !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un salarié perçoit un salaire nominal $W = 180\\,000$ FCFA par mois tandis que l’indice général des prix passe de $P_0 = 1,0$ à $P_1 = 1,20$. Quel est son nouveau salaire réel $w_r$ ?',
-              options: [
-                '$216\\,000$ FCFA constants',
-                '$150\\,000$ FCFA constants',
-                '$180\\,000$ FCFA constants',
-                '$144\\,000$ FCFA constants',
-              ],
+                'Un salaire nominal de 210 000 FCFA avec un indice des prix de 1,05 donne un salaire réel de ___ FCFA.',
+              options: ['220 500', '200 000', '210 000', '199 500'],
               correctAnswerIndex: 1,
               explanation:
-                '$w_r = W / P_1 = 180\\,000 / 1,20 = 150\\,000$ FCFA constants. Une inflation de $20\\%$ à salaire nominal figé ampute le pouvoir d’achat d’un sixième.',
+                'Salaire réel = 210 000 ÷ 1,05 = **200 000** FCFA. Il mesure ce que le salaire permet vraiment d’acheter.',
             },
           },
           {
@@ -3429,18 +3530,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Compare le sens de causalité entre Classiques et Keynes : Classiques : Marché du travail ($w_r^*$) $\\to$ Emploi $L^*$ $\\to$ Production $Y^*$. Keynes : Demande effective ($Y^*$) $\\to$ Emploi $L^*$ !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sur un marché du travail concurrentiel, l’offre est $L^o = 10 + 2w_r$ et la demande est $L^d = 130 - 4w_r$. Quels sont le salaire réel d’équilibre $w_r^*$ et le niveau d’emploi $L^*$ ?',
-              options: [
-                '$w_r^* = 20$ et $L^* = 50$',
-                '$w_r^* = 24$ et $L^* = 58$',
-                '$w_r^* = 15$ et $L^* = 40$',
-                '$w_r^* = 20$ et $L^* = 70$',
-              ],
-              correctAnswerIndex: 0,
+                'L’offre de travail est $20 + 3w$ et la demande $100 - 5w$. Le salaire réel d’équilibre vaut ___.',
+              options: ['15', '10', '8', '40'],
+              correctAnswerIndex: 1,
               explanation:
-                'À l’équilibre, $L^o = L^d \\implies 10 + 2w_r = 130 - 4w_r \\implies 6w_r = 120 \\implies w_r^* = 20$. On en déduit $L^* = 10 + 2(20) = 50$ (et $130 - 4(20) = 50$).',
+                '$20 + 3w = 100 - 5w$ donne $8w = 80$, donc $w = 10$. L’emploi vaut alors $20 + 30 = 50$.',
             },
           },
           {
@@ -3464,18 +3560,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la théorie du **salaire d’efficience** (Shapiro-Stiglitz), même sans SMIG ni syndicats, les entreprises refusent de baisser les salaires en récession de peur que leurs meilleurs talents démissionnent ou relâchent leurs efforts !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Reprenons $L^o = 10 + 2w_r$ et $L^d = 130 - 4w_r$ (équilibre $w_r^* = 20, L^* = 50$). Si un salaire minimum réel est fixé à $\\overline{w_r} = 25$, quel est le volume d’emploi effectif et le nombre de chômeurs involontaires ?',
-              options: [
-                'Emploi $= 60$ et chômage $= 0$',
-                'Emploi $= 30$ et chômage $= 30$',
-                'Emploi $= 50$ et chômage $= 10$',
-                'Emploi $= 30$ et chômage $= 20$',
-              ],
+                'Un salaire minimum fixé au-dessus de l’équilibre augmente l’emploi, selon le modèle classique.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'À $\\overline{w_r} = 25$, la demande des entreprises tombe à $L^d(25) = 130 - 4(25) = 30$ et l’offre des ménages monte à $L^o(25) = 10 + 2(25) = 60$. L’emploi effectif est le minimum (côté court), soit $30$, et le chômage vaut $60 - 30 = 30$.',
+                'Les entreprises **demandent moins** de travail et les ménages en offrent plus : l’écart est du chômage.',
             },
           },
           {
@@ -3511,6 +3602,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Pour produire la demande effective $Y^* = 720$, les entreprises embauchent $L^* = 720 / 12 = 60$ travailleurs. Le chômage involontaire vaut donc $L_{PE} - L^* = 75 - 60 = 15$ personnes.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Illusion monétaire',
+            stepTitle: 'Retenir : marché du travail',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch5_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Demande de travail', right: 'les entreprises veulent embaucher' },
+                { left: 'Offre de travail', right: 'les ménages veulent travailler' },
+                { left: 'Effet de substitution', right: 'travailler plus, car l’heure rapporte plus' },
+                { left: 'Effet de revenu', right: 'travailler moins, car on gagne déjà assez' },
+              ],
+              explanation:
+                'Pour Keynes, l’emploi ne dépend pas d’abord du salaire, mais de ce que les entreprises pensent vendre.',
             },
           },
         ],
@@ -3617,18 +3730,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise dispose de machines inutilisées et pourrait embaucher, mais n’a pas assez de clients pour écouler sa production. Quel type de chômage subit l’économie et quel remède est adapté ?',
-              options: [
-                'Chômage classique : il faut réduire fortement les salaires et freiner la demande',
-                'Chômage keynésien : il faut stimuler la demande effective (relance budgétaire ou monétaire)',
-                'Chômage frictionnel : il faut supprimer toutes les allocations et les contrats',
-                'Inflation contenue : il faut relever les impôts pour refroidir la demande',
-              ],
-              correctAnswerIndex: 1,
+                'Les entreprises ont des machines arrêtées, faute de clients. Le chômage est ___.',
+              options: ['keynésien', 'classique', 'frictionnel', 'volontaire'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’existence de capacités productives inemployées face à une insuffisance de débouchés caractérise exactement le chômage keynésien, qui appelle un soutien à la demande globale.',
+                'Il manque de la **demande** : il faut relancer. Le chômage **classique** vient d’un coût du travail trop élevé pour que produire soit rentable.',
             },
           },
           {
@@ -3717,18 +3825,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Distinction d’examen capitale : court terme = courbe de Phillips **décroissante** (prix/anticipations rigides) ; long terme = courbe de Phillips **verticale** en $u_n$ (anticipations ajustées).',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Selon Milton Friedman et Edmund Phelps, pourquoi n’existe-t-il **aucun arbitrage durable** entre inflation et chômage à long terme ?',
-              options: [
-                'Parce que les travailleurs et entreprises finissent par intégrer l’inflation dans leurs anticipations ($\\pi^e = \\pi$), ramenant le chômage à son niveau naturel $u_n$ (NAIRU)',
-                'Parce que les banques centrales interdisent toute hausse des salaires',
-                'Parce que le chômage est toujours égal à $0\\%$ à long terme',
-                'Parce que la courbe de Phillips devient horizontale à long terme',
-              ],
-              correctAnswerIndex: 0,
+                'Pour Friedman, on peut réduire durablement le chômage en acceptant un peu plus d’inflation.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Dès que les anticipations d’inflation $\\pi^e$ rattrapent l’inflation effective $\\pi$, les revendications salariales annulent l’effet stimulant de la relance et l’économie revient au NAIRU $u_n$ sur une courbe verticale.',
+                'À long terme, chacun **prévoit** l’inflation et demande un salaire plus élevé : le chômage revient à son niveau naturel.',
             },
           },
           {
@@ -3752,18 +3855,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dilemme du banquier central face à la stagflation : s’il relance pour sauver l’emploi, il aggrave l’inflation ; s’il resserre les taux pour casser l’inflation, il creuse la récession ! Seules des politiques d’offre (productivité, énergie, concurrence) résolvent le choc à la racine.',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle situation macroéconomique désigne le terme **stagflation** et quelle en est la cause typique ?',
-              options: [
-                'Une croissance forte sans aucune inflation, due à une baisse du prix du pétrole',
-                'La coexistence d’un ralentissement économique (chômage élevé) et d’une forte inflation, généralement déclenchée par un choc d’offre négatif (ex. choc énergétique)',
-                'Une baisse simultanée des prix et du chômage grâce à la transformation digitale',
-                'Un excédent budgétaire accompagné d’une déflation',
-              ],
-              correctAnswerIndex: 1,
+                'Une forte inflation avec une activité qui stagne et du chômage s’appelle la ___.',
+              options: ['désinflation', 'déflation', 'stagflation', 'surchauffe'],
+              correctAnswerIndex: 2,
               explanation:
-                'La stagflation combine stagnation (croissance faible et montée du chômage) et inflation élevée, typiquement provoquée par un choc d’offre négatif qui renchérit les coûts de production.',
+                'Elle vient souvent d’un choc sur l’offre, comme une hausse brutale du prix du pétrole.',
             },
           },
           {
@@ -3795,6 +3893,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le NAIRU $u_n$ est déterminé par les frictions d’appariement, l’inadéquation des qualifications et la formation des salaires/prix : seules des réformes structurelles (capital humain, appariement, productivité, concurrence) réduisent $u_n$ durablement.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Classique vs Keynésien',
+            stepTitle: 'Retenir : chômage et inflation',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch5_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Courbe de Phillips', right: 'moins de chômage, plus d’inflation' },
+                { left: 'NAIRU', right: 'chômage qui n’accélère pas l’inflation' },
+                { left: 'Paradoxe du salaire', right: 'baisser tous les salaires réduit la demande' },
+                { left: 'Mieux former les travailleurs', right: 'faire baisser le NAIRU' },
+              ],
+              explanation:
+                'Le salaire est un coût pour l’entreprise, mais aussi le revenu de ses clients : c’est tout le paradoxe.',
             },
           },
         ],
@@ -3863,18 +3983,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En pratique, l’équivalence ricardienne est imparfaite (contraintes de liquidité des ménages, myopie, générations finies), mais elle explique pourquoi les ménages épargnent une partie des baisses d’impôts temporaires.',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon le théorème de l’**équivalence ricardienne** (Barro-Ricardo), que font les ménages lorsque l’État réduit les impôts aujourd’hui en finançant cette baisse par de l’emprunt public ?',
-              options: [
-                'Ils consomment $100\\%$ de cette baisse d’impôts dès le premier mois',
-                'Ils épargnent intégralement ce surplus de revenu disponible en prévision des hausses d’impôts futures nécessaires au remboursement de la dette, rendant la relance fiscale inefficace',
-                'Ils exigent immédiatement une baisse du taux directeur de la Banque Centrale',
-                'Ils réduisent leur épargne à zéro pour acheter des biens importés',
-              ],
+                'En récession, les impôts baissent et les aides augmentent d’eux-mêmes : ce sont des stabilisateurs ___.',
+              options: ['monétaires', 'automatiques', 'extérieurs', 'volontaires'],
               correctAnswerIndex: 1,
               explanation:
-                'Pour Barro et Ricardo, dette aujourd’hui = impôts futurs actualisés : des contribuables parfaitement rationnels et altruistes envers leurs descendants épargnent l’intégralité de la baisse d’impôts financée par déficit, annulant le multiplicateur fiscal.',
+                'Ils soutiennent l’activité sans nouvelle loi. Si l’État décide en plus de dépenser, on parle de politique **discrétionnaire**.',
             },
           },
           {
@@ -3893,18 +4008,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pourquoi la Banque Centrale est-elle indépendante du pouvoir politique ? Pour éviter le biais inflationniste à la veille des élections (problème d’incohérence temporelle mis en évidence par Kydland et Prescott) !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’objectif principal assigné en priorité à la BCEAO dans la conduite de la politique monétaire au sein de l’UEMOA ?',
-              options: [
-                'Financer directement l’intégralité des déficits budgétaires nationaux par création monétaire illimitée',
-                'Assurer la stabilité des prix (maîtrise de l’inflation) et la stabilité de la monnaie commune',
-                'Fixer le montant des salaires dans le secteur privé de chaque pays',
-                'Supprimer les réserves obligatoires des banques commerciales',
-              ],
-              correctAnswerIndex: 1,
+                'Le premier but de la BCEAO est la stabilité des ___.',
+              options: ['prix', 'salaires', 'loyers', 'exportations'],
+              correctAnswerIndex: 0,
               explanation:
-                'À l’instar des banques centrales modernes (BCE, Fed), le mandat prioritaire de la BCEAO est la stabilité des prix et de la monnaie, condition indispensable à une croissance durable.',
+                'Une inflation maîtrisée protège le pouvoir d’achat et la confiance dans la monnaie commune.',
             },
           },
           {
@@ -4035,18 +4145,13 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Note pourquoi la BCEAO conserve des réserves de change centralisées et une réglementation des mouvements de capitaux extra-UEMOA : cela préserve précisément une marge d’autonomie monétaire tout en garantissant la parité fixe !',
             exercise: {
               id: 'lmd_entd_l1_macroeconomie_ch5_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'D’après le **triangle d’incompatibilité de Mundell**, quelles sont les trois propriétés dont au plus deux peuvent être obtenues simultanément ?',
-              options: [
-                'Croissance du PIB, plein emploi et équilibre budgétaire',
-                'Taux de change fixe, libre circulation des capitaux et autonomie de la politique monétaire',
-                'Inflation nulle, déficit nul et exportations illimitées',
-                'Taux d’intérêt bas, salaires élevés et épargne maximale',
-              ],
+                'Un pays peut avoir à la fois un change fixe, des capitaux libres et une politique monétaire autonome.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le trilemme de Mundell établit l’incompatibilité entre fixité du change, mobilité parfaite des capitaux et indépendance monétaire (le modèle Mundell-Fleming montre qu’en change fixe et capitaux mobiles, le taux domestique doit s’aligner sur le taux étranger).',
+                'C’est le triangle d’incompatibilité de Mundell : on ne peut en choisir que **deux** sur trois.',
             },
           },
           {
@@ -4077,6 +4182,28 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La digitalisation des paiements réduit la détention d’espèces ($b$ baisse, multiplicateur $m$ augmente, canal du crédit élargi) tandis que la numérisation fiscale sécurise les recettes publiques ($T$) et soutient la productivité de long terme.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'UEMOA & Ricardo-Barro',
+            stepTitle: 'Retenir : politiques économiques',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_macroeconomie_ch5_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple au terme qui convient.',
+              pairs: [
+                { left: 'L’État construit des routes.', right: 'politique budgétaire' },
+                { left: 'La banque centrale baisse ses taux.', right: 'politique monétaire' },
+                { left: 'On combine les deux politiques.', right: 'policy mix' },
+                { left: 'On épargne la baisse d’impôt pour payer plus tard.', right: 'équivalence ricardienne' },
+              ],
+              explanation:
+                'Un bon policy mix peut réduire un déficit public sans casser la croissance, grâce à des taux plus bas.',
             },
           },
         ],

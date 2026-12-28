@@ -118,17 +118,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans un questionnaire, vérifie toujours les bornes des tranches : écrire `[18 ; 25]` et `[25 ; 35]` viole l’incompatibilité car un individu de $25$ ans appartient aux deux classes ! On écrit `[18 ; 25[` et `[25 ; 35[`.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p1_q2',
-              type: 'mcq',
-              prompt: 'Un sondage propose les modalités d’âge suivantes : « moins de 25 ans », « de 25 à 45 ans », « de 40 à 60 ans » et « plus de 60 ans ». Quel principe fondamental des modalités est violé ?',
-              options: [
-                'L’exhaustivité, car les personnes de 10 ans sont oubliées.',
-                'L’incompatibilité, car les tranches « 25 à 45 » et « 40 à 60 » se chevauchent entre 40 et 45 ans.',
-                'La continuité des nombres entiers.',
-                'Aucun principe n’est violé.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Un sondage propose les tranches « de 20 à 40 ans » et « de 35 à 50 ans ». Ces modalités ne sont pas ___ : une personne de 37 ans entre dans les deux.',
+              options: ['exhaustives', 'incompatibles', 'quantitatives', 'ordonnées'],
               correctAnswerIndex: 1,
               explanation:
-                'Une personne âgée de $42$ ans appartient simultanément à « 25 à 45 ans » et à « 40 à 60 ans » : les modalités ne sont pas incompatibles.',
+                'Deux modalités sont incompatibles quand un même individu ne peut pas appartenir aux deux. « Exhaustives » veut dire autre chose : chaque individu trouve sa place quelque part.',
             },
           },
           {
@@ -201,17 +197,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pose-toi toujours le « test de la moyenne » : si additionner deux valeurs et diviser par $2$ n’a aucun sens concret (ex. deux codes postaux), la variable est **qualitative** !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p1_q4',
-              type: 'mcq',
-              prompt: 'Dans un fichier clients Excel, la colonne « Moyen de paiement » est codée ainsi : `1 = Wave`, `2 = Orange Money`, `3 = MTN MoMo`, `4 = Carte bancaire`. Quelle est la nature statistique de cette colonne ?',
-              options: [
-                'Quantitative discrète, car elle prend les valeurs entières $1, 2, 3, 4$.',
-                'Qualitative nominale, car les chiffres ne sont que des étiquettes sans valeur de quantité ni d’ordre.',
-                'Qualitative ordinale, car $4 > 1$.',
-                'Quantitative continue.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Dans un fichier, la colonne « Ville » est codée $1$, $2$, $3$. Elle reste une variable qualitative.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les nombres `1, 2, 3, 4` ne sont que des codes arbitraires désignant des catégories sans hiérarchie ni grandeur mesurable : la variable reste strictement qualitative nominale.',
+                'Les chiffres ne sont ici que des étiquettes : faire la moyenne des villes n’a aucun sens. C’est une variable **qualitative nominale**.',
             },
           },
           {
@@ -229,17 +221,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un tableau statistique porte sur une variable nominale (ex. couleur ou navigateur web), n’ajoute JAMAIS de colonne « effectifs cumulés » : cela dépendrait arbitrairement de l’ordre alphabétique des modalités !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p1_q5',
-              type: 'mcq',
-              prompt: 'Parmi les quatre indicateurs suivants, lequel est **mathématiquement interdit** pour une variable **qualitative ordinale** (comme la mention au Bac : Passable, AB, Bien, TB) ?',
-              options: [
-                'Le mode (mention la plus fréquente).',
-                'La fréquence cumulée croissante (part d’élèves ayant au plus « Assez Bien »).',
-                'La médiane (mention atteinte à 50 % des effectifs cumulés).',
-                'La moyenne arithmétique et l’écart-type.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Pour une variable qualitative ordinale comme la mention au bac, on peut calculer le mode et la médiane, mais pas ___.',
+              options: ['la fréquence cumulée', 'l’effectif', 'la fréquence', 'la moyenne'],
               correctAnswerIndex: 3,
               explanation:
-                'Sur une variable qualitative ordinale, l’ordre naturel permet les fréquences cumulées et la médiane (en plus du mode), mais l’absence de valeurs numériques mesurables interdit tout calcul de moyenne arithmétique ou d’écart-type.',
+                'On sait ranger « Assez bien » avant « Bien », mais la distance entre les deux n’est pas un nombre : la moyenne et l’écart-type n’ont pas de sens.',
             },
           },
           {
@@ -269,6 +257,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'La population étudiée est l’ensemble des $400$ œufs pesés, l’individu (unité statistique) est un œuf, et la masse (mesurable sur un intervalle réel) est une variable quantitative continue.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : types de variables',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque variable à son type.',
+              pairs: [
+                { left: 'Opérateur téléphonique', right: 'qualitative nominale' },
+                { left: 'Niveau de satisfaction (faible, moyen, fort)', right: 'qualitative ordinale' },
+                { left: 'Nombre d’enfants', right: 'quantitative discrète' },
+                { left: 'Durée exacte d’un appel', right: 'quantitative continue' },
+              ],
+              explanation:
+                'On se demande d’abord si la valeur est un vrai nombre, puis si elle peut prendre toutes les valeurs d’un intervalle.',
             },
           },
         ],
@@ -331,17 +341,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérification systématique en bas de tableau : $\\sum n_j = n$ et $\\sum f_j = 1$ (ou $100\\%$). Si la somme ne tombe pas juste, une erreur de comptage s’est glissée !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p2_q1',
-              type: 'mcq',
-              prompt: 'Dans une enquête sur $80$ étudiants, la modalité « Transport en commun » a une fréquence relative de $0{,}35$. Quel est son effectif absolu $n_j$ ?',
-              options: [
-                '$24$',
-                '$28$',
-                '$35$',
-                '$45$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Dans une enquête sur $120$ étudiants, la modalité « à pied » a une fréquence de $0{,}15$. Elle concerne ___ étudiants.',
+              options: ['$15$', '$12$', '$18$', '$20$'],
+              correctAnswerIndex: 2,
               explanation:
-                'Comme $f_j = n_j / n$, on a $n_j = n \\times f_j = 80 \\times 0{,}35 = 28$ étudiants.',
+                '$n_j = n \\times f_j = 120 \\times 0{,}15 = 18$.',
             },
           },
           {
@@ -391,17 +397,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p2_q3',
-              type: 'mcq',
-              prompt: 'Dans un tableau discret ordonné, on connaît $F_2 = 0{,}45$ et $f_3 = 0{,}25$ (donc $F_3 = 0{,}70$). Que vaut la fréquence cumulée décroissante $F_3^* = P(X \\ge v_3)$ ?',
-              options: [
-                '$0{,}30$',
-                '$0{,}55$',
-                '$0{,}75$',
-                '$0{,}25$',
-              ],
+              type: 'true_false',
+              prompt:
+                'Si $F_2 = 0{,}45$ et $F_3 = 0{,}70$, la proportion d’individus vérifiant $X \\ge v_3$ est $1 - F_3 = 0{,}30$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Par la relation fondamentale $F_3^* = 1 - F_2 = 1 - 0{,}45 = 0{,}55$. En effet, $X \\ge v_3$ inclut $v_3$ lui-même ($f_3 = 0{,}25$) plus toutes les valeurs supérieures ($1 - F_3 = 0{,}30$), soit $0{,}25 + 0{,}30 = 0{,}55$.',
+                '$1 - F_3$ compte seulement ceux qui sont **après** $v_3$. Pour garder $v_3$, on retire ce qui précède : $1 - F_2 = 1 - 0{,}45 = 0{,}55$.',
             },
           },
           {
@@ -465,17 +467,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En cas de doute sur un QCM discret, liste mentalement les entiers concernés (ex. « au moins 3 » = `{3, 4, 5, …}`, donc on enlève `{0, 1, 2}` = $F(2)$) : impossible de se tromper !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p2_q5',
-              type: 'mcq',
-              prompt: 'Sur une série entière à valeurs dans $\\{0, 1, 2, 3, 4, 5\\}$, on donne $F(1) = 0{,}20$, $F(2) = 0{,}50$, $F(3) = 0{,}75$, $F(4) = 0{,}90$. Quelle est la proportion exacte vérifiant $2 \\le X \\le 4$ ?',
-              options: [
-                '$F(4) - F(2) = 0{,}40$',
-                '$F(4) - F(1) = 0{,}70$',
-                '$F(3) - F(2) = 0{,}25$',
-                '$1 - F(2) = 0{,}50$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Une variable prend les valeurs entières de $0$ à $5$, avec $F(1) = 0{,}25$, $F(2) = 0{,}45$ et $F(4) = 0{,}85$. La proportion vérifiant $2 \\le X \\le 4$ est ___.',
+              options: ['$0{,}40$', '$0{,}85$', '$0{,}60$', '$0{,}55$'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’événement $2 \\le X \\le 4$ regroupe les entiers $\\{2, 3, 4\\}$. On retire de $F(4)$ (qui couvre $\\{0, 1, 2, 3, 4\\}$) uniquement $\\{0, 1\\}$, soit $F(1)$ : $P(2 \\le X \\le 4) = F(4) - F(1) = 0{,}90 - 0{,}20 = 0{,}70$.',
+                'On garde $2$, $3$ et $4$ : on retire donc seulement $0$ et $1$. $F(4) - F(1) = 0{,}85 - 0{,}25 = 0{,}60$.',
             },
           },
           {
@@ -541,6 +539,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 '$X \\ge 2$ regroupe $X = 2$ et $X = 3$, soit $n_2 + n_3 = 32 + 18 = 50$ commandes sur $200$, d’où $F_2^* = \\frac{50}{200} = 0{,}25 = 25\\%$ (ou $1 - F_1 = 1 - 0{,}75 = 0{,}25$).',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : notations d’un tableau statistique',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque notation à son sens.',
+              pairs: [
+                { left: '$n_j$', right: 'nombre d’individus ayant la valeur $v_j$' },
+                { left: '$f_j$', right: 'proportion d’individus ayant la valeur $v_j$' },
+                { left: '$F_j$ (cumul croissant)', right: 'proportion d’individus ayant au plus $v_j$' },
+                { left: '$F_j^*$ (cumul décroissant)', right: 'proportion d’individus ayant au moins $v_j$' },
+              ],
+              explanation:
+                'La minuscule parle d’une seule valeur ; la majuscule parle d’un cumul. L’étoile indique le cumul décroissant.',
+            },
+          },
         ],
       }),
 
@@ -599,17 +619,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Centre de classe** : $c_j = \\frac{b_{j-1} + b_j}{2}$ (ex. pour $[60\\,000 ; 100\\,000[$, $c_1 = 80\\,000$). Dans les calculs ultérieurs (moyenne, variance), on assimile les $n_j$ individus de la classe à son centre $c_j$.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p3_q1',
-              type: 'mcq',
-              prompt: 'Soit la classe de loyers mensuels $[200\\,000 ; 300\\,000[$ (en F CFA). Que valent respectivement son **amplitude** $a_j$ et son **centre** $c_j$ ?',
-              options: [
-                '$a_j = 250\\,000$ et $c_j = 100\\,000$.',
-                '$a_j = 100\\,000$ et $c_j = 250\\,000$.',
-                '$a_j = 500\\,000$ et $c_j = 250\\,000$.',
-                '$a_j = 100\\,000$ et $c_j = 200\\,000$.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Le centre de la classe $[150 ; 250[$ est ___.',
+              options: ['$100$', '$200$', '$250$', '$400$'],
               correctAnswerIndex: 1,
               explanation:
-                'L’amplitude est la différence des bornes : $a_j = 300\\,000 - 200\\,000 = 100\\,000$. Le centre est leur demi-somme : $c_j = \\frac{200\\,000 + 300\\,000}{2} = 250\\,000$.',
+                'Le centre est la demi-somme des bornes : $\\frac{150 + 250}{2} = 200$. L’amplitude, elle, est la différence : $100$.',
             },
           },
           {
@@ -696,17 +712,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La pente de la fonction de répartition continue $F(x)$ sur la classe $[b_{j-1}, b_j[$ est exactement la **densité de fréquence** $d_j = f_j / a_j$ !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p3_q4',
-              type: 'mcq',
-              prompt: 'Pour une série continue, on connaît $F(100) = 0{,}25$ et $F(150) = 0{,}65$. Par interpolation linéaire, quelle proportion d’individus ont une valeur inférieure ou égale à $120$ ?',
-              options: [
-                '$0{,}35$',
-                '$0{,}41$',
-                '$0{,}45$',
-                '$0{,}50$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'On connaît $F(20) = 0{,}30$ et $F(30) = 0{,}70$. Par interpolation linéaire, $F(25) =$ ___.',
+              options: ['$0{,}50$', '$0{,}40$', '$0{,}55$', '$0{,}35$'],
+              correctAnswerIndex: 0,
               explanation:
-                'Sur $[100, 150[$, $a = 50$ et $f = 0{,}65 - 0{,}25 = 0{,}40$, donc $d = 0{,}40 / 50 = 0{,}008$. Ainsi $F(120) = 0{,}25 + (120 - 100) \\times 0{,}008 = 0{,}25 + 0{,}16 = 0{,}41$ ($41\\%$).',
+                '$25$ est au milieu de la classe $[20 ; 30[$ : on ajoute la moitié de $0{,}70 - 0{,}30 = 0{,}40$. $F(25) = 0{,}30 + 0{,}20 = 0{,}50$.',
             },
           },
           {
@@ -726,17 +738,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À amplitudes inégales, la **classe modale** est TOUJOURS la classe de **densité maximale** ($d_j$ ou $h_j$ max), JAMAIS celle d’effectif brut maximal !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p3_q5',
-              type: 'mcq',
-              prompt: 'Une distribution comporte trois classes : $[0, 10[$ ($n = 25$), $[10, 20[$ ($n = 35$) et $[20, 60[$ ($n = 60$). Quelle est la **classe modale** ?',
-              options: [
-                '$[20, 60[$, car $60$ est le plus grand effectif.',
-                '$[10, 20[$, car sa densité vaut $35/10 = 3{,}5$ contre $2{,}5$ pour $[0, 10[$ et $1{,}5$ pour $[20, 60[$.',
-                '$[0, 10[$, car c’est la première classe.',
-                'Aucune classe modale n’existe quand les amplitudes sont inégales.',
-              ],
+              type: 'true_false',
+              prompt:
+                'La classe modale est toujours celle qui contient le plus d’individus.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'On compare les densités $h_j = n_j / a_j$ : $25/10 = 2{,}5$ ; $35/10 = 3{,}5$ ; $60/40 = 1{,}5$. Le maximum de densité ($3{,}5$) est atteint sur $[10, 20[$, qui est donc la vraie classe modale.',
+                'Quand les amplitudes sont différentes, on compare les **densités** (effectif divisé par amplitude). $[0, 10[$ avec $30$ individus est plus dense que $[10, 50[$ avec $60$ individus.',
             },
           },
           {
@@ -771,6 +779,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Dans $[100 ; 150[$ ($a = 50$), la portion $[140 ; 150[$ vaut $10/50 = 1/5$, donc $\\frac{1}{5} \\times 45 = 9$ logements. Dans $[150 ; 200[$ ($a = 50$), $[150 ; 180[$ vaut $30/50 = 3/5$, donc $\\frac{3}{5} \\times 50 = 30$ logements. Total : $9 + 30 = 39$ logements.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : variables regroupées en classes',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa formule.',
+              pairs: [
+                { left: 'Amplitude de $[a, b[$', right: '$b - a$' },
+                { left: 'Centre de $[a, b[$', right: '$\\frac{a + b}{2}$' },
+                { left: 'Densité de fréquence', right: '$\\frac{\\text{fréquence}}{\\text{amplitude}}$' },
+                { left: 'Règle de Sturges', right: '$k \\approx 1 + 3{,}322 \\log_{10}(n)$' },
+              ],
+              explanation:
+                'L’idée derrière la densité : une classe large contient plus de monde, simplement parce qu’elle est large.',
             },
           },
         ],
@@ -877,17 +907,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p1_q2',
-              type: 'mcq',
-              prompt: 'Sur $400$ transactions e-commerce, $140$ ont été réglées par Mobile Money. Quel angle occupe ce secteur sur un **diagramme circulaire** ($360^\\circ$) ?',
-              options: [
-                '$63^\\circ$',
-                '$108^\\circ$',
-                '$126^\\circ$',
-                '$140^\\circ$',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Sur $200$ transactions, $90$ ont été payées en espèces. Dans un diagramme circulaire, ce secteur a un angle de ___.',
+              options: ['$90^\\circ$', '$45^\\circ$', '$180^\\circ$', '$162^\\circ$'],
+              correctAnswerIndex: 3,
               explanation:
-                'La fréquence relative vaut $f = \\frac{140}{400} = 0{,}35 = 35\\%$. L’angle sur $360^\\circ$ est $360 \\times 0{,}35 = 126^\\circ$ (ou $35 \\times 3{,}6 = 126^\\circ$).',
+                'La fréquence est $\\frac{90}{200} = 0{,}45$ et l’angle est $360 \\times 0{,}45 = 162^\\circ$.',
             },
           },
           {
@@ -905,17 +931,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Qualitatif = barres espacées d’ordre libre (tuyaux d’orgue) ; Quantitatif discret = **bâtons fins** placés exactement sur une **abscisse numérique graduée** !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p1_q3',
-              type: 'mcq',
-              prompt: 'Pourquoi représente-t-on une variable quantitative discrète par un **diagramme en bâtons** (segments fins) plutôt que par un histogramme (rectangles accolés) ?',
-              options: [
-                'Parce que les bâtons sont plus rapides à dessiner.',
-                'Parce que la variable ne prend que des valeurs numériques isolées et aucune valeur intermédiaire entre $v_j$ et $v_{j+1}$.',
-                'Parce que les effectifs sont toujours égaux.',
-                'Parce que l’axe des abscisses n’est pas gradué.',
-              ],
+              type: 'true_false',
+              prompt:
+                'Pour représenter le nombre d’enfants par famille, on trace un histogramme aux rectangles collés.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Un rectangle accolé suggère une densité répartie sur tout un intervalle continu. Un bâton fin en $v_j$ traduit fidèlement le fait que la masse statistique est concentrée sur des valeurs ponctuelles isolées.',
+                'Le nombre d’enfants est une variable **discrète** : il n’y a rien entre $2$ et $3$. On trace un diagramme en bâtons. L’histogramme est réservé aux variables continues.',
             },
           },
           {
@@ -961,17 +983,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur tout diagramme en barres ou en bâtons, l’axe des ordonnées doit impérativement démarrer à **$0$** afin que les rapports de hauteurs reflètent exactement les rapports numériques !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p1_q5',
-              type: 'mcq',
-              prompt: 'Un graphique en barres compare deux taux de satisfaction client : $82\\%$ (Service A) et $86\\%$ (Service B), mais l’axe des ordonnées commence à $80\\%$. Quel biais visuel cela crée-t-il ?',
-              options: [
-                'Aucun biais, la différence visuelle est fidèle à la réalité.',
-                'La barre B paraît $3$ fois plus haute que la barre A ($6$ unités vs $2$ unités), alors que le taux réel n’est que légèrement supérieur ($+4$ points).',
-                'La barre A paraît plus haute que la barre B.',
-                'Le graphique devient un histogramme continu.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Deux barres représentent $52\\,\\%$ et $56\\,\\%$, mais l’axe vertical commence à $50\\,\\%$. La seconde barre paraît ___ que la première.',
+              options: ['$4$ points plus haute', 'un peu plus haute', '$3$ fois plus haute', 'moins haute'],
+              correctAnswerIndex: 2,
               explanation:
-                'À partir de $80\\%$, la barre A mesure $82 - 80 = 2$ unités et la barre B mesure $86 - 80 = 6$ unités : B paraît visuellement $3$ fois plus grande que A alors que $86 / 82 \\approx 1{,}05$ !',
+                'À partir de $50\\,\\%$, les barres mesurent $2$ et $6$ unités : la seconde semble trois fois plus haute, alors que l’écart réel est de $4$ points. Regarde toujours où commence l’axe.',
             },
           },
           {
@@ -1000,6 +1018,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'L’abscisse où la fonction de répartition $F(x)$ atteint ou franchit la barre des $50\\%$ ($y = 0{,}50$) donne exactement la médiane $Me$ : ici $Me = 3$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : choisir un graphique',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque graphique à son emploi.',
+              pairs: [
+                { left: 'Tuyaux d’orgue', right: 'comparer les effectifs d’une variable qualitative' },
+                { left: 'Diagramme circulaire', right: 'montrer la part de chaque modalité' },
+                { left: 'Diagramme en bâtons', right: 'variable quantitative discrète' },
+                { left: 'Courbe en escaliers', right: 'fonction de répartition d’une variable discrète' },
+              ],
+              explanation:
+                'Sur la courbe en escaliers, la hauteur de chaque marche est la fréquence de la valeur correspondante.',
             },
           },
         ],
@@ -1062,17 +1102,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Règle absolue : dès que deux classes d’un tableau continu n’ont pas la même largeur, tu DOIS diviser chaque effectif (ou fréquence) par l’amplitude $a_j$ avant de tracer l’histogramme !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p2_q1',
-              type: 'mcq',
-              prompt: 'Dans un histogramme des fréquences correctement construit en densité ($d_j = f_j / a_j$), que vaut la **somme des aires** de tous les rectangles ?',
-              options: [
-                'Elle vaut l’effectif total $n$.',
-                'Elle vaut exactement $1$ (ou $100\\%$).',
-                'Elle vaut la somme des amplitudes $b_k - b_0$.',
-                'Elle dépend du choix de découpage en classes.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Dans un histogramme des fréquences tracé en densité, la somme des aires des rectangles vaut $1$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’aire du $j$-ème rectangle vaut $a_j \\times d_j = a_j \\times (f_j / a_j) = f_j$. La somme de toutes les aires vaut donc $\\sum_{j=1}^k f_j = 1$.',
+                'L’aire de chaque rectangle est amplitude $\\times$ densité, donc la fréquence de la classe. En additionnant toutes les fréquences, on trouve $1$, soit $100\\,\\%$.',
             },
           },
           {
@@ -1104,17 +1140,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p2_q2',
-              type: 'mcq',
-              prompt: 'Pour une amplitude de référence $a_0 = 5$ g sur la masse des œufs, la classe $[38 ; 48[$ ($a = 10$ g) contient $n = 51$ œufs. Quelle est sa hauteur corrigée $n’$ sur l’histogramme ?',
-              options: [
-                '$102$',
-                '$51$',
-                '$25{,}5$',
-                '$5{,}1$',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'L’amplitude de référence est $5$. Une classe d’amplitude $20$ contient $60$ individus. Sa hauteur corrigée dans l’histogramme est ___.',
+              options: ['$60$', '$240$', '$12$', '$15$'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’effectif corrigé rapporté à $a_0 = 5$ vaut $n’ = n \\times \\frac{a_0}{a} = 51 \\times \\frac{5}{10} = 25{,}5$.',
+                'La classe est $4$ fois plus large que la référence : on divise l’effectif par $4$. $60 \\times \\frac{5}{20} = 15$.',
             },
           },
           {
@@ -1223,17 +1255,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ogive **croissante** ($F_j$) $\\longrightarrow$ **bornes supérieures** $b_j$ (départ à $(b_0, 0)$). Ogive **décroissante** ($F_j^*$) $\\longrightarrow$ **bornes inférieures** $b_{j-1}$ (arrivée à $(b_k, 0)$).',
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p2_q5',
-              type: 'mcq',
-              prompt: 'La première classe d’une distribution continue est $[20, 30[$ avec une fréquence $f_1 = 0{,}20$. Quelles sont les coordonnées exactes des deux premiers points de l’**ogive croissante** ?',
-              options: [
-                '$(20, 0{,}20)$ et $(30, 0{,}20)$',
-                '$(25, 0)$ et $(25, 0{,}20)$',
-                '$(20, 0)$ et $(30, 0{,}20)$',
-                '$(0, 0)$ et $(25, 0{,}20)$',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'La première classe est $[10, 20[$, de fréquence $0{,}35$. L’ogive croissante commence par les points $(10 ; 0)$ et ___.',
+              options: ['$(15 ; 0{,}35)$', '$(20 ; 0{,}35)$', '$(10 ; 0{,}35)$', '$(20 ; 1)$'],
+              correctAnswerIndex: 1,
               explanation:
-                'À la borne inférieure $b_0 = 20$, la fréquence cumulée vaut $0$ : point $(20, 0)$. À la borne supérieure $b_1 = 30$, elle atteint $F_1 = 0{,}20$ : point $(30, 0{,}20)$.',
+                'La fréquence cumulée n’est atteinte qu’à la **fin** de la classe : on place le point au-dessus de la borne supérieure, jamais au-dessus du centre.',
             },
           },
           {
@@ -1263,6 +1291,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La pente de l’ogive sur $[b_{j-1}, b_j[$ vaut exactement $\\frac{f_j}{a_j} = d_j$. Le segment le plus raide correspond donc rigoureusement à la classe de densité maximale (la classe modale).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : histogramme et ogive',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément du dessin à ce qu’il représente.',
+              pairs: [
+                { left: 'Aire d’un rectangle', right: 'la fréquence de la classe' },
+                { left: 'Hauteur d’un rectangle', right: 'la densité de la classe' },
+                { left: 'Segment le plus raide de l’ogive', right: 'la classe modale' },
+                { left: 'Point de l’ogive à la hauteur $0{,}5$', right: 'la médiane' },
+              ],
+              explanation:
+                'La pente de l’ogive est égale à la densité : plus la courbe monte vite, plus il y a d’individus à cet endroit.',
             },
           },
         ],
@@ -1343,12 +1393,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p3_q1',
-              type: 'mcq',
-              prompt: "Une série compte $240$ salaires. Environ combien de salaires sont inférieurs ou égaux au troisième quartile $Q_3$ ?",
-              options: ["$60$","$120$","$180$","$240$"],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Une série compte $200$ salaires. Environ ___ salaires sont inférieurs ou égaux au premier quartile $Q_1$.',
+              options: ['$25$', '$50$', '$100$', '$150$'],
+              correctAnswerIndex: 1,
               explanation:
-                "$Q_3$ laisse $75\\%$ des observations en dessous : $0{,}75 \\times 240 = 180$ salaires. ($120$ correspond à la médiane, $60$ à $Q_1$.)",
+                '$Q_1$ laisse $25\\,\\%$ des valeurs en dessous : $0{,}25 \\times 200 = 50$.',
             },
           },
           {
@@ -1367,17 +1418,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne supprime jamais automatiquement un outlier sans l’inspecter : il peut s’agir d’une **erreur de saisie** à corriger, mais aussi d’un **signal métier majeur** (fraude ou client VIP) !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p3_q2',
-              type: 'mcq',
-              prompt: 'Une distribution de temps de livraison (en minutes) vérifie $Q_1 = 20$, $Me = 26$, $Q_3 = 32$. À partir de quelle durée stricte une livraison est-elle classée comme **valeur aberrante supérieure** selon Tukey ?',
-              options: [
-                'Au-delà de $44$ minutes.',
-                'Au-delà de $50$ minutes.',
-                'Au-delà de $38$ minutes.',
-                'Au-delà de $64$ minutes.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Une série a pour quartiles $Q_1 = 30$ et $Q_3 = 50$. Selon Tukey, une valeur est aberrante au-dessus de ___.',
+              options: ['$70$', '$80$', '$60$', '$110$'],
               correctAnswerIndex: 1,
               explanation:
-                'On a $IQR = Q_3 - Q_1 = 32 - 20 = 12$ minutes. La clôture supérieure vaut $B_{\\sup} = Q_3 + 1{,}5 \\times IQR = 32 + 1{,}5 \\times 12 = 32 + 18 = 50$ minutes.',
+                'L’écart interquartile est $50 - 30 = 20$. La limite supérieure est $Q_3 + 1{,}5 \\times 20 = 50 + 30 = 80$.',
             },
           },
           {
@@ -1448,17 +1495,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un boxplot ne permet JAMAIS de voir si une distribution est **unimodale** ou **bimodale** : seul l’histogramme révèle le nombre de modes (bosses) !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p3_q5',
-              type: 'mcq',
-              prompt: 'Quelle caractéristique importante d’une distribution quantitative est totalement **invisible** sur une boîte à moustaches classique ?',
-              options: [
-                'La médiane $Me$.',
-                'L’écart interquartile $IQR = Q_3 - Q_1$.',
-                'La présence de deux pics distincts (bimodalité) à l’intérieur de la boîte.',
-                'Les valeurs aberrantes situées au-delà de $Q_3 + 1{,}5 \\times IQR$.',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Une boîte à moustaches montre si une distribution a deux pics.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le boxplot n’affiche que $5$ quantiles et les outliers : deux bosses distinctes situées entre $Q_1$ et $Q_3$ sont complètement masquées par le rectangle uniforme.',
+                'Elle ne montre que les quartiles, les moustaches et les valeurs aberrantes. Deux pics cachés dans la boîte restent invisibles : il faut regarder aussi l’histogramme.',
             },
           },
           {
@@ -1487,6 +1530,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Par construction de Tukey, la moustache s’arrête à la dernière observation réelle située à l’intérieur des clôtures : ici $16 \\le 24{,}5$, tandis que $35$ est représenté par un point isolé.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : boîte à moustaches',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque partie du dessin à ce qu’elle montre.',
+              pairs: [
+                { left: 'Trait dans la boîte', right: 'la médiane' },
+                { left: 'Bords de la boîte', right: 'le premier et le troisième quartile' },
+                { left: 'Longueur de la boîte', right: 'l’écart interquartile' },
+                { left: 'Points isolés', right: 'les valeurs aberrantes' },
+              ],
+              explanation:
+                'La moustache s’arrête sur une vraie valeur de la série : la dernière qui reste dans la limite de Tukey.',
             },
           },
         ],
@@ -1563,17 +1628,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : le mode est la **modalité** (valeur de la variable $X$), JAMAIS son effectif $n_{\\max}$ !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p1_q1',
-              type: 'mcq',
-              prompt: 'Dans un relevé du nombre d’articles par panier sur $100$ commandes : $1$ article ($18$), $2$ articles ($37$), $3$ articles ($28$), $4$ articles ($17$). Quel est le **mode** de cette distribution ?',
-              options: [
-                '$37$',
-                '$2$ articles',
-                '$2{,}44$ articles',
-                '$3$ articles',
-              ],
+              type: 'true_false',
+              prompt:
+                'Pour $1$ article ($18$ commandes), $2$ articles ($37$ commandes) et $3$ articles ($28$ commandes), le mode est $37$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’effectif maximal est $37$, atteint pour la modalité $X = 2$ articles. Le mode est donc $2$ articles (ne pas confondre la valeur $v_j$ avec son effectif $n_j$).',
+                'Le mode est la **valeur** la plus fréquente, pas son effectif : c’est $2$ articles.',
             },
           },
           {
@@ -1620,17 +1681,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie JAMAIS de **trier la série par ordre croissant** avant de chercher la médiane ! Sur des données non triées, la valeur du milieu n’a aucun sens.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p1_q3',
-              type: 'mcq',
-              prompt: 'Quelle est la **médiane** de la série brute suivante (temps de réponse en secondes) : `14 ; 6 ; 22 ; 9 ; 11 ; 45` ?',
-              options: [
-                '$15{,}5$ s',
-                '$12{,}5$ s',
-                '$17{,}83$ s',
-                '$11$ s',
-              ],
+              type: 'fill_words',
+              prompt:
+                'La médiane de la série $5\\ ;\\ 18\\ ;\\ 7\\ ;\\ 12\\ ;\\ 9\\ ;\\ 30$ est ___.',
+              options: ['$9{,}5$', '$10{,}5$', '$13{,}5$', '$12$'],
               correctAnswerIndex: 1,
               explanation:
-                'On trie d’abord la série : `6 ; 9 ; 11 ; 14 ; 22 ; 45` ($n = 6$, pair). La médiane est la demi-somme des 3e et 4e valeurs : $Me = \\frac{11 + 14}{2} = 12{,}5$ s. (Remarquez que la moyenne vaut $17{,}83$ s, tirée vers le haut par $45$.)',
+                'On trie d’abord : $5, 7, 9, 12, 18, 30$. Il y a six valeurs : on prend la moyenne de la 3e et de la 4e, $\\frac{9 + 12}{2} = 10{,}5$.',
             },
           },
           {
@@ -1649,17 +1706,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie le bon sens : si $N_{\\text{préc}}$ est très proche de $n/2$, $Me$ doit être tout près de la borne inférieure $b_{\\inf}$ ; s’il en est loin, $Me$ se rapproche de $b_{\\sup}$ !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p1_q4',
-              type: 'mcq',
-              prompt: 'Sur une série continue de $n = 200$ salaires, la classe médiane est $[150 ; 200[$ (en milliers de F CFA) avec $n_{\\text{med}} = 60$ et un effectif cumulé précédent $N_{\\text{préc}} = 70$. Quelle est la médiane $Me$ ?',
-              options: [
-                '$175\\,000$ F CFA',
-                '$185\\,000$ F CFA',
-                '$165\\,000$ F CFA',
-                '$190\\,000$ F CFA',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Sur $100$ salaires, la classe médiane $[200 ; 300[$ a pour effectif $40$ et l’effectif cumulé avant elle est $30$. La médiane est ___.',
+              options: ['$250$', '$220$', '$275$', '$230$'],
               correctAnswerIndex: 0,
               explanation:
-                'On a $n/2 = 100$. La formule d’interpolation donne $Me = 150 + 50 \\times \\frac{100 - 70}{60} = 150 + 50 \\times \\frac{30}{60} = 150 + 25 = 175$ milliers de F CFA.',
+                'Il manque $50 - 30 = 20$ individus sur les $40$ de la classe, soit la moitié : $200 + 100 \\times \\frac{20}{40} = 250$.',
             },
           },
           {
@@ -1719,6 +1772,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le rang médian est $n/2 = 200$, compris entre $N_3 = 128$ et $N_4 = 240$ (classe $[53, 58[$, $a = 5$, $n_4 = 112$). Ainsi $Me = 53 + 5 \\times \\frac{200 - 128}{112} = 53 + \\frac{360}{112} \\approx 56{,}21$ g.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : valeurs centrales et quantiles',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque paramètre à sa définition.',
+              pairs: [
+                { left: 'Mode', right: 'la valeur la plus fréquente' },
+                { left: 'Médiane', right: 'la valeur qui partage la série en deux moitiés' },
+                { left: 'Troisième quartile', right: 'la valeur sous laquelle se trouvent $75\\,\\%$ des données' },
+                { left: 'Neuvième décile', right: 'la valeur sous laquelle se trouvent $90\\,\\%$ des données' },
+              ],
+              explanation:
+                'Tous ces paramètres, sauf le mode, demandent que les données soient d’abord rangées dans l’ordre.',
             },
           },
         ],
@@ -1807,17 +1882,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne fais JAMAIS la moyenne simple de deux moyennes de groupes de tailles différentes : pondère TOUJOURS chaque moyenne par l’effectif de son groupe !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p2_q2',
-              type: 'mcq',
-              prompt: 'Une filière compte un groupe A de $40$ étudiants (moyenne $13/20$) et un groupe B de $10$ étudiants (moyenne $18/20$). Quelle est la moyenne globale de la filière ?',
-              options: [
-                '$15{,}5/20$',
-                '$14{,}0/20$',
-                '$15{,}0/20$',
-                '$16{,}0/20$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un groupe de $30$ étudiants a $12$ de moyenne ; un groupe de $20$ étudiants a $17$ de moyenne. La moyenne générale est ___.',
+              options: ['$14{,}5$', '$15$', '$13$', '$14$'],
+              correctAnswerIndex: 3,
               explanation:
-                'Par associativité : $\\bar{x} = \\frac{40 \\times 13 + 10 \\times 18}{40 + 10} = \\frac{520 + 180}{50} = \\frac{700}{50} = 14{,}0/20$. (La demi-somme $15{,}5$ aurait ignoré que le groupe A est $4$ fois plus nombreux !)',
+                '$\\frac{30 \\times 12 + 20 \\times 17}{50} = \\frac{360 + 340}{50} = 14$. On ne fait pas $\\frac{12 + 17}{2} = 14{,}5$, car les groupes n’ont pas la même taille.',
             },
           },
           {
@@ -1868,17 +1939,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p2_q4',
-              type: 'mcq',
-              prompt: 'Un véhicule effectue un trajet aller à $90\\text{ km/h}$ et le même trajet retour à $60\\text{ km/h}$. Quelle est sa **vitesse moyenne exacte** sur l’aller-retour ?',
-              options: [
-                '$75\\text{ km/h}$',
-                '$72\\text{ km/h}$',
-                '$73{,}5\\text{ km/h}$',
-                '$70\\text{ km/h}$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un véhicule fait l’aller à $90$ km/h et le même trajet retour à $45$ km/h. Sa vitesse moyenne est ___.',
+              options: ['$67{,}5$ km/h', '$65$ km/h', '$45$ km/h', '$60$ km/h'],
+              correctAnswerIndex: 3,
               explanation:
-                'À distances égales, la vitesse moyenne est la moyenne harmonique : $H = \\frac{2 \\times 90 \\times 60}{90 + 60} = \\frac{10\\,800}{150} = 72\\text{ km/h}$.',
+                'À distances égales, on prend la moyenne harmonique : $\\frac{2 \\times 90 \\times 45}{90 + 45} = 60$ km/h. Le véhicule passe plus de temps à la vitesse la plus lente.',
             },
           },
           {
@@ -1929,17 +1996,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $\\bar{x}$ est très supérieure à $Me$, méfie-toi immédiatement : la distribution est tirée vers le haut par quelques valeurs très élevées !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p2_q6',
-              type: 'mcq',
-              prompt: 'Pourquoi les instituts statistiques privilégient-ils le **salaire médian** plutôt que le seul **salaire moyen** pour décrire le niveau de vie typique d’un pays ?',
-              options: [
-                'Parce que la médiane est plus grande que la moyenne.',
-                'Parce que la moyenne est très sensible aux très hauts revenus (outliers), alors que la médiane est robuste et reflète fidèlement le revenu central.',
-                'Parce qu’on ne peut pas calculer de moyenne sur des salaires.',
-                'Parce que la médiane tient compte de tous les montants extrêmes.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Quand quelques salaires sont énormes, la moyenne monte beaucoup plus que la médiane.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Une poignée de très hauts revenus tire fortement la moyenne vers le haut sans changer le niveau de vie de la majorité ; la médiane reste insensible à ces extrêmes.',
+                'La moyenne utilise toutes les valeurs, donc elle est tirée vers le haut ; la médiane ne dépend que du milieu de la série.',
             },
           },
           {
@@ -1970,6 +2033,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Centres : $c_1 = 5$, $c_2 = 15$, $c_3 = 30$ (attention à l’amplitude $20$ de la dernière classe !). Somme $\\sum n_j c_j = 20(5) + 50(15) + 30(30) = 100 + 750 + 900 = 1\\,750$. Effectif total $n = 100$, d’où $\\bar{x} = 17{,}5$.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : choisir la bonne moyenne',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la moyenne adaptée.',
+              pairs: [
+                { left: 'Notes avec des coefficients', right: 'moyenne arithmétique pondérée' },
+                { left: 'Taux de croissance successifs', right: 'moyenne géométrique' },
+                { left: 'Vitesses sur des distances égales', right: 'moyenne harmonique' },
+                { left: 'Taille typique des écarts à la moyenne', right: 'moyenne quadratique (écart-type)' },
+              ],
+              explanation:
+                'Pour des nombres positifs, on a toujours : harmonique $\\le$ géométrique $\\le$ arithmétique $\\le$ quadratique.',
             },
           },
         ],
@@ -2094,17 +2179,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au piège d’arrondi dans König-Huygens : comme $\\overline{X^2}$ et $\\bar{x}^2$ sont souvent très grands et proches (ex. $5\\,075$ et $4\\,970{,}25$), arrondir $\\bar{x}$ trop tôt détruit complètement la précision de $V(X)$ !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p3_q3',
-              type: 'mcq',
-              prompt: 'Sur une série de $n = 10$ observations, on connaît $\\sum x_i = 50$ et $\\sum x_i^2 = 340$. Quelle est la valeur exacte de la variance $V(X)$ par König-Huygens ?',
-              options: [
-                '$9$',
-                '$34$',
-                '$25$',
-                '$3$',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'Sur $20$ observations, $\\sum x_i = 80$ et $\\sum x_i^2 = 420$. La variance vaut ___.',
+              options: ['$21$', '$17$', '$\\sqrt{5}$', '$5$'],
+              correctAnswerIndex: 3,
               explanation:
-                'La moyenne vaut $\\bar{x} = 50/10 = 5$. La moyenne des carrés vaut $\\overline{X^2} = 340/10 = 34$. Par König-Huygens : $V(X) = 34 - 5^2 = 34 - 25 = 9$ (et $\\sigma = 3$).',
+                'La moyenne vaut $4$ et la moyenne des carrés vaut $21$. D’après König-Huygens : $V(X) = 21 - 4^2 = 5$.',
             },
           },
           {
@@ -2122,17 +2203,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La constante additive $b$ **disparaît totalement** dans $V(aX + b) = a^2 V(X)$, et le facteur multiplicatif $a$ sort **au carré** de la variance (et en valeur absolue $|a|$ de l’écart-type) !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p3_q4',
-              type: 'mcq',
-              prompt: 'Les salaires d’une PME ont un écart-type $\\sigma_X = 40\\,000$ F CFA. La direction décide d’augmenter tous les salaires de $10\\%$ puis d’ajouter une indemnité fixe de $20\\,000$ F CFA ($Y = 1{,}10 X + 20\\,000$). Quel est le nouvel écart-type $\\sigma_Y$ ?',
-              options: [
-                '$64\\,000$ F CFA',
-                '$44\\,000$ F CFA',
-                '$40\\,000$ F CFA',
-                '$60\\,000$ F CFA',
-              ],
+              type: 'true_false',
+              prompt:
+                'Si on ajoute $20\\,000$ FCFA à tous les salaires, l’écart-type augmente de $20\\,000$ FCFA.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’indemnité fixe $+20\\,000$ n’a aucun effet sur la dispersion. Seul le coefficient multiplicateur $1{,}10$ agit : $\\sigma_Y = 1{,}10 \\times 40\\,000 = 44\\,000$ F CFA.',
+                'Tous les salaires montent ensemble : les écarts entre eux ne changent pas, donc l’écart-type non plus. Seule une multiplication le modifie.',
             },
           },
           {
@@ -2150,17 +2227,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur une calculatrice scientifique, lis bien les touches : $\\sigma_x$ (diviseur $n$) sert en statistique descriptive, tandis que $s_x$ (diviseur $n - 1$) sert pour l’estimation sur échantillon !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p3_q5',
-              type: 'mcq',
-              prompt: 'Sur un échantillon de $n = 10$ mesures, la variance descriptive (divisée par $n$) vaut $V(X) = 18$. Que vaut la variance corrigée d’échantillon $s^{*2}$ (divisée par $n - 1$) ?',
-              options: [
-                '$16{,}2$',
-                '$20$',
-                '$18$',
-                '$19$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Sur $n = 5$ mesures, la variance descriptive (divisée par $n$) vaut $12$. La variance corrigée (divisée par $n - 1$) vaut ___.',
+              options: ['$15$', '$9{,}6$', '$12$', '$13$'],
+              correctAnswerIndex: 0,
               explanation:
-                'On a $s^{*2} = \\frac{n}{n - 1} V(X) = \\frac{10}{9} \\times 18 = 20$. (Vérification : $\\sum (x_i - \\bar{x})^2 = 10 \\times 18 = 180$, puis $180 / 9 = 20$.)',
+                'On multiplie par $\\frac{n}{n - 1} = \\frac{5}{4}$ : $12 \\times 1{,}25 = 15$. La variance corrigée est toujours un peu plus grande.',
             },
           },
           {
@@ -2187,6 +2260,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 '$\\bar{x} = 0{,}2(1) + 0{,}5(2) + 0{,}3(3) = 0{,}2 + 1{,}0 + 0{,}9 = 2{,}1$. Ensuite $\\overline{X^2} = 0{,}2(1) + 0{,}5(4) + 0{,}3(9) = 0{,}2 + 2{,}0 + 2{,}7 = 4{,}9$. Par König-Huygens : $V(X) = 4{,}9 - 2{,}1^2 = 4{,}9 - 4{,}41 = 0{,}49$ (soit $\\sigma = 0{,}7$).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : paramètres de dispersion',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque paramètre à sa définition.',
+              pairs: [
+                { left: 'Étendue', right: '$\\max - \\min$' },
+                { left: 'Écart interquartile', right: '$Q_3 - Q_1$' },
+                { left: 'Variance', right: '$\\overline{X^2} - \\bar{x}^2$' },
+                { left: 'Écart-type', right: '$\\sqrt{V(X)}$' },
+              ],
+              explanation:
+                'L’étendue dépend des deux valeurs extrêmes ; l’écart interquartile les ignore. L’écart-type a la même unité que les données.',
             },
           },
         ],
@@ -2245,17 +2340,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Attention** : ne jamais calculer de $CV$ sur une variable pouvant être négative ou de moyenne proche de $0$ (ex. températures en degrés Celsius ou rendements centrés sur $0$).',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p4_q1',
-              type: 'mcq',
-              prompt: 'Les ventes mensuelles du produit P1 ont $\\bar{x}_1 = 500$ unités ($\\sigma_1 = 50$) et celles de P2 ont $\\bar{x}_2 = 80$ unités ($\\sigma_2 = 20$). Quel produit a les ventes les plus **régulières (homogènes)** ?',
-              options: [
-                'P2, car son écart-type $20$ est inférieur à $50$.',
-                'P1, car $CV_1 = 50/500 = 10\\%$ est nettement plus faible que $CV_2 = 20/80 = 25\\%$.',
-                'Ils ont exactement la même homogénéité.',
-                'On ne peut pas comparer deux produits de volumes différents.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Les ventes d’un produit ont une moyenne de $400$ et un écart-type de $60$. Leur coefficient de variation est ___.',
+              options: ['$60\\,\\%$', '$15\\,\\%$', '$6{,}7\\,\\%$', '$24\\,\\%$'],
               correctAnswerIndex: 1,
               explanation:
-                'On compare les dispersions relatives : $CV_1 = 10\\%$ contre $CV_2 = 25\\%$. Les ventes de P1 fluctuent de $\\pm 10\\%$ autour de leur moyenne, elles sont donc bien plus régulières que celles de P2.',
+                '$CV = \\frac{\\sigma}{\\bar{x}} = \\frac{60}{400} = 0{,}15 = 15\\,\\%$. Il permet de comparer des séries de tailles ou d’unités différentes.',
             },
           },
           {
@@ -2273,17 +2364,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour retrouver $x_i$ à partir de son z-score, inverse la formule : $x_i = \\bar{x} + z_i \\cdot \\sigma$.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p4_q2',
-              type: 'mcq',
-              prompt: 'Une variable de scores a pour moyenne $\\bar{x} = 100$ et pour écart-type $\\sigma = 15$. Quel est le **z-score** d’un individu obtenant $130$, et que signifie-t-il ?',
-              options: [
-                '$z = +2{,}0$ : l’individu se situe à $2$ écarts-types au-dessus de la moyenne.',
-                '$z = +30$ : l’individu a $30$ points de plus.',
-                '$z = +1{,}3$ : l’individu dépasse la moyenne de $30\\%$.',
-                '$z = -2{,}0$ : l’individu est sous la moyenne.',
-              ],
+              type: 'true_false',
+              prompt:
+                'Avec une moyenne de $100$ et un écart-type de $15$, une valeur de $85$ a un z-score de $-1$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                '$z = \\frac{130 - 100}{15} = \\frac{30}{15} = +2{,}0$, soit exactement $2$ écarts-types au-dessus de la moyenne de la population.',
+                '$z = \\frac{85 - 100}{15} = -1$. Le signe moins indique que la valeur est **en dessous** de la moyenne.',
             },
           },
           {
@@ -2395,17 +2482,35 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À l’examen, conclus toujours un exercice de statistique descriptive univariée par une phrase de synthèse mêlant **position** ($\\bar{x}, Me$), **homogénéité** ($CV$) et **forme** (asymétrie) !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p4_q6',
-              type: 'mcq',
-              prompt: 'On mesure sur une distribution : $Q_1 = 20$, $Me = 25$, $Q_3 = 40$. Que vaut le coefficient d’asymétrie de **Yule** $A_Y = \\frac{Q_3 + Q_1 - 2Me}{Q_3 - Q_1}$ ?',
-              options: [
-                '$A_Y = +0{,}50$ (asymétrie positive, étalement à droite).',
-                '$A_Y = -0{,}50$ (asymétrie négative, étalement à gauche).',
-                '$A_Y = 0$ (symétrie parfaite).',
-                '$A_Y = +1{,}00$.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Pour $Q_1 = 10$, $Me = 16$ et $Q_3 = 30$, le coefficient de Yule $\\frac{Q_3 + Q_1 - 2Me}{Q_3 - Q_1}$ vaut ___.',
+              options: ['$+0{,}4$', '$-0{,}4$', '$+0{,}2$', '$0$'],
               correctAnswerIndex: 0,
               explanation:
-                '$A_Y = \\frac{40 + 20 - 2(25)}{40 - 20} = \\frac{60 - 50}{20} = \\frac{10}{20} = +0{,}50 > 0$, indiquant une asymétrie positive marquée vers la droite.',
+                '$\\frac{30 + 10 - 32}{30 - 10} = \\frac{8}{20} = 0{,}4$. Il est positif : la série s’étale vers les grandes valeurs.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : forme et comparaison',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch3_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque observation à son interprétation.',
+              pairs: [
+                { left: '$Mo < Me < \\bar{x}$', right: 'étalement vers la droite' },
+                { left: '$\\bar{x} < Me < Mo$', right: 'étalement vers la gauche' },
+                { left: '$z = +2$', right: '$2$ écarts-types au-dessus de la moyenne' },
+                { left: '$V_{\\text{inter}}$ élevée', right: 'les groupes ont des moyennes très différentes' },
+              ],
+              explanation:
+                'La moyenne se déplace toujours du côté où la série s’étale, car les valeurs extrêmes la tirent vers elles.',
             },
           },
         ],
@@ -2525,17 +2630,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Limitation majeure** : les deux distributions marginales seules ne disent **RIEN** sur le lien entre $X$ et $Y$ ! Deux tableaux très différents (l’un indépendant, l’autre fortement lié) peuvent avoir exactement les mêmes marges.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p1_q2',
-              type: 'mcq',
-              prompt: 'Dans un tableau de contingence $2 \\times 2$ sur $200$ clients, $120$ sont abonnés Premium et $80$ sont Standard ; par ailleurs $100$ résident à Abidjan et $100$ hors Abidjan. Que peut-on dire de la liaison entre abonnement et résidence ?',
-              options: [
-                'Les deux variables sont forcément indépendantes.',
-                'Les deux variables sont forcément liées.',
-                'On ne peut rien conclure sans connaître les effectifs conjoints $n_{ij}$ à l’intérieur du tableau, car les marges seules ne déterminent pas la liaison.',
-                'Il y a forcément $60$ clients Premium à Abidjan.',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Les totaux des lignes et des colonnes suffisent pour savoir si deux variables sont liées.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Connaître uniquement les totaux marginaux ($120, 80$ et $100, 100$) laisse une infinité de tableaux intérieurs possibles : $(60, 60; 40, 40)$ correspond à l’indépendance, mais $(100, 20; 0, 80)$ correspond à une très forte dépendance !',
+                'Avec les mêmes totaux, on peut remplir l’intérieur du tableau de plusieurs façons, avec ou sans liaison. Il faut connaître les effectifs de chaque case.',
             },
           },
           {
@@ -2553,17 +2654,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Repère le mot-clé « **Parmi les…** » ou « **Sachant que…** » : c’est l’effectif de CE sous-groupe précis qui va au **dénominateur** !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p1_q3',
-              type: 'mcq',
-              prompt: 'Dans une enquête sur $100$ clients ($60$ femmes, $40$ hommes), $36$ femmes et $10$ hommes ont acheté le produit A (soit $46$ acheteurs au total). Quelle est la proportion conditionnelle d’acheteurs de A **parmi les hommes** ($P(A \\mid \\text{Homme})$) ?',
-              options: [
-                '$10 / 100 = 10\\%$',
-                '$10 / 40 = 25\\%$',
-                '$10 / 46 \\approx 21{,}7\\%$',
-                '$46 / 100 = 46\\%$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Sur $100$ clients, il y a $40$ femmes et $60$ hommes ; $18$ femmes et $15$ hommes ont acheté un produit. Parmi les hommes, la part d’acheteurs est ___.',
+              options: ['$15\\,\\%$', '$33\\,\\%$', '$45\\,\\%$', '$25\\,\\%$'],
+              correctAnswerIndex: 3,
               explanation:
-                '« Parmi les hommes » fixe le dénominateur à l’effectif total des hommes ($40$) : $P(A \\mid \\text{Homme}) = 10/40 = 25\\%$ (alors que $10/46$ est $P(\\text{Homme} \\mid A)$ et $10/100$ est la fréquence conjointe).',
+                '« Parmi les hommes » : on divise par le nombre d’hommes, $\\frac{15}{60} = 25\\,\\%$. $\\frac{15}{100}$ serait la part des hommes acheteurs parmi **tous** les clients.',
             },
           },
           {
@@ -2583,12 +2680,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier l’indépendance dans un tableau de contingence, calcule $e_{ij} = \\frac{\\text{Total ligne } i \\times \\text{Total colonne } j}{\\text{Total général } n}$ et compare-le à l’effectif observé $n_{ij}$ !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p1_q4',
-              type: 'mcq',
-              prompt: "Dans un tableau de contingence portant sur $n = 300$ individus, la ligne 1 totalise $n_{1\\bullet} = 120$ et la colonne 2 totalise $n_{\\bullet 2} = 75$. Quel devrait être l’effectif théorique $e_{12}$ dans la case $(1, 2)$ sous hypothèse d’**indépendance** ?",
-              options: ["$25$","$30$","$45$","$40$"],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Sur $400$ personnes, une ligne totalise $100$ et une colonne totalise $120$. Si les variables sont indépendantes, la case commune devrait contenir ___ personnes.',
+              options: ['$25$', '$48$', '$30$', '$220$'],
+              correctAnswerIndex: 2,
               explanation:
-                "Sous indépendance, $e_{12} = \\frac{n_{1\\bullet} \\times n_{\\bullet 2}}{n} = \\frac{120 \\times 75}{300} = \\frac{9\\,000}{300} = 30$.",
+                'L’effectif théorique est $\\frac{100 \\times 120}{400} = 30$. S’il est très différent de l’effectif observé, les variables sont liées.',
             },
           },
           {
@@ -2645,6 +2743,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Sous indépendance, les taux de conversion conditionnels de chaque canal seraient identiques au taux marginal global ($14\\%$). L’écart marqué ($10\\%$ vs $20\\%$) traduit une liaison entre le canal et l’achat.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : tableau de contingence',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa définition.',
+              pairs: [
+                { left: 'Fréquence conjointe', right: 'effectif d’une case divisé par le total général' },
+                { left: 'Fréquence marginale', right: 'total d’une ligne divisé par le total général' },
+                { left: 'Fréquence conditionnelle', right: 'effectif d’une case divisé par le total de sa ligne' },
+                { left: '$\\chi^2 = 0$', right: 'indépendance parfaite dans l’échantillon' },
+              ],
+              explanation:
+                'Quand les fréquences conditionnelles sont les mêmes sur toutes les lignes, les deux variables sont indépendantes.',
             },
           },
         ],
@@ -2737,17 +2857,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La covariance peut être **positive, négative ou nulle**, contrairement à la variance qui est toujours $\\ge 0$ !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p2_q2',
-              type: 'mcq',
-              prompt: 'Sur $n = 5$ couples $(x_i, y_i)$, on donne $\\bar{x} = 4$, $\\bar{y} = 10$ et $\\sum_{i=1}^5 x_i y_i = 230$. Que vaut la covariance descriptive $\\mathrm{Cov}(X, Y)$ ?',
-              options: [
-                '$+6$',
-                '$-6$',
-                '$+46$',
-                '$+190$',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'Sur $4$ couples, $\\bar{x} = 3$, $\\bar{y} = 5$ et $\\sum x_i y_i = 72$. La covariance vaut ___.',
+              options: ['$57$', '$3$', '$-3$', '$18$'],
+              correctAnswerIndex: 1,
               explanation:
-                'Par la formule développée : $\\mathrm{Cov}(X, Y) = \\frac{\\sum x_i y_i}{n} - \\bar{x}\\bar{y} = \\frac{230}{5} - 4 \\times 10 = 46 - 40 = +6$.',
+                '$\\frac{72}{4} - 3 \\times 5 = 18 - 15 = 3$. Elle est positive : $X$ et $Y$ augmentent plutôt ensemble.',
             },
           },
           {
@@ -2765,17 +2881,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La covariance change d’ordre de grandeur quand on change d’unité ; le coefficient de corrélation $r = \\frac{\\mathrm{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$ est **sans unité** et **invariant** par toute transformation affine croissante !',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p2_q3',
-              type: 'mcq',
-              prompt: 'La corrélation linéaire entre le prix $X$ (en euros) et les ventes $Y$ (en unités) vaut $r(X, Y) = -0{,}78$. Si l’on exprime les prix en F CFA ($X’ = 655{,}957 X$) et les ventes en milliers ($Y’ = 0{,}001 Y$), que vaut $r(X’, Y’)$ ?',
-              options: [
-                '$-0{,}78 \\times 0{,}656$',
-                '$-0{,}78$ (strictement inchangé, car les facteurs $655{,}957 > 0$ et $0{,}001 > 0$ sont positifs).',
-                '$+0{,}78$',
-                'Impossible à savoir sans $\\sigma_X$.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Si on convertit les prix d’euros en FCFA, le coefficient de corrélation $r$ ne change pas.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les deux coefficients multiplicatifs sont strictement positifs, donc $\\mathrm{signe}(ac) = +1$ et $r(X’, Y’) = r(X, Y) = -0{,}78$.',
+                '$r$ n’a pas d’unité : le changement d’échelle se simplifie entre la covariance et l’écart-type. Seul un facteur négatif changerait son signe.',
             },
           },
           {
@@ -2843,17 +2955,35 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Corrélation** : $r = \\frac{3{,}8}{\\sqrt{2 \\times 7{,}6}} = \\frac{3{,}8}{\\sqrt{15{,}2}} \\approx +0{,}975$ (corrélation linéaire positive très forte !).',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p2_q6',
-              type: 'mcq',
-              prompt: 'Dans une étude sur $4$ entreprises, on connaît $V(X) = 4$, $V(Y) = 9$ et $\\mathrm{Cov}(X, Y) = -4{,}8$. Que vaut le coefficient de corrélation linéaire $r(X, Y)$ ?',
-              options: [
-                '$-0{,}80$',
-                '$-0{,}133$',
-                '$+0{,}80$',
-                '$-1{,}20$',
-              ],
+              type: 'fill_words',
+              prompt:
+                'On connaît $V(X) = 25$, $V(Y) = 16$ et $\\mathrm{Cov}(X, Y) = 14$. Le coefficient de corrélation est $r =$ ___.',
+              options: ['$0{,}7$', '$0{,}035$', '$2{,}8$', '$-0{,}7$'],
               correctAnswerIndex: 0,
               explanation:
-                'On prend d’abord les **écarts-types** : $\\sigma_X = \\sqrt{4} = 2$ et $\\sigma_Y = \\sqrt{9} = 3$. Puis $r = \\frac{-4{,}8}{2 \\times 3} = \\frac{-4{,}8}{6} = -0{,}80$ (liaison linéaire négative forte).',
+                'On divise par les **écarts-types** : $r = \\frac{14}{5 \\times 4} = 0{,}7$. Un résultat plus grand que $1$, comme $2{,}8$, est toujours le signe d’une erreur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : lire un coefficient de corrélation',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque valeur de $r$ au nuage de points.',
+              pairs: [
+                { left: '$r = 1$', right: 'tous les points sur une droite qui monte' },
+                { left: '$r = -0{,}9$', right: 'nuage étroit qui descend' },
+                { left: '$r = 0{,}4$', right: 'nuage large qui monte un peu' },
+                { left: '$r = 0$', right: 'aucune tendance en ligne droite' },
+              ],
+              explanation:
+                'Le signe donne le sens de la pente ; la valeur sans le signe dit si les points sont proches d’une droite.',
             },
           },
         ],
@@ -2914,17 +3044,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Pourquoi au carré ?** Pour éviter que les erreurs positives et négatives ne se compensent, pénaliser davantage les gros écarts, et obtenir une fonction quadratique lisse admettant un minimum global unique facile à calculer par dérivation.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p3_q1',
-              type: 'mcq',
-              prompt: 'Quelle quantité précise la droite de régression de $Y$ en $X$ par la méthode des **Moindres Carrés Ordinaires (MCO)** minimise-t-elle ?',
-              options: [
-                'La somme algébrique des résidus $\\sum (y_i - \\hat{y}_i)$.',
-                'La somme des carrés des résidus verticaux $\\sum (y_i - (ax_i + b))^2$.',
-                'Le produit des pentes $a \\times b$.',
-                'La variance de la variable explicative $V(X)$.',
-              ],
+              type: 'true_false',
+              prompt:
+                'La droite des moindres carrés rend la plus petite possible la somme des distances horizontales entre les points et la droite.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La méthode des MCO choisit $(a, b)$ de manière à rendre minimale la somme des carrés des écarts verticaux (Somme des Carrés des Résidus, SCR) entre valeurs observées $y_i$ et valeurs ajustées $\\hat{y}_i = ax_i + b$.',
+                'Elle minimise la somme des **carrés des écarts verticaux** : les différences entre la valeur observée $y_i$ et la valeur prévue $ax_i + b$.',
             },
           },
           {
@@ -2968,17 +3094,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p3_q2',
-              type: 'mcq',
-              prompt: 'Une droite de régression MCO de $Y$ en $X$ a pour pente $a = 2{,}5$. Sachant que les moyennes valent $\\bar{x} = 10$ et $\\bar{y} = 32$, quelle est l’équation exacte de la droite ?',
-              options: [
-                '$\\hat{y} = 2{,}5x + 32$',
-                '$\\hat{y} = 2{,}5x + 7$',
-                '$\\hat{y} = 2{,}5x - 7$',
-                '$\\hat{y} = 2{,}5x + 22$',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Une droite de régression a pour pente $a = 3$, avec $\\bar{x} = 6$ et $\\bar{y} = 20$. Son équation est $\\hat{y} =$ ___.',
+              options: ['$3x + 20$', '$3x - 2$', '$3x + 38$', '$3x + 2$'],
+              correctAnswerIndex: 3,
               explanation:
-                'La droite passe obligatoirement par $G(10, 32)$, donc $b = \\bar{y} - a\\bar{x} = 32 - 2{,}5 \\times 10 = 32 - 25 = 7$, d’où $\\hat{y} = 2{,}5x + 7$.',
+                'La droite passe par le point moyen : $b = 20 - 3 \\times 6 = 2$.',
             },
           },
           {
@@ -2996,17 +3118,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un $r = 0{,}50$ paraît moyen, mais $R^2 = 0{,}50^2 = 25\\%$ seulement ! Évalue toujours la qualité prédictive sur **$R^2$**, pas uniquement sur $r$.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p3_q3',
-              type: 'mcq',
-              prompt: 'Dans une régression linéaire simple entre le temps d’étude $X$ et la note d’examen $Y$, on obtient $r = +0{,}70$. Quelle part de la variance des notes est **inexpliquée** par ce modèle linéaire ?',
-              options: [
-                '$30\\%$',
-                '$49\\%$',
-                '$51\\%$ (car $R^2 = r^2 = 0{,}49$ expliqués, donc $1 - 0{,}49 = 51\\%$ inexpliqués).',
-                '$70\\%$',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Entre le temps de révision et la note, on trouve $r = 0{,}8$. Le modèle linéaire explique ___ de la variance des notes.',
+              options: ['$80\\,\\%$', '$64\\,\\%$', '$36\\,\\%$', '$20\\,\\%$'],
+              correctAnswerIndex: 1,
               explanation:
-                'La part expliquée vaut $R^2 = r^2 = (0{,}70)^2 = 0{,}49 = 49\\%$. La part résiduelle inexpliquée vaut donc $1 - R^2 = 51\\%$.',
+                'La part expliquée est $R^2 = r^2 = 0{,}8^2 = 0{,}64$. Les $36\\,\\%$ restants viennent d’autres causes.',
             },
           },
           {
@@ -3098,6 +3216,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'On substitue $\\bar{y} = 2\\bar{x} - 1$ dans la seconde équation : $\\bar{x} = 0{,}32(2\\bar{x} - 1) + 2{,}12 = 0{,}64\\bar{x} + 1{,}80 \\iff 0{,}36\\bar{x} = 1{,}80 \\iff \\bar{x} = 5$, puis $\\bar{y} = 2(5) - 1 = 9$.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : régression linéaire',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son sens.',
+              pairs: [
+                { left: 'Pente $a$', right: 'variation prévue de $Y$ quand $X$ augmente de $1$' },
+                { left: 'Résidu', right: 'écart entre la valeur observée et la valeur prévue' },
+                { left: '$R^2$', right: 'part de la variance expliquée par la droite' },
+                { left: 'Extrapolation', right: 'prévision en dehors des valeurs observées' },
+              ],
+              explanation:
+                'Une extrapolation est risquée : rien ne garantit que la tendance continue plus loin.',
+            },
+          },
         ],
       }),
 
@@ -3151,17 +3291,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Valeurs extrêmes** : $r_S = +1$ si les classements sont identiques ($\\sum d_i^2 = 0$) ; $r_S = -1$ si les classements sont parfaitement inversés ; $r_S \\approx 0$ en l’absence de relation monotone.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p4_q1',
-              type: 'mcq',
-              prompt: 'Sur $n = 5$ produits classés sans ex-æquo, la somme des carrés des différences de rangs vaut $\\sum d_i^2 = 2$. Quelle est la valeur exacte du coefficient de Spearman $r_S$ ?',
-              options: [
-                '$+0{,}90$',
-                '$+0{,}80$',
-                '$+0{,}95$',
-                '$-0{,}90$',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'Sur $n = 5$ candidats classés par deux jurys, $\\sum d_i^2 = 6$. Le coefficient de Spearman $1 - \\frac{6\\sum d_i^2}{n(n^2 - 1)}$ vaut ___.',
+              options: ['$0{,}3$', '$0{,}7$', '$0{,}94$', '$-0{,}7$'],
+              correctAnswerIndex: 1,
               explanation:
-                '$r_S = 1 - \\frac{6 \\times 2}{5(5^2 - 1)} = 1 - \\frac{12}{5 \\times 24} = 1 - \\frac{12}{120} = 1 - 0{,}10 = +0{,}90$.',
+                '$1 - \\frac{6 \\times 6}{5 \\times 24} = 1 - \\frac{36}{120} = 0{,}7$ : les deux jurys sont plutôt d’accord.',
             },
           },
           {
@@ -3207,17 +3343,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Corrélations fallacieuses** : sur des séries chronologiques qui croissent toutes avec le temps (ex. nombre d’abonnés 4G et production mondiale de cacao), on obtient mécaniquement des $r > 0{,}90$ dépourvus de tout lien causal.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p4_q3',
-              type: 'mcq',
-              prompt: 'Une étude observe une forte corrélation positive ($r = +0{,}88$) entre le nombre de pompiers envoyés sur un incendie ($X$) et le montant des dégâts matériels ($Y$). Quelle interprétation est rigoureuse ?',
-              options: [
-                'Les pompiers causent les dégâts : il faudrait en envoyer moins.',
-                'Il existe une variable confondante cachée (la taille initiale de l’incendie) qui augmente simultanément le nombre de pompiers déployés ET le montant des dégâts.',
-                'Le calcul de $r$ est forcément faux.',
-                'Les variables $X$ et $Y$ sont indépendantes.',
-              ],
+              type: 'true_false',
+              prompt:
+                'Les ventes de glaces et le nombre de noyades augmentent ensemble. On peut en conclure que les glaces causent des noyades.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’ampleur du sinistre est la cause commune (variable confondante) qui explique à la fois la mobilisation de nombreux pompiers et l’importance des dégâts : corrélation ne veut pas dire causalité !',
+                'Une troisième cause explique les deux : la chaleur. Elle fait vendre des glaces et attire plus de monde à l’eau. Une corrélation ne prouve pas une causalité.',
             },
           },
           {
@@ -3237,17 +3369,13 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Indépendance $\\implies r = 0$, mais **$r = 0 \\not\\implies$ indépendance** ! Une liaison parfaite en parabole symétrique donne exactement $r = 0$.',
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p4_q4',
-              type: 'mcq',
-              prompt: 'Pour les $5$ couples $(-2, 4), (-1, 1), (0, 0), (1, 1), (2, 4)$ vérifiant exactement $Y = X^2$, que vaut $r(X, Y)$ et que faut-il conclure ?',
-              options: [
-                '$r = +1$, car $Y$ dépend exactement de $X$.',
-                '$r = 0$, ce qui illustre qu’une liaison fonctionnelle non linéaire parfaite peut avoir une corrélation linéaire strictement nulle.',
-                '$r = -1$.',
-                '$X$ et $Y$ sont statistiquement indépendantes.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Quand $r = 0$, on peut affirmer qu’il n’y a pas de liaison ___ entre les deux variables.',
+              options: ['du tout', 'croissante ni décroissante', 'linéaire', 'statistique'],
+              correctAnswerIndex: 2,
               explanation:
-                'Par symétrie, $\\bar{x} = 0$ et $\\sum x_i y_i = 0$, donc $\\mathrm{Cov}(X, Y) = 0$ et $r = 0$, alors même que $Y = X^2$ est une relation déterministe parfaite !',
+                '$r$ ne mesure que les liaisons en ligne droite. Des points placés exactement sur la parabole $y = x^2$, de part et d’autre de $0$, donnent aussi $r = 0$.',
             },
           },
           {
@@ -3316,6 +3444,28 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 '$r_S = +0{,}96$ prouve que les classements concordent presque parfaitement (forte liaison monotone croissante), tandis que $r = +0{,}42$ révèle que les points s’écartent fortement d’une droite (courbure prononcée ou outlier massif).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : pièges de la corrélation',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_stat_ch4_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque piège à sa description.',
+              pairs: [
+                { left: 'Variable confondante', right: 'une cause cachée agit sur les deux variables' },
+                { left: 'Paradoxe de Simpson', right: 'la tendance change quand on sépare les groupes' },
+                { left: 'Valeur aberrante', right: 'un seul point fait beaucoup varier Pearson' },
+                { left: 'Liaison courbe et croissante', right: 'Spearman vaut $1$, Pearson moins' },
+              ],
+              explanation:
+                'Avant de commenter un coefficient, on regarde toujours le nuage de points.',
             },
           },
         ],

@@ -64,18 +64,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens l’image simple : envelopper = refermer sur soi ; développer = déployer son potentiel vers l’extérieur.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quelle notion oppose-t-on étymologiquement le « développement » pour illustrer le fait de « sortir de sa coquille » ?',
-              options: [
-                'L’extraversion',
-                'L’enveloppement (état de fermeture et de contraction statique)',
-                'L’accélération',
-                'L’adaptation',
-              ],
+                'Se développer, c’est sortir de sa coquille. C’est le contraire de l’ ___.',
+              options: ['extraversion', 'enveloppement', 'adaptation', 'accélération'],
               correctAnswerIndex: 1,
               explanation:
-                'Développer s’oppose à envelopper : c’est quitter une posture de fermeture et de contraction statique (État A) pour progresser vers l’expansion (État B).',
+                'L’enveloppement est un état fermé, qui ne bouge pas. Se développer, c’est s’ouvrir et avancer d’un état A vers un état B.',
             },
           },
           {
@@ -92,18 +87,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Écris sur une feuille deux colonnes : « Mes 5 forces » et « Mes 3 priorités d’amélioration » — c’est ton premier miroir objectif.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel pilier constitue la « première pierre angulaire » indispensable de toute démarche de développement personnel ?',
-              options: [
-                'L’imitation systématique d’une célébrité',
-                'La connaissance de soi (forces, limites, valeurs et motivations)',
-                'L’accumulation d’objets matériels',
-                'La compétition agressive envers son entourage',
-              ],
-              correctAnswerIndex: 1,
+                'Le premier pilier du développement personnel, celui qui guide tous les autres choix, est la ___.',
+              options: ['compétition', 'chance', 'connaissance de soi', 'richesse'],
+              correctAnswerIndex: 2,
               explanation:
-                'La connaissance de soi est le point de départ fondamental : comprendre son fonctionnement intérieur permet d’orienter ses choix de manière cohérente et durable.',
+                'Connaître ses forces, ses limites et ses valeurs permet de choisir une direction qui nous ressemble.',
             },
           },
           {
@@ -146,18 +136,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne juge jamais une journée uniquement à la récolte immédiate, mais aux graines d’effort et de méthode que tu as plantées.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans une logique d’amélioration continue, comment doit être traité un échec à un devoir ou un entretien ?',
-              options: [
-                'Comme la preuve définitive d’une incapacité permanente',
-                'Comme une donnée d’apprentissage permettant d’identifier les axes d’amélioration et d’ajuster sa méthode',
-                'Comme un sujet tabou à oublier immédiatement sans analyse',
-                'Comme une raison d’abandonner tout objectif ambitieux',
-              ],
-              correctAnswerIndex: 1,
+                'En amélioration continue, un devoir raté est une information utile.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’amélioration continue repose sur une posture proactive où chaque succès et chaque échec servent de carburant pour affiner ses compétences.',
+                'Il montre ce qu’il faut **retravailler**. On cherche l’erreur, puis on change de méthode.',
             },
           },
           {
@@ -214,6 +199,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Le développement personnel est une démarche de longue haleine : le soutien d’un binôme ou d’un entourage positif renforce la constance et prévient l’abandon.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Dynamique',
+            stepTitle: 'Retenir : croyances et responsabilité',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque pensée à ce qu’elle montre.',
+              pairs: [
+                { left: '« J’ai raté, je vais changer de méthode. »', right: 'l’amélioration continue' },
+                { left: '« C’est la faute des autres. »', right: 'le refus de sa responsabilité' },
+                { left: '« Je suis nul, c’est comme ça. »', right: 'une croyance destructrice' },
+                { left: '« Je peux progresser avec de l’entraînement. »', right: 'une croyance constructrice' },
+              ],
+              explanation:
+                'Le développement personnel remplace peu à peu les croyances qui bloquent par des croyances qui font avancer.',
+            },
+          },
         ],
       }),
 
@@ -253,18 +260,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Face à un imprévu (embouteillage à Abidjan, panne), applique le filtre stoïcien : « Qu’est-ce qui dépend encore de moi maintenant ? »',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel courant philosophique antique (représenté par Sénèque, Épictète et Marc Aurèle) enseigne à concentrer son énergie sur ce qui dépend de soi pour développer maîtrise émotionnelle et résilience ?',
-              options: [
-                'Le stoïcisme',
-                'Le mercantilisme',
-                'Le cubisme',
-                'Le positivisme logique',
-              ],
-              correctAnswerIndex: 0,
+                'Mettre son énergie sur ce qui dépend de soi, et accepter le reste : c’est l’idée centrale du ___.',
+              options: ['mercantilisme', 'stoïcisme', 'cubisme', 'fatalisme'],
+              correctAnswerIndex: 1,
               explanation:
-                'Les Stoïciens (Sénèque, Épictète, Marc Aurèle) placent la raison, la maîtrise des émotions et la distinction entre ce qui dépend de nous et le reste au cœur de la sérénité.',
+                'Sénèque, Épictète et Marc Aurèle sont des stoïciens. Le résultat d’un examen ne dépend pas entièrement de toi ; tes révisions, si.',
             },
           },
           {
@@ -307,18 +309,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège courant : confondre « introverti » et « timide ». Un introverti peut être un excellent orateur et leader, mais il a besoin de moments de calme pour recharger ses batteries !',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans la typologie psychologique de Carl Jung, que distingue fondamentalement l’axe introversion / extraversion ?',
-              options: [
-                'Le niveau d’intelligence mathématique d’une personne',
-                'La manière dont un individu oriente et recharge son énergie (monde intérieur/calme vs interactions extérieures)',
-                'La différence entre une personne polie et une personne impolie',
-                'L’âge biologique de l’individu',
-              ],
+                'Selon Carl Jung, une personne introvertie est moins intelligente qu’une personne extravertie.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Pour Carl Jung, introversion et extraversion décrivent deux orientations naturelles de l’énergie psychique, sans aucune hiérarchie de valeur ni confusion avec la timidité.',
+                'Ces deux mots décrivent seulement **où l’on retrouve son énergie** : dans le calme pour l’un, avec les autres pour l’autre. Aucun des deux n’est supérieur.',
             },
           },
           {
@@ -335,18 +332,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le tandem humaniste : Abraham Maslow (pyramide + auto-actualisation) et Carl Rogers (écoute empathique + potentiel humain).',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel concept central a été porté par Abraham Maslow et Carl Rogers dans le cadre de la psychologie humaniste ?',
-              options: [
-                'L’auto-actualisation (réalisation pleine de son potentiel, autonomie et créativité)',
-                'Le déterminisme génétique absolu',
-                'La soumission passive aux habitudes familiales',
-                'La programmation en langage binaire',
-              ],
-              correctAnswerIndex: 0,
+                'Maslow et Rogers appellent ___ le fait de réaliser pleinement son potentiel.',
+              options: ['autorégulation', 'individuation', 'auto-actualisation', 'automatisation'],
+              correctAnswerIndex: 2,
               explanation:
-                'Abraham Maslow et Carl Rogers ont fondé la psychologie humaniste autour de l’auto-actualisation : le déploiement plein et responsable des capacités de chaque individu.',
+                'C’est une idée de la psychologie humaniste. L’individuation, elle, vient de Carl Jung.',
             },
           },
           {
@@ -416,6 +408,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Sigmund Freud a révélé le rôle de l’inconscient dans nos comportements et nos blocages psychologiques, soulignant l’importance de mieux se connaître pour dépasser ses freins.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Racines philo',
+            stepTitle: 'Retenir : penseurs et idées',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque penseur à son idée.',
+              pairs: [
+                { left: 'Socrate', right: '« Connais-toi toi-même »' },
+                { left: 'William James', right: 'la force des habitudes répétées' },
+                { left: 'Sigmund Freud', right: 'l’influence de l’inconscient' },
+                { left: 'Carl Jung', right: 'les types introverti et extraverti' },
+              ],
+              explanation:
+                'Ces idées se complètent : se connaître, comprendre ce qui nous bloque, puis installer de bonnes habitudes.',
+            },
+          },
         ],
       }),
 
@@ -471,18 +485,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour mémoriser les 5 étages de Maslow de bas en haut, retiens l’acrostiche P-S-A-E-A : Physiologie, Sécurité, Appartenance, Estime, Auto-actualisation.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la pyramide des besoins d’Abraham Maslow (1943), quel besoin se situe tout au sommet (niveau 5) ?',
-              options: [
-                'Les besoins physiologiques (manger, dormir)',
-                'Le besoin de sécurité matérielle',
-                'Le besoin d’auto-actualisation (accomplissement de soi)',
-                'Le besoin de repos immédiat',
-              ],
+                'Dans la pyramide de Maslow, avoir un logement et un emploi stable répond au besoin de ___.',
+              options: ['estime', 'appartenance', 'sécurité', 'auto-actualisation'],
               correctAnswerIndex: 2,
               explanation:
-                'Le sommet de la pyramide de Maslow correspond à l’auto-actualisation (ou accomplissement de soi) : réaliser pleinement son potentiel, sa créativité et ses aspirations.',
+                'De bas en haut : besoins physiologiques, sécurité, appartenance, estime, auto-actualisation.',
             },
           },
           {
@@ -499,18 +508,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En entretien d’embauche, tes exemples de gestion calme d’un conflit ou d’écoute client prouvent directement ton intelligence émotionnelle.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Qu’a démontré Daniel Goleman en popularisant le concept d’intelligence émotionnelle dans les années 1990 ?',
-              options: [
-                'Que les émotions doivent être totalement supprimées au travail',
-                'Que la réussite personnelle et professionnelle dépend autant de la compréhension et de la régulation des émotions que des seules capacités intellectuelles (QI)',
-                'Que seul le QI détermine le succès d’un manager',
-                'Que les compétences techniques ne servent plus à rien',
-              ],
-              correctAnswerIndex: 1,
+                'Selon Daniel Goleman, savoir gérer ses émotions compte aussi dans la réussite professionnelle.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Daniel Goleman a montré que savoir identifier, réguler ses émotions et faire preuve d’empathie est un facteur déterminant de leadership et de réussite durable.',
+                'Le quotient intellectuel n’explique pas tout : **comprendre et gérer ses émotions** aide surtout à travailler avec les autres.',
             },
           },
           {
@@ -525,18 +529,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Grâce à la neuroplasticité, ton cerveau fonctionne comme un muscle : chaque répétition espacée renforce durablement tes circuits de mémoire !',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch1_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel apport majeur les neurosciences ont-elles apporté au développement personnel depuis les années 2000 ?',
-              options: [
-                'La preuve que le cerveau ne peut plus apprendre après 18 ans',
-                'Une compréhension scientifique des mécanismes de mémoire, d’attention, de neuroplasticité et de régulation émotionnelle',
-                'Le remplacement complet du sommeil par des boissons énergisantes',
-                'L’abandon de toute méthode d’organisation',
-              ],
-              correctAnswerIndex: 1,
+                'Le cerveau peut créer de nouvelles connexions quand on apprend : c’est la ___.',
+              options: ['neuroplasticité', 'résilience', 'procrastination', 'sociologie'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les neurosciences et la psychologie cognitive éclairent scientifiquement le fonctionnement de l’apprentissage, de la motivation et de la gestion du stress.',
+                'C’est un apport important des neurosciences : on peut progresser à tout âge, à condition de s’entraîner régulièrement.',
             },
           },
           {
@@ -616,6 +615,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Une démarche rigoureuse renforce l’autonomie, l’esprit critique et l’action structurée dans la durée, à l’opposé des promesses magiques.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Motivation',
+            stepTitle: 'Retenir : besoins de Maslow',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au besoin concerné.',
+              pairs: [
+                { left: 'Boire, manger et dormir', right: 'besoin physiologique' },
+                { left: 'Avoir des amis et une équipe', right: 'besoin d’appartenance' },
+                { left: 'Être félicité pour son travail', right: 'besoin d’estime' },
+                { left: 'Réaliser son plein potentiel', right: 'besoin d’auto-actualisation' },
+              ],
+              explanation:
+                'Il manque le deuxième niveau, le besoin de sécurité : un toit, un revenu stable, être protégé.',
             },
           },
         ],
@@ -703,18 +724,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Prends 10 minutes aujourd’hui pour écrire tes 3 grands objectifs de l’année universitaire sur papier ou dans Google Docs : le simple fait d’écrire multiplie la clarté !',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi est-il recommandé d’écrire son rêve dès qu’il prend forme dans son esprit ?',
-              options: [
-                'Pour le publier immédiatement sur tous les réseaux sociaux',
-                'Pour lui donner corps, clarifier le cap et amorcer le passage de l’imaginaire au plan d’action concret',
-                'Parce que la mémoire humaine ne dure que 10 secondes',
-                'Pour éviter d’avoir à fournir des efforts ensuite',
-              ],
+                'L’ordre conseillé est : rêve, ___ , buts, objectifs, actions.',
+              options: ['bilan', 'vision', 'critique', 'repos'],
               correctAnswerIndex: 1,
               explanation:
-                'Écrire son rêve le sort du flou mental, crée un engagement clair envers soi-même et permet de le découper en vision, buts et objectifs mesurables.',
+                'La vision est l’image claire du futur que l’on veut. Elle transforme un rêve flou en une direction.',
             },
           },
           {
@@ -731,17 +747,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les recruteurs pardonnent souvent une lacune technique que l’on peut former, mais rarement un manque de loyauté, de ponctualité ou de courtoisie.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p1_q3',
-              type: 'mcq',
-              prompt: 'Comment définit-on exactement le « savoir-être » dans la vie quotidienne et professionnelle ?',
-              options: [
-                'La liste des logiciels installés sur un ordinateur',
-                'L’ensemble des qualités personnelles et comportementales (courtoisie, maîtrise émotionnelle, discipline, résilience, bon relationnel)',
-                'Le montant du salaire de départ d’un jeune diplômé',
-                'La mémorisation par cœur de dates historiques',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Être poli, ponctuel et calme sous la pression, c’est du ___.',
+              options: ['savoir-faire', 'savoir théorique', 'savoir-être', 'matériel'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le savoir-être correspond aux attitudes et qualités comportementales qui régissent notre rapport au travail, aux obstacles et aux autres.',
+                'Le savoir-être regroupe les comportements. Le savoir-faire regroupe les compétences pratiques, comme programmer ou monter une vidéo.',
             },
           },
           {
@@ -761,18 +773,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Quand la motivation manque, réduis la marche d’entrée : engage-toi à travailler juste 5 minutes — une fois lancé, l’inertie disparaît !',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi la discipline est-elle considérée comme plus fiable que la simple motivation émotionnelle pour atteindre un grand objectif ?',
-              options: [
-                'Parce que la motivation fluctue au gré de l’humeur, tandis que la discipline assure la régularité de l’action même les jours difficiles',
-                'Parce que la discipline interdit toute pause ou loisir',
-                'Parce que la motivation empêche d’apprendre',
-                'Parce que la discipline ne demande aucun objectif clair',
-              ],
-              correctAnswerIndex: 0,
+                'La motivation est plus fiable que la discipline pour tenir jusqu’au bout.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La motivation lance le mouvement, mais seule la discipline maintient l’effort régulier lorsque la fatigue ou les obstacles surviennent.',
+                'La motivation change avec l’humeur. La **discipline** fait travailler aussi les jours où l’on n’en a pas envie.',
             },
           },
           {
@@ -823,6 +830,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Être maître de son destin signifie s’engager activement avec préparation, éthique et persévérance, car personne ne peut jouer notre vie à notre place.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Posture',
+            stepTitle: 'Retenir : du rêve à l’action',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque niveau à son exemple.',
+              pairs: [
+                { left: 'Rêve', right: '« J’aimerais travailler dans le numérique. »' },
+                { left: 'Vision', right: '« Dans cinq ans, je dirige mon studio de jeux. »' },
+                { left: 'Objectif', right: '« Finir mon premier jeu avant le 30 juin. »' },
+                { left: 'Action', right: '« Coder une heure chaque soir. »' },
+              ],
+              explanation:
+                'Plus on descend, plus c’est précis. Une action se fait aujourd’hui ; un rêve, non.',
             },
           },
         ],
@@ -910,18 +939,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Fais toujours le test express « M + T » : y a-t-il un nombre mesurable et une date calendrier précise dans ta phrase ?',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un étudiant écrit : « Je veux économiser 100 000 FCFA en mettant 10 000 FCFA de côté chaque mois grâce à mon job étudiant. » Quel critère SMART manque encore explicitement ?',
-              options: [
-                'Le critère Mesurable',
-                'Le critère Spécifique',
-                'Le critère Temporellement défini (la date précise de début et d’échéance finale)',
-                'Aucun critère ne manque',
-              ],
+                '« Je veux lire 6 livres. » Dans cet objectif SMART, il manque surtout ___.',
+              options: ['un nombre', 'un thème de travail', 'une date limite', 'une récompense'],
               correctAnswerIndex: 2,
               explanation:
-                'Le montant (100 000 FCFA) et le rythme (10 000 FCFA/mois) sont mesurables, mais il manque une date butoir explicite (ex. « d’ici le 30 novembre ») pour ancrer l’échéance dans le calendrier.',
+                'Le nombre 6 le rend mesurable, mais on ne sait pas pour quand : c’est le critère **T**, « temporellement défini ».',
             },
           },
           {
@@ -967,18 +991,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ton objectif de la semaine : passer chaque jour au moins 1 heure protégée dans le Quadrant 2 (Important mais pas encore urgent).',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la matrice d’Eisenhower, comment doit-on traiter une tâche à la fois **importante** pour votre avenir mais **non urgente** aujourd’hui (ex. préparer un examen prévu dans un mois) ?',
-              options: [
-                'L’éliminer définitivement',
-                'La planifier dans son agenda (Quadrant 2) avant qu’elle ne devienne une urgence stressante',
-                'La déléguer à un inconnu',
-                'Attendre la veille au soir pour la traiter en urgence',
-              ],
-              correctAnswerIndex: 1,
+                'Dans la matrice d’Eisenhower, une tâche importante mais non urgente doit être ___.',
+              options: ['éliminée', 'déléguée', 'faite tout de suite', 'planifiée'],
+              correctAnswerIndex: 3,
               explanation:
-                'Les tâches importantes mais non urgentes (Quadrant 2) doivent être planifiées proactivement : c’est la clé de la sérénité et de la haute performance.',
+                'On lui réserve un créneau dans l’agenda, avant qu’elle ne devienne urgente. C’est le cas des révisions d’un examen lointain.',
             },
           },
           {
@@ -1049,18 +1068,35 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le monotâche focalisé produit un travail plus rapide et de bien meilleure qualité que le multitâche fragmenté.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p2_q6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel effet réel a la consultation permanente des notifications smartphone pendant une séance de révision ?',
-              options: [
-                'Elle double la vitesse de mémorisation profonde',
-                'Elle fragmente l’attention et impose un coût cognitif de reconcentration qui ralentit fortement l’apprentissage',
-                'Elle renforce automatiquement la discipline',
-                'Elle n’a aucun impact mesurable sur la concentration',
-              ],
+                'Regarder ses notifications pendant qu’on révise ne ralentit pas l’apprentissage.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Chaque interruption brise l’attention soutenue et oblige le cerveau à reconstruire son fil de pensée, augmentant à la fois la durée et les erreurs.',
+                'À chaque interruption, le cerveau doit **se reconcentrer**. On met plus de temps et on fait plus d’erreurs.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Objectifs',
+            stepTitle: 'Retenir : matrice d’Eisenhower',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque tâche à la bonne décision.',
+              pairs: [
+                { left: 'Urgent et important', right: 'le faire tout de suite' },
+                { left: 'Important, mais non urgent', right: 'le planifier' },
+                { left: 'Urgent, mais peu important', right: 'le déléguer si possible' },
+                { left: 'Ni urgent ni important', right: 'l’éliminer' },
+              ],
+              explanation:
+                'La loi de Pareto complète cette matrice : environ 20 % des actions donnent 80 % des résultats, donc on commence par elles.',
             },
           },
         ],
@@ -1110,18 +1146,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si tu procrastines sur une tâche, demande-toi aussitôt : « Est-ce qu’elle me fait peur, ou est-ce qu’elle est juste trop floue ? »',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Selon la psychologie comportementale, quelle est l’une des causes les plus fréquentes de la procrastination ?',
-              options: [
-                'Un excès de clarté et de simplicité dans la tâche',
-                'L’évitement émotionnel lié à la peur de l’échec, au perfectionnisme ou à une tâche perçue comme trop vaste et floue',
-                'Le fait d’avoir dormi 8 heures la nuit précédente',
-                'L’utilisation d’un agenda structuré',
-              ],
+                'La procrastination vient presque toujours de la paresse.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'On procrastine rarement par simple paresse, mais pour éviter l’inconfort émotionnel provoqué par une tâche floue, intimidante ou soumise au perfectionnisme.',
+                'Elle vient souvent d’une **émotion désagréable** : peur de rater, perfectionnisme, tâche trop grande ou trop floue.',
             },
           },
           {
@@ -1141,17 +1172,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si une idée parasite te vient pendant tes 25 minutes (« Penser à payer la facture »), note-la vite sur un post-it et reviens immédiatement à ta tâche !',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p3_q2',
-              type: 'mcq',
-              prompt: 'Quelle est la cadence classique d’un cycle de la méthode Pomodoro ?',
-              options: [
-                '3 heures sans pause suivies de 2 minutes de repos',
-                '25 minutes de concentration exclusive sur une tâche suivies de 5 minutes de pause (puis une grande pause après 4 cycles)',
-                '5 minutes de travail suivies de 25 minutes sur les réseaux sociaux',
-                'Travailler toute la nuit uniquement la veille des examens',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Dans la méthode Pomodoro, on fait une grande pause après ___ cycles de 25 minutes.',
+              options: ['1', '2', '10', '4'],
+              correctAnswerIndex: 3,
               explanation:
-                'La méthode Pomodoro alterne des blocs courts de 25 minutes de focus total et 5 minutes de récupération, avec une pause longue de 15 à 30 minutes tous les 4 cycles.',
+                'Après chaque cycle, on prend 5 minutes de pause ; après le quatrième, une pause de 15 à 30 minutes.',
             },
           },
           {
@@ -1194,18 +1221,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’hésite pas à solliciter respectueusement un étudiant de L3/Master ou un professionnel bienveillant comme mentor : la plupart aiment transmettre.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch2_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle définition correspond exactement au rôle d’un « mentor » dans une démarche de développement personnel ou professionnel ?',
-              options: [
-                'Une personne expérimentée qui a déjà emprunté et réussi le chemin que vous visez et qui vous guide par ses enseignements',
-                'Un camarade qui fait vos devoirs à votre place',
-                'Un logiciel qui bloque votre téléphone',
-                'Un critique anonyme sur Internet',
-              ],
-              correctAnswerIndex: 0,
+                'Une personne expérimentée qui a déjà réussi le parcours que tu vises et qui te conseille est un ___.',
+              options: ['binôme', 'coach', 'mentor', 'recruteur'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le mentor est une figure expérimentée ayant déjà parcouru le chemin visé, qui transmet son retour d’expérience — et à terme, chacun peut devenir mentor à son tour.',
+                'Le **binôme** avance en même temps que toi. Le **coach** t’aide à trouver tes propres réponses par ses questions. Le mentor partage son expérience.',
             },
           },
           {
@@ -1258,6 +1280,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le manque de sommeil altère la concentration, la logique et la restitution des connaissances, alors que le sommeil consolide les apprentissages de la journée.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Psychologie',
+            stepTitle: 'Retenir : agir contre la procrastination',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque difficulté à son remède.',
+              pairs: [
+                { left: 'La tâche est énorme', right: 'la découper en petites étapes' },
+                { left: 'Je suis distrait par mon téléphone', right: 'faire un Pomodoro sans téléphone' },
+                { left: 'J’oublie de réviser', right: 'lier la révision à un signal fixe' },
+                { left: 'Je me décourage seul', right: 'travailler avec un binôme' },
+              ],
+              explanation:
+                'L’important est de commencer petit : une fois lancé, continuer devient beaucoup plus facile.',
             },
           },
         ],
@@ -1324,18 +1368,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Observe tes propres signaux précoces de stress (épaules tendues, respiration haute) pour agir avant que le distress ne s’installe.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle différence sépare le stress mobilisateur ponctuel (eustress) du stress chronique excessif (distress) ?',
-              options: [
-                'L’eustress stimule ponctuellement la vigilance et la performance, tandis que le distress prolongé épuise l’organisme et altère la concentration',
-                'L’eustress survient uniquement la nuit et le distress uniquement le matin',
-                'Le distress améliore toujours la mémoire à long terme',
-                'Il n’existe aucune différence physiologique ni psychologique',
-              ],
+                'Un petit stress qui réveille l’attention avant un oral s’appelle l’ ___.',
+              options: ['eustress', 'épuisement', 'empathie', 'impulsivité'],
               correctAnswerIndex: 0,
               explanation:
-                'Un stress modéré et ponctuel mobilise l’énergie face à un enjeu, alors qu’un stress intense ou durable (distress) dégrade la clarté mentale et la santé.',
+                'L’**eustress** est court et utile. Le **distress** est trop fort ou dure trop longtemps : il fatigue et trouble la concentration.',
             },
           },
           {
@@ -1398,18 +1437,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour retenir les 5 piliers de Goleman : 3 pour Soi (Conscience, Maîtrise, Motivation) + 2 pour Autrui (Empathie, Compétences sociales).',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans le modèle de Daniel Goleman, quelle composante consiste à percevoir et comprendre les émotions ainsi que le point de vue de son interlocuteur ?',
-              options: [
-                'L’empathie',
-                'L’impulsivité',
-                'La procrastination',
-                'L’enveloppement',
-              ],
-              correctAnswerIndex: 0,
+                'Comprendre ce que ressent l’autre et se mettre à sa place, c’est ___.',
+              options: ['l’autorégulation', 'la motivation', 'l’empathie', 'la visualisation'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’empathie est la quatrième composante de l’intelligence émotionnelle chez Goleman : elle permet de comprendre le vécu émotionnel d’autrui sans jugement hâtif.',
+                'C’est l’une des cinq composantes de l’intelligence émotionnelle chez Goleman. L’autorégulation, elle, concerne ses propres réactions.',
             },
           },
           {
@@ -1450,18 +1484,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Visualisation mentale + répétition concrète = baisse drastique de l’anxiété de performance.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans quel cadre la visualisation positive est-elle réellement efficace avant un oral ou un entretien ?',
-              options: [
-                'En remplaçant complètement les révisions et la préparation du sujet',
-                'En complément d’une préparation sérieuse, pour habituer mentalement le cerveau à une posture calme et maîtrisée',
-                'Uniquement si l’on ne prépare aucun support',
-                'En imaginant uniquement les pires scénarios catastrophes',
-              ],
-              correctAnswerIndex: 1,
+                'La visualisation positive ne remplace pas la préparation d’un oral.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La visualisation positive amplifie les effets d’une préparation concrète en créant des repères mentaux apaisants pour le jour J.',
+                'Elle **complète** un vrai entraînement : on imagine la scène pour être plus calme, mais il faut aussi avoir préparé son sujet.',
             },
           },
           {
@@ -1488,6 +1517,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Chaque émotion remplit une fonction adaptative : l’accueillir et la nommer permet de comprendre le besoin sous-jacent et de choisir une réponse proportionnée.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Biologie',
+            stepTitle: 'Retenir : émotions et réactions',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque émotion au besoin qu’elle signale souvent.',
+              pairs: [
+                { left: 'Peur', right: 'se préparer ou se protéger' },
+                { left: 'Colère', right: 'faire respecter une limite' },
+                { left: 'Tristesse', right: 'être soutenu' },
+                { left: 'Joie', right: 'partager et recommencer' },
+              ],
+              explanation:
+                'Une émotion est un signal. On l’écoute, on respire lentement, puis on choisit comment agir.',
             },
           },
         ],
@@ -1530,17 +1581,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour renforcer ton estime de soi cette semaine, tiens une promesse précise que tu t’es faite à toi-même (même petite).',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p2_q1',
-              type: 'mcq',
-              prompt: 'Comment se définit fondamentalement l’estime de soi ?',
-              options: [
-                'Le nombre d’abonnés sur un compte Instagram',
-                'Le jugement de valeur global porté sur soi, lié à l’écart entre le Moi réel et le Moi idéal et à la conformité avec ses valeurs',
-                'La capacité technique à réparer un ordinateur',
-                'Le fait de ne jamais reconnaître aucune erreur',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'L’estime de soi dépend de l’écart entre le Moi réel et le Moi ___.',
+              options: ['social', 'caché', 'idéal', 'passé'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’estime de soi est une appréciation globale de sa valeur personnelle, proportionnelle à la cohérence entre le Moi réel, le Moi idéal et ses valeurs.',
+                'Le Moi réel est ce que je suis ; le Moi idéal, ce que je voudrais être. Si l’écart paraît énorme, l’estime de soi baisse.',
             },
           },
           {
@@ -1557,18 +1604,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le duo : Estime de soi = « Je vaux quelque chose » (global) ; Confiance en soi = « Je peux réussir cette tâche précise » (contextualisé).',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi dit-on que la confiance en soi est « contextualisée » et comment se développe-t-elle le plus solidement ?',
-              options: [
-                'Elle dépend du domaine concerné et se renforce en acquérant des compétences par des défis de difficulté graduée',
-                'Elle est identique dans absolument tous les domaines dès la naissance',
-                'Elle ne peut jamais être modifiée par l’expérience',
-                'Elle s’acquiert en évitant toute situation nouvelle',
-              ],
-              correctAnswerIndex: 0,
+                'Une personne qui a confiance en elle au football a forcément confiance en elle à l’oral.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La confiance en soi repose sur l’expérience accumulée dans un domaine précis et progresse grâce à l’acquisition de compétences par étapes de difficulté graduée.',
+                'La confiance en soi dépend du **domaine**. Elle se construit avec l’expérience, par des défis de plus en plus difficiles.',
             },
           },
           {
@@ -1613,18 +1655,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour retenir Johari : Publique = tous voient ; Aveugle = eux seuls ; Cachée = moi seul ; Inconnue = personne encore.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p2_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans la fenêtre de Johari (Luft & Ingham), comment nomme-t-on la zone regroupant les comportements ou qualités que votre entourage perçoit chez vous mais dont vous n’avez pas conscience ?',
-              options: [
-                'La zone Publique',
-                'La zone Aveugle',
-                'La zone Cachée',
-                'La zone Inconnue',
-              ],
-              correctAnswerIndex: 1,
+                'Tes amis remarquent que tu coupes souvent la parole, mais toi, tu ne le sais pas. C’est dans ta zone ___.',
+              options: ['publique', 'cachée', 'aveugle', 'inconnue'],
+              correctAnswerIndex: 2,
               explanation:
-                'La zone Aveugle contient les traits identifiés par les autres mais ignorés par la personne elle-même ; elle se réduit grâce à l’écoute de feedbacks constructifs.',
+                'La zone aveugle : les autres le voient, pas moi. Écouter leurs retours permet de la réduire.',
             },
           },
           {
@@ -1677,6 +1714,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Mesurer son propre chemin parcouru (comparaison verticale) nourrit la fierté réaliste et l’amélioration continue sans tomber dans le découragement du biais de vitrine.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Moi réel / idéal',
+            stepTitle: 'Retenir : fenêtre de Johari',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque zone à sa définition.',
+              pairs: [
+                { left: 'Zone publique', right: 'connue de moi et des autres' },
+                { left: 'Zone cachée', right: 'connue de moi seulement' },
+                { left: 'Zone aveugle', right: 'connue des autres seulement' },
+                { left: 'Zone inconnue', right: 'connue de personne' },
+              ],
+              explanation:
+                'Parler de soi réduit la zone cachée ; écouter les retours réduit la zone aveugle. La zone publique s’agrandit.',
             },
           },
         ],
@@ -1734,18 +1793,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Quand tu vois un camarade exceller, demande-lui sa méthode au lieu de l’envier : c’est le réflexe pur du Growth Mindset !',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p3_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle réaction illustre typiquement un « Growth Mindset » (état d’esprit de développement) selon Carol Dweck ?',
-              options: [
-                'Éviter toute matière difficile pour ne jamais risquer une note moyenne',
-                'Rejeter systématiquement les remarques de son enseignant',
-                'Considérer une difficulté ou une erreur comme une étape normale d’apprentissage invitant à ajuster sa méthode',
-                'Croire que l’on naît doué ou nul en gestion pour toute sa vie',
-              ],
-              correctAnswerIndex: 2,
+                'Une personne qui a un « Growth Mindset » accepte les défis pour progresser.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Dans le Growth Mindset, les défis, les erreurs et les retours constructifs sont perçus comme des leviers essentiels pour développer de nouvelles compétences.',
+                'Elle pense que l’on devient meilleur en s’entraînant. Le « **Fixed** Mindset » croit que le talent est fixé pour toujours, et il évite les risques.',
             },
           },
           {
@@ -1760,13 +1814,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Chaque fois que tu te surprends à penser « Je n’y arrive pas », rajoute aussitôt « … pas encore, quelle étape puis-je tester ? ».',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel petit mot Carol Dweck recommande-t-elle d’ajouter à une phrase découragée (« Je ne sais pas faire… ») pour basculer instantanément en Growth Mindset ?',
-              options: ['« Jamais »', '« Encore »', '« Impossible »', '« Toujours »'],
-              correctAnswerIndex: 1,
+                'Selon Carol Dweck, on peut corriger la phrase « Je ne comprends pas » ainsi : « Je ne comprends pas ___ ».',
+              options: ['du tout', 'vraiment', 'encore', 'jamais'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le pouvoir du « encore » (« Je ne sais pas encore faire… ») inscrit la compétence sur une trajectoire de progression au lieu d’un verdict définitif.',
+                'Ce petit mot change tout : la compétence n’est pas absente, elle est **en route**.',
             },
           },
           {
@@ -1822,17 +1876,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La résilience ne consiste pas à ne jamais tomber, mais à savoir se relever plus lucide et mieux préparé après chaque chute.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch3_p3_q4',
-              type: 'mcq',
-              prompt: 'Quelle définition décrit le plus exactement la résilience en développement personnel ?',
-              options: [
-                'Ne jamais ressentir aucune émotion triste ou stressante',
-                'La capacité à encaisser un échec ou une épreuve, à s’adapter, à en tirer des enseignements et à rebondir',
-                'Le fait d’abandonner définitivement après un premier obstacle',
-                'L’absence totale d’imprévus dans une vie',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Traverser une épreuve, en tirer une leçon et repartir, c’est faire preuve de ___.',
+              options: ['passivité', 'perfectionnisme', 'chance', 'résilience'],
+              correctAnswerIndex: 3,
               explanation:
-                'La résilience est la capacité dynamique à traverser l’adversité, à mobiliser ses ressources et à se reconstruire en intégrant l’expérience vécue.',
+                'La résilience n’empêche pas d’être triste ou déçu : elle permet de se relever ensuite.',
             },
           },
           {
@@ -1885,6 +1935,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Le Growth Mindset authentique combine persévérance, adaptation des stratégies et ouverture aux conseils et retours extérieurs.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Mindset',
+            stepTitle: 'Retenir : après un échec',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Un étudiant a raté un entretien de stage. Associe chaque étape à ce qu’il fait.',
+              pairs: [
+                { left: 'Accueillir', right: '« Je suis déçu, et c’est normal. »' },
+                { left: 'Analyser', right: '« Deux questions m’ont bloqué. »' },
+                { left: 'Ajuster', right: '« Je m’entraîne sur ces deux questions. »' },
+                { left: 'Recommencer', right: '« Je postule dans une autre entreprise. »' },
+              ],
+              explanation:
+                'On juge la méthode, jamais sa propre valeur. Chaque essai prépare le suivant.',
             },
           },
         ],
@@ -1968,18 +2040,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Évite la question « Pourquoi tu as fait ça ? » qui sonne souvent comme un reproche ; préfère « Qu’est-ce qui t’a amené à choisir cette option ? ».',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Parmi ces questions posées à un coéquipier en difficulté, laquelle est une question ouverte constructive ?',
-              options: [
-                '« Tu as fini oui ou non ? »',
-                '« Comment puis-je t’aider à débloquer la partie qui te pose problème ? »',
-                '« Tu es encore en retard ? »',
-                '« C’est bon pour demain ? »',
-              ],
-              correctAnswerIndex: 1,
+                '« Qu’est-ce qui t’a bloqué dans cet exercice ? » est une question ___.',
+              options: ['fermée', 'accusatrice', 'ouverte', 'orientée'],
+              correctAnswerIndex: 2,
               explanation:
-                'Commencer par « Comment… » ouvre le dialogue vers des solutions concrètes, alors que les autres options sont des questions fermées ou culpabilisantes.',
+                'On ne peut pas y répondre par oui ou non : l’autre doit expliquer. « Tu as fini ? » est une question fermée.',
             },
           },
           {
@@ -2010,18 +2077,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avant une conversation délicate, écris tes 4 phrases O-S-B-D sur un brouillon : tu éviteras les reproches maladroits sous le coup de l’émotion.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que signifient exactement les quatre lettres de l’acronyme OSBD en Communication Non Violente ?',
-              options: [
-                'Ordre, Sanction, Blâme, Décision',
-                'Observation, Sentiment, Besoin, Demande',
-                'Opinion, Silence, Bilan, Débat',
-                'Objectif, Stratégie, Budget, Délai',
-              ],
-              correctAnswerIndex: 1,
+                'Dans la méthode OSBD, la lettre B signifie ___.',
+              options: ['Besoin', 'Blâme', 'Bilan', 'Bienveillance'],
+              correctAnswerIndex: 0,
               explanation:
-                'OSBD signifie Observation (faits objectifs), Sentiment (émotion vécue), Besoin (nécessité sous-jacente) et Demande (action concrète et négociable).',
+                'O : observation, S : sentiment, **B : besoin**, D : demande. On dit ce qui nous manque, sans accuser.',
             },
           },
           {
@@ -2036,18 +2098,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Bannis les mots « toujours » et « jamais » lors d’un recadrage : décris uniquement des faits observables comme le ferait une caméra.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle de ces phrases constitue une véritable « Observation » objective selon les règles de la CNV (OSBD) ?',
-              options: [
-                '« Tu es vraiment trop paresseux cette semaine »',
-                '« Tu ne respectes jamais personne »',
-                '« Tu m’as coupé la parole à trois reprises pendant que je présentais les chiffres »',
-                '« Tu fais exprès de saboter notre projet »',
-              ],
-              correctAnswerIndex: 2,
+                '« Tu es toujours en retard » est une observation objective.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Seule la troisième phrase rapporte un fait observable et mesurable (« coupé la parole à trois reprises ») sans prêter d’intention ni coller d’étiquette.',
+                '« Toujours » est un jugement. Une observation serait : « Cette semaine, tu es arrivé **trois fois** après 8 heures ».',
             },
           },
           {
@@ -2100,6 +2157,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Ce feedback valorise un point fort précis tout en proposant deux améliorations concrètes et actionnables portant sur la présentation, sans juger la personne.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Relation',
+            stepTitle: 'Retenir : méthode OSBD',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque étape à sa phrase.',
+              pairs: [
+                { left: 'Observation', right: '« Tu as envoyé ta partie deux jours après la date. »' },
+                { left: 'Sentiment', right: '« Je suis inquiet. »' },
+                { left: 'Besoin', right: '« J’ai besoin de temps pour tout relire. »' },
+                { left: 'Demande', right: '« Peux-tu envoyer la suite jeudi avant midi ? »' },
+              ],
+              explanation:
+                'Une bonne demande est précise et réalisable, et l’autre a le droit de proposer une autre solution.',
             },
           },
         ],
@@ -2171,17 +2250,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le test express de l’assertivité : « Est-ce que je me respecte ET est-ce que je respecte mon interlocuteur dans cette réponse ? »',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p2_q1',
-              type: 'mcq',
-              prompt: 'Quelle posture relationnelle combine à la fois le respect de soi et le respect de l’autre ?',
-              options: [
-                'La passivité',
-                'L’agressivité',
-                'La manipulation',
-                'L’assertivité',
-              ],
-              correctAnswerIndex: 3,
+              type: 'fill_words',
+              prompt:
+                'Dire toujours oui, même quand on n’est pas d’accord, est une attitude ___.',
+              options: ['assertive', 'agressive', 'passive', 'manipulatrice'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’assertivité permet d’affirmer clairement ses besoins, limites et idées tout en respectant pleinement la dignité et les droits de son interlocuteur.',
+                'La personne passive respecte l’autre mais pas elle-même. La personne **assertive** respecte les deux.',
             },
           },
           {
@@ -2196,18 +2271,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un « non » clair et poli prononcé tôt vaut mille fois mieux qu’un « oui » forcé qui finit par un travail bâclé ou non livré !',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle réponse illustre un refus assertif face à une demande que vous n’avez pas le temps d’honorer ?',
-              options: [
-                '« Oui bien sûr ! » (tout en sachant qu’on ne le fera pas)',
-                '« Arrête de toujours me déranger avec tes problèmes ! »',
-                '« Je comprends ton besoin, mais je ne peux pas prendre cette tâche cette semaine car mon planning est complet ; je pourrai te relire lundi si tu veux »',
-                'Ne jamais répondre au message en espérant que la personne oublie',
-              ],
-              correctAnswerIndex: 2,
+                'Un refus assertif doit être accompagné de longues excuses.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Cette réponse est calme, directe, honnête, sans agressivité ni soumission, et propose une alternative réaliste.',
+                'Un refus assertif est court, calme et clair : on dit non, on donne la raison en une phrase et, si possible, on propose autre chose.',
             },
           },
           {
@@ -2222,18 +2292,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Face à la pression ou à la culpabilisation, la constance calme (disque rayé) est bien plus forte que la colère.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En quoi consiste la technique assertive dite du « disque rayé » face à un interlocuteur trop insistant ?',
-              options: [
-                'Élever progressivement la voix jusqu’à crier',
-                'Répéter calmement et fermement sa position ou sa limite sans se laisser entraîner dans la colère ou les diversions',
-                'Céder immédiatement pour retrouver la paix',
-                'Quitter la pièce en claquant la porte',
-              ],
-              correctAnswerIndex: 1,
+                'Répéter calmement la même réponse à une personne qui insiste, c’est la technique du ___.',
+              options: ['feedback', 'chantage affectif', 'disque rayé', 'silence'],
+              correctAnswerIndex: 2,
               explanation:
-                'La technique du disque rayé consiste à maintenir sa limite avec calme, constance et politesse face aux tentatives d’insistance ou de culpabilisation.',
+                'On garde le même ton et la même phrase, sans se fâcher ni ajouter de nouveaux arguments.',
             },
           },
           {
@@ -2314,6 +2379,28 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Assumer factuellement son erreur sans se dévaloriser ni se braquer démontre professionnalisme, maturité et fiabilité.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Assertivité',
+            stepTitle: 'Retenir : quatre attitudes',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Un ami veut emprunter ton ordinateur la veille d’un devoir. Associe chaque réponse à l’attitude.',
+              pairs: [
+                { left: '« Non, j’en ai besoin ce soir. Demain, si tu veux. »', right: 'assertivité' },
+                { left: '« Euh… d’accord, prends-le. »', right: 'passivité' },
+                { left: '« Tu exagères, achète le tien ! »', right: 'agressivité' },
+                { left: '« Après tout ce que tu m’as fait… »', right: 'manipulation' },
+              ],
+              explanation:
+                'L’assertivité est la seule attitude qui respecte à la fois ton besoin et celui de l’autre.',
+            },
+          },
         ],
       }),
 
@@ -2354,18 +2441,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Répète toujours ton oral au moins deux fois debout, à voix haute et chronomètre en main : lire dans sa tête ne prépare jamais la voix ni le timing !',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle pratique rend une présentation orale devant un jury nettement plus claire et mémorable ?',
-              options: [
-                'Lire mot à mot des diapositives remplies de paragraphes de 20 lignes',
-                'Démarrer par une accroche pertinente, structurer le propos autour de 3 idées clés illustrées et garder des diapositives épurées',
-                'Parler le plus vite possible sans aucune pause ni contact visuel',
-                'Ne jamais répéter son exposé avant le jour J',
-              ],
-              correctAnswerIndex: 1,
+                'Pour qu’un exposé reste en mémoire, on conseille de le construire autour de ___ idées clés.',
+              options: ['dix', 'quinze', 'vingt', 'trois'],
+              correctAnswerIndex: 3,
               explanation:
-                'Une accroche engageante, une structure en trois idées claires et des supports visuels légers maintiennent l’attention et facilitent la mémorisation par le jury.',
+                'Le public retient peu de choses. Trois idées, chacune avec un exemple, suffisent largement.',
             },
           },
           {
@@ -2406,18 +2488,13 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le vrai leadership commence par se diriger soi-même avec exemplarité avant d’inspirer et de fédérer les autres.',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Qu’est-ce qui caractérise fondamentalement le leadership personnel au sein d’une équipe étudiante ou professionnelle ?',
-              options: [
-                'Crier plus fort que ses coéquipiers pour imposer ses choix',
-                'Montrer l’exemple par sa fiabilité, prendre des initiatives constructives et fédérer positivement autour d’un objectif commun',
-                'Attendre que quelqu’un d’autre résolve tous les problèmes',
-                'Accaparer tout le mérite lorsque le projet réussit',
-              ],
+                'Le leadership personnel est réservé à celui qui a le titre de chef.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le leadership personnel repose sur l’exemplarité, la responsabilité, la vision partagée et la capacité à faire grandir la dynamique collective.',
+                'On peut l’exercer sans aucun titre : en étant fiable, en prenant des initiatives et en donnant envie aux autres d’avancer.',
             },
           },
           {
@@ -2484,18 +2561,35 @@ export const DEV_PERSO_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un Elevator Pitch réussi tient en 60 secondes : Qui je suis (Présent) + Ce que j’ai déjà prouvé (Preuve) + Où je vais avec vous (Futur).',
             exercise: {
               id: 'lmd_entd_l1_dev_perso_ch4_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quels sont les trois temps classiques d’un « Elevator Pitch » efficace de 60 secondes lors d’un forum ou d’un entretien ?',
-              options: [
-                'Raconter toute son enfance, critiquer ses anciens professeurs et demander le salaire',
-                'Présenter qui l’on est aujourd’hui (Présent), illustrer par une réalisation concrète (Preuve) et exprimer son objectif ou ouverture (Futur)',
-                'Lire son CV ligne par ligne pendant 15 minutes',
-                'Rester silencieux en attendant que le recruteur devine son profil',
-              ],
-              correctAnswerIndex: 1,
+                'Un Elevator Pitch suit trois temps : présent, preuve, ___.',
+              options: ['futur', 'passé', 'budget', 'salaire'],
+              correctAnswerIndex: 0,
               explanation:
-                'La structure Présent → Preuve → Futur permet de se présenter en une minute de manière claire, crédible et tournée vers l’échange.',
+                'Présent : qui je suis. Preuve : ce que j’ai déjà réalisé. **Futur** : ce que je cherche. Le tout en 60 secondes environ.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Structure orale',
+            stepTitle: 'Retenir : parler et se présenter',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_dev_perso_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son exemple.',
+              pairs: [
+                { left: 'Accroche', right: '« Combien d’heures perdez-vous dans les transports ? »' },
+                { left: 'Preuve', right: '« J’ai créé un site pour l’association du quartier. »' },
+                { left: 'Objectif', right: '« Je cherche un stage de trois mois. »' },
+                { left: 'Contact LinkedIn', right: '« Votre parcours en design m’intéresse beaucoup. »' },
+              ],
+              explanation:
+                'Dans tous les cas, on reste sincère : une compétence inventée se découvre dès la première question.',
             },
           },
         ],

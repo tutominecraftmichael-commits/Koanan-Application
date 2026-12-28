@@ -95,18 +95,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen rapide : Structurelle = « qui fait quoi / qui commande » ; Fonctionnelle = « quelles activités sont gérées » ; Systémique = « interactions internes et environnement ».',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle approche définit l’organisation comme un système social composé de règles, de relations, de ressources et d’individus en interaction avec son environnement ?',
-              options: [
-                'L’approche strictement arithmétique',
-                'L’approche systémique',
-                'L’approche purement immobilière',
-                'L’approche mécaniste fermée',
-              ],
+                'L’approche ___ voit l’organisation comme un ensemble d’éléments liés entre eux et ouverts sur leur environnement.',
+              options: ['mécaniste', 'systémique', 'comptable', 'immobilière'],
               correctAnswerIndex: 1,
               explanation:
-                'L’approche systémique envisage l’organisation comme un système social ouvert qui interagit constamment avec ses environnements interne et externe pour atteindre ses buts.',
+                'Dans un système, changer un élément agit sur tous les autres : un retard de livraison touche les ventes, puis la trésorerie.',
             },
           },
           {
@@ -173,18 +168,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le management est universel : il concerne les entreprises lucratives autant que les administrations publiques, hôpitaux, universités et ONG.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi ces affirmations sur le champ d’application du management, laquelle est exacte ?',
-              options: [
-                'Le management s’applique uniquement aux banques cotées en bourse',
-                'Le management concerne toute organisation structurée (entreprise, administration publique, hôpital, ONG, association)',
-                'Les associations à but non lucratif n’ont aucun besoin de management',
-                'Seules les usines industrielles utilisent les méthodes managériales',
-              ],
-              correctAnswerIndex: 1,
+                'Un hôpital ou une association a aussi besoin de management.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Dès qu’une organisation réunit des personnes et des ressources pour atteindre un objectif commun, le management est indispensable, dans le secteur marchand comme non marchand.',
+                'Ils ont des objectifs, des personnes et des moyens à organiser, même sans chercher à gagner de l’argent.',
             },
           },
           {
@@ -199,18 +189,35 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Plus on monte dans la hiérarchie, plus les compétences conceptuelles prennent le pas sur la technique pure ; les compétences humaines restent vitales à tous les échelons.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon Robert Katz, quelle catégorie de compétences prend une importance prépondérante au sommet stratégique (Direction Générale) ?',
-              options: [
-                'La saisie rapide sur clavier',
-                'Les compétences conceptuelles (vision globale, pensée stratégique et systémique)',
-                'La réparation manuelle des machines d’atelier',
-                'L’archivage physique des factures papier',
-              ],
+                'Selon Robert Katz, les compétences ___ sont utiles à tous les niveaux de la hiérarchie.',
+              options: ['de vente', 'humaines', 'informatiques', 'juridiques'],
               correctAnswerIndex: 1,
               explanation:
-                'Les dirigeants de haut niveau ont avant tout besoin de compétences conceptuelles pour appréhender l’organisation dans sa globalité et anticiper les évolutions stratégiques.',
+                'Les compétences **techniques** comptent surtout près du terrain, les compétences **conceptuelles** au sommet. Les compétences humaines comptent partout.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Six critères d’identification',
+            stepTitle: 'Retenir : Science et Art',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à ce qu’elle montre.',
+              pairs: [
+                { left: 'Calculer un budget avec un tableur', right: 'le management comme science' },
+                { left: 'Sentir qu’une équipe se décourage', right: 'le management comme art' },
+                { left: 'Faire le travail à la place de l’équipe', right: 'une erreur fréquente du nouveau manager' },
+                { left: 'Vingt personnes à un arrêt de bus', right: 'un rassemblement, pas une organisation' },
+              ],
+              explanation:
+                'Pour parler d’organisation, il faut un but commun, un partage du travail et une coordination.',
             },
           },
         ],
@@ -297,18 +304,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas « Administration » (au sens de Fayol : gouvernance suprême du sommet) avec « paperasserie administrative » de secrétariat !',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Le Conseil d’Administration et la Direction Générale d’une banque décident d’orienter leur stratégie vers le financement des PME numériques sur les 5 prochaines années. Quel niveau ce choix illustre-t-il ?',
-              options: [
-                'La Gestion des fournitures de bureau',
-                'L’Administration (niveau le plus élevé : penser et décider le cap)',
-                'L’exécution manuelle des guichets',
-                'Le contrôle de caisse quotidien',
-              ],
-              correctAnswerIndex: 1,
+                'Choisir le cap de l’entreprise pour les dix prochaines années relève de l’ ___.',
+              options: ['exécution', 'archivage', 'intendance', 'administration'],
+              correctAnswerIndex: 3,
               explanation:
-                'Définir les grandes orientations stratégiques et les objectifs ultimes de l’ensemble de l’organisation au sommet relève de l’Administration.',
+                'L’**administration** décide du cap, le **management** fait agir les équipes, la **gestion** suit les moyens au quotidien.',
             },
           },
           {
@@ -328,18 +330,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Efficacité = atteindre la cible ; Efficience = optimiser le ratio résultats / ressources consommées.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une équipe marketing devait acquérir 500 nouveaux clients avec un budget de 2 000 000 FCFA. Elle acquiert exactement 500 clients, mais dépense 3 800 000 FCFA. Comment qualifier sa performance ?',
-              options: [
-                'Efficace et très efficiente',
-                'Efficace (objectif atteint), mais non efficiente (dépassement massif des ressources)',
-                'Inefficace mais très efficiente',
-                'Ni efficace ni pertinente sur le volume clients',
-              ],
+                'Une équipe qui atteint son objectif en dépensant deux fois le budget prévu est efficiente.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’objectif quantitatif de 500 clients est atteint (efficacité = 100 %), mais le budget consommé a presque doublé (défaut majeur d’efficience).',
+                'Elle est **efficace** (objectif atteint), mais pas **efficiente** : elle a utilisé trop de moyens.',
             },
           },
           {
@@ -409,18 +406,35 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un centre d’appels A traite 900 tickets clients résolus avec 6 conseillers. Un centre B traite 1 000 tickets résolus avec 10 conseillers. Lequel est le plus efficient sur la productivité par conseiller ?',
-              options: [
-                'Le centre B (100 tickets par conseiller)',
-                'Le centre A (150 tickets par conseiller)',
-                'Ils ont exactement la même efficience',
-                'Impossible à comparer sans connaître la couleur des locaux',
-              ],
-              correctAnswerIndex: 1,
+                'L’atelier A fabrique 480 pièces avec 8 ouvriers. L’atelier B fabrique 550 pièces avec 11 ouvriers. Le plus productif par ouvrier est l’atelier ___.',
+              options: ['B', 'A et B à égalité', 'A'],
+              correctAnswerIndex: 2,
               explanation:
-                'Centre A : 900 / 6 = 150 tickets résolus par conseiller ; Centre B : 1 000 / 10 = 100 tickets par conseiller. Le centre A est donc plus efficient.',
+                'A : 480 ÷ 8 = **60** pièces par ouvrier. B : 550 ÷ 11 = 50. B produit plus au total, mais chaque ouvrier de A produit davantage.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Administration vs Management vs Gestion',
+            stepTitle: 'Retenir : triangle de performance',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque mot à la question qu’il pose.',
+              pairs: [
+                { left: 'Efficacité', right: 'L’objectif est-il atteint ?' },
+                { left: 'Efficience', right: 'A-t-on utilisé peu de moyens pour ce résultat ?' },
+                { left: 'Pertinence', right: 'L’objectif est-il adapté aux moyens et aux besoins ?' },
+                { left: 'Gestion', right: 'Combien cela coûte-t-il chaque jour ?' },
+              ],
+              explanation:
+                'On peut être efficace sans être efficient, ou très efficient pour un objectif qui n’intéresse personne.',
             },
           },
         ],
@@ -497,18 +511,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans quel ordre logique se déploient les quatre piliers du processus managérial PODC ?',
-              options: [
-                'Contrôler → Diriger → Planifier → Organiser',
-                'Planifier → Organiser → Diriger → Contrôler',
-                'Organiser → Contrôler → Planifier → Diriger',
-                'Diriger → Planifier → Contrôler → Organiser',
-              ],
-              correctAnswerIndex: 1,
+                'Dans le cycle PODC, après « planifier » vient « ___ ».',
+              options: ['contrôler', 'diriger', 'organiser', 'sanctionner'],
+              correctAnswerIndex: 2,
               explanation:
-                'On commence par définir les objectifs et stratégies (Planifier), puis on met en place les ressources et tâches (Organiser), on anime les équipes (Diriger) et on vérifie/corrige les résultats (Contrôler).',
+                'Planifier, **organiser**, diriger, contrôler. Le contrôle ramène ensuite à la planification : c’est une boucle.',
             },
           },
           {
@@ -601,18 +610,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'On obéit au manager par l’autorité de son poste ; on suit le leader par adhésion volontaire et confiance.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle différence fondamentale distingue un Leader d’un simple Manager ?',
-              options: [
-                'Le leader refuse toujours de travailler avec une équipe',
-                'Le manager tire son autorité de sa fonction et pilote les résultats/processus, tandis que le leader inspire et donne aux autres l’envie volontaire de le suivre',
-                'Le leader s’occupe uniquement de payer les factures comptables',
-                'Il n’existe aucune différence entre les deux termes',
-              ],
-              correctAnswerIndex: 1,
+                'On peut être manager sans être un leader.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le management regroupe les outils et responsabilités liés à la fonction de direction ; le leadership repose sur la capacité d’influence, de vision et d’entraînement humain.',
+                'Le manager a une autorité donnée par son **poste**. Le leader est suivi parce qu’il **inspire** et convainc.',
             },
           },
           {
@@ -627,18 +631,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En management moderne, « contrôler » ne veut pas dire « fliquer » mais « mesurer les écarts pour aider l’équipe à corriger la trajectoire ».',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch1_p3_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Vérifier les qualifications techniques des candidats et tester la capacité des serveurs AVANT le lancement officiel d’une plateforme e-learning relève de quel type de contrôle ?',
-              options: [
-                'Du contrôle rétroactif uniquement',
-                'Du contrôle préalable (préventif)',
-                'Du rôle de porte-parole',
-                'De l’abandon de responsabilité',
-              ],
+                'Vérifier la qualité des colis pendant qu’on les prépare, c’est un contrôle ___.',
+              options: ['préalable', 'concomitant', 'a posteriori', 'externe'],
               correctAnswerIndex: 1,
               explanation:
-                'Le contrôle préalable intervient en amont de l’action pour prévenir les incidents en s’assurant de la conformité des ressources et des conditions.',
+                'Avant l’action : contrôle préalable. Pendant : contrôle concomitant. Après : contrôle a posteriori.',
             },
           },
           {
@@ -665,6 +664,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Répartir clairement les tâches, éviter les doublons et définir les responsabilités et interactions entre équipes relève directement du pilier « Organiser ».',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Les 4 fonctions managériales',
+            stepTitle: 'Retenir : rôles de Mintzberg',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au rôle du manager.',
+              pairs: [
+                { left: 'Il coupe le ruban d’un nouveau local.', right: 'symbole' },
+                { left: 'Il annonce les résultats à la presse.', right: 'porte-parole' },
+                { left: 'Il règle une panne qui bloque tout.', right: 'régulateur' },
+                { left: 'Il partage le budget entre les équipes.', right: 'répartiteur de ressources' },
+              ],
+              explanation:
+                'Mintzberg compte dix rôles, en trois familles : interpersonnels, informationnels et décisionnels.',
             },
           },
         ],
@@ -763,17 +784,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le duo indissociable de Taylor : Division verticale (conception ≠ exécution) + Division horizontale (tâches simples et répétitives).',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p1_q2',
-              type: 'mcq',
-              prompt: 'Quel pilier est au cœur de l’Organisation Scientifique du Travail (OST) élaborée par Frederick Taylor ?',
-              options: [
-                'L’autonomie complète des équipes sans aucune procédure écrite',
-                'La séparation stricte entre conception (ingénieurs) et exécution (ouvriers), accompagnée de l’étude scientifique des temps et mouvements',
-                'La suppression de toute rémunération liée au rendement',
-                'La rotation aléatoire des postes chaque heure',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Avec Taylor, les ingénieurs conçoivent le travail et les ouvriers ___.',
+              options: ['le choisissent', 'le contrôlent seuls', 'l’exécutent', 'le suppriment'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’OST repose sur l’étude scientifique des gestes et temps par le bureau des méthodes, la séparation conception/exécution, la spécialisation et le salaire au rendement.',
+                'C’est la séparation entre conception et exécution, base de l’Organisation Scientifique du Travail.',
             },
           },
           {
@@ -846,17 +863,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : « Unité de commandement » concerne l’individu (un seul chef par salarié) ; « Unité de direction » concerne le projet (un seul plan d’action cohérent).',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p1_q5',
-              type: 'mcq',
-              prompt: 'Sur quel point précis Henri Fayol s’oppose-t-il directement au modèle de maîtrise fonctionnelle de Frederick Taylor ?',
-              options: [
-                'Fayol rejette toute division du travail',
-                'Fayol défend l’unité de commandement (un seul chef par salarié), alors que Taylor fait dépendre l’ouvrier de plusieurs contremaîtres spécialisés',
-                'Fayol interdit toute planification financière',
-                'Fayol propose de supprimer la hiérarchie',
-              ],
+              type: 'true_false',
+              prompt:
+                'Pour Fayol, un salarié doit recevoir des ordres de plusieurs chefs spécialisés.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Pour Fayol, recevoir des ordres contradictoires de plusieurs chefs ruine la discipline : il érige donc l’unité de commandement en principe fondamental.',
+                'C’est l’idée de **Taylor**. Fayol défend l’**unité de commandement** : un seul chef par salarié, pour éviter les ordres contraires.',
             },
           },
           {
@@ -875,17 +888,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Chez Weber, « bureaucratie » n’est pas une insulte : c’est l’idéal d’une organisation juste, prévisible et impartiale fondée sur le droit et la compétence.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p1_q6',
-              type: 'mcq',
-              prompt: 'Sur quel type d’autorité légitime repose le modèle de la « bureaucratie » défini par Max Weber ?',
-              options: [
-                'L’autorité charismatique personnelle',
-                'L’autorité traditionnelle héréditaire',
-                'L’autorité rationnelle-légale (règles écrites impersonnelles et compétence)',
-                'L’autorité informelle des groupes d’amis',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Pour Max Weber, on obéit dans une bureaucratie à une autorité ___ , fondée sur des règles écrites.',
+              options: ['rationnelle-légale', 'charismatique', 'traditionnelle', 'familiale'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour Weber, la bureaucratie s’appuie sur l’autorité rationnelle-légale : on obéit à la fonction et aux règles écrites, non à la personne arbitraire du chef.',
+                'On obéit à la fonction, et non à la personne. L’autorité charismatique vient de la personnalité ; la traditionnelle, de la coutume.',
             },
           },
           {
@@ -912,6 +921,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La lourdeur procédurale et la stricte hiérarchie de la bureaucratie deviennent contre-productives lorsque l’environnement exige agilité et réactivité.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Mécanisme et 4 principes',
+            stepTitle: 'Retenir : école classique',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque nom ou idée à sa description.',
+              pairs: [
+                { left: 'Taylor', right: 'l’étude des temps et des mouvements' },
+                { left: 'Fayol', right: 'prévoir, organiser, commander, coordonner, contrôler' },
+                { left: 'Weber', right: 'des règles écrites, les mêmes pour tous' },
+                { left: 'Ford', right: 'le travail à la chaîne' },
+              ],
+              explanation:
+                'Leur point commun : chercher l’organisation la plus rationnelle. Leur limite : oublier souvent les besoins humains.',
             },
           },
         ],
@@ -962,17 +993,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Effet Hawthorne : les salariés travaillent mieux lorsqu’ils se sentent écoutés, considérés et intégrés dans un collectif bienveillant.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p2_q1',
-              type: 'mcq',
-              prompt: 'Qu’ont principalement révélé les expériences de Hawthorne conduites par Elton Mayo ?',
-              options: [
-                'Que seul le niveau d’éclairage détermine la productivité ouvrière',
-                'Que l’attention portée aux salariés, la qualité des relations sociales et la dynamique de groupe influencent fortement la productivité',
-                'Que le travail en équipe réduit toujours le rendement',
-                'Que les salariés doivent être isolés les uns des autres',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'À Hawthorne, la production a augmenté surtout parce que les ouvrières se sentaient ___.',
+              options: ['surveillées et punies', 'mieux payées', 'moins nombreuses', 'prises en considération'],
+              correctAnswerIndex: 3,
               explanation:
-                'Mayo a démontré que les facteurs psychosociaux (sentiment d’être considéré, climat relationnel, cohésion du groupe) pèsent plus lourd que les seules variables physiques.',
+                'Elton Mayo en conclut que l’attention et les relations de groupe comptent autant que les conditions matérielles.',
             },
           },
           {
@@ -1035,17 +1062,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pense à l’hygiène corporelle : se laver évite les maladies (évite l’insatisfaction), mais ne te fait pas gagner un marathon (seuls les facteurs moteurs te propulsent !).',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p2_q3',
-              type: 'mcq',
-              prompt: 'Selon la théorie bifactorielle de Frederick Herzberg, lequel des éléments suivants constitue un véritable « facteur moteur » (facteur de motivation intrinsèque) ?',
-              options: [
-                'La qualité de la climatisation dans les bureaux',
-                'L’autonomie, la reconnaissance et l’intérêt des responsabilités confiées',
-                'Le règlement intérieur sur les horaires de pause',
-                'La propreté du parking de l’entreprise',
-              ],
+              type: 'true_false',
+              prompt:
+                'Selon Herzberg, repeindre les bureaux suffit à motiver durablement une équipe.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Climatisation, règlement et parking sont des facteurs d’hygiène (évitent le mécontentement) ; autonomie, reconnaissance et contenu valorisant sont des facteurs moteurs.',
+                'Le confort est un facteur d’**hygiène** : il évite le mécontentement. Ce qui motive, c’est la reconnaissance, l’autonomie et l’intérêt du travail.',
             },
           },
           {
@@ -1077,17 +1100,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Effet prophétie autoréalisatrice : traiter des collaborateurs compétents selon la Théorie X les rend passifs et méfiants, confirmant à tort les craintes du chef.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p2_q4',
-              type: 'mcq',
-              prompt: 'Un manager estime que ses collaborateurs sont capables d’autocontrôle, d’initiative et de créativité dès lors qu’ils adhèrent à des objectifs clairs. À quelle théorie de McGregor adhère-t-il ?',
-              options: [
-                'La Théorie X',
-                'La Théorie Y',
-                'Le postulat mécaniste de Taylor',
-                'La bureaucratie coercitive',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '« Les gens n’aiment pas travailler, il faut les surveiller » correspond à la Théorie ___ de McGregor.',
+              options: ['Y', 'Z', 'V', 'X'],
+              correctAnswerIndex: 3,
               explanation:
-                'La Théorie Y postule que les individus peuvent s’impliquer volontairement, assumer des responsabilités et faire preuve d’initiative dans un climat de confiance.',
+                'La Théorie X se méfie. La Théorie **Y** fait confiance : les gens peuvent aimer leur travail et prendre des initiatives.',
             },
           },
           {
@@ -1142,6 +1161,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le bien-être humain est nécessaire mais non suffisant : la survie de l’organisation dépend aussi de sa stratégie, de sa structure et de son adéquation au marché.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Expériences de Hawthorne',
+            stepTitle: 'Retenir : relations humaines',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque auteur à son idée.',
+              pairs: [
+                { left: 'Mayo', right: 'l’importance du groupe et de l’attention' },
+                { left: 'Maslow', right: 'cinq niveaux de besoins' },
+                { left: 'Herzberg', right: 'facteurs d’hygiène et facteurs moteurs' },
+                { left: 'Lewin', right: 'styles autoritaire, démocratique, laisser-faire' },
+              ],
+              explanation:
+                'Kurt Lewin a observé qu’avec le style démocratique, le groupe continue à travailler même quand le chef s’absente.',
             },
           },
         ],
@@ -1224,17 +1265,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Synergie** : la coopération bien orchestrée des sous-systèmes produit plus de valeur que leur simple addition ($1+1>2$).',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p3_q2',
-              type: 'mcq',
-              prompt: 'Pourquoi l’approche systémique qualifie-t-elle l’entreprise de « système ouvert » ?',
-              options: [
-                'Parce que ses bureaux n’ont pas de portes',
-                'Parce qu’elle échange en permanence des flux (ressources, informations, produits) avec son environnement externe et s’adapte par rétroaction',
-                'Parce qu’elle ne possède aucune frontière juridique',
-                'Parce que ses décisions sont toujours prises au hasard',
-              ],
+              type: 'true_false',
+              prompt:
+                'Une entreprise est un système fermé : elle vit sans échanger avec l’extérieur.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Un système ouvert interagit continuellement avec son environnement (clients, fournisseurs, État, concurrents) et ajuste son fonctionnement grâce aux boucles de rétroaction.',
+                'C’est un système **ouvert** : elle reçoit des matières, de l’argent et des informations, et elle livre des produits. Elle s’adapte grâce aux retours de ses clients.',
             },
           },
           {
@@ -1253,17 +1290,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Contingence = « Tout dépend du contexte ». Environnement stable → structure mécanique ; environnement incertain et rapide → structure organique.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p3_q3',
-              type: 'mcq',
-              prompt: 'Selon Burns et Stalker (école de la contingence), quel type de structure convient le mieux à une entreprise technologique évoluant dans un marché très instable et innovant ?',
-              options: [
-                'Une structure mécanique très rigide et hyper-centralisée',
-                'Une structure organique, souple, décentralisée et favorisant la communication horizontale',
-                'Une bureaucratie pure sans communication latérale',
-                'Une organisation sans aucun objectif',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Selon Burns et Stalker, un environnement très stable convient à une structure ___.',
+              options: ['organique', 'improvisée', 'mécanique', 'virtuelle'],
+              correctAnswerIndex: 2,
               explanation:
-                'Face à un environnement turbulent, seule une structure organique (souple, rapide, collaborative) permet d’innover et de s’adapter à temps.',
+                'Environnement stable : structure **mécanique**, avec des règles précises. Environnement qui change vite : structure **organique**, souple.',
             },
           },
           {
@@ -1310,17 +1343,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : améliorer chaque mois le délai de réponse du support client en mesurant les tickets et en supprimant les étapes redondantes.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch2_p3_q5',
-              type: 'mcq',
-              prompt: 'Dans la roue d’amélioration continue PDCA de Deming, à quoi correspond l’étape « Check » ?',
-              options: [
-                'Recruter de nouveaux actionnaires',
-                'Contrôler et mesurer les résultats obtenus par rapport aux objectifs prévus afin d’identifier les écarts',
-                'Abandonner le projet sans analyse',
-                'Lancer immédiatement la production sans planification',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Dans la roue PDCA, l’étape où l’on corrige et où l’on adopte la bonne méthode est « ___ ».',
+              options: ['Plan', 'Do', 'Check', 'Act'],
+              correctAnswerIndex: 3,
               explanation:
-                'Après avoir planifié (Plan) et mis en œuvre (Do), l’étape Check vérifie les résultats mesurés avant d’ajuster et standardiser (Act).',
+                'Plan : prévoir. Do : faire. Check : vérifier. **Act** : corriger et garder ce qui marche, puis on recommence.',
             },
           },
           {
@@ -1350,6 +1379,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Chaque courant éclaire une facette réelle de l’organisation (processus, humain, système, adaptation) : le manager les combine de manière contingente.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'École néoclassique et DPO',
+            stepTitle: 'Retenir : cinq composantes de Mintzberg',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Dans une entreprise de jeux vidéo, associe chaque personne à sa place.',
+              pairs: [
+                { left: 'La directrice générale', right: 'sommet stratégique' },
+                { left: 'Les développeurs', right: 'centre opérationnel' },
+                { left: 'Le chef de projet', right: 'ligne hiérarchique' },
+                { left: 'L’analyste qui définit les méthodes', right: 'technostructure' },
+              ],
+              explanation:
+                'La cinquième composante est la fonction de support : la cantine, le standard ou le service juridique, par exemple.',
             },
           },
         ],
@@ -1424,17 +1475,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Stratégique = long terme & difficilement réversible ; Tactique = moyen terme & organisation des moyens ; Opérationnelle = court terme & exploitation courante.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p1_q1',
-              type: 'mcq',
-              prompt: 'La Direction Générale d’une entreprise ivoirienne décide d’ouvrir deux filiales au Sénégal et au Ghana sur un horizon de 5 ans. À quel niveau de la typologie d’Ansoff cette décision appartient-elle ?',
-              options: [
-                'Une décision opérationnelle',
-                'Une décision stratégique',
-                'Une décision routinière programmable',
-                'Une décision purement comptable',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Recruter un remplaçant pour une semaine, selon une procédure connue, est une décision ___.',
+              options: ['stratégique', 'tactique', 'opérationnelle', 'irréversible'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’expansion internationale engage l’entreprise à long terme, mobilise des ressources majeures et est difficilement réversible : c’est une décision stratégique.',
+                'Elle est courante et facile à corriger. Une décision **stratégique** engage toute l’entreprise pour longtemps.',
             },
           },
           {
@@ -1480,17 +1527,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Rationalité limitée (Simon) = information imparfaite + temps limité + capacité cognitive bornée ⇒ recherche d’une solution satisfaisante (*satisficing*).',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p1_q3',
-              type: 'mcq',
-              prompt: 'Selon le concept de « rationalité limitée » formulé par Herbert Simon, comment un manager prend-il réellement ses décisions complexes ?',
-              options: [
-                'En analysant 100 % des alternatives possibles dans le monde entier avec une information parfaite',
-                'En choisissant la première solution jugée satisfaisante compte tenu du temps, de l’information et des capacités cognitives limités',
-                'En tirant systématiquement ses choix à pile ou face',
-                'En refusant toute information chiffrée',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Selon Herbert Simon, un manager s’arrête souvent à la première solution satisfaisante.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La rationalité limitée explique que les décideurs remplacent l’optimisation absolue (impossible en pratique) par la recherche d’une solution satisfaisante (*satisficing*).',
+                'Le temps et l’information sont limités : c’est la **rationalité limitée**.',
             },
           },
           {
@@ -1576,17 +1619,35 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Analyse du risque** : à espérance égale, un dirigeant prudent préfère le Projet A (aucun scénario de perte) au Projet B plus risqué.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p1_q6',
-              type: 'mcq',
-              prompt: 'Un projet de lancement digital a 70 % de probabilité de générer un bénéfice de 20 M FCFA et 30 % de probabilité d’engendrer une perte de 10 M FCFA. Quelle est son espérance mathématique de gain ?',
-              options: [
-                '17 M FCFA',
-                '11 M FCFA',
-                '10 M FCFA',
-                '5 M FCFA',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Un projet rapporte 30 M FCFA avec une probabilité de 0,6 et fait perdre 5 M FCFA avec une probabilité de 0,4. Son espérance de gain est ___ M FCFA.',
+              options: ['18', '16', '25', '20'],
               correctAnswerIndex: 1,
               explanation:
-                'E(X) = 0,70 × 20 + 0,30 × (−10) = 14 − 3 = 11 M FCFA.',
+                '0,6 × 30 − 0,4 × 5 = 18 − 2 = **16** M FCFA.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: '3 niveaux de décisions',
+            stepTitle: 'Retenir : décider',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'On cherche d’où vient la baisse des ventes.', right: 'Intelligence (modèle IMC)' },
+                { left: 'On compare trois scénarios.', right: 'Modélisation (modèle IMC)' },
+                { left: 'On retient le deuxième scénario.', right: 'Choix (modèle IMC)' },
+                { left: 'On continue un projet perdu car il a déjà coûté cher.', right: 'escalade d’engagement' },
+              ],
+              explanation:
+                'L’argent déjà dépensé ne reviendra pas : on décide seulement à partir de ce qui peut encore changer.',
             },
           },
         ],
@@ -1666,17 +1727,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : le déploiement de la 5G (Technologique) et l’essor d’une jeunesse connectée (Socioculturel) ouvrent des opportunités majeures en Côte d’Ivoire.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p2_q2',
-              type: 'mcq',
-              prompt: 'Une nouvelle loi impose à toutes les entreprises numériques d’héberger certaines données sensibles selon des normes strictes de cybersécurité. Quelle dimension PESTEL est directement concernée ?',
-              options: [
-                'La dimension socioculturelle',
-                'La dimension légale (et politique)',
-                'La dimension écologique',
-                'La chaîne de valeur interne',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'La hausse du nombre de jeunes connectés est un facteur ___ de l’analyse PESTEL.',
+              options: ['légal', 'écologique', 'interne', 'socioculturel'],
+              correctAnswerIndex: 3,
               explanation:
-                'Une obligation issue d’une loi ou d’un décret réglementaire relève directement de la dimension Légale (et Politique) du modèle PESTEL.',
+                'Il concerne la population et ses habitudes. PESTEL : politique, économique, **socioculturel**, technologique, écologique, légal.',
             },
           },
           {
@@ -1724,17 +1781,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Selon le modèle VRIO, une ressource crée un avantage durable si elle a de la Valeur, est Rare, difficile à Imiter et bien exploitée par l’Organisation.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p2_q4',
-              type: 'mcq',
-              prompt: 'Dans la chaîne de valeur de Michael Porter, laquelle des activités suivantes appartient aux « activités de soutien » plutôt qu’aux activités principales ?',
-              options: [
-                'La production directe du bien',
-                'La commercialisation et la vente',
-                'La gestion des ressources humaines (recrutement, formation)',
-                'Le service après-vente',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Dans la chaîne de valeur de Porter, le service après-vente est une activité ___.',
+              options: ['de soutien', 'externe', 'principale', 'financière'],
               correctAnswerIndex: 2,
               explanation:
-                'La GRH, les approvisionnements, le développement technologique et l’infrastructure constituent les 4 activités de soutien qui appuient les 5 activités principales.',
+                'Il touche directement le client. Le recrutement, les achats, la technologie et l’infrastructure sont des activités **de soutien**.',
             },
           },
           {
@@ -1781,17 +1834,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Interne = Forces & Faiblesses ; Externe = Opportunités & Menaces. Ne place jamais une tendance du marché dans les Forces !',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p2_q5',
-              type: 'mcq',
-              prompt: 'Dans le diagnostic SWOT d’une PME informatique, où doit-on classer « la pénurie de financements bancaires dans le pays » et « le manque de formation commerciale de son équipe actuelle » ?',
-              options: [
-                'Respectivement une Menace (externe) et une Faiblesse (interne)',
-                'Respectivement une Faiblesse (interne) et une Menace (externe)',
-                'Deux Forces internes',
-                'Deux Opportunités externes',
-              ],
-              correctAnswerIndex: 0,
+              type: 'true_false',
+              prompt:
+                'Dans une matrice SWOT, l’arrivée d’un nouveau concurrent est une faiblesse.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La pénurie de crédit bancaire dans le pays est subie depuis l’environnement (Menace externe) ; le manque de formation de l’équipe propre à la PME est une Faiblesse interne.',
+                'Elle vient de **l’extérieur** : c’est une **menace**. Les forces et les faiblesses sont à l’intérieur de l’entreprise.',
             },
           },
           {
@@ -1850,6 +1899,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'PESTEL (macroenvironnement) et les 5 Forces de Porter (environnement sectoriel) constituent le diagnostic externe qui révèle les Opportunités et Menaces du SWOT.',
             },
           },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Mission, Vision, Valeurs et SMART',
+            stepTitle: 'Retenir : forces de Porter',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la force concernée.',
+              pairs: [
+                { left: 'Un seul fabricant fournit la pièce.', right: 'pouvoir des fournisseurs' },
+                { left: 'Trois clients achètent toute la production.', right: 'pouvoir des clients' },
+                { left: 'Ouvrir une boutique en ligne coûte peu.', right: 'menace de nouveaux entrants' },
+                { left: 'Les appels par Internet remplacent le SMS.', right: 'menace des produits de substitution' },
+              ],
+              explanation:
+                'La cinquième force est la rivalité entre les entreprises déjà présentes dans le secteur.',
+            },
+          },
         ],
       }),
 
@@ -1898,17 +1969,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Domination par les coûts = volume et efficience ; Différenciation = valeur unique perçue ; Focalisation = expertise pointue sur une niche.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p3_q1',
-              type: 'mcq',
-              prompt: 'Une marque technologique investit massivement dans le design, la simplicité d’usage et un écosystème exclusif lui permettant de vendre ses appareils 40 % plus cher que la moyenne du marché. Quelle stratégie générique de Porter déploie-t-elle ?',
-              options: [
-                'La domination par les coûts',
-                'La différenciation',
-                'L’externalisation totale',
-                'L’intégration amont',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Vendre moins cher que tous les autres grâce à des coûts très bas, c’est la stratégie de ___.',
+              options: ['domination par les coûts', 'différenciation', 'focalisation', 'diversification'],
+              correctAnswerIndex: 0,
               explanation:
-                'Créer une offre perçue comme unique et supérieure afin de justifier un prix premium et fidéliser les clients définit la stratégie de différenciation.',
+                'La **différenciation** fait l’inverse : une offre jugée unique, que le client accepte de payer plus cher.',
             },
           },
           {
@@ -1954,17 +2021,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Règle d’or : garder en interne son « cœur de compétence » créateur d’avantage concurrentiel et externaliser les activités annexes non différenciantes.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p3_q3',
-              type: 'mcq',
-              prompt: 'Une entreprise de e-commerce confie l’intégralité de sa comptabilité et de la livraison de ses colis à des prestataires spécialisés afin de se concentrer sur sa plateforme et son marketing. Quelle manœuvre stratégique met-elle en œuvre ?',
-              options: [
-                'Une intégration verticale en amont',
-                'Une externalisation (outsourcing) avec recentrage sur le cœur de métier',
-                'Une diversification conglomérale',
-                'Une fusion-acquisition hostile',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Une boulangerie achète un moulin pour produire sa propre farine : c’est une intégration ___.',
+              options: ['en aval', 'en amont', 'horizontale', 'conjointe'],
               correctAnswerIndex: 1,
               explanation:
-                'Transférer des fonctions supports ou logistiques à des partenaires externes spécialisés pour concentrer ses ressources sur son cœur de métier est l’externalisation.',
+                '**En amont** : on remonte vers les fournisseurs. **En aval** : on va vers les clients, en ouvrant des boutiques par exemple.',
             },
           },
           {
@@ -2008,17 +2071,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour trouver un Océan Bleu, observe les « non-clients » : pourquoi certaines personnes n’utilisent-elles pas encore les offres existantes du secteur ?',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch3_p3_q5',
-              type: 'mcq',
-              prompt: 'Quel est le principe fondamental d’une « stratégie Océan Bleu » par opposition à un « Océan Rouge » ?',
-              options: [
-                'Baisser ses prix de 50 % pour détruire ses rivaux sur un marché déjà saturé',
-                'Créer un nouvel espace de marché inexploré en innovant sur la valeur pour attirer des non-clients et rendre la concurrence hors-jeu',
-                'Vendre uniquement des produits maritimes',
-                'Copier exactement l’offre du leader historique',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Une stratégie « Océan Bleu » consiste à créer un nouveau marché, sans concurrent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La stratégie Océan Bleu sort de l’affrontement frontal (Océan Rouge) en inventant une proposition de valeur nouvelle qui ouvre une demande inédite.',
+                'Se battre sur les prix avec des concurrents, c’est l’« Océan **Rouge** ».',
             },
           },
           {
@@ -2049,6 +2108,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le Balanced Scorecard équilibre le pilotage autour de quatre perspectives liées : Financière, Clients, Processus internes et Apprentissage/Innovation.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: '3 stratégies génériques',
+            stepTitle: 'Retenir : modes de croissance',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Ouvrir deux nouvelles agences avec ses propres moyens', right: 'croissance interne' },
+                { left: 'Racheter un concurrent', right: 'croissance externe' },
+                { left: 'Créer une filiale commune à 50/50', right: 'croissance conjointe' },
+                { left: 'Confier sa paie à un cabinet', right: 'externalisation' },
+              ],
+              explanation:
+                'La croissance interne est plus lente mais bien maîtrisée ; la croissance externe est rapide mais coûteuse.',
             },
           },
         ],
@@ -2119,17 +2200,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les pouvoirs de position (légitime, récompense, coercition) obtiennent la conformité ; les pouvoirs personnels (expertise, référence) suscitent l’adhésion sincère.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p1_q1',
-              type: 'mcq',
-              prompt: 'Une ingénieure cybersécurité n’a pas encore de titre de directrice, mais toute l’équipe suit volontiers ses recommandations grâce à sa maîtrise technique exceptionnelle. Quelle source de pouvoir de French et Raven exerce-t-elle ?',
-              options: [
-                'Le pouvoir coercitif',
-                'Le pouvoir d’expertise',
-                'Le pouvoir bureaucratique légal',
-                'Le pouvoir de sanction financière',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un chef qui peut donner une prime ou un jour de congé dispose du pouvoir de ___.',
+              options: ['récompense', 'coercition', 'expertise', 'référence'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’influence fondée sur la compétence reconnue et le savoir-faire pointu correspond au pouvoir d’expertise.',
+                'Le pouvoir **coercitif** repose sur la sanction, le pouvoir **d’expertise** sur le savoir, le pouvoir **de référence** sur l’admiration.',
             },
           },
           {
@@ -2206,17 +2283,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un même salarié peut être M4 sur une tâche qu’il maîtrise depuis 5 ans (style délégatif) et M1 sur un nouveau logiciel qu’il découvre aujourd’hui (style directif) !',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p1_q3',
-              type: 'mcq',
-              prompt: 'Selon le modèle du leadership situationnel d’Hersey et Blanchard, quel style adopter avec un collaborateur très compétent sur son métier mais temporairement hésitant et en manque de confiance ?',
-              options: [
-                'Le style directif strict (contrôle pas à pas)',
-                'Le style participatif (écoute, co-décision et soutien relationnel)',
-                'Le style coercitif par sanctions',
-                'Le style laxiste sans aucun contact',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Selon Hersey et Blanchard, un débutant motivé mais sans compétence a surtout besoin d’un style ___.',
+              options: ['directif', 'délégatif', 'participatif', 'absent'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour un profil M3 (compétent mais manquant d’assurance ou d’élan), le style participatif réduit les directives techniques tout en apportant un fort soutien relationnel.',
+                'Il faut lui montrer précisément quoi faire et comment. Le style **délégatif** convient à une personne compétente et sûre d’elle.',
             },
           },
           {
@@ -2260,17 +2333,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Déléguer ≠ se débarrasser d’une corvée : c’est confier une responsabilité claire avec des moyens, des jalons de contrôle et un droit à l’erreur encadré.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p1_q5',
-              type: 'mcq',
-              prompt: 'Lorsqu’un manager délègue un projet important à un collaborateur, quelle affirmation reste toujours vraie ?',
-              options: [
-                'Le manager n’est plus du tout responsable du résultat final si le projet échoue',
-                'Le manager confie l’exécution et les moyens avec des jalons de suivi, tout en restant ultimement garant du résultat devant sa direction',
-                'Le manager ne doit donner aucun objectif ni aucun budget',
-                'Déléguer consiste à refaire secrètement le travail soi-même la nuit',
-              ],
+              type: 'true_false',
+              prompt:
+                'Quand un manager délègue une tâche, il n’est plus responsable du résultat.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La délégation responsabilise le collaborateur dans un cadre clair, mais le délégant conserve toujours la responsabilité globale finale.',
+                'Il confie l’exécution, mais il reste **garant du résultat** devant sa direction. Il prévoit donc des points de suivi.',
             },
           },
           {
@@ -2297,6 +2366,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Un feedback factuel, rapide, réalisé en privé et orienté vers les solutions (méthode DESC) corrige l’écart sans humilier ni démotiver.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'French & Raven',
+            stepTitle: 'Retenir : grille de Blake et Mouton',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque manager à ses coordonnées (production, humain).',
+              pairs: [
+                { left: 'Il ne s’intéresse ni au résultat ni à l’équipe.', right: '(1,1)' },
+                { left: 'Il ne pense qu’à la production.', right: '(9,1)' },
+                { left: 'Il ne pense qu’à la bonne ambiance.', right: '(1,9)' },
+                { left: 'Il exige beaucoup et prend soin de l’équipe.', right: '(9,9)' },
+              ],
+              explanation:
+                'Le premier nombre mesure l’intérêt pour la production, le second l’intérêt pour les personnes. Le style (5,5) est un compromis moyen.',
             },
           },
         ],
@@ -2351,17 +2442,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un salaire juste est indispensable, mais dans les métiers créatifs et numériques, le sens du projet et l’autonomie sont les plus puissants moteurs de performance.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p2_q1',
-              type: 'mcq',
-              prompt: 'Une développeuse s’investit avec passion dans un projet open-source parce qu’elle adore résoudre des défis algorithmiques et apprendre de nouvelles technologies, même sans prime financière. Quel type de motivation l’anime ?',
-              options: [
-                'Une motivation purement extrinsèque',
-                'Une motivation intrinsèque',
-                'Une contrainte coercitive',
-                'Une iniquité négative',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un étudiant qui révise seulement pour recevoir un cadeau a une motivation ___.',
+              options: ['intrinsèque', 'nulle', 'extrinsèque', 'collective'],
+              correctAnswerIndex: 2,
               explanation:
-                'Lorsque l’engagement vient directement de l’intérêt, du plaisir d’apprendre et du sens de l’activité elle-même, il s’agit de motivation intrinsèque.',
+                'La récompense vient de l’extérieur. La motivation **intrinsèque** vient du plaisir ou de l’intérêt pour l’activité elle-même.',
             },
           },
           {
@@ -2411,17 +2498,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p2_q3',
-              type: 'mcq',
-              prompt: 'Un manager fixe un objectif réaliste (E élevé) et promet une prime attractive (V élevée), mais l’entreprise n’a jamais respecté ses promesses de primes les années passées. Quel facteur du modèle VIE de Vroom bloque la motivation ?',
-              options: [
-                'L’Expectation (E)',
-                'L’Instrumentalité (I : confiance dans le lien performance → récompense)',
-                'La Valence (V)',
-                'La segmentation comportementale',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Dans le modèle VIE de Vroom, si la récompense n’intéresse pas du tout le salarié, c’est la ___ qui est faible.',
+              options: ['instrumentalité', 'rotation', 'hiérarchie', 'valence'],
+              correctAnswerIndex: 3,
               explanation:
-                'L’Instrumentalité mesure la croyance que la réussite entraînera effectivement la récompense promise : des promesses non tenues font chuter I à zéro.',
+                '**Valence** : la récompense a-t-elle de la valeur pour moi ? Expectation : suis-je capable d’y arriver ? Instrumentalité : la promesse sera-t-elle tenue ?',
             },
           },
           {
@@ -2438,17 +2521,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Exemple : viser « réduire le temps de réponse client de 24 h à 6 h d’ici 2 mois » mobilise bien mieux que « répondez plus vite ».',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p2_q4',
-              type: 'mcq',
-              prompt: 'Selon la théorie de la fixation des objectifs (Edwin Locke), quel type d’objectif génère la meilleure performance chez une équipe ?',
-              options: [
-                'Un objectif vague du type « essayez de faire de votre mieux »',
-                'Un objectif spécifique, mesurable, ambitieux mais atteignable, accompagné de retours réguliers',
-                'Un objectif secret que seul le directeur connaît',
-                'Un objectif impossible à atteindre pour maintenir la pression',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Selon Edwin Locke, « Rendre le dossier vendredi » motive mieux que « Faites de votre mieux ».',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Locke démontre que des objectifs précis, stimulants mais réalistes, combinés à un feedback régulier, maximisent l’effort et la persévérance.',
+                'Un objectif **précis et ambitieux, mais atteignable**, donne de meilleurs résultats, surtout avec des retours réguliers.',
             },
           },
           {
@@ -2508,6 +2587,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 2,
               explanation:
                 'Co-construire une solution intégrant pleinement les intérêts légitimes des deux parties correspond à la posture de collaboration (gagnant-gagnant).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Motivation intrinsèque vs extrinsèque',
+            stepTitle: 'Retenir : étapes de Tuckman',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque étape à ce qui se passe dans l’équipe.',
+              pairs: [
+                { left: 'Forming', right: 'les membres se découvrent' },
+                { left: 'Storming', right: 'ils s’opposent sur les méthodes' },
+                { left: 'Norming', right: 'ils se donnent des règles communes' },
+                { left: 'Performing', right: 'ils travaillent vite et bien ensemble' },
+              ],
+              explanation:
+                'Les désaccords du début sont normaux. Bien gérés, par la collaboration, ils aident l’équipe à trouver ses règles.',
             },
           },
         ],
@@ -2587,17 +2688,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fréquent : le Scrum Master n’est PAS un « chef hiérarchique autoritaire » qui donne des ordres ; c’est un coach facilitateur au service de l’équipe.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p3_q2',
-              type: 'mcq',
-              prompt: 'Dans la méthode agile Scrum, quel rôle a pour mission principale de représenter la voix du client et de prioriser la liste des fonctionnalités à développer (Product Backlog) ?',
-              options: [
-                'Le Product Owner',
-                'Le commissaire aux comptes',
-                'Le contrôleur bureaucratique',
-                'Le fournisseur d’électricité',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'Dans Scrum, une période courte de travail, souvent de deux semaines, s’appelle un ___.',
+              options: ['backlog', 'audit', 'sprint', 'budget'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le Product Owner maximise la valeur du produit en définissant et priorisant le Product Backlog selon les besoins clients et les enjeux métier.',
+                'À la fin de chaque sprint, l’équipe montre un résultat utilisable. Le **backlog** est la liste des fonctionnalités à faire, classée par le Product Owner.',
             },
           },
           {
@@ -2640,17 +2737,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'On n’impose pas un changement durable par décret : il faut expliquer le sens (Dégel), former et impliquer (Transition), puis célébrer et consolider (Regel).',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p3_q4',
-              type: 'mcq',
-              prompt: 'Dans le modèle de conduite du changement en trois phases de Kurt Lewin, à quoi sert la première étape appelée « Dégel » (Unfreeze) ?',
-              options: [
-                'À sanctionner immédiatement les employés réticents',
-                'À préparer les esprits, expliquer pourquoi le statu quo n’est plus tenable et susciter l’adhésion au besoin de changement',
-                'À figer définitivement les anciennes procédures',
-                'À clôturer le projet après sa mise en œuvre',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Dans le modèle de Kurt Lewin, la dernière phase, qui ancre les nouvelles habitudes, est le ___.',
+              options: ['dégel', 'regel', 'mouvement', 'bilan'],
               correctAnswerIndex: 1,
               explanation:
-                'La phase de Dégel vise à lever l’inertie initiale en démontrant le sens et l’urgence du changement avant d’introduire les nouvelles pratiques.',
+                'Dégel : préparer les esprits. Mouvement : changer. **Regel** : installer durablement les nouvelles pratiques.',
             },
           },
           {
@@ -2668,17 +2761,13 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne saisis jamais de données confidentielles clients ou financières dans un outil d’IA public non sécurisé : la gouvernance des données fait partie de la responsabilité managériale.',
             exercise: {
               id: 'lmd_entd_l1_intro_management_ch4_p3_q5',
-              type: 'mcq',
-              prompt: 'Quelle règle de gouvernance éthique un manager doit-il impérativement respecter lorsqu’il intègre des outils d’Intelligence Artificielle dans son équipe ?',
-              options: [
-                'Déléguer aveuglément toutes les décisions de licenciement à un algorithme sans contrôle',
-                'Maintenir une supervision humaine critique, vérifier l’absence de biais et protéger la confidentialité des données sensibles',
-                'Partager librement les données privées des clients sur des outils non sécurisés',
-                'Interdire toute formation des salariés aux nouveaux outils',
-              ],
+              type: 'true_false',
+              prompt:
+                'Avec une bonne IA, un manager peut laisser l’outil décider seul des recrutements.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’usage responsable de l’IA en entreprise impose le contrôle humain final, la lutte contre les biais et le strict respect de la confidentialité des données.',
+                'Une IA peut contenir des **biais** et se tromper. Un humain vérifie, décide et protège les données des candidats.',
             },
           },
           {
@@ -2735,6 +2824,28 @@ export const INTRO_MANAGEMENT_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le management contemporain combine science analytique (stratégie, données, processus), art relationnel (motivation, leadership, gestion des conflits) et responsabilité éthique.',
+            },
+          },
+          {
+            stepNumber: 8,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Management data-driven',
+            stepTitle: 'Retenir : management moderne',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_management_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Data-driven', right: 'décider en s’appuyant sur des données fiables' },
+                { left: 'Travail hybride', right: 'alterner bureau et distance' },
+                { left: 'RSE', right: 'économie, social et environnement ensemble' },
+                { left: 'Product Owner', right: 'la personne qui parle au nom du client' },
+              ],
+              explanation:
+                'Dans tous les cas, la donnée et la technologie aident le jugement humain ; elles ne le remplacent pas.',
             },
           },
         ],

@@ -89,17 +89,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À l’examen, retiens les trois adjectifs qui qualifient un bon algorithme : clair, complet et sans ambiguïté (et produisant un résultat en un nombre fini d’étapes).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p1_q1',
-              type: 'mcq',
-              prompt: 'Quelle affirmation distingue rigoureusement un algorithme d’un programme ?',
-              options: [
-                'Un algorithme ne manipule jamais de variables numériques, contrairement à un programme.',
-                'Un algorithme est une description formalisée et indépendante du langage machine, tandis qu’un programme est sa traduction dans un langage exécutable par l’ordinateur.',
-                'Un programme est toujours rédigé en français courant et un algorithme directement en binaire.',
-                'Un algorithme ne peut contenir que des instructions d’affichage sans calcul.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Un algorithme peut s’écrire sans utiliser un langage de programmation.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’algorithme formalise la démarche de résolution indépendamment de toute syntaxe machine ; le programme traduit cet algorithme dans un langage exécutable par un ordinateur.',
+                'L’algorithme décrit la méthode, sans dépendre d’un langage. C’est le **programme** qui la traduit en Python, en C ou dans un autre langage.',
             },
           },
           {
@@ -202,17 +198,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En machine, un type réserve une taille mémoire adaptée et interdit tout mélange illicite entre nombres, textes et booléens.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p1_q4',
-              type: 'mcq',
-              prompt: 'Quel type est le plus adapté pour mémoriser un numéro de téléphone ivoirien à 10 chiffres tel que `0708123456` sans perdre le zéro initial ?',
-              options: [
-                'ENTIER',
-                'REEL',
-                'CHAINE',
-                'CARACTERE',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Pour garder le code secret `0042` avec ses deux zéros du début, on choisit le type ___.',
+              options: ['`CHAINE`', '`ENTIER`', '`REEL`', '`BOOLEEN`'],
+              correctAnswerIndex: 0,
               explanation:
-                'Un `ENTIER` supprimerait le zéro initial (`708123456`), un `REEL` introduirait des imprécisions d’arrondi, et un `CARACTERE` ne stocke qu’un seul symbole. Le type `CHAINE` (`"0708123456"`) conserve exactement tous les chiffres.',
+                'Un `ENTIER` supprimerait les zéros et donnerait `42`. On ne fait aucun calcul avec un code : une chaîne de caractères convient.',
             },
           },
           {
@@ -269,17 +261,35 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie systématiquement si une grandeur peut prendre des valeurs décimales (moyenne, taux, montant après pourcentage) : si oui, déclare-la en `REEL` et non en `ENTIER`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p1_q6',
-              type: 'mcq',
-              prompt: 'On veut calculer la moyenne arithmétique de 3 notes entières saisies au clavier (`n1, n2, n3`) et stocker un indicateur indiquant si l’étudiant est admis (`moyenne >= 10`). Quels types choisir pour `moyenne` et `estAdmis` ?',
-              options: [
-                'moyenne : ENTIER ; estAdmis : CHAINE',
-                'moyenne : REEL ; estAdmis : BOOLEEN',
-                'moyenne : ENTIER ; estAdmis : BOOLEEN',
-                'moyenne : REEL ; estAdmis : CARACTERE',
-              ],
+              type: 'fill_words',
+              prompt:
+                'On calcule la moyenne de trois notes entières. La variable `moyenne` doit être de type ___.',
+              options: ['`ENTIER`', '`REEL`', '`BOOLEEN`', '`CARACTERE`'],
               correctAnswerIndex: 1,
               explanation:
-                'La division par 3 de la somme de trois entiers produit généralement un nombre décimal (ex. $(11+12+12)/3 = 11{,}67$), donc `moyenne` doit être de type `REEL`. L’état admis/refusé ne possède que deux issues logiques (`VRAI`/`FAUX`), donc `estAdmis` est de type `BOOLEEN`.',
+                'La division par $3$ donne souvent un nombre à virgule, par exemple $35 / 3 \\approx 11{,}67$. Le test `moyenne >= 10`, lui, donne un `BOOLEEN`.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : types et déclarations',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque valeur à son type.',
+              pairs: [
+                { left: '`12`', right: 'ENTIER' },
+                { left: '`12.5`', right: 'REEL' },
+                { left: '`"Awa"`', right: 'CHAINE' },
+                { left: '`VRAI`', right: 'BOOLEEN' },
+              ],
+              explanation:
+                'Les guillemets font la différence : `12` est un nombre, `"12"` est une chaîne de caractères.',
             },
           },
         ],
@@ -347,17 +357,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Écrire `a + 1 ← b` ou `5 ← x` est toujours une erreur de syntaxe : on ne peut rien ranger dans une expression ou dans une constante.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p2_q1',
-              type: 'mcq',
-              prompt: 'Initialement, `a = 10` et `b = 4`. Après la séquence `a ← a + b`, puis `b ← a - b`, quelles sont les valeurs finales de `a` et `b` ?',
-              options: [
-                'a = 14 et b = 6',
-                'a = 14 et b = 10',
-                'a = 10 et b = 6',
-                'a = 14 et b = 4',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Au départ, `a = 6` et `b = 5`. Après `a ← a + b` puis `b ← a - b`, la variable `b` vaut ___.',
+              options: ['`6`', '`5`', '`1`', '`11`'],
+              correctAnswerIndex: 0,
               explanation:
-                'Étape 1 : `a ← 10 + 4 = 14` (l’ancienne valeur 10 est écrasée). Étape 2 : `b ← a - b` utilise la NOUVELLE valeur de `a`, soit `14 - 4 = 10`. Finalement `a = 14` et `b = 10`.',
+                '`a` devient `11`. Puis `b ← 11 - 5 = 6` : `b` a pris l’ancienne valeur de `a`.',
             },
           },
           {
@@ -383,17 +389,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier vite ton échange, lis les variables en diagonale : `aux ← x`, `x ← y`, `y ← aux` — chaque variable écrasée vient juste d’être lue à la ligne précédente !',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p2_q2',
-              type: 'mcq',
-              prompt: 'Si `x = "Koffi"` et `y = "Aya"`, que contiennent `x` et `y` après exécution de `x ← y` suivi de `y ← x` ?',
-              options: [
-                'x = "Aya" et y = "Koffi"',
-                'x = "Koffi" et y = "Koffi"',
-                'x = "Aya" et y = "Aya"',
-                'Une erreur de syntaxe se produit.',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Pour échanger `x` et `y`, il suffit d’écrire `x ← y` puis `y ← x`.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La première instruction `x ← y` écrase `"Koffi"` par `"Aya"`. La seconde instruction `y ← x` copie alors `"Aya"` dans `y`. Les deux variables valent donc `"Aya"`.',
+                'Dès la première ligne, l’ancienne valeur de `x` est perdue : les deux variables finissent avec la valeur de `y`. Il faut une troisième variable pour garder l’ancienne valeur.',
             },
           },
           {
@@ -414,17 +416,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fréquent : `ECRIRE("x")` affiche littéralement la lettre `x`, tandis que `ECRIRE(x)` affiche la valeur stockée dans la variable `x` !',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p2_q3',
-              type: 'mcq',
-              prompt: 'Laquelle des instructions suivantes est syntaxiquement INCORRECTE en algorithmique ?',
-              options: [
-                'ECRIRE("Total = ", prix * qte)',
-                'LIRE(nom, prenom, age)',
-                'LIRE(x + 1)',
-                'ECRIRE("Montant : ", solde)',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'L’instruction `LIRE(x + 1)` est incorrecte, car `LIRE` attend ___.',
+              options: ['le nom d’une variable', 'un nombre', 'un texte', 'une condition'],
+              correctAnswerIndex: 0,
               explanation:
-                '`LIRE` range une donnée saisie dans une zone mémoire identifiée par un nom de variable. `x + 1` est une expression calculée, pas une variable : `LIRE(x + 1)` est donc interdit.',
+                '`LIRE` range la valeur saisie dans une variable. `x + 1` est un calcul, pas un endroit où ranger une valeur. `ECRIRE(x + 1)`, lui, est correct.',
             },
           },
           {
@@ -532,6 +530,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Dès que `somme ← somme + depot` atteint `2509.62 >= 2500`, la condition `somme < sommeFinale` devient FAUSSE : le bloc `SI` n’est pas exécuté, on sort ensuite du `TANTQUE` sans compter une 3e année d’attente inutile.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : instructions de base',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque instruction à son effet.',
+              pairs: [
+                { left: '`x ← 5`', right: 'met la valeur 5 dans `x`' },
+                { left: '`LIRE(x)`', right: 'attend une saisie et la range dans `x`' },
+                { left: '`ECRIRE(x)`', right: 'affiche la valeur de `x`' },
+                { left: '`ECRIRE("x")`', right: 'affiche la lettre x' },
+              ],
+              explanation:
+                'Les guillemets changent tout : sans eux, on affiche le contenu de la variable ; avec eux, on affiche le texte lui-même.',
+            },
+          },
         ],
       }),
 
@@ -597,17 +617,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier si un montant en FCFA est un multiple exact de billets de `5000`, teste simplement `montant mod 5000 = 0` !',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p3_q1',
-              type: 'mcq',
-              prompt: 'Quelle est la valeur de l’expression `(47 div 5) + (47 mod 5) * 3` ?',
-              options: [
-                '33',
-                '15',
-                '17',
-                '29',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'L’expression `(38 div 7) + (38 mod 7) * 2` vaut ___.',
+              options: ['`11`', '`16`', '`13`', '`8`'],
+              correctAnswerIndex: 0,
               explanation:
-                'On a `47 = 5 × 9 + 2`, donc `47 div 5 = 9` et `47 mod 5 = 2`. Comme `*` est prioritaire sur `+`, on calcule `9 + (2 * 3) = 9 + 6 = 15`.',
+                '`38 = 7 × 5 + 3`, donc `38 div 7 = 5` et `38 mod 7 = 3`. La multiplication passe d’abord : `5 + 6 = 11`.',
             },
           },
           {
@@ -676,17 +692,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours ton inversion avec une valeur test : si `age = 30` est hors de `[18 ; 25]`, ta condition inversée DOIT renvoyer `VRAI` pour `30`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p3_q3',
-              type: 'mcq',
-              prompt: 'Quelle expression est logiquement équivalente à `NON ((x >= 10) ET (y <> 0))` ?',
-              options: [
-                '(x < 10) ET (y = 0)',
-                '(x <= 10) OU (y = 0)',
-                '(x < 10) OU (y = 0)',
-                '(x > 10) OU (y <> 0)',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                '`NON ((age >= 18) ET (note > 10))` est équivalent à `(age < 18)` ___ `(note <= 10)`.',
+              options: ['`ET`', '`OU`', '`NON`'],
+              correctAnswerIndex: 1,
               explanation:
-                'Par De Morgan, `NON(A ET B) ≡ (NON A) OU (NON B)`. Ici `NON(x >= 10)` est `x < 10` (strict), et `NON(y <> 0)` est `y = 0`. On obtient `(x < 10) OU (y = 0)`.',
+                'De Morgan : en niant un `ET`, on obtient un `OU`, et chaque comparaison est inversée. Le contraire de `>` est `<=`.',
             },
           },
           {
@@ -743,17 +755,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour comparer des chaînes alphabétiques de manière fiable en programmation, on les normalise généralement dans la même casse (tout en majuscules ou tout en minuscules).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch1_p3_q5',
-              type: 'mcq',
-              prompt: 'Quelle est la valeur booléenne de l’expression `("100" < "40") ET (100 < 40)` ?',
-              options: [
-                'VRAI car 100 est plus petit que 40 dans les deux cas.',
-                'FAUX car `"100" < "40"` vaut VRAI mais `100 < 40` vaut FAUX, et `VRAI ET FAUX = FAUX`.',
-                'VRAI car les deux opérandes valent VRAI.',
-                'FAUX car `"100" < "40"` vaut FAUX.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'La comparaison de chaînes `"100" < "40"` vaut `VRAI`.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'En ordre lexicographique, `"100" < "40"` est `VRAI` (car `’1’` précède `’4’`). En ordre numérique, `100 < 40` est `FAUX`. Leur conjonction `VRAI ET FAUX` vaut donc `FAUX`.',
+                'Les chaînes sont comparées caractère par caractère : `1` vient avant `4`. Avec des nombres, `100 < 40` serait `FAUX`.',
             },
           },
           {
@@ -788,6 +796,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Pour `1900` : `1900 mod 100 = 0` rend la première branche FAUSSE et `1900 mod 400 = 300 <> 0` rend la seconde FAUSSE → `FAUX`. Pour `2000` : `2000 mod 400 = 0` rend la seconde branche VRAIE → `VRAI`.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : expressions et résultats',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque expression à sa valeur.',
+              pairs: [
+                { left: '`17 mod 5`', right: '2' },
+                { left: '`17 div 5`', right: '3' },
+                { left: '`"17" + "5"`', right: '"175"' },
+                { left: '`17 > 5`', right: 'VRAI' },
+              ],
+              explanation:
+                'Entre deux chaînes, `+` les colle l’une à l’autre. Entre deux nombres, il les additionne.',
             },
           },
         ],
@@ -867,17 +897,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Indente toujours (décale de 2 ou 4 espaces) les instructions situées entre `ALORS` et `FINSI` : une indentation propre élimine la moitié des erreurs de logique.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p1_q1',
-              type: 'mcq',
-              prompt: 'Soit `montant ← 40000`, suivi de `SI montant > 50000 ALORS montant ← montant - 5000 FINSI`, puis `montant ← montant + 1000`. Quelle est la valeur finale de `montant` ?',
-              options: [
-                '35000',
-                '36000',
-                '41000',
-                '40000',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                '`prix ← 8000`, puis `SI prix > 10000 ALORS prix ← prix - 500 FINSI`, puis `prix ← prix + 200`. À la fin, `prix` vaut ___.',
+              options: ['`7700`', '`8200`', '`7500`', '`8000`'],
+              correctAnswerIndex: 1,
               explanation:
-                'La condition `40000 > 50000` est FAUSSE, donc `montant ← montant - 5000` est ignorée (`montant` reste `40000`). L’instruction `montant ← montant + 1000` est APRÈS `FINSI`, donc toujours exécutée : `montant` devient `41000`.',
+                'La condition est fausse, donc la remise est ignorée. La dernière ligne est après `FINSI` : elle s’exécute toujours.',
             },
           },
           {
@@ -918,17 +944,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne jamais écrire de condition après `SINON` : `SINON` capture automatiquement le cas où la condition du `SI` est `FAUX`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p1_q2',
-              type: 'mcq',
-              prompt: 'Quel algorithme teste correctement si un entier `n` saisi est pair ou impair ?',
-              options: [
-                'SI n div 2 = 0 ALORS ECRIRE("Pair") SINON ECRIRE("Impair") FINSI',
-                'SI n mod 2 = 0 ALORS ECRIRE("Pair") SINON ECRIRE("Impair") FINSI',
-                'SI n mod 2 = 0 ALORS ECRIRE("Pair") SINON n mod 2 = 1 ECRIRE("Impair") FINSI',
-                'SI n / 2 = 0 ALORS ECRIRE("Pair") SINON ECRIRE("Impair") FINSI',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Un entier `n` est impair si `n mod 2` est égal à ___.',
+              options: ['`0`', '`2`', '`1`', '`n`'],
+              correctAnswerIndex: 2,
               explanation:
-                'Un entier est pair si et seulement si le reste de sa division euclidienne par 2 vaut 0 (`n mod 2 = 0`). `SINON` ne prend jamais de condition à sa suite.',
+                '`n mod 2` est le reste de la division par $2$ : `0` pour un nombre pair, `1` pour un nombre impair (positif).',
             },
           },
           {
@@ -980,17 +1002,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Quand tu relis un algorithme, demande-toi toujours : « Si la branche 1 s’exécute, est-ce que la condition du `SI` suivant risque de devenir vraie par accident ? »',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p1_q4',
-              type: 'mcq',
-              prompt: 'Initialement `statut ← 0`. On exécute `SI statut = 0 ALORS statut ← 1 FINSI`, puis immédiatement `SI statut = 1 ALORS statut ← 0 FINSI`. Quelle est la valeur finale de `statut` ?',
-              options: [
-                '1',
-                '0',
-                '2',
-                'Erreur de compilation',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                '`statut` vaut `0`. Après `SI statut = 0 ALORS statut ← 1 FINSI` puis `SI statut = 1 ALORS statut ← 0 FINSI`, `statut` vaut encore `0`.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Premier `SI` : `statut = 0` est VRAI, donc `statut` passe à `1`. Second `SI` (indépendant !) : `statut = 1` est maintenant VRAI, donc `statut` repasse à `0` ! Un `SI … SINON` aurait laissé `statut` à `1`.',
+                'Les deux `SI` sont indépendants. Le premier met `1`, puis le second voit `1` et remet `0`. Avec un seul `SI … SINON`, une seule branche serait exécutée.',
             },
           },
           {
@@ -1056,6 +1074,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Tester d’abord si `a <> 0` (ou `a = 0`) garantit que le calcul `-b / a` ne sera exécuté que lorsque le dénominateur `a` est strictement non nul.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : structures conditionnelles',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque besoin à la bonne écriture.',
+              pairs: [
+                { left: 'Agir seulement si la condition est vraie', right: '`SI … ALORS … FINSI`' },
+                { left: 'Choisir entre deux actions', right: '`SI … ALORS … SINON … FINSI`' },
+                { left: 'Éviter une division par zéro', right: 'tester `a <> 0` avant de diviser' },
+                { left: 'Instruction commune aux deux branches', right: 'l’écrire une seule fois après `FINSI`' },
+              ],
+              explanation:
+                'Écrire la même ligne dans les deux branches marche aussi, mais on risque de ne corriger qu’une des deux copies.',
+            },
+          },
         ],
       }),
 
@@ -1111,17 +1151,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si `moy = 15`, le test `moy >= 16` est FAUX, puis `moy >= 14` est VRAI → mention Bien, et on ne teste jamais `moy >= 12` ni `moy >= 10` !',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p2_q1',
-              type: 'mcq',
-              prompt: 'Dans une structure `SI C1 ALORS S1 SINONSI C2 ALORS S2 SINONSI C3 ALORS S3 SINON S4 FINSI`, si `C1 = FAUX`, `C2 = VRAI` et `C3 = VRAI`, quelle(s) séquence(s) s’exécute(nt) ?',
-              options: [
-                'S2 et S3',
-                'Uniquement S2',
-                'Uniquement S3',
-                'S1, S2 et S3',
-              ],
+              type: 'true_false',
+              prompt:
+                'Dans `SI C1 … SINONSI C2 … SINONSI C3 …`, si `C2` et `C3` sont vraies, leurs deux blocs s’exécutent.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Dès que la première condition vraie (`C2`) est rencontrée, sa séquence (`S2`) est exécutée et le contrôle saute immédiatement après `FINSI` : `C3` n’est même pas évaluée.',
+                'Seul le **premier** bloc dont la condition est vraie s’exécute, puis on passe après `FINSI`. Le bloc de `C3` est ignoré.',
             },
           },
           {
@@ -1173,12 +1209,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans un barème, demande-toi toujours : « Si la quantité vaut exactement la borne 30, le client bénéficie-t-il déjà du tarif réduit ou faut-il dépasser 30 ? »',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p2_q3',
-              type: 'mcq',
-              prompt: "Dans l’algorithme `Tarifs` (`SI q > 60 → 55 SINONSI q > 30 → 70 SINONSI q > 10 → 80 SINONSI q > 5 → 90 SINON → 100`), quel prix unitaire obtient-on pour `q = 10` exactement ?",
-              options: ["55","70","80","90"],
+              type: 'fill_words',
+              prompt:
+                'Le prix d’une copie suit la règle `SI q > 50 → 20 SINONSI q > 20 → 25 SINON → 30`. Pour `q = 20`, le prix est ___.',
+              options: ['`25`', '`20`', '`50`', '`30`'],
               correctAnswerIndex: 3,
               explanation:
-                "Pour `q = 10` : `10 > 60`, `10 > 30` et `10 > 10` sont FAUX (inégalité stricte `>`) ; `10 > 5` est VRAI → on applique `PRIX_2 = 90`.",
+                '`20 > 50` est faux et `20 > 20` aussi, car `>` est strict. On arrive donc au `SINON` : `30`.',
             },
           },
           {
@@ -1257,17 +1294,35 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifier la cohérence globale entre opérateur (`<=` en ordre croissant vs `>` en ordre décroissant) évite toute anomalie sur les paliers financiers.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p2_q6',
-              type: 'mcq',
-              prompt: 'Une grille Mobile Money fixe les frais d’un transfert `m` : `m <= 0` invalide, `m <= 5000 → 100`, `m <= 50000 → 500`, sinon `1%` de `m`. Quels sont les frais pour un transfert de `45 000 FCFA` ?',
-              options: [
-                '100 FCFA',
-                '450 FCFA',
-                '500 FCFA',
-                '4500 FCFA',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Les frais d’un transfert `m` sont de `100` si `m <= 5000`, de `500` si `m <= 50000`, sinon de `1 %` de `m`. Pour `m = 80000`, les frais sont de ___ FCFA.',
+              options: ['`500`', '`8000`', '`100`', '`800`'],
+              correctAnswerIndex: 3,
               explanation:
-                'Pour `m = 45000` : `m <= 0` est FAUX, `m <= 5000` est FAUX, `m <= 50000` est VRAI → les frais sont fixes à `500 FCFA` (le taux de `1%` ne s’applique qu’au-delà de `50 000 FCFA`).',
+                '`80000` dépasse `50000`, donc on applique `1 %` : `80000 / 100 = 800` FCFA.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : conditions en cascade',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Avec `SI n >= 16 → "Très bien" SINONSI n >= 14 → "Bien" SINONSI n >= 10 → "Admis" SINON → "Refusé"`, associe chaque note à son résultat.',
+              pairs: [
+                { left: '`16`', right: '"Très bien"' },
+                { left: '`15`', right: '"Bien"' },
+                { left: '`10`', right: '"Admis"' },
+                { left: '`9.5`', right: '"Refusé"' },
+              ],
+              explanation:
+                'On teste du plus grand seuil au plus petit. Si on commençait par `n >= 10`, une note de `16` donnerait « Admis ».',
             },
           },
         ],
@@ -1325,17 +1380,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Inclure systématiquement une clause `AUTREMENT` sécurise tes algorithmes face aux saisies imprévues de l’utilisateur.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p3_q1',
-              type: 'mcq',
-              prompt: 'Dans un `SELON code DANS 1 : x ← 10 ; 2, 3 : x ← 20 ; AUTREMENT : x ← 0 FINSELON`, que se passe-t-il si `code = 2` ?',
-              options: [
-                'x reçoit 20, puis 0 dans AUTREMENT.',
-                'x reçoit uniquement 20, puis l’exécution passe directement après FINSELON.',
-                'x reçoit 10 puis 20.',
-                'Une erreur se produit car la deuxième branche contient deux valeurs.',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Avec `SELON code DANS 1 : x ← 5 ; 2, 3 : x ← 8 ; AUTREMENT : x ← 0 FINSELON` et `code = 3`, `x` vaut ___.',
+              options: ['`5`', '`8`', '`0`', '`13`'],
               correctAnswerIndex: 1,
               explanation:
-                'Une branche de `SELON` peut regrouper plusieurs valeurs séparées par des virgules (`2, 3`). Dès que `code = 2` correspond, `x ← 20` s’exécute et le programme saute immédiatement après `FINSELON`.',
+                '`2, 3` veut dire « si le code vaut 2 **ou** 3 ». Une seule branche s’exécute, puis on sort du `SELON`.',
             },
           },
           {
@@ -1356,17 +1407,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le moyen mnémotechnique : « SELON = Égalité sur Entier ou Caractère ». Dès que tu vois un `REEL`, une `CHAINE` ou un `<` / `>`, dégaine `SI … SINONSI` !',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p3_q2',
-              type: 'mcq',
-              prompt: 'Parmi ces quatre utilisations de `SELON`, laquelle est STRICTEMENT VALIDE en algorithmique ?',
-              options: [
-                'SELON prixReel DANS 10.5 : ... 20.0 : ... FINSELON (prixReel : REEL)',
-                'SELON ville DANS "Abidjan" : ... "Bouaké" : ... FINSELON (ville : CHAINE)',
-                'SELON jour DANS 1, 2, 3 : ... 3, 4, 5 : ... FINSELON (jour : ENTIER)',
-                'SELON touche DANS ’O’, ’o’ : ... ’N’, ’n’ : ... AUTREMENT : ... FINSELON (touche : CARACTERE)',
-              ],
-              correctAnswerIndex: 3,
+              type: 'true_false',
+              prompt:
+                'On peut écrire un `SELON` avec un sélecteur de type `REEL`.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Seule l’option D respecte toutes les règles : le sélecteur `touche` est de type `CARACTERE` (énumérable) et les listes `{’O’, ’o’}` et `{’N’, ’n’}` sont strictement disjointes. Les options A (`REEL`), B (`CHAINE`) et C (`3` en doublon) sont invalides.',
+                'Le sélecteur doit être d’un type qu’on peut énumérer : `ENTIER` ou `CARACTERE`. Pour un réel ou pour des intervalles, on utilise `SI … SINONSI`.',
             },
           },
           {
@@ -1445,17 +1492,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le sélecteur d’un `SELON` n’est pas limité à une variable simple : il peut être toute expression calculée de type `ENTIER` ou `CARACTERE`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p3_q5',
-              type: 'mcq',
-              prompt: 'Quelle valeur affiche `SELON (17 mod 4) DANS 0 : ECRIRE("A") ; 1 : ECRIRE("B") ; 2 : ECRIRE("C") ; AUTREMENT : ECRIRE("D") FINSELON` ?',
-              options: [
-                'A',
-                'B',
-                'C',
-                'D',
-              ],
+              type: 'fill_words',
+              prompt:
+                '`SELON (23 mod 5) DANS 1 : ECRIRE("A") ; 3 : ECRIRE("B") ; 4 : ECRIRE("C") ; AUTREMENT : ECRIRE("D") FINSELON` affiche ___.',
+              options: ['`A`', '`B`', '`C`', '`D`'],
               correctAnswerIndex: 1,
               explanation:
-                'On évalue d’abord le sélecteur : `17 = 4 × 4 + 1`, donc `17 mod 4 = 1`. La branche `1` est sélectionnée et affiche `"B"`.',
+                'On calcule d’abord le sélecteur : `23 = 5 × 4 + 3`, donc `23 mod 5 = 3`. La branche `3` affiche `B`.',
             },
           },
           {
@@ -1485,6 +1528,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le sélecteur vaut `’*’`, donc seule la branche `’*’` s’exécute (`15 * 0 = 0`). Le test `b <> 0` n’est évalué que dans la branche `’/’`.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : choisir la bonne structure',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la structure adaptée.',
+              pairs: [
+                { left: 'Un menu avec les choix 1, 2, 3, 4', right: '`SELON`' },
+                { left: 'Une seule condition vraie ou fausse', right: '`SI … SINON`' },
+                { left: 'Des tranches de prix avec des bornes', right: '`SI … SINONSI`' },
+                { left: 'Une valeur non prévue dans un `SELON`', right: 'clause `AUTREMENT`' },
+              ],
+              explanation:
+                '`SELON` compare une variable à des valeurs précises. Dès qu’il y a des `<` ou des `>`, on revient à `SI … SINONSI`.',
             },
           },
         ],
@@ -1579,17 +1644,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Une boucle `TANTQUE` peut s’exécuter 0 fois si sa condition d’entrée est fausse dès le départ.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p1_q1',
-              type: 'mcq',
-              prompt: 'Combien de fois s’exécute le corps de la boucle : `x ← 10 ; TANTQUE x < 5 FAIRE x ← x + 1 ; ECRIRE(x) ; FINTANTQUE` ?',
-              options: [
-                '1 fois',
-                '5 fois',
-                '0 fois',
-                'Une infinité de fois',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                'Le corps d’une boucle `TANTQUE` peut ne jamais s’exécuter.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Dès le tout premier test en entrée, `10 < 5` vaut `FAUX`. Le corps de la boucle `TANTQUE` n’est donc jamais exécuté (0 fois).',
+                'La condition est testée **avant** le premier tour. Avec `x = 10` et `TANTQUE x < 5`, on n’entre pas dans la boucle.',
             },
           },
           {
@@ -1680,17 +1741,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La combinaison `n mod 10` (extrait le dernier chiffre) et `n div 10` (supprime le dernier chiffre) dans un `TANTQUE n > 0` résout tous les problèmes de décomposition décimale.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p1_q4',
-              type: 'mcq',
-              prompt: 'Tracez l’algorithme d’Euclide `TANTQUE b <> 0 FAIRE r ← a mod b ; a ← b ; b ← r FINTANTQUE` avec `a = 48` et `b = 18`. Quelle est la valeur finale de `a` ?',
-              options: [
-                '3',
-                '6',
-                '12',
-                '18',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'L’algorithme d’Euclide `TANTQUE b <> 0 FAIRE r ← a mod b ; a ← b ; b ← r FINTANTQUE`, avec `a = 60` et `b = 24`, se termine avec `a =` ___.',
+              options: ['`12`', '`24`', '`6`', '`0`'],
+              correctAnswerIndex: 0,
               explanation:
-                'Tour 1 : `r = 48 mod 18 = 12`, `a ← 18`, `b ← 12`. Tour 2 : `r = 18 mod 12 = 6`, `a ← 12`, `b ← 6`. Tour 3 : `r = 12 mod 6 = 0`, `a ← 6`, `b ← 0`. Fin car `b = 0` : `PGCD(48, 18) = 6`.',
+                '`60 mod 24 = 12` donne `a = 24`, `b = 12`. Puis `24 mod 12 = 0` donne `a = 12`, `b = 0` : on sort. Le PGCD est `12`.',
             },
           },
           {
@@ -1709,17 +1766,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À la sortie d’une boucle `TANTQUE i <= N` avec `i ← 1` au départ et `i ← i + 1`, la variable `i` vaut `N + 1`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p1_q5',
-              type: 'mcq',
-              prompt: 'Soit : `p ← 1 ; k ← 1 ; TANTQUE p < 20 FAIRE p ← p * 2 ; k ← k + 1 FINTANTQUE`. Quelles sont les valeurs finales de `p` et `k` à la sortie ?',
-              options: [
-                'p = 16 et k = 5',
-                'p = 32 et k = 6',
-                'p = 32 et k = 5',
-                'p = 20 et k = 6',
-              ],
+              type: 'fill_words',
+              prompt:
+                '`p ← 1 ; k ← 0 ; TANTQUE p < 10 FAIRE p ← p * 3 ; k ← k + 1 FINTANTQUE`. À la sortie, `k` vaut ___.',
+              options: ['`2`', '`3`', '`9`', '`27`'],
               correctAnswerIndex: 1,
               explanation:
-                'Départ : `p=1, k=1`. Tour 1 : `p=2, k=2`. Tour 2 : `p=4, k=3`. Tour 3 : `p=8, k=4`. Tour 4 : `p=16, k=5` (`16 < 20` encore VRAI !). Tour 5 : `p=32, k=6` (`32 < 20` FAUX → sortie). Finalement `p = 32` et `k = 6`.',
+                '`p` prend les valeurs `3`, `9`, `27`. Quand `p = 9`, la condition `9 < 10` est encore vraie : il y a donc trois tours.',
             },
           },
           {
@@ -1755,6 +1808,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'On ne connaît pas le nombre d’itérations à l’avance (il dépend de la croissance géométrique selon le taux) : la boucle conditionnelle `TANTQUE` est donc naturellement indiquée.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la boucle TANTQUE',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son rôle.',
+              pairs: [
+                { left: 'Initialisation', right: 'donner une valeur aux variables avant la boucle' },
+                { left: 'Condition', right: 'décider si on fait un tour de plus' },
+                { left: 'Lecture d’amorce', right: 'lire la première valeur avant le test' },
+                { left: 'Mise à jour dans la boucle', right: 'faire avancer vers la sortie' },
+              ],
+              explanation:
+                'Sans mise à jour, la condition reste vraie pour toujours : c’est la boucle infinie.',
             },
           },
         ],
@@ -1811,17 +1886,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Note l’absence de mot-clé `FINREPETER` : le mot-clé `JUSQUA <condition>` joue lui-même le rôle de délimiteur de fin de bloc.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p2_q1',
-              type: 'mcq',
-              prompt: 'Soit `x ← 10 ; REPETER x ← x + 5 JUSQUA x > 10`. Combien de fois le corps s’exécute-t-il et quelle est la valeur finale de `x` ?',
-              options: [
-                '0 fois, x = 10',
-                '1 fois, x = 15',
-                '2 fois, x = 20',
-                'Boucle infinie',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '`x ← 7 ; REPETER x ← x + 4 JUSQUA x > 5`. À la sortie, `x` vaut ___.',
+              options: ['`11`', '`7`', '`15`', '`5`'],
+              correctAnswerIndex: 0,
               explanation:
-                'Même si `x` vaut déjà `10`, `REPETER` exécute son corps une première fois : `x` devient `15`. On teste ensuite `15 > 10`, qui est `VRAI` → sortie immédiate avec `x = 15`.',
+                'Le corps s’exécute toujours au moins une fois, même si la condition est déjà vraie : `7 + 4 = 11`. Le test `11 > 5` est vrai, on sort.',
             },
           },
           {
@@ -1845,17 +1916,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour transformer une condition `TANTQUE` en `JUSQUA` (ou inversement), applique systématiquement les lois de De Morgan : `<` ↔ `>=`, `=` ↔ `<>`, `ET` ↔ `OU`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p2_q2',
-              type: 'mcq',
-              prompt: 'Quelle condition `JUSQUA` correspond exactement à la poursuite `TANTQUE (code <> 1234) ET (essais < 3)` ?',
-              options: [
-                'JUSQUA (code = 1234) ET (essais >= 3)',
-                'JUSQUA (code = 1234) OU (essais >= 3)',
-                'JUSQUA (code <> 1234) OU (essais > 3)',
-                'JUSQUA (code = 1234) OU (essais > 3)',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '`TANTQUE (n < 0) OU (n > 20)` devient, avec `REPETER`, `JUSQUA (n >= 0)` ___ `(n <= 20)`.',
+              options: ['`ET`', '`OU`', '`NON`'],
+              correctAnswerIndex: 0,
               explanation:
-                'On nie `(code <> 1234) ET (essais < 3)` par De Morgan : `NON(code <> 1234)` donne `code = 1234`, `ET` devient `OU`, et `NON(essais < 3)` donne `essais >= 3`. On s’arrête dès que le code est bon OU que 3 essais ont été consommés.',
+                '`TANTQUE` donne la condition pour continuer, `JUSQUA` celle pour s’arrêter : on prend la négation. De Morgan change `OU` en `ET`.',
             },
           },
           {
@@ -1934,17 +2001,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne jamais placer l’initialisation d’un compteur ou d’un accumulateur (`nb ← 0`, `somme ← 0`) à l’intérieur d’une boucle : elle doit toujours précéder l’entrée dans la boucle.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p2_q5',
-              type: 'mcq',
-              prompt: 'Un étudiant écrit : `REPETER nb ← 0 ; LIRE(d1, d2) ; nb ← nb + 1 JUSQUA d1 + d2 = 12`. Si l’utilisateur obtient `12` au 4e lancer, quelle valeur aura `nb` à la sortie ?',
-              options: [
-                '4',
-                '3',
-                '1',
-                '0',
-              ],
-              correctAnswerIndex: 2,
+              type: 'true_false',
+              prompt:
+                '`REPETER nb ← 0 ; LIRE(x) ; nb ← nb + 1 JUSQUA x = 0`. Après quatre saisies, `nb` vaut `4`.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Comme `nb ← 0` est placé À L’INTÉRIEUR de la boucle, `nb` est remis à 0 au début de chaque tour puis incrémenté à 1. Au 4e tour, `nb` vaut donc `1` au lieu de `4` !',
+                '`nb ← 0` est à l’intérieur de la boucle : le compteur est remis à zéro à chaque tour. À la fin, `nb` vaut `1`. Il faut écrire `nb ← 0` **avant** `REPETER`.',
             },
           },
           {
@@ -1976,6 +2039,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Si le bon code est saisi au 3e essai, on a simultanément `essais = 3` et `saisie = PIN_OK`. Seul le test `SI saisie = PIN_OK` (option B) autorise correctement l’accès dans ce cas limite.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : TANTQUE et REPETER',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à ce qui le décrit.',
+              pairs: [
+                { left: '`TANTQUE`', right: 'le test est fait avant chaque tour' },
+                { left: '`REPETER`', right: 'le test est fait après chaque tour' },
+                { left: 'Condition de `TANTQUE`', right: 'vraie : on continue' },
+                { left: 'Condition de `JUSQUA`', right: 'vraie : on s’arrête' },
+              ],
+              explanation:
+                '`REPETER` convient bien aux saisies à vérifier : il faut lire au moins une fois avant de pouvoir contrôler.',
             },
           },
         ],
@@ -2042,17 +2127,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La boucle `POUR` s’exécute `0` fois si la borne de début dépasse déjà la borne de fin (en pas positif).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p3_q1',
-              type: 'mcq',
-              prompt: 'Combien de fois s’exécute le corps de `POUR i DE 4 A 10 FAIRE ... FINPOUR` ?',
-              options: [
-                '6 fois',
-                '7 fois',
-                '10 fois',
-                '5 fois',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Le corps de `POUR i DE 5 A 12 FAIRE … FINPOUR` s’exécute ___ fois.',
+              options: ['`7`', '`12`', '`8`', '`5`'],
+              correctAnswerIndex: 2,
               explanation:
-                'La variable `i` prend successivement les valeurs `4, 5, 6, 7, 8, 9, 10`, soit `10 - 4 + 1 = 7` itérations.',
+                'Le nombre de tours est `fin - début + 1`, soit `12 - 5 + 1 = 8`. On oublie souvent le `+ 1`.',
             },
           },
           {
@@ -2177,17 +2258,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'À chaque tour de la boucle externe, la boucle interne recommence intégralement depuis sa borne de début.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p3_q5',
-              type: 'mcq',
-              prompt: 'Combien d’étoiles `’*’` affiche la double boucle : `POUR i DE 1 A 4 FAIRE (POUR j DE 1 A i FAIRE ECRIRE(’*’) FINPOUR) FINPOUR` ?',
-              options: [
-                '4 étoiles',
-                '8 étoiles',
-                '10 étoiles',
-                '16 étoiles',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                '`POUR i DE 1 A 5 FAIRE POUR j DE 1 A i FAIRE ECRIRE("*") FINPOUR FINPOUR` affiche ___ étoiles.',
+              options: ['`25`', '`10`', '`5`', '`15`'],
+              correctAnswerIndex: 3,
               explanation:
-                'Pour `i=1`, 1 étoile ; pour `i=2`, 2 étoiles ; pour `i=3`, 3 étoiles ; pour `i=4`, 4 étoiles. Total : `1 + 2 + 3 + 4 = 10` étoiles (soit $4 \\times 5 / 2 = 10$).',
+                'Le nombre d’étoiles change à chaque tour de `i` : `1 + 2 + 3 + 4 + 5 = 15`.',
             },
           },
           {
@@ -2211,17 +2288,35 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Toujours initialiser une somme à `0` et un produit (factorielle, puissance) à `1` AVANT la boucle `POUR`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch3_p3_q6',
-              type: 'mcq',
-              prompt: 'Dans `fact ← 1 ; POUR i DE 2 A n FAIRE fact ← fact * i FINPOUR`, quelle valeur contient `fact` à la fin si `n = 0` ?',
-              options: [
-                '0',
-                '1',
-                '2',
-                'Erreur d’exécution',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                '`fact ← 1 ; POUR i DE 2 A n FAIRE fact ← fact * i FINPOUR` donne `1` quand `n = 0`.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Pour `n = 0`, la borne de début (`2`) est strictement supérieure à la borne de fin (`0`). La boucle `POUR` effectue donc `0` itération et `fact` conserve sa valeur initiale `1`, ce qui correspond exactement à $0! = 1$.',
+                'De `2` à `0`, la boucle ne fait aucun tour. `fact` garde sa valeur de départ, `1`, ce qui est juste : $0! = 1$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : choisir sa boucle',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation à la meilleure boucle.',
+              pairs: [
+                { left: 'Lire les 12 ventes de l’année', right: '`POUR`' },
+                { left: 'Demander un code jusqu’à ce qu’il soit bon', right: '`REPETER … JUSQUA`' },
+                { left: 'Lire des prix jusqu’à la valeur `-1`, sans la compter', right: '`TANTQUE`' },
+                { left: 'Compter à rebours de 10 à 1', right: '`POUR` avec un pas de `-1`' },
+              ],
+              explanation:
+                'Si on connaît le nombre de tours à l’avance, c’est `POUR`. Sinon, on se demande si le corps doit s’exécuter au moins une fois.',
             },
           },
         ],
@@ -2332,17 +2427,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un indice de tableau doit toujours être une expression entière comprise dans les bornes déclarées `[1..N]` (ou `[0..N-1]` selon la convention du langage).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p1_q1',
-              type: 'mcq',
-              prompt: 'Soit `T[1..5] = [14, 7, 22, 9, 18]`. Quelle est la valeur de `T[2] + T[T[2] - 4]` ?',
-              options: [
-                '16',
-                '29',
-                '21',
-                'Erreur de débordement d’indice',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Soit `T[1..5] = [8, 3, 15, 6, 20]`. L’expression `T[T[2] + 1]` vaut ___.',
+              options: ['`6`', '`15`', '`4`', '`20`'],
+              correctAnswerIndex: 0,
               explanation:
-                'On évalue de l’intérieur vers l’extérieur : `T[2] = 7`, donc `T[2] - 4 = 3`. Ensuite `T[3] = 22`. Finalement `T[2] + T[3] = 7 + 22 = 29`.',
+                'On commence par l’intérieur : `T[2] = 3`, donc `T[2] + 1 = 4`. Puis `T[4] = 6`.',
             },
           },
           {
@@ -2392,17 +2483,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Toujours initialiser `maxi ← T[1]` (et `mini ← T[1]`) puis démarrer la boucle de comparaison à `i = 2`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p1_q3',
-              type: 'mcq',
-              prompt: 'Soit `T[1..4] = [-12, -5, -8, -5]`. On exécute `maxi ← T[1] ; pos ← 1 ; POUR i DE 2 A 4 FAIRE SI T[i] > maxi ALORS maxi ← T[i] ; pos ← i FINSI FINPOUR`. Quelles valeurs finales obtient-on ?',
-              options: [
-                'maxi = 0 et pos = 1',
-                'maxi = -5 et pos = 2',
-                'maxi = -5 et pos = 4',
-                'maxi = -12 et pos = 1',
-              ],
+              type: 'true_false',
+              prompt:
+                'Pour chercher le maximum d’un tableau, on peut toujours commencer par `maxi ← 0`.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Départ : `maxi = -12, pos = 1`. Pour `i = 2` : `-5 > -12` (VRAI) → `maxi = -5, pos = 2`. Pour `i = 3` : `-8 > -5` (FAUX). Pour `i = 4` : `-5 > -5` (FAUX car inégalité stricte). Résultat : `maxi = -5, pos = 2`.',
+                'Si toutes les valeurs sont négatives, comme `[-12, -5, -8]`, on trouverait `0`, qui n’est même pas une des valeurs. On commence par `maxi ← T[1]`.',
             },
           },
           {
@@ -2426,17 +2513,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Décaler vers la droite (insertion) se fait par pas décroissant (de la fin vers `k`) ; décaler vers la gauche (suppression) se fait par pas croissant (de `k` vers la fin).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p1_q4',
-              type: 'mcq',
-              prompt: 'Pour inverser un tableau `T[1..8]` en place en échangeant `T[i]` et `T[9 - i]`, jusqu’à quel indice la boucle `POUR i DE 1 A ...` doit-elle s’arrêter ?',
-              options: [
-                'Jusqu’à 8',
-                'Jusqu’à 4 (`8 div 2`)',
-                'Jusqu’à 7 (`8 - 1`)',
-                'Jusqu’à 5',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Pour inverser un tableau de `10` éléments en échangeant `T[i]` et `T[11 - i]`, la boucle va de `1` à ___.',
+              options: ['`10`', '`9`', '`11`', '`5`'],
+              correctAnswerIndex: 3,
               explanation:
-                'On échange `(1↔8)`, `(2↔7)`, `(3↔6)` et `(4↔5)` : 4 échanges (`8 div 2`). Continuer jusqu’à 8 ré-échangerait `(5↔4)`, `(6↔3)`, etc., annulant totalement l’inversion !',
+                'Il y a `10 div 2 = 5` échanges. En allant jusqu’à `10`, on referait chaque échange à l’envers et le tableau reviendrait à son état de départ.',
             },
           },
           {
@@ -2497,6 +2580,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'À `i = N - 1`, on compare bien les deux derniers éléments `T[N - 1]` et `T[N]`. Aller jusqu’à `i = N` provoquerait l’accès illégal `T[N + 1]` (débordement d’indice).',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : parcourir un tableau',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque instruction, placée dans une boucle sur `i`, à son but.',
+              pairs: [
+                { left: '`s ← s + T[i]`', right: 'calculer la somme' },
+                { left: '`SI T[i] > 10 ALORS nb ← nb + 1 FINSI`', right: 'compter les valeurs supérieures à 10' },
+                { left: '`SI T[i] > maxi ALORS maxi ← T[i] FINSI`', right: 'trouver le maximum' },
+                { left: '`SI T[i] = val ALORS pos ← i FINSI`', right: 'retrouver la position d’une valeur' },
+              ],
+              explanation:
+                '`i` est une position, `T[i]` est la valeur rangée à cette position : ne confonds pas les deux.',
+            },
+          },
         ],
       }),
 
@@ -2549,17 +2654,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Toujours lire et écrire `M[i, j]` dans l’ordre (Ligne, Colonne), avec `1 <= i <= L` et `1 <= j <= C`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p2_q1',
-              type: 'mcq',
-              prompt: 'Dans `Notes : TABLEAU[1..40, 1..5] DE REEL` (40 étudiants en lignes, 5 matières en colonnes), que représente `Notes[7, 3]` ?',
-              options: [
-                'La note du 3e étudiant dans la 7e matière.',
-                'La note du 7e étudiant dans la 3e matière.',
-                'La moyenne des 7 premières notes de la 3e matière.',
-                'Un débordement d’indice.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Dans `Notes[1..40, 1..5]` (étudiants en lignes, matières en colonnes), `Notes[7, 3]` est la note du 7e étudiant dans la 3e matière.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le premier indice (`7`, dans `1..40`) désigne la ligne (7e étudiant) et le second indice (`3`, dans `1..5`) désigne la colonne (3e matière).',
+                'Le premier indice est la ligne, le second la colonne. Écrire `Notes[3, 7]` demanderait une 7e matière, qui n’existe pas : l’accès serait hors du tableau.',
             },
           },
           {
@@ -2612,17 +2713,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Inutile d’écrire une double boucle avec `SI i = j` pour parcourir la diagonale : une boucle simple `POUR i DE 1 A N` accédant directement à `M[i, i]` est $N$ fois plus rapide.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p2_q3',
-              type: 'mcq',
-              prompt: 'Dans une matrice carrée `M[1..5, 1..5]`, quelle expression désigne les éléments de la diagonale secondaire dans `POUR i DE 1 A 5` ?',
-              options: [
-                'M[i, i]',
-                'M[i, 5 - i]',
-                'M[i, 6 - i]',
-                'M[5, i]',
-              ],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                'Dans une matrice `M[1..6, 1..6]`, les éléments de la diagonale secondaire s’écrivent `M[i, j]` avec `j =` ___.',
+              options: ['`6 - i`', '`i`', '`i + 1`', '`7 - i`'],
+              correctAnswerIndex: 3,
               explanation:
-                'En base 1 avec `N = 5`, on a `i + j = N + 1 = 6`, donc `j = 6 - i`. Pour `i = 1..5`, on obtient `(1,5), (2,4), (3,3), (4,2), (5,1)`. (Avec `5 - i`, `i = 5` donnerait l’indice invalide `0` !)',
+                'La diagonale secondaire part du coin en haut à droite : pour `i = 1`, on veut `j = 6`. Donc `j = 7 - i`.',
             },
           },
           {
@@ -2675,17 +2772,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans le produit matriciel `A × B`, la boucle interne sur `k` parcourt simultanément la ligne `i` de `A` (`A[i, k]`) et la colonne `j` de `B` (`B[k, j]`).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p2_q5',
-              type: 'mcq',
-              prompt: 'Pour multiplier une matrice `A[1..3, 1..4]` par une matrice `B[1..4, 1..5]`, quelles sont les dimensions de la matrice résultat `P` et combien de multiplications élémentaires sont effectuées ?',
-              options: [
-                'Dimensions 3 × 5, et 60 multiplications (3 × 5 × 4).',
-                'Dimensions 4 × 4, et 16 multiplications.',
-                'Dimensions 3 × 5, et 15 multiplications.',
-                'Le produit est impossible.',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'On multiplie une matrice de `2` lignes et `3` colonnes par une matrice de `3` lignes et `4` colonnes. Le résultat a ___.',
+              options: ['3 lignes et 3 colonnes', '4 lignes et 2 colonnes', '2 lignes et 4 colonnes', '2 lignes et 3 colonnes'],
+              correctAnswerIndex: 2,
               explanation:
-                '`A` est `(3 × 4)` et `B` est `(4 × 5)` : la dimension commune est `4`, donc `P` est `(3 × 5)` (`15` cases), et chaque case nécessite `4` multiplications → `3 × 5 × 4 = 60` multiplications.',
+                'Le nombre de colonnes de la première doit être égal au nombre de lignes de la seconde (ici `3`). Le résultat garde les lignes de la première et les colonnes de la seconde.',
             },
           },
           {
@@ -2715,6 +2808,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Initialiser à `0` ou `-1` échoue si toutes les valeurs de la matrice sont strictement positives (ex. températures entre 25 et 38 °C). `mini ← M[1, 1]` est toujours exact.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : matrices',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Pour une matrice carrée `M` de taille `N`, associe chaque élément à son écriture.',
+              pairs: [
+                { left: 'Diagonale principale', right: '`M[i, i]`' },
+                { left: 'Transposition', right: 'échanger `M[i, j]` et `M[j, i]`' },
+                { left: 'Matrice symétrique', right: '`M[i, j] = M[j, i]` pour tous `i` et `j`' },
+                { left: 'Somme de la ligne `k`', right: 'ajouter `M[k, j]` pour `j` de `1` à `N`' },
+              ],
+              explanation:
+                'Pour transposer sur place, on ne parcourt que la moitié de la matrice, sinon chaque échange est fait deux fois.',
             },
           },
         ],
@@ -2810,17 +2925,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La dichotomie exige un tableau **trié**, teste l’indice médian `m = (g + d) div 2`, et met strictement à jour `g ← m + 1` ou `d ← m - 1` tant que `g <= d`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p3_q2',
-              type: 'mcq',
-              prompt: 'Sur le tableau trié `T[1..8] = [4, 10, 15, 22, 31, 40, 52, 60]`, on recherche `val = 52` par dichotomie (`g = 1, d = 8`). Quels indices `m` successifs sont testés ?',
-              options: [
-                'm = 4, puis m = 6, puis m = 7',
-                'm = 1, 2, 3, 4, 5, 6, 7',
-                'm = 4, puis m = 7 directement',
-                'm = 5, puis m = 7',
-              ],
-              correctAnswerIndex: 0,
+              type: 'fill_words',
+              prompt:
+                'Sur le tableau trié `T[1..7] = [3, 8, 12, 20, 25, 31, 40]`, on cherche `31` par dichotomie. Le premier élément testé est ___.',
+              options: ['`3`', '`20`', '`31`', '`12`'],
+              correctAnswerIndex: 1,
               explanation:
-                'Étape 1 : `g=1, d=8 → m = (1+8) div 2 = 4`, `T[4]=22 < 52 → g=5`. Étape 2 : `g=5, d=8 → m = (5+8) div 2 = 6`, `T[6]=40 < 52 → g=7`. Étape 3 : `g=7, d=8 → m = (7+8) div 2 = 7`, `T[7]=52` trouvé !',
+                'On teste d’abord le milieu : `m = (1 + 7) div 2 = 4` et `T[4] = 20`. Comme `31 > 20`, on continue dans la moitié droite.',
             },
           },
           {
@@ -2867,17 +2978,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Avec un drapeau booléen `echange`, le tri à bulles détecte en un seul passage qu’un tableau est déjà trié ($O(N)$ au meilleur cas, $O(N^2)$ au pire cas).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p3_q4',
-              type: 'mcq',
-              prompt: 'Sur le tableau `[8, 5, 12, 4]`, quel est l’état du tableau exactement à la fin du PREMIER passage complet du tri à bulles (ordre croissant) ?',
-              options: [
-                '[4, 5, 8, 12]',
-                '[5, 8, 4, 12]',
-                '[4, 8, 5, 12]',
-                '[5, 4, 8, 12]',
-              ],
+              type: 'fill_words',
+              prompt:
+                'Après le premier passage du tri à bulles, le tableau `[9, 4, 7, 2]` devient ___.',
+              options: ['`[2, 4, 7, 9]`', '`[4, 7, 2, 9]`', '`[2, 4, 7, 9, 9]`', '`[4, 9, 2, 7]`'],
               correctAnswerIndex: 1,
               explanation:
-                'Passage 1 : `j=1` compare `(8,5)` → échange ⇒ `[5, 8, 12, 4]`. `j=2` compare `(8,12)` → pas d’échange. `j=3` compare `(12,4)` → échange ⇒ `[5, 8, 4, 12]`. Le max `12` a bien remonté tout à droite.',
+                'On compare les voisins deux à deux : `9` est échangé avec `4`, puis avec `7`, puis avec `2`. Le plus grand élément arrive à la fin.',
             },
           },
           {
@@ -2930,17 +3037,35 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Multiplier la taille `N` des données par `10` multiplie le temps par `10` en $O(N)$, par `100` en $O(N^2)$, et ajoute à peine `+3` ou `+4` étapes en $O(\\log_2 N)$ !',
             exercise: {
               id: 'lmd_entd_l1_algo_ch4_p3_q6',
-              type: 'mcq',
-              prompt: 'Si un algorithme de complexité $O(N^2)$ (comme le tri par sélection) met `2 secondes` pour trier `10 000` factures, combien de temps mettra-t-il approximativement pour trier `30 000` factures (taille multipliée par 3) ?',
-              options: [
-                '6 secondes (× 3)',
-                '18 secondes (× 9)',
-                '4 secondes (× 2)',
-                '60 secondes (× 30)',
-              ],
+              type: 'true_false',
+              prompt:
+                'Un tri en $O(N^2)$ met $2$ secondes pour $10\\,000$ éléments. Pour $20\\,000$ éléments, il mettra environ $4$ secondes.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'En complexité quadratique $O(N^2)$, lorsque `N` est multiplié par $k = 3$, le nombre d’opérations (et donc le temps d’exécution) est multiplié par $k^2 = 3^2 = 9$, soit environ $2 \\times 9 = 18$ secondes.',
+                'Quand `N` double, le temps est multiplié par $2^2 = 4$ : environ $8$ secondes.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : recherches et tris',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque algorithme à son idée.',
+              pairs: [
+                { left: 'Recherche séquentielle', right: 'regarder les éléments un par un' },
+                { left: 'Recherche dichotomique', right: 'couper en deux un tableau trié' },
+                { left: 'Tri par sélection', right: 'placer le plus petit élément restant' },
+                { left: 'Tri par insertion', right: 'glisser chaque élément à sa place, comme des cartes' },
+              ],
+              explanation:
+                'La dichotomie est très rapide, environ $20$ étapes pour un million d’éléments, mais seulement si le tableau est trié.',
             },
           },
         ],
@@ -3057,17 +3182,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège très fréquent : mettre `ECRIRE(res)` à la place de `RETOURNER(res)` ! Un `ECRIRE` affiche du texte à l’utilisateur mais ne renvoie AUCUNE valeur utilisable dans `total ← f(a) + f(b)`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p1_q2',
-              type: 'mcq',
-              prompt: 'Quel est le profil (signature) exact de la fonction `sous_chaine(ch : CHAINE, pos : ENTIER, nb : ENTIER) : CHAINE` ?',
-              options: [
-                '(CHAINE) → (ENTIER, ENTIER)',
-                '(CHAINE, ENTIER, ENTIER) → CHAINE',
-                '(ENTIER, ENTIER) → CHAINE',
-                'CHAINE → ENTIER',
-              ],
+              type: 'fill_words',
+              prompt:
+                '`FONCTION cout(prix : REEL, qte : ENTIER) : REEL` renvoie une valeur de type ___.',
+              options: ['`ENTIER`', '`REEL`', '`CHAINE`', '`BOOLEEN`'],
               correctAnswerIndex: 1,
               explanation:
-                'Le profil d’une fonction s’écrit `(types des paramètres d’entrée dans l’ordre) → type du résultat`, soit ici `(CHAINE, ENTIER, ENTIER) → CHAINE`.',
+                'Le type écrit après les parenthèses est celui du résultat. Entre parenthèses, on trouve les types des paramètres.',
             },
           },
           {
@@ -3086,17 +3207,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La correspondance entre paramètres effectifs et paramètres formels est régie uniquement par l’**ordre d’écriture**, jamais par la ressemblance de leurs noms.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p1_q3',
-              type: 'mcq',
-              prompt: 'Soit `FONCTION diff(a, b : ENTIER) : ENTIER` retournant `a - b`. Dans l’algorithme principal, `a ← 10` et `b ← 4`, puis on appelle `r ← diff(b, a)`. Que vaut `r` ?',
-              options: [
-                '6',
-                '-6',
-                '14',
-                'Erreur car les noms sont inversés',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '`FONCTION diff(a, b : ENTIER) : ENTIER` renvoie `a - b`. Dans le programme, `a ← 3` et `b ← 8`. L’appel `diff(b, a)` renvoie ___.',
+              options: ['`-5`', '`11`', '`5`', '`3`'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’association se fait strictement par position ! Le 1er argument effectif `b` (`4`) est copié dans le 1er paramètre formel `a` ; le 2e argument `a` (`10`) est copié dans le 2e paramètre formel `b`. La fonction calcule `4 - 10 = -6`.',
+                'C’est la **position** qui compte, pas le nom : `diff` reçoit `8` puis `3`, et calcule `8 - 3 = 5`.',
             },
           },
           {
@@ -3115,17 +3232,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’appel d’une fonction s’insère toujours là où une valeur est attendue (expression), et ses variables locales disparaissent dès le `RETOURNER`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p1_q4',
-              type: 'mcq',
-              prompt: 'Laquelle de ces utilisations de la fonction `moyenne(a, b : ENTIER) : REEL` est INCORRECTE ?',
-              options: [
-                'm ← moyenne(12, 16)',
-                'ECRIRE("Moyenne = ", moyenne(n1, n2))',
-                'SI moyenne(n1, n2) >= 10 ALORS ECRIRE("Admis") FINSI',
-                'LIRE(moyenne(n1, n2))',
-              ],
-              correctAnswerIndex: 3,
+              type: 'true_false',
+              prompt:
+                'Si `moyenne` est une fonction, l’instruction `LIRE(moyenne(12, 16))` est correcte.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Un appel de fonction renvoie une valeur calculée (expression), jamais un emplacement mémoire variable : il est donc impossible de le passer à `LIRE(...)`.',
+                'Un appel de fonction donne une valeur ; `LIRE` a besoin d’une variable où ranger une saisie. On peut écrire `m ← moyenne(12, 16)` ou `ECRIRE(moyenne(12, 16))`.',
             },
           },
           {
@@ -3185,6 +3298,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'L’expression `n mod 2 = 0` est déjà de type `BOOLEEN` (`VRAI` si `n` est pair, `FAUX` sinon). `RETOURNER (n mod 2 = 0)` est à la fois exacte, concise et sans `ECRIRE` parasite.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : vocabulaire des fonctions',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch5_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à sa définition.',
+              pairs: [
+                { left: 'Paramètre formel', right: 'nom utilisé dans la définition de la fonction' },
+                { left: 'Paramètre effectif', right: 'valeur donnée au moment de l’appel' },
+                { left: 'Variable locale', right: 'variable qui n’existe que dans la fonction' },
+                { left: '`RETOURNER`', right: 'donne le résultat et termine la fonction' },
+              ],
+              explanation:
+                'Une fonction peut être appelée plusieurs fois avec des valeurs différentes : on écrit la méthode une seule fois.',
             },
           },
         ],
@@ -3248,17 +3383,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Fonction = 1 valeur retournée (appel dans une expression) ; Procédure = action ou plusieurs résultats via paramètres `(S)` / `(E/S)` (appel comme instruction autonome).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p2_q1',
-              type: 'mcq',
-              prompt: 'Pourquoi l’algorithme de différence d’angles utilise-t-il une FONCTION `minutes(d, m)` pour convertir en minutes, mais une PROCÉDURE `convertir(mi, dd, mm)` pour la conversion inverse ?',
-              options: [
-                'Parce qu’une fonction ne peut pas utiliser `div` et `mod`.',
-                'Parce que `minutes` renvoie un seul résultat entier, alors que `convertir` doit produire DEUX résultats distincts (`dd` et `mm`).',
-                'Parce qu’une procédure est toujours plus rapide qu’une fonction.',
-                'Parce qu’une fonction n’accepte qu’un seul paramètre.',
-              ],
+              type: 'true_false',
+              prompt:
+                'Une fonction peut renvoyer directement deux résultats séparés.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Une fonction retourne une seule valeur scalaire (`60 * d + m`). La conversion inverse produit deux entiers (`dd` et `mm`), ce qui impose une procédure dotée de deux paramètres de sortie `(S)`.',
+                'Une fonction renvoie **une** valeur. Quand il faut deux résultats, par exemple un quotient et un reste, on écrit une procédure avec deux paramètres en sortie.',
             },
           },
           {
@@ -3290,17 +3421,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour un paramètre `(S)` ou `(E/S)`, le paramètre effectif lors de l’appel ne peut JAMAIS être une constante (`10`) ni une expression (`a + 1`) : ce doit être une variable.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p2_q2',
-              type: 'mcq',
-              prompt: 'Soit `PROCEDURE convertir((E) mi : ENTIER, (S) dd : ENTIER, (S) mm : ENTIER)`. Quel appel est STRICTEMENT VALIDE ?',
-              options: [
-                'convertir(135, 2, 15)',
-                'convertir(dm + 10, deg, min)',
-                'convertir(dm, deg + 1, min)',
-                'res ← convertir(dm, deg, min)',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                'Dans `PROCEDURE perimetre((E) cote : ENTIER, (S) p : ENTIER)`, l’appel `perimetre(5, 20)` est refusé, car `p` doit recevoir ___.',
+              options: ['une variable', 'un nombre', 'une chaîne', 'une fonction'],
+              correctAnswerIndex: 0,
               explanation:
-                '`mi` étant en `(E)`, l’expression `dm + 10` est parfaitement autorisée. `dd` et `mm` étant en `(S)`, ils reçoivent deux identificateurs de variables (`deg` et `min`), et l’appel est une instruction autonome (pas dans une affectation `res ←`).',
+                '`p` est en sortie : la procédure va y ranger le résultat. On ne peut rien ranger dans le nombre `20`. `perimetre(5, res)` est correct.',
             },
           },
           {
@@ -3321,17 +3448,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Question piège classique d’examen : « Que valent `a` et `b` après appel à la procédure `P((E) x, (E/S) y)` ? » Seule la variable passée en `(E/S)` conserve les modifications effectuées dans `P` !',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p2_q3',
-              type: 'mcq',
-              prompt: 'Soit `PROCEDURE mystere((E) x : ENTIER, (E/S) y : ENTIER)` qui exécute `x ← x + 10 ; y ← y + x`. Dans le programme principal, `a ← 5`, `b ← 3`, puis on appelle `mystere(a, b)`. Quelles sont les valeurs de `a` et `b` après l’appel ?',
-              options: [
-                'a = 15 et b = 18',
-                'a = 5 et b = 18',
-                'a = 5 et b = 8',
-                'a = 15 et b = 3',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '`PROCEDURE test((E) x : ENTIER, (E/S) y : ENTIER)` exécute `x ← x + 1 ; y ← y + x`. Avec `a = 4` et `b = 10`, après `test(a, b)`, `b` vaut ___.',
+              options: ['`15`', '`10`', '`14`', '`5`'],
+              correctAnswerIndex: 0,
               explanation:
-                'À l’entrée : copie locale `x = 5` (statut E) et référence `y` pointant sur `b` (`3`, statut E/S). Dans `mystere` : `x` local devient `5 + 10 = 15`, puis `y` (donc `b`) devient `3 + 15 = 18`. Au retour, `x` est détruit : `a` vaut toujours `5`, mais `b` vaut `18` !',
+                '`x` est une copie de `a` : elle devient `5`. Puis `b` reçoit `10 + 5 = 15`. La variable `a` vaut toujours `4`.',
             },
           },
           {
@@ -3419,6 +3542,28 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 '`a` et `b` sont des données fournies en lecture seule → statut `(E)`. `q` et `r` sont les deux résultats produits et renvoyés à l’appelant → statut `(S)`.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : statuts des paramètres',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch5_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: '`(E)`', right: 'la procédure lit la valeur, sans la modifier chez l’appelant' },
+                { left: '`(S)`', right: 'la procédure donne un résultat à l’appelant' },
+                { left: '`(E/S)`', right: 'la procédure lit puis modifie la variable de l’appelant' },
+                { left: 'Variable globale', right: 'utilisable partout, donc source d’erreurs' },
+              ],
+              explanation:
+                'La procédure `echanger(x, y)` a besoin de deux paramètres `(E/S)` : elle lit les deux valeurs, puis les modifie.',
             },
           },
         ],
@@ -3543,17 +3688,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La pile d’appels fonctionne en LIFO : le dernier appel lancé (le cas de base) est toujours le premier à terminer et à renvoyer sa valeur.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p3_q2',
-              type: 'mcq',
-              prompt: 'Lors de l’exécution de `Somme(4)` (avec cas de base `Somme(0) = 0`), combien d’appels au total à la fonction `Somme` sont empilés avant le premier retour ?',
-              options: [
-                '4 appels',
-                '5 appels (`Somme(4)`, `Somme(3)`, `Somme(2)`, `Somme(1)`, `Somme(0)`)',
-                '10 appels',
-                '3 appels',
-              ],
-              correctAnswerIndex: 1,
+              type: 'fill_words',
+              prompt:
+                '`Somme(n)` renvoie `0` si `n = 0`, sinon `n + Somme(n - 1)`. L’appel `Somme(6)` provoque en tout ___ appels de la fonction, lui compris.',
+              options: ['`7`', '`6`', '`21`', '`5`'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’appel initial `Somme(4)` déclenche `Somme(3)`, puis `Somme(2)`, `Somme(1)` et enfin `Somme(0)` qui atteint le cas de base : cela fait exactement `4 + 1 = 5` appels présents simultanément sur la pile.',
+                '`Somme(6)`, `Somme(5)`, …, `Somme(0)` : cela fait $7$ appels. `21` est le résultat, pas le nombre d’appels.',
             },
           },
           {
@@ -3572,12 +3713,13 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la traduction d’une suite récurrente, la valeur initiale $U_0$ fournit directement le cas de base (`SI n = 0`) et la relation de récurrence fournit la branche `SINON`.',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p3_q3',
-              type: 'mcq',
-              prompt: "Soit la fonction récursive `V(0) = 2` et `V(n) = 3 * V(n - 1) - 1` pour `n > 0`. Quelle valeur exacte retourne `V(3)` ?",
-              options: ["14","40","41","122"],
-              correctAnswerIndex: 2,
+              type: 'fill_words',
+              prompt:
+                '`V(0) = 1` et `V(n) = 2 * V(n - 1) + 3` pour `n > 0`. Alors `V(3)` vaut ___.',
+              options: ['`13`', '`29`', '`61`', '`11`'],
+              correctAnswerIndex: 1,
               explanation:
-                "`V(0) = 2` ; `V(1) = 3 × 2 − 1 = 5` ; `V(2) = 3 × 5 − 1 = 14` ; `V(3) = 3 × 14 − 1 = 41`.",
+                '`V(1) = 5`, `V(2) = 13`, `V(3) = 2 × 13 + 3 = 29`.',
             },
           },
           {
@@ -3659,17 +3801,35 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Itératif = $O(1)$ en mémoire et idéal pour les calculs linéaires ; Récursif = idéal pour « diviser pour régner » et les structures arborescentes (dossiers, menus imbriqués, arbres).',
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p3_q6',
-              type: 'mcq',
-              prompt: 'Quelle différence de consommation MÉMOIRE sépare le calcul de `Somme(n) = 1 + 2 + ... + n` par boucle `POUR` (itératif) de son calcul par fonction récursive classique ?',
-              options: [
-                'L’itératif consomme $O(n)$ mémoire et le récursif $O(1)$.',
-                'L’itératif consomme une mémoire constante $O(1)$ (deux variables), tandis que le récursif empile `n + 1` contextes d’appels en mémoire ($O(n)$).',
-                'Les deux consomment exactement la même quantité de mémoire.',
-                'Le récursif ne consomme aucune mémoire.',
-              ],
-              correctAnswerIndex: 1,
+              type: 'true_false',
+              prompt:
+                'Calculer `1 + 2 + … + n` avec une boucle utilise moins de mémoire qu’avec une fonction récursive.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La boucle `POUR` ne conserve que deux variables (`i` et `s`, soit $O(1)$ en espace), alors que la version récursive empile `n + 1` appels en attente sur la *Call Stack* ($O(n)$ en espace).',
+                'La boucle n’utilise que deux variables, quelle que soit la valeur de `n`. Avec la récursivité, chaque appel reste en attente dans la pile et prend une place.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : récursivité',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_algo_ch5_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: 'Cas de base', right: 'réponse directe, sans nouvel appel' },
+                { left: 'Appel récursif', right: 'la fonction s’appelle avec un problème plus petit' },
+                { left: 'Pile d’appels', right: 'liste des appels en attente' },
+                { left: 'Oubli du cas de base', right: 'débordement de pile' },
+              ],
+              explanation:
+                'Les deux premiers sont obligatoires : un cas de base, et des appels qui s’en rapprochent à chaque fois.',
             },
           },
         ],

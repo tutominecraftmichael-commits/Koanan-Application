@@ -73,18 +73,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La comptabilité analytique ne remplace pas la comptabilité générale : elle l’exploite comme source première pour analyser l’intérieur de l’entreprise.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon quel critère la comptabilité analytique (CAGE) reclasse-t-elle les charges enregistrées par nature en comptabilité générale ?',
-              options: [
-                'Par ordre alphabétique des fournisseurs',
-                'Par destination, fonction ou produit afin d’analyser l’origine interne du résultat',
-                'Par ordre décroissant de liquidité au Bilan',
-                'Uniquement par date d’encaissement bancaire',
-              ],
-              correctAnswerIndex: 1,
+                'La comptabilité générale classe les charges par nature ; la comptabilité analytique les classe par ___.',
+              options: ['date', 'taille', 'fournisseur', 'destination'],
+              correctAnswerIndex: 3,
               explanation:
-                'Alors que la comptabilité générale classe les charges par nature (achats, personnel, loyers), la CAGE les reclasse par fonction (achat, production, vente) ou par produit.',
+                '« Loyer » est une nature. « Loyer de l’atelier des tables » est une **destination** : on sait à quoi la charge a servi.',
             },
           },
           {
@@ -145,18 +140,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Par rapport à la comptabilité générale, quelle caractéristique appartient EXCLUSIVEMENT à la comptabilité analytique ?',
-              options: [
-                'Elle est strictement imposée par l’administration fiscale pour calculer l’impôt',
-                'Elle est facultative, non normalisée et calcule des coûts et résultats élémentaires par produit',
-                'Elle constitue le moyen de preuve officiel envers les tiers et banquiers',
-                'Elle classe les charges uniquement par nature selon les numéros 60 à 68',
-              ],
-              correctAnswerIndex: 1,
+                'Une entreprise a le droit de ne pas tenir de comptabilité analytique.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La CAGE est facultative, interne à l’entreprise, non normalisée et permet d’obtenir des coûts et marges détaillés par produit ou activité.',
+                'Elle est **facultative** et sert en interne. C’est la comptabilité générale qui est obligatoire.',
             },
           },
           {
@@ -231,18 +221,35 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En CAGE, tous les montants sont Hors Taxes (HT) et ramenés exactement à la période d’analyse étudiée (mois, trimestre) grâce à la technique de l’abonnement des charges.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise établit sa comptabilité analytique mensuellement. Elle paie en janvier une prime annuelle d’assurance incendie de 1 800 000 FCFA. Quel montant incorpore-t-elle dans ses coûts du mois de mars ?',
-              options: [
-                '1 800 000 FCFA en janvier uniquement et 0 FCFA en mars',
-                '150 000 FCFA (1 800 000 / 12) grâce à l’abonnement mensuel des charges',
-                '450 000 FCFA',
-                '0 FCFA car l’assurance est non incorporable',
-              ],
-              correctAnswerIndex: 1,
+                'Une prime annuelle de 2 400 000 FCFA est répartie sur les mois. Chaque mois supporte ___ FCFA.',
+              options: ['200 000', '240 000', '600 000', '2 400 000'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’abonnement des charges consiste à répartir uniformément une charge annuelle ou semestrielle sur chaque période analytique : 1 800 000 / 12 = 150 000 FCFA par mois.',
+                '2 400 000 ÷ 12 = **200 000** FCFA. C’est l’abonnement des charges : aucun mois n’est pénalisé.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Reclassement par destination',
+            stepTitle: 'Retenir : coût, prix et marge',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Prix', right: 'somme échangée avec un client ou un fournisseur' },
+                { left: 'Coût', right: 'charges accumulées dans l’entreprise' },
+                { left: 'Marge', right: 'prix de vente moins un coût' },
+                { left: 'Coût préétabli', right: 'coût calculé avant de fabriquer' },
+              ],
+              explanation:
+                'On travaille toujours hors taxes : la TVA récupérable n’est pas une charge pour l’entreprise.',
             },
           },
         ],
@@ -303,18 +310,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retenir l’équation d’or : Charges incorporées (CAGE) = Charges CG − Non incorporables + Supplétives.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour déterminer le montant total des charges incorporées aux coûts en comptabilité analytique à partir des charges de comptabilité générale, quelle opération effectue-t-on ?',
-              options: [
-                'Charges CG + Charges non incorporables − Charges supplétives',
-                'Charges CG − Charges non incorporables + Charges supplétives',
-                'Charges CG − Charges non incorporables − Charges supplétives',
-                'Charges CG uniquement, sans aucun retraitement',
-              ],
-              correctAnswerIndex: 1,
+                'Charges de la CAGE = charges de la comptabilité générale − charges non incorporables + charges ___.',
+              options: ['fiscales', 'anciennes', 'doublées', 'supplétives'],
+              correctAnswerIndex: 3,
               explanation:
-                'On exclut les charges non incorporables (exceptionnelles ou sans lien normal avec l’exploitation) et on ajoute les charges supplétives.',
+                'Les charges **supplétives** n’existent pas en comptabilité générale : rémunération de l’exploitant, rémunération des capitaux propres.',
             },
           },
           {
@@ -332,18 +334,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention aux « Dotations pour créances douteuses » et « Amortissements de frais en non-valeur » : même si la CG les classe en exploitation courante, la CAGE les rejette en charges non incorporables !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les charges suivantes extraites d’une balance générale, laquelle est INCORPORABLE aux coûts analytiques ?',
-              options: [
-                'Impôt sur les sociétés (891)',
-                'Valeur nette comptable d’un véhicule accidenté cédé (812)',
-                'Dotation d’amortissement des machines industrielles de production',
-                'Dotation aux amortissements des frais préliminaires en non-valeur',
-              ],
-              correctAnswerIndex: 2,
+                'L’impôt sur les sociétés entre dans le coût de fabrication d’un produit.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'L’amortissement technique des machines de production reflète l’usure économique normale liée à la fabrication : il est incorporable, contrairement à l’IS, aux VNA HAO et aux non-valeurs.',
+                'Il est **non incorporable** : il dépend du bénéfice, et non de la fabrication. L’amortissement d’une machine, lui, est incorporable.',
             },
           },
           {
@@ -363,18 +360,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise dispose de 12 000 000 FCFA de capitaux propres (taux du marché : 8 % l’an). Quel montant de charge supplétive incorpore-t-elle dans ses coûts pour un TRIMESTRE (3 mois) ?',
-              options: [
-                '960 000 FCFA',
-                '240 000 FCFA',
-                '80 000 FCFA',
-                '320 000 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Une entreprise a 20 000 000 FCFA de capitaux propres, au taux de 6 % par an. La charge supplétive d’un mois est de ___ FCFA.',
+              options: ['1 200 000', '200 000', '100 000', '120 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'Charge supplétive annuelle = 12 000 000 × 8 % = 960 000 F. Pour un trimestre (3/12 = 1/4), on incorpore 960 000 × 3 / 12 = 240 000 FCFA.',
+                'Par an : 20 000 000 × 6 % = 1 200 000. Par mois : 1 200 000 ÷ 12 = **100 000** FCFA.',
             },
           },
           {
@@ -464,6 +456,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
                 'Seules les matières effectivement consommées par la fabrication (sorties de stock = 7 200 000 F) entrent dans le coût de production du mois.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Les 3 flux de charges',
+            stepTitle: 'Retenir : tri des charges',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son traitement en CAGE.',
+              pairs: [
+                { left: 'Matières consommées par l’atelier', right: 'charge incorporable' },
+                { left: 'Valeur nette d’un camion vendu', right: 'charge non incorporable' },
+                { left: 'Salaire théorique du patron non payé', right: 'charge supplétive' },
+                { left: 'Usure économique d’une machine', right: 'charge d’usage' },
+              ],
+              explanation:
+                'Attention : on compte les matières **consommées**, et non les matières achetées qui restent en stock.',
+            },
+          },
         ],
       }),
 
@@ -520,18 +534,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les charges directes sont AFFECTÉES sans ambiguïté ; les charges indirectes sont RÉPARTIES dans les centres d’analyse puis IMPUTÉES grâce aux unités d’œuvre.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une menuiserie fabriquant des tables et des armoires, laquelle de ces charges est une charge DIRECTE par rapport au coût des tables ?',
-              options: [
-                'Le loyer mensuel du hangar partagé par toute l’usine',
-                'Les planches de bois teck sorties du stock sur bon de sortie spécifique pour fabriquer les tables',
-                'Le salaire du comptable de l’entreprise',
-                'L’assurance incendie globale du bâtiment',
-              ],
-              correctAnswerIndex: 1,
+                'Pour une pâtisserie, la farine utilisée seulement pour les croissants est une charge ___ des croissants.',
+              options: ['directe', 'indirecte', 'supplétive', 'fixe'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le bois sorti spécifiquement pour fabriquer les tables est consommé exclusivement par ce produit : c’est une charge directe affectable sans répartition.',
+                'On sait tout de suite à quel produit la rattacher : c’est l’**affectation**. Le loyer, commun à tous les produits, est indirect.',
             },
           },
           {
@@ -549,18 +558,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours après la répartition secondaire que la somme des totaux des centres principaux égale exactement le total général des charges indirectes de départ !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p3_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lequel de ces centres d’analyse est classiquement un centre AUXILIAIRE ?',
-              options: [
-                'Approvisionnement',
-                'Atelier d’assemblage',
-                'Entretien et maintenance interne',
-                'Distribution commerciale',
-              ],
-              correctAnswerIndex: 2,
+                'Un centre auxiliaire, comme l’entretien, travaille pour les autres centres.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Approvisionnement, Atelier et Distribution agissent directement sur le cycle des produits (centres principaux) ; l’Entretien sert les autres sections (centre auxiliaire).',
+                'Énergie, entretien, administration : ils aident. Ce sont les centres **principaux** qui suivent le produit.',
             },
           },
           {
@@ -580,18 +584,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch1_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une charge indirecte d’électricité de 900 000 F est répartie proportionnellement aux nombres 1, 3 et 5 entre trois centres. Quelle part revient au deuxième centre (clé 3) ?',
-              options: [
-                '100 000 FCFA',
-                '300 000 FCFA',
-                '500 000 FCFA',
-                '270 000 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'On répartit 640 000 FCFA selon les parts 1, 2 et 5. Le centre qui a 5 parts reçoit ___ FCFA.',
+              options: ['128 000', '320 000', '400 000', '160 000'],
+              correctAnswerIndex: 2,
               explanation:
-                'Total des parts = 1 + 3 + 5 = 9. La part du 2e centre vaut 900 000 × (3 / 9) = 300 000 FCFA.',
+                'Total des parts : 8. Une part vaut 640 000 ÷ 8 = 80 000, donc 5 parts valent **400 000** FCFA.',
             },
           },
           {
@@ -695,6 +694,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Nombre de tranches de 100 F dans 15 000 000 F = 15 000 000 / 100 = 150 000. Taux de frais = 450 000 / 150 000 = 3 FCFA pour 100 F de CA (soit 3 %).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Traçabilité des charges',
+            stepTitle: 'Retenir : répartition des charges',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Répartition primaire', right: 'distribuer les charges entre tous les centres' },
+                { left: 'Répartition secondaire', right: 'vider les centres auxiliaires dans les principaux' },
+                { left: 'Unité d’œuvre', right: 'mesure physique du travail d’un centre' },
+                { left: 'Taux de frais', right: 'mesure en pourcentage d’une valeur' },
+              ],
+              explanation:
+                'Si deux centres auxiliaires s’aident l’un l’autre, on pose un petit système de deux équations.',
             },
           },
         ],
@@ -801,13 +822,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                "Au début du mois, le stock de riz est de 250 kg. Durant le mois, 480 kg entrent en magasin et 515 kg sortent vers la cantine. Quel doit être le stock final théorique ?",
-              options: ["285 kg","215 kg","730 kg","1 245 kg"],
-              correctAnswerIndex: 1,
+                'Un stock de 340 kg reçoit 260 kg, puis 415 kg sortent. Il reste en théorie ___ kg.',
+              options: ['495', '1 015', '185', '75'],
+              correctAnswerIndex: 2,
               explanation:
-                "SF théorique = SI + Entrées − Sorties = 250 + 480 − 515 = 215 kg.",
+                'Stock final = stock initial + entrées − sorties = 340 + 260 − 415 = **185** kg.',
             },
           },
           {
@@ -824,18 +845,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais d’inclure les frais d’importation (fret, transit, droits de douane) ET les frais indirects du centre Approvisionnement dans la valeur d’entrée du stock !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une maison de couture achète 600 m de tissu satin à 250 F/m HT, paie 5 F/m de port et supporte 0,6 F/m de frais de réception et contrôle. À quel coût unitaire le tissu entre-t-il en stock ?',
-              options: [
-                '250,00 FCFA/m',
-                '255,00 FCFA/m',
-                '255,60 FCFA/m',
-                '250,60 FCFA/m',
-              ],
-              correctAnswerIndex: 2,
+                'Un tissu est acheté 800 FCFA le mètre, avec 30 FCFA de transport et 5 FCFA de contrôle. Il entre en stock à ___ FCFA le mètre.',
+              options: ['835', '800', '830', '765'],
+              correctAnswerIndex: 0,
               explanation:
-                'Coût d’achat unitaire = Prix d’achat (250) + Transport (5) + Réception/contrôle (0,6) = 255,60 FCFA le mètre (total 153 360 F pour 600 m).',
+                'Coût d’achat = 800 + 30 + 5 = **835** FCFA. On ajoute tous les frais jusqu’à l’entrée en magasin.',
             },
           },
           {
@@ -852,18 +868,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Un produit fini stocké n’a pas encore été vendu : il ne doit donc contenir aucune charge de distribution ou de commercialisation !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les charges suivantes, laquelle NE doit PAS être intégrée au coût d’entrée en stock des produits finis ?',
-              options: [
-                'Le coût d’achat des matières premières consommées',
-                'Les salaires des ouvriers de l’atelier de fabrication',
-                'Les commissions des représentants commerciaux sur les ventes',
-                'L’amortissement des machines de l’atelier',
-              ],
-              correctAnswerIndex: 2,
+                'Les frais de livraison au client font partie du coût d’entrée en stock du produit fini.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Les commissions des commerciaux sont des frais de distribution (hors production) qui entrent uniquement dans le coût de revient des produits VENDUS, jamais dans la valeur du stock.',
+                'Le produit fini entre en stock à son coût de **production**. Les frais de vente viennent après : ils vont dans le coût de revient.',
             },
           },
           {
@@ -920,6 +931,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Une moyenne pondérée se situe toujours entre la valeur minimale (80 F) et la valeur maximale (108 F) des lots qui la composent.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Suivi continu des stocks',
+            stepTitle: 'Retenir : gestion des stocks',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Inventaire permanent', right: 'suivre chaque entrée et chaque sortie' },
+                { left: 'Inventaire intermittent', right: 'compter seulement de temps en temps' },
+                { left: 'Matière achetée', right: 'entre en stock au coût d’achat' },
+                { left: 'Produit fabriqué', right: 'entre en stock au coût de production' },
+              ],
+              explanation:
+                'Un coût moyen est toujours **entre** le prix le plus bas et le prix le plus haut : c’est un bon contrôle.',
             },
           },
         ],
@@ -981,18 +1014,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une matière présente un SI de 100 kg à 500 F/kg, et deux entrées dans le mois : 200 kg à 560 F/kg et 100 kg à 620 F/kg. Quel est le CUMP de fin de période ?',
-              options: [
-                '560,00 FCFA/kg',
-                '565,00 FCFA/kg',
-                '573,33 FCFA/kg',
-                '590,00 FCFA/kg',
-              ],
-              correctAnswerIndex: 0,
+                'On a 50 kg à 300 FCFA, puis on reçoit 150 kg à 340 FCFA. Le CUMP est de ___ FCFA.',
+              options: ['320', '330', '340', '310'],
+              correctAnswerIndex: 1,
               explanation:
-                'Valeur totale = (100×500) + (200×560) + (100×620) = 50 000 + 112 000 + 62 000 = 224 000 F. Quantité totale = 100 + 200 + 100 = 400 kg. CUMP = 224 000 / 400 = 560 FCFA/kg.',
+                '(50 × 300 + 150 × 340) ÷ 200 = (15 000 + 51 000) ÷ 200 = **330** FCFA. La moyenne simple, 320, serait fausse.',
             },
           },
           {
@@ -1039,18 +1067,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En CUMP après chaque entrée, retiens : Entrée = division (nouveau CUMP) ; Sortie = multiplication (même CUMP qu’au-dessus) !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Après une entrée le 10 mars, le stock est de 40 unités à 250 F/u (10 000 F). Le 14 mars, 15 unités sortent vers l’atelier. Quel est le CUMP du stock restant (25 unités) juste après cette sortie ?',
-              options: [
-                'Il doit être recalculé en divisant par 25',
-                'Il reste strictement égal à 250 F/u',
-                'Il passe à 400 F/u',
-                'Il devient nul',
-              ],
-              correctAnswerIndex: 1,
+                'Avec le CUMP après chaque entrée, une sortie de stock ne change pas le CUMP.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Une sortie de stock s’effectue au dernier CUMP en vigueur (250 F) et ne modifie pas le coût unitaire moyen du stock restant : 25 × 250 = 6 250 F.',
+                'Une sortie enlève des unités au même coût moyen. Le CUMP change seulement après une **entrée**.',
             },
           },
           {
@@ -1140,18 +1163,35 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce anti-arrondi : dans la colonne Stock final, calcule d’abord la valeur totale $Mt_{\\text{nouveau}} = Mt_{\\text{précédent}} + Mt_{\\text{entrée}}$, puis divise par $Q_{\\text{nouvelle}}$ pour obtenir le CUMP !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Avant le 26/01, le stock vaut 5 221,5 F pour 45 unités. Une entrée de 15 unités à 180 F (2 700 F) a lieu le 26/01 sans sortie préalable. Quelle est la valeur totale du stock après cette entrée ?',
-              options: [
-                '7 921,5 FCFA pour 60 unités',
-                '5 221,5 FCFA pour 60 unités',
-                '2 700 FCFA pour 15 unités',
-                '10 800 FCFA pour 60 unités',
-              ],
+                'Un stock vaut 84 000 FCFA pour 30 unités. On reçoit 20 unités à 3 300 FCFA. Le stock vaut maintenant ___ FCFA.',
+              options: ['150 000', '66 000', '87 300', '165 000'],
               correctAnswerIndex: 0,
               explanation:
-                'La valeur totale s’additionne directement : 5 221,5 + 2 700 = 7 921,5 FCFA pour 45 + 15 = 60 unités (CUMP = 132,025 F).',
+                'Entrée : 20 × 3 300 = 66 000. Total : 84 000 + 66 000 = **150 000** FCFA pour 50 unités, soit 3 000 FCFA l’unité.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Calcul mensuel unique',
+            stepTitle: 'Retenir : méthodes du CUMP',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à sa description.',
+              pairs: [
+                { left: 'CUMP de fin de période', right: 'un seul calcul, à la fin du mois' },
+                { left: 'CUMP après chaque entrée', right: 'un calcul à chaque livraison' },
+                { left: 'Sortie de stock', right: 'évaluée au dernier CUMP connu' },
+                { left: 'Moyenne simple des prix', right: 'erreur : oublie les quantités' },
+              ],
+              explanation:
+                'Le CUMP de fin de période est simple, mais il faut attendre la fin du mois pour chiffrer les sorties.',
             },
           },
         ],
@@ -1206,18 +1246,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En FIFO, ne mélange jamais deux lots à des prix différents : garde toujours une ligne par lot dans la colonne Stock final !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Le stock comprend deux lots : 20 unités entrées le 01/04 à 500 F et 30 unités entrées le 08/04 à 600 F. Le 12/04, 25 unités sortent selon la méthode FIFO (PEPS). Quelle est la valeur de cette sortie ?',
-              options: [
-                '15 000 FCFA',
-                '12 500 FCFA',
-                '13 000 FCFA',
-                '14 500 FCFA',
-              ],
+                'Un stock contient 10 unités à 700 FCFA, puis 40 unités à 750 FCFA. En FIFO, une sortie de 30 unités vaut ___ FCFA.',
+              options: ['22 500', '21 000', '22 000', '22 200'],
               correctAnswerIndex: 2,
               explanation:
-                'En FIFO, on sort d’abord les 20 unités les plus anciennes à 500 F (10 000 F) puis 5 unités du lot suivant à 600 F (3 000 F), soit 13 000 FCFA au total.',
+                '10 × 700 = 7 000, puis 20 × 750 = 15 000. Total : **22 000** FCFA. On sort d’abord les plus anciennes.',
             },
           },
           {
@@ -1276,18 +1311,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un contexte de hausse continue des prix d’achat (inflation), quelle méthode donne la valeur la plus ÉLEVÉE pour le stock final au Bilan ?',
-              options: [
-                'La méthode LIFO (DEPS)',
-                'La méthode CUMP de fin de période',
-                'La méthode FIFO (PEPS)',
-                'Toutes donnent exactement la même valeur',
-              ],
-              correctAnswerIndex: 2,
+                'Quand les prix montent, la méthode LIFO donne le stock final le plus élevé.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'En période d’inflation, les derniers lots achetés sont les plus chers ; comme FIFO sort d’abord les anciens lots bon marché, ce sont les lots récents (les plus chers) qui restent en stock final.',
+                'LIFO sort les lots récents et chers : il reste les **anciens**, moins chers. C’est FIFO qui donne le stock final le plus élevé.',
             },
           },
           {
@@ -1337,18 +1367,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch2_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Le compte d’inventaire permanent indique un stock final théorique de 25 unités (CUMP = 131,50 F), mais le comptage physique réel en entrepôt ne trouve que 23 unités. De quoi s’agit-il et où l’inscrit-on ?',
-              options: [
-                'Un boni d’inventaire de 2 unités (263 F) inscrit au Débit (Entrées)',
-                'Un mali d’inventaire de 2 unités (263 F) inscrit au Crédit (Sorties)',
-                'Une erreur obligeant à recalculer le CUMP à 140 F',
-                'Un mali de 23 unités inscrit au Débit',
-              ],
-              correctAnswerIndex: 1,
+                'Le stock théorique est de 80 unités, on en compte 77. Avec un coût moyen de 400 FCFA, le mali est de ___ FCFA.',
+              options: ['1 200', '30 800', '400', '32 000'],
+              correctAnswerIndex: 0,
               explanation:
-                'SF réel (23) < SF théorique (25) : il manque 2 unités, c’est donc un mali d’inventaire de 2 × 131,50 = 263 F porté au Crédit (côté sorties) pour aligner le stock sur les 23 unités réelles.',
+                'Il manque 3 unités : 3 × 400 = **1 200** FCFA. S’il y en avait trop, ce serait un **boni**.',
             },
           },
           {
@@ -1378,6 +1403,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'SF réel (512) > SF théorique (500) : c’est un boni d’inventaire de 12 kg × 400 F = +4 800 FCFA, inscrit en entrée fictive au Débit du stock et ajouté au résultat lors du rapprochement.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Premier entré, premier sorti',
+            stepTitle: 'Retenir : méthodes de sortie',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque méthode à sa règle.',
+              pairs: [
+                { left: 'FIFO (PEPS)', right: 'le premier entré sort en premier' },
+                { left: 'LIFO (DEPS)', right: 'le dernier entré sort en premier' },
+                { left: 'NIFO', right: 'on utilise le prix de la prochaine livraison' },
+                { left: 'CUMP', right: 'on utilise un coût moyen' },
+              ],
+              explanation:
+                'La méthode ne change pas les **quantités**, mais elle change la valeur du stock, donc le résultat.',
             },
           },
         ],
@@ -1496,18 +1543,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En janvier, le SI de matière M vaut 1 500 000 F, le coût d’achat des entrées du mois (CAMPA) vaut 850 000 F et le stock final évalué est de 450 000 F. Quel est le coût d’achat des matières consommées (CAMPC) ?',
-              options: [
-                '850 000 FCFA',
-                '1 900 000 FCFA',
-                '2 350 000 FCFA',
-                '1 050 000 FCFA',
-              ],
+                'Le stock initial vaut 300 000 FCFA, les achats 900 000 et le stock final 250 000. Les matières consommées ont coûté ___ FCFA.',
+              options: ['850 000', '950 000', '1 450 000', '900 000'],
               correctAnswerIndex: 1,
               explanation:
-                'CAMPC = SI (1 500 000) + CAMPA (850 000) − SF (450 000) = 1 900 000 FCFA.',
+                '300 000 + 900 000 − 250 000 = **950 000** FCFA.',
             },
           },
           {
@@ -1526,18 +1568,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le CPPF divisé par la quantité fabriquée donne le coût unitaire d’entrée dans le compte de stock des produits finis.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p1_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour fabriquer 500 articles, l’atelier consomme 1 900 000 F de matières premières, 350 000 F de MOD et 150 heures-machine d’un atelier dont le CUO est de 1 000 F/HM. Quel est le coût de production unitaire ?',
-              options: [
-                '4 500 FCFA',
-                '4 800 FCFA',
-                '5 000 FCFA',
-                '3 800 FCFA',
-              ],
+                'L’atelier dépense 780 000 FCFA de matières, 220 000 de main-d’œuvre et 200 000 de frais pour 400 chaises. Une chaise coûte ___ FCFA à produire.',
+              options: ['1 950', '3 000', '2 500', '4 800'],
               correctAnswerIndex: 1,
               explanation:
-                'CPPF = 1 900 000 + 350 000 + (150 × 1 000) = 2 400 000 FCFA pour 500 articles, soit 2 400 000 / 500 = 4 800 FCFA par article.',
+                'Total : 1 200 000 FCFA. Et 1 200 000 ÷ 400 = **3 000** FCFA par chaise.',
             },
           },
           {
@@ -1582,18 +1619,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Entreprise commerciale = pas de coût de production : le coût de revient additionne directement le coût d’achat des marchandises vendues et les coûts hors production.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans une société de négoce (achat-revente en l’état), quelle étape de la pyramide des coûts disparaît naturellement ?',
-              options: [
-                'Le coût d’achat',
-                'Le coût de production',
-                'Le coût de distribution',
-                'Le coût de revient',
-              ],
-              correctAnswerIndex: 1,
+                'Une boutique qui revend des chaussures toutes faites ne calcule pas de coût de production.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Une entreprise commerciale achète des marchandises pour les revendre sans transformation industrielle : il n’y a donc pas de stade de coût de production.',
+                'Elle ne fabrique rien : elle passe directement du coût d’**achat** au coût de **revient**.',
             },
           },
           {
@@ -1622,6 +1654,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Toutes les composantes du coût de revient portent sur les 900 m vendus : le coût de revient unitaire vaut 508 500 / 900 = 565 FCFA/m.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Hiérarchie des coûts',
+            stepTitle: 'Retenir : pyramide des coûts',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque coût à ce qu’il contient.',
+              pairs: [
+                { left: 'Coût d’achat', right: 'prix d’achat et frais d’approvisionnement' },
+                { left: 'Coût de production', right: 'matières consommées et frais d’atelier' },
+                { left: 'Coût hors production', right: 'vente, livraison, administration' },
+                { left: 'Coût de revient', right: 'production des produits vendus et hors production' },
+              ],
+              explanation:
+                'À chaque étage, vérifie la quantité : achetée, consommée, fabriquée ou **vendue**.',
             },
           },
         ],
@@ -1678,18 +1732,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour un atelier ayant engagé 6 000 000 F de charges de production en mars, avec un en-cours initial de 400 000 F et un en-cours final de 650 000 F, quel est le coût de production des produits terminés en mars ?',
-              options: [
-                '6 250 000 FCFA',
-                '5 750 000 FCFA',
-                '6 000 000 FCFA',
-                '7 050 000 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'Les charges du mois sont de 3 000 000 FCFA, l’en-cours initial de 250 000 et l’en-cours final de 400 000. Les produits terminés ont coûté ___ FCFA.',
+              options: ['3 150 000', '3 650 000', '2 350 000', '2 850 000'],
+              correctAnswerIndex: 3,
               explanation:
-                'CPPF = Charges période (6 000 000) + EI (400 000) − EF (650 000) = 5 750 000 FCFA.',
+                '3 000 000 + 250 000 − 400 000 = **2 850 000** FCFA. On ajoute l’en-cours initial et on retire l’en-cours final.',
             },
           },
           {
@@ -1707,18 +1756,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En évaluation par équivalence, calcule séparément le nombre total d’unités équivalentes pour les Matières ($Q_{\\text{finie}} + Q_{\\text{en-cours}} \\times \\%_{MP}$) et pour les Frais de transformation ($Q_{\\text{finie}} + Q_{\\text{en-cours}} \\times \\%_{\\text{transf}}$).',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p2_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un atelier achève 900 unités et laisse 200 unités en cours en fin de mois (100 % de matières incorporées, 50 % de main-d’œuvre et frais d’atelier). Quel nombre total d’unités équivalentes sert à calculer le coût unitaire de main-d’œuvre ?',
-              options: [
-                '1 100 unités équivalentes',
-                '1 000 unités équivalentes',
-                '900 unités équivalentes',
-                '550 unités équivalentes',
-              ],
-              correctAnswerIndex: 1,
+                'Un atelier termine 600 pièces et en laisse 100 à moitié faites. Cela équivaut à ___ pièces terminées.',
+              options: ['700', '600', '550', '650'],
+              correctAnswerIndex: 3,
               explanation:
-                'Équivalence en MOD/atelier = 900 unités achevées + (200 × 50 %) = 900 + 100 = 1 000 unités équivalentes.',
+                '100 pièces à 50 % valent 50 pièces entières : 600 + 50 = **650** unités équivalentes.',
             },
           },
           {
@@ -1735,18 +1779,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Frais d’évacuation de déchets sans valeur = coût supplémentaire ajouté au coût de production (+).',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p2_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une scierie produit des déchets de sciure inutilisables dont l’évacuation par camion lui coûte 75 000 FCFA. Comment ce montant affecte-t-il le coût de production des planches ?',
-              options: [
-                'Il est soustrait du coût de production',
-                'Il est ajouté au coût de production',
-                'Il est enregistré en produit exceptionnel HAO',
-                'Il est ignoré en comptabilité analytique',
-              ],
+                'Payer un camion pour jeter des déchets sans valeur diminue le coût de production.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Les frais supportés pour éliminer des déchets sans valeur constituent une charge supplémentaire liée à la fabrication : ils s’ajoutent au coût de production.',
+                'C’est une charge de plus : elle **augmente** le coût. Seuls des déchets vendus le diminuent.',
             },
           },
           {
@@ -1832,6 +1871,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Les en-cours initiaux sont achevés durant le mois (+ EI) et les en-cours finals restent inachevés pour le mois suivant (− EF).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Signe de EI et EF',
+            stepTitle: 'Retenir : restes de production',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Dans une menuiserie, associe chaque élément au terme qui convient.',
+              pairs: [
+                { left: 'Une chaise bancale', right: 'rebut' },
+                { left: 'La sciure vendue à un éleveur', right: 'sous-produit' },
+                { left: 'La peinture séchée à jeter', right: 'déchet sans valeur' },
+                { left: 'Une armoire pas encore montée', right: 'en-cours' },
+              ],
+              explanation:
+                'Pour un déchet vendu, on retire du coût sa valeur **nette** : prix de vente moins frais de vente.',
             },
           },
         ],
@@ -1921,18 +1982,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un produit est vendu 2 500 F HT l’unité pour un coût de revient unitaire de 2 125 F. Sur 800 unités vendues, quel est le résultat analytique et le taux de rentabilité sur chiffre d’affaires ?',
-              options: [
-                'RA = +300 000 F ; Taux = 15 %',
-                'RA = +300 000 F ; Taux = 17,6 %',
-                'RA = −300 000 F ; Taux = −15 %',
-                'RA = +200 000 F ; Taux = 10 %',
-              ],
-              correctAnswerIndex: 0,
+                'Un produit est vendu 1 800 FCFA et son coût de revient est de 1 530 FCFA. Le taux de rentabilité sur le prix de vente est de ___ %.',
+              options: ['17,6', '85', '27', '15'],
+              correctAnswerIndex: 3,
               explanation:
-                'RA unitaire = 2 500 − 2 125 = +375 F. RA global = 800 × 375 = +300 000 F. CA = 800 × 2 500 = 2 000 000 F. Taux = 300 000 / 2 000 000 = 15 %.',
+                'Résultat : 1 800 − 1 530 = 270. Taux : 270 ÷ 1 800 = **15 %**. On divise ici par le prix de vente.',
             },
           },
           {
@@ -1949,18 +2005,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'La concordance est l’épreuve de vérité du comptable analytique : $\\text{Résultat CAGE ajusté} = \\text{Résultat CG}$.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lequel des éléments suivants explique une différence normale entre la somme des résultats analytiques et le résultat de la comptabilité générale ?',
-              options: [
-                'Une erreur de calcul du taux de TVA',
-                'L’intégration de charges supplétives en CAGE et l’exclusion des charges non incorporables',
-                'L’oubli de la main-d’œuvre directe dans le coût de production',
-                'Le fait que les deux comptabilités utilisent des monnaies différentes',
-              ],
-              correctAnswerIndex: 1,
+                'Les deux comptabilités peuvent donner des résultats différents sans aucune erreur.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Les charges supplétives, charges non incorporables, bonis/malis d’inventaire et différences d’incorporation expliquent mécaniquement l’écart entre les deux résultats.',
+                'La CAGE ajoute des charges supplétives et enlève les charges non incorporables. On vérifie l’écart avec la **concordance**.',
             },
           },
           {
@@ -1977,18 +2028,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens ce moyen mnémotechnique : « Supplétives = + ; Non incorporables = − ; Bonis = + ; Malis = − » pour passer du Résultat Analytique au Résultat de CG.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch3_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'La somme des résultats analytiques est de +1 500 000 F. Sachant que les charges supplétives s’élèvent à 200 000 F et les charges non incorporables à 120 000 F (sans autre écart), quel est le résultat de la comptabilité générale ?',
-              options: [
-                '1 420 000 FCFA',
-                '1 580 000 FCFA',
-                '1 820 000 FCFA',
-                '1 180 000 FCFA',
-              ],
+                'Le résultat analytique est de 900 000 FCFA, les charges supplétives de 80 000 et les non incorporables de 130 000. Le résultat général est de ___ FCFA.',
+              options: ['950 000', '850 000', '1 110 000', '690 000'],
               correctAnswerIndex: 1,
               explanation:
-                'Résultat CG = Résultat analytique (1 500 000) + Supplétives (200 000) − Non incorporables (120 000) = 1 580 000 FCFA.',
+                '900 000 + 80 000 − 130 000 = **850 000** FCFA.',
             },
           },
           {
@@ -2046,6 +2092,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Résultat CG = 3 500 000 + 100 000 (supplétives) + 200 000 (produits HAO) − 150 000 (non incorp.) − 50 000 (mali) = 3 600 000 FCFA.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Distribution et administration',
+            stepTitle: 'Retenir : passer du résultat analytique au résultat général',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque élément à son signe et à sa raison.',
+              pairs: [
+                { left: 'Charges supplétives', right: 'plus : elles n’existent pas en CG' },
+                { left: 'Charges non incorporables', right: 'moins : la CAGE les avait oubliées' },
+                { left: 'Boni d’inventaire', right: 'plus : on a trouvé du stock en trop' },
+                { left: 'Mali d’inventaire', right: 'moins : il manque du stock' },
+              ],
+              explanation:
+                'Commence par écrire le résultat analytique, puis ajoute ou retire chaque élément, un par un.',
             },
           },
         ],
@@ -2117,18 +2185,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Total variable proportionnel à Q (unitaire constant) ; Total fixe constant (unitaire décroissant avec Q).',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p1_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quand le volume de production passe de 1 000 à 2 000 unités (à capacité constante), comment évolue le coût FIXE unitaire par produit ?',
-              options: [
-                'Il double',
-                'Il reste strictement constant',
-                'Il est divisé par deux',
-                'Il devient nul',
-              ],
-              correctAnswerIndex: 2,
+                'Quand on produit plus, le coût fixe de chaque unité augmente.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Les charges fixes totales restant constantes sur la plage de capacité, les répartir sur 2 fois plus d’unités divise le coût fixe unitaire par 2.',
+                'Le total ne bouge pas, mais il est partagé entre plus d’unités : le coût fixe **unitaire diminue**.',
             },
           },
           {
@@ -2149,18 +2212,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise réalise un chiffre d’affaires de 8 000 000 F avec des charges variables de 5 200 000 F. Quelle est sa MCV et quel est son taux de MCV ?',
-              options: [
-                'MCV = 2 800 000 F ; Taux = 35 %',
-                'MCV = 2 800 000 F ; Taux = 65 %',
-                'MCV = 5 200 000 F ; Taux = 65 %',
-                'MCV = 3 200 000 F ; Taux = 40 %',
-              ],
-              correctAnswerIndex: 0,
+                'Un chiffre d’affaires de 8 000 000 FCFA avec 5 200 000 de charges variables donne un taux de marge sur coût variable de ___ %.',
+              options: ['65', '54', '35', '28'],
+              correctAnswerIndex: 2,
               explanation:
-                'MCV = 8 000 000 − 5 200 000 = 2 800 000 F. Taux de MCV = 2 800 000 / 8 000 000 = 0,35 soit 35 %.',
+                'MCV = 2 800 000, et 2 800 000 ÷ 8 000 000 = **35 %**. Chaque vente de 100 FCFA laisse 35 FCFA.',
             },
           },
           {
@@ -2250,18 +2308,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Face à une charge mixte donnée à deux niveaux d’activité $(x_1, y_1)$ et $(x_2, y_2)$, calcule toujours le coefficient directeur $a = (y_2 - y_1)/(x_2 - x_1)$ : c’est exactement le coût variable unitaire !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Les frais d’électricité d’un atelier s’élèvent à 500 000 F pour 2 000 heures de marche et à 650 000 F pour 3 000 heures. Quelle est la part FIXE mensuelle de cette charge semi-variable ?',
-              options: [
-                '150 000 FCFA',
-                '200 000 FCFA',
-                '300 000 FCFA',
-                '100 000 FCFA',
-              ],
-              correctAnswerIndex: 1,
+                'L’eau coûte 90 000 FCFA pour 100 m³ et 130 000 FCFA pour 200 m³. La part fixe est de ___ FCFA.',
+              options: ['50 000', '40 000', '90 000', '30 000'],
+              correctAnswerIndex: 0,
               explanation:
-                'Coût variable par heure = (650 000 − 500 000) / (3 000 − 2 000) = 150 F/h. Part fixe = 500 000 − (150 × 2 000) = 200 000 FCFA.',
+                'Un m³ coûte (130 000 − 90 000) ÷ 100 = 400. Part fixe = 90 000 − 100 × 400 = **50 000** FCFA.',
             },
           },
           {
@@ -2290,6 +2343,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Elles restent fixes sur l’intervalle [0 ; 5 000] puis passent par palier à 1 600 000 F au-delà de 5 000 commandes.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Charges variables vs fixes',
+            stepTitle: 'Retenir : comportement des charges',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque charge à son type.',
+              pairs: [
+                { left: 'La farine d’une boulangerie', right: 'charge variable' },
+                { left: 'Le loyer de la boutique', right: 'charge fixe' },
+                { left: 'Un forfait plus un prix par appel', right: 'charge semi-variable' },
+                { left: 'Un deuxième four quand on dépasse la capacité', right: 'charge fixe par paliers' },
+              ],
+              explanation:
+                'Un produit dont la marge sur coût spécifique est positive aide à payer les frais communs : on ne l’abandonne pas trop vite.',
             },
           },
         ],
@@ -2352,18 +2427,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une boutique supporte 3 600 000 F de charges fixes annuelles et dégage un taux de marge sur coût variable de 30 %. Quel est son seuil de rentabilité en valeur ?',
-              options: [
-                '1 080 000 FCFA',
-                '10 800 000 FCFA',
-                '12 000 000 FCFA',
-                '7 200 000 FCFA',
-              ],
+                'Avec 1 750 000 FCFA de charges fixes et un taux de marge de 35 %, le seuil de rentabilité est de ___ FCFA.',
+              options: ['612 500', '2 692 308', '5 000 000', '6 125 000'],
               correctAnswerIndex: 2,
               explanation:
-                'SR = CF / t_MCV = 3 600 000 / 0,30 = 12 000 000 FCFA.',
+                '1 750 000 ÷ 0,35 = **5 000 000** FCFA. En dessous, on perd ; au-dessus, on gagne.',
             },
           },
           {
@@ -2442,18 +2512,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise travaillant régulièrement toute l’année (360 jours) réalise un CA de 15 000 000 F et a un seuil de rentabilité de 6 250 000 F. Au bout de combien de jours atteint-elle son point mort ?',
-              options: [
-                '120 jours (30 avril)',
-                '150 jours (30 mai)',
-                '180 jours (30 juin)',
-                '210 jours (30 juillet)',
-              ],
+                'Le chiffre d’affaires annuel est de 12 000 000 FCFA et le seuil de 9 000 000. Avec une activité régulière sur 360 jours, le point mort est atteint après ___ jours.',
+              options: ['90', '270', '480', '75'],
               correctAnswerIndex: 1,
               explanation:
-                'PM = (6 250 000 × 360) / 15 000 000 = 150 jours, soit exactement 5 mois complets (30 mai en année commerciale de 12 × 30 j).',
+                '9 000 000 × 360 ÷ 12 000 000 = **270** jours, soit neuf mois complets.',
             },
           },
           {
@@ -2471,18 +2536,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Relation directe avec le résultat : $\\text{Résultat} = \\text{Marge de sécurité} \\times t_{\\text{MCV}}$ !',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une société réalise un CA de 20 000 000 F pour un seuil de rentabilité de 15 000 000 F. Quel est son Indice de sécurité (IS) ?',
-              options: [
-                '75 %',
-                '25 %',
-                '33,3 %',
-                '5 000 000 F',
-              ],
-              correctAnswerIndex: 1,
+                'Plus l’indice de sécurité est grand, moins l’entreprise est en danger.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Marge de sécurité = 20 000 000 − 15 000 000 = 5 000 000 F. Indice de sécurité = 5 000 000 / 20 000 000 = 25 %.',
+                'Il dit de combien le chiffre d’affaires peut **baisser** avant de perdre de l’argent.',
             },
           },
           {
@@ -2542,6 +2602,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Il manque 6 000 000 − 4 500 000 = 1 500 000 F au début du mois de mai. Comme mai génère 3 000 000 F sur 30 jours, il faut (1 500 000 / 3 000 000) × 30 = 15 jours, soit le 15 mai.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Équation du SR',
+            stepTitle: 'Retenir : indicateurs du seuil',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque indicateur à son sens.',
+              pairs: [
+                { left: 'Seuil de rentabilité', right: 'ventes pour un résultat nul' },
+                { left: 'Point mort', right: 'date où l’on commence à gagner' },
+                { left: 'Marge de sécurité', right: 'ventes au-dessus du seuil' },
+                { left: 'Levier opérationnel', right: 'effet d’une hausse des ventes sur le résultat' },
+              ],
+              explanation:
+                'Un levier de 3 veut dire : si les ventes montent de 10 %, le résultat monte de 30 %. Et l’inverse aussi !',
             },
           },
         ],
@@ -2632,18 +2714,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour une activité normale de 2 000 unités et une activité réelle de 1 700 unités, les charges fixes réelles sont de 4 000 000 F. Que valent le CIR et les charges fixes imputées aux produits ?',
-              options: [
-                'CIR = 1,18 ; CF imputées = 4 705 882 F',
-                'CIR = 0,85 ; CF imputées = 3 400 000 F',
-                'CIR = 0,85 ; CF imputées = 4 000 000 F',
-                'CIR = 0,15 ; CF imputées = 600 000 F',
-              ],
-              correctAnswerIndex: 1,
+                'L’activité normale est de 800 heures et l’activité réelle de 600 heures. Le coefficient d’imputation rationnelle est de ___.',
+              options: ['0,75', '1,33', '0,25', '200'],
+              correctAnswerIndex: 0,
               explanation:
-                'CIR = 1 700 / 2 000 = 0,85 (85 %). CF imputées = 4 000 000 × 0,85 = 3 400 000 FCFA.',
+                'Réelle ÷ normale = 600 ÷ 800 = **0,75**. Il est inférieur à 1 : l’atelier est en sous-activité.',
             },
           },
           {
@@ -2688,18 +2765,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Chaque centre d’analyse conserve sa part fixe ajustée par son CIR avant toute cession entre centres.',
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un centre Atelier supporte 600 000 F de charges variables et 400 000 F de charges fixes (CIR = 0,75). Quel est le total imputable du centre après imputation rationnelle ?',
-              options: [
-                '750 000 FCFA (1 000 000 × 0,75)',
-                '900 000 FCFA (600 000 + 400 000 × 0,75)',
-                '1 000 000 FCFA',
-                '850 000 FCFA',
-              ],
+                'Le coefficient d’imputation rationnelle s’applique à toutes les charges.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Le CIR (0,75) ne s’applique qu’aux charges fixes (400 000 × 0,75 = 300 000 F) ; les charges variables restent intégralement retenues (600 000 F), soit 900 000 FCFA au total.',
+                'Il s’applique seulement aux charges **fixes**. Les charges variables suivent déjà l’activité.',
             },
           },
           {
@@ -2719,18 +2791,13 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_compta_analytique_ch4_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour la production réelle du mois, le coût préétabli des matières était de 1 500 000 FCFA et le coût réel constaté est de 1 420 000 FCFA. Quel est l’écart global ?',
-              options: [
-                '+80 000 FCFA (défavorable)',
-                '−80 000 FCFA (favorable)',
-                '+80 000 FCFA (favorable)',
-                '−80 000 FCFA (défavorable)',
-              ],
-              correctAnswerIndex: 1,
+                'On prévoyait 620 000 FCFA de matières et l’on a dépensé 655 000 FCFA. L’écart est de 35 000 FCFA, ___.',
+              options: ['défavorable', 'favorable', 'nul', 'imputé'],
+              correctAnswerIndex: 0,
               explanation:
-                'Écart = Coût Réel − Coût Préétabli = 1 420 000 − 1 500 000 = −80 000 FCFA. Comme le coût réel est inférieur au standard prévu, l’écart est favorable.',
+                'Écart = réel − prévu = +35 000 : on a dépensé **plus** que prévu.',
             },
           },
           {
@@ -2760,6 +2827,28 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'E/Q = (210 − 200) × 1 000 = +10 000 F (défavorable, surconsommation de 10 kg). E/P = (1 050 − 1 000) × 210 = +10 500 F (défavorable, hausse de prix de 50 F/kg). Somme = +20 500 F.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Neutraliser l’effet d’activité',
+            stepTitle: 'Retenir : activité et écarts',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_compta_analytique_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Coefficient égal à 0,8', right: 'coût de sous-activité' },
+                { left: 'Coefficient égal à 1,1', right: 'boni de suractivité' },
+                { left: 'On a utilisé plus de kilos que prévu.', right: 'écart sur quantité' },
+                { left: 'Le kilo a coûté plus cher que prévu.', right: 'écart sur prix' },
+              ],
+              explanation:
+                'Séparer quantité et prix montre qui peut agir : l’atelier pour la quantité, les achats pour le prix.',
             },
           },
         ],

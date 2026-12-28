@@ -122,18 +122,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En dissertation ou QCM, si une ressource n’a qu’un seul usage possible ou existe en quantité infinie (comme l’air ambiant non pollué), elle ne pose pas de problème d’allocation économique.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon la formulation d’Edmond Malinvaud inspirée de Lionel Robbins (1932), qu’étudie fondamentalement la science économique ?',
-              options: [
-                'Uniquement l’émission des billets de banque par la banque centrale',
-                'La façon dont les humains utilisent des ressources rares à usages alternatifs pour satisfaire leurs besoins',
-                'La comptabilité fiscale des sociétés multinationales',
-                'La suppression progressive des échanges marchands',
-              ],
+                'L’économie étudie comment les humains utilisent des ressources ___ pour satisfaire leurs besoins.',
+              options: ['illimitées', 'rares', 'gratuites', 'inutiles'],
               correctAnswerIndex: 1,
               explanation:
-                'Robbins et Malinvaud définissent l’économie par l’allocation de ressources rares susceptibles d’usages alternatifs afin de satisfaire les besoins humains.',
+                'C’est l’idée de Lionel Robbins, reprise par Edmond Malinvaud. Si tout était illimité, il n’y aurait aucun choix à faire.',
             },
           },
           {
@@ -186,18 +181,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour classer rapidement un sujet d’examen : « prix d’un abonnement mobile » → Micro ; « taux de chômage en zone UEMOA » → Macro ; « filière fintech » → Méso/Industrielle.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p1_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle discipline économique étudie spécifiquement la balance des paiements, les taux de change, les flux de capitaux et les accords commerciaux entre pays ?',
-              options: [
-                'La microéconomie comportementale',
-                'L’économie internationale',
-                'La comptabilité analytique',
-                'L’économie domestique',
-              ],
-              correctAnswerIndex: 1,
+                'Étudier le chômage et la croissance de tout un pays relève de la ___.',
+              options: ['microéconomie', 'comptabilité', 'macroéconomie', 'gestion'],
+              correctAnswerIndex: 2,
               explanation:
-                'L’économie internationale analyse les échanges entre pays : commerce international, flux de capitaux, taux de change et balance des paiements.',
+                '**Macro** : le pays entier. **Micro** : les choix d’un ménage ou d’une entreprise.',
             },
           },
           {
@@ -218,18 +208,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention à la nuance : le libéralisme repose sur les signaux de prix décentralisés, le communisme sur les quotas du plan central, et l’économie mixte combine les deux leviers.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p1_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Comment qualifie-t-on le système économique contemporain dominant qui associe mécanismes de marché capitalistes et régulation/services publics de l’État ?',
-              options: [
-                'L’économie autarcique',
-                'L’économie mixte',
-                'Le troc institutionnel',
-                'Le mercantilisme pur',
-              ],
-              correctAnswerIndex: 1,
+                'Dans une économie mixte, l’État régule les marchés et rend des services publics.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'L’économie mixte est la tendance moderne de cohabitation entre les mécanismes du libéralisme de marché et l’intervention régulatrice ou redistributive de l’État.',
+                'Les entreprises fonctionnent librement, et l’État fixe des règles : on **mélange** les deux systèmes.',
             },
           },
           {
@@ -261,6 +246,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Ces expressions qualifient la transition vers une économie centrée sur l’information, les technologies numériques et l’intensité en connaissances.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Évolution de la pensée',
+            stepTitle: 'Retenir : grands repères',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Libéralisme', right: 'la liberté des marchés avant tout' },
+                { left: 'Communisme', right: 'les moyens de production appartiennent à tous' },
+                { left: 'Approche marginaliste', right: 'l’étude des choix de chaque individu' },
+                { left: 'Économie de la connaissance', right: 'le savoir crée la valeur' },
+              ],
+              explanation:
+                'L’économie numérique prolonge l’économie de la connaissance : l’information y devient la principale richesse.',
             },
           },
         ],
@@ -330,18 +337,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique d’examen : une entreprise à capitaux étrangers installée durablement à Marcory est une société RÉSIDENTE (SNF ou SF), pas le Reste du Monde !',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon la comptabilité nationale, à quelle condition une personne physique ou morale est-elle considérée comme « résidente » d’un territoire ?',
-              options: [
-                'Détenir obligatoirement la nationalité du pays concerné',
-                'Exercer une activité économique sur le territoire national pendant au moins un an',
-                'Payer uniquement des impôts indirects à l’étranger',
-                'Réaliser au moins 50 % de son chiffre d’affaires à l’exportation',
-              ],
-              correctAnswerIndex: 1,
+                'Une entreprise étrangère installée dans le pays depuis plus d’un an est une unité ___.',
+              options: ['non résidente', 'publique', 'résidente', 'bénévole'],
+              correctAnswerIndex: 2,
               explanation:
-                'La comptabilité nationale retient le critère de centre d’intérêt économique durable : au moins un an d’activité sur le territoire.',
+                'On regarde l’activité sur le territoire pendant au moins un an, et non la nationalité.',
             },
           },
           {
@@ -423,18 +425,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’astuce mnémotechnique infaillible : « Obligatoire = APu ; Volontaire = ISBLSM ».',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel critère permet de distinguer une Administration Publique (APu) d’une ISBLSM (ONG, syndicat, association) ?',
-              options: [
-                'Les APu ne produisent que des biens industriels exportés',
-                'Les APu sont financées par des prélèvements obligatoires, tandis que les ISBLSM sont financées par des dons et cotisations volontaires',
-                'Les ISBLSM ont pour but principal de maximiser le dividende des actionnaires',
-                'Les APu regroupent exclusivement les entreprises étrangères non résidentes',
-              ],
+                'Une ONG financée par des dons appartient aux Administrations publiques.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Toutes deux produisent des services non marchands, mais les APu tirent leurs ressources des prélèvements obligatoires alors que les ISBLSM dépendent de contributions volontaires et de subventions.',
+                'Elle appartient aux **ISBLSM**. Les Administrations publiques vivent surtout des impôts et des cotisations obligatoires.',
             },
           },
           {
@@ -502,18 +499,35 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens la symétrie du circuit : sur le marché du travail, ce sont les MÉNAGES qui sont offreurs (ils offrent leur force de travail) et les ENTREPRISES qui sont demandeuses !',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sur les trois grands marchés du circuit économique, quel rôle jouent les ménages sur le marché du travail ?',
-              options: [
-                'Ils sont demandeurs de travail et versent les salaires aux SNF',
-                'Ils sont offreurs de travail et perçoivent des salaires en contrepartie',
-                'Ils fixent seuls le taux directeur de la banque centrale',
-                'Ils n’interviennent jamais sur le marché du travail',
-              ],
+                'Sur le marché du travail, ce sont les ___ qui demandent du travail.',
+              options: ['ménages', 'entreprises', 'banques centrales', 'touristes'],
               correctAnswerIndex: 1,
               explanation:
-                'Les ménages offrent leur force de travail et leurs compétences aux entreprises et administrations, qui forment la demande de travail.',
+                'Attention au mot « demande » : l’entreprise **demande** du travail (elle embauche), le ménage **offre** son travail.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Unité institutionnelle',
+            stepTitle: 'Retenir : secteurs institutionnels',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque acteur à son secteur.',
+              pairs: [
+                { left: 'Une compagnie d’assurance', right: 'sociétés financières' },
+                { left: 'Un fabricant de meubles', right: 'sociétés non financières' },
+                { left: 'Une mairie', right: 'administrations publiques' },
+                { left: 'Un client installé à l’étranger', right: 'reste du monde' },
+              ],
+              explanation:
+                'Avec les ménages et les ISBLSM (associations, syndicats, ONG), on obtient les six secteurs du circuit économique.',
             },
           },
         ],
@@ -574,18 +588,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Cette analogie « brique vs édifice » est très appréciée à l’examen : cite toujours le codage binaire pour « le numérique » et la création de valeur/transformation des marchés pour « l’économie numérique ».',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle proposition exprime le plus exactement la différence entre « le numérique » et « l’économie numérique » ?',
-              options: [
-                'Le numérique concerne uniquement les téléphones mobiles, l’économie numérique uniquement les ordinateurs',
-                'Le numérique est la brique élémentaire (données codées en binaire 0 et 1), tandis que l’économie numérique est l’édifice des activités économiques créant de la valeur avec ces technologies',
-                'Le numérique est réservé au secteur public et l’économie numérique au secteur privé',
-                'Il n’existe aucune différence entre les deux notions',
-              ],
-              correctAnswerIndex: 1,
+                'Le ___ désigne l’information codée avec des 0 et des 1.',
+              options: ['commerce', 'réseau routier', 'papier', 'numérique'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le numérique désigne la représentation binaire de l’information (0 et 1), tandis que l’économie numérique englobe l’ensemble des activités et transformations économiques fondées sur ces technologies.',
+                'Le numérique est la brique de base. L’**économie numérique**, ce sont toutes les activités construites avec cette brique.',
             },
           },
           {
@@ -697,18 +706,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Repère le mot-clé « commerce de gros / interentreprises » pour identifier immédiatement la catégorie Distribution des TIC.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p3_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que regroupe principalement la catégorie « Distribution des TIC » ?',
-              options: [
-                'La programmation de moteurs d’intelligence artificielle',
-                'Le commerce de gros (interentreprises) d’ordinateurs, périphériques, composants, logiciels et équipements télécoms',
-                'La réparation artisanale de téléphones pour particuliers',
-                'La production cinématographique et musicale',
-              ],
-              correctAnswerIndex: 1,
+                'Vendre des ordinateurs en gros à des magasins fait partie de la « distribution des TIC ».',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La distribution des TIC correspond au commerce de gros (B2B) des équipements informatiques, logiciels, composants électroniques et matériels de télécommunication.',
+                'La **production** des TIC, c’est fabriquer les ordinateurs et leurs composants.',
             },
           },
           {
@@ -729,18 +733,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Rappelle-toi que l’édition de jeux vidéo ou de logiciels applicatifs est classée dans les « Services liés aux TIC » (et non dans les contenus éditoriaux classiques).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p3_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Laquelle de ces prestations appartient à la catégorie « Services liés aux TIC » ?',
-              options: [
-                'L’édition de logiciels, les télécommunications, la programmation et l’hébergement de données',
-                'La fabrication de cartes électroniques en usine',
-                'L’édition de journaux imprimés sur papier uniquement',
-                'La culture vivrière non connectée',
-              ],
+                'Un opérateur de télécommunications appartient à la catégorie des ___ liés aux TIC.',
+              options: ['services', 'contenus', 'composants', 'grossistes'],
               correctAnswerIndex: 0,
               explanation:
-                'Les services liés aux TIC couvrent l’édition logicielle, les télécommunications, la programmation, le conseil, le traitement/hébergement de données et la réparation.',
+                'Il ne fabrique pas l’appareil et ne crée pas le film : il rend un **service**, la connexion.',
             },
           },
           {
@@ -817,6 +816,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Les activités de contenus et supports de TIC participent à la création et à la diffusion de messages organisés pour les humains (livres, presse, vidéo, TV, musique, information).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Brique vs Édifice',
+            stepTitle: 'Retenir : quatre catégories de TIC',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque activité à sa catégorie.',
+              pairs: [
+                { left: 'Fabriquer des cartes électroniques', right: 'production des TIC' },
+                { left: 'Vendre des imprimantes en gros', right: 'distribution des TIC' },
+                { left: 'Héberger des données', right: 'services liés aux TIC' },
+                { left: 'Produire une série en ligne', right: 'contenus et supports' },
+              ],
+              explanation:
+                'Demande-toi ce que l’entreprise fait vraiment : fabriquer, revendre en gros, rendre un service ou créer un contenu.',
             },
           },
         ],
@@ -950,18 +971,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens ce calcul réflexe : si $CF = 10\\text{ M}$ et $Cm \\approx 0$, pour $1\\ 000$ clients $CM = 10\\ 000\\text{ FCFA}$, mais pour $100\\ 000$ clients $CM = 100\\text{ FCFA}$ !',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p4_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi le coût moyen unitaire d’un logiciel ou d’un média numérique chute-t-il drastiquement lorsque le nombre d’utilisateurs augmente ?',
-              options: [
-                'Parce que les coûts fixes disparaissent après le lancement',
-                'Parce que le coût fixe initial est amorti sur un volume croissant alors que le coût marginal de reproduction est quasi nul',
-                'Parce que l’État rembourse systématiquement les serveurs',
-                'Parce que les développeurs travaillent bénévolement après la sortie',
-              ],
-              correctAnswerIndex: 1,
+                'Produire une copie de plus d’un logiciel ne coûte presque rien : son coût ___ est presque nul.',
+              options: ['fixe', 'total', 'marginal', 'initial'],
+              correctAnswerIndex: 2,
               explanation:
-                'Avec un coût marginal proche de zéro, les coûts fixes initiaux se divisent par un nombre toujours plus grand d’utilisateurs, réduisant fortement le coût moyen.',
+                'Le coût **fixe** (écrire le logiciel) est élevé, mais il se partage entre tous les utilisateurs. Plus ils sont nombreux, plus le coût moyen baisse.',
             },
           },
           {
@@ -981,18 +997,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est exactement la non-rivalité et la facilité de copie qui expliquent à la fois le piratage et le succès du modèle par abonnement authentifié (SaaS, streaming).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p4_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que signifie la propriété de « non-rivalité » appliquée à un bien numérique comme un logiciel ou une vidéo en ligne ?',
-              options: [
-                'Le bien ne peut pas être copié techniquement',
-                'La consommation du bien par un usager n’empêche pas d’autres usagers d’en profiter simultanément sans l’épuiser',
-                'Le prix du bien double automatiquement à chaque nouveau téléchargement',
-                'Un seul producteur détient le monopole mondial du secteur',
-              ],
+                'Une chanson en streaming est un bien rival : si je l’écoute, tu ne peux plus l’écouter.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Un bien non-rival peut être consommé par une multitude d’utilisateurs sans diminution de la disponibilité pour autrui.',
+                'Elle est **non rivale** : des millions de personnes peuvent l’écouter en même temps. Une mangue, elle, est rivale.',
             },
           },
           {
@@ -1017,18 +1028,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas : Moore (1965) porte sur le HARDWARE (transistors / puissance de calcul), tandis que Metcalfe (1980) et Reed (1988) portent sur les RÉSEAUX !',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch1_p4_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon la loi formulée par Gordon Moore en 1965, quelle grandeur double environ tous les deux ans ?',
-              options: [
-                'Le prix de vente des ordinateurs personnels',
-                'Le nombre de transistors dans un semi-conducteur (microprocesseur)',
-                'La durée légale des brevets logiciels',
-                'Le nombre de secteurs institutionnels nationaux',
-              ],
-              correctAnswerIndex: 1,
+                'D’après la loi de Moore, le nombre de transistors d’une puce est multiplié par ___ en quatre ans environ.',
+              options: ['2', '8', '16', '4'],
+              correctAnswerIndex: 3,
               explanation:
-                'Gordon Moore a observé que le nombre de transistors sur une puce double environ tous les 2 ans, entraînant une explosion de puissance et une chute des coûts unitaires.',
+                'Il double tous les deux ans : ×2 après deux ans, puis encore ×2, donc **×4** après quatre ans.',
             },
           },
           {
@@ -1060,6 +1066,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'David Reed souligne qu’un membre n’est pas seulement relié à d’autres individus un par un (Metcalfe), mais aussi à de multiples sous-ensembles et communautés, démultipliant la valeur du réseau.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Histoire industrielle',
+            stepTitle: 'Retenir : révolutions et lois',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch1_p4_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son idée.',
+              pairs: [
+                { left: '1re révolution industrielle', right: 'la machine à vapeur' },
+                { left: '2e révolution industrielle', right: 'l’électricité et la production de masse' },
+                { left: 'Industrie 4.0', right: 'usines connectées, IA et Big Data' },
+                { left: 'Loi de Metcalfe', right: 'la valeur d’un réseau croît avec ses membres' },
+              ],
+              explanation:
+                'La loi de Reed va plus loin : les groupes que forment les membres augmentent encore plus vite la valeur du réseau.',
             },
           },
         ],
@@ -1151,13 +1179,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon les données de la CNUCED, quelle proportion des exportations mondiales de services correspond aux exportations de services numériques ?',
-              options: ['4,5 %', '15,5 %', '50 %', '85 %'],
+                'D’après la CNUCED, environ ___ des exportations mondiales de services sont numériques.',
+              options: ['un dixième', 'un centième', 'la moitié', 'la totalité'],
               correctAnswerIndex: 2,
               explanation:
-                'La CNUCED estime que 50 % des exportations mondiales de services concernent des services livrés par voie numérique.',
+                'Le numérique n’est donc pas un petit secteur à part : il porte déjà une grande partie des services échangés dans le monde.',
             },
           },
           {
@@ -1208,18 +1236,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En analyse géopolitique, cite toujours les acronymes complets : GAFAM (USA) et BATX (Chine), et souligne l’enjeu de rattrapage pour l’Europe et l’Afrique.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p1_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que met en évidence l’analyse géographique de l’économie numérique mondiale menée par la CNUCED ?',
-              options: [
-                'Une répartition parfaitement égalitaire des plateformes entre tous les continents',
-                'Une forte concentration de la valeur et des plateformes entre les États-Unis (GAFAM) et la Chine (BATX), accentuant le risque d’asymétrie pour l’Afrique',
-                'La disparition totale des géants américains au profit des pays africains',
-                'L’interdiction du e-commerce dans les pays de l’OCDE',
-              ],
-              correctAnswerIndex: 1,
+                'Les BATX sont des géants chinois du numérique.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La CNUCED souligne la polarisation extrême de l’économie des plateformes et des données entre deux puissances, les États-Unis et la Chine, face au reste du monde.',
+                '**BATX** : Baidu, Alibaba, Tencent, Xiaomi. Les **GAFAM** (Google, Apple, Facebook, Amazon, Microsoft) sont américains.',
             },
           },
           {
@@ -1301,18 +1324,35 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le terme « leapfrogging » (saut de grenouille) désigne le fait de passer directement à la technologie mobile moderne sans avoir eu à généraliser la ligne fixe ou la carte bancaire.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p1_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que désigne le phénomène de « leapfrogging » (saut technologique) illustré par le Mobile Money en Afrique ?',
-              options: [
-                'Le retour volontaire aux échanges par troc rural',
-                'L’adoption directe de solutions numériques mobiles modernes en sautant des infrastructures traditionnelles peu déployées (téléphonie fixe, réseau bancaire dense)',
-                'L’obligation de construire une usine de semi-conducteurs dans chaque commune',
-                'Le blocage des applications étrangères aux frontières',
-              ],
-              correctAnswerIndex: 1,
+                'Passer directement au Mobile Money sans avoir développé partout les banques classiques est un ___.',
+              options: ['leapfrogging', 'lock-in', 'pivot', 'churn'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le leapfrogging permet à une économie d’adopter directement une innovation mobile de pointe sans passer par les étapes intermédiaires coûteuses (réseau filaire, agences bancaires partout).',
+                'En français : un **saut technologique**. On saute une étape coûteuse pour adopter tout de suite une solution plus récente.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Indicateurs CNUCED',
+            stepTitle: 'Retenir : enjeux mondiaux',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son sens.',
+              pairs: [
+                { left: 'Fuite de valeur', right: 'l’argent part vers des plateformes étrangères' },
+                { left: 'Asymétrie géographique', right: 'deux pays concentrent les géants' },
+                { left: 'Fracture entre pays', right: 'un accès inégal aux réseaux et au financement' },
+                { left: 'E-commerce B2B', right: 'la vente en ligne entre entreprises' },
+              ],
+              explanation:
+                'Pour garder plus de valeur, un pays peut former des talents, soutenir ses start-up et héberger ses propres données.',
             },
           },
         ],
@@ -1376,18 +1416,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas « Big Data » (volume, vélocité, variété de données brutes) et « Smart Data » (données qualifiées réellement utiles à la décision).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p2_q1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'En quoi la comparaison entre les données numériques et le pétrole comporte-t-elle une limite économique majeure ?',
-              options: [
-                'Le pétrole ne nécessite aucune infrastructure de transport',
-                'Contrairement au pétrole qui est rival et détruit par la consommation, la donnée est non-rivale et réutilisable simultanément pour de multiples usages',
-                'Les données numériques perdent toute valeur dès qu’on les analyse',
-                'Les données ne peuvent être utilisées que par les administrations publiques',
-              ],
+                'Une donnée disparaît quand on l’utilise, comme un baril de pétrole.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Un baril de pétrole consommé disparaît (bien rival), alors qu’un même jeu de données peut nourrir simultanément l’amélioration produit, la logistique et le marketing sans s’épuiser.',
+                'Le pétrole est détruit quand on le brûle. Une donnée peut servir **plusieurs fois**, à plusieurs personnes, en même temps.',
             },
           },
           {
@@ -1438,18 +1473,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un service numérique est totalement gratuit sans être un commun/don, pose-toi la question : « Comment mon attention et mes données financent-elles ce service ? ».',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon l’analyse d’Herbert Simon (1971), quelle ressource devient rare dans une économie caractérisée par une abondance quasi illimitée d’informations ?',
-              options: [
-                'La capacité à dupliquer un fichier texte',
-                'L’attention humaine disponible pour traiter cette information',
-                'Le nombre de caractères dans l’alphabet',
-                'La quantité d’informations publiées en ligne',
-              ],
+                'Selon Herbert Simon, l’abondance d’informations rend l’ ___ rare.',
+              options: ['électricité', 'attention', 'écriture', 'opinion'],
               correctAnswerIndex: 1,
               explanation:
-                'Face à la surabondance informationnelle, la capacité cognitive et le temps d’attention des individus constituent la ressource rare que les acteurs cherchent à capter.',
+                'Une journée n’a que 24 heures. Les applications se battent donc pour occuper notre temps.',
             },
           },
           {
@@ -1531,18 +1561,35 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'En Côte d’Ivoire, l’ARTCI (Autorité de Régulation des Télécommunications/TIC) joue également le rôle d’autorité de protection des données personnelles.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p2_q6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel principe permet à un utilisateur de récupérer l’historique de ses données auprès d’une plateforme pour les transférer vers un service concurrent ?',
-              options: [
-                'La non-rivalité tarifaire',
-                'Le droit à la portabilité des données',
-                'La loi de Moore',
-                'Le subventionnement croisé',
-              ],
-              correctAnswerIndex: 1,
+                'Récupérer ses données pour les emporter vers un service concurrent, c’est le droit à la ___.',
+              options: ['publicité', 'gratuité', 'portabilité', 'rivalité'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le droit à la portabilité permet à l’usager de récupérer ses données dans un format structuré et lisible afin de réduire son enfermement (lock-in) sur une plateforme.',
+                'Ce droit évite de rester bloqué chez un fournisseur. Il s’ajoute au consentement et au droit d’accès à ses données.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Chaîne DIKW',
+            stepTitle: 'Retenir : données et attention',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Plus on a de données, meilleur est le service.', right: 'effet d’apprentissage' },
+                { left: 'La plateforme en sait bien plus que l’usager.', right: 'asymétrie d’information' },
+                { left: 'La page se prolonge sans fin.', right: 'captation de l’attention' },
+                { left: '« J’accepte que l’on utilise mes données. »', right: 'consentement' },
+              ],
+              explanation:
+                'Un bon réflexe : couper les notifications inutiles et vérifier les autorisations de ses applications.',
             },
           },
         ],
@@ -1600,18 +1647,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens l’auteur et l’année : Michael Porter (1985). Distingue bien « activités principales » (cœur métier) et « activités de soutien » (R&D, RH, SI).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Selon Michael Porter (1985), quel est l’objectif fondamental de l’analyse par la chaîne de valeur ?',
-              options: [
-                'Supprimer toute activité de recherche et développement',
-                'Identifier comment chaque activité contribue à l’utilité client et à la marge afin de bâtir un avantage concurrentiel durable',
-                'Nationaliser les sous-traitants étrangers',
-                'Imposer le même prix à tous les concurrents du secteur',
-              ],
-              correctAnswerIndex: 1,
+                'La chaîne de valeur a été présentée en 1985 par Michael ___.',
+              options: ['Porter', 'Reed', 'Moore', 'Simon'],
+              correctAnswerIndex: 0,
               explanation:
-                'La chaîne de valeur de Porter décompose les activités de l’entreprise pour repérer celles qui créent le plus de valeur client et de différenciation à moindre coût.',
+                'Elle découpe l’entreprise en activités pour voir **lesquelles** créent vraiment de la valeur pour le client.',
             },
           },
           {
@@ -1662,18 +1704,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Visualise un « U » ou un sourire : haut à gauche (R&D/Code), bas au centre (Assemblage), haut à droite (Marque/Services/Data).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p3_q3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Selon la logique de la « courbe du sourire » dans les industries numériques, quels maillons dégagent les marges les plus faibles ?',
-              options: [
-                'La R&D et la propriété intellectuelle en amont',
-                'La fabrication standardisée et l’assemblage physique au milieu de la chaîne',
-                'Le marketing de marque et la relation client en aval',
-                'Les services cloud et abonnements logiciels post-vente',
-              ],
+                'Dans la « courbe du sourire », l’assemblage est l’étape la plus rentable.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L’assemblage matériel standardisé subit une concurrence intense par les prix et se situe au creux de la courbe, tandis que l’amont (R&D) et l’aval (services/marque) captent les marges.',
+                'L’assemblage est au **creux** de la courbe. Les meilleures marges sont aux deux bouts : la recherche et la conception, puis la marque et les services.',
             },
           },
           {
@@ -1693,18 +1730,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le mot « API » (Interface de Programmation) : c’est la colle technique qui permet d’assembler des maillons de valeur externes en un temps record.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch2_p3_q4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment les API et le cloud computing transforment-ils la chaîne de valeur d’une jeune entreprise numérique ?',
-              options: [
-                'Ils l’obligent à construire ses propres centrales électriques et réseaux de fibre',
-                'Ils permettent d’assembler rapidement des briques spécialisées externes (paiement, hébergement, cartographie) sans tout développer en interne',
-                'Ils interdisent toute collaboration entre entreprises',
-                'Ils suppriment totalement le besoin de proposition de valeur',
-              ],
-              correctAnswerIndex: 1,
+                'Une start-up ajoute une carte GPS toute prête à son application grâce à une ___.',
+              options: ['usine', 'licence IV', 'API', 'TVA'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les API et services cloud permettent une chaîne de valeur modulaire : la start-up se concentre sur son cœur de différenciation et intègre des partenaires spécialisés.',
+                'Une API relie deux logiciels. On assemble des briques déjà faites au lieu de tout construire.',
             },
           },
           {
@@ -1767,6 +1799,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Les services logiciels, l’intégration, la marque et la relation client locale se situent sur les segments les plus rémunérateurs de la chaîne de valeur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Chaîne de valeur',
+            stepTitle: 'Retenir : créer et capter la valeur',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Rendre un vrai service au client', right: 'créer de la valeur' },
+                { left: 'Garder une bonne part de l’argent', right: 'capter de la valeur' },
+                { left: 'Confier l’assemblage à une autre société', right: 'sous-traitance' },
+                { left: 'Passer de la revente à la création de logiciels', right: 'montée en gamme' },
+              ],
+              explanation:
+                'On peut créer beaucoup de valeur et gagner peu, si une plateforme placée au milieu garde l’essentiel du profit.',
             },
           },
         ],
@@ -1842,18 +1896,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier si un business est biface, demande-toi : « Si l’un des deux groupes quitte le service, l’autre perd-il immédiatement son intérêt à rester ? ».',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p1_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelles sont les caractéristiques structurelles d’un modèle économique biface ?',
-              options: [
-                'Un seul segment client et un prix unique fixé par l’État',
-                'Au moins deux cibles différentes et interdépendantes soumises à deux logiques distinctes de tarification',
-                'Une entreprise qui fabrique en interne 100 % des biens vendus sans aucun partenaire',
-                'Une activité exclusivement non marchande financée par l’impôt',
-              ],
-              correctAnswerIndex: 1,
+                'Un marché biface réunit au moins ___ groupes d’utilisateurs qui ont besoin l’un de l’autre.',
+              options: ['dix', 'cent', 'zéro', 'deux'],
+              correctAnswerIndex: 3,
               explanation:
-                'Un marché biface connecte au moins deux groupes d’acteurs distincts et interdépendants grâce à des tarifs asymétriques adaptés à chaque versant.',
+                'Exemple : passagers et chauffeurs, ou lecteurs et annonceurs. Chaque groupe peut avoir son propre tarif.',
             },
           },
           {
@@ -1950,18 +1999,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Comment définit-on un « effet de réseau croisé » (ou indirect) sur une plateforme de e-commerce ?',
-              options: [
-                'La hausse du nombre de vendeurs attire davantage d’acheteurs, et la hausse du nombre d’acheteurs attire en retour davantage de vendeurs',
-                'Les utilisateurs refusent d’interagir avec des vendeurs locaux',
-                'Les prix des serveurs augmentent proportionnellement au carré des clients',
-                'Un acheteur ne peut commander qu’auprès d’un seul vendeur à vie',
-              ],
-              correctAnswerIndex: 0,
+                'Plus d’acheteurs attirent plus de vendeurs : c’est un effet de réseau direct.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Dans un effet de réseau croisé, la croissance d’un côté du marché (les acheteurs) augmente directement la valeur de la plateforme pour l’autre côté (les vendeurs), et inversement.',
+                'C’est un effet **croisé** : il va d’un groupe à l’autre. Il est **direct** quand il reste dans le même groupe, comme dans une messagerie.',
             },
           },
           {
@@ -1981,18 +2025,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : croire qu’une plateforme peut démarrer partout à la fois. Les leaders réussissent en atteignant d’abord la masse critique dans une niche ou une seule ville (ex. Abidjan) avant d’étendre.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Qu’appelle-t-on la « masse critique » dans le développement d’une plateforme biface ?',
-              options: [
-                'Le poids physique maximal des serveurs d’un datacenter',
-                'Le seuil minimal d’utilisateurs sur chaque face à partir duquel la plateforme génère suffisamment de valeur pour croître de manière autonome',
-                'Le montant maximal d’impôts versé par une start-up',
-                'Le moment où tous les clients quittent la plateforme simultanément',
-              ],
-              correctAnswerIndex: 1,
+                'Le nombre minimal d’utilisateurs à partir duquel une plateforme grandit toute seule est la masse ___.',
+              options: ['salariale', 'monétaire', 'marginale', 'critique'],
+              correctAnswerIndex: 3,
               explanation:
-                'La masse critique correspond au volume minimum d’utilisateurs permettant aux effets de réseau d’enclencher une dynamique auto-entretenue.',
+                'Avant ce seuil, chaque groupe attend l’autre : c’est le problème de l’œuf et de la poule.',
             },
           },
           {
@@ -2024,6 +2063,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le subventionnement croisé rend le service gratuit pour la face la plus élastique au prix (candidats) afin de maximiser la valeur captée sur l’autre face (entreprises recruteuses).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Deux versants',
+            stepTitle: 'Retenir : plateformes',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque situation au terme qui convient.',
+              pairs: [
+                { left: 'Un particulier loue sa voiture à un autre.', right: 'échange C2C' },
+                { left: 'Gratuit pour les candidats, payant pour les recruteurs.', right: 'subventionnement croisé' },
+                { left: 'Une messagerie plus utile avec tous mes amis.', right: 'effet de réseau direct' },
+                { left: 'On réserve son hôtel sans agence de voyages.', right: 'désintermédiation' },
+              ],
+              explanation:
+                'La plateforme supprime souvent un ancien intermédiaire… et prend sa place : on parle alors de réintermédiation.',
             },
           },
         ],
@@ -2087,18 +2148,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le grand défi de la commission est d’éviter la « désintermédiation hors plateforme » (un client et un artisan qui échangent leurs numéros pour éviter la commission au 2e achat).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel avantage économique caractérise le modèle de la commission utilisé par Airbnb, Uber ou Amazon Marketplace ?',
-              options: [
-                'L’entreprise doit fabriquer en usine tous les produits vendus sur son site',
-                'La plateforme peut augmenter ses revenus de commissions en multipliant les mises en relation sans supporter la production directe du service',
-                'Les utilisateurs ne paient jamais aucune somme d’argent',
-                'Le modèle supprime tout besoin de confiance entre acheteurs et vendeurs',
-              ],
-              correctAnswerIndex: 1,
+                'Une plateforme garde 12 % de chaque vente. Pour une vente de 25 000 FCFA, sa commission est de ___ FCFA.',
+              options: ['3 000', '1 200', '300', '2 500'],
+              correctAnswerIndex: 0,
               explanation:
-                'La commission rémunère la mise en relation et la sécurisation de la transaction sans nécessiter d’investir dans la production physique des biens ou services échangés.',
+                '25 000 × 0,12 = **3 000** FCFA. Le vendeur reçoit donc 22 000 FCFA.',
             },
           },
           {
@@ -2118,18 +2174,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas « essai gratuit limité à 14 jours » (Free Trial) et « Freemium » (version gratuite utilisable indéfiniment avec des limites fonctionnelles).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p2_q2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Sur quelle propriété technique et économique le modèle Freemium (Dropbox, Spotify, Canva) repose-t-il fondamentalement ?',
-              options: [
-                'Un coût marginal de production physique très élevé pour chaque inscrit',
-                'La scalabilité du service numérique et un coût marginal quasi nul permettant de supporter une large base gratuite financée par les convertis Premium',
-                'L’interdiction légale de vendre des abonnements payants',
-                'L’absence totale de fonctionnalités payantes',
-              ],
-              correctAnswerIndex: 1,
+                'Dans le modèle freemium, la plupart des utilisateurs ne paient rien.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'Grâce à la scalabilité et au coût marginal quasi nul, servir des millions d’utilisateurs gratuits coûte très peu tout en créant un large entonnoir de conversion vers le Premium.',
+                'La version de base est **gratuite**. Une petite partie des utilisateurs paie pour des fonctions en plus, et finance le reste.',
             },
           },
           {
@@ -2211,18 +2262,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'L’exemple type du modèle de l’appât en tech : une console de jeux vendue à prix coûtant pour vendre ensuite des jeux et abonnements en ligne à forte marge.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p2_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'En quoi consiste le « modèle de l’appât » (ou modèle rasoir et lames) dans l’économie numérique ?',
-              options: [
-                'Vendre un produit d’appel abordable pour générer ensuite des achats secondaires ou récurrents très rentables (jeux, cartouches, abonnements)',
-                'Offrir uniquement des logiciels libres sans aucune source de revenus',
-                'Racheter tous ses fournisseurs avant d’avoir des clients',
-                'Supprimer toute vente après le premier contact client',
-              ],
-              correctAnswerIndex: 0,
+                'Vendre une imprimante pas chère pour gagner ensuite de l’argent sur l’encre, c’est le modèle de ___.',
+              options: ['l’abonnement', 'la publicité', 'l’appât', 'la commission'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le modèle de l’appât attire le client avec un produit initial peu coûteux afin de capter la marge sur les consommables, contenus ou services complémentaires.',
+                'On l’appelle aussi « rasoir et lames » : le premier achat attire, les achats suivants rapportent.',
             },
           },
           {
@@ -2254,6 +2300,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'Le rachat permet aux entreprises établies d’intégrer rapidement une innovation, des talents et une base d’utilisateurs déjà conquise.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Intermédiation marchande',
+            stepTitle: 'Retenir : modèles de revenus',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque service au modèle de revenus.',
+              pairs: [
+                { left: 'Un film par mois compris dans un forfait', right: 'abonnement' },
+                { left: 'Un site gratuit rempli d’annonces', right: 'publicité' },
+                { left: 'Une part prise sur chaque course en voiture', right: 'commission' },
+                { left: 'Une application gratuite avec options payantes', right: 'freemium' },
+              ],
+              explanation:
+                'Beaucoup d’entreprises combinent plusieurs modèles pour ne pas dépendre d’un seul revenu.',
             },
           },
         ],
@@ -2314,18 +2382,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le symptôme n°1 d’absence de PMF : tu dois « pousser » chaque vente au prix d’efforts publicitaires croissants et les clients ne reviennent pas.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p3_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel indicateur révèle qu’une entreprise numérique a atteint le « Product-Market Fit » (PMF) ?',
-              options: [
-                'Les dépenses publicitaires explosent alors que les utilisateurs ne reviennent pas après la première visite',
-                'La demande augmente naturellement par bouche-à-oreille, les clients reviennent régulièrement et les coûts d’acquisition diminuent',
-                'L’entreprise refuse de recueillir les avis de ses clients',
-                'Le produit est changé toutes les semaines sans aucun retour utilisateur',
-              ],
-              correctAnswerIndex: 1,
+                'Les clients reviennent et parlent du produit autour d’eux : l’entreprise a trouvé son ___.',
+              options: ['pivot', 'capital social', 'Product-Market Fit', 'code source'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le PMF se manifeste par une forte rétention, un bouche-à-oreille naturel et une baisse relative des coûts d’acquisition client.',
+                'Le produit répond enfin à un vrai besoin du marché. Avant cela, grandir trop vite coûte très cher.',
             },
           },
           {
@@ -2376,18 +2439,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'De nombreux géants mondiaux sont nés d’un pivot : YouTube (site de rencontres vidéo → hébergement vidéo), Slack (outil interne d’un studio de jeu → messagerie d’entreprise).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle action illustre le mieux une « stratégie de pivot » dans une entreprise numérique ?',
-              options: [
-                'Dépenser tout son capital restant sur la même publicité inefficace pendant trois ans',
-                'Réorienter rapidement son offre, changer de segment client ou passer d’un modèle B2C à un modèle B2B suite aux retours du marché',
-                'Couper tout contact avec les utilisateurs insatisfaits',
-                'Augmenter ses prix de 300 % sans changer le produit',
-              ],
-              correctAnswerIndex: 1,
+                'Une application prévue pour les particuliers se tourne vers les entreprises, car ce sont elles qui paient. Elle fait un ___.',
+              options: ['audit', 'monopole', 'pivot', 'don'],
+              correctAnswerIndex: 2,
               explanation:
-                'Le pivot consiste à ajuster stratégiquement le produit, la cible ou le modèle économique (ex. B2C → B2B) pour trouver un marché porteur.',
+                'On garde ce qui marche (la technologie, l’équipe) et on change la cible, le produit ou la façon de gagner de l’argent.',
             },
           },
           {
@@ -2438,18 +2496,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas croissance (ajouter des revenus même à perte) et scalabilité rentable (augmenter les revenus bien plus vite que les coûts sur un produit validé).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch3_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi le « passage à l’échelle prématuré » (recruter et investir massivement en marketing avant d’avoir le PMF) est-il dangereux pour une start-up ?',
-              options: [
-                'Parce que cela multiplie les coûts d’acquisition pour des clients qui ne restent pas fidèles au produit',
-                'Parce que les clients refusent les produits qui font de la publicité',
-                'Parce que les logiciels deviennent plus lents lorsqu’il y a des revenus',
-                'Parce que le pivot est interdit une fois qu’on a des clients',
-              ],
-              correctAnswerIndex: 0,
+                'Une start-up doit dépenser beaucoup en publicité avant de savoir si son produit plaît.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Sans Product-Market Fit, les dépenses marketing attirent des utilisateurs qui se désengagent vite, accélérant l’épuisement de la trésorerie.',
+                'C’est le piège du passage à l’échelle **prématuré** : les clients arrivent, puis repartent, et l’argent disparaît.',
             },
           },
           {
@@ -2481,6 +2534,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Pivoter aide à corriger le tir pour atteindre le Product-Market Fit (clé du succès durable), que la traction rapide vient ensuite confirmer auprès du marché et des investisseurs.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Adéquation marché',
+            stepTitle: 'Retenir : croissance d’une start-up',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à la bonne phrase.',
+              pairs: [
+                { left: 'Product-Market Fit', right: '« Les clients ne peuvent plus s’en passer. »' },
+                { left: 'Traction', right: '« Nos utilisateurs augmentent très vite. »' },
+                { left: 'Pivot', right: '« On change de cible. »' },
+                { left: 'TIC internes', right: '« On facture et on gère le stock en ligne. »' },
+              ],
+              explanation:
+                'L’ordre logique : ajuster par un pivot si besoin, trouver le Product-Market Fit, puis accélérer.',
             },
           },
         ],
@@ -2586,18 +2661,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce mémo sur les sigles CC : BY = « par » (citer l’auteur) ; SA = « Share Alike » (partager sous la même licence) ; NC = Non-Commercial ; ND = No Derivatives.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p1_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que permet concrètement une licence « Creative Commons » à un créateur de contenus numériques ?',
-              options: [
-                'D’interdire définitivement toute lecture de son œuvre sur Internet',
-                'De définir précisément les droits de partage, de réutilisation et de modification accordés gratuitement au public tout en gardant la paternité de l’œuvre',
-                'De transférer automatiquement les droits d’auteur à une banque commerciale',
-                'De rendre le code source binaire illisible',
-              ],
-              correctAnswerIndex: 1,
+                'Un photographe veut que l’on puisse partager ses photos en citant son nom. Il choisit une licence ___.',
+              options: ['propriétaire', 'de conduire', 'Creative Commons', 'bancaire'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les licences Creative Commons facilitent la circulation légale des œuvres en précisant à l’avance ce que les utilisateurs peuvent faire (copier, adapter, diffuser commercialement ou non).',
+                'Il garde la paternité de son œuvre et dit à l’avance ce qui est permis : partager, modifier, vendre ou non.',
             },
           },
           {
@@ -2648,18 +2718,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège d’examen garanti : une application mobile gratuite mais à code fermé N’EST PAS un logiciel libre ! C’est un freeware propriétaire.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p1_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle affirmation distingue correctement un « logiciel libre » d’un simple « logiciel gratuit » (freeware) ?',
-              options: [
-                'Un logiciel libre est toujours payant et son code est secret',
-                'Un logiciel libre donne accès à son code source et autorise son étude, sa modification et sa redistribution, contrairement à un freeware fermé',
-                'Un freeware est obligatoirement développé par une administration publique',
-                'Il n’existe aucune différence juridique ou technique entre les deux',
-              ],
-              correctAnswerIndex: 1,
+                'Un logiciel gratuit n’est pas toujours un logiciel libre.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
-                'La liberté du logiciel porte sur les droits techniques et juridiques sur le code source (utiliser, étudier, modifier, partager), et non sur le prix zéro.',
+                '« Libre » veut dire que l’on peut **étudier, modifier et partager** son code. Un logiciel gratuit peut très bien garder son code fermé.',
             },
           },
           {
@@ -2679,18 +2744,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Les trois mots clés de la monétisation Open Source : Support (SLA), Hébergement Cloud (SaaS managé) et Open Core (fonctions pro).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p1_q5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Par quel mécanisme une entreprise éditrice d’un logiciel Open Source assure-t-elle principalement sa rentabilité ?',
-              options: [
-                'En vendant des services d’intégration, de support entreprise, de formation ou d’hébergement cloud managé autour du logiciel',
-                'En poursuivant en justice toute personne qui lit le code source',
-                'En interdisant aux entreprises d’utiliser le logiciel',
-                'En facturant chaque copier-coller de ligne de code par les étudiants',
-              ],
+                'Une entreprise d’Open Source gagne surtout de l’argent en vendant des ___.',
+              options: ['services et du support', 'CD vierges', 'codes secrets', 'amendes'],
               correctAnswerIndex: 0,
               explanation:
-                'Les modèles économiques Open Source s’appuient sur la vente de services professionnels (support, déploiement, cloud managé, extensions Open Core).',
+                'Le logiciel est partagé, mais l’installation, la formation, l’hébergement et l’aide rapide se paient.',
             },
           },
           {
@@ -2722,6 +2782,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'L’Open Source abaisse la facture de licences importées, renforce la maîtrise technique locale (audit, adaptation) et favorise la souveraineté numérique.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Bien partagé',
+            stepTitle: 'Retenir : communs et logiciels',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Associe chaque exemple au terme qui convient.',
+              pairs: [
+                { left: 'Linux', right: 'logiciel libre' },
+                { left: 'Une application gratuite au code caché', right: 'freeware' },
+                { left: 'Une œuvre partagée sous conditions', right: 'Creative Commons' },
+                { left: 'Une ressource gérée par une communauté', right: 'commun numérique' },
+              ],
+              explanation:
+                'Pour une administration, l’Open Source réduit les achats de licences et permet de vérifier la sécurité du code.',
             },
           },
         ],
@@ -2781,18 +2863,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas « sourcing » (ressources, idées, données, travail) et « funding » (argent, financement) !',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p2_q1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle pratique correspond exactement au concept de « crowdsourcing » ?',
-              options: [
-                'L’emprunt obligataire auprès d’une banque centrale',
-                'Le recours à une large communauté en ligne pour co-produire des contenus, collecter des données ou résoudre des problèmes',
-                'La fermeture complète d’une entreprise aux avis extérieurs',
-                'La vente exclusive de matériel informatique en gros',
-              ],
-              correctAnswerIndex: 1,
+                'Demander à des milliers d’internautes de compléter une carte routière, c’est du ___.',
+              options: ['crowdsourcing', 'crowdlending', 'leasing', 'streaming'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le crowdsourcing mobilise les contributions (données, idées, traductions, vérifications) d’un grand nombre d’utilisateurs connectés.',
+                'La foule apporte ici du **travail** ou des idées. Avec le crowdfunding, elle apporte de l’**argent**.',
             },
           },
           {
@@ -2843,18 +2920,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Cite toujours le duo emblématique de l’économie du don numérique : Wikipédia (encyclopédie) et Mozilla (Firefox / Thunderbird).',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p2_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sur quels deux piliers reposent de grandes structures numériques comme Wikipédia ou Mozilla dans le modèle du don ?',
-              options: [
-                'La revente secrète des données bancaires et la publicité intrusive',
-                'Les dons financiers des usagers/adhérents et la participation directe bénévole à la vie du projet',
-                'Des droits de douane prélevés sur chaque ordinateur vendu',
-                'Un monopole d’État imposant un abonnement obligatoire à chaque foyer',
-              ],
+                'Wikipédia vit surtout de dons et du travail de ___.',
+              options: ['publicitaires', 'bénévoles', 'banquiers', 'actionnaires'],
               correctAnswerIndex: 1,
               explanation:
-                'Wikipédia et Mozilla s’appuient sur la générosité financière des usagers/adhérents et sur l’engagement bénévole des contributeurs.',
+                'Il n’y a ni publicité ni abonnement. La fragilité de ce modèle : il faut garder des donateurs et des contributeurs dans la durée.',
             },
           },
           {
@@ -2874,18 +2946,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens les 5 marqueurs d’une coopérative de plateforme : (1) 1 personne = 1 voix, (2) développement ad hoc, (3) financement par les bénéficiaires, (4) sobriété sur les données, (5) réduction de l’asymétrie d’information.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p2_q4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel principe fondamental distingue une « coopérative de plateforme » d’une plateforme capitaliste classique ?',
-              options: [
-                'La vente des données personnelles au plus offrant',
-                'Une gouvernance démocratique (1 personne = 1 voix), un financement par les bénéficiaires et l’absence de captation exagérée des données ou d’asymétrie d’information',
-                'L’interdiction d’utiliser des développeurs pour créer l’application',
-                'L’attribution de 100 % des droits de vote à un seul investisseur extérieur',
-              ],
+                'Dans une coopérative de plateforme, celui qui a le plus investi décide seul.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La coopérative de plateforme applique la règle démocratique (1 personne = 1 voix) au service de ses membres, en évitant l’exploitation asymétrique de leurs données.',
+                'La règle est **une personne = une voix**. Les membres décident ensemble et partagent les bénéfices.',
             },
           },
           {
@@ -2965,6 +3032,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Wikipédia et Mozilla incarnent l’économie du don, Linux et Firefox le logiciel libre/Open Source, et Creative Commons l’outillage juridique des communs.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Intelligence collective',
+            stepTitle: 'Retenir : modèles alternatifs',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Associe chaque modèle à son principe.',
+              pairs: [
+                { left: 'Crowdlending', right: 'la foule prête de l’argent aux entreprises' },
+                { left: 'Crowdsourcing', right: 'la foule apporte des idées ou du travail' },
+                { left: 'Économie du don', right: 'dons et participation bénévole' },
+                { left: 'Coopérative de plateforme', right: 'les membres possèdent et décident' },
+              ],
+              explanation:
+                'Leur difficulté commune : trouver assez d’argent au départ face à de grands concurrents.',
             },
           },
         ],
@@ -3054,18 +3143,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens le rôle de la BCEAO dans l’UEMOA : elle régule l’émission de monnaie électronique et impulse l’interopérabilité pour que les paiements circulent entre différents opérateurs.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p3_q2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pourquoi le Mobile Money constitue-t-il un levier majeur de développement économique en Côte d’Ivoire et dans l’UEMOA ?',
-              options: [
-                'Parce qu’il est réservé uniquement aux grandes multinationales cotées en bourse',
-                'Parce qu’il permet aux populations non bancarisées et au secteur informel d’accéder facilement aux paiements, transferts et services financiers via un téléphone',
-                'Parce qu’il supprime l’usage du franc CFA au profit du troc',
-                'Parce qu’il nécessite obligatoirement une connexion par câble sous-marin privé',
-              ],
-              correctAnswerIndex: 1,
+                'Le Mobile Money aide surtout les personnes qui n’ont pas de ___.',
+              options: ['compte bancaire', 'téléphone', 'famille', 'commerce'],
+              correctAnswerIndex: 0,
               explanation:
-                'Le Mobile Money lève les barrières d’accès de la banque traditionnelle et digitalise les échanges quotidiens des ménages et des TPE.',
+                'C’est l’**inclusion financière** : payer, recevoir et envoyer de l’argent avec un simple téléphone.',
             },
           },
           {
@@ -3085,18 +3169,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Le « cash on delivery » (paiement à la livraison) rassure l’acheteur méfiant, mais coûte cher au vendeur en cas de colis refusé à l’arrivée — d’où l’essor des solutions de séquestre mobile.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p3_q3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel défi opérationnel spécifique pèse fortement sur la rentabilité des acteurs du e-commerce en Côte d’Ivoire ?',
-              options: [
-                'L’absence totale d’utilisateurs de téléphones mobiles à Abidjan',
-                'La logistique du dernier kilomètre (adressage complexe) et la gestion du paiement à la livraison (« cash on delivery »)',
-                'L’interdiction légale de livrer des colis par moto',
-                'Le refus des commerçants d’utiliser WhatsApp',
-              ],
+                'La livraison jusqu’à la porte du client, étape la plus difficile et la plus coûteuse, s’appelle le ___.',
+              options: ['premier contact', 'dernier kilomètre', 'canal long', 'point mort'],
               correctAnswerIndex: 1,
               explanation:
-                'L’adressage parfois imprécis et la préférence des clients pour le paiement en espèces à la livraison renchérissent les coûts logistiques et les taux d’annulation.',
+                'Les adresses imprécises et le paiement à la livraison compliquent le travail. Les points relais sont une solution.',
             },
           },
           {
@@ -3161,18 +3240,13 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au piège : réduire la fracture numérique ne consiste pas juste à distribuer des tablettes, mais aussi à baisser le coût de la data, électrifier les zones rurales et former aux usages.',
             exercise: {
               id: 'lmd_entd_l1_intro_eco_num_ch4_p3_q5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pourquoi la simple couverture réseau 4G d’une localité rurale ne suffit-elle pas à supprimer totalement la fracture numérique ?',
-              options: [
-                'Parce que la 4G ne fonctionne pas pour les sites web éducatifs',
-                'Parce que la fracture dépend aussi du coût des terminaux et de la data, de l’accès à l’électricité et du niveau de compétences numériques (littératie)',
-                'Parce que les habitants ruraux n’ont aucun besoin d’information ou de paiement',
-                'Parce que seule la technologie filaire permet de recevoir du Mobile Money',
-              ],
+                'Dès qu’un village reçoit la 4G, la fracture numérique y disparaît.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'La fracture numérique est multidimensionnelle : elle englobe l’accès physique, l’accessibilité financière (terminaux et forfaits) et la maîtrise des compétences d’usage.',
+                'Il faut aussi pouvoir **payer** le téléphone et les données, avoir de l’électricité et **savoir** utiliser les services.',
             },
           },
           {
@@ -3204,6 +3278,28 @@ export const INTRO_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 1,
               explanation:
                 'La souveraineté numérique exige la maîtrise locale des infrastructures critiques (datacenters, points d’échange IXP), la cybersécurité/protection des données et des compétences locales de haut niveau.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'Mobile-first',
+            stepTitle: 'Retenir : numérique et développement',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_entd_l1_intro_eco_num_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Associe chaque terme à son exemple.',
+              pairs: [
+                { left: 'E-administration', right: 'demander un document officiel en ligne' },
+                { left: 'Social commerce', right: 'vendre par messagerie et réseaux sociaux' },
+                { left: 'Souveraineté numérique', right: 'héberger les données dans le pays' },
+                { left: 'Mobile-first', right: 'se connecter surtout avec son téléphone' },
+              ],
+              explanation:
+                'La souveraineté demande aussi de former des spécialistes et de protéger les systèmes contre les attaques.',
             },
           },
         ],
