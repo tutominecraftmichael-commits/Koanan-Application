@@ -155,19 +155,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p1_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un dipôle $AB$ est orienté en convention générateur avec $U_{AB} = +15\\text{ V}$ et $I = -2\\text{ A}$. Quel est son comportement énergétique réel ?',
-              options: [
-                'Il se comporte en récepteur et reçoit $30\\text{ W}$',
-                'Il se comporte en générateur et fournit $30\\text{ W}$',
-                'Il se comporte en récepteur et reçoit $-30\\text{ W}$',
-                'Il ne consomme ni ne fournit aucune puissance',
-              ],
-              correctAnswerIndex: 0,
+                'En convention générateur, un dipôle a $U = +15\\text{ V}$ et $I = -2\\text{ A}$. En réalité, il se comporte en ___.',
+              options: ['générateur', 'récepteur', 'isolant'],
+              correctAnswerIndex: 1,
               explanation:
-                'En convention générateur, la puissance fournie vaut $P_{\\text{fournie}} = U_{AB} \\cdot I = 15 \\times (-2) = -30\\text{ W} < 0$. Il reçoit donc en réalité $P_{\\text{reçue}} = -P_{\\text{fournie}} = +30\\text{ W}$ et fonctionne en récepteur.',
-              hint: 'Calcule $P_{\\text{fournie}} = U \\cdot I$ et interprète son signe.',
+                'La puissance fournie vaut $U \\times I = 15 \\times (-2) = -30\\text{ W}$. Elle est négative : le dipôle reçoit $30\\text{ W}$, c’est donc un récepteur.',
             },
           },
           {
@@ -223,14 +217,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En convention récepteur (courant entrant par le pôle + d’un récepteur actif ou batterie en charge), la loi s’écrit $U = E\' + r\' I$.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p1_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une source réelle de tension mesurée à vide affiche $U_0 = 24\\text{ V}$. Lorsqu’elle débite un courant $I = 3\\text{ A}$, la tension à ses bornes tombe à $U = 22{,}5\\text{ V}$. Quelle est sa résistance interne $r$ ?',
-              options: ['$0{,}5\\,\\Omega$', '$1{,}5\\,\\Omega$', '$7{,}5\\,\\Omega$', '$8\\,\\Omega$'],
+                'Une source affiche $24\\text{ V}$ à vide et $22{,}5\\text{ V}$ quand elle débite $3\\text{ A}$. Sa résistance interne vaut ___.',
+              options: ['0,5 Ω', '1,5 Ω', '7,5 Ω', '8 Ω'],
               correctAnswerIndex: 0,
               explanation:
                 'À vide ($I = 0$), la tension mesurée est la f.é.m. $E = U_0 = 24\\text{ V}$. En charge, $U = E - rI \\implies r = \\frac{E - U}{I} = \\frac{24 - 22{,}5}{3} = \\frac{1{,}5}{3} = 0{,}5\\,\\Omega$.',
-              hint: 'Identifie $E = U_0$ puis isole $r = (E - U)/I$.',
             },
           },
           {
@@ -252,19 +245,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne mets jamais deux sources idéales de tension différentes en parallèle, ni deux sources idéales de courant différentes en série : cela violerait les lois de Kirchhoff !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p1_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Par quel élément électrique remplace-t-on une source idéale de courant ($I_0$) lorsqu’on l’éteint dans un schéma ?',
-              options: [
-                'Par un circuit ouvert (interrupteur ouvert)',
-                'Par un court-circuit (fil parfait)',
-                'Par une résistance de $1\\,\\Omega$',
-                'Par un condensateur chargé',
-              ],
-              correctAnswerIndex: 0,
+                'Pour éteindre une source idéale de courant dans un schéma, on la remplace par un court-circuit.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Éteindre une source idéale de courant revient à imposer $I_0 = 0\\text{ A}$ quelle que soit la tension à ses bornes, ce qui est la définition exacte d’un circuit ouvert (branche coupée).',
-              hint: 'Un courant nul sous tension quelconque correspond à une branche ouverte.',
+                'Une source de courant éteinte impose un courant nul : on la remplace par un circuit ouvert. C’est la source idéale de tension que l’on remplace par un court-circuit.',
             },
           },
           {
@@ -294,6 +281,28 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'D’après la loi de Pouillet, $I = \\frac{E - E\'}{r + R + r\'} = \\frac{24 - 15}{1 + 2 + 1{,}5} = \\frac{9}{4{,}5} = 2\\text{ A}$. La puissance électromécanique utile convertie par le moteur vaut $P_m = E\' \\cdot I = 15 \\times 2 = 30\\text{ W}$.',
               hint: 'Calcule d’abord $I$ par la loi de Pouillet, puis multiplie par $E\' = 15\\text{ V}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les dipôles',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à sa relation.',
+              pairs: [
+                { left: 'Résistance (convention récepteur)', right: '$U = R\\,I$' },
+                { left: 'Source réelle de tension', right: '$U = E - r\\,I$' },
+                { left: 'Source réelle de courant', right: '$I = I_0 - \\dfrac{U}{r}$' },
+                { left: 'Puissance par effet Joule', right: '$P = R\\,I^2$' },
+              ],
+              explanation:
+                'La résistance interne explique pourquoi la tension d’une vraie source baisse quand elle débite du courant.',
             },
           },
         ],
@@ -414,14 +423,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention : pour $3$ résistances en parallèle, $R_{\\text{éq}} \\neq \\frac{R_1 R_2 R_3}{R_1 + R_2 + R_3}$ ! La vraie formule est $R_{\\text{éq}} = \\frac{R_1 R_2 R_3}{R_1 R_2 + R_2 R_3 + R_1 R_3}$.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p2_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la résistance équivalente à trois résistances $R_1 = 6\\,\\Omega$, $R_2 = 12\\,\\Omega$ et $R_3 = 4\\,\\Omega$ associées toutes les trois en parallèle ?',
-              options: ['$2\\,\\Omega$', '$4\\,\\Omega$', '$22\\,\\Omega$', '$1{,}33\\,\\Omega$'],
+                'Trois résistances de $6\\,\\Omega$, $12\\,\\Omega$ et $4\\,\\Omega$ sont en parallèle. La résistance équivalente vaut ___.',
+              options: ['2 Ω', '4 Ω', '22 Ω', '1,33 Ω'],
               correctAnswerIndex: 0,
               explanation:
                 'On calcule $\\frac{1}{R_{\\text{éq}}} = \\frac{1}{6} + \\frac{1}{12} + \\frac{1}{4} = \\frac{2 + 1 + 3}{12} = \\frac{6}{12} = \\frac{1}{2}\\text{ S} \\implies R_{\\text{éq}} = 2\\,\\Omega$.',
-              hint: 'Additionne les inverses $\\frac{1}{6} + \\frac{1}{12} + \\frac{1}{4}$ en mettant au dénominateur commun $12$.',
             },
           },
           {
@@ -472,14 +480,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour 3 résistances ou plus en parallèle, utilise toujours la formule avec les conductances $G_k = 1/R_k$ pour éviter toute erreur.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p2_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un courant total $I = 10\\text{ A}$ se divise entre deux résistances en parallèle $R_1 = 20\\,\\Omega$ et $R_2 = 5\\,\\Omega$. Que vaut l’intensité $I_1$ traversant la résistance $R_1$ ?',
-              options: ['$2\\text{ A}$', '$8\\text{ A}$', '$5\\text{ A}$', '$2{,}5\\text{ A}$'],
-              correctAnswerIndex: 0,
+                'Un courant de $10\\text{ A}$ se partage entre $R_1 = 20\\,\\Omega$ et $R_2 = 5\\,\\Omega$ en parallèle. Le courant dans $R_1$ vaut ___.',
+              options: ['8 A', '5 A', '2,5 A', '2 A'],
+              correctAnswerIndex: 3,
               explanation:
                 'Par la formule du diviseur de courant à deux branches, c’est la résistance de l’autre branche ($R_2 = 5\\,\\Omega$) qui est au numérateur : $I_1 = I \\cdot \\frac{R_2}{R_1 + R_2} = 10 \\times \\frac{5}{20 + 5} = 2\\text{ A}$ (et $I_2 = 8\\text{ A}$).',
-              hint: 'Utilise $I_1 = I \\cdot \\frac{R_2}{R_1 + R_2}$ (avec $R_2$ au numérateur).',
             },
           },
           {
@@ -501,14 +508,35 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier si deux résistances sont vraiment en parallèle, nomme les nœuds par des lettres ($A, B, C\\dots$) en donnant la même lettre à tous les points reliés par un simple fil.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p2_ex6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une résistance $R_1 = 10\\,\\Omega$ est en série avec un ensemble composé de $R_2 = 50\\,\\Omega$, $R_3 = 100\\,\\Omega$ et d’un fil parfait de résistance nulle, tous trois montés en parallèle. Quelle est la résistance équivalente totale du circuit ?',
-              options: ['$10\\,\\Omega$', '$43{,}3\\,\\Omega$', '$0\\,\\Omega$', '$160\\,\\Omega$'],
+                'Une résistance montée en parallèle avec un fil parfait n’est traversée par aucun courant.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
-                'Le fil parfait ($0\\,\\Omega$) monté en parallèle avec $R_2$ et $R_3$ court-circuite complètement ces deux résistances : la résistance équivalente du bloc parallèle est $0\\,\\Omega$. Il ne reste donc que $R_1 = 10\\,\\Omega$ en série avec $0\\,\\Omega$, soit $R_{\\text{éq}} = 10\\,\\Omega$.',
-              hint: 'Que vaut la résistance équivalente d’un bloc parallèle contenant un fil de résistance nulle ?',
+                'La tension aux bornes d’un fil parfait est nulle, donc $I = \\frac{U}{R} = 0$ dans la résistance : elle est court-circuitée.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les lois de Kirchhoff',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque règle à son énoncé.',
+              pairs: [
+                { left: 'Loi des nœuds', right: 'somme des courants entrants = somme des sortants' },
+                { left: 'Loi des mailles', right: 'somme des tensions nulle sur un tour complet' },
+                { left: 'Diviseur de tension', right: '$U_2 = E\\,\\dfrac{R_2}{R_1 + R_2}$' },
+                { left: 'Diviseur de courant', right: '$I_1 = I\\,\\dfrac{R_2}{R_1 + R_2}$' },
+              ],
+              explanation:
+                'Attention au diviseur de courant : pour $I_1$, c’est la résistance de l’autre branche, $R_2$, qui est au numérateur.',
             },
           },
         ],
@@ -596,14 +624,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si la tension d’alimentation $E$ varie légèrement, un pont équilibré reste parfaitement équilibré : c’est pourquoi cette méthode de zéro est si précise en instrumentation.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un pont de Wheatstone comporte $R_1 = 200\\,\\Omega$, $R_2 = 500\\,\\Omega$, une boîte de résistance réglable $R_3$ et une résistance inconnue $R_x = R_4$. L’équilibre ($I_G = 0$) est obtenu pour $R_3 = 140\\,\\Omega$. Que vaut $R_x$ ?',
-              options: ['$350\\,\\Omega$', '$56\\,\\Omega$', '$700\\,\\Omega$', '$280\\,\\Omega$'],
-              correctAnswerIndex: 0,
+                'Un pont de Wheatstone est équilibré avec $R_1 = 200\\,\\Omega$, $R_2 = 500\\,\\Omega$ et $R_3 = 140\\,\\Omega$, et la relation $R_1 R_4 = R_2 R_3$. Alors $R_4$ vaut ___.',
+              options: ['56 Ω', '700 Ω', '280 Ω', '350 Ω'],
+              correctAnswerIndex: 3,
               explanation:
                 'À l’équilibre, $R_1 R_x = R_2 R_3 \\implies R_x = \\frac{R_2 R_3}{R_1} = \\frac{500 \\times 140}{200} = 2{,}5 \\times 140 = 350\\,\\Omega$.',
-              hint: 'Utilise la condition des produits en croix $R_1 R_x = R_2 R_3$.',
             },
           },
           {
@@ -658,14 +685,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p3_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un triangle de résistances entre les nœuds $A, B, C$ a pour valeurs $R_{AB} = 10\\,\\Omega$, $R_{BC} = 20\\,\\Omega$ et $R_{CA} = 30\\,\\Omega$. Dans l’étoile équivalente $(R_A, R_B, R_C)$, que vaut la résistance $R_A$ reliée au sommet $A$ ?',
-              options: ['$5\\,\\Omega$', '$3{,}33\\,\\Omega$', '$10\\,\\Omega$', '$15\\,\\Omega$'],
-              correctAnswerIndex: 0,
+                'Une résistance d’un triangle équilibré de trois fois $9\\,\\Omega$ devient $27\\,\\Omega$ dans l’étoile équivalente.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le sommet $A$ est encadré par les côtés $R_{AB} = 10\\,\\Omega$ et $R_{CA} = 30\\,\\Omega$. La somme des trois côtés vaut $10 + 20 + 30 = 60\\,\\Omega$. Donc $R_A = \\frac{R_{AB} \\cdot R_{CA}}{60} = \\frac{10 \\times 30}{60} = \\frac{300}{60} = 5\\,\\Omega$.',
-              hint: 'Multiplie les deux résistances attachées au sommet $A$ ($R_{AB}$ et $R_{CA}$) et divise par la somme des trois résistances.',
+                'C’est l’inverse : dans l’étoile, chaque résistance vaut le tiers de celle du triangle, soit $\\frac{9 \\times 9}{9 + 9 + 9} = 3\\,\\Omega$.',
             },
           },
           {
@@ -687,14 +713,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique infaillible : $R_\\Delta = 3 R_Y$ (le triangle a des résistances $3$ fois plus grandes que l’étoile car en triangle les branches sont en parallèle).',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch1_p3_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Trois résistances en étoile valent $R_A = 2\\,\\Omega$, $R_B = 3\\,\\Omega$ et $R_C = 6\\,\\Omega$. Que vaut la résistance $R_{AB}$ du triangle équivalent entre les nœuds $A$ et $B$ ?',
-              options: ['$6\\,\\Omega$', '$9\\,\\Omega$', '$18\\,\\Omega$', '$1{,}5\\,\\Omega$'],
-              correctAnswerIndex: 0,
+                'Une étoile a pour résistances $R_A = 2\\,\\Omega$, $R_B = 3\\,\\Omega$ et $R_C = 6\\,\\Omega$. Dans le triangle équivalent, $R_{AB}$ vaut ___.',
+              options: ['9 Ω', '18 Ω', '6 Ω', '1,5 Ω'],
+              correctAnswerIndex: 2,
               explanation:
                 'La somme des produits deux à deux vaut $S_p = R_A R_B + R_B R_C + R_C R_A = 2 \\times 3 + 3 \\times 6 + 6 \\times 2 = 6 + 18 + 12 = 36\\,\\Omega^2$. En divisant par la résistance opposée $R_C = 6\\,\\Omega$, on obtient $R_{AB} = \\frac{36}{6} = 6\\,\\Omega$.',
-              hint: 'Calcule $(R_A R_B + R_B R_C + R_C R_A) / R_C$.',
             },
           },
           {
@@ -753,6 +778,28 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Pour $\\Delta R \\ll R$, $|U_{AB0}| \\approx \\frac{E}{4} \\cdot \\frac{\\Delta R}{R} = \\frac{8}{4} \\times 0{,}01 = 2 \\times 0{,}01 = 0{,}02\\text{ V} = 20\\text{ mV}$ (valeur exacte : $19{,}9\\text{ mV}$).',
               hint: 'Applique $|U_{AB0}| \\approx \\frac{E}{4} \\frac{\\Delta R}{R}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le pont et la transformation de Kennelly',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque situation à sa relation.',
+              pairs: [
+                { left: 'Pont équilibré', right: 'produits des résistances opposées égaux' },
+                { left: 'Triangle vers étoile', right: '$R_A = \\dfrac{R_{AB} R_{CA}}{R_{AB} + R_{BC} + R_{CA}}$' },
+                { left: 'Étoile vers triangle', right: '$R_{AB} = R_A + R_B + \\dfrac{R_A R_B}{R_C}$' },
+                { left: 'Triangle équilibré $R$ vers étoile', right: '$\\dfrac{R}{3}$' },
+              ],
+              explanation:
+                'À l’équilibre, aucun courant ne traverse la branche centrale. Kennelly sert quand le pont n’est pas équilibré.',
             },
           },
         ],
@@ -864,19 +911,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Choisis toujours comme masse ($V = 0$) le nœud auquel sont connectées le plus grand nombre de branches ou de sources de tension.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p1_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Un réseau électrique possède $N = 3$ nœuds principaux et $B = 7$ branches en parallèle entre ces nœuds. Combien d’inconnues comporte la méthode des potentiels de nœuds comparée à la méthode des courants de mailles ?',
-              options: [
-                '$2$ potentiels de nœuds contre $5$ courants de mailles',
-                '$3$ potentiels de nœuds contre $7$ courants de mailles',
-                '$5$ potentiels de nœuds contre $2$ courants de mailles',
-                '$2$ potentiels de nœuds contre $4$ courants de mailles',
-              ],
-              correctAnswerIndex: 0,
+                'Dans un réseau à $3$ nœuds, la méthode des potentiels de nœuds comporte $3$ inconnues.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La méthode des potentiels de nœuds ne nécessite que $N - 1 = 3 - 1 = 2$ inconnues, tandis que la méthode des mailles nécessite $M = B - N + 1 = 7 - 3 + 1 = 5$ inconnues. Le choix de la méthode des nœuds est ici beaucoup plus rapide.',
-              hint: 'Calcule $N - 1$ pour les nœuds et $M = B - N + 1$ pour les mailles.',
+                'On choisit un nœud comme masse, à $0\\text{ V}$. Il reste $N - 1 = 2$ potentiels inconnus.',
             },
           },
           {
@@ -898,19 +939,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Garde exactement le même sens d’orientation de la flèche du courant cherché $I$ dans tous les états partiels $I^{(1)}, I^{(2)}\\dots$ avant d’additionner !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p1_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une résistance $R = 4\\,\\Omega$ est placée dans la branche centrale d’un circuit à deux sources $E_1$ et $E_2$. Quand $E_1$ agit seule ($E_2 = 0$), le courant dans $R$ de $A$ vers $B$ vaut $I^{(1)} = +3\\text{ A}$. Quand $E_2$ agit seule ($E_1 = 0$), le courant dans $R$ de $A$ vers $B$ vaut $I^{(2)} = -1\\text{ A}$. Que valent le courant réel $I$ et la puissance Joule $P_J$ dissipée dans $R$ lorsque les deux sources agissent ensemble ?',
-              options: [
-                '$I = 2\\text{ A}$ et $P_J = 16\\text{ W}$',
-                '$I = 2\\text{ A}$ et $P_J = 40\\text{ W}$',
-                '$I = 4\\text{ A}$ et $P_J = 64\\text{ W}$',
-                '$I = 2\\text{ A}$ et $P_J = 32\\text{ W}$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans une résistance, une source seule donne $+3\\text{ A}$ et l’autre source seule donne $-1\\text{ A}$. Avec les deux sources, le courant vaut ___.',
+              options: ['4 A', '3 A', '−3 A', '2 A'],
+              correctAnswerIndex: 3,
               explanation:
-                'Par le théorème de superposition, le courant réel vaut $I = I^{(1)} + I^{(2)} = 3 + (-1) = 2\\text{ A}$. La puissance dissipée par effet Joule se calcule à partir du courant total : $P_J = R I^2 = 4 \\times 2^2 = 16\\text{ W}$ (et surtout pas $P^{(1)} + P^{(2)} = 36 + 4 = 40\\text{ W}$ car la puissance n’est pas linéaire !).',
-              hint: 'Additionne d’abord les courants $I = I^{(1)} + I^{(2)}$, puis calcule $P_J = R I^2$.',
+                'Par superposition, on ajoute les courants avec leur signe : $3 + (-1) = 2\\text{ A}$. Attention : les puissances, elles, ne s’ajoutent pas.',
             },
           },
           {
@@ -990,14 +1025,35 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours l’homogénéité de ta formule finale : dans $\\frac{R_2 E_1 + R_1 E_2}{R_1 R_2 + R_1 R_3 + R_2 R_3}$, on a bien des $[\\Omega \\cdot \\text{V}] / [\\Omega^2] = [\\text{V}/\\Omega] = [\\text{A}]$.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p1_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Deux générateurs identiques $(E_1 = E_2 = 12\\text{ V}, r_1 = r_2 = 2\\,\\Omega)$ sont branchés en parallèle pour alimenter une charge $R_L = 5\\,\\Omega$. Quel est le courant $I_L$ traversant la charge $R_L$ ?',
-              options: ['$2\\text{ A}$', '$1{,}71\\text{ A}$', '$2{,}4\\text{ A}$', '$4\\text{ A}$'],
-              correctAnswerIndex: 0,
+                'Deux générateurs $(12\\text{ V}, 2\\,\\Omega)$ sont en parallèle et alimentent une résistance de $5\\,\\Omega$. Le courant dans cette résistance vaut ___.',
+              options: ['1,71 A', '2,4 A', '4 A', '2 A'],
+              correctAnswerIndex: 3,
               explanation:
                 'Par Millman au nœud positif $A$ de la charge : $V_A = \\frac{12/2 + 12/2}{1/2 + 1/2 + 1/5} = \\frac{12}{1 + 0{,}2} = \\frac{12}{1{,}2} = 10\\text{ V}$. Le courant dans la charge vaut donc $I_L = \\frac{V_A}{R_L} = \\frac{10}{5} = 2\\text{ A}$ (chaque générateur fournit $1\\text{ A}$).',
-              hint: 'Calcule $V_A$ par Millman puis divise par $R_L = 5\\,\\Omega$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'green',
+            stepTitle: 'Retenir : les méthodes d’étude d’un réseau',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque méthode à son principe.',
+              pairs: [
+                { left: 'Courants de mailles', right: 'une inconnue par maille indépendante' },
+                { left: 'Potentiels de nœuds', right: '$N - 1$ inconnues, un nœud à la masse' },
+                { left: 'Superposition', right: 'une seule source allumée à la fois' },
+                { left: 'Millman', right: '$V_A = \\dfrac{\\sum E_i / R_i}{\\sum 1 / R_i}$' },
+              ],
+              explanation:
+                'On choisit la méthode qui donne le moins d’inconnues. Millman est rapide quand plusieurs branches arrivent au même nœud.',
             },
           },
         ],
@@ -1088,19 +1144,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une source idéale $E = 30\\text{ V}$ alimente en série deux résistances $R_1 = 10\\,\\Omega$ et $R_2 = 15\\,\\Omega$. Quels sont les éléments $(E_{Th}, R_{Th})$ du générateur de Thévenin vu aux bornes $A$ et $B$ de la résistance $R_2$ ?',
-              options: [
-                '$E_{Th} = 18\\text{ V}$ et $R_{Th} = 6\\,\\Omega$',
-                '$E_{Th} = 18\\text{ V}$ et $R_{Th} = 25\\,\\Omega$',
-                '$E_{Th} = 12\\text{ V}$ et $R_{Th} = 6\\,\\Omega$',
-                '$E_{Th} = 30\\text{ V}$ et $R_{Th} = 15\\,\\Omega$',
-              ],
-              correctAnswerIndex: 0,
+                'Une source de $30\\text{ V}$ alimente $R_1 = 10\\,\\Omega$ et $R_2 = 15\\,\\Omega$ en série. Aux bornes de $R_2$, la tension de Thévenin vaut ___.',
+              options: ['12 V', '18 V', '30 V', '15 V'],
+              correctAnswerIndex: 1,
               explanation:
-                'Par diviseur de tension à vide : $E_{Th} = E \\frac{R_2}{R_1 + R_2} = 30 \\times \\frac{15}{10 + 15} = 18\\text{ V}$. En éteignant $E$ (remplacée par un fil), $R_1$ et $R_2$ sont en parallèle entre $A$ et $B$ : $R_{Th} = R_1 \\parallel R_2 = \\frac{10 \\times 15}{10 + 15} = \\frac{150}{25} = 6\\,\\Omega$.',
-              hint: 'Utilise le pont diviseur pour $E_{Th}$ et mets $R_1$ en parallèle avec $R_2$ pour $R_{Th}$.',
+                'À vide, on applique le diviseur de tension : $E_{Th} = 30 \\times \\frac{15}{10 + 15} = 18\\text{ V}$. La résistance de Thévenin vaut $\\frac{10 \\times 15}{25} = 6\\,\\Omega$.',
             },
           },
           {
@@ -1122,14 +1172,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Le fait de court-circuiter $A$ et $B$ annule souvent la tension aux bornes d’une résistance en parallèle avec $AB$, ce qui simplifie énormément le calcul de $I_N$ !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p2_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Reprenons le circuit où $E = 30\\text{ V}$ alimente $R_1 = 10\\,\\Omega$ en série avec $R_2 = 15\\,\\Omega$ (bornes $A$ et $B$ aux bornes de $R_2$). Que vaut le courant de Norton $I_N$ vu entre $A$ et $B$ ?',
-              options: ['$3\\text{ A}$', '$2\\text{ A}$', '$1{,}2\\text{ A}$', '$5\\text{ A}$'],
-              correctAnswerIndex: 0,
+                'Pour trouver le courant de Norton d’un dipôle, on mesure le courant quand ses bornes sont laissées ouvertes.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'En court-circuitant $A$ et $B$ par un fil, la résistance $R_2 = 15\\,\\Omega$ est court-circuitée ($I_{R2} = 0$). Tout le courant débité par $E$ à travers $R_1$ passe dans le fil de court-circuit $AB$ : $I_N = I_{\\text{cc}} = \\frac{E}{R_1} = \\frac{30}{10} = 3\\text{ A}$. (On vérifie que $E_{Th} = R_{Th} I_N = 6 \\times 3 = 18\\text{ V}$).',
-              hint: 'Quand tu relies $A$ et $B$ par un fil, $R_2$ est court-circuitée : seul $R_1$ limite le courant venant de $E$.',
+                'Le courant de Norton est le courant de court-circuit : on relie les deux bornes par un fil. Avec les bornes ouvertes, on obtient la tension de Thévenin.',
             },
           },
           {
@@ -1219,14 +1268,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Cette méthode du générateur de test $(U_{\\text{test}}, I_{\\text{test}})$ sera indispensable au Semestre 2 en Électronique Fondamentale pour calculer les impédances d’entrée et de sortie des amplificateurs à transistors !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p2_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un dipôle actif linéaire avec source commandée présente une tension à vide $U_{AB0} = 15\\text{ V}$ entre ses bornes $A$ et $B$, et débite un courant de court-circuit $I_{\\text{cc}} = 0{,}5\\text{ A}$ lorsqu’on relie $A$ et $B$ par un fil. Quelle est sa résistance de Thévenin $R_{Th}$ ?',
-              options: ['$30\\,\\Omega$', '$7{,}5\\,\\Omega$', '$0{,}033\\,\\Omega$', '$15\\,\\Omega$'],
-              correctAnswerIndex: 0,
+                'Un dipôle linéaire a une tension à vide de $15\\text{ V}$ et un courant de court-circuit de $0{,}5\\text{ A}$. Sa résistance de Thévenin vaut ___.',
+              options: ['7,5 Ω', '30 Ω', '0,033 Ω', '15 Ω'],
+              correctAnswerIndex: 1,
               explanation:
                 'Quelle que soit la présence de sources commandées internes, tant que le dipôle est linéaire, ses modèles de Thévenin et de Norton sont liés par $E_{Th} = R_{Th} I_N$, d’où $R_{Th} = \\frac{U_{AB0}}{I_{\\text{cc}}} = \\frac{15}{0{,}5} = 30\\,\\Omega$.',
-              hint: 'Utilise la relation universelle $R_{Th} = E_{Th} / I_N$.',
             },
           },
           {
@@ -1261,6 +1309,28 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'À vide, aucun courant ne sort par la borne $A$ ($I_A = 0$), donc la chute de tension dans $R_3 = 5\\,\\Omega$ est nulle ! La tension à vide $E_{Th}$ est simplement celle du point milieu du diviseur $(R_1, R_2)$ : $E_{Th} = 20 \\times \\frac{4}{4+4} = 10\\text{ V}$. En revanche, pour $R_{Th}$ (source $E$ éteinte), $R_3$ est en série avec $(R_1 \\parallel R_2)$ : $R_{Th} = (4 \\parallel 4) + 5 = 2 + 5 = 7\\,\\Omega$.',
               hint: 'À vide, le courant dans $R_3$ est nul, donc $E_{Th}$ ne dépend que de $R_1$ et $R_2$. Mais $R_3$ compte dans $R_{Th}$ !',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : Thévenin et Norton',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à la façon de le trouver.',
+              pairs: [
+                { left: 'Tension de Thévenin $E_{Th}$', right: 'tension entre les bornes, à vide' },
+                { left: 'Courant de Norton $I_N$', right: 'courant dans un fil qui relie les bornes' },
+                { left: 'Résistance $R_{Th}$', right: 'résistance vue des bornes, sources éteintes' },
+                { left: 'Lien entre les deux modèles', right: '$E_{Th} = R_{Th}\\,I_N$' },
+              ],
+              explanation:
+                'Les deux modèles décrivent le même dipôle et ont la même résistance. On passe de l’un à l’autre avec la loi d’Ohm.',
             },
           },
         ],
@@ -1373,19 +1443,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p3_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Pour un générateur $(E_{Th}, R_{Th})$ donné, quel est le signe de la dérivée $\\frac{dP_L}{dR_L}$ lorsque la résistance de charge vérifie $R_L > R_{Th}$ ?',
-              options: [
-                'Strictement négatif : la puissance reçue diminue quand $R_L$ augmente au-delà de $R_{Th}$',
-                'Strictement positif : la puissance reçue continue d’augmenter avec $R_L$',
-                'Toujours nul pour tout $R_L > R_{Th}$',
-                'Cela dépend du signe de $E_{Th}$',
-              ],
+                'Quand la résistance de charge dépasse la résistance interne du générateur et continue d’augmenter, la puissance reçue diminue.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Puisque $\\frac{dP_L}{dR_L} = E_{Th}^2 \\frac{R_{Th} - R_L}{(R_{Th} + R_L)^3}$, dès que $R_L > R_{Th}$, le numérateur $R_{Th} - R_L$ est strictement négatif, donc la puissance $P_L(R_L)$ est strictement décroissante sur $[R_{Th}, +\\infty[$ et tend vers $0$ quand $R_L \\to +\\infty$.',
-              hint: 'Regarde le signe du numérateur $R_{Th} - R_L$ dans l’expression de la dérivée.',
             },
           },
           {
@@ -1407,14 +1471,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'N’oublie jamais le facteur $4$ au dénominateur de $P_{\\max} = \\frac{E_{Th}^2}{4 R_{Th}}$ !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p3_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un dipôle actif a une tension à vide $E_{Th} = 20\\text{ V}$ et une résistance interne $R_{Th} = 5\\,\\Omega$. Quelle est la puissance maximale $P_{\\max}$ qu’il peut transférer à une résistance de charge adaptée ?',
-              options: ['$20\\text{ W}$', '$80\\text{ W}$', '$40\\text{ W}$', '$10\\text{ W}$'],
-              correctAnswerIndex: 0,
+                'Un générateur a une tension à vide de $20\\text{ V}$ et une résistance interne de $5\\,\\Omega$. Il peut fournir au plus une puissance de ___.',
+              options: ['80 W', '40 W', '10 W', '20 W'],
+              correctAnswerIndex: 3,
               explanation:
                 'La puissance maximale est atteinte pour $R_L = R_{Th} = 5\\,\\Omega$ et vaut $P_{\\max} = \\frac{E_{Th}^2}{4 R_{Th}} = \\frac{20^2}{4 \\times 5} = \\frac{400}{20} = 20\\text{ W}$.',
-              hint: 'Applique la formule $P_{\\max} = \\frac{E_{Th}^2}{4 R_{Th}}$.',
             },
           },
           {
@@ -1436,14 +1499,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si une centrale électrique de la CIE fonctionnait à l’adaptation de puissance ($R_L = R_{Th}$), $50\\%$ de la production nationale brûlerait dans les alternateurs et les lignes ! En énergie, on impose toujours $R_{Th} \\ll R_L$.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch2_p3_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un générateur $(E_{Th}, R_{Th} = 2\\,\\Omega)$ alimente une résistance de charge $R_L$. Quelle valeur faut-il donner à $R_L$ pour que le rendement énergétique du transfert soit égal à $\\eta = 80\\%$ ($0{,}8$) ?',
-              options: ['$8\\,\\Omega$', '$2\\,\\Omega$', '$10\\,\\Omega$', '$1{,}6\\,\\Omega$'],
-              correctAnswerIndex: 0,
+                'Un générateur a une résistance interne de $2\\,\\Omega$. Pour un rendement de $80\\%$, la charge doit valoir ___.',
+              options: ['2 Ω', '10 Ω', '1,6 Ω', '8 Ω'],
+              correctAnswerIndex: 3,
               explanation:
                 'On a $\\eta = \\frac{R_L}{R_{Th} + R_L} = 0{,}8 \\implies R_L = 0{,}8 R_{Th} + 0{,}8 R_L \\implies 0{,}2 R_L = 0{,}8 R_{Th} \\implies R_L = 4 R_{Th} = 4 \\times 2 = 8\\,\\Omega$.',
-              hint: 'Résous $\\frac{R_L}{2 + R_L} = 0{,}8$.',
             },
           },
           {
@@ -1507,6 +1569,28 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'En débranchant $R_L$, le reste du circuit est le pont diviseur $(E = 36\\text{ V}, R_1 = 6\\,\\Omega, R_2 = 12\\,\\Omega)$ : $R_{Th} = R_1 \\parallel R_2 = \\frac{6 \\times 12}{6 + 12} = 4\\,\\Omega$ et $E_{Th} = 36 \\times \\frac{12}{6 + 12} = 24\\text{ V}$. La puissance dans $R_L$ est donc maximale pour $R_L = R_{Th} = 4\\,\\Omega$ et vaut $P_{\\max} = \\frac{E_{Th}^2}{4 R_{Th}} = \\frac{24^2}{4 \\times 4} = \\frac{576}{16} = 36\\text{ W}$.',
               hint: 'Trouve d’abord $R_{Th} = R_1 \\parallel R_2$ et $E_{Th} = E \\frac{R_2}{R_1+R_2}$, puis applique $R_L = R_{Th}$ et $P_{\\max} = \\frac{E_{Th}^2}{4 R_{Th}}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : le transfert de puissance',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à sa valeur.',
+              pairs: [
+                { left: 'Charge qui reçoit la puissance maximale', right: '$R_L = R_{Th}$' },
+                { left: 'Puissance maximale', right: '$\\dfrac{E_{Th}^2}{4 R_{Th}}$' },
+                { left: 'Rendement', right: '$\\dfrac{R_L}{R_{Th} + R_L}$' },
+                { left: 'Rendement quand la puissance est maximale', right: '$50\\%$' },
+              ],
+              explanation:
+                'À l’adaptation, la moitié de l’énergie est perdue dans le générateur : la puissance maximale n’est pas le meilleur rendement.',
             },
           },
         ],
@@ -1613,19 +1697,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est parce que $i_L$ ne peut pas s’annuler instantanément ($di_L/dt \\to -\\infty \\implies u_L \\to -\\infty$) que l’ouverture brusque d’un circuit inductif crée une étincelle de surtension (qu’on protège par une diode de roue libre).',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p1_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'À $t = 0$, on ferme l’interrupteur d’un circuit comprenant une source $E = 12\\text{ V}$ en série avec une résistance $R_1 = 4\\,\\Omega$ et l’association parallèle d’une résistance $R_2 = 6\\,\\Omega$ et d’une bobine idéale $L = 0{,}5\\text{ H}$ (initialement sans courant) en série avec un condensateur idéal $C$ dans une troisième branche ouverte. Si le circuit est simplement $E$ en série avec $R_1$, lui-même en série avec $(R_2 \\parallel L)$, que valent le courant dans la bobine $i_L(0^+)$ juste après la fermeture et $i_L(\\infty)$ en régime permanent ?',
-              options: [
-                '$i_L(0^+) = 0\\text{ A}$ et $i_L(\\infty) = 3\\text{ A}$',
-                '$i_L(0^+) = 1{,}2\\text{ A}$ et $i_L(\\infty) = 3\\text{ A}$',
-                '$i_L(0^+) = 0\\text{ A}$ et $i_L(\\infty) = 1{,}2\\text{ A}$',
-                '$i_L(0^+) = 3\\text{ A}$ et $i_L(\\infty) = 0\\text{ A}$',
-              ],
-              correctAnswerIndex: 0,
+                'Le courant dans une bobine peut changer brusquement à la fermeture d’un interrupteur.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Par continuité du courant dans la bobine : $i_L(0^+) = i_L(0^-) = 0\\text{ A}$ (à $t = 0^+$, tout le courant $\\frac{E}{R_1+R_2} = 1{,}2\\text{ A}$ passe dans $R_2$). En régime permanent ($t \\to \\infty$), la bobine idéale devient un fil parfait ($u_L = 0$) qui court-circuite $R_2$ : tout le courant passe alors dans la bobine et vaut $i_L(\\infty) = \\frac{E}{R_1} = \\frac{12}{4} = 3\\text{ A}$.',
-              hint: 'À $t = 0^+$, utilise la continuité $i_L(0^+) = i_L(0^-) = 0$. À $t \\to \\infty$, remplace la bobine idéale par un fil de court-circuit.',
+                'Le courant dans une bobine est toujours continu : $i_L(0^+) = i_L(0^-)$. C’est la tension à ses bornes qui peut sauter.',
             },
           },
           {
@@ -1679,19 +1757,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p1_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un condensateur $C = 50\\,\\mu\\text{F}$ initialement chargé sous $U_0 = 20\\text{ V}$ se décharge à $t = 0$ dans une résistance $R = 1\\,\\text{k}\\Omega$. Au bout de quelle durée $t_1$ la tension à ses bornes est-elle divisée par $e \\approx 2{,}718$ ($u_C(t_1) = U_0 / e \\approx 7{,}36\\text{ V}$), et au bout de quelle durée $t_{1/2}$ est-elle divisée par $2$ ($u_C(t_{1/2}) = 10\\text{ V}$) ?',
-              options: [
-                '$t_1 = 50\\text{ ms}$ et $t_{1/2} = 50 \\ln(2) \\approx 34{,}7\\text{ ms}$',
-                '$t_1 = 50\\text{ ms}$ et $t_{1/2} = 25\\text{ ms}$',
-                '$t_1 = 20\\text{ ms}$ et $t_{1/2} = 20 \\ln(2) \\approx 13{,}9\\text{ ms}$',
-                '$t_1 = 500\\text{ ms}$ et $t_{1/2} = 347\\text{ ms}$',
-              ],
-              correctAnswerIndex: 0,
+                'Un condensateur de $50\\,\\mu\\text{F}$ se décharge dans une résistance de $1\\,\\text{k}\\Omega$. La constante de temps vaut ___.',
+              options: ['20 ms', '50 ms', '500 ms', '5 ms'],
+              correctAnswerIndex: 1,
               explanation:
-                'La constante de temps vaut $\\tau = R C = 10^3 \\times 50 \\times 10^{-6} = 0{,}05\\text{ s} = 50\\text{ ms}$. La tension vaut $U_0 e^{-t/\\tau} = U_0 e^{-1}$ à $t_1 = \\tau = 50\\text{ ms}$, et elle vaut $U_0 / 2$ lorsque $e^{-t_{1/2}/\\tau} = 1/2 \\implies t_{1/2} = \\tau \\ln(2) = 50 \\ln(2) \\approx 34{,}7\\text{ ms}$.',
-              hint: 'Calcule $\\tau = RC$. Pour $U_0/e$, $t_1 = \\tau$ ; pour $U_0/2$, $t_{1/2} = \\tau \\ln(2)$.',
+                '$\\tau = RC = 10^3 \\times 50\\times 10^{-6} = 0{,}05\\text{ s} = 50\\text{ ms}$. Au bout de cette durée, la tension est divisée par $e \\approx 2{,}718$.',
             },
           },
           {
@@ -1781,19 +1853,35 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours ta réponse finale en remplaçant $t = 0$ (tu dois retrouver $y(0^+)$) et $t \\to +\\infty$ (tu dois retrouver $y(\\infty)$) !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p1_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un condensateur $C = 10\\,\\mu\\text{F}$ a une tension initiale $u_C(0^-) = 4\\text{ V}$. À $t = 0$, on le connecte aux bornes d’un générateur de Thévenin $(E_{Th} = 12\\text{ V}, R_{Th} = 5\\,\\text{k}\\Omega)$. Quelle est l’expression exacte de $u_C(t)$ pour $t \\ge 0$ ?',
-              options: [
-                '$u_C(t) = 12 - 8 e^{-20t}\\text{ V}$',
-                '$u_C(t) = 12(1 - e^{-20t})\\text{ V}$',
-                '$u_C(t) = 4 + 12 e^{-20t}\\text{ V}$',
-                '$u_C(t) = 12 - 4 e^{-50t}\\text{ V}$',
-              ],
-              correctAnswerIndex: 0,
+                'Un condensateur déjà chargé à $4\\text{ V}$ est relié à un générateur de $12\\text{ V}$. On a $u_C(t) = 12 + K e^{-t/\\tau}$, où $K$ vaut ___.',
+              options: ['−12 V', '−8 V', '+8 V', '−4 V'],
+              correctAnswerIndex: 1,
               explanation:
-                'Par continuité, $u_C(0^+) = u_C(0^-) = 4\\text{ V}$. En régime permanent, $u_C(\\infty) = E_{Th} = 12\\text{ V}$. La constante de temps vaut $\\tau = R_{Th} C = 5 \\times 10^3 \\times 10^{-5} = 0{,}05\\text{ s}$, soit $1/\\tau = 20\\text{ s}^{-1}$. La formule universelle donne $u_C(t) = 12 + (4 - 12) e^{-20t} = 12 - 8 e^{-20t}\\text{ V}$.',
-              hint: 'Applique $u_C(t) = u_C(\\infty) + [u_C(0^+) - u_C(\\infty)] e^{-t/\\tau}$ avec $u_C(0^+) = 4\\text{ V}$ et $u_C(\\infty) = 12\\text{ V}$.',
+                'La tension du condensateur est continue : $u_C(0) = 12 + K = 4$, donc $K = -8\\text{ V}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les régimes transitoires',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Constante de temps d’un circuit RC', right: '$\\tau = RC$' },
+                { left: 'Constante de temps d’un circuit RL', right: '$\\tau = \\dfrac{L}{R}$' },
+                { left: 'Pulsation propre d’un circuit RLC', right: '$\\omega_0 = \\dfrac{1}{\\sqrt{LC}}$' },
+                { left: 'Résistance critique (RLC série)', right: '$R_c = 2\\sqrt{\\dfrac{L}{C}}$' },
+              ],
+              explanation:
+                'En dessous de $R_c$, le circuit oscille (régime pseudo-périodique) ; au-dessus, il revient à l’équilibre sans osciller.',
             },
           },
         ],
@@ -1852,19 +1940,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'La tension du secteur CIE en Côte d’Ivoire de « $220\\text{ V} - 50\\text{ Hz}$ » désigne la **valeur efficace** $U = 220\\text{ V}$ : l’amplitude crête vaut en réalité $U_m = 220\\sqrt{2} \\approx 311\\text{ V}$ et $\\omega = 100\\pi \\approx 314\\text{ rad/s}$ !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un courant sinusoïdal a pour expression instantanée $i(t) = 4\\sqrt{2} \\cos(100\\pi t - \\pi/6)\\text{ A}$. Que valent sa fréquence $f$, sa valeur efficace $I$ et sa phase à l’origine $\\varphi_i$ ?',
-              options: [
-                '$f = 50\\text{ Hz}$, $I = 4\\text{ A}$ et $\\varphi_i = -\\pi/6\\text{ rad}$',
-                '$f = 100\\text{ Hz}$, $I = 4\\sqrt{2}\\text{ A}$ et $\\varphi_i = -\\pi/6\\text{ rad}$',
-                '$f = 50\\text{ Hz}$, $I = 2\\sqrt{2}\\text{ A}$ et $\\varphi_i = +\\pi/6\\text{ rad}$',
-                '$f = 100\\pi\\text{ Hz}$, $I = 4\\text{ A}$ et $\\varphi_i = -\\pi/6\\text{ rad}$',
-              ],
-              correctAnswerIndex: 0,
+                'Un courant a pour expression $i(t) = 4\\sqrt{2}\\cos(100\\pi t - \\pi/6)$ en ampères. Sa valeur efficace vaut ___.',
+              options: ['5,66 A', '2,83 A', '8 A', '4 A'],
+              correctAnswerIndex: 3,
               explanation:
-                'La pulsation est $\\omega = 2\\pi f = 100\\pi \\implies f = 50\\text{ Hz}$. L’amplitude maximale est $I_m = 4\\sqrt{2}\\text{ A}$, donc la valeur efficace vaut $I = \\frac{I_m}{\\sqrt{2}} = 4\\text{ A}$, et la phase à l’origine est $\\varphi_i = -\\pi/6\\text{ rad}$.',
-              hint: 'Divise $\\omega = 100\\pi$ par $2\\pi$ pour $f$, et divise $I_m = 4\\sqrt{2}$ par $\\sqrt{2}$ pour $I$.',
+                'L’amplitude vaut $4\\sqrt{2}\\text{ A}$. La valeur efficace est l’amplitude divisée par $\\sqrt{2}$, soit $4\\text{ A}$.',
             },
           },
           {
@@ -1920,14 +2002,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'De même pour un circuit parallèle $R \\parallel L \\parallel C$ : les courants efficaces vérifient $I_{\\text{tot}} = \\sqrt{I_R^2 + (I_L - I_C)^2}$.',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p2_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un circuit $RLC$ série en régime sinusoïdal, un voltmètre mesure les valeurs efficaces suivantes aux bornes de chaque composant : $U_R = 60\\text{ V}$, $U_L = 130\\text{ V}$ et $U_C = 50\\text{ V}$. Quelle est la valeur efficace $U$ de la tension totale aux bornes de l’ensemble $RLC$ ?',
-              options: ['$100\\text{ V}$', '$240\\text{ V}$', '$140\\text{ V}$', '$80\\text{ V}$'],
-              correctAnswerIndex: 0,
+                'Dans un circuit RLC série en régime sinusoïdal, la tension efficace totale est la somme $U_R + U_L + U_C$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'D’après le diagramme de Fresnel du circuit $RLC$ série, $U = \\sqrt{U_R^2 + (U_L - U_C)^2} = \\sqrt{60^2 + (130 - 50)^2} = \\sqrt{60^2 + 80^2} = \\sqrt{3600 + 6400} = \\sqrt{10000} = 100\\text{ V}$.',
-              hint: 'Utilise la relation de Pythagore de Fresnel : $U = \\sqrt{U_R^2 + (U_L - U_C)^2}$.',
+                'Les tensions ne sont pas en phase : $U = \\sqrt{U_R^2 + (U_L - U_C)^2}$. Avec $60$, $130$ et $50\\text{ V}$, on trouve $100\\text{ V}$, et non $240\\text{ V}$.',
             },
           },
           {
@@ -1983,14 +2064,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens que la largeur de bande passante $\\Delta \\omega = \\frac{R}{L}$ d’un circuit $RLC$ série ne dépend que de $R$ et de $L$ (pas de $C$) !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p2_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un circuit d’accord d’antenne $RLC$ série résonne à la fréquence $f_0 = 1\\text{ MHz}$ avec un facteur de qualité $Q = 50$. Quelle est la largeur de sa bande passante $\\Delta f$ à $-3\\text{ dB}$ ?',
-              options: ['$20\\text{ kHz}$', '$50\\text{ kHz}$', '$2\\text{ kHz}$', '$200\\text{ kHz}$'],
-              correctAnswerIndex: 0,
+                'Un circuit résonne à $1\\text{ MHz}$ avec un facteur de qualité de $50$. Sa bande passante à $-3\\text{ dB}$ vaut ___.',
+              options: ['50 kHz', '2 kHz', '20 kHz', '200 kHz'],
+              correctAnswerIndex: 2,
               explanation:
                 'On a $Q = \\frac{f_0}{\\Delta f} \\implies \\Delta f = \\frac{f_0}{Q} = \\frac{1000\\text{ kHz}}{50} = 20\\text{ kHz}$.',
-              hint: 'Divise la fréquence de résonance $f_0$ par le facteur de qualité $Q$.',
             },
           },
           {
@@ -2025,6 +2105,28 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'La pulsation de coupure vaut $\\omega_c = \\frac{1}{RC} = \\frac{1}{10^3 \\times 10^{-7}} = 10^4\\text{ rad/s} = 10\\,000\\text{ rad/s}$. À $\\omega = \\omega_c$, $\\underline{H}(j\\omega_c) = \\frac{1}{1 + j}$, dont le module vaut $|\\underline{H}(j\\omega_c)| = \\frac{1}{\\sqrt{1^2 + 1^2}} = \\frac{1}{\\sqrt{2}} \\approx 0{,}707$ ($-3\\text{ dB}$).',
               hint: 'Calcule $\\omega_c = 1/(RC)$ et le module de $\\frac{1}{1 + j}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le régime sinusoïdal',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque dipôle ou grandeur à son expression.',
+              pairs: [
+                { left: 'Impédance d’une bobine', right: '$jL\\omega$' },
+                { left: 'Impédance d’un condensateur', right: '$\\dfrac{1}{jC\\omega}$' },
+                { left: 'Impédance d’une résistance', right: '$R$' },
+                { left: 'Bande passante', right: '$\\Delta f = \\dfrac{f_0}{Q}$' },
+              ],
+              explanation:
+                'La bobine laisse passer les basses fréquences, le condensateur les hautes. À la résonance, leurs effets se compensent et l’intensité est maximale.',
             },
           },
         ],
@@ -2083,14 +2185,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans toute impédance $\\underline{Z} = R + j X$ parcourue par le courant efficace $I$, la puissance active dissipée vaut toujours $P = R I^2$, exactement comme en continu !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p3_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un dipôle alimenté sous une tension sinusoïdale de valeur maximale $U_m = 200\\sqrt{2}\\text{ V}$ est traversé par un courant de valeur maximale $I_m = 5\\sqrt{2}\\text{ A}$ déphasé en retard de $\\varphi = \\pi/3\\text{ rad}$ ($60^\\circ$) par rapport à la tension. Quelle est la puissance active $P$ reçue par ce dipôle ?',
-              options: ['$500\\text{ W}$', '$1000\\text{ W}$', '$866\\text{ W}$', '$250\\text{ W}$'],
-              correctAnswerIndex: 0,
+                'Sous $200\\text{ V}$ efficaces, un dipôle absorbe $5\\text{ A}$ efficaces, avec un déphasage de $60°$. Sa puissance active vaut ___.',
+              options: ['1 000 W', '866 W', '500 W', '250 W'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les valeurs efficaces sont $U = \\frac{U_m}{\\sqrt{2}} = 200\\text{ V}$ et $I = \\frac{I_m}{\\sqrt{2}} = 5\\text{ A}$. La puissance active vaut $P = U I \\cos\\varphi = 200 \\times 5 \\times \\cos(\\pi/3) = 1000 \\times 0{,}5 = 500\\text{ W}$.',
-              hint: 'Passe d’abord aux valeurs efficaces $U = U_m/\\sqrt{2}$ et $I = I_m/\\sqrt{2}$, puis calcule $P = U I \\cos(\\pi/3)$.',
+                '$P = U I \\cos\\varphi = 200 \\times 5 \\times \\cos 60° = 1000 \\times 0{,}5 = 500\\text{ W}$.',
             },
           },
           {
@@ -2125,19 +2226,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un moteur électrique absorbe une puissance active $P = 3\\text{ kW}$ et une puissance réactive inductive $Q = 4\\text{ kvar}$. Que valent sa puissance apparente $S$ et son facteur de puissance $\\cos\\varphi$ ?',
-              options: [
-                '$S = 5\\text{ kVA}$ et $\\cos\\varphi = 0{,}6$',
-                '$S = 7\\text{ kVA}$ et $\\cos\\varphi = 0{,}43$',
-                '$S = 5\\text{ kVA}$ et $\\cos\\varphi = 0{,}8$',
-                '$S = 3{,}5\\text{ kVA}$ et $\\cos\\varphi = 0{,}75$',
-              ],
-              correctAnswerIndex: 0,
+                'Un moteur absorbe $P = 3\\text{ kW}$ et $Q = 4\\text{ kvar}$. Sa puissance apparente vaut ___.',
+              options: ['7 kVA', '5 kVA', '3,5 kVA', '1 kVA'],
+              correctAnswerIndex: 1,
               explanation:
                 'D’après le théorème de Pythagore dans le triangle des puissances : $S = \\sqrt{P^2 + Q^2} = \\sqrt{3^2 + 4^2} = 5\\text{ kVA}$. Le facteur de puissance vaut $\\cos\\varphi = \\frac{P}{S} = \\frac{3}{5} = 0{,}6$.',
-              hint: 'Calcule $S = \\sqrt{P^2 + Q^2}$ puis $\\cos\\varphi = P / S$.',
             },
           },
           {
@@ -2193,19 +2288,13 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne fais JAMAIS $S_{\\text{tot}} = S_1 + S_2$ ni $I_{\\text{tot}} = I_1 + I_2$ lorsque les récepteurs en parallèle ont des facteurs de puissance différents !',
             exercise: {
               id: 'lmd_srit_l1_electrocine_ch3_p3_ex4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Une installation sous $U = 200\\text{ V}$ alimente en parallèle : un four de chauffage purement résistif ($P_1 = 2000\\text{ W}, Q_1 = 0$), un moteur inductif ($P_2 = 4000\\text{ W}, Q_2 = +6000\\text{ var}$) et une batterie de condensateurs ($P_3 = 0, Q_3 = -1500\\text{ var}$). Que valent la puissance apparente totale $S_{\\text{tot}}$ et le courant total $I_{\\text{tot}}$ en ligne ?',
-              options: [
-                '$S_{\\text{tot}} = 7500\\text{ VA}$ et $I_{\\text{tot}} = 37{,}5\\text{ A}$',
-                '$S_{\\text{tot}} = 10\\,500\\text{ VA}$ et $I_{\\text{tot}} = 52{,}5\\text{ A}$',
-                '$S_{\\text{tot}} = 9219\\text{ VA}$ et $I_{\\text{tot}} = 46{,}1\\text{ A}$',
-                '$S_{\\text{tot}} = 6000\\text{ VA}$ et $I_{\\text{tot}} = 30\\text{ A}$',
-              ],
-              correctAnswerIndex: 0,
+                'D’après le théorème de Boucherot, on additionne les puissances apparentes des appareils branchés en parallèle.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Par le théorème de Boucherot : $P_{\\text{tot}} = P_1 + P_2 + P_3 = 2000 + 4000 + 0 = 6000\\text{ W}$ et $Q_{\\text{tot}} = Q_1 + Q_2 + Q_3 = 0 + 6000 - 1500 = +4500\\text{ var}$. On en déduit $S_{\\text{tot}} = \\sqrt{6000^2 + 4500^2} = 7500\\text{ VA}$ (triangle $3-4-5$ fois $1500$), d’où $I_{\\text{tot}} = \\frac{S_{\\text{tot}}}{U} = \\frac{7500}{200} = 37{,}5\\text{ A}$.',
-              hint: 'Additionne les $P_k$ entre eux ($6000\\text{ W}$) et les $Q_k$ algébriquement ($4500\\text{ var}$), puis calcule $S_{\\text{tot}} = \\sqrt{P_{\\text{tot}}^2 + Q_{\\text{tot}}^2}$.',
+                'On additionne séparément les puissances actives $P$ et les puissances réactives $Q$. Ensuite seulement, on calcule $S = \\sqrt{P_{\\text{tot}}^2 + Q_{\\text{tot}}^2}$.',
             },
           },
           {
@@ -2269,6 +2358,28 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'La condition d’adaptation conjuguée impose $\\underline{Z}_L = \\underline{Z}_g^* = 25 - 40j\\,\\Omega$ (les réactances $+40j$ et $-40j$ s’annulent mutuellement). La puissance active maximale transférée vaut alors $P_{\\max} = \\frac{E_g^2}{4 R_g} = \\frac{10^2}{4 \\times 25} = \\frac{100}{100} = 1\\text{ W}$.',
               hint: 'Prends le complexe conjugué de $\\underline{Z}_g$ et calcule $P_{\\max} = \\frac{E_g^2}{4 R_g}$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les puissances en alternatif',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_electrocine_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque puissance à son expression.',
+              pairs: [
+                { left: 'Puissance active (W)', right: '$P = UI\\cos\\varphi$' },
+                { left: 'Puissance réactive (var)', right: '$Q = UI\\sin\\varphi$' },
+                { left: 'Puissance apparente (VA)', right: '$S = UI$' },
+                { left: 'Facteur de puissance', right: '$\\cos\\varphi = \\dfrac{P}{S}$' },
+              ],
+              explanation:
+                'Les trois puissances forment un triangle rectangle : $S^2 = P^2 + Q^2$. Des condensateurs réduisent $Q$ et rapprochent $\\cos\\varphi$ de 1.',
             },
           },
         ],

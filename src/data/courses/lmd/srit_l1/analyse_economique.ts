@@ -95,16 +95,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne confonds pas « besoin illimité en nombre » (de nouveaux besoins apparaissent avec le progrès technique) et « besoin limité en capacité » (boire un 5e verre d’eau apporte moins de satisfaction que le 1er).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p1_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle propriété exprime le fait que l’intensité d’un besoin diminue au fur et à mesure qu’il est satisfait à un instant donné ?',
-              options: [
-                'La satiabilité des besoins',
-                'L’incompressibilité absolue des besoins',
-                'La fongibilité des ressources',
-                'L’inélasticité-prix parfaite',
-              ],
-              correctAnswerIndex: 0,
+                'L’intensité d’un besoin diminue à mesure qu’il est satisfait : c’est la ___ des besoins.',
+              options: ['rareté', 'multiplicité', 'satiabilité', 'complémentarité'],
+              correctAnswerIndex: 2,
               explanation:
                 'La satiabilité (première loi de Gossen) indique que chaque unité supplémentaire consommée réduit l’intensité du manque jusqu’à satiété.',
             },
@@ -180,16 +175,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Regarde toujours QUI achète le bien et POUR QUOI FAIRE avant de cocher « consommation finale » ou « bien de production ».',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p1_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Comment qualifie-t-on la farine achetée par une boulangerie industrielle pour fabriquer du pain destiné à la vente ?',
-              options: [
-                'Un bien de consommation intermédiaire',
-                'Un bien de consommation finale durable',
-                'Un bien de production durable (capital fixe)',
-                'Un bien libre non marchand',
-              ],
-              correctAnswerIndex: 0,
+                'Pour une boulangerie qui fabrique du pain à vendre, la farine est un bien de consommation ___.',
+              options: ['finale', 'durable', 'intermédiaire', 'collective'],
+              correctAnswerIndex: 2,
               explanation:
                 'La farine est transformée et disparaît en tant que telle au cours du cycle de fabrication du pain : c’est une consommation intermédiaire.',
             },
@@ -213,16 +203,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si le prix de l’essence explose, la demande de voitures thermiques baisse : signe négatif $\\Rightarrow$ biens complémentaires.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p1_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Lorsque la hausse du prix du bien B provoque une augmentation de la quantité demandée du bien A ($e_{A/B} > 0$), quelle est la relation économique entre A et B ?',
-              options: [
-                'Les biens A et B sont substituables',
-                'Les biens A et B sont complémentaires',
-                'Les biens A et B sont indépendants',
-                'Les biens A et B sont des biens collectifs purs',
-              ],
-              correctAnswerIndex: 0,
+                'Si la hausse du prix de B fait augmenter la quantité demandée de A, les biens A et B sont complémentaires.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
                 'Les consommateurs reportent leur achat du bien B devenu plus cher vers le bien A qui satisfait le même besoin : A et B sont substituables.',
             },
@@ -253,6 +238,28 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Un bien collectif pur est non-rival (la consommation de l’un ne prive pas l’autre) et non-excluable (impossible d’en interdire l’accès à ceux qui ne paient pas, d’où le phénomène de passager clandestin).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les biens économiques',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque type de bien à sa description.',
+              pairs: [
+                { left: 'Bien libre', right: 'disponible en abondance, sans travail' },
+                { left: 'Bien économique', right: 'rare, il faut le produire' },
+                { left: 'Service', right: 'immatériel, produit et consommé en même temps' },
+                { left: 'Bien collectif pur', right: 'non-rival et non-excluable' },
+              ],
+              explanation:
+                'L’air est un bien libre, un téléphone un bien économique, un transport un service, et l’éclairage public un bien collectif.',
             },
           },
         ],
@@ -329,11 +336,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans la loi de Say, la monnaie n’est qu’un simple « voile » neutre qui sert uniquement à faciliter les échanges.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p2_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel économiste classique est l’auteur de la célèbre « loi des débouchés » selon laquelle toute offre crée sa propre demande ?',
-              options: ['Jean-Baptiste Say', 'David Ricardo', 'Thomas Robert Malthus', 'John Maynard Keynes'],
-              correctAnswerIndex: 0,
+                'La loi des débouchés, « toute offre crée sa propre demande », est de Jean-Baptiste ___.',
+              options: ['Ricardo', 'Malthus', 'Keynes', 'Say'],
+              correctAnswerIndex: 3,
               explanation:
                 'Dans son Traité d’économie politique (1803), Jean-Baptiste Say affirme que la valeur produite génère un pouvoir d’achat égal, excluant toute crise durable de surproduction globale.',
             },
@@ -357,16 +364,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Distingue bien chez Marx le taux d’exploitation ($PL / V$) et le taux de profit ($PL / (C + V)$).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p2_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans l’analyse économique de Karl Marx, comment appelle-t-on la différence entre la valeur créée par la force de travail de l’ouvrier et le salaire qui lui est versé ?',
-              options: [
-                'La plus-value',
-                'L’utilité marginale',
-                'La demande effective',
-                'La rente différentielle',
-              ],
-              correctAnswerIndex: 0,
+                'Chez Karl Marx, l’écart entre la valeur créée par l’ouvrier et son salaire s’appelle la ___.',
+              options: ['rente', 'plus-value', 'demande effective', 'valeur d’usage'],
+              correctAnswerIndex: 1,
               explanation:
                 'La plus-value correspond au surtravail non payé à l’ouvrier et approprié par le détenteur des moyens de production.',
             },
@@ -441,18 +443,35 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'L’étude du tarif d’un abonnement fibre chez un opérateur relève de la microéconomie ; l’étude du taux d’inflation en Côte d’Ivoire relève de la macroéconomie.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p2_ex6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les sujets d’étude suivants, lequel relève spécifiquement de l’analyse macroéconomique ?',
-              options: [
-                'L’évolution du Produit Intérieur Brut (PIB), du taux de chômage national et de l’inflation',
-                'La maximisation du profit d’une boulangerie de quartier en fonction de son coût marginal',
-                'L’arbitrage d’un étudiant entre l’achat d’un cahier et l’achat d’un stylo',
-                'La fixation du prix d’équilibre sur le seul marché local de la tomate à Bouaké',
-              ],
-              correctAnswerIndex: 0,
+                'L’étude du taux de chômage national relève de la microéconomie.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La macroéconomie étudie les grandeurs globales agrégées à l’échelle d’une nation (PIB, niveau général des prix, emploi total).',
+                'Le chômage national est une grandeur globale : il relève de la macroéconomie, comme le PIB ou l’inflation. La microéconomie étudie les choix d’un consommateur ou d’une entreprise.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les courants de pensée',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque économiste à son idée.',
+              pairs: [
+                { left: 'Adam Smith', right: 'la main invisible du marché' },
+                { left: 'David Ricardo', right: 'les avantages comparatifs' },
+                { left: 'Léon Walras', right: 'la valeur fondée sur l’utilité marginale' },
+                { left: 'John Maynard Keynes', right: 'la demande effective et le rôle de l’État' },
+              ],
+              explanation:
+                'Les classiques (Smith, Ricardo) font confiance au marché, les néoclassiques (Walras) raisonnent à la marge, Keynes explique le chômage par une demande insuffisante.',
             },
           },
         ],
@@ -558,18 +577,13 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique : un citoyen étranger qui vit et travaille en Côte d’Ivoire depuis 3 ans fait partie des Ménages résidents ivoiriens !',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p3_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'En comptabilité nationale, sur quel critère distingue-t-on les agents économiques nationaux de ceux rattachés au « Reste du Monde » ?',
-              options: [
-                'Le critère de résidence économique (centre d’intérêt économique sur le territoire depuis au moins un an), indépendamment de la nationalité',
-                'Le critère exclusif de la nationalité inscrite sur le passeport ou des actionnaires majoritaires',
-                'La devise monétaire dans laquelle l’entreprise rédige ses contrats commerciaux',
-                'Le chiffre d’affaires annuel réalisé hors du continent africain',
-              ],
-              correctAnswerIndex: 0,
+                'En comptabilité nationale, une entreprise étrangère installée depuis cinq ans dans un pays fait partie du Reste du Monde.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Est résidente toute unité institutionnelle qui possède un centre d’intérêt économique durable (un an ou plus) sur le territoire économique du pays, quelle que soit sa nationalité.',
+                'Le critère est la résidence, et non la nationalité : une unité qui a un centre d’intérêt économique dans le pays depuis au moins un an est résidente.',
             },
           },
           {
@@ -617,18 +631,13 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Quand un ingénieur SRIT travaille pour une entreprise télécom : son travail est le flux réel (Ménage $\\to$ SNF) et son salaire est le flux monétaire (SNF $\\to$ Ménage).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p3_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lorsqu’un ménage travaille dans une entreprise de télécommunications et perçoit un salaire mensuel en fin de mois, comment qualifie-t-on respectivement la prestation de travail et le versement du salaire ?',
-              options: [
-                'La prestation de travail est un flux réel et le salaire est un flux monétaire en sens inverse',
-                'La prestation de travail et le salaire sont tous deux des flux monétaires unilatéraux',
-                'La prestation de travail est un flux financier et le salaire est un flux physique de consommation intermédiaire',
-                'La prestation de travail est une importation et le salaire est une subvention publique',
-              ],
-              correctAnswerIndex: 0,
+                'Un salarié fournit son travail et reçoit un salaire. Le travail est un flux ___ et le salaire un flux de sens inverse.',
+              options: ['monétaire', 'financier', 'fictif', 'réel'],
+              correctAnswerIndex: 3,
               explanation:
-                'La force de travail fournie par le salarié à l’entreprise est un flux réel, tandis que la rémunération versée par l’entreprise au ménage en contrepartie est un flux monétaire.',
+                'Le travail est un flux réel, le salaire un flux monétaire. Les deux circulent en sens inverse entre le ménage et l’entreprise.',
             },
           },
           {
@@ -650,9 +659,9 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne place jamais les importations $M$ du côté des emplois ! Les importations sont une RESSOURCE pour l’économie nationale ($Y + M$) et viennent en soustraction dans le calcul du PIB.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c1_p3_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie ouverte, on donne : $C = 500$, $I = 200$, $G = 150$, $X = 120$ et $M = 170$. Quelle est la valeur de la production nationale $Y$ (PIB) selon l’équilibre emplois-ressources ?',
+                'Avec $C = 500$, $I = 200$, $G = 150$, $X = 120$ et $M = 170$, l’équilibre $Y + M = C + I + G + X$ donne $Y =$ ___.',
               options: ['800', '1 140', '970', '850'],
               correctAnswerIndex: 0,
               explanation:
@@ -690,6 +699,28 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'L’épargne ($S$), les impôts ($T$) et les achats à l’étranger ($M$) sont des portions du revenu national qui ne sont pas immédiatement dépensées auprès des producteurs nationaux : ce sont les fuites du circuit, compensées à l’équilibre par les injections ($I + G + X$).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les secteurs institutionnels',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c1_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque secteur à sa fonction principale.',
+              pairs: [
+                { left: 'Ménages', right: 'consommer' },
+                { left: 'Sociétés non financières', right: 'produire des biens et services marchands' },
+                { left: 'Sociétés financières', right: 'collecter l’épargne et accorder des crédits' },
+                { left: 'Administrations publiques', right: 'fournir des services non marchands et redistribuer' },
+              ],
+              explanation:
+                'On ajoute les ISBLSM (associations, ONG, syndicats) et le Reste du Monde, qui regroupe les relations avec les non-résidents.',
             },
           },
         ],
@@ -768,18 +799,13 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens bien cette inversion entre Néoclassiques ($S(i)$ d’abord, $C$ résiduel) et Keynes ($C(Y_d)$ d’abord, $S$ résiduel).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p1_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle différence fondamentale oppose l’analyse keynésienne et l’analyse néoclassique concernant le partage du revenu disponible entre consommation et épargne ?',
-              options: [
-                'Pour Keynes, la consommation dépend du revenu disponible et l’épargne est un résidu, tandis que pour les néoclassiques l’épargne dépend du taux d’intérêt et la consommation est résiduelle',
-                'Pour Keynes, l’épargne dépend uniquement du taux d’intérêt directeur de la Banque Centrale et est toujours supérieure à la consommation',
-                'Pour les néoclassiques, le taux d’intérêt n’a aucun impact sur l’arbitrage intertemporel des ménages entre consommation présente et future',
-                'Pour Keynes comme pour les néoclassiques, le revenu disponible est intégralement épargné par les ménages à court terme',
-              ],
-              correctAnswerIndex: 0,
+                'Pour Keynes, l’épargne dépend d’abord du taux d’intérêt.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Chez les néoclassiques, le taux d’intérêt rémunère la renonciation à la consommation présente (arbitrage intertemporel) ; chez Keynes, c’est le niveau du revenu courant $Y_d$ qui détermine la consommation.',
+                'C’est la thèse néoclassique. Pour Keynes, la consommation dépend du revenu disponible, et l’épargne est ce qui reste.',
             },
           },
           {
@@ -834,18 +860,13 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un ménage désépargne ($C > Y_d$, donc $S < 0$), alors sa $\\text{PMC} > 1$ et sa $\\text{PMS} < 0$, mais la somme $\\text{PMC} + \\text{PMS}$ reste égale à $1$ !',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p1_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un ménage dispose d’un revenu disponible $Y_d = 500\\,000\\text{ FCFA}$ et suit la fonction de consommation $C = 50\\,000 + 0{,}70 Y_d$. Quelles sont respectivement sa propension marginale à consommer ($\\text{PmC}$) et sa propension moyenne à consommer ($\\text{PMC}$) ?',
-              options: [
-                '$\\text{PmC} = 0{,}70$ et $\\text{PMC} = 0{,}80$',
-                '$\\text{PmC} = 0{,}80$ et $\\text{PMC} = 0{,}70$',
-                '$\\text{PmC} = 0{,}70$ et $\\text{PMC} = 0{,}70$',
-                '$\\text{PmC} = 0{,}30$ et $\\text{PMC} = 0{,}20$',
-              ],
-              correctAnswerIndex: 0,
+                'Un ménage gagne $500\\,000$ F et consomme $C = 50\\,000 + 0{,}70\\,Y_d$. Sa propension moyenne à consommer vaut ___.',
+              options: ['0,70', '0,30', '0,80', '0,20'],
+              correctAnswerIndex: 2,
               explanation:
-                'La propension marginale est la pente $c = 0{,}70$. La consommation totale vaut $C = 50\\,000 + 0{,}70 \\times 500\\,000 = 400\\,000\\text{ FCFA}$, d’où $\\text{PMC} = \\frac{400\\,000}{500\\,000} = 0{,}80$.',
+                '$C = 50\\,000 + 0{,}70 \\times 500\\,000 = 400\\,000$ F. La propension moyenne vaut $\\frac{400\\,000}{500\\,000} = 0{,}80$. Le nombre $0{,}70$ est la propension marginale.',
             },
           },
           {
@@ -899,9 +920,9 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour trouver rapidement le seuil de rupture, divise la consommation incompressible $C_0$ par la propension marginale à épargner $s = 1 - c$.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p1_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Soit la fonction de consommation $C = 120 + 0{,}80 Y_d$. Quelle est la valeur du revenu disponible correspondant au seuil de rupture (seuil d’épargne nulle) ?',
+                'Soit $C = 120 + 0{,}80\\,Y_d$. L’épargne est nulle quand le revenu disponible vaut ___.',
               options: ['600', '150', '96', '1 200'],
               correctAnswerIndex: 0,
               explanation:
@@ -964,6 +985,28 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
                 'Franco Modigliani (Prix Nobel 1985) explique le comportement d’épargne par la volonté de stabiliser le niveau de consommation sur l’ensemble des étapes de la vie (jeunesse : désépargne/emprunt ; maturité active : épargne ; vieillesse/retraite : désépargne).',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la consommation et l’épargne',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque notion à son expression ou à son auteur.',
+              pairs: [
+                { left: 'Propension marginale à consommer', right: '$\\dfrac{\\Delta C}{\\Delta Y_d}$' },
+                { left: 'Propension moyenne à consommer', right: '$\\dfrac{C}{Y_d}$' },
+                { left: 'Effet de cliquet', right: 'Duesenberry' },
+                { left: 'Cycle de vie', right: 'Modigliani' },
+              ],
+              explanation:
+                'La propension marginale est la pente de la fonction de consommation. Le revenu permanent, lui, est une théorie de Milton Friedman.',
+            },
+          },
         ],
       }),
 
@@ -1016,11 +1059,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un poste augmente en valeur absolue (ex: de $100$ à $110$) mais moins vite que la consommation totale (qui passe de $500$ à $600$), son coefficient budgétaire DIMINUE (de $20\\%$ à $18{,}3\\%$).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Un ménage perçoit un revenu disponible de $400\\,000\\text{ FCFA}$, épargne $80\\,000\\text{ FCFA}$ et dépense $32\\,000\\text{ FCFA}$ en services de télécommunications (Internet et mobile). Quel est le coefficient budgétaire du poste télécommunications ?',
-              options: ['10 %', '8 %', '40 %', '25 %'],
-              correctAnswerIndex: 0,
+                'Un ménage gagne $400\\,000$ F, épargne $80\\,000$ F et dépense $32\\,000$ F en télécommunications. Le coefficient budgétaire de ce poste vaut ___.',
+              options: ['8 %', '40 %', '25 %', '10 %'],
+              correctAnswerIndex: 3,
               explanation:
                 'La dépense totale de consommation vaut $C = Y_d - S = 400\\,000 - 80\\,000 = 320\\,000\\text{ FCFA}$. Le coefficient budgétaire du poste télécoms est donc $CB = \\frac{32\\,000}{320\\,000} \\times 100 = 10\\%$.',
             },
@@ -1044,15 +1087,10 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Fais attention au signe dans les calculs : si le prix baisse de $10\\%$ ($-10\\%$) et que la quantité demandée augmente de $25\\%$ ($+25\\%$), alors $e_p = \\frac{+25\\%}{-10\\%} = -2{,}5$.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p2_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Lorsque le tarif d’un forfait Internet mobile baisse de $10\\%$, le nombre d’abonnés demandeurs augmente de $20\\%$. Quelle est la valeur de l’élasticité-prix de la demande et comment qualifie-t-on cette demande ?',
-              options: [
-                '$e_p = -2$ : la demande est élastique au prix',
-                '$e_p = -0{,}5$ : la demande est inélastique (rigide) au prix',
-                '$e_p = +2$ : il s’agit d’un bien de Giffen',
-                '$e_p = 0$ : la demande est parfaitement rigide',
-              ],
+                'Le prix d’un forfait baisse de $10\\%$ et le nombre d’abonnés augmente de $20\\%$. L’élasticité-prix de la demande vaut ___.',
+              options: ['$-2$', '$-0{,}5$', '$+2$', '$-10$'],
               correctAnswerIndex: 0,
               explanation:
                 '$e_p = \\frac{+20\\%}{-10\\%} = -2$. Comme $|e_p| = 2 > 1$, la quantité demandée réagit fortement à la baisse du tarif : la demande est élastique.',
@@ -1072,18 +1110,13 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un bien de Giffen est nécessairement un bien inférieur ($e_R < 0$), mais tous les biens inférieurs ne sont pas des biens de Giffen !',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p2_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Comment qualifie-t-on un bien économique dont l’élasticité-revenu de la demande est négative ($e_R < 0$) ?',
-              options: [
-                'Un bien inférieur',
-                'Un bien normal de première nécessité',
-                'Un bien supérieur (ou de luxe)',
-                'Un bien libre non économique',
-              ],
-              correctAnswerIndex: 0,
+                'Un bien dont l’élasticité-revenu est négative est un bien de luxe.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Lorsque $e_R < 0$, une hausse du revenu entraîne une baisse de la consommation du bien, car les ménages l’abandonnent au profit de substituts de qualité supérieure : c’est la définition d’un bien inférieur.',
+                'Une élasticité-revenu négative est la marque d’un bien inférieur : quand le revenu monte, on en achète moins. Pour un bien de luxe, elle est supérieure à 1.',
             },
           },
           {
@@ -1185,6 +1218,28 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
                 'Avec $e_R = +0{,}4 > 0$, une hausse de $10\\%$ du revenu fait croître la demande de $0{,}4 \\times 10\\% = +4\\%$ (la dépense absolue augmente). Mais comme $+4\\% < +10\\%$, la part de ce bien dans le budget total (son coefficient budgétaire) diminue.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les élasticités',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque valeur de l’élasticité-revenu $e_R$, ou loi, à sa conclusion.',
+              pairs: [
+                { left: '$e_R < 0$', right: 'bien inférieur' },
+                { left: '$0 < e_R < 1$', right: 'bien normal de première nécessité' },
+                { left: '$e_R > 1$', right: 'bien supérieur ou de luxe' },
+                { left: 'Première loi d’Engel', right: 'la part de l’alimentation baisse quand le revenu monte' },
+              ],
+              explanation:
+                'Une part qui baisse ne veut pas dire une dépense qui baisse : la dépense alimentaire augmente, mais moins vite que le revenu.',
+            },
+          },
         ],
       }),
 
@@ -1243,18 +1298,13 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège fréquent : acheter des actions déjà existantes en Bourse est un placement financier (transfert de propriété) et non un investissement productif (FBCF).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p3_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Laquelle des opérations suivantes est comptabilisée dans la Formation Brute de Capital Fixe (FBCF) par la comptabilité nationale ?',
-              options: [
-                'L’acquisition de nouveaux serveurs informatiques et de licences logicielles pluriannuelles par une entreprise de télécoms, ainsi que l’achat d’un logement neuf par un ménage',
-                'L’achat d’un réfrigérateur et d’un téléviseur par un ménage pour son usage domestique',
-                'Le paiement de la facture mensuelle d’électricité d’une usine textile',
-                'L’achat en Bourse d’actions existantes par un épargnant particulier',
-              ],
-              correctAnswerIndex: 0,
+                'L’achat d’actions en Bourse est compté dans la formation brute de capital fixe (FBCF).',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La FBCF regroupe les acquisitions d’actifs fixes durables (matériels et immatériels comme les logiciels/R&D) par les producteurs, ainsi que l’acquisition de logements par les ménages.',
+                'Acheter des actions est un placement financier : aucun équipement nouveau n’est créé. La FBCF compte les achats de biens durables de production et les logements neufs.',
             },
           },
           {
@@ -1371,16 +1421,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Vérifie toujours ton calcul : si $c = 0{,}75$, alors $s = 0{,}25$ et $k = \\frac{1}{0{,}25} = 4$. Si $c = 0{,}80$, alors $s = 0{,}20$ et $k = \\frac{1}{0{,}20} = 5$.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p3_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie fermée où la propension marginale à consommer est $c = 0{,}75$, quel est l’accroissement total du revenu national $\\Delta Y$ provoqué par une hausse autonome de l’investissement $\\Delta I = 40\\text{ milliards}$ ?',
-              options: [
-                '160 milliards',
-                '30 milliards',
-                '53,33 milliards',
-                '40 milliards',
-              ],
-              correctAnswerIndex: 0,
+                'Avec une propension marginale à consommer de $0{,}75$, une hausse de l’investissement de $40$ milliards fait augmenter le revenu de ___ milliards.',
+              options: ['30', '53,33', '40', '160'],
+              correctAnswerIndex: 3,
               explanation:
                 'Le multiplicateur vaut $k = \\frac{1}{1 - c} = \\frac{1}{1 - 0{,}75} = \\frac{1}{0{,}25} = 4$. L’augmentation totale du revenu national est donc $\\Delta Y = k \\times \\Delta I = 4 \\times 40 = 160\\text{ milliards}$.',
             },
@@ -1404,9 +1449,9 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si $c = 0{,}80$ ($s = 0{,}20$) et la propension marginale à importer vaut $m = 0{,}30$, le multiplicateur chute de $k = \\frac{1}{0{,}20} = 5$ (économie fermée) à $k_{\\text{ouvert}} = \\frac{1}{0{,}20 + 0{,}30} = \\frac{1}{0{,}50} = 2$ (économie ouverte) !',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c2_p3_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans une économie ouverte où la propension marginale à consommer est $c = 0{,}80$ et la propension marginale à importer est $m = 0{,}20$ (sans impôt proportionnel), quelle est la valeur du multiplicateur d’investissement $k_{\\text{ouvert}} = \\frac{1}{1 - c + m}$ ?',
+                'Avec $c = 0{,}80$ et $m = 0{,}20$, le multiplicateur en économie ouverte, $\\frac{1}{1 - c + m}$, vaut ___.',
               options: ['2,5', '5', '1,25', '10'],
               correctAnswerIndex: 0,
               explanation:
@@ -1439,6 +1484,28 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'En économie keynésienne de sous-emploi, vouloir épargner davantage au détriment de la consommation contracte les débouchés des entreprises, abaisse le multiplicateur $k = 1/s$ et provoque une récession qui réduit le revenu global.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : l’investissement',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque type d’investissement ou mécanisme à son but ou à son effet.',
+              pairs: [
+                { left: 'Investissement de remplacement', right: 'garder la même capacité de production' },
+                { left: 'Investissement de capacité', right: 'produire davantage' },
+                { left: 'Investissement de productivité', right: 'baisser le coût de chaque unité' },
+                { left: 'Multiplicateur keynésien', right: 'le revenu augmente plus que l’investissement' },
+              ],
+              explanation:
+                'Remplacer, agrandir, moderniser : un même achat peut servir plusieurs buts. Le multiplicateur vaut $\\frac{1}{1 - c}$ en économie fermée.',
             },
           },
         ],
@@ -1508,16 +1575,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Quand tu consultes l’étiquette de prix d’un ordinateur en FCFA sans encore l’acheter, la monnaie joue son rôle d’**unité de compte**. Quand tu paies à la caisse, elle joue son rôle d’**intermédiaire des échanges**.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p1_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle fonction de la monnaie permet de transférer du pouvoir d’achat dans le temps en dissociant le moment où un agent perçoit son revenu et le moment où il le dépense ?',
-              options: [
-                'La fonction de réserve de valeur',
-                'La fonction pure d’unité de compte',
-                'La double coïncidence obligatoire du troc',
-                'La fonction de consommation intermédiaire',
-              ],
-              correctAnswerIndex: 0,
+                'La fonction qui permet de garder du pouvoir d’achat pour plus tard est la fonction de ___.',
+              options: ['unité de compte', 'réserve de valeur', 'moyen d’échange'],
+              correctAnswerIndex: 1,
               explanation:
                 'En tant que réserve de valeur, la monnaie est un actif liquide qui conserve le pouvoir d’achat entre le présent et le futur (pont entre le présent et l’avenir selon Keynes).',
             },
@@ -1564,18 +1626,13 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si un QCM te demande : « Le chèque est-il une monnaie ? », la réponse est toujours NON (c’est un instrument de mobilisation de la monnaie scripturale).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p1_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la nature économique exacte d’une carte bancaire, d’un chèque ou d’un ordre de virement ?',
-              options: [
-                'Ce ne sont pas des monnaies en eux-mêmes, mais des instruments permettant de faire circuler la monnaie scripturale',
-                'Ce sont les trois composantes principales de la monnaie fiduciaire émise par la Banque Centrale',
-                'Ce sont des monnaies marchandises dotées d’une valeur intrinsèque égale à leur plafond de paiement',
-                'Ce sont des titres de propriété du capital social des Sociétés Non Financières',
-              ],
-              correctAnswerIndex: 0,
+                'Une carte bancaire est une monnaie scripturale.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La monnaie scripturale est la somme inscrite au crédit du compte à vue. Le chèque, la carte bancaire et le virement ne sont que les véhicules techniques qui ordonnent le transfert de cette écriture d’un compte à un autre.',
+                'La carte n’est qu’un instrument, comme le chèque ou le virement. La monnaie scripturale est la somme inscrite sur le compte à vue.',
             },
           },
           {
@@ -1620,16 +1677,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un compte courant (dépôt à vue) est dans $M_1$ ; un livret d’épargne bancaire est dans $M_2 - M_1$ (quasi-monnaie) ; tous les éléments de $M_1$ appartiennent aussi à $M_2$ et à $M_3$.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p1_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Que contient exactement l’agrégat monétaire $M_1$ (disponibilités monétaires au sens strict) ?',
-              options: [
-                'Les billets et pièces en circulation (monnaie fiduciaire) ainsi que les dépôts à vue (monnaie scripturale)',
-                'Uniquement les comptes sur livret d’épargne et les dépôts à terme de plus de deux ans',
-                'Les actions cotées à la BRVM et les obligations d’État à dix ans',
-                'Uniquement l’or détenu dans les réserves internationales de la Banque Centrale',
-              ],
-              correctAnswerIndex: 0,
+                'Les billets, les pièces et les dépôts à vue forment ensemble l’agrégat ___.',
+              options: ['$M_2$', '$M_1$', '$M_3$', '$M_0$'],
+              correctAnswerIndex: 1,
               explanation:
                 '$M_1$ regroupe les moyens de paiement immédiatement utilisables sans transformation préalable : la monnaie fiduciaire (billets et pièces) et la monnaie scripturale (soldes créditeurs des comptes à vue).',
             },
@@ -1695,6 +1747,28 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
                 'La BCEAO est l’institut d’émission commun aux huit États membres de l’UEMOA ; elle seule a le pouvoir d’émettre la monnaie fiduciaire ayant cours légal.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la monnaie',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque forme de monnaie ou institution à sa description.',
+              pairs: [
+                { left: 'Monnaie marchandise', right: 'sel, cauris, bétail' },
+                { left: 'Monnaie fiduciaire', right: 'billets et pièces' },
+                { left: 'Monnaie scripturale', right: 'sommes inscrites sur les comptes à vue' },
+                { left: 'BCEAO', right: 'émet les billets et pièces en franc CFA de l’UEMOA' },
+              ],
+              explanation:
+                'La monnaie s’est peu à peu dématérialisée. « Fiduciaire » vient du latin *fiducia*, la confiance.',
+            },
+          },
         ],
       }),
 
@@ -1743,15 +1817,10 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention : lorsqu’un épargnant prête directement son argent déjà existant à un ami ou achète une obligation sur le marché financier, il y a simple transfert d’épargne préexistante SANS création monétaire.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p2_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Que signifie l’adage fondamental de la théorie monétaire « Les crédits font les dépôts » ?',
-              options: [
-                'Lorsqu’une banque commerciale accorde un prêt, elle crédite le compte à vue de l’emprunteur et crée ainsi ex nihilo une nouvelle monnaie scripturale',
-                'Une banque ne peut prêter que le montant exact des billets de banque préalablement déposés dans ses coffres par les épargnants',
-                'Le remboursement d’un crédit bancaire arrivé à échéance augmente la masse monétaire en circulation',
-                'Seuls les ménages ont le pouvoir juridique de créer de la monnaie fiduciaire lorsqu’ils signent un chèque',
-              ],
+                'Quand une banque accorde un crédit, elle crée de la monnaie scripturale.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'En créditant le compte à vue de son client lors de l’octroi d’un prêt, la banque commerciale augmente directement le stock de dépôts à vue (monnaie scripturale) de l’économie.',
@@ -1832,16 +1901,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Teste rapidement avec $b = 0{,}5$ et $r = 0{,}2$ : le dénominateur vaut $0{,}5 + 0{,}2 - (0{,}5 \\times 0{,}2) = 0{,}7 - 0{,}1 = 0{,}6$, donc $k_m = \\frac{1}{0{,}6} \\approx 1{,}67$.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p2_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans un système bancaire où le coefficient de fuite en billets est $b = 0{,}50$ ($50\\%$) et le taux de réserves obligatoires est $r = 0{,}20$ ($20\\%$), quelle est la valeur exacte du multiplicateur de crédit $k_m = \\frac{1}{b + r - b\\cdot r}$ ?',
-              options: [
-                '$\\frac{1}{0{,}60} \\approx 1{,}67$',
-                '$\\frac{1}{0{,}20} = 5{,}00$',
-                '$\\frac{1}{0{,}80} = 1{,}25$',
-                '$\\frac{1}{0{,}10} = 10{,}00$',
-              ],
-              correctAnswerIndex: 0,
+                'Avec $b = 0{,}50$ et $r = 0{,}20$, le multiplicateur de crédit $\\frac{1}{b + r - b \\cdot r}$ vaut environ ___.',
+              options: ['5,00', '1,25', '10,00', '1,67'],
+              correctAnswerIndex: 3,
               explanation:
                 'On calcule le coefficient total de fuite en monnaie centrale : $b + r - b\\cdot r = 0{,}50 + 0{,}20 - (0{,}50 \\times 0{,}20) = 0{,}70 - 0{,}10 = 0{,}60$. D’où $k_m = \\frac{1}{0{,}60} \\approx 1{,}67$.',
             },
@@ -1860,16 +1924,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si la BCEAO veut freiner une surchauffe inflationniste, elle AUGMENTE ses taux directeurs et/ou le taux de réserves obligatoires $r$.',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p2_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle mesure de politique monétaire la Banque Centrale doit-elle adopter si elle souhaite freiner la création monétaire des banques commerciales pour lutter contre l’inflation ?',
-              options: [
-                'Augmenter ses taux d’intérêt directeurs et relever le coefficient de réserves obligatoires $r$',
-                'Abaisser à zéro le taux de réserves obligatoires $r$ et baisser ses taux directeurs',
-                'Injecter massivement des liquidités gratuites sur le marché interbancaire',
-                'Supprimer toute limite de refinancement pour les banques de second rang',
-              ],
-              correctAnswerIndex: 0,
+                'Pour freiner la création monétaire, la Banque Centrale doit ___ ses taux directeurs.',
+              options: ['baisser', 'supprimer', 'augmenter'],
+              correctAnswerIndex: 2,
               explanation:
                 'Une hausse du taux de réserves obligatoires $r$ réduit le multiplicateur de crédit $k_m$, et une hausse des taux directeurs augmente le coût du refinancement bancaire, ce qui freine la demande et l’octroi de nouveaux crédits.',
             },
@@ -1900,6 +1959,28 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'L’approche du diviseur (monnaie endogène) inverse la causalité temporelle : les banques commerciales répondent d’abord à la demande de crédit des agents économiques, puis se procurent la monnaie centrale nécessaire $(b + r - br)\\Delta C_r$ auprès de la Banque Centrale au taux directeur en vigueur.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la création monétaire',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque élément à son rôle.',
+              pairs: [
+                { left: 'Crédits accordés par les banques', right: 'créent de la monnaie' },
+                { left: 'Remboursement d’un crédit', right: 'détruit de la monnaie' },
+                { left: 'Retraits de billets', right: 'fuite qui limite la création' },
+                { left: 'Réserves obligatoires', right: 'somme bloquée à la Banque Centrale' },
+              ],
+              explanation:
+                'Les deux fuites, billets et réserves, obligent les banques à trouver de la monnaie centrale : c’est ce qui limite leurs crédits.',
             },
           },
         ],
@@ -1960,16 +2041,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour les Administrations Publiques (APU) dont la production est non marchande (gratuite ou quasi gratuite), la production est conventionnellement évaluée par la somme de leurs coûts de production (salaires des fonctionnaires + CI + amortissements).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p3_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une entreprise de services numériques réalise un chiffre d’affaires (production) de $800\\text{ millions de FCFA}$. Pour cela, elle a payé $250\\text{ millions}$ de consommations intermédiaires (électricité, bande passante, fournitures) et $300\\text{ millions}$ de salaires à ses ingénieurs. Quelle est sa Valeur Ajoutée ($\\text{VA}$) ?',
-              options: [
-                '550 millions de FCFA',
-                '250 millions de FCFA',
-                '800 millions de FCFA',
-                '500 millions de FCFA',
-              ],
-              correctAnswerIndex: 0,
+                'Une entreprise produit pour $800$ millions, avec $250$ millions de consommations intermédiaires et $300$ millions de salaires. Sa valeur ajoutée vaut ___ millions.',
+              options: ['250', '800', '500', '550'],
+              correctAnswerIndex: 3,
               explanation:
                 '$\\text{VA} = \\text{Production} - \\text{Consommations Intermédiaires} = 800 - 250 = 550\\text{ millions de FCFA}$. Attention au piège : les salaires ($300\\text{ millions}$) ne sont PAS une consommation intermédiaire, mais une répartition de la Valeur Ajoutée !',
             },
@@ -2049,15 +2125,10 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Retiens les synonymes d’examen : **PIB nominal** = PIB en valeur = PIB aux prix courants ; **PIB réel** = PIB en volume = PIB aux prix constants (déflaté de l’inflation).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p3_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Entre l’année de base $0$ (indice des prix $= 100$) et l’année $1$ (indice des prix $= 125$, soit $25\\%$ d’inflation cumulée), le PIB nominal d’un pays est passé de $1\\,000$ à $1\\,500$. Quelle est la valeur du PIB réel de l’année $1$ (aux prix de l’année $0$) et quel est le taux de croissance économique réel ?',
-              options: [
-                '$\\text{PIB réel}_1 = 1\\,200$, soit une croissance économique réelle de $+20\\%$',
-                '$\\text{PIB réel}_1 = 1\\,500$, soit une croissance économique réelle de $+50\\%$',
-                '$\\text{PIB réel}_1 = 1\\,000$, soit une croissance économique réelle de $0\\%$',
-                '$\\text{PIB réel}_1 = 1\\,875$, soit une croissance économique réelle de $+87{,}5\\%$',
-              ],
+                'Le PIB nominal vaut $1\\,500$ et l’indice des prix $125$ (base $100$). Le PIB réel vaut ___.',
+              options: ['1 200', '1 500', '1 000', '1 875'],
               correctAnswerIndex: 0,
               explanation:
                 'On déflate le PIB nominal de l’année 1 : $\\text{PIB réel}_1 = \\frac{1\\,500}{125} \\times 100 = 1\\,200$. Comparé au PIB de l’année de base ($1\\,000$), le taux de croissance réel est $\\frac{1\\,200 - 1\\,000}{1\\,000} \\times 100 = +20\\%$ (et non $+50\\%$ qui était la croissance nominale gonflée par l’inflation).',
@@ -2082,18 +2153,13 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne tombe jamais dans le piège entre désinflation et déflation : si l’inflation passe de $5\\%$ à $2\\%$, c’est de la **désinflation** (les prix ont encore augmenté de $2\\%$).',
             exercise: {
               id: 'lmd_srit_l1_anaeco_c3_p3_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un pays, le taux d’inflation annuel est passé de $+5{,}2\\%$ en 2023 à $+3{,}5\\%$ en 2024, puis à $+2{,}1\\%$ en 2025. Comment qualifie-t-on précisément cette évolution économique ?',
-              options: [
-                'Une désinflation (ralentissement du rythme de la hausse des prix)',
-                'Une déflation (baisse généralisée du niveau des prix)',
-                'Une hyperinflation galopante',
-                'Une stagflation monétaire pure',
-              ],
-              correctAnswerIndex: 0,
+                'Quand l’inflation passe de $5{,}2\\%$ à $2{,}1\\%$, les prix baissent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Tant que le taux de variation des prix reste positif ($+5{,}2\\% \\to +3{,}5\\% \\to +2{,}1\\%$), le niveau général des prix continue de monter, mais de moins en moins vite : c’est la définition exacte de la désinflation.',
+                'Les prix continuent de monter, mais moins vite : c’est une désinflation. Une baisse générale des prix s’appelle une déflation.',
             },
           },
           {
@@ -2122,6 +2188,28 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               correctAnswerIndex: 0,
               explanation:
                 'Conçu à partir des travaux d’Amartya Sen, l’IDH (de $0$ à $1$) évalue le développement humain à travers la santé (espérance de vie), le savoir (années de scolarisation) et le niveau de vie matériel (RNB par habitant en parité de pouvoir d’achat).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les grands agrégats',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_anaeco_c3_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque agrégat à son calcul ou à son contenu.',
+              pairs: [
+                { left: 'Valeur ajoutée', right: 'production − consommations intermédiaires' },
+                { left: 'PIB réel', right: 'PIB nominal corrigé de la hausse des prix' },
+                { left: 'RNB', right: 'PIB + revenus reçus − revenus versés à l’étranger' },
+                { left: 'IDH', right: 'santé, éducation et niveau de vie' },
+              ],
+              explanation:
+                'Le PIB suit le territoire, le RNB suit les résidents. L’IDH complète le PIB, qui ne mesure pas tout le bien-être.',
             },
           },
         ],

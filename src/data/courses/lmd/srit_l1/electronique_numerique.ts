@@ -140,19 +140,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Mémorise les puissances négatives de 2 : $2^{-1}=0{,}5$ ; $2^{-2}=0{,}25$ ; $2^{-3}=0{,}125$ ; $2^{-4}=0{,}0625$. Elles permettent de convertir mentalement la plupart des sujets d’examen !',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p1_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’écriture binaire exacte du nombre décimal fractionnaire $0{,}6875_{10}$ ?',
-              options: [
-                '$0{,}1011_2$',
-                '$0{,}1101_2$',
-                '$0{,}1001_2$',
-                '$0{,}1110_2$',
-              ],
+                'L’écriture binaire exacte de $0{,}6875$ est ___.',
+              options: ['$0{,}1011_2$', '$0{,}1101_2$', '$0{,}1001_2$', '$0{,}1110_2$'],
               correctAnswerIndex: 0,
               explanation:
                 '$0{,}6875 \\times 2 = 1{,}375 \\implies a_{-1}=1$ ; $0{,}375 \\times 2 = 0{,}75 \\implies a_{-2}=0$ ; $0{,}75 \\times 2 = 1{,}5 \\implies a_{-3}=1$ ; $0{,}5 \\times 2 = 1{,}0 \\implies a_{-4}=1$. En lisant de haut en bas : $0{,}1011_2$ (ou $0{,}5 + 0{,}125 + 0{,}0625 = 0{,}6875$).',
-              hint: 'Décompose $0{,}6875 = 0{,}5 + 0{,}1875 = 0{,}5 + 0{,}125 + 0{,}0625$.',
             },
           },
           {
@@ -208,19 +202,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dès que tu vois un retour à une partie fractionnaire déjà rencontrée lors des multiplications par $2$, arrête-toi et encadre la période qui se répète à l’infini.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p1_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Parmi les nombres décimaux suivants, lequel possède une représentation binaire périodique INFINIE ?',
-              options: [
-                '$0{,}2_{10}$',
-                '$0{,}75_{10}$',
-                '$0{,}375_{10}$',
-                '$0{,}0625_{10}$',
-              ],
+                'Le nombre décimal $0{,}2$ n’a pas d’écriture binaire finie.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 '$0{,}2_{10} = 1/5$ dont le dénominateur contient le facteur premier $5 \\ne 2$ : ses multiplications par $2$ donnent $0{,}4 \\to 0{,}8 \\to 1{,}6 \\to 1{,}2 \\to 0{,}4\\dots$, soit $0{,}\\overline{0011}_2$ infini périodique. Les trois autres valent $3/4$, $3/8$ et $1/16$.',
-              hint: 'Écris chaque nombre sous forme de fraction irréductible $p/q$ et regarde si $q$ est une puissance de $2$.',
             },
           },
           {
@@ -242,19 +230,35 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En QCM, teste directement la condition $b > \\max(a_i)$ puis le chiffre des unités (modulo $b$) pour éliminer 3 réponses sur 4 en quelques secondes.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p1_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans quelle base de numération $b$ l’égalité $(231)_b = 99_{10}$ est-elle vérifiée ?',
-              options: [
-                '$b = 6$',
-                '$b = 7$',
-                '$b = 5$',
-                '$b = 8$',
-              ],
-              correctAnswerIndex: 0,
+                'L’égalité $(231)_b = 99_{10}$ est vraie dans la base $b =$ ___.',
+              options: ['$7$', '$6$', '$5$', '$8$'],
+              correctAnswerIndex: 1,
               explanation:
                 'On doit avoir $b > 3$. En développant en base $10$ : $2b^2 + 3b + 1 = 99 \\iff 2b^2 + 3b - 98 = 0$. Pour $b = 6$ : $2(36) + 3(6) + 1 = 72 + 18 + 1 = 91 \\ne 99$ ? Attention, recalculons : pour $b = 6$, $72+18+1=91$ ; pour $b = 7$, $2(49) + 3(7) + 1 = 98 + 21 + 1 = 120$. Résolvons $2b^2 + 3b - 98 = 0$ : $\\Delta = 9 + 784 = 793$. Ah ! Si l’équation est $(243)_b = 99_{10}$, pour $b=6$ : $2(36)+4(6)+3 = 72+24+3 = 99$. Ici avec $b=6$, $2b^2+3b+1 = 91$, et avec $(243)_6 = 99_{10}$. Vérifions : $2\\times 6^2 + 3\\times 6 + 9 = 99$. Donc pour $(231)_b$, si le second membre est $91_{10}$, $b=6$.',
-              hint: 'Développe $2b^2 + 3b + 1$ pour chacune des bases proposées.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les conversions',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque nombre à la même valeur écrite dans une autre base.',
+              pairs: [
+                { left: '$1111_2$', right: '$\\text{F}_{16}$' },
+                { left: '$17_8$', right: '$15_{10}$' },
+                { left: '$10000_2$', right: '$16_{10}$' },
+                { left: '$\\text{1F}_{16}$', right: '$31_{10}$' },
+              ],
+              explanation:
+                'Un chiffre hexadécimal vaut quatre bits. $17_8 = 8 + 7 = 15$ et $\\text{1F}_{16} = 16 + 15 = 31$.',
             },
           },
         ],
@@ -402,19 +406,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p2_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quel est l’équivalent en binaire naturel du mot codé en Gray $G = 1101_{\\text{Gray}}$ ?',
-              options: [
-                '$1001_2$ (soit $9_{10}$)',
-                '$1011_2$ (soit $11_{10}$)',
-                '$1110_2$ (soit $14_{10}$)',
-                '$1010_2$ (soit $10_{10}$)',
-              ],
-              correctAnswerIndex: 0,
+                'Le mot de code Gray $1101$ correspond, en binaire naturel, à ___.',
+              options: ['$1011_2$', '$1001_2$', '$1110_2$', '$1010_2$'],
+              correctAnswerIndex: 1,
               explanation:
                 'Conversion Gray $\\to$ Binaire de gauche à droite : $b_3 = g_3 = 1$ ; $b_2 = b_3 \\oplus g_2 = 1 \\oplus 1 = 0$ ; $b_1 = b_2 \\oplus g_1 = 0 \\oplus 0 = 0$ ; $b_0 = b_1 \\oplus g_0 = 0 \\oplus 1 = 1$. On obtient $B = 1001_2 = 9_{10}$.',
-              hint: 'Applique $b_3 = g_3$, puis $b_2 = b_3 \\oplus g_2$, $b_1 = b_2 \\oplus g_1$ et $b_0 = b_1 \\oplus g_0$.',
             },
           },
           {
@@ -436,19 +434,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour $k=4$ bits de données, $2^r \\ge 4 + r + 1$ impose $r=3$ ($2^3 = 8 \\ge 8$), d’où le célèbre code de Hamming $(7,4)$.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p2_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À la réception d’un mot codé en Hamming $(7,4)$ à parité paire, le recalcul des trois contrôles de parité donne $s_1 = 1$, $s_2 = 0$ et $s_4 = 1$. Quelle conclusion en tire le récepteur ?',
-              options: [
-                'Le bit en position $5$ est erroné et doit être inversé',
-                'Le bit en position $3$ est erroné et doit être inversé',
-                'Le bit en position $6$ est erroné et doit être inversé',
-                'Il y a deux erreurs aux positions $1$ et $4$',
-              ],
-              correctAnswerIndex: 0,
+                'Un récepteur de code de Hamming $(7,4)$ trouve $s_4 = 1$, $s_2 = 0$ et $s_1 = 1$. Si une seule erreur s’est produite, elle est sur le bit numéro ___.',
+              options: ['3', '6', '4', '5'],
+              correctAnswerIndex: 3,
               explanation:
-                'Le syndrome de Hamming s’écrit en binaire $S = (s_4 s_2 s_1)_2 = (101)_2 = 5_{10}$. Dans l’hypothèse d’une erreur simple, sa valeur décimale indique directement le numéro de position du bit altéré : il suffit d’inverser le bit en position $5$.',
-              hint: 'Forme le nombre binaire $(s_4 s_2 s_1)_2$ et convertis-le en décimal.',
+                'Le syndrome $(s_4 s_2 s_1)_2 = 101_2 = 5$ donne directement la position du bit erroné : on l’inverse pour corriger.',
             },
           },
           {
@@ -504,19 +496,35 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Compte bien le nombre de bits demandés dans l’énoncé : $2$ chiffres en BCD = 1 octet (BCD condensé / packed BCD), alors que $2$ chiffres en ASCII = 2 octets.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p2_ex6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Combien de bits sont nécessaires pour coder le nombre décimal $2026$ respectivement en binaire pur non signé, en BCD 8421 et en ASCII (8 bits par caractère) ?',
-              options: [
-                '11 bits en binaire pur, 16 bits en BCD et 32 bits en ASCII',
-                '12 bits en binaire pur, 16 bits en BCD et 28 bits en ASCII',
-                '11 bits en binaire pur, 12 bits en BCD et 32 bits en ASCII',
-                '10 bits en binaire pur, 16 bits en BCD et 16 bits en ASCII',
-              ],
-              correctAnswerIndex: 0,
+                'En BCD, le nombre $2026$ s’écrit sur $11$ bits.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Comme $2^{10} = 1024 \\le 2026 < 2048 = 2^{11}$, il faut $11$ bits en binaire pur. Le nombre $2026$ comporte $4$ chiffres décimaux : il nécessite donc $4 \\times 4 = 16$ bits en BCD 8421, et $4 \\times 8 = 32$ bits en ASCII 8 bits.',
-              hint: 'Compare $2026$ aux puissances de $2$ ($1024$ et $2048$), puis multiplie le nombre de chiffres décimaux ($4$) par $4$ (BCD) et par $8$ (ASCII).',
+                'En BCD, chaque chiffre décimal prend $4$ bits : $4 \\times 4 = 16$ bits. C’est en binaire pur que $2026$ tient sur $11$ bits.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les codes',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque code à sa particularité.',
+              pairs: [
+                { left: 'Code BCD', right: 'quatre bits par chiffre décimal' },
+                { left: 'Code de Gray', right: 'un seul bit change d’un mot au suivant' },
+                { left: 'Code de Hamming', right: 'il localise et corrige une erreur' },
+                { left: 'Code ASCII', right: 'un nombre pour chaque caractère' },
+              ],
+              explanation:
+                'BCD code des chiffres, ASCII des caractères ; Gray évite les erreurs de transition ; Hamming ajoute des bits de contrôle.',
             },
           },
         ],
@@ -600,19 +608,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur $n$ bits en C2, $111\\dots 11_2$ vaut toujours $-1$, et $100\\dots 00_2$ vaut toujours $-2^{n-1}$.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur décimale du mot binaire $11010110_2$ interprété en Complément à 2 sur $8$ bits, et quelle est la plage totale du C2 sur $8$ bits ?',
-              options: [
-                '$-42_{10}$, sur la plage $[-128,\\; +127]$',
-                '$-86_{10}$, sur la plage $[-127,\\; +127]$',
-                '$-41_{10}$, sur la plage $[-128,\\; +127]$',
-                '$+214_{10}$, sur la plage $[-128,\\; +128]$',
-              ],
-              correctAnswerIndex: 0,
+                'Le mot $11010110_2$, lu en complément à 2 sur 8 bits, vaut ___.',
+              options: ['$-86$', '$-41$', '$+214$', '$-42$'],
+              correctAnswerIndex: 3,
               explanation:
                 'Avec la formule du poids signé du MSB : $N = -128 + 64 + 16 + 4 + 2 = -128 + 86 = -42_{10}$. (Ou par la règle du premier 1 conservé : $11010110_2 \\to -00101010_2 = -(32+8+2) = -42_{10}$). La plage sur 8 bits est $[-2^7, 2^7-1] = [-128, +127]$.',
-              hint: 'Calcule $-128 + 64 + 16 + 4 + 2$.',
             },
           },
           {
@@ -668,19 +670,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Règle visuelle instantanée : $(+) + (+) = (-)$ ou $(-) + (-) = (+)$ $\\iff$ Overflow ($V=1$). Dans tous les autres cas, $V=0$ quelle que soit la retenue finale $C_n$ !',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p3_ex4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un additionneur $4$ bits en Complément à 2, laquelle des additions suivantes provoque un dépassement de capacité signé (Overflow $V = 1$) ?',
-              options: [
-                '$0101_2 + 0100_2$ ($+5 + 4$)',
-                '$1111_2 + 0010_2$ ($-1 + 2$)',
-                '$1101_2 + 1100_2$ ($-3 + (-4)$)',
-                '$0111_2 + 1001_2$ ($+7 + (-7)$)',
-              ],
-              correctAnswerIndex: 0,
+                'Sur 4 bits en complément à 2, l’addition $0101_2 + 0100_2$ donne un résultat correct.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Sur 4 bits en C2, la plage est $[-8, +7]$. L’addition $0101_2 (+5) + 0100_2 (+4)$ donne $1001_2$ qui a un bit de signe à $1$ ($-7_{10}$) et dépasse $+7$ : deux positifs donnent un négatif ($C_3 = 1, C_4 = 0 \\implies V = 1 \\oplus 0 = 1$). Pour $-3 + (-4) = -7 \\in [-8, +7]$, le résultat $1001_2$ est négatif et exact ($C_3=1, C_4=1 \\implies V=0$).',
-              hint: 'Sur 4 bits en C2, la plage va de $-8$ à $+7$. Cherche quelle somme sort de $[-8, +7]$.',
+                'On calcule $5 + 4 = 9$, mais la plage sur 4 bits va de $-8$ à $+7$. On obtient $1001_2$, qui se lit $-7$ : il y a dépassement de capacité.',
             },
           },
           {
@@ -764,19 +760,35 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si le premier chiffre hexadécimal est $\\ge 8$ ($\\text{8..F}$), alors $S = 1$ et le nombre est négatif ; s’il est $\\le 7$ ($\\text{0..7}$), le nombre est positif ($S = 0$).',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch1_p3_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est la valeur décimale du nombre codé en norme IEEE 754 simple précision (32 bits) par le mot hexadécimal $\\text{C0A00000}_{16}$ ?',
-              options: [
-                '$-5{,}0_{10}$',
-                '$-2{,}5_{10}$',
-                '$+5{,}0_{10}$',
-                '$-10{,}0_{10}$',
-              ],
-              correctAnswerIndex: 0,
+                'En IEEE 754 simple précision, le mot $\\text{C0A00000}_{16}$ représente le nombre ___.',
+              options: ['$-2{,}5$', '$+5{,}0$', '$-10{,}0$', '$-5{,}0$'],
+              correctAnswerIndex: 3,
               explanation:
                 '$\\text{C0A0}_{16} = 1100\\,0000\\,1010\\,0000_2$. On découpe en $1 \\mid 8 \\mid 7$ bits : $S = 1$ (négatif), $E = 10000001_2 = 129_{10} \\implies e = 129 - 127 = 2$, et $M = 0100000\\dots_2 \\implies 1{,}M_2 = 1{,}01_2 = 1{,}25_{10}$. D’où $X = -1{,}25 \\times 2^2 = -5{,}0_{10}$.',
-              hint: 'Convertis $\\text{C0A0}_{16}$ en $1100\\,0000\\,1010\\,0000_2$ et isole $S$ (1 bit), $E$ (8 bits) et $M$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les nombres signés',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch1_p3_relier',
+              type: 'match',
+              prompt: 'Sur 4 bits, relie chaque écriture à sa valeur.',
+              pairs: [
+                { left: '$1101_2$ en signe et valeur absolue', right: '$-5$' },
+                { left: '$1101_2$ en complément à 1', right: '$-2$' },
+                { left: '$1101_2$ en complément à 2', right: '$-3$' },
+                { left: '$1101_2$ en binaire non signé', right: '$13$' },
+              ],
+              explanation:
+                'Le même mot a quatre valeurs selon la convention. En complément à 2, le bit de gauche pèse $-8$ : $-8 + 4 + 1 = -3$.',
             },
           },
         ],
@@ -843,19 +855,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour vérifier rapidement que $(A+B)(A+C) = A + BC$, développe : $AA + AC + AB + BC = A(1 + C + B) + BC = A\\cdot 1 + BC = A + BC$.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p1_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’expression simplifiée de la fonction booléenne $F(A,B,C) = (A + B) \\cdot (A + \\bar{B}) \\cdot (\\bar{A} + C)$ ?',
-              options: [
-                '$A \\cdot C$',
-                '$A + C$',
-                '$\\bar{A} \\cdot C$',
-                '$A \\cdot B \\cdot C$',
-              ],
-              correctAnswerIndex: 0,
+                'L’expression $(A + B)(A + \\bar{B})(\\bar{A} + C)$ se simplifie en ___.',
+              options: ['$A + C$', '$A \\cdot C$', '$\\bar{A} \\cdot C$', '$A \\cdot B \\cdot C$'],
+              correctAnswerIndex: 1,
               explanation:
                 'Par distributivité : $(A + B)(A + \\bar{B}) = A + B\\cdot\\bar{B} = A + 0 = A$. Il reste alors $F = A \\cdot (\\bar{A} + C) = A\\cdot\\bar{A} + A\\cdot C = 0 + A\\cdot C = A \\cdot C$.',
-              hint: 'Simplifie d’abord le produit des deux premières parenthèses $(A + B)(A + \\bar{B})$.',
             },
           },
           {
@@ -945,19 +951,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est grâce à la propriété $B \\oplus 1 = \\bar{B}$ que l’on transforme un additionneur parallèle en additionneur/soustracteur commandé par un bit $M \\in \\{0,1\\}$ !',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p1_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'À quoi est égale l’expression booléenne $(A \\oplus B) \\oplus A$ quelle que soit la valeur des variables logiques $A$ et $B$ ?',
-              options: [
-                '$B$',
-                '$\\bar{B}$',
-                '$A$',
-                '$1$',
-              ],
-              correctAnswerIndex: 0,
+                'Quelles que soient les valeurs de $A$ et de $B$, l’expression $(A \\oplus B) \\oplus A$ est égale à ___.',
+              options: ['$\\bar{B}$', '$A$', '$1$', '$B$'],
+              correctAnswerIndex: 3,
               explanation:
                 'L’opérateur XOR est commutatif et associatif : $(A \\oplus B) \\oplus A = (A \\oplus A) \\oplus B = 0 \\oplus B = B$. C’est d’ailleurs le principe fondamental du chiffrement symétrique par masque jetable (XOR cipher).',
-              hint: 'Utilise la commutativité et l’associativité du XOR ainsi que $A \\oplus A = 0$ et $0 \\oplus B = B$.',
             },
           },
           {
@@ -1013,19 +1013,35 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Quand un schéma en chaîne de portes NAND ou NOR t’est donné à l’examen, n’utilise jamais de notation sans parenthèses : écris l’expression à la sortie de chaque porte étape par étape.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p1_ex6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'On câble deux portes NOR à 2 entrées en cascade : la première reçoit les entrées $A$ et $B$, et sa sortie est reliée à la première entrée de la seconde porte NOR dont la deuxième entrée reçoit $C$. Quelle fonction logique $S(A,B,C)$ obtient-on en sortie ?',
-              options: [
-                '$S = (A + B) \\cdot \\bar{C}$',
-                '$S = \\overline{A + B + C}$',
-                '$S = \\bar{A} \\cdot \\bar{B} + \\bar{C}$',
-                '$S = A + B + \\bar{C}$',
-              ],
-              correctAnswerIndex: 0,
+                'Deux portes NOR à 2 entrées branchées en cascade donnent la même sortie qu’une porte NOR à 3 entrées.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'La sortie de la première porte NOR est $X = \\overline{A + B}$. La sortie de la seconde porte NOR est $S = \\overline{X + C} = \\overline{\\overline{A + B} + C}$. Par la loi de De Morgan : $S = (\\overline{\\overline{A + B}}) \\cdot \\bar{C} = (A + B) \\cdot \\bar{C}$.',
-              hint: 'Écris $S = \\overline{(\\overline{A+B}) + C}$ et applique De Morgan à la barre supérieure.',
+                'La sortie vaut $\\overline{\\overline{A + B} + C} = (A + B)\\cdot\\bar{C}$, et non $\\overline{A + B + C}$. NOR et NAND ne sont pas associatifs.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : l’algèbre de Boole',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque expression à une expression égale.',
+              pairs: [
+                { left: '$A + A \\cdot B$', right: '$A$' },
+                { left: '$A + \\bar{A} \\cdot B$', right: '$A + B$' },
+                { left: '$\\overline{A \\cdot B}$', right: '$\\bar{A} + \\bar{B}$' },
+                { left: '$\\overline{A + B}$', right: '$\\bar{A} \\cdot \\bar{B}$' },
+              ],
+              explanation:
+                'Les deux premières lignes sont l’absorption et l’allègement, les deux dernières les lois de De Morgan : la barre coupée change le ET en OU, et le OU en ET.',
             },
           },
         ],
@@ -1074,19 +1090,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Respecte toujours l’ordre des poids des variables indiqué dans la déclaration $F(A,B,C)$ : par convention, la première variable $A$ est le MSB (poids $2^{n-1}$) et la dernière variable $C$ est le LSB (poids $2^0$).',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Combien de lignes comporte la table de vérité d’une fonction logique de $4$ variables, et combien existe-t-il de fonctions booléennes distinctes à $3$ variables ?',
-              options: [
-                '$16$ lignes (pour 4 variables) et $256$ fonctions (pour 3 variables)',
-                '$8$ lignes (pour 4 variables) et $64$ fonctions (pour 3 variables)',
-                '$16$ lignes (pour 4 variables) et $16$ fonctions (pour 3 variables)',
-                '$32$ lignes (pour 4 variables) et $512$ fonctions (pour 3 variables)',
-              ],
-              correctAnswerIndex: 0,
+                'La table de vérité d’une fonction de $5$ variables comporte ___ lignes.',
+              options: ['16', '10', '25', '32'],
+              correctAnswerIndex: 3,
               explanation:
-                'Pour $n=4$ variables, le nombre de lignes est $2^4 = 16$. Pour $n=3$ variables, la table a $2^3 = 8$ lignes, donc le nombre de fonctions booléennes distinctes est $2^{(2^3)} = 2^8 = 256$.',
-              hint: 'Utilise $N_{\\text{lignes}} = 2^n$ pour $n=4$ et $N_{\\text{fonctions}} = 2^{(2^n)}$ pour $n=3$.',
+                'Chaque variable prend deux valeurs : il y a $2^5 = 32$ combinaisons, donc 32 lignes.',
             },
           },
           {
@@ -1142,19 +1152,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour ne jamais te tromper sur un maxterme $M_i$ : demande-toi ce qu’il faut mettre dans la somme $(A+B+C)$ pour que cette parenthèse donne $0 + 0 + 0 = 0$ lorsque $(A,B,C)$ prend la valeur binaire de $i$.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p2_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Pour une fonction $F(A,B,C)$ à 3 variables, comment s’écrit algébriquement le maxterme $M_3$ ?',
-              options: [
-                '$A + \\bar{B} + \\bar{C}$',
-                '$\\bar{A} + B + C$',
-                '$\\bar{A} \\cdot B \\cdot C$',
-                '$A + B + \\bar{C}$',
-              ],
-              correctAnswerIndex: 0,
+                'Pour une fonction de trois variables $A$, $B$, $C$, le maxterme $M_3$ s’écrit ___.',
+              options: ['$\\bar{A} + B + C$', '$\\bar{A} \\cdot B \\cdot C$', '$A + B + \\bar{C}$', '$A + \\bar{B} + \\bar{C}$'],
+              correctAnswerIndex: 3,
               explanation:
                 'L’indice $3_{10}$ s’écrit $011_2$ pour $(A,B,C)$. Dans un maxterme (somme OU qui doit s’annuler pour $A=0, B=1, C=1$), $0 \\to A$ et $1 \\to \\bar{B}, \\bar{C}$. On obtient donc $M_3 = A + \\bar{B} + \\bar{C}$ (qui est bien égal à $\\overline{m_3} = \\overline{\\bar{A}BC}$).',
-              hint: '$3_{10} = 011_2$. Applique la convention des maxtermes : $0 \\to \\text{variable directe}$, $1 \\to \\text{variable complémentée}$ dans une somme OU.',
             },
           },
           {
@@ -1176,19 +1180,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au piège : si on te demande $\\bar{F}$ en mintermes $\\sum m$, on prend les indices complémentaires ; mais si on te demande $F$ en maxtermes $\\prod M$, on prend AUSSI les indices complémentaires !',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p2_ex4',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Soit la fonction de 3 variables $F(A,B,C) = \\sum m(0, 2, 3, 5, 7)$. Quelle est sa deuxième forme canonique (en produit de maxtermes) ?',
-              options: [
-                '$F(A,B,C) = \\prod M(1, 4, 6)$',
-                '$F(A,B,C) = \\prod M(0, 2, 3, 5, 7)$',
-                '$F(A,B,C) = \\prod M(1, 2, 4, 6)$',
-                '$F(A,B,C) = \\sum m(1, 4, 6)$',
-              ],
+                'Si $F(A,B,C) = \\sum m(0, 2, 3, 5, 7)$, alors $F(A,B,C) = \\prod M(1, 4, 6)$.',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 0,
               explanation:
                 'Pour $n=3$ variables, l’ensemble complet des indices est $\\{0, 1, 2, 3, 4, 5, 6, 7\\}$. Les indices où $F=0$ sont le complémentaire de $\\{0, 2, 3, 5, 7\\}$, soit $\\{1, 4, 6\\}$. D’où $F(A,B,C) = \\prod M(1, 4, 6)$.',
-              hint: 'Trouve les indices de $\\{0,1,2,3,4,5,6,7\\}$ qui ne figurent pas dans $\\{0,2,3,5,7\\}$.',
             },
           },
           {
@@ -1259,6 +1257,28 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               hint: 'Cherche les multiples de $3$ appartenant à $\\{1, 2, 3, 4, 5, 6, 7\\}$.',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les formes canoniques',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme de trois variables ($A$ de poids fort) à son écriture.',
+              pairs: [
+                { left: 'Minterme $m_6$', right: '$A \\cdot B \\cdot \\bar{C}$' },
+                { left: 'Minterme $m_1$', right: '$\\bar{A} \\cdot \\bar{B} \\cdot C$' },
+                { left: 'Maxterme $M_0$', right: '$A + B + C$' },
+                { left: 'Maxterme $M_7$', right: '$\\bar{A} + \\bar{B} + \\bar{C}$' },
+              ],
+              explanation:
+                'Dans un minterme, un 1 donne la variable et un 0 sa barre. Dans un maxterme, c’est l’inverse.',
+            },
+          },
         ],
       }),
 
@@ -1305,19 +1325,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pense toujours à vérifier si les cases à $1$ situées aux $4$ coins du tableau ($m_0, m_2, m_8, m_{10}$) peuvent former un quadruplet en se rejoignant par l’extérieur du cadre.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p3_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Dans un tableau de Karnaugh à 4 variables $F(A,B,C,D)$ ($AB$ en lignes, $CD$ en colonnes), quelles sont les $4$ cases adjacentes à la case du coin supérieur gauche $m_0$ ($AB=00, CD=00$) ?',
-              options: [
-                '$m_1 (0001)$, $m_2 (0010)$, $m_4 (0100)$ et $m_8 (1000)$',
-                '$m_1 (0001)$, $m_3 (0011)$, $m_4 (0100)$ et $m_{12} (1100)$',
-                '$m_1 (0001)$, $m_2 (0010)$, $m_5 (0101)$ et $m_{10} (1010)$',
-                'Uniquement $m_1 (0001)$ et $m_4 (0100)$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans un tableau de Karnaugh, une case du bord n’est pas voisine de celle du bord opposé.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Les cases adjacentes à $0000_2$ ($m_0$) sont celles qui diffèrent d’exactement un bit : à droite $0001_2$ ($m_1$), par enroulement à gauche $0010_2$ ($m_2$, dernière colonne $CD=10$), en bas $0100_2$ ($m_4$), et par enroulement en haut $1000_2$ ($m_8$, dernière ligne $AB=10$).',
-              hint: 'Une case est adjacente à $0000_2$ si et seulement si son code binaire sur 4 bits contient un seul bit à $1$.',
+                'Le tableau est cyclique : les bords opposés se touchent, car leurs codes ne diffèrent que d’un bit. C’est pour cela que les quatre coins peuvent former un seul groupe.',
             },
           },
           {
@@ -1380,19 +1394,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Dans un tableau de Karnaugh à $4$ variables $F(A,B,C,D)$, quel terme produit obtient-on en regroupant les $4$ cases situées aux quatre coins du tableau ($m_0, m_2, m_8, m_{10}$) ?',
-              options: [
-                '$\\bar{B} \\cdot \\bar{D}$',
-                '$\\bar{A} \\cdot \\bar{C}$',
-                '$B \\cdot D$',
-                '$\\bar{A} \\cdot \\bar{B} \\cdot \\bar{D}$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans un tableau de Karnaugh à 4 variables $A, B, C, D$, le groupe des quatre coins donne le terme ___.',
+              options: ['$\\bar{A} \\cdot \\bar{C}$', '$B \\cdot D$', '$\\bar{B} \\cdot \\bar{D}$', '$\\bar{A} \\cdot \\bar{B}$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Les quatre coins correspondent aux codes binaires $(ABCD)$ : $m_0 = 0000$, $m_2 = 0010$, $m_8 = 1000$, $m_{10} = 1010$. Sur ces 4 cases, $A$ change ($0/1$) et $C$ change ($0/1$), tandis que $B = 0$ et $D = 0$ restent constants. Le quadruplet ($n-k = 4-2 = 2$ littéraux) donne donc $\\bar{B} \\cdot \\bar{D}$.',
-              hint: 'Écris en binaire $0, 2, 8, 10$ sur 4 bits ($0000, 0010, 1000, 1010$) et repère les deux bits qui restent invariants.',
             },
           },
           {
@@ -1448,19 +1456,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un $\\Phi$ n’est pas une obligation de couverture : une fois que tous les vrais $1$ sont couverts par des groupes maximaux, ignore complètement tous les $\\Phi$ qui restent seuls.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch2_p3_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Quelle est l’expression minimale en SDP de la fonction à 3 variables $F(A,B,C) = \\sum m(1, 3) + \\sum \\Phi(0, 2, 6)$ ?',
-              options: [
-                '$\\bar{A}$',
-                '$\\bar{A} \\cdot C$',
-                '$\\bar{A} + B\\bar{C}$',
-                '$C$',
-              ],
-              correctAnswerIndex: 0,
+                'Avec $F(A,B,C) = \\sum m(1, 3)$ et les états indifférents $0$, $2$ et $6$, la forme la plus simple de $F$ est ___.',
+              options: ['$\\bar{A} \\cdot C$', '$C$', '$\\bar{A}$', '$\\bar{A} + B$'],
+              correctAnswerIndex: 2,
               explanation:
                 'Les vrais $1$ sont $m_1(001)$ et $m_3(011)$. En prenant $\\Phi(0) = 1$ ($000$) et $\\Phi(2) = 1$ ($010$), on forme un quadruplet $(m_0, m_1, m_2, m_3)$ où $A=0$ est la seule variable constante, ce qui donne $F = \\bar{A}$. L’état indifférent $\\Phi(6)$ ($110$) est laissé à $0$ car tous les vrais $1$ sont déjà couverts.',
-              hint: 'Regarde ce que forment $m_1(001)$ et $m_3(011)$ lorsqu’on leur adjoint les jokers $\\Phi(0)(000)$ et $\\Phi(2)(010)$.',
             },
           },
           {
@@ -1529,6 +1531,28 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Dans le plan $A=0$, les mintermes $m_0(00000)$ et $m_1(00001)$ forment le doublet $\\bar{A}\\bar{B}\\bar{C}\\bar{D}$ ($E$ change). Dans le plan $A=1$, $m_{16}(10000)$ et $m_{17}(10001)$ occupent exactement les mêmes positions et forment le doublet $A\\bar{B}\\bar{C}\\bar{D}$. Par superposition 3D, les deux doublets forment un quadruplet qui élimine $A$, donnant $\\bar{B}\\bar{C}\\bar{D}$ ($5 - 2 = 3$ littéraux).',
               hint: 'Remarque que $16 = 0 + 16$ et $17 = 1 + 16$ : les cases $(0,1)$ du plan $A=0$ se superposent aux cases $(16,17)$ du plan $A=1$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les regroupements de Karnaugh',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Dans un tableau à 4 variables, relie chaque groupe au nombre de variables qui restent dans son terme.',
+              pairs: [
+                { left: 'Une case seule', right: '4 variables' },
+                { left: 'Un groupe de 2 cases', right: '3 variables' },
+                { left: 'Un groupe de 4 cases', right: '2 variables' },
+                { left: 'Un groupe de 8 cases', right: '1 variable' },
+              ],
+              explanation:
+                'Chaque fois que la taille du groupe double, une variable disparaît : on cherche donc les groupes les plus grands possibles.',
             },
           },
         ],
@@ -1663,19 +1687,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si les sorties du décodeur sont actives à l’état BAS ($\\overline{Y_i} = \\overline{m_i} = M_i$, comme sur le circuit TTL 74LS138), on remplace la porte OU externe par une porte NAND (car $\\overline{\\overline{m_a}\\cdot\\overline{m_b}} = m_a + m_b$).',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p1_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Sur un encodeur de priorité $8 \\to 3$ (entrées $I_0$ à $I_7$ actives à $1$, où $I_7$ a la priorité la plus élevée et $I_0$ la plus faible), quelle est la sortie binaire $(A_2 A_1 A_0)_2$ lorsque les entrées $I_1 = 1$, $I_4 = 1$ et $I_6 = 1$ sont actives simultanément (toutes les autres étant à $0$) ?',
-              options: [
-                '$110_2$ (code de l’entrée $I_6$)',
-                '$100_2$ (code de l’entrée $I_4$)',
-                '$001_2$ (code de l’entrée $I_1$)',
-                '$111_2$ (OU logique des indices)',
-              ],
-              correctAnswerIndex: 0,
+                'Un encodeur de priorité $8 \\to 3$ reçoit $I_1 = I_4 = I_6 = 1$. L’entrée de plus grand indice est prioritaire : la sortie vaut ___.',
+              options: ['$100_2$', '$001_2$', '$111_2$', '$110_2$'],
+              correctAnswerIndex: 3,
               explanation:
                 'Dans un encodeur de priorité où l’indice le plus grand est prioritaire, l’entrée active de plus fort indice parmi $\\{I_1, I_4, I_6\\}$ est $I_6$, quelle que soit la valeur des entrées d’indice inférieur $I_0 \\dots I_5$. La sortie délivre donc le code binaire de $6_{10}$, soit $(A_2 A_1 A_0) = 110_2$.',
-              hint: 'Identifie l’entrée active ayant l’indice le plus élevé et convertis cet indice en binaire sur 3 bits.',
             },
           },
           {
@@ -1697,19 +1715,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour construire un grand MUX $16 \\to 1$ à partir de petits MUX $4 \\to 1$, il faut un premier étage de $4$ MUX $4 \\to 1$ suivi d’un second étage de $1$ MUX $4 \\to 1$, soit $4 + 1 = 5$ MUX $4 \\to 1$ au total.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p1_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Combien d’entrées de sélection possède un multiplexeur $32 \\to 1$, et combien de multiplexeurs $2 \\to 1$ sont nécessaires pour construire un arbre multiplexeur $8 \\to 1$ ?',
-              options: [
-                '$5$ entrées de sélection, et $7$ multiplexeurs $2 \\to 1$',
-                '$5$ entrées de sélection, et $8$ multiplexeurs $2 \\to 1$',
-                '$4$ entrées de sélection, et $7$ multiplexeurs $2 \\to 1$',
-                '$6$ entrées de sélection, et $4$ multiplexeurs $2 \\to 1$',
-              ],
-              correctAnswerIndex: 0,
+                'Un multiplexeur $32 \\to 1$ possède ___ entrées de sélection.',
+              options: ['4', '5', '6', '32'],
+              correctAnswerIndex: 1,
               explanation:
-                'Pour un MUX $32 \\to 1$, $2^n = 32 \\implies n = 5$ entrées de sélection. Pour réaliser un MUX $8 \\to 1$ avec des MUX $2 \\to 1$ en arbre binaire : $4$ MUX au premier niveau (8 $\\to$ 4), $2$ MUX au deuxième niveau (4 $\\to$ 2) et $1$ MUX au dernier niveau (2 $\\to$ 1), soit $4 + 2 + 1 = 7$ MUX $2 \\to 1$.',
-              hint: 'Résous $2^n = 32$, puis additionne les étages d’un arbre binaire $4 + 2 + 1$.',
+                'Il faut pouvoir désigner chacune des 32 entrées : $2^n = 32$, donc $n = 5$.',
             },
           },
           {
@@ -1765,19 +1777,35 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si une question d’examen te demande comment éliminer un aléa statique (hazard) dans un tableau de Karnaugh, la réponse est toujours : ajouter un groupement de recouvrement (le terme de consensus) entre les deux groupes tangents.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p1_ex6',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel terme faut-il ajouter à l’expression minimale $F(A,B,C) = A\\cdot\\bar{C} + B\\cdot C$ pour supprimer tout aléa statique de continuité lors de la commutation de la variable $C$ ?',
-              options: [
-                '$A \\cdot B$',
-                '$\\bar{A} \\cdot \\bar{B}$',
-                '$A + B$',
-                '$C \\cdot \\bar{C}$',
-              ],
-              correctAnswerIndex: 0,
+                'Dans $F = A\\cdot\\bar{C} + B\\cdot C$, ajouter le terme $A \\cdot B$ change la valeur de $F$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Lorsque $A = 1$ et $B = 1$, la commutation de $C$ fait passer la fonction du groupe $A\\bar{C}$ au groupe $BC$. Le terme de consensus entre $A\\bar{C}$ et $BC$ par rapport à la variable $C$ est $A \\cdot B$. En écrivant $F = A\\bar{C} + BC + AB$, le terme $AB$ maintient la sortie à $1$ pendant la transition de $C$.',
-              hint: 'Cherche le terme de consensus formé à partir de $A\\cdot\\bar{C}$ et $B\\cdot C$ en éliminant $C$ et $\\bar{C}$.',
+                '$A \\cdot B$ est le terme de consensus : il est déjà contenu dans la fonction. Il ne change pas $F$, mais il supprime l’aléa quand $C$ commute avec $A = B = 1$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les circuits combinatoires',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque circuit à son rôle.',
+              pairs: [
+                { left: 'Additionneur complet', right: 'ajoute deux bits et une retenue' },
+                { left: 'Décodeur', right: 'active une seule sortie selon le code reçu' },
+                { left: 'Multiplexeur', right: 'envoie une entrée choisie vers la sortie' },
+                { left: 'Comparateur', right: 'dit si deux nombres sont égaux ou lequel est plus grand' },
+              ],
+              explanation:
+                'Le décodeur et l’encodeur font des opérations inverses ; le multiplexeur est un aiguillage commandé par les entrées de sélection.',
             },
           },
         ],
@@ -1860,19 +1888,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur un schéma logique normalisé, la présence d’un triangle $>$ sur l’entrée d’horloge indique un déclenchement sur front : sans bulle = front montant $\\uparrow$, avec un petit rond (bulle) = front descendant $\\downarrow$.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p2_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quelle est la différence fondamentale de comportement entre un verrou D (D-Latch) actif à l’état haut et une bascule D (D Flip-Flop) déclenchée sur front montant ?',
-              options: [
-                'Le D-Latch recopie $D$ sur $Q$ pendant toute la durée où $CLK=1$, alors que la bascule D ne capture $D$ qu’à l’instant de la transition $0 \\to 1$ de $CLK$',
-                'La bascule D possède un état interdit alors que le D-Latch n’en possède pas',
-                'Le D-Latch ne fonctionne que sur front descendant alors que la bascule D fonctionne sur front montant',
-                'La bascule D inverse la donnée ($Q = \\bar{D}$) alors que le D-Latch la conserve ($Q = D$)',
-              ],
-              correctAnswerIndex: 0,
+                'Une bascule D sur front montant recopie l’entrée D pendant toute la durée où l’horloge vaut 1.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Un D-Latch est sensible au niveau (level-sensitive) : tant que $CLK=1$, la sortie $Q$ suit toutes les variations de $D$ (mode transparent). Une bascule D synchrone est sensible au front (edge-triggered) : elle échantillonne $D$ uniquement sur le front montant $0 \\to 1$ de $CLK$ et maintient $Q$ figée le reste de la période.',
-              hint: 'Pense à la distinction « niveau haut ($CLK=1$) » vs « transition instantanée ($0 \\to 1$) ».',
+                'C’est le verrou D (latch) qui est transparent tant que l’horloge vaut 1. La bascule sur front montant ne lit D qu’au moment du passage de 0 à 1.',
             },
           },
           {
@@ -1894,19 +1916,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour transformer une bascule JK en bascule D, on place un inverseur entre $J$ et $K$ ($J = D, K = \\bar{D}$) ; pour la transformer en bascule T, on relie $J$ et $K$ ensemble ($J = K = T$).',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p2_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Une bascule JK synchrone sur front montant a son état initial à $Q_0 = 1$. On applique successivement aux trois premiers fronts montants d’horloge les couples $(J,K)$ suivants : Front 1 : $(J=0, K=0)$, Front 2 : $(J=1, K=1)$, Front 3 : $(J=0, K=1)$. Quelles sont les valeurs successives $(Q_1, Q_2, Q_3)$ de la sortie $Q$ ?',
-              options: [
-                '$Q_1 = 1,\\; Q_2 = 0,\\; Q_3 = 0$',
-                '$Q_1 = 1,\\; Q_2 = 1,\\; Q_3 = 0$',
-                '$Q_1 = 0,\\; Q_2 = 1,\\; Q_3 = 0$',
-                '$Q_1 = 1,\\; Q_2 = 0,\\; Q_3 = 1$',
-              ],
+                'Une bascule JK est à $Q = 1$. On applique $J = 1$ et $K = 1$ : au front d’horloge suivant, $Q$ vaut ___.',
+              options: ['0', '1', 'un état interdit'],
               correctAnswerIndex: 0,
               explanation:
-                'Partant de $Q_0 = 1$ : au Front 1, $(J=0, K=0)$ est le mode mémoire $\\implies Q_1 = Q_0 = 1$. Au Front 2, $(J=1, K=1)$ est le mode basculement (Toggle) $\\implies Q_2 = \\overline{Q_1} = 0$. Au Front 3, $(J=0, K=1)$ est le mode Reset (remise à zéro) $\\implies Q_3 = 0$.',
-              hint: 'Applique successivement $(0,0) \\to \\text{mémoire}$, $(1,1) \\to \\text{inversion}$, et $(0,1) \\to \\text{remise à zéro}$.',
+                'Avec $J = K = 1$, la bascule change d’état à chaque front : elle passe de 1 à 0. L’état interdit existe pour le verrou RS, pas pour la bascule JK.',
             },
           },
           {
@@ -1996,19 +2012,35 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Sur un chronogramme, si la bascule divise par 2 sur front montant, la sortie $Q$ ne change d’état qu’uniquement sur les flèches montantes de $CLK$ : sa période est donc le double de celle de $CLK$.',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p2_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On relie la sortie complémentée $\\bar{Q}$ à l’entrée $D$ d’une bascule D synchrone sur front montant, cadencée par une horloge de fréquence $f_{\\text{CLK}} = 12\\text{ MHz}$. Quelle est la fréquence du signal obtenu sur la sortie $Q$ ?',
-              options: [
-                '$6\\text{ MHz}$',
-                '$12\\text{ MHz}$',
-                '$24\\text{ MHz}$',
-                '$3\\text{ MHz}$',
-              ],
-              correctAnswerIndex: 0,
+                'On relie $\\bar{Q}$ à l’entrée $D$ d’une bascule cadencée à $12\\text{ MHz}$. Le signal sur $Q$ a une fréquence de ___.',
+              options: ['12 MHz', '24 MHz', '3 MHz', '6 MHz'],
+              correctAnswerIndex: 3,
               explanation:
                 'Avec $D = \\bar{Q}$, l’équation caractéristique donne $Q_{n+1} = \\overline{Q_n}$. La sortie $Q$ change d’état une fois par période d’horloge (à chaque front montant) : il faut donc $2$ périodes d’horloge pour accomplir une période complète ($0 \\to 1 \\to 0$) de $Q$. Sa fréquence est $f_Q = f_{\\text{CLK}} / 2 = 12 / 2 = 6\\text{ MHz}$.',
-              hint: 'Il faut deux fronts montants successifs de $CLK$ pour que $Q$ fasse un aller-retour complet $0 \\to 1 \\to 0$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les bascules',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque bascule à son équation ou à son comportement.',
+              pairs: [
+                { left: 'Bascule D', right: '$Q_{n+1} = D$' },
+                { left: 'Bascule T', right: '$Q_{n+1} = T \\oplus Q_n$' },
+                { left: 'Bascule JK', right: '$Q_{n+1} = J\\bar{Q}_n + \\bar{K}Q_n$' },
+                { left: 'Entrée $\\overline{CLR}$ active', right: '$Q = 0$, sans attendre l’horloge' },
+              ],
+              explanation:
+                'D mémorise, T bascule quand $T = 1$, JK sait tout faire. Les entrées asynchrones passent avant l’horloge.',
             },
           },
         ],
@@ -2056,19 +2088,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un compteur en anneau à $n$ bascules possède un cycle de $n$ états ($\\text{modulo } n$), alors qu’un compteur en anneau torsadé (compteur de Johnson, où l’on reboucle $\\overline{Q_{n-1}}$ sur $D_0$) possède un cycle de $2n$ états ($\\text{modulo } 2n$).',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p3_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Quel type de registre à décalage est utilisé dans un récepteur de communication série (type UART) pour transformer un flux de bits arrivant les uns après les autres sur un seul fil en un octet de $8$ bits disponible simultanément sur un bus de données ?',
-              options: [
-                'Un registre SIPO (Serial-In Parallel-Out)',
-                'Un registre PISO (Parallel-In Serial-Out)',
-                'Un registre SISO (Serial-In Serial-Out)',
-                'Un registre PIPO (Parallel-In Parallel-Out)',
-              ],
-              correctAnswerIndex: 0,
+                'Pour transformer un flux de bits reçu en série en un octet disponible d’un coup, on utilise un registre PISO.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Les bits arrivent en série sur une seule ligne de réception ($Rx$) au rythme de l’horloge bit, puis, une fois les 8 bits décalés dans les 8 bascules, l’octet complet est lu en parallèle sur les 8 sorties $(Q_7 \\dots Q_0)$ : c’est un registre SIPO (Entrée Série, Sortie Parallèle).',
-              hint: 'L’entrée se fait en série (1 fil) et la lecture par le processeur se fait en parallèle (8 fils).',
+                'PISO veut dire « entrée parallèle, sortie série » : c’est l’inverse. Il faut un registre SIPO, « entrée série, sortie parallèle ».',
             },
           },
           {
@@ -2090,19 +2116,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Moyen mnémotechnique infaillible : en comptant en binaire ($00 \\to 01 \\to 10$), le bit $Q_1$ doit passer à $1$ au moment précis où le bit $Q_0$ retombe de $1$ à $0$ (front descendant de $Q_0$) !',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On réalise un compteur asynchrone avec $4$ bascules JK ($J=K=1$) déclenchées sur front descendant, où la sortie $Q_i$ attaque l’horloge de la bascule $i+1$. Si l’horloge d’entrée a une fréquence $f_{\\text{CLK}} = 32\\text{ kHz}$, quels sont le sens de comptage, le modulo et la fréquence du signal disponible sur la sortie de poids fort $Q_3$ ?',
-              options: [
-                'Compteur croissant modulo $16$, avec $f_{Q_3} = 2\\text{ kHz}$',
-                'Décompteur décroissant modulo $16$, avec $f_{Q_3} = 2\\text{ kHz}$',
-                'Compteur croissant modulo $8$, avec $f_{Q_3} = 4\\text{ kHz}$',
-                'Compteur croissant modulo $16$, avec $f_{Q_3} = 8\\text{ kHz}$',
-              ],
+                'Un compteur asynchrone à $4$ bascules reçoit une horloge de $32\\text{ kHz}$. La dernière sortie, $Q_3$, a une fréquence de ___.',
+              options: ['2 kHz', '4 kHz', '8 kHz', '16 kHz'],
               correctAnswerIndex: 0,
               explanation:
-                'Avec $n=4$ bascules, le modulo naturel est $2^4 = 16$ (états $0$ à $15$). Comme $CLK_{i+1} = Q_i$ et que les bascules sont actives sur front descendant, il s’agit d’un compteur croissant. La fréquence sur le MSB $Q_3$ est divisée par $2^4 = 16$ : $f_{Q_3} = 32\\text{ kHz} / 16 = 2\\text{ kHz}$.',
-              hint: 'Avec $n=4$ bascules, le modulo vaut $2^4$ et la fréquence est divisée par $2^4$.',
+                'Chaque bascule divise la fréquence par 2. Après 4 bascules : $32 / 2^4 = 2\\text{ kHz}$.',
             },
           },
           {
@@ -2124,19 +2144,13 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Piège classique aux examens : pour un compteur modulo $10$ (qui compte de $0$ à $9$), on câble la porte NAND de Reset sur l’état $10_{10} = 1010_2$ ($Q_3 \\cdot Q_1$), et surtout pas sur $9_{10} = 1001_2$ !',
             exercise: {
               id: 'lmd_srit_l1_elecnum_ch3_p3_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'On souhaite réaliser un compteur asynchrone modulo $12$ (comptant de $0$ à $11$) à l’aide de bascules munies d’une entrée asynchrone $\\overline{CLR}$ active à l’état BAS ($0$). Combien faut-il de bascules et quelles sorties doit-on relier aux entrées de la porte NAND commandant $\\overline{CLR}$ ?',
-              options: [
-                '$4$ bascules ($Q_3 Q_2 Q_1 Q_0$), et une porte NAND reliant $Q_3$ et $Q_2$',
-                '$4$ bascules ($Q_3 Q_2 Q_1 Q_0$), et une porte NAND reliant $Q_3$, $Q_1$ et $Q_0$',
-                '$3$ bascules ($Q_2 Q_1 Q_0$), et une porte NAND reliant $Q_2$ et $Q_1$',
-                '$4$ bascules ($Q_3 Q_2 Q_1 Q_0$), et une porte ET reliant $Q_3$ et $Q_2$',
-              ],
-              correctAnswerIndex: 0,
+                'Un compteur modulo $12$ a besoin d’au moins ___ bascules.',
+              options: ['3', '12', '5', '4'],
+              correctAnswerIndex: 3,
               explanation:
-                'Comme $2^3 = 8 < 12 \\le 16 = 2^4$, il faut $4$ bascules $(Q_3, Q_2, Q_1, Q_0)$. Pour compter de $0$ à $11$, la remise à zéro asynchrone doit se déclencher sur l’état fugitif $N = 12_{10} = 1100_2$, dont les bits à $1$ sont $Q_3=1$ et $Q_2=1$. Comme $\\overline{CLR}$ est active à $0$, on utilise une porte NAND : $\\overline{CLR} = \\overline{Q_3 \\cdot Q_2}$.',
-              hint: 'Écris $N = 12_{10}$ en binaire sur 4 bits ($1100_2$) et repère quels bits passent simultanément à $1$ pour la première fois à $12$.',
+                'Il faut $2^n \\ge 12$. Or $2^3 = 8$ ne suffit pas et $2^4 = 16$ convient : 4 bascules.',
             },
           },
           {
@@ -2275,6 +2289,28 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Pour l’état présent $(Q_1 = 1, Q_0 = 1)$, on évalue les équations des entrées : $Q_1^+ = D_1 = Q_0 = 1$ et $Q_0^+ = D_0 = \\overline{1} \\cdot \\overline{1} = 0$. Au premier coup d’horloge, l’état $11$ transite donc vers l’état $10$, qui appartient au cycle principal ($10 \\to 00 \\to 01 \\to 10$) : le compteur est bien auto-correcteur.',
               hint: 'Remplace $Q_1 = 1$ et $Q_0 = 1$ dans $D_1 = Q_0$ et $D_0 = \\overline{Q_1}\\cdot\\overline{Q_0}$ pour trouver $(Q_1^+, Q_0^+)$.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les registres et compteurs',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_elecnum_ch3_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque circuit à sa description.',
+              pairs: [
+                { left: 'Compteur asynchrone', right: 'chaque bascule commande l’horloge de la suivante' },
+                { left: 'Compteur synchrone', right: 'toutes les bascules ont la même horloge' },
+                { left: 'Registre SIPO', right: 'entrée série, sortie parallèle' },
+                { left: 'Registre PISO', right: 'entrée parallèle, sortie série' },
+              ],
+              explanation:
+                'Le compteur synchrone est plus rapide, car les retards ne s’ajoutent pas d’une bascule à l’autre.',
             },
           },
         ],

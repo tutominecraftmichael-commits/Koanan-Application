@@ -152,11 +152,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Champs', 'Champ scalaire et champ vectoriel',
             r`Un **champ scalaire** donne un nombre en chaque point : température, altitude, potentiel électrique $V(M)$. Un **champ vectoriel** donne un vecteur (direction, sens, norme) en chaque point : vitesse du vent, champ électrique $\vec{E}(M)$, champ magnétique $\vec{B}(M)$. Les deux sont liés : le champ électrostatique dérive du potentiel.`,
-            qcm('lmd_srit_l1_estat_ch1_p1_ex1',
-              'Parmi ces grandeurs physiques définies en chaque point d’une salle, laquelle forme un champ VECTORIEL ?',
-              ['La température de l’air en chaque point', 'Le potentiel électrique en chaque point', 'La vitesse de l’air (courant d’air) en chaque point', 'La pression de l’air en chaque point'],
-              2, 'La vitesse de l’air a une direction et un sens en plus de sa valeur : c’est un champ vectoriel. Température, potentiel et pression sont de simples nombres : ce sont des champs scalaires.',
-              'Cherche la grandeur qui a une direction.')),
+            {
+              id: 'lmd_srit_l1_estat_ch1_p1_ex1',
+              type: 'true_false',
+              prompt:
+                'La température de l’air en chaque point d’une salle forme un champ vectoriel.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La température n’a ni direction ni sens : c’est un champ scalaire. La vitesse de l’air, elle, a une direction et un sens : c’est un champ vectoriel.',
+            }),
           step(2, 'propriete', 'Coordonnées', 'Coordonnées cylindriques et sphériques',
             r`En **sphériques** $(r,\theta,\varphi)$, l’élément de volume vaut $d\tau = r^2\sin\theta\,dr\,d\theta\,d\varphi$ et l’élément de surface d’une sphère de rayon $R$ vaut $dS = R^2\sin\theta\,d\theta\,d\varphi$. En **cylindriques** $(\rho,\varphi,z)$ : $d\tau = \rho\,d\rho\,d\varphi\,dz$ et la surface latérale d’un cylindre vaut $dS = \rho\,d\varphi\,dz$.`,
             qcm('lmd_srit_l1_estat_ch1_p1_ex2',
@@ -167,11 +172,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Éléments de volume', formula: r`d\tau_{\text{sph}} = r^2\sin\theta\,dr\,d\theta\,d\varphi \quad ; \quad d\tau_{\text{cyl}} = \rho\,d\rho\,d\varphi\,dz` } }),
           step(3, 'methode', 'Gradient', 'Calculer un gradient en cartésiennes',
             r`Le gradient d’un champ scalaire $V$ est le vecteur de ses dérivées partielles. Il est orienté vers les valeurs **croissantes** de $V$, et sa norme mesure la rapidité de la variation. Méthode : dérive $V$ par rapport à $x$ (en gardant $y$ et $z$ constants), puis par rapport à $y$, puis par rapport à $z$.`,
-            qcm('lmd_srit_l1_estat_ch1_p1_ex3',
-              r`Soit le champ scalaire $V(x,y,z) = 3x^2 y$. Que vaut $\overrightarrow{\text{grad}}\,V$ au point $(x=1, y=2, z=0)$ ?`,
-              [r`$(12\,;\,3\,;\,0)$`, r`$(6\,;\,3\,;\,0)$`, r`$(12\,;\,6\,;\,0)$`, r`$(3\,;\,12\,;\,0)$`],
-              0, r`$\frac{\partial V}{\partial x} = 6xy = 6\times1\times2 = 12$, $\frac{\partial V}{\partial y} = 3x^2 = 3$, $\frac{\partial V}{\partial z} = 0$. Donc $\overrightarrow{\text{grad}}\,V = (12\,;\,3\,;\,0)$.`,
-              r`Dérive d’abord par rapport à $x$ en traitant $y$ comme une constante.`),
+            {
+              id: 'lmd_srit_l1_estat_ch1_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'Soit $V(x,y,z) = 3x^2 y$. Au point $(1, 2, 0)$, la composante du gradient selon $x$ vaut ___.',
+              options: ['$6$', '$3$', '$12$', '$0$'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$\\frac{\\partial V}{\\partial x} = 6xy = 6\\times1\\times2 = 12$, $\\frac{\\partial V}{\\partial y} = 3x^2 = 3$, $\\frac{\\partial V}{\\partial z} = 0$. Donc $\\overrightarrow{\\text{grad}}\\,V = (12\\,;\\,3\\,;\\,0)$.',
+            },
             { formula: { name: 'Gradient', formula: r`\overrightarrow{\text{grad}}\,V = \left(\frac{\partial V}{\partial x}\,;\,\frac{\partial V}{\partial y}\,;\,\frac{\partial V}{\partial z}\right)` } }),
           step(4, 'methode', 'Polaires', 'Le gradient en coordonnées polaires',
             r`Dans un plan méridien repéré en polaires $(r,\theta)$, le gradient a deux composantes : $\frac{\partial V}{\partial r}$ selon $\vec{u}_r$ et $\frac{1}{r}\frac{\partial V}{\partial\theta}$ selon $\vec{u}_\theta$. Le facteur $\frac{1}{r}$ vient de ce qu’un petit angle $d\theta$ correspond à un déplacement $r\,d\theta$. C’est le calcul demandé dans les devoirs pour un champ « à symétrie de révolution ».`,
@@ -182,11 +192,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`N’oublie ni le facteur $\frac{1}{r}$ ni le signe moins de $\vec{E} = -\overrightarrow{\text{grad}}\,V$.`)),
           step(5, 'propriete', 'Flux', 'Flux d’un champ uniforme à travers une surface plane',
             r`Le **flux** mesure « la quantité de champ » qui traverse une surface orientée par son vecteur normal $\vec{n}$. Pour un champ uniforme $\vec{E}$ et une surface plane d’aire $S$ : $\Phi = E\,S\cos\alpha$, où $\alpha$ est l’angle entre $\vec{E}$ et la normale $\vec{n}$. Le flux est maximal quand le champ est perpendiculaire à la surface ($\alpha = 0$) et nul quand il est parallèle à la surface ($\alpha = 90°$). Unité : $\text{V}\cdot\text{m}$.`,
-            qcm('lmd_srit_l1_estat_ch1_p1_ex5',
-              r`Un champ uniforme $E = 200\text{ V/m}$ traverse une surface plane d’aire $S = 0{,}5\text{ m}^2$. L’angle entre $\vec{E}$ et la normale à la surface vaut $60°$. Que vaut le flux $\Phi$ ?`,
-              [r`$100\text{ V}\cdot\text{m}$`, r`$86{,}6\text{ V}\cdot\text{m}$`, r`$50\text{ V}\cdot\text{m}$`, r`$0\text{ V}\cdot\text{m}$`],
-              2, r`$\Phi = E\,S\cos\alpha = 200 \times 0{,}5 \times \cos 60° = 100 \times 0{,}5 = 50\text{ V}\cdot\text{m}$.`,
-              r`$\cos 60° = 0{,}5$.`),
+            {
+              id: 'lmd_srit_l1_estat_ch1_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un champ uniforme de $200\\text{ V/m}$ traverse une surface plane de $0{,}5\\text{ m}^2$. L’angle entre le champ et la normale vaut $60°$. Le flux vaut ___ $\\text{V}\\cdot\\text{m}$.',
+              options: ['$50$', '$100$', '$86{,}6$', '$0$'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$\\Phi = E\\,S\\cos\\alpha = 200 \\times 0{,}5 \\times \\cos 60° = 100 \\times 0{,}5 = 50\\text{ V}\\cdot\\text{m}$.',
+            },
             { formula: { name: 'Flux d’un champ uniforme', formula: r`\Phi = \vec{E}\cdot\vec{S} = E\,S\cos\alpha` } }),
           step(6, 'piege', 'Angle solide', 'L’angle solide : 4π pour tout l’espace',
             r`L’**angle solide** $\Omega$ (en stéradians, sr) sous lequel on voit une surface depuis un point est l’aire découpée sur une sphère de rayon $1$ centrée en ce point : $d\Omega = \frac{dS\cos\alpha}{r^2}$. Piège classique : l’espace entier vaut $4\pi\text{ sr}$ (et non $2\pi$, qui est la valeur d’un angle plan complet en radians).`,
@@ -195,6 +210,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$\pi\text{ sr}$`, r`$2\pi\text{ sr}$`, r`$4\pi\text{ sr}$`, r`$\frac{\pi}{2}\text{ sr}$`],
               1, r`Le plan coupe la sphère unité en deux hémisphères égaux : $\Omega = \frac{4\pi}{2} = 2\pi\text{ sr}$.`,
               'Un plan passant par le centre coupe la sphère en deux moitiés.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les outils mathématiques',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Champ et potentiel', right: '$\\vec{E} = -\\overrightarrow{\\text{grad}}\\,V$' },
+                { left: 'Flux d’un champ uniforme', right: '$\\Phi = E\\,S\\cos\\alpha$' },
+                { left: 'Aire d’une sphère', right: '$4\\pi R^2$' },
+                { left: 'Angle solide de tout l’espace', right: '$4\\pi\\text{ sr}$' },
+              ],
+              explanation:
+                'Le champ descend le potentiel, d’où le signe moins. Dans le flux, $\\alpha$ est l’angle entre le champ et la normale à la surface.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -222,11 +259,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Charge', 'Une charge quantifiée et conservée',
             r`Toute charge électrique est un multiple entier de la charge élémentaire : $q = n\,e$ avec $e = 1{,}6\times10^{-19}\text{ C}$. Un corps qui **perd** des électrons devient chargé **positivement** ; un corps qui en **gagne** devient négatif. Dans un système isolé, la charge totale se conserve.`,
-            qcm('lmd_srit_l1_estat_ch1_p2_ex1',
-              r`Une règle frottée perd $5\times10^{12}$ électrons ($e = 1{,}6\times10^{-19}\text{ C}$). Quelle est sa charge ?`,
-              [r`$-8\times10^{-7}\text{ C}$`, r`$+3{,}2\times10^{-31}\text{ C}$`, r`$+8\times10^{-6}\text{ C}$`, r`$+8\times10^{-7}\text{ C}$`],
-              3, r`$|q| = n\,e = 5\times10^{12}\times1{,}6\times10^{-19} = 8\times10^{-7}\text{ C}$. Elle a perdu des électrons : sa charge est positive, $q = +0{,}8\,\mu\text{C}$.`,
-              'Perdre des charges négatives rend le corps positif.')),
+            {
+              id: 'lmd_srit_l1_estat_ch1_p2_ex1',
+              type: 'true_false',
+              prompt:
+                'Une règle qui perd des électrons devient négative.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'L’électron porte une charge négative. En perdant des électrons, la règle garde un excès de charges positives : elle devient positive.',
+            }),
           step(2, 'propriete', 'Coulomb', 'La loi de Coulomb',
             r`Deux charges ponctuelles $q_1$ et $q_2$ à la distance $r$ s’exercent des forces de même norme $F = k\frac{|q_1 q_2|}{r^2}$, avec $k = 9\times10^{9}\text{ N}\cdot\text{m}^2\cdot\text{C}^{-2}$. Les forces sont portées par la droite qui joint les charges.`,
             qcm('lmd_srit_l1_estat_ch1_p2_ex2',
@@ -244,11 +286,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Les deux forces varient en 1/r² : la distance disparaît du rapport.')),
           step(4, 'methode', 'Superposition', 'Plusieurs charges : on additionne les vecteurs',
             r`La force subie par une charge en présence de plusieurs autres est la **somme vectorielle** des forces exercées par chacune (principe de superposition). Méthode : calcule chaque force séparément, représente-la, puis additionne les vecteurs. Sur un axe, cherche le point où les forces se compensent en égalant les normes.`,
-            qcm('lmd_srit_l1_estat_ch1_p2_ex4',
-              r`Une charge $q_A = +4\,\mu\text{C}$ est en $x = 0$ et une charge $q_B = +1\,\mu\text{C}$ en $x = 3\text{ m}$. En quel point $x$ du segment une charge d’essai positive est-elle en équilibre ?`,
-              [r`$x = 1\text{ m}$`, r`$x = 1{,}5\text{ m}$`, r`$x = 2{,}4\text{ m}$`, r`$x = 2\text{ m}$`],
-              3, r`Il faut $\frac{4}{x^2} = \frac{1}{(3-x)^2}$, soit $\frac{2}{x} = \frac{1}{3-x}$, donc $6 - 2x = x$ et $x = 2\text{ m}$. Vérification : $\frac{4}{4} = \frac{1}{1}$.`,
-              'Prends la racine carrée des deux membres de l’égalité.')),
+            {
+              id: 'lmd_srit_l1_estat_ch1_p2_ex4',
+              type: 'fill_words',
+              prompt:
+                'Une charge $+4\\,\\mu\\text{C}$ est en $x = 0$ et une charge $+1\\,\\mu\\text{C}$ en $x = 3\\text{ m}$. Entre elles, une charge d’essai est en équilibre en $x =$ ___.',
+              options: ['2 m', '1 m', '1,5 m', '2,4 m'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Il faut $\\frac{4}{x^2} = \\frac{1}{(3-x)^2}$, soit $\\frac{2}{x} = \\frac{1}{3-x}$, donc $6 - 2x = x$ et $x = 2\\text{ m}$. Vérification : $\\frac{4}{4} = \\frac{1}{1}$.',
+            }),
           step(5, 'definition', 'Distributions', 'Distributions continues : λ, σ, ρ',
             r`À grande échelle, la charge est répartie de façon continue. Sur un fil, on utilise la **densité linéique** $\lambda$ (C/m) : $dq = \lambda\,d\ell$. Sur une surface, la **densité surfacique** $\sigma$ (C/m²) : $dq = \sigma\,dS$. Dans un volume, la **densité volumique** $\rho$ (C/m³) : $dq = \rho\,d\tau$. La charge totale s’obtient en intégrant.`,
             qcm('lmd_srit_l1_estat_ch1_p2_ex5',
@@ -258,11 +305,38 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Densité uniforme : la charge est densité × longueur.')),
           step(6, 'piege', 'Vecteurs', 'Ne jamais additionner les normes',
             r`Piège fréquent : additionner les **normes** des forces au lieu des **vecteurs**. Deux forces de $3\text{ N}$ perpendiculaires donnent une résultante de $3\sqrt{2} \approx 4{,}2\text{ N}$, pas $6\text{ N}$ ; deux forces opposées de $3\text{ N}$ donnent $0$. Projette toujours sur des axes avant d’additionner.`,
-            qcm('lmd_srit_l1_estat_ch1_p2_ex6',
-              r`Une charge subit deux forces électriques de même norme $F = 3\text{ N}$, perpendiculaires entre elles. Quelle est la norme de la force résultante ?`,
-              [r`$3\sqrt{2} \approx 4{,}24\text{ N}$`, r`$6\text{ N}$`, r`$0\text{ N}$`, r`$9\text{ N}$`],
-              0, r`Les forces sont perpendiculaires : $F_{\text{tot}} = \sqrt{3^2 + 3^2} = 3\sqrt{2} \approx 4{,}24\text{ N}$ (théorème de Pythagore).`,
-              'Deux vecteurs perpendiculaires : utilise Pythagore.')),
+            {
+              id: 'lmd_srit_l1_estat_ch1_p2_ex6',
+              type: 'fill_words',
+              prompt:
+                'Une charge subit deux forces de $3\\text{ N}$, perpendiculaires entre elles. La force résultante vaut environ ___.',
+              options: ['6 N', '0 N', '9 N', '4,24 N'],
+              correctAnswerIndex: 3,
+              explanation:
+                'Les forces sont perpendiculaires : $F_{\\text{tot}} = \\sqrt{3^2 + 3^2} = 3\\sqrt{2} \\approx 4{,}24\\text{ N}$ (théorème de Pythagore).',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la charge et la force',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque notion à son expression.',
+              pairs: [
+                { left: 'Charge quantifiée', right: '$q = \\pm n\\,e$' },
+                { left: 'Loi de Coulomb', right: '$F = k\\dfrac{|q_1 q_2|}{r^2}$' },
+                { left: 'Fil de densité linéique $\\lambda$', right: '$Q = \\lambda L$' },
+                { left: 'Superposition', right: 'on additionne les vecteurs forces' },
+              ],
+              explanation:
+                'La force diminue comme $1/r^2$. Quand il y a plusieurs charges, on additionne les vecteurs, jamais les normes.',
+            },
+          },
         ],
       }),
     ],
@@ -307,18 +381,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Champ', 'Le champ d’une charge ponctuelle',
             r`Une charge $q$ crée en un point $M$ à la distance $r$ un champ $\vec{E} = k\frac{q}{r^2}\vec{u}_r$, où $\vec{u}_r$ va de la charge vers $M$. Le champ « sort » d’une charge positive et « entre » dans une charge négative. Unité : $\text{V/m}$ (ou $\text{N/C}$).`,
-            qcm('lmd_srit_l1_estat_ch2_p1_ex1',
-              r`Une charge ponctuelle $q = 5\text{ nC}$ crée un champ en un point situé à $r = 0{,}3\text{ m}$ ($k = 9\times10^{9}$ SI). Quelle est la valeur de ce champ ?`,
-              [r`$150\text{ V/m}$`, r`$1500\text{ V/m}$`, r`$500\text{ V/m}$`, r`$50\text{ V/m}$`],
-              2, r`$E = k\frac{q}{r^2} = \frac{9\times10^{9}\times5\times10^{-9}}{0{,}09} = \frac{45}{0{,}09} = 500\text{ V/m}$.`,
-              r`$9\times10^{9}\times5\times10^{-9} = 45$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p1_ex1',
+              type: 'fill_words',
+              prompt:
+                'Une charge de $5\\text{ nC}$ crée, à $0{,}3\\text{ m}$, un champ de ___ (avec $k = 9\\times10^{9}$ SI).',
+              options: ['500 V/m', '150 V/m', '1 500 V/m', '50 V/m'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$E = k\\frac{q}{r^2} = \\frac{9\\times10^{9}\\times5\\times10^{-9}}{0{,}09} = \\frac{45}{0{,}09} = 500\\text{ V/m}$.',
+            }),
           step(2, 'methode', 'Superposition', 'Champ de deux charges : additionner les vecteurs',
             r`Le champ total est la somme vectorielle des champs de chaque charge. Au milieu de deux charges **opposées** $+q$ et $-q$, les deux champs vont dans le même sens (du $+$ vers le $-$) : ils s’ajoutent. Au milieu de deux charges **égales**, ils se compensent : le champ est nul.`,
-            qcm('lmd_srit_l1_estat_ch2_p1_ex2',
-              r`Deux charges $+2\text{ nC}$ et $-2\text{ nC}$ sont distantes de $0{,}2\text{ m}$ ($k = 9\times10^{9}$ SI). Quel est le champ au milieu du segment qui les joint ?`,
-              [r`$0\text{ V/m}$`, r`$3600\text{ V/m}$, dirigé vers la charge négative`, r`$1800\text{ V/m}$, dirigé vers la charge négative`, r`$3600\text{ V/m}$, dirigé vers la charge positive`],
-              1, r`Chaque charge est à $0{,}1\text{ m}$ : $E_1 = E_2 = \frac{9\times10^{9}\times2\times10^{-9}}{0{,}01} = 1800\text{ V/m}$. Les deux champs pointent vers la charge négative : $E = 3600\text{ V/m}$.`,
-              'Le champ s’éloigne du + et va vers le − : les deux vont dans le même sens.')),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p1_ex2',
+              type: 'true_false',
+              prompt:
+                'Au milieu de deux charges $+2\\text{ nC}$ et $-2\\text{ nC}$, le champ électrostatique est nul.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Chaque charge est à $0{,}1\\text{ m}$ : $E_1 = E_2 = \\frac{9\\times10^{9}\\times2\\times10^{-9}}{0{,}01} = 1800\\text{ V/m}$. Les deux champs pointent vers la charge négative : $E = 3600\\text{ V/m}$.',
+            }),
           step(3, 'methode', 'Distribution', 'Champ d’un anneau sur son axe',
             r`Pour une distribution continue, on découpe en charges élémentaires $dq$ et on intègre. Pour un anneau de rayon $R$ portant $Q$, sur l’axe à la distance $x$ du centre, les composantes perpendiculaires à l’axe se compensent et il reste $E(x) = \frac{kQx}{(x^2+R^2)^{3/2}}$.`,
             qcm('lmd_srit_l1_estat_ch2_p1_ex3',
@@ -329,11 +413,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Anneau chargé (sur l’axe)', formula: r`E(x) = \frac{kQ\,x}{(x^2+R^2)^{3/2}}` } }),
           step(4, 'propriete', 'Symétries', 'Le principe de Curie appliqué à E',
             r`Les effets ont au moins les symétries des causes. Si un plan est un **plan de symétrie** de la distribution de charges, le champ en un point de ce plan est **contenu** dans ce plan. Si c’est un **plan d’antisymétrie** (charges opposées de part et d’autre), le champ y est **perpendiculaire**. Les invariances (translation, rotation) disent de quelles coordonnées le champ dépend.`,
-            qcm('lmd_srit_l1_estat_ch2_p1_ex4',
-              'Un point M appartient à un plan d’antisymétrie d’une distribution de charges (de part et d’autre du plan, les charges sont opposées). Que peut-on dire du champ électrostatique en M ?',
-              ['Il est contenu dans le plan', 'Il est nul', 'Il est perpendiculaire au plan', 'On ne peut rien dire sans calcul'],
-              2, 'Pour un plan d’antisymétrie, le champ électrostatique est perpendiculaire au plan (c’est le cas sur le plan médiateur d’un dipôle). Pour un plan de symétrie, il serait contenu dans le plan.',
-              'Pense au plan médiateur entre +q et −q.')),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p1_ex4',
+              type: 'fill_words',
+              prompt:
+                'En un point d’un plan d’antisymétrie des charges, le champ électrostatique est ___ au plan.',
+              options: ['perpendiculaire', 'parallèle', 'oblique'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Pour un plan d’antisymétrie, le champ électrostatique est perpendiculaire au plan (c’est le cas sur le plan médiateur d’un dipôle). Pour un plan de symétrie, il serait contenu dans le plan.',
+            }),
           step(5, 'definition', 'Lignes de champ', 'Lignes de champ',
             r`Une **ligne de champ** est une courbe tangente en chaque point au champ $\vec{E}$, orientée dans son sens. Elles partent des charges positives et finissent sur les charges négatives (ou à l’infini), ne se croisent jamais (le champ aurait deux directions) et sont plus serrées là où le champ est intense.`,
             qcm('lmd_srit_l1_estat_ch2_p1_ex5',
@@ -348,6 +437,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$\frac{kQ}{R^2} = 4500\text{ V/m}$`, r`$\frac{kQ}{2R^2}$`, r`$0\text{ V/m}$`, 'Il est infini'],
               2, r`Au centre, les contributions des éléments diamétralement opposés s’annulent deux à deux : $E = 0$. La formule $E = \frac{kQx}{(x^2+R^2)^{3/2}}$ donne aussi $0$ pour $x = 0$.`,
               'Regarde deux petits morceaux d’anneau diamétralement opposés.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les symétries et les lignes de champ',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque début à la bonne suite.',
+              pairs: [
+                { left: 'Plan de symétrie des charges', right: 'le champ est contenu dans le plan' },
+                { left: 'Plan d’antisymétrie des charges', right: 'le champ est perpendiculaire au plan' },
+                { left: 'Lignes de champ serrées', right: 'le champ y est intense' },
+                { left: 'Centre d’un anneau uniformément chargé', right: 'le champ y est nul' },
+              ],
+              explanation:
+                'Les symétries donnent la direction du champ sans calcul ; au centre d’un anneau, les contributions opposées s’annulent deux à deux.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -375,18 +486,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Potentiel', 'Le potentiel d’une charge ponctuelle',
             r`Une charge $q$ crée à la distance $r$ le potentiel $V(r) = k\frac{q}{r}$ (en volts), choisi nul à l’infini. Pour plusieurs charges, les potentiels s’**additionnent algébriquement** (ce sont des nombres, pas des vecteurs), ce qui simplifie beaucoup les calculs.`,
-            qcm('lmd_srit_l1_estat_ch2_p2_ex1',
-              r`Une charge ponctuelle $q = 4\text{ nC}$ crée un potentiel en un point situé à $r = 0{,}2\text{ m}$ ($k = 9\times10^{9}$ SI, $V(\infty) = 0$). Quelle est la valeur de ce potentiel ?`,
-              [r`$900\text{ V}$`, r`$72\text{ V}$`, r`$36\text{ V}$`, r`$180\text{ V}$`],
-              3, r`$V = k\frac{q}{r} = \frac{9\times10^{9}\times4\times10^{-9}}{0{,}2} = \frac{36}{0{,}2} = 180\text{ V}$.`,
-              'Le potentiel varie en 1/r (pas en 1/r²).')),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p2_ex1',
+              type: 'fill_words',
+              prompt:
+                'Une charge de $4\\text{ nC}$ crée, à $0{,}2\\text{ m}$, un potentiel de ___ (avec $k = 9\\times10^{9}$ SI).',
+              options: ['180 V', '900 V', '72 V', '36 V'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$V = k\\frac{q}{r} = \\frac{9\\times10^{9}\\times4\\times10^{-9}}{0{,}2} = \\frac{36}{0{,}2} = 180\\text{ V}$.',
+            }),
           step(2, 'propriete', 'E = −grad V', 'Du potentiel au champ',
             r`Le champ est l’opposé du gradient du potentiel : $\vec{E} = -\overrightarrow{\text{grad}}\,V$. Sur un axe : $E_x = -\frac{dV}{dx}$. Inversement, $V_A - V_B = \int_A^B \vec{E}\cdot d\vec{\ell}$ : la circulation du champ ne dépend pas du chemin suivi (champ conservatif).`,
-            qcm('lmd_srit_l1_estat_ch2_p2_ex2',
-              r`Sur un axe, le potentiel vaut $V(x) = 50x^2 - 20x$ (en volts, $x$ en mètres). Que vaut la composante $E_x$ du champ en $x = 1\text{ m}$ ?`,
-              [r`$+80\text{ V/m}$`, r`$-80\text{ V/m}$`, r`$+30\text{ V/m}$`, r`$-30\text{ V/m}$`],
-              1, r`$E_x = -\frac{dV}{dx} = -(100x - 20)$. En $x = 1$ : $E_x = -(100 - 20) = -80\text{ V/m}$.`,
-              r`Dérive $V$, puis n’oublie pas le signe moins.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p2_ex2',
+              type: 'fill_words',
+              prompt:
+                'Sur un axe, $V(x) = 50x^2 - 20x$ (en volts, $x$ en mètres). En $x = 1\\text{ m}$, la composante $E_x$ du champ vaut ___.',
+              options: ['−80 V/m', '+80 V/m', '+30 V/m', '−30 V/m'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$E_x = -\\frac{dV}{dx} = -(100x - 20)$. En $x = 1$ : $E_x = -(100 - 20) = -80\\text{ V/m}$.',
+            }),
           step(3, 'methode', 'Énergie', 'Travail et énergie potentielle électrique',
             r`Une charge $q$ au potentiel $V$ a l’énergie potentielle $E_p = qV$. Quand elle va de $A$ à $B$, la force électrique travaille : $W_{A\to B} = q(V_A - V_B)$. Avec le théorème de l’énergie cinétique, on trouve la vitesse gagnée. Unité pratique : l’électronvolt, $1\text{ eV} = 1{,}6\times10^{-19}\text{ J}$.`,
             qcm('lmd_srit_l1_estat_ch2_p2_ex3',
@@ -411,11 +532,38 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Dipôle électrostatique (r ≫ a)', formula: r`V = \frac{k\,p\cos\theta}{r^2}` } }),
           step(6, 'piege', 'Couple', 'Dipôle dans un champ uniforme : un couple, pas de force',
             r`Dans un champ **uniforme** $\vec{E}_0$, les forces sur $+q$ et $-q$ sont opposées : la force totale est nulle, mais il reste un **couple** $\vec{\Gamma} = \vec{p}\wedge\vec{E}_0$, de norme $pE_0\sin\alpha$. Il fait tourner le dipôle jusqu’à l’équilibre **stable** $\vec{p}$ parallèle à $\vec{E}_0$ ($\alpha = 0$) ; l’équilibre $\alpha = \pi$ est instable.`,
-            qcm('lmd_srit_l1_estat_ch2_p2_ex6',
-              r`Un dipôle de moment $p = 4\times10^{-12}\text{ C}\cdot\text{m}$ est placé dans un champ uniforme $E_0 = 5\times10^{4}\text{ V/m}$, son moment faisant un angle $\alpha = 30°$ avec le champ. Quel est le moment du couple subi ?`,
-              [r`$2\times10^{-7}\text{ N}\cdot\text{m}$`, r`$10^{-7}\text{ N}\cdot\text{m}$`, r`$1{,}73\times10^{-7}\text{ N}\cdot\text{m}$`, r`$0\text{ N}\cdot\text{m}$ (la force totale est nulle)`],
-              1, r`$\Gamma = pE_0\sin\alpha = 4\times10^{-12}\times5\times10^{4}\times0{,}5 = 10^{-7}\text{ N}\cdot\text{m}$. La force totale est nulle, mais pas le couple.`,
-              r`$\sin 30° = 0{,}5$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'Un dipôle placé dans un champ uniforme subit une force totale non nulle.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Les deux charges du dipôle sont opposées : les deux forces se compensent et leur somme est nulle. Il reste un couple $\\Gamma = pE_0\\sin\\alpha$, qui fait tourner le dipôle.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le potentiel',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Potentiel d’une charge ponctuelle', right: '$V = k\\dfrac{q}{r}$' },
+                { left: 'Travail de la force électrique de $A$ à $B$', right: '$W = q(V_A - V_B)$' },
+                { left: 'Énergie potentielle', right: '$E_p = qV$' },
+                { left: 'Couple sur un dipôle', right: '$\\Gamma = pE_0\\sin\\alpha$' },
+              ],
+              explanation:
+                'Le potentiel varie en $1/r$, le champ en $1/r^2$. Le champ est toujours perpendiculaire aux équipotentielles et va vers les potentiels décroissants.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -444,26 +592,41 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'propriete', 'Gauss', 'Le théorème de Gauss',
             r`Pour toute surface **fermée** $S$, le flux sortant du champ électrostatique vaut la charge intérieure divisée par $\varepsilon_0$ : $\oint_S \vec{E}\cdot d\vec{S} = \frac{Q_{\text{int}}}{\varepsilon_0}$. Les charges extérieures créent un flux total nul. Avec $\varepsilon_0 = 8{,}85\times10^{-12}\text{ F/m}$.`,
-            qcm('lmd_srit_l1_estat_ch2_p3_ex1',
-              r`Une surface fermée entoure une charge $Q_{\text{int}} = 8{,}85\text{ nC}$ ; une autre charge de $5\text{ nC}$ est à l’extérieur ($\varepsilon_0 = 8{,}85\times10^{-12}\text{ F/m}$). Quel est le flux du champ électrostatique sortant de la surface ?`,
-              [r`$1000\text{ V}\cdot\text{m}$`, r`$1565\text{ V}\cdot\text{m}$`, r`$565\text{ V}\cdot\text{m}$`, r`$8{,}85\text{ V}\cdot\text{m}$`],
-              0, r`Seule la charge intérieure compte : $\Phi = \frac{Q_{\text{int}}}{\varepsilon_0} = \frac{8{,}85\times10^{-9}}{8{,}85\times10^{-12}} = 1000\text{ V}\cdot\text{m}$.`,
-              'La charge extérieure ne change pas le flux total.'),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p3_ex1',
+              type: 'true_false',
+              prompt:
+                'Une charge placée à l’extérieur d’une surface fermée fait augmenter le flux total à travers cette surface.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Dans le théorème de Gauss, $\\Phi = \\frac{Q_{\\text{int}}}{\\varepsilon_0}$ : seules les charges intérieures comptent. Une charge extérieure donne autant de flux entrant que de flux sortant.',
+            },
             { formula: { name: 'Théorème de Gauss', formula: r`\Phi = \frac{Q_{\text{int}}}{\varepsilon_0}` } }),
           step(2, 'methode', 'Méthode', 'Choisir la bonne surface de Gauss',
             r`Méthode en 3 temps : (1) étudie les symétries pour connaître la direction de $\vec{E}$ et les variables dont il dépend ; (2) choisis une surface fermée qui suit la symétrie (sphère pour une distribution sphérique, cylindre coaxial pour un fil, « boîte » cylindrique traversant un plan) ; (3) calcule le flux et la charge intérieure, puis isole $E$.`,
-            qcm('lmd_srit_l1_estat_ch2_p3_ex2',
-              'Pour calculer avec le théorème de Gauss le champ créé par un fil rectiligne infini uniformément chargé, quelle surface de Gauss faut-il choisir ?',
-              ['Une sphère centrée sur le fil', 'Un cube contenant une partie du fil', 'Un cylindre fermé coaxial au fil', 'Un plan contenant le fil'],
-              2, 'Le champ d’un fil infini est radial et ne dépend que de la distance r au fil : sur un cylindre coaxial, il est constant et perpendiculaire à la surface latérale, et son flux est nul sur les deux disques.',
-              'La surface doit suivre la symétrie cylindrique.')),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p3_ex2',
+              type: 'fill_words',
+              prompt:
+                'Pour un fil infini uniformément chargé, la bonne surface de Gauss est ___.',
+              options: ['une sphère', 'un cube', 'un plan', 'un cylindre coaxial'],
+              correctAnswerIndex: 3,
+              explanation:
+                'Le champ d’un fil infini est radial et ne dépend que de la distance r au fil : sur un cylindre coaxial, il est constant et perpendiculaire à la surface latérale, et son flux est nul sur les deux disques.',
+            }),
           step(3, 'exemple', 'Sphère', 'Sphère chargée en surface',
             r`Pour une sphère de rayon $R$ portant $Q$ en surface : à l’intérieur ($r < R$), la sphère de Gauss ne contient aucune charge, donc $E = 0$. À l’extérieur ($r > R$), $E \times 4\pi r^2 = \frac{Q}{\varepsilon_0}$, d’où $E = \frac{kQ}{r^2}$ : tout se passe comme si la charge était au centre.`,
-            qcm('lmd_srit_l1_estat_ch2_p3_ex3',
-              r`Une sphère de rayon $R = 0{,}1\text{ m}$ porte une charge $Q = 3\text{ nC}$ répartie sur sa surface ($k = 9\times10^{9}$ SI). Que vaut le champ à $r = 0{,}3\text{ m}$ du centre ?`,
-              [r`$0\text{ V/m}$`, r`$2700\text{ V/m}$`, r`$90\text{ V/m}$`, r`$300\text{ V/m}$`],
-              3, r`À l’extérieur, $E = \frac{kQ}{r^2} = \frac{9\times10^{9}\times3\times10^{-9}}{0{,}09} = \frac{27}{0{,}09} = 300\text{ V/m}$. (À l’intérieur, il serait nul.)`,
-              'Le point est à l’extérieur de la sphère.')),
+            {
+              id: 'lmd_srit_l1_estat_ch2_p3_ex3',
+              type: 'fill_words',
+              prompt:
+                'Une sphère de rayon $0{,}1\\text{ m}$ porte $3\\text{ nC}$ sur sa surface. À $0{,}3\\text{ m}$ du centre, le champ vaut ___ (avec $k = 9\\times10^{9}$ SI).',
+              options: ['0 V/m', '300 V/m', '2 700 V/m', '90 V/m'],
+              correctAnswerIndex: 1,
+              explanation:
+                'À l’extérieur, $E = \\frac{kQ}{r^2} = \\frac{9\\times10^{9}\\times3\\times10^{-9}}{0{,}09} = \\frac{27}{0{,}09} = 300\\text{ V/m}$. (À l’intérieur, il serait nul.)',
+            }),
           step(4, 'propriete', 'Fil infini', 'Champ d’un fil infini',
             r`Pour un fil infini de densité $\lambda$, la surface de Gauss est un cylindre de rayon $r$ et de hauteur $h$. Flux : $E\times2\pi r h$ ; charge intérieure : $\lambda h$. D’où $E = \frac{\lambda}{2\pi\varepsilon_0 r} = \frac{2k\lambda}{r}$ : le champ décroît en $\frac{1}{r}$.`,
             qcm('lmd_srit_l1_estat_ch2_p3_ex4',
@@ -485,6 +648,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['Non, il saute de σ/ε₀', 'Oui : les deux expressions valent ρa/ε₀ en x = a', 'Non, il s’annule en x = a', 'On ne peut pas savoir sans la valeur de a'],
               1, r`En $x = a$, l’expression intérieure donne $\frac{\rho a}{\varepsilon_0}$, comme l’expression extérieure : le champ est continu. Il n’y a discontinuité qu’avec une charge surfacique.`,
               r`Remplace $x$ par $a$ dans la première expression.`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : le théorème de Gauss',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch2_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque distribution de charges au champ qu’elle crée.',
+              pairs: [
+                { left: 'Sphère chargée, à l’extérieur', right: '$k\\dfrac{Q}{r^2}$' },
+                { left: 'Sphère chargée en surface, à l’intérieur', right: '$0$' },
+                { left: 'Fil infini', right: '$\\dfrac{2k\\lambda}{r}$' },
+                { left: 'Plan infini', right: '$\\dfrac{\\sigma}{2\\varepsilon_0}$' },
+              ],
+              explanation:
+                'Plus la distribution est étendue, moins le champ décroît vite : $1/r^2$ pour une sphère, $1/r$ pour un fil, constant pour un plan.',
+            },
+          },
         ],
       }),
     ],
@@ -529,11 +714,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Équilibre', 'Les propriétés d’un conducteur en équilibre',
             r`À l’équilibre, les charges libres d’un conducteur ne bougent plus : le champ à l’intérieur est **nul** (sinon les électrons seraient mis en mouvement). Conséquences : le conducteur est **équipotentiel** ($\vec{E} = -\overrightarrow{\text{grad}}\,V = \vec{0}$) et, d’après Gauss, la charge intérieure est nulle : les charges sont **en surface**.`,
-            qcm('lmd_srit_l1_estat_ch3_p1_ex1',
-              'Une sphère métallique pleine porte une charge Q et est en équilibre électrostatique. Où se trouve cette charge ?',
-              ['Uniformément répartie dans tout le volume', 'Concentrée au centre de la sphère', 'Entièrement à la surface de la sphère', 'Pour moitié au centre, pour moitié en surface'],
-              2, 'Le champ est nul à l’intérieur du conducteur : d’après le théorème de Gauss, toute surface fermée intérieure contient une charge nulle. Toute la charge est donc à la surface.',
-              'Applique Gauss à une petite surface fermée à l’intérieur du métal.')),
+            {
+              id: 'lmd_srit_l1_estat_ch3_p1_ex1',
+              type: 'true_false',
+              prompt:
+                'La charge d’une sphère métallique pleine, en équilibre, est répartie dans tout son volume.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Le champ est nul à l’intérieur du conducteur : d’après le théorème de Gauss, toute surface fermée intérieure contient une charge nulle. Toute la charge est donc à la surface.',
+            }),
           step(2, 'propriete', 'Coulomb', 'Le théorème de Coulomb',
             r`Juste à l’extérieur d’un conducteur en équilibre, le champ est **perpendiculaire** à la surface (la surface est une équipotentielle) et vaut $E = \frac{\sigma}{\varepsilon_0}$, où $\sigma$ est la densité surfacique locale. On le démontre avec une petite boîte de Gauss qui traverse la surface.`,
             qcm('lmd_srit_l1_estat_ch3_p1_ex2',
@@ -544,11 +734,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Théorème de Coulomb', formula: r`E = \frac{\sigma}{\varepsilon_0}` } }),
           step(3, 'exemple', 'Pointes', 'Le pouvoir des pointes',
             r`Deux sphères reliées ont le même potentiel, donc $\sigma_1 R_1 = \sigma_2 R_2$ : plus le rayon est petit, plus la densité de charge (et le champ) est grand. Les **pointes** concentrent les charges : c’est le principe du paratonnerre et l’origine des étincelles sur les objets pointus.`,
-            qcm('lmd_srit_l1_estat_ch3_p1_ex3',
-              r`Deux sphères conductrices éloignées, de rayons $R_1 = 1\text{ cm}$ et $R_2 = 5\text{ cm}$, sont reliées par un fil (même potentiel). Que vaut le rapport $\frac{\sigma_1}{\sigma_2}$ de leurs densités surfaciques ?`,
-              [r`$\frac{1}{5}$`, r`$5$`, r`$25$`, r`$1$`],
-              1, r`Même potentiel : $\frac{kQ_1}{R_1} = \frac{kQ_2}{R_2}$ avec $Q = 4\pi R^2\sigma$, d’où $\sigma_1 R_1 = \sigma_2 R_2$ et $\frac{\sigma_1}{\sigma_2} = \frac{R_2}{R_1} = 5$.`,
-              r`Écris l’égalité des potentiels avec $Q = 4\pi R^2\sigma$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch3_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'Deux sphères conductrices éloignées, de rayons $1\\text{ cm}$ et $5\\text{ cm}$, sont reliées par un fil. La densité surfacique de la petite est ___ fois celle de la grande.',
+              options: ['5', '25', '1', '10'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Même potentiel : $\\frac{kQ_1}{R_1} = \\frac{kQ_2}{R_2}$ avec $Q = 4\\pi R^2\\sigma$, d’où $\\sigma_1 R_1 = \\sigma_2 R_2$ et $\\frac{\\sigma_1}{\\sigma_2} = \\frac{R_2}{R_1} = 5$.',
+            }),
           step(4, 'propriete', 'Pression', 'La pression électrostatique',
             r`Les charges de surface sont repoussées par les autres charges : la surface du conducteur subit une force vers l’extérieur, comme une pression $p = \frac{\sigma^2}{2\varepsilon_0}$ (en pascals). Elle peut déformer des surfaces souples (bulle de savon chargée).`,
             qcm('lmd_srit_l1_estat_ch3_p1_ex4',
@@ -558,11 +753,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$(8{,}85\times10^{-6})^2 \approx 7{,}83\times10^{-11}$.`)),
           step(5, 'methode', 'Influence', 'Influence totale dans une cavité',
             r`Si une charge $q$ est placée dans la cavité d’un conducteur creux, une surface de Gauss dans le métal (où $E = 0$) montre que la paroi de la cavité porte exactement $-q$ : c’est l’**influence totale**. Si le conducteur est isolé et neutre, sa surface extérieure porte alors $+q$.`,
-            qcm('lmd_srit_l1_estat_ch3_p1_ex5',
-              r`Une charge $q = +5\text{ nC}$ est placée au centre de la cavité d’une sphère métallique creuse, isolée et initialement neutre. Quelles charges portent la paroi intérieure et la surface extérieure ?`,
-              [r`$0\text{ nC}$ et $0\text{ nC}$`, r`$+5\text{ nC}$ et $-5\text{ nC}$`, r`$-5\text{ nC}$ et $0\text{ nC}$`, r`$-5\text{ nC}$ et $+5\text{ nC}$`],
-              3, r`Influence totale : la paroi intérieure porte $-q = -5\text{ nC}$. Le conducteur étant neutre, la surface extérieure porte $+5\text{ nC}$ (conservation de la charge).`,
-              'Le conducteur reste globalement neutre.')),
+            {
+              id: 'lmd_srit_l1_estat_ch3_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Une charge de $+5\\text{ nC}$ est dans la cavité d’une sphère métallique creuse. La paroi intérieure porte une charge de ___.',
+              options: ['+5 nC', '0 nC', '−5 nC', '−10 nC'],
+              correctAnswerIndex: 2,
+              explanation:
+                'Influence totale : la paroi intérieure porte $-q = -5\\text{ nC}$. Le conducteur étant neutre, la surface extérieure porte $+5\\text{ nC}$ (conservation de la charge).',
+            }),
           step(6, 'piege', 'Cage de Faraday', 'Le champ est nul dans une cavité vide',
             r`Piège : dans une cavité **vide de charges** d’un conducteur en équilibre, le champ est **nul**, même si le conducteur est chargé ou placé dans un champ extérieur. C’est la **cage de Faraday** : elle protège les appareils électroniques et explique que l’on soit protégé de la foudre dans une voiture.`,
             qcm('lmd_srit_l1_estat_ch3_p1_ex6',
@@ -570,6 +770,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['Il est nul', 'Il vaut σ/ε₀', 'Il est égal au champ extérieur', 'Il vaut kQ/r²'],
               0, 'Cavité vide dans un conducteur en équilibre : le potentiel y est uniforme, donc le champ est nul (cage de Faraday), quelles que soient la charge du conducteur et le champ extérieur.',
               'C’est le principe de protection d’une voiture pendant un orage.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le conducteur en équilibre',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque endroit ou grandeur à sa valeur.',
+              pairs: [
+                { left: 'Champ à l’intérieur du conducteur', right: '$\\vec{0}$' },
+                { left: 'Champ juste à l’extérieur', right: '$\\dfrac{\\sigma}{\\varepsilon_0}$' },
+                { left: 'Potentiel du conducteur', right: 'le même en tout point' },
+                { left: 'Pression électrostatique', right: '$\\dfrac{\\sigma^2}{2\\varepsilon_0}$' },
+              ],
+              explanation:
+                'Les charges se placent en surface et rendent le champ intérieur nul. Une cavité vide est protégée : c’est la cage de Faraday.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -619,25 +841,62 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$\ln e = 1$ : il reste $2\pi\varepsilon_0 L$.`)),
           step(4, 'methode', 'Associations', 'Associer des condensateurs',
             r`En **parallèle** (même tension), les charges s’ajoutent : $C_{\text{éq}} = C_1 + C_2$. En **série** (même charge), les tensions s’ajoutent : $\frac{1}{C_{\text{éq}}} = \frac{1}{C_1} + \frac{1}{C_2}$, soit $C_{\text{éq}} = \frac{C_1 C_2}{C_1 + C_2}$ pour deux condensateurs. C’est l’inverse des résistances !`,
-            qcm('lmd_srit_l1_estat_ch3_p2_ex4',
-              r`Deux condensateurs de capacités $C_1 = 4\,\mu\text{F}$ et $C_2 = 12\,\mu\text{F}$ sont associés en SÉRIE. Quelle est la capacité équivalente ?`,
-              [r`$16\,\mu\text{F}$`, r`$8\,\mu\text{F}$`, r`$3\,\mu\text{F}$`, r`$48\,\mu\text{F}$`],
-              2, r`En série : $C_{\text{éq}} = \frac{C_1C_2}{C_1+C_2} = \frac{4\times12}{16} = 3\,\mu\text{F}$ (toujours plus petite que la plus petite capacité).`,
-              'En série, la capacité équivalente est plus petite que chacune.')),
+            {
+              id: 'lmd_srit_l1_estat_ch3_p2_ex4',
+              type: 'fill_words',
+              prompt:
+                'Deux condensateurs de $4\\,\\mu\\text{F}$ et $12\\,\\mu\\text{F}$ sont associés en série. La capacité équivalente vaut ___.',
+              options: ['16 µF', '3 µF', '8 µF', '48 µF'],
+              correctAnswerIndex: 1,
+              explanation:
+                'En série : $C_{\\text{éq}} = \\frac{C_1C_2}{C_1+C_2} = \\frac{4\\times12}{16} = 3\\,\\mu\\text{F}$ (toujours plus petite que la plus petite capacité).',
+            }),
           step(5, 'propriete', 'Énergie', 'L’énergie stockée',
             r`Charger un condensateur demande un travail, stocké sous forme d’énergie électrique : $W = \frac{1}{2}CU^2 = \frac{Q^2}{2C} = \frac{1}{2}QU$. Cette énergie est localisée dans le champ, avec la densité volumique $w = \frac{1}{2}\varepsilon_0 E^2$.`,
-            qcm('lmd_srit_l1_estat_ch3_p2_ex5',
-              r`Un condensateur de capacité $C = 10\,\mu\text{F}$ est chargé sous une tension $U = 200\text{ V}$. Quelle énergie stocke-t-il ?`,
-              [r`$0{,}2\text{ J}$`, r`$2\text{ mJ}$`, r`$0{,}4\text{ J}$`, r`$2\text{ J}$`],
-              0, r`$W = \frac{1}{2}CU^2 = 0{,}5\times10^{-5}\times200^2 = 0{,}5\times10^{-5}\times4\times10^{4} = 0{,}2\text{ J}$.`,
-              r`$200^2 = 4\times10^{4}$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch3_p2_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un condensateur de $10\\,\\mu\\text{F}$ chargé sous $200\\text{ V}$ stocke une énergie de ___.',
+              options: ['2 mJ', '0,4 J', '2 J', '0,2 J'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$W = \\frac{1}{2}CU^2 = 0{,}5\\times10^{-5}\\times200^2 = 0{,}5\\times10^{-5}\\times4\\times10^{4} = 0{,}2\\text{ J}$.',
+            }),
           step(6, 'piege', 'Diélectrique', 'Avec un diélectrique, la capacité est multipliée par εr',
             r`Remplir l’espace entre les armatures avec un isolant de permittivité relative $\varepsilon_r$ multiplie la capacité : $C = \varepsilon_r C_0$. Piège : à **charge constante** (condensateur isolé), la tension est alors divisée par $\varepsilon_r$ ; à **tension constante** (relié au générateur), c’est la charge qui est multipliée par $\varepsilon_r$.`,
-            qcm('lmd_srit_l1_estat_ch3_p2_ex6',
-              r`Un condensateur plan a une capacité $C_0 = 50\text{ pF}$ dans le vide. On remplit entièrement l’espace entre ses armatures par un diélectrique de permittivité relative $\varepsilon_r = 3$. Quelle est sa nouvelle capacité ?`,
-              [r`$16{,}7\text{ pF}$`, r`$53\text{ pF}$`, r`$50\text{ pF}$`, r`$150\text{ pF}$`],
-              3, r`$C = \varepsilon_r C_0 = 3\times50 = 150\text{ pF}$ : le diélectrique augmente la capacité.`,
-              r`La capacité est multipliée (et non divisée) par $\varepsilon_r$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch3_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'Quand on remplit un condensateur d’un diélectrique, sa capacité diminue.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La capacité est multipliée par la permittivité relative : $C = \\varepsilon_r C_0$ avec $\\varepsilon_r > 1$. Avec $\\varepsilon_r = 3$, un condensateur de 50 pF passe à 150 pF.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les condensateurs',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch3_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Condensateur plan', right: '$C = \\dfrac{\\varepsilon_0 S}{e}$' },
+                { left: 'Deux condensateurs en parallèle', right: '$C = C_1 + C_2$' },
+                { left: 'Deux condensateurs en série', right: '$C = \\dfrac{C_1 C_2}{C_1 + C_2}$' },
+                { left: 'Énergie stockée', right: '$W = \\dfrac{1}{2}CU^2$' },
+              ],
+              explanation:
+                'Les règles sont inversées par rapport aux résistances : les capacités s’ajoutent en parallèle.',
+            },
+          },
         ],
       }),
     ],
@@ -683,11 +942,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Champ B', 'Le champ magnétique',
             r`Un aimant ou un courant crée un champ magnétique $\vec{B}$, mesuré en **teslas** ($\text{T}$). On le visualise avec la limaille de fer ou une boussole, qui s’oriente selon $\vec{B}$. Les sources de $\vec{B}$ sont les **charges en mouvement** (courants), alors que les sources de $\vec{E}$ sont les charges, même immobiles.`,
-            qcm('lmd_srit_l1_estat_ch4_p1_ex1',
-              'Quelle est la source d’un champ magnétique en magnétostatique ?',
-              ['Des charges immobiles', 'Des courants électriques (charges en mouvement)', 'Uniquement les aimants naturels', 'Une différence de potentiel sans courant'],
-              1, 'Le champ magnétique est créé par des charges en mouvement, c’est-à-dire des courants (même les aimants s’expliquent par des courants à l’échelle atomique). Les charges immobiles ne créent qu’un champ électrique.',
-              'Pense à l’expérience d’Œrsted : un fil parcouru par un courant fait dévier une boussole.')),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p1_ex1',
+              type: 'fill_words',
+              prompt:
+                'En magnétostatique, le champ magnétique est créé par des charges ___.',
+              options: ['immobiles', 'positives', 'en mouvement'],
+              correctAnswerIndex: 2,
+              explanation:
+                'Le champ magnétique est créé par des charges en mouvement, c’est-à-dire des courants (même les aimants s’expliquent par des courants à l’échelle atomique). Les charges immobiles ne créent qu’un champ électrique.',
+            }),
           step(2, 'propriete', 'Biot et Savart', 'La loi de Biot et Savart',
             r`Un élément de circuit $I\,d\vec{\ell}$ crée en $M$ le champ $d\vec{B} = \frac{\mu_0}{4\pi}\frac{I\,d\vec{\ell}\wedge\vec{u}}{r^2}$, où $\vec{u}$ va de l’élément vers $M$. Le produit vectoriel impose que $d\vec{B}$ soit **perpendiculaire** à la fois au courant et à la direction de $M$ : les lignes de champ tournent autour du courant (règle de la main droite).`,
             qcm('lmd_srit_l1_estat_ch4_p1_ex2',
@@ -697,11 +961,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un produit vectoriel est perpendiculaire à ses deux vecteurs.')),
           step(3, 'propriete', 'Fil infini', 'Le champ d’un fil rectiligne infini',
             r`En intégrant Biot et Savart le long d’un fil infini, on obtient $B = \frac{\mu_0 I}{2\pi d}$ à la distance $d$ du fil. Les lignes de champ sont des **cercles** centrés sur le fil, orientés par la règle de la main droite (pouce dans le sens du courant).`,
-            qcm('lmd_srit_l1_estat_ch4_p1_ex3',
-              r`Un fil rectiligne infini est parcouru par un courant $I = 10\text{ A}$. Quel est le champ magnétique à $d = 5\text{ cm}$ du fil ($\mu_0 = 4\pi\times10^{-7}\text{ H/m}$, $B = \frac{\mu_0 I}{2\pi d}$) ?`,
-              [r`$4\,\mu\text{T}$`, r`$400\,\mu\text{T}$`, r`$40\,\mu\text{T}$`, r`$0{,}4\text{ T}$`],
-              2, r`$B = \frac{\mu_0 I}{2\pi d} = \frac{2\times10^{-7}\times10}{0{,}05} = 4\times10^{-5}\text{ T} = 40\,\mu\text{T}$ (proche du champ terrestre).`,
-              r`$\frac{\mu_0}{2\pi} = 2\times10^{-7}$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un fil infini est parcouru par $10\\text{ A}$. À $5\\text{ cm}$ du fil, le champ magnétique vaut ___ (on donne $B = \\frac{\\mu_0 I}{2\\pi d}$ et $\\mu_0 = 4\\pi\\times10^{-7}$ SI).',
+              options: ['4 µT', '40 µT', '400 µT', '0,4 T'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$B = \\frac{\\mu_0 I}{2\\pi d} = \\frac{2\\times10^{-7}\\times10}{0{,}05} = 4\\times10^{-5}\\text{ T} = 40\\,\\mu\\text{T}$ (proche du champ terrestre).',
+            }),
           step(4, 'propriete', 'Spire', 'Le champ d’une spire circulaire',
             r`Au **centre** d’une spire de rayon $R$ parcourue par $I$ : $B = \frac{\mu_0 I}{2R}$. Sur l’axe, à la distance $x$ du centre : $B(x) = \frac{\mu_0 I R^2}{2(R^2+x^2)^{3/2}}$. Le champ est porté par l’axe ; sa face « nord » est celle d’où sortent les lignes de champ.`,
             qcm('lmd_srit_l1_estat_ch4_p1_ex4',
@@ -719,11 +988,38 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Solénoïde long', formula: r`B = \mu_0\,\frac{N}{L}\,I` } }),
           step(6, 'piege', 'Symétries', 'Les symétries de B sont inversées',
             r`Piège : $\vec{B}$ est un **pseudo-vecteur**. Ses règles de symétrie sont l’inverse de celles de $\vec{E}$ : en un point d’un **plan de symétrie** des courants, $\vec{B}$ est **perpendiculaire** au plan ; en un point d’un **plan d’antisymétrie**, $\vec{B}$ est **contenu** dans le plan. Exemple : pour un fil, tout plan contenant le fil est un plan de symétrie, donc $\vec{B}$ est orthoradial.`,
-            qcm('lmd_srit_l1_estat_ch4_p1_ex6',
-              'Un point M appartient à un plan de SYMÉTRIE d’une distribution de courants. Comment est orienté le champ magnétique en M ?',
-              ['Contenu dans le plan', 'Perpendiculaire au plan', 'Nul obligatoirement', 'Parallèle aux courants'],
-              1, 'Pour le champ magnétique (pseudo-vecteur), un plan de symétrie des courants impose un champ perpendiculaire au plan, contrairement au champ électrique qui y serait contenu.',
-              'Pense au fil infini : le plan contenant le fil est de symétrie et B tourne autour.')),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p1_ex6',
+              type: 'true_false',
+              prompt:
+                'En un point d’un plan de symétrie des courants, le champ magnétique est contenu dans ce plan.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Pour le champ magnétique (pseudo-vecteur), un plan de symétrie des courants impose un champ perpendiculaire au plan, contrairement au champ électrique qui y serait contenu.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le champ magnétique',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque circuit parcouru par un courant $I$ au champ qu’il crée.',
+              pairs: [
+                { left: 'Fil infini, à la distance $d$', right: '$\\dfrac{\\mu_0 I}{2\\pi d}$' },
+                { left: 'Spire de rayon $R$, au centre', right: '$\\dfrac{\\mu_0 I}{2R}$' },
+                { left: 'Solénoïde de $n$ spires par mètre', right: '$\\mu_0 n I$' },
+                { left: 'Bobine plate de $N$ spires, au centre', right: '$\\dfrac{\\mu_0 N I}{2R}$' },
+              ],
+              explanation:
+                'Le facteur $\\pi$ n’apparaît que pour le fil. Dans un long solénoïde, le champ est uniforme et ne dépend pas du rayon.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -751,11 +1047,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'propriete', 'Flux conservatif', 'Le flux de B à travers une surface fermée est nul',
             r`Pour toute surface fermée, $\oint \vec{B}\cdot d\vec{S} = 0$ : autant de lignes de champ entrent que de lignes sortent. Il n’existe pas de « charge magnétique » isolée (monopôle) ; si l’on coupe un aimant en deux, on obtient deux aimants avec chacun un pôle nord et un pôle sud.`,
-            qcm('lmd_srit_l1_estat_ch4_p2_ex1',
-              r`On entoure le pôle nord d’un aimant droit par une surface fermée ; le flux du champ magnétique sortant par une partie de la surface vaut $+3\times10^{-4}\text{ Wb}$. Que vaut le flux total à travers la surface fermée ?`,
-              [r`$0\text{ Wb}$`, r`$+3\times10^{-4}\text{ Wb}$`, r`$-3\times10^{-4}\text{ Wb}$`, r`$+6\times10^{-4}\text{ Wb}$`],
-              0, r`Le flux de $\vec{B}$ à travers toute surface fermée est nul : le flux sortant est exactement compensé par un flux entrant ailleurs (les lignes de champ sont fermées).`,
-              'Il n’existe pas de pôle magnétique isolé.')),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p2_ex1',
+              type: 'true_false',
+              prompt:
+                'Le flux du champ magnétique à travers une surface fermée est toujours nul.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Le flux de $\\vec{B}$ à travers toute surface fermée est nul : le flux sortant est exactement compensé par un flux entrant ailleurs (les lignes de champ sont fermées).',
+            }),
           step(2, 'propriete', 'Ampère', 'Le théorème d’Ampère',
             r`La circulation de $\vec{B}$ sur un contour fermé orienté vaut $\mu_0$ fois le **courant enlacé** : $\oint \vec{B}\cdot d\vec{\ell} = \mu_0 I_{\text{enlacé}}$. Chaque courant qui traverse une surface s’appuyant sur le contour compte avec son signe (sens donné par la main droite) ; les courants qui ne traversent pas la surface ne comptent pas.`,
             qcm('lmd_srit_l1_estat_ch4_p2_ex2',
@@ -766,11 +1067,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Théorème d’Ampère', formula: r`\oint \vec{B}\cdot d\vec{\ell} = \mu_0\,I_{\text{enlacé}}` } }),
           step(3, 'methode', 'Fil épais', 'Ampère pour un fil épais',
             r`Pour un fil cylindrique de rayon $R$ parcouru par $I$ uniforme, on prend un cercle de rayon $r$ coaxial. À l’**extérieur** ($r > R$) : $B = \frac{\mu_0 I}{2\pi r}$. À l’**intérieur** ($r < R$), le courant enlacé n’est que $I\frac{r^2}{R^2}$, d’où $B = \frac{\mu_0 I r}{2\pi R^2}$ : le champ croît linéairement jusqu’à la surface.`,
-            qcm('lmd_srit_l1_estat_ch4_p2_ex3',
-              r`Un fil cylindrique de rayon $R = 2\text{ mm}$ est parcouru par $I = 20\text{ A}$ uniformément réparti ($\mu_0 = 4\pi\times10^{-7}\text{ H/m}$). Quel est le champ à $r = 1\text{ mm}$ de l’axe, sachant que $B = \frac{\mu_0 I r}{2\pi R^2}$ à l’intérieur ?`,
-              [r`$2\text{ mT}$`, r`$4\text{ mT}$`, r`$1\text{ mT}$`, r`$0{,}5\text{ mT}$`],
-              2, r`$B = \frac{\mu_0 I r}{2\pi R^2} = \frac{2\times10^{-7}\times20\times10^{-3}}{(2\times10^{-3})^2} = \frac{4\times10^{-9}}{4\times10^{-6}} = 10^{-3}\text{ T} = 1\text{ mT}$.`,
-              r`$\frac{\mu_0}{2\pi} = 2\times10^{-7}$ et $R^2 = 4\times10^{-6}\text{ m}^2$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p2_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un fil de rayon $2\\text{ mm}$ est parcouru par $20\\text{ A}$ bien répartis. À $1\\text{ mm}$ de l’axe, le champ vaut ___ (on donne $B = \\frac{\\mu_0 I r}{2\\pi R^2}$ et $\\mu_0 = 4\\pi\\times10^{-7}$ SI).',
+              options: ['2 mT', '4 mT', '0,5 mT', '1 mT'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$B = \\frac{\\mu_0 I r}{2\\pi R^2} = \\frac{2\\times10^{-7}\\times20\\times10^{-3}}{(2\\times10^{-3})^2} = \\frac{4\\times10^{-9}}{4\\times10^{-6}} = 10^{-3}\\text{ T} = 1\\text{ mT}$.',
+            }),
           step(4, 'exemple', 'Tore', 'La bobine torique',
             r`Une bobine **torique** est un solénoïde refermé sur lui-même. Un cercle de rayon $r$ à l’intérieur du tore enlace $N$ fois le courant : $B\times2\pi r = \mu_0 N I$, d’où $B = \frac{\mu_0 N I}{2\pi r}$. À l’extérieur du tore, le courant enlacé total est nul : $B = 0$ (le champ est confiné, utile pour les transformateurs).`,
             qcm('lmd_srit_l1_estat_ch4_p2_ex4',
@@ -780,11 +1086,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$\frac{\mu_0}{2\pi} = 2\times10^{-7}$.`)),
           step(5, 'definition', 'Lignes et tubes', 'Lignes et tubes de champ magnétique',
             r`Les lignes de champ magnétique sont tangentes à $\vec{B}$ et **toujours fermées** (autour d’un fil, à travers une spire, de part et d’autre d’un aimant). Un **tube de champ** est l’ensemble des lignes s’appuyant sur un contour fermé : comme le flux est conservatif, le flux est le même à travers toutes les sections d’un tube.`,
-            qcm('lmd_srit_l1_estat_ch4_p2_ex5',
-              r`Un tube de champ magnétique a une section $S_1 = 2\text{ cm}^2$ où le champ vaut $B_1 = 0{,}5\text{ T}$ (uniforme et perpendiculaire). Plus loin, sa section vaut $S_2 = 5\text{ cm}^2$. Que vaut le champ $B_2$ dans cette section ?`,
-              [r`$1{,}25\text{ T}$`, r`$0{,}5\text{ T}$`, r`$0{,}1\text{ T}$`, r`$0{,}2\text{ T}$`],
-              3, r`Le flux est conservé le long du tube : $B_1S_1 = B_2S_2$, donc $B_2 = \frac{0{,}5\times2}{5} = 0{,}2\text{ T}$. Le champ diminue quand le tube s’élargit.`,
-              'Le flux est le même à travers chaque section du tube.')),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p2_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un tube de champ magnétique a une section de $2\\text{ cm}^2$ où $B = 0{,}5\\text{ T}$. Là où sa section vaut $5\\text{ cm}^2$, le champ vaut ___.',
+              options: ['1,25 T', '0,2 T', '0,5 T', '0,1 T'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Le flux est conservé le long du tube : $B_1S_1 = B_2S_2$, donc $B_2 = \\frac{0{,}5\\times2}{5} = 0{,}2\\text{ T}$. Le champ diminue quand le tube s’élargit.',
+            }),
           step(6, 'piege', 'Validité', 'Ampère toujours vrai, mais pas toujours utile',
             r`Piège : le théorème d’Ampère est toujours vrai en régime permanent, mais il ne donne $B$ que si la symétrie rend $B$ **constant** et **tangent** sur le contour choisi. Pour une spire circulaire, aucun contour simple ne convient : on revient à Biot et Savart. Autre piège : dans un solénoïde idéal, le champ extérieur est nul.`,
             qcm('lmd_srit_l1_estat_ch4_p2_ex6',
@@ -792,6 +1103,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['Le théorème d’Ampère sur un cercle de même rayon', 'La loi de Biot et Savart', 'Le théorème de Gauss', 'La conservation du flux'],
               1, r`Une seule spire n’a pas une symétrie suffisante : sur aucun contour simple le champ n’est constant et tangent. On intègre Biot et Savart, ce qui donne $B = \frac{\mu_0 I}{2R}$.`,
               'Ampère n’aide que si B est constant et tangent au contour.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : le théorème d’Ampère',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque notion à ce qu’elle affirme.',
+              pairs: [
+                { left: 'Conservation du flux', right: 'flux de $\\vec{B}$ nul à travers une surface fermée' },
+                { left: 'Théorème d’Ampère', right: 'circulation de $\\vec{B}$ égale à $\\mu_0 I_{\\text{enlacé}}$' },
+                { left: 'Loi de Biot et Savart', right: 'champ créé par un petit élément de courant' },
+                { left: 'Bobine torique', right: '$B = \\dfrac{\\mu_0 N I}{2\\pi r}$ à l’intérieur' },
+              ],
+              explanation:
+                'Ampère est rapide quand la symétrie est forte (fil, solénoïde, tore). Pour une seule spire, on revient à Biot et Savart.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -820,11 +1153,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'propriete', 'Laplace', 'La force de Laplace',
             r`Une portion de conducteur rectiligne de longueur $L$, parcourue par $I$ et placée dans un champ uniforme $\vec{B}$, subit $\vec{F} = I\,\vec{L}\wedge\vec{B}$, de norme $F = ILB\sin\alpha$ où $\alpha$ est l’angle entre le conducteur et le champ. La force est maximale quand le conducteur est perpendiculaire au champ.`,
-            qcm('lmd_srit_l1_estat_ch4_p3_ex1',
-              r`Une tige de longueur $L = 0{,}2\text{ m}$ parcourue par $I = 5\text{ A}$ est placée perpendiculairement à un champ magnétique uniforme $B = 0{,}4\text{ T}$. Quelle est la force de Laplace ?`,
-              [r`$0{,}04\text{ N}$`, r`$4\text{ N}$`, r`$0{,}4\text{ N}$`, r`$0{,}1\text{ N}$`],
-              2, r`$F = ILB\sin90° = 5\times0{,}2\times0{,}4\times1 = 0{,}4\text{ N}$.`,
-              'Perpendiculaire : sin α = 1.'),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p3_ex1',
+              type: 'fill_words',
+              prompt:
+                'Une tige de $0{,}2\\text{ m}$, parcourue par $5\\text{ A}$, est perpendiculaire à un champ de $0{,}4\\text{ T}$. La force de Laplace vaut ___.',
+              options: ['0,04 N', '4 N', '0,1 N', '0,4 N'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$F = ILB\\sin90° = 5\\times0{,}2\\times0{,}4\\times1 = 0{,}4\\text{ N}$.',
+            },
             { formula: { name: 'Force de Laplace', formula: r`F = I\,L\,B\,\sin\alpha` } }),
           step(2, 'methode', 'Orientation', 'Trouver le sens de la force',
             r`Le sens de $\vec{F} = I\vec{L}\wedge\vec{B}$ se trouve avec la règle de la main droite (ou des trois doigts) : pouce = sens du courant, index = $\vec{B}$, majeur = $\vec{F}$. En pratique : si le courant va vers $+\vec{u}_x$ et $\vec{B}$ vers $+\vec{u}_y$, la force va vers $+\vec{u}_z$ car $\vec{u}_x\wedge\vec{u}_y = \vec{u}_z$.`,
@@ -835,11 +1173,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Rappelle-toi $\vec{u}_x\wedge\vec{u}_y = \vec{u}_z$.`)),
           step(3, 'propriete', 'Deux fils', 'Interaction entre deux fils parallèles',
             r`Chaque fil est placé dans le champ de l’autre : la force par mètre vaut $\frac{F}{L} = \frac{\mu_0 I_1 I_2}{2\pi d}$. Courants de **même sens** : **attraction** ; courants de **sens contraires** : **répulsion**. C’est l’inverse de ce qui se passe pour des charges électriques de même signe.`,
-            qcm('lmd_srit_l1_estat_ch4_p3_ex3',
-              r`Deux fils parallèles distants de $d = 0{,}1\text{ m}$ sont parcourus chacun par $10\text{ A}$ dans le même sens ($\mu_0 = 4\pi\times10^{-7}\text{ H/m}$). Quelle est la force par mètre de fil ?`,
-              [r`$2\times10^{-4}\text{ N/m}$, répulsive`, r`$2\times10^{-5}\text{ N/m}$, attractive`, r`$2\times10^{-3}\text{ N/m}$, attractive`, r`$2\times10^{-4}\text{ N/m}$, attractive`],
-              3, r`$\frac{F}{L} = \frac{\mu_0 I_1I_2}{2\pi d} = \frac{2\times10^{-7}\times10\times10}{0{,}1} = 2\times10^{-4}\text{ N/m}$. Courants de même sens : les fils s’attirent.`,
-              'Même sens de courant : attraction.')),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p3_ex3',
+              type: 'true_false',
+              prompt:
+                'Deux fils parallèles parcourus par des courants de même sens se repoussent.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Deux courants de même sens s’attirent, deux courants de sens contraires se repoussent. La force par mètre vaut $\\frac{\\mu_0 I_1 I_2}{2\\pi d}$.',
+            }),
           step(4, 'exemple', 'Ampère (unité)', 'L’ancienne définition de l’ampère',
             r`Jusqu’en 2019, l’ampère était défini par cette interaction : deux fils parallèles infinis distants de $1\text{ m}$, parcourus par $1\text{ A}$, s’attirent avec une force de $2\times10^{-7}\text{ N}$ par mètre. C’est pourquoi $\mu_0$ valait exactement $4\pi\times10^{-7}\text{ H/m}$.`,
             qcm('lmd_srit_l1_estat_ch4_p3_ex4',
@@ -856,11 +1199,38 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Multiplie les cinq facteurs ; $\sin 90° = 1$.`)),
           step(6, 'piege', 'Travail', 'Le travail des forces de Laplace',
             r`Lors d’un déplacement à courant constant, le travail des forces de Laplace vaut $W = I\,\Delta\Phi$ (théorème de Maxwell), où $\Delta\Phi$ est la variation du flux coupé ou traversant le circuit. Piège : la force de Laplace **travaille** (elle fait tourner les moteurs), alors que la force magnétique sur une charge isolée ne travaille jamais.`,
-            qcm('lmd_srit_l1_estat_ch4_p3_ex6',
-              r`Un circuit parcouru par un courant constant $I = 2\text{ A}$ se déplace dans un champ magnétique ; le flux qui le traverse augmente de $\Delta\Phi = 0{,}03\text{ Wb}$. Quel est le travail des forces de Laplace ?`,
-              [r`$0{,}015\text{ J}$`, r`$0{,}06\text{ J}$`, r`$0\text{ J}$`, r`$0{,}6\text{ J}$`],
-              1, r`Théorème de Maxwell : $W = I\,\Delta\Phi = 2\times0{,}03 = 0{,}06\text{ J}$.`,
-              r`$W = I\,\Delta\Phi$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch4_p3_ex6',
+              type: 'fill_words',
+              prompt:
+                'Un circuit parcouru par $2\\text{ A}$ voit son flux magnétique augmenter de $0{,}03\\text{ Wb}$. Les forces de Laplace fournissent un travail de ___.',
+              options: ['0,015 J', '0,06 J', '0 J', '0,6 J'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Théorème de Maxwell : $W = I\\,\\Delta\\Phi = 2\\times0{,}03 = 0{,}06\\text{ J}$.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : les forces de Laplace',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch4_p3_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Force sur une tige', right: '$F = I L B \\sin\\alpha$' },
+                { left: 'Force par mètre entre deux fils', right: '$\\dfrac{\\mu_0 I_1 I_2}{2\\pi d}$' },
+                { left: 'Couple sur un cadre', right: '$\\Gamma = N I S B \\sin\\theta$' },
+                { left: 'Travail des forces de Laplace', right: '$W = I\\,\\Delta\\Phi$' },
+              ],
+              explanation:
+                '$\\alpha$ est l’angle entre le fil et le champ, $\\theta$ l’angle entre le moment magnétique et le champ. Le couple est à la base du moteur électrique.',
+            },
+          },
         ],
       }),
     ],
@@ -907,11 +1277,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Lorentz', 'La force de Lorentz',
             r`Une charge $q$ de vitesse $\vec{v}$ dans des champs $\vec{E}$ et $\vec{B}$ subit $\vec{F} = q\vec{E} + q\vec{v}\wedge\vec{B}$. La partie électrique peut accélérer ou freiner la particule. La partie magnétique est toujours **perpendiculaire à la vitesse** : sa puissance $\vec{F}\cdot\vec{v}$ est nulle, elle ne fait que courber la trajectoire.`,
-            qcm('lmd_srit_l1_estat_ch5_p1_ex1',
-              r`Un proton se déplace dans un champ magnétique uniforme seul ($\vec{E} = \vec{0}$). Que peut-on dire de l’énergie cinétique du proton ?`,
-              ['Elle augmente toujours', 'Elle diminue toujours', 'Elle reste constante', 'Elle dépend du signe de la charge'],
-              2, r`La force magnétique $q\vec{v}\wedge\vec{B}$ est perpendiculaire à la vitesse : sa puissance est nulle, donc l’énergie cinétique (et la valeur de la vitesse) reste constante.`,
-              r`Calcule la puissance $\vec{F}\cdot\vec{v}$ de la force magnétique.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch5_p1_ex1',
+              type: 'true_false',
+              prompt:
+                'Un champ magnétique seul peut augmenter l’énergie cinétique d’un proton.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La force magnétique $q\\vec{v}\\wedge\\vec{B}$ est perpendiculaire à la vitesse : sa puissance est nulle, donc l’énergie cinétique (et la valeur de la vitesse) reste constante.',
+            }),
           step(2, 'methode', 'Accélération', 'Accélération dans un champ électrique uniforme',
             r`D’après la deuxième loi de Newton, $m\vec{a} = q\vec{E}$ (poids négligé), donc $a = \frac{|q|E}{m}$, constante. Pour un électron, la masse étant minuscule ($9{,}1\times10^{-31}\text{ kg}$), l’accélération est gigantesque même dans un champ modeste.`,
             qcm('lmd_srit_l1_estat_ch5_p1_ex2',
@@ -929,18 +1304,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Vitesse acquise', formula: r`v = \sqrt{\frac{2|q|U}{m}}` } }),
           step(4, 'propriete', 'Déviation', 'Trajectoire parabolique entre deux plaques',
             r`Un électron entre avec la vitesse $\vec{v}_0$ horizontale entre deux plaques où règne un champ vertical uniforme. Horizontalement, rien ne le freine : $x = v_0 t$. Verticalement, il accélère : $y = \frac{1}{2}at^2$. En éliminant $t$ : $y = \frac{|q|E}{2mv_0^2}x^2$, une **parabole**. À la sortie des plaques (longueur $\ell$), la déviation vaut $\frac{|q|E\ell^2}{2mv_0^2}$.`,
-            qcm('lmd_srit_l1_estat_ch5_p1_ex4',
-              r`Entre deux plaques de longueur $\ell$, la déviation d’un électron à la sortie vaut $Y = \frac{|q|E\ell^2}{2mv_0^2}$. Si l’on double la longueur $\ell$ des plaques (même champ, même vitesse d’entrée), par combien la déviation est-elle multipliée ?`,
-              ['Par 2', 'Par √2', 'Par 4', 'Elle ne change pas'],
-              2, r`La déviation est proportionnelle à $\ell^2$ : avec $2\ell$, elle est multipliée par $2^2 = 4$.`,
-              r`Regarde la puissance de $\ell$ dans la formule.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch5_p1_ex4',
+              type: 'fill_words',
+              prompt:
+                'Entre deux plaques de longueur $\\ell$, la déviation d’un électron vaut $\\frac{|q|E\\ell^2}{2mv_0^2}$. Si l’on double $\\ell$, la déviation est multipliée par ___.',
+              options: ['2', '4', '√2', '8'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La déviation est proportionnelle à $\\ell^2$ : avec $2\\ell$, elle est multipliée par $2^2 = 4$.',
+            }),
           step(5, 'exemple', 'Électronvolt', 'L’électronvolt, unité d’énergie des particules',
             r`Une particule de charge $e$ accélérée sous $1\text{ V}$ gagne $1\text{ eV} = 1{,}6\times10^{-19}\text{ J}$. Sous $U$ volts, une particule de charge $e$ gagne donc $U$ électronvolts, et une particule de charge $2e$ (noyau d’hélium) en gagne $2U$. Cette unité évite de manipuler des puissances de 10 négatives.`,
-            qcm('lmd_srit_l1_estat_ch5_p1_ex5',
-              r`Un proton (charge $+e$) part du repos et est accéléré sous une tension $U = 2000\text{ V}$. Quelle énergie cinétique gagne-t-il ?`,
-              [r`$2\text{ keV}$, soit $3{,}2\times10^{-16}\text{ J}$`, r`$2\text{ eV}$`, r`$4\text{ keV}$`, r`$2000\text{ J}$`],
-              0, r`$E_c = eU = 2000\text{ eV} = 2\text{ keV}$, soit $2000\times1{,}6\times10^{-19} = 3{,}2\times10^{-16}\text{ J}$.`,
-              'Charge e sous U volts : U électronvolts.')),
+            {
+              id: 'lmd_srit_l1_estat_ch5_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un proton part du repos et est accéléré sous $2\\,000\\text{ V}$. Il gagne une énergie cinétique de ___.',
+              options: ['2 keV', '2 eV', '4 keV', '2 000 J'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$E_c = eU = 2000\\text{ eV} = 2\\text{ keV}$, soit $2000\\times1{,}6\\times10^{-19} = 3{,}2\\times10^{-16}\\text{ J}$.',
+            }),
           step(6, 'piege', 'Sens de déviation', 'Le signe de la charge décide du sens',
             r`Piège : la force $q\vec{E}$ est dans le sens de $\vec{E}$ pour une charge positive, et dans le sens **opposé** pour une charge négative. Le champ va de la plaque $+$ vers la plaque $-$ : un **électron** est donc dévié vers la plaque **positive**, un proton vers la plaque négative.`,
             qcm('lmd_srit_l1_estat_ch5_p1_ex6',
@@ -948,6 +1333,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['Vers la plaque du bas (−)', 'Vers la plaque du haut (+)', 'Il n’est pas dévié', 'Il fait demi-tour'],
               1, r`Le champ est dirigé de la plaque $+$ (haut) vers la plaque $-$ (bas). La charge de l’électron étant négative, la force $q\vec{E}$ est dirigée vers le haut : il est attiré par la plaque positive.`,
               'Les charges opposées s’attirent.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : une charge dans un champ électrique',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch5_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression.',
+              pairs: [
+                { left: 'Force de Lorentz', right: '$\\vec{F} = q(\\vec{E} + \\vec{v}\\wedge\\vec{B})$' },
+                { left: 'Accélération dans un champ électrique', right: '$a = \\dfrac{|q|E}{m}$' },
+                { left: 'Vitesse acquise depuis le repos', right: '$v = \\sqrt{\\dfrac{2|q|U}{m}}$' },
+                { left: 'Un électronvolt', right: '$1{,}6\\times10^{-19}\\text{ J}$' },
+              ],
+              explanation:
+                'Le champ électrique travaille et change la vitesse. Une charge négative est poussée dans le sens contraire du champ.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -983,11 +1390,16 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Rayon cyclotron', formula: r`R = \frac{mv}{|q|B}` } }),
           step(2, 'propriete', 'Cyclotron', 'La période ne dépend pas de la vitesse',
             r`Le temps d’un tour vaut $T = \frac{2\pi R}{v} = \frac{2\pi m}{|q|B}$ : la vitesse disparaît ! Une particule plus rapide décrit un cercle plus grand, mais dans le même temps. On en déduit la **fréquence cyclotron** $f = \frac{|q|B}{2\pi m}$, utilisée dans les accélérateurs de particules (cyclotrons).`,
-            qcm('lmd_srit_l1_estat_ch5_p2_ex2',
-              r`Quelle est la fréquence cyclotron $f = \frac{qB}{2\pi m}$ d’un proton ($q = 1{,}6\times10^{-19}\text{ C}$, $m = 1{,}67\times10^{-27}\text{ kg}$) dans un champ $B = 1\text{ T}$ ?`,
-              [r`$15{,}2\text{ MHz}$`, r`$1{,}52\text{ MHz}$`, r`$95{,}8\text{ MHz}$`, r`$152\text{ kHz}$`],
-              0, r`$f = \frac{1{,}6\times10^{-19}\times1}{2\pi\times1{,}67\times10^{-27}} = \frac{1{,}6\times10^{-19}}{1{,}049\times10^{-26}} \approx 1{,}52\times10^{7}\text{ Hz} = 15{,}2\text{ MHz}$.`,
-              r`$2\pi\times1{,}67\times10^{-27} \approx 1{,}05\times10^{-26}$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch5_p2_ex2',
+              type: 'true_false',
+              prompt:
+                'Dans un cyclotron, plus une particule va vite, plus elle met de temps à faire un tour.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La période vaut $T = \\frac{2\\pi m}{qB}$ : elle ne dépend pas de la vitesse. Une particule plus rapide décrit un cercle plus grand, dans le même temps.',
+            }),
           step(3, 'definition', 'Hélice', 'Vitesse oblique : une hélice',
             r`Si la vitesse n’est pas perpendiculaire au champ, on la décompose : la composante **parallèle** à $\vec{B}$ n’est pas modifiée (mouvement uniforme le long du champ), la composante **perpendiculaire** donne un mouvement circulaire. La combinaison est une **hélice** autour des lignes de champ (aurores polaires).`,
             qcm('lmd_srit_l1_estat_ch5_p2_ex3',
@@ -997,18 +1409,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Décompose la vitesse en une partie parallèle et une partie perpendiculaire au champ.')),
           step(4, 'methode', 'Thomson', 'Le filtre de vitesse (champs croisés)',
             r`Avec un champ $\vec{E}$ et un champ $\vec{B}$ perpendiculaires entre eux et à la vitesse, les forces électrique $qE$ et magnétique $qvB$ sont opposées. Elles se compensent si $v = \frac{E}{B}$ : seules les particules de cette vitesse passent sans être déviées. Thomson s’en est servi pour mesurer le rapport $\frac{e}{m}$ de l’électron.`,
-            qcm('lmd_srit_l1_estat_ch5_p2_ex4',
-              r`Dans un filtre de vitesse, le champ électrique vaut $E = 2\times10^{4}\text{ V/m}$ et le champ magnétique croisé $B = 0{,}01\text{ T}$. Quelle est la vitesse des particules qui traversent sans être déviées ?`,
-              [r`$2\times10^{2}\text{ m/s}$`, r`$2\times10^{6}\text{ m/s}$`, r`$2\times10^{4}\text{ m/s}$`, r`$5\times10^{-7}\text{ m/s}$`],
-              1, r`Compensation $qE = qvB$, donc $v = \frac{E}{B} = \frac{2\times10^{4}}{10^{-2}} = 2\times10^{6}\text{ m/s}$ (indépendante de la charge et de la masse).`,
-              r`Égale les deux forces : $qE = qvB$.`)),
+            {
+              id: 'lmd_srit_l1_estat_ch5_p2_ex4',
+              type: 'fill_words',
+              prompt:
+                'Dans un filtre de vitesse, $E = 2\\times10^{4}\\text{ V/m}$ et $B = 0{,}01\\text{ T}$. Les particules non déviées vont à ___ $\\text{m/s}$.',
+              options: ['$2\\times10^{6}$', '$2\\times10^{2}$', '$2\\times10^{4}$', '$5\\times10^{6}$'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Compensation $qE = qvB$, donc $v = \\frac{E}{B} = \\frac{2\\times10^{4}}{10^{-2}} = 2\\times10^{6}\\text{ m/s}$ (indépendante de la charge et de la masse).',
+            }),
           step(5, 'exemple', 'Spectrographe', 'Le spectrographe de masse',
             r`Des ions de même charge, sélectionnés à la même vitesse, entrent dans un champ $B$ uniforme : leurs rayons $R = \frac{mv}{qB}$ sont **proportionnels à leur masse**. Ils frappent un détecteur à des endroits différents, ce qui permet de séparer les isotopes (par exemple les isotopes de l’uranium).`,
-            qcm('lmd_srit_l1_estat_ch5_p2_ex5',
-              r`Deux ions de même charge et de même vitesse entrent dans le même champ magnétique uniforme. L’ion 1 a une masse $m_1 = 20$ u et décrit un cercle de rayon $R_1 = 10\text{ cm}$ ; l’ion 2 a une masse $m_2 = 22$ u. Quel est le rayon $R_2$ ?`,
-              [r`$9{,}1\text{ cm}$`, r`$12\text{ cm}$`, r`$10\text{ cm}$`, r`$11\text{ cm}$`],
-              3, r`$R = \frac{mv}{qB}$ avec $v$, $q$ et $B$ identiques : $R$ est proportionnel à $m$. $R_2 = R_1\frac{m_2}{m_1} = 10\times\frac{22}{20} = 11\text{ cm}$.`,
-              'Le rayon est proportionnel à la masse.')),
+            {
+              id: 'lmd_srit_l1_estat_ch5_p2_ex5',
+              type: 'fill_words',
+              prompt:
+                'Deux ions de même charge et de même vitesse entrent dans le même champ $B$. L’ion de masse $20$ u décrit un cercle de $10\\text{ cm}$ de rayon ; celui de $22$ u, un cercle de ___.',
+              options: ['11 cm', '9,1 cm', '12 cm', '10 cm'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$R = \\frac{mv}{qB}$ avec $v$, $q$ et $B$ identiques : $R$ est proportionnel à $m$. $R_2 = R_1\\frac{m_2}{m_1} = 10\\times\\frac{22}{20} = 11\\text{ cm}$.',
+            }),
           step(6, 'piege', 'Effet Hall', 'L’effet Hall dans un conducteur',
             r`Dans un ruban conducteur d’épaisseur $b$ parcouru par $I$ et placé dans un champ $B$ perpendiculaire, les porteurs de charge sont déviés vers un bord : une tension de Hall apparaît, $U_H = \frac{IB}{nqb}$ ($n$ : densité de porteurs). Piège : le **signe** de $U_H$ dépend du signe des porteurs, c’est ainsi qu’on distingue un semi-conducteur de type N d’un type P.`,
             qcm('lmd_srit_l1_estat_ch5_p2_ex6',
@@ -1016,6 +1438,28 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$6{,}3\text{ mV}$`, r`$63\,\mu\text{V}$`, r`$0{,}63\,\mu\text{V}$`, r`$6{,}3\text{ V}$`],
               2, r`$U_H = \frac{2\times0{,}5}{10^{29}\times1{,}6\times10^{-19}\times10^{-4}} = \frac{1}{1{,}6\times10^{6}} \approx 6{,}3\times10^{-7}\text{ V} = 0{,}63\,\mu\text{V}$ : très faible dans un métal (beaucoup de porteurs).`,
               r`$nqb = 10^{29}\times1{,}6\times10^{-19}\times10^{-4} = 1{,}6\times10^{6}$.`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'violet',
+            stepTitle: 'Retenir : une charge dans un champ magnétique',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_estat_ch5_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque situation à ce que fait la particule.',
+              pairs: [
+                { left: 'Vitesse perpendiculaire à $\\vec{B}$', right: 'cercle de rayon $\\dfrac{mv}{|q|B}$' },
+                { left: 'Vitesse parallèle à $\\vec{B}$', right: 'ligne droite, aucune force' },
+                { left: 'Vitesse oblique', right: 'hélice autour d’une ligne de champ' },
+                { left: 'Champs croisés avec $v = E/B$', right: 'ligne droite, forces compensées' },
+              ],
+              explanation:
+                'On décompose la vitesse : la partie parallèle au champ ne change pas, la partie perpendiculaire tourne.',
+            },
+          },
         ],
       }),
     ],

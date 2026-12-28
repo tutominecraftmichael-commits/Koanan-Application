@@ -108,19 +108,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'N\'oublie jamais l\'auxiliaire `am / is / are` devant `V-ing` : écrire *"He configuring the server"* sans `"is"` est une faute éliminatoire.',
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p1_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complete the sentence: "Please do not unplug the cable! The server ______ a critical security update right now."',
-              options: [
-                'installs',
-                'is installing',
-                'installing',
-                'does install',
-              ],
-              correctAnswerIndex: 1,
+                'Please do not unplug the cable! The server ___ a critical security update right now.',
+              options: ['is installing', 'installs', 'installing', 'does install'],
+              correctAnswerIndex: 0,
               explanation:
                 'L\'impératif d\'alerte (*Please do not unplug the cable!*) et le marqueur temporel **`right now`** indiquent une action en cours d\'exécution au moment de la parole : on utilise le **Present Continuous** **`is installing`**.',
-              hint: 'Repérez l\'indice temporel "right now".',
             },
           },
           {
@@ -137,19 +131,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne mets jamais un adverbe de fréquence entre le verbe et son complément d\'objet direct en anglais (*He checks always his emails* est FAUX $\\rightarrow$ *He always checks his emails*).',
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p1_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Which sentence places the adverbs of frequency in the correct English word order?',
-              options: [
-                'Our network is always secure because the admin forgets never to update the firewall.',
-                'Our network always is secure because the admin never forgets to update the firewall.',
-                'Our network is always secure because the admin never forgets to update the firewall.',
-                'Our network is secure always because the admin doesn\'t never forget to update the firewall.',
-              ],
-              correctAnswerIndex: 2,
+                'This sentence is correct: "Our network always is secure."',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'L\'adverbe **`always`** se place **après** le verbe **`is`** (*is always secure*), tandis que **`never`** se place **avant** le verbe lexical **`forgets`** (*never forgets*), avec un verbe affirmatif en `-s` pour éviter la double négation.',
-              hint: 'Après "be", mais avant les autres verbes !',
+                'L’adverbe de fréquence se place **après** le verbe **`be`** : *Our network **is always** secure*. Il se place avant les autres verbes : *The admin **never forgets** the update*.',
             },
           },
           {
@@ -240,19 +228,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               '*Everyone in the IT department knows (avec -s) the procedure* et *Network traffic is (au singulier) heavy today* sont des classiques des sujets d’examen.',
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p1_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complete the sentence: "Every packet in an IP network ______ a header that ______ the source and destination IP addresses."',
-              options: [
-                'is having / is containing',
-                'have / contain',
-                'has / contains',
-                'has / is containing',
-              ],
-              correctAnswerIndex: 2,
+                'Every packet in an IP network ___ the source and destination IP addresses.',
+              options: ['contains', 'is containing', 'contain', 'containing'],
+              correctAnswerIndex: 0,
               explanation:
-                'Il s\'agit d\'une vérité technique permanente (Present Simple), et les verbes **`have`** (possession) et **`contain`** (inclusion) sont tous deux des *stative verbs*. Les sujets `Every packet` et `that` (= `a header`) sont au singulier : **`has / contains`**.',
-              hint: '"Every + nom singulier" commande toujours un verbe à la 3e personne du singulier.',
+                'C’est une vérité permanente, donc le Present Simple. Le sujet *every packet* est singulier : **`contains`**. De plus, `contain` est un verbe d’état, qui ne se met pas à la forme en `-ing`.',
             },
           },
           {
@@ -282,6 +264,28 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 '**"By default"** indique le fonctionnement habituel et permanent de la plateforme (`our cloud platform` = `it` $\\rightarrow$ **`replicates`** au Present Simple), tandis que **"but today"** introduit une opération exceptionnelle et temporaire en cours ($\\rightarrow$ **`are routing`** au Present Continuous).',
               hint: 'Opposez "By default" (règle permanente) à "but today" (situation temporaire en cours).',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : Present Simple or Present Continuous',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c1_p1_relier',
+              type: 'match',
+              prompt: 'Match each time marker or verb with its use.',
+              pairs: [
+                { left: 'right now', right: 'Present Continuous: action in progress' },
+                { left: 'every day', right: 'Present Simple: routine' },
+                { left: 'by default', right: 'Present Simple: permanent setting' },
+                { left: 'need, know, contain', right: 'stative verbs: no -ing form' },
+              ],
+              explanation:
+                'Le Present Simple décrit ce qui est habituel ou permanent, le Present Continuous ce qui se passe en ce moment. Les verbes d’état restent au Present Simple.',
             },
           },
         ],
@@ -337,19 +341,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au verbe `be` au passé : il n\'utilise jamais `did` ! On dit *Were the servers online yesterday?* et *The connection wasn\'t stable* (jamais *Did the connection be...*).',
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p2_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Choose the correct Past Simple sentence:',
-              options: [
-                'Did the cybersecurity team detected the intrusion two hours ago?',
-                'The cybersecurity team didn\'t detected the intrusion two hours ago.',
-                'Did the cybersecurity team detect the intrusion two hours ago?',
-                'Was the cybersecurity team detect the intrusion two hours ago?',
-              ],
-              correctAnswerIndex: 2,
+                'This question is correct: "Did the team detected the intrusion two hours ago?"',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Au Past Simple interrogatif, l\'auxiliaire **`Did`** porte déjà la marque du passé, donc le verbe principal reste à la **Base Verbale** : **`Did the cybersecurity team detect...`**.',
-              hint: 'Après "Did", le verbe ne prend jamais "-ed".',
+                'L’auxiliaire **`Did`** porte déjà la marque du passé, donc le verbe reste à la base verbale : *Did the team **detect** the intrusion two hours ago?*',
             },
           },
           {
@@ -462,19 +460,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p2_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Choose the correct combination: "While the engineer ______ the new firewall rules, a malicious botnet suddenly ______ a DDoS attack against the gateway."',
-              options: [
-                'configured / was launching',
-                'was configuring / launched',
-                'was configuring / was launching',
-                'configured / launched',
-              ],
+                'While the engineer ___ the new firewall rules, a botnet suddenly launched an attack.',
+              options: ['configured', 'was configuring', 'is configuring', 'configures'],
               correctAnswerIndex: 1,
               explanation:
-                'La conjonction **`While`** introduit l\'action longue en arrière-plan (**`was configuring`**, Past Continuous), qui est brusquement interrompue (*suddenly*) par l\'événement ponctuel au Past Simple (**`launched`**).',
-              hint: '"While" précède l\'action longue en cours ; "suddenly" annonce l\'événement bref au Past Simple.',
+                'Après **`While`**, l’action longue en arrière-plan se met au Past Continuous : **`was configuring`**. L’action soudaine qui l’interrompt est au Past Simple : *launched*.',
             },
           },
           {
@@ -491,19 +483,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Astuce infaillible : regarde ce qu\'il y a **devant** `used to`. S\'il y a directement le sujet (`He used to...`), mets la **Base Verbale**. S\'il y a le verbe `be` ou `get` (`He is used to...` / `He got used to...`), mets **`Verb-ing`** !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p2_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complete the two clauses: "Before joining university, I ______ (not / use) command-line terminals, but now I am completely used to ______ (manage) Linux servers via SSH."',
-              options: [
-                'didn\'t use to use / manage',
-                'wasn\'t used to use / managing',
-                'didn\'t use to use / managing',
-                'used not to using / manage',
-              ],
-              correctAnswerIndex: 2,
+                'Now I am completely used to ___ Linux servers via SSH.',
+              options: ['managing', 'manage', 'managed', 'have managed'],
+              correctAnswerIndex: 0,
               explanation:
-                'Dans la première proposition, *Before joining university* renvoie à un état passé révolu $\\rightarrow$ négation de `used to + BV` = **`didn\'t use to use`**. Dans la seconde, *I am completely used to...* contient l\'auxiliaire **`am`** (« je suis habitué à »), où `to` est une préposition suivie de **`Verb-ing`** $\\rightarrow$ **`managing`**.',
-              hint: 'Première partie : habitude passée révolue (didn\'t use to + BV). Seconde partie : "am used to" + V-ing.',
+                'Dans **`be used to`** (« être habitué à »), `to` est une préposition : elle est suivie de la forme en **`-ing`**. À ne pas confondre avec *I used to manage* (« autrefois, je gérais »).',
             },
           },
           {
@@ -533,6 +519,28 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 '1) **break** est irrégulier (`break - broke - broken`) $\\rightarrow$ **`broke`** (événement soudain).\n2) Introduit par **`while`**, le transfert en cours est au Past Continuous $\\rightarrow$ **`was forwarding`**.\n3) **set** est un verbe irrégulier invariable (`set - set - set`) $\\rightarrow$ **`set`** (*setted* n\'existe pas !).',
               hint: 'Vérifiez les formes irrégulières de "break" et "set", ainsi que le temps après "while".',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : past tenses and irregular verbs',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c1_p2_relier',
+              type: 'match',
+              prompt: 'Match each base verb with its Past Simple form.',
+              pairs: [
+                { left: 'break', right: 'broke' },
+                { left: 'build', right: 'built' },
+                { left: 'find', right: 'found' },
+                { left: 'set', right: 'set' },
+              ],
+              explanation:
+                '`break` et `find` changent de voyelle, `build` change sa dernière lettre, `set` ne change pas. Attention : *to found* (fonder) est régulier et fait *founded*.',
             },
           },
         ],
@@ -617,19 +625,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Ne traduis jamais le présent français « Il travaille ici depuis 2019 » par un Present Simple anglais : dès que tu vois `since` ou `for` avec une action toujours en cours, élimine `works / is working` et choisis `has worked / has been working` !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p3_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Complete the sentence accurately: "Our data center ______ without any major interruption ______ we ______ the redundant cooling system in 2021."',
-              options: [
-                'is running / since / have installed',
-                'has been running / since / installed',
-                'has been running / for / installed',
-                'runs / since / installed',
-              ],
+                'This sentence is correct: "We have used this server for 2021."',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'L\'action a commencé en 2021 et continue aujourd\'hui $\\rightarrow$ **Present Perfect Continuous** (**`has been running`**). Le point de départ est introduit par **`since`**, suivi d\'une proposition datée en 2021 au **Past Simple** (**`installed`**).',
-              hint: 'Action commencée dans le passé et toujours en cours = Present Perfect (Continuous) ; point de départ = "since" + Past Simple.',
+                'On emploie **`since`** avec un point de départ (*since 2021*) et **`for`** avec une durée (*for five years*).',
             },
           },
           {
@@ -646,19 +648,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si une question commence par **`When...`** ou **`What time...`**, la réponse attendue est à $100\\%$ au **Past Simple** (`When did the server crash?`). Si elle commence par **`How long...`** pour une situation actuelle, c\'est le **Present Perfect** (`How long has the server been down?`).',
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p3_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Choose the correct pair of verb forms: "I ______ (work) in telecommunications for six years now; I first ______ (start) as a junior field technician in 2018."',
-              options: [
-                'worked / have started',
-                'am working / started',
-                'have worked / started',
-                'have worked / have started',
-              ],
+                'I ___ in telecommunications for six years now.',
+              options: ['worked', 'am working', 'have worked', 'had worked'],
               correctAnswerIndex: 2,
               explanation:
-                'La première proposition exprime une durée commencée dans le passé et toujours en cours aujourd\'hui (*for six years **now***) $\\rightarrow$ **Present Perfect** (**`have worked`**). La seconde proposition situe le début de carrière à une date passée révolue (**`in 2018`**) $\\rightarrow$ **Past Simple** (**`started`**).',
-              hint: '"for six years now" (toujours vrai aujourd\'hui) vs "in 2018" (date passée révolue).',
+                'L’action a commencé dans le passé et continue aujourd’hui (*for six years **now***) : on emploie le **Present Perfect**, `have worked`.',
             },
           },
           {
@@ -733,19 +729,35 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C\'est l\'un des pièges les plus fréquents aux examens d\'anglais : dès que le trou à compléter se trouve dans la proposition qui commence par `As soon as`, `Until` ou `When`, barre immédiatement toutes les options contenant `will` !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c1_p3_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complete the sentence correctly: "The network users ______ able to access the intranet until the administrator ______ the DNS configuration."',
-              options: [
-                'won\'t be / will fix',
-                'aren\'t / will fix',
-                'won\'t be / fixes',
-                'won\'t be / fixed',
-              ],
-              correctAnswerIndex: 2,
+                'The users won’t be able to access the intranet until the administrator ___ the DNS configuration.',
+              options: ['will fix', 'fixed', 'is fixing', 'fixes'],
+              correctAnswerIndex: 3,
               explanation:
-                'La proposition principale exprime une conséquence future (**`won\'t be`** = *will not be*), tandis que la subordonnée temporelle introduite par **`until`** (« jusqu\'à ce que ») refuse catégoriquement `will` et prend le **Present Simple** à la 3e personne du singulier (**`fixes`**).',
-              hint: 'Pas de "will" dans la proposition introduite par "until" !',
+                'Après **`until`**, `when` ou `as soon as`, on n’emploie jamais `will` : on met le Present Simple, même si l’idée est future.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : perfect tenses and the future',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c1_p3_relier',
+              type: 'match',
+              prompt: 'Match each sentence with the reason for its tense.',
+              pairs: [
+                { left: 'The exams start on Monday.', right: 'official timetable' },
+                { left: 'Look! The database is going to fail!', right: 'visible evidence' },
+                { left: 'I have just finished the tests.', right: 'very recent past' },
+                { left: 'The disk had failed before we arrived.', right: 'action before another past action' },
+              ],
+              explanation:
+                'Present Simple pour un calendrier, `be going to` pour une preuve visible, Present Perfect avec `just`, Past Perfect pour l’action la plus ancienne.',
             },
           },
         ],
@@ -820,19 +832,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si dans un QCM tu vois `to` juste après `must, can, could, should, may, might, will, would`, élimine l\'option en une seconde ! Seuls `have to`, `ought to`, `be able to` et `be allowed to` comportent `to`.',
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p1_ex1',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Which sentence respects the syntactic rules of English modal verbs?',
-              options: [
-                'After completing this Cisco certification, she will can configure enterprise routers.',
-                'Does the system administrator must to reboot the server tonight?',
-                'After completing this Cisco certification, she will be able to configure enterprise routers.',
-                'He musts update the antivirus definitions before connecting to the LAN.',
-              ],
-              correctAnswerIndex: 2,
+                'This sentence is correct: "She will can configure enterprise routers."',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'On ne peut jamais juxtaposer deux modaux (*will can* est impossible) : au futur, on remplace `can` par son équivalent **`be able to`**, ce qui donne **`will be able to configure`**.',
-              hint: 'Peut-on mettre "will" et "can" côte à côte ?',
+                'Deux modaux ne se suivent jamais. Au futur, `can` est remplacé par **`be able to`** : *She **will be able to** configure enterprise routers*.',
             },
           },
           {
@@ -878,19 +884,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Cherche l\'indice sémantique dans la phrase : si tu vois *forbidden, prohibited, dangerous, confidential, against the rules* $\\rightarrow$ **`mustn\'t`**. Si tu vois *optional, free, automatic, already done, if you don\'t want to* $\\rightarrow$ **`don\'t / doesn\'t have to`**.',
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p1_ex3',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Choose the correct pair of modals: "Students ______ use the open-source software from home for free — they ______ buy a commercial license — but they ______ use it for illegal hacking."',
-              options: [
-                'can / mustn\'t / don\'t have to',
-                'can / don\'t have to / mustn\'t',
-                'must / don\'t have to / needn\'t',
-                'may / mustn\'t / shouldn\'t to',
-              ],
-              correctAnswerIndex: 1,
+                'This software is free: you ___ buy a commercial license.',
+              options: ['mustn’t', 'can’t', 'don’t have to', 'had better', 'should have'],
+              correctAnswerIndex: 2,
               explanation:
-                'Les étudiants **peuvent** (**`can`**) utiliser le logiciel gratuitement ; ils **n\'ont pas besoin** (**`don\'t have to`**, absence d\'obligation) d\'acheter une licence commerciale ; mais il leur est **strictement interdit** (**`mustn\'t`**, prohibition) de s\'en servir pour du piratage illégal.',
-              hint: 'Ne pas avoir besoin d\'acheter une licence (gratuit) = don\'t have to ; interdiction du piratage = mustn\'t.',
+                '**`don’t have to`** exprime une absence d’obligation (« ce n’est pas nécessaire »). **`mustn’t`** serait une interdiction.',
             },
           },
           {
@@ -907,19 +907,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Si la phrase raconte un exploit unique réussi après un effort particulier (*Yesterday, despite the power cut, the team ______ save all the files*), ne coche jamais `could` à l\'affirmative : choisis **`was/were able to`** ou **`managed to`** !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p1_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complete the sentence: "The ransomware attack was extremely sophisticated, but fortunately our cybersecurity engineers ______ isolate the infected subnet before the virus spread."',
-              options: [
-                'could',
-                'were able to',
-                'can',
-                'managed',
-              ],
-              correctAnswerIndex: 1,
+                'The attack was serious, but our engineers ___ isolate the infected subnet in time.',
+              options: ['were able to', 'could', 'can', 'managed'],
+              correctAnswerIndex: 0,
               explanation:
-                'Il s\'agit d\'une réussite ponctuelle dans une situation critique précise du passé (à la forme affirmative) : on ne peut pas utiliser `could`, il faut obligatoirement **`were able to`** (ou *managed **to***, mais l\'option D omet *to*).',
-              hint: 'Pour un succès ponctuel au passé à la forme affirmative, on utilise "was/were able to" et non "could".',
+                'Pour une réussite précise dans le passé, on emploie **`were able to`** (ou *managed to*, avec `to`). `could` décrit une capacité générale.',
             },
           },
           {
@@ -1008,6 +1002,28 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               hint: 'Il s\'agit de deux hypothèses possibles ("or") : la première au passé (devant le participe passé "forgotten"), la seconde au présent (devant la base verbale "be").',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : modal verbs',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c2_p1_relier',
+              type: 'match',
+              prompt: 'Match each modal with its meaning.',
+              pairs: [
+                { left: 'mustn’t', right: 'it is forbidden' },
+                { left: 'don’t have to', right: 'it is not necessary' },
+                { left: 'had better', right: 'strong and urgent advice' },
+                { left: 'must have + past participle', right: 'almost certain about the past' },
+              ],
+              explanation:
+                'Le grand piège est `mustn’t` (interdit) contre `don’t have to` (pas obligé). `had better` est suivi de la base verbale, sans `to`.',
+            },
+          },
         ],
       }),
 
@@ -1091,19 +1107,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans un exercice, regarde toujours la proposition qui est déjà conjuguée : si tu vois **`will + BV`** (ou **`won\'t + BV`**) dans la principale, le verbe de la proposition en `If` doit impérativement être au **Present Simple** !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p2_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complete the First Conditional sentence: "If the developer ______ (not / sanitize) user inputs properly, the web application ______ (be) vulnerable to SQL injection attacks."',
-              options: [
-                'won\'t sanitize / will be',
-                'doesn\'t sanitize / will be',
-                'didn\'t sanitize / will be',
-                'doesn\'t sanitize / would be',
-              ],
-              correctAnswerIndex: 1,
+                'If the developer doesn’t sanitize user inputs, the web application ___ vulnerable to SQL injection attacks.',
+              options: ['would be', 'was', 'would have been', 'will be'],
+              correctAnswerIndex: 3,
               explanation:
-                'Au **First Conditional**, la subordonnée en `If` se construit au **Present Simple** (**`doesn\'t sanitize`** avec le sujet singulier *the developer*) et la proposition principale au futur avec **`will + BV`** (**`will be`**).',
-              hint: 'First Conditional = If + Present Simple, will + Base Verb.',
+                'C’est le **First Conditional** : *If + Present Simple*, puis **`will`** + base verbale. Le risque est réel.',
             },
           },
           {
@@ -1194,19 +1204,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p2_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complete the Third Conditional sentence: "If the telecom operator ______ (test) the failover link before the storm yesterday, thousands of subscribers ______ (not / lose) their internet connection."',
-              options: [
-                'tested / wouldn\'t lose',
-                'would have tested / hadn\'t lost',
-                'had tested / wouldn\'t have lost',
-                'had tested / wouldn\'t lose',
-              ],
-              correctAnswerIndex: 2,
+                'If the operator had tested the failover link before the storm yesterday, thousands of subscribers ___ their connection.',
+              options: ['wouldn’t have lost', 'wouldn’t lose', 'won’t lose', 'didn’t lose'],
+              correctAnswerIndex: 0,
               explanation:
-                'L\'indice **`yesterday`** prouve qu\'on parle d\'un scénario irréel dans le **passé** (**Third Conditional**) : **`If + Past Perfect`** (**`had tested`**) dans la subordonnée, et **`wouldn\'t have + Past Participle`** (**`wouldn\'t have lost`**) dans la principale.',
-              hint: 'Irréel du passé ("yesterday") = Third Conditional : If + had + V-pp, would(n\'t) have + V-pp.',
+                'L’hypothèse porte sur le passé : *If + Past Perfect*, puis **`would have`** + participe passé.',
             },
           },
           {
@@ -1223,19 +1227,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour transformer `If ... don\'t/doesn\'t` en `Unless`, supprime `don\'t/doesn\'t`, mais **n\'oublie surtout pas de remettre le `-s` au verbe si le sujet est à la 3e personne du singulier** (*If he doesn\'t pay* $\\rightarrow$ *Unless he **pays***) !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p2_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Choose the sentence that has the EXACT same meaning as: "If the client does not renew the SSL certificate today, browsers will display a security warning."',
-              options: [
-                'Unless the client does not renew the SSL certificate today, browsers will display a security warning.',
-                'Unless the client renew the SSL certificate today, browsers will display a security warning.',
-                'Unless the client will renew the SSL certificate today, browsers will display a security warning.',
-                'Unless the client renews the SSL certificate today, browsers will display a security warning.',
-              ],
-              correctAnswerIndex: 3,
+                'This sentence is correct: "Unless the client does not renew the certificate, browsers will display a warning."',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                '**`Unless`** remplace **`If ... does not`**. Le verbe passe donc à la forme affirmative du **Present Simple** et s\'accorde avec le sujet singulier `the client` (3e personne du singulier $\\rightarrow$ **`renews`** avec `-s`, sans `will`).',
-              hint: 'Unless = If ... not -> verbe affirmatif au Present Simple. N\'oubliez pas le "-s" avec "the client" !',
+                '**`Unless`** contient déjà la négation (= *if ... not*). Il faut donc un verbe affirmatif : *Unless the client **renews** the certificate*.',
             },
           },
           {
@@ -1265,6 +1263,28 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'Dans la proposition *"______ the data center had a secondary fiber link last month..."*, le premier mot manquant est l\'auxiliaire du Past Perfect placé en inversion devant le sujet (remplaçant *If the data center **had** had...*) : **`Had`** (*Had the data center had...*). Si on mettait *If*, on n\'aurait qu\'un seul *had* (Past Simple, incompatible avec *last month* et *would not have lasted*).',
               hint: 'Au Third Conditional ("last month" + "would not have lasted"), le Past Perfect du verbe "have" est "had had". En inversion sans "If", le premier "Had" passe devant le sujet.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : the four conditionals',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c2_p2_relier',
+              type: 'match',
+              prompt: 'Match each conditional with its structure.',
+              pairs: [
+                { left: 'Zero Conditional', right: 'If + present, present' },
+                { left: 'First Conditional', right: 'If + present, will + verb' },
+                { left: 'Second Conditional', right: 'If + past, would + verb' },
+                { left: 'Third Conditional', right: 'If + past perfect, would have + participle' },
+              ],
+              explanation:
+                'Zero : toujours vrai. First : possible. Second : imaginaire dans le présent. Third : imaginaire dans le passé, trop tard.',
             },
           },
         ],
@@ -1321,19 +1341,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'N\'oublie jamais d\'accorder `is/are`, `was/were` ou `has/have been` avec le **nouveau sujet** passif, pas avec l\'ancien sujet actif ! (*The engineer [sing.] configured **the routers [plur.]*** $\\rightarrow$ ***The routers were** configured...*).',
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p3_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Transform into the Passive Voice: "Someone stole three laptops from the computer lab last night."',
-              options: [
-                'Three laptops was stolen from the computer lab last night by someone.',
-                'Three laptops were stole from the computer lab last night.',
-                'Three laptops were stolen from the computer lab last night.',
-                'Three laptops have been stolen from the computer lab last night.',
-              ],
+                'Active: "Someone stole three laptops last night." Passive: "Three laptops ___ last night."',
+              options: ['was stolen', 'were stole', 'were stolen', 'have been stolen'],
               correctAnswerIndex: 2,
               explanation:
-                'L\'objet pluriel **`Three laptops`** devient sujet. Le verbe actif `stole` est au **Past Simple** (`steal - stole - stolen`) et l\'indice `last night` impose le Past Simple : `BE` au Past Simple pluriel = **`were`** + Past Participle **`stolen`**. Le sujet vague `Someone` est omis.',
-              hint: '"stole" est au Past Simple ("last night"), "Three laptops" est pluriel, et le participe passé de "steal" est "stolen".',
+                'Le sujet est pluriel et l’action est datée (*last night*) : Past Simple passif, **`were`** + participe passé **`stolen`**.',
             },
           },
           {
@@ -1388,19 +1402,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p3_ex2',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Choose the correct passive transformation of: "Our network engineers are currently upgrading the core routers."',
-              options: [
-                'The core routers are currently upgraded by our network engineers.',
-                'The core routers have currently been upgraded by our network engineers.',
-                'The core routers are currently being upgraded by our network engineers.',
-                'The core routers is currently being upgraded by our network engineers.',
-              ],
+                'Active: "Our engineers are upgrading the core routers." Passive: "The core routers ___ by our engineers."',
+              options: ['are upgraded', 'have been upgraded', 'are being upgraded', 'is being upgraded'],
               correctAnswerIndex: 2,
               explanation:
-                'Le verbe actif **`are currently upgrading`** est au **Present Continuous**. Au passif avec le nouveau sujet pluriel **`The core routers`**, on utilise **`are + (currently) + being + Past Participle`** : **`The core routers are currently being upgraded by our network engineers`**.',
-              hint: 'Au Present Continuous passif, il faut impérativement "am/is/are + BEING + Past Participle".',
+                'Au Present Continuous, le passif se forme avec **`are being`** + participe passé.',
             },
           },
           {
@@ -1475,19 +1483,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Le piège *"A network failure was occurred"* ou *"The meeting was taken place"* tombe presque chaque année : coche toujours la forme active **`occurred` / `took place`** !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c2_p3_ex5',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Which of the following technical sentences is grammatically CORRECT?',
-              options: [
-                'A critical kernel panic was occurred on the primary server at midnight.',
-                'The security breach is currently being looked into by the forensic team.',
-                'The optical backbone is consisted of four redundant wavelength channels.',
-                'The maintenance operation was taken place during off-peak hours.',
-              ],
+                'This sentence is correct: "The maintenance operation was taken place yesterday."',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Les verbes **`occur`**, **`consist of`** et **`take place`** ne se mettent **jamais** au passif (il faudrait dire *occurred*, *consists of*, *took place*). En revanche, **`is currently being looked into`** est le passif Present Continuous parfaitement correct du verbe prépositionnel *look into* (= investigate), qui conserve sa préposition `into`.',
-              hint: 'Rappelez-vous quels verbes sont intransitifs ("occur, consist of, take place") et ne supportent jamais la voix passive.',
+                '**`take place`**, `occur` et `consist of` ne se mettent jamais au passif. Il faut dire : *The maintenance operation **took place** yesterday*.',
             },
           },
           {
@@ -1517,6 +1519,28 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 'L\'entreprise **fera auditer** son infrastructure par un organisme tiers (*by an independent ISO 27001 certification body*) : c\'est la structure causative passive **`have + Object + Past Participle`** au futur $\\rightarrow$ **`will have`** *its entire cloud infrastructure* **`audited`**.',
               hint: 'Structure causative "faire faire quelque chose par quelqu\'un" = have + Object + Past Participle.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : the passive voice',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c2_p3_relier',
+              type: 'match',
+              prompt: 'Match each active form with its passive form.',
+              pairs: [
+                { left: 'They test it.', right: 'It is tested.' },
+                { left: 'They tested it.', right: 'It was tested.' },
+                { left: 'They have tested it.', right: 'It has been tested.' },
+                { left: 'They will test it.', right: 'It will be tested.' },
+              ],
+              explanation:
+                'On conjugue **`be`** au temps du verbe actif, puis on ajoute le participe passé.',
             },
           },
         ],
@@ -1593,19 +1617,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Après une **Preposition** (`for, of, without, by, before, after, about, in, at, on`), tout verbe doit obligatoirement se mettre à la forme **`Verb-ing`** (*Thank you for **helping** me / Before **rebooting** the server...*) !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p1_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Identify the correct form and parts of speech: "The firewall automatically blocks any packet without ______ ______ digital signature."',
-              options: [
-                'verify / it\'s',
-                'verifying / it\'s',
-                'verifying / its',
-                'to verify / its',
-              ],
-              correctAnswerIndex: 2,
+                'The firewall blocks any packet without ___ its digital signature.',
+              options: ['verify', 'verifying', 'to verify', 'verifies'],
+              correctAnswerIndex: 1,
               explanation:
-                '**`without`** est une **Preposition**, donc le verbe qui la suit prend obligatoirement la forme en **`-ing`** (**`verifying`**). Devant le groupe nominal *digital signature*, il faut le déterminant possessif neutre sans apostrophe **`its`** (*it\'s* = *it is*).',
-              hint: 'Après la préposition "without", quelle forme prend le verbe ? Et quelle est la différence entre "its" et "it\'s" ?',
+                '**`without`** est une préposition : le verbe qui suit prend toujours la forme en **`-ing`**.',
             },
           },
           {
@@ -1622,19 +1640,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'En QCM, dès que tu vois un trait d\'union entre un nombre et une unité devant un nom (`a 10-gigabit port`, `a three-month internship`), élimine toutes les réponses qui mettent un `-s` à l\'unité !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p1_ex2',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Choose the grammatically correct technical sentence:',
-              options: [
-                'We deployed a 48-ports switch that transmits data very fastly.',
-                'We deployed a 48-port switch that transmits data very fast.',
-                'We deployed a 48-ports switch that transmits data very fast.',
-                'We deployed a 48-port switch that transmits data very good.',
-              ],
+                'This noun phrase is correct: "a 48-ports switch".',
+              options: ['Vrai', 'Faux'],
               correctAnswerIndex: 1,
               explanation:
-                'Devant le nom `switch`, l\'adjectif composé **`48-port`** reste au **singulier** sans `-s`. De plus, **`fast`** est à la fois adjectif et adverbe (*fastly* n\'existe pas en anglais, et l\'adverbe correspondant à *good* est *well*).',
-              hint: 'Un adjectif composé avec un nombre ("48-port") ne prend jamais de "-s", et quel est l\'adverbe de "fast" ?',
+                'Devant un nom, l’adjectif composé reste au singulier : *a **48-port** switch*. Un adjectif anglais ne prend jamais de `-s`.',
             },
           },
           {
@@ -1772,19 +1784,35 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un dernier détail sur les quantifieurs : utilise **`many / a few / fewer`** avec les noms **dénombrables pluriels** (*fewer packets, many servers*) et **`much / a little / less`** avec les noms **indénombrables singuliers** (*less traffic, much information, little bandwidth*).',
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p1_ex6',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Complete the technical review: "This new compression algorithm requires ______ bandwidth and generates ______ packet errors than the previous 32-______ version."',
-              options: [
-                'fewer / less / bits',
-                'less / fewer / bit',
-                'less / less / bits',
-                'fewer / fewer / bit',
-              ],
-              correctAnswerIndex: 1,
+                'This new algorithm generates ___ packet errors than the previous one.',
+              options: ['less', 'little', 'few', 'fewer'],
+              correctAnswerIndex: 3,
               explanation:
-                '1) **`bandwidth`** est un nom **indénombrable** $\\rightarrow$ comparatif **`less`** (*less bandwidth*).\n2) **`packet errors`** est un nom **dénombrable pluriel** $\\rightarrow$ comparatif **`fewer`** (*fewer packet errors*).\n3) Devant le nom `version`, le modificateur composé **`32-bit`** reste obligatoirement au **singulier**.',
-              hint: '"bandwidth" est indénombrable (less) ; "errors" est dénombrable pluriel (fewer) ; "32-bit" est un adjectif composé devant un nom (singulier).',
+                '*Packet errors* est dénombrable et au pluriel : on emploie **`fewer`**. On emploie **`less`** avec un nom indénombrable, comme *bandwidth*.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : parts of speech and linking words',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c3_p1_relier',
+              type: 'match',
+              prompt: 'Match each word with how it is used.',
+              pairs: [
+                { left: 'although', right: 'followed by a subject and a verb' },
+                { left: 'despite', right: 'followed by a noun, without "of"' },
+                { left: 'actually', right: 'means "en réalité" in French' },
+                { left: 'eventually', right: 'means "finalement" in French' },
+              ],
+              explanation:
+                '`although` introduit une proposition, `despite` un nom. `actually` et `eventually` sont des faux amis : « actuellement » se dit *currently*, « éventuellement » se dit *possibly*.',
             },
           },
         ],
@@ -1843,19 +1871,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Attention au futur en `am / is / are going to + BV` : au discours indirect, il suffit de mettre `be` au passé $\\rightarrow$ **`was / were going to + BV`** !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p2_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Convert into Reported Speech: The developer said, "I have already tested the API, and I will deploy it on the cloud server."',
-              options: [
-                'The developer said that he has already tested the API, and he would deploy it on the cloud server.',
-                'The developer said that he had already tested the API, and he will deploy it on the cloud server.',
-                'The developer said that he had already tested the API, and he would deploy it on the cloud server.',
-                'The developer said that I had already tested the API, and I would deploy it on the cloud server.',
-              ],
-              correctAnswerIndex: 2,
+                'The developer said, "I will deploy it." Reported speech: The developer said that he ___ it.',
+              options: ['will deploy', 'deployed', 'has deployed', 'would deploy'],
+              correctAnswerIndex: 3,
               explanation:
-                'Après **`The developer said`** (au passé) : le pronom `I` devient **`he`**, le Present Perfect **`have already tested`** recule au **Past Perfect (`had already tested`)**, et le futur **`will deploy`** devient **`would deploy`**.',
-              hint: 'Present Perfect -> Past Perfect (had + V-pp) ; will -> would ; I -> he.',
+                'Quand le verbe introducteur est au passé, `will` devient **`would`**, et `I` devient `he`.',
             },
           },
           {
@@ -1901,19 +1923,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un coup d\'œil suffit en QCM : s\'il y a un pronom personnel juste après le verbe (`___ us that...`), choisis **`told`**. S\'il y a directement `that` (`___ that...`) ou `to us` (`___ to us that...`), choisis **`said`** !',
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p2_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'Choose the grammatically correct sentence:',
-              options: [
-                'The CIO told that the company would migrate to a hybrid cloud architecture.',
-                'The CIO said us that the company would migrate to a hybrid cloud architecture.',
-                'The CIO told to us that the company would migrate to a hybrid cloud architecture.',
-                'The CIO told us that the company would migrate to a hybrid cloud architecture.',
-              ],
-              correctAnswerIndex: 3,
+                'This sentence is correct: "The CIO said us that the company would migrate to the cloud."',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
               explanation:
-                'Le verbe **`tell` (`told`)** doit être suivi directement d\'un complément de personne sans préposition `to` : **`The CIO told us that...`** (avec `said`, il faudrait écrire *The CIO said that...* ou *The CIO said to us that...*).',
-              hint: '"tell + somebody + (that)" vs "say + (to somebody) + (that)".',
+                '**`say`** ne prend pas directement la personne : on dit *said **to** us* ou, mieux, *The CIO **told us** that…*',
             },
           },
           {
@@ -1968,19 +1984,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p2_ex4',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Convert both questions into Reported Speech: The auditor asked the sysadmin, "(1) Why did the firewall crash last night, and (2) have you restored the configuration yet?"',
-              options: [
-                'The auditor asked the sysadmin why had the firewall crashed the night before, and if had he restored the configuration yet.',
-                'The auditor asked the sysadmin why did the firewall crash the night before, and whether he had restored the configuration yet?',
-                'The auditor asked the sysadmin why the firewall had crashed the night before, and whether he had restored the configuration yet.',
-                'The auditor asked to the sysadmin why the firewall crashed last night, and that he had restored the configuration yet.',
-              ],
-              correctAnswerIndex: 2,
+                'The auditor asked, "Why did the firewall crash?" Reported speech: The auditor asked why the firewall ___.',
+              options: ['did crash', 'crashes', 'has crashed', 'had crashed'],
+              correctAnswerIndex: 3,
               explanation:
-                'Dans (1), la *Wh- question* au Past Simple (*Why did the firewall crash...*) perd l\'auxiliaire `did`, reprend l\'ordre affirmatif `Subject + Verb` au **Past Perfect** (**`why the firewall had crashed`**) et change `last night` en **`the night before`**. Dans (2), la *Yes/No question* au Present Perfect (*have you restored...*) est introduite par **`whether`** (ou `if`) suivi de l\'ordre affirmatif `Subject + Past Perfect` (**`whether he had restored`**), avec un point final.',
-              hint: 'Dans une question indirecte : 1) supprimez "did" et passez au Past Perfect ; 2) remettez l\'ordre Sujet + Verbe ("the firewall had crashed" / "he had restored") ; 3) utilisez "if / whether" pour la question fermée.',
+                'La question rapportée reprend l’ordre sujet + verbe, sans `did`, et le Past Simple recule au Past Perfect : **`had crashed`**.',
             },
           },
           {
@@ -2041,6 +2051,28 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               hint: 'Vérifiez : said to -> told ; must -> had to ; here -> there ; tomorrow -> the next day ; et l\'ordre affirmatif sans inversion dans la question en "how many".',
             },
           },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : reported speech',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c3_p2_relier',
+              type: 'match',
+              prompt: 'Match each word in direct speech with its form in reported speech.',
+              pairs: [
+                { left: 'tomorrow', right: 'the next day' },
+                { left: 'two days ago', right: 'two days before' },
+                { left: 'today', right: 'that day' },
+                { left: 'must', right: 'had to' },
+              ],
+              explanation:
+                'On change de point de vue : les repères de temps, de lieu et les temps des verbes reculent d’un cran.',
+            },
+          },
         ],
       }),
 
@@ -2094,19 +2126,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dans les questions de définition technique : `translates the entire high-level source code into machine code before execution` = **`Compiler`** $\\neq$ `translates and executes code line by line at runtime` = **`Interpreter`**.',
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p3_ex1',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Which technical term matches this definition: "A low-level software program permanently etched into a hardware device\'s non-volatile memory (such as a router\'s ROM or a motherboard\'s BIOS/UEFI) to control its basic hardware functions"?',
-              options: [
-                'Volatile RAM',
-                'Firmware',
-                'Open-source compiler',
-                'Middleware',
-              ],
-              correctAnswerIndex: 1,
+                'The low-level software stored in the non-volatile memory of a router is called ___.',
+              options: ['middleware', 'volatile RAM', 'a compiler', 'firmware'],
+              correctAnswerIndex: 3,
               explanation:
                 'Le **`Firmware`** (micrologiciel) est le programme de bas niveau stocké en mémoire non volatile (ROM / Flash / EEPROM) qui pilote directement un équipement matériel (routeur, carte mère BIOS/UEFI, carte réseau).',
-              hint: 'Il s\'agit d\'un micrologiciel situé à mi-chemin entre "hardware" et "software", stocké en mémoire non volatile.',
             },
           },
           {
@@ -2183,19 +2209,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             },
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p3_ex3',
-              type: 'mcq',
+              type: 'true_false',
               prompt:
-                'An employee receives a deceptive email pretending to come from the company\'s IT Helpdesk, asking them to enter their login credentials on a fake web portal. What type of cyberattack is this?',
-              options: [
-                'A Distributed Denial of Service (DDoS) attack',
-                'A Phishing attack',
-                'Hardware attenuation',
-                'Load balancing',
-              ],
-              correctAnswerIndex: 1,
+                'An email that imitates the IT Helpdesk to steal login credentials is a phishing attack.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
               explanation:
                 'Un courriel frauduleux usurpant l\'identité d\'un service légitime pour inciter la victime à divulguer ses identifiants de connexion (*login credentials*) sur un faux portail est la définition exacte d\'une attaque par **`Phishing`** (hameçonnage).',
-              hint: 'Quel terme désigne l\'hameçonnage par courriel frauduleux visant à dérober des identifiants ("credentials") ?',
             },
           },
           {
@@ -2241,19 +2261,13 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Deux règles d\'or des QCM d\'anglais des affaires :\n1) `Dear Mr./Ms. [Nom]` $\\rightarrow$ **`Yours sincerely`** vs `Dear Sir or Madam` (anonyme) $\\rightarrow$ **`Yours faithfully`**.\n2) **`I look forward to + Verb-ING`** (*I look forward to working with you*).',
             exercise: {
               id: 'lmd_srit_l1_anglais_c3_p3_ex5',
-              type: 'mcq',
+              type: 'fill_words',
               prompt:
-                'Choose the most accurate and grammatically correct closing for a formal business email addressed to "Dear Ms. Bamba,":',
-              options: [
-                'Please find in attachment the network audit. I look forward to hear from you soon. Yours faithfully,',
-                'Please find attached the network audit. I look forward to hearing from you soon. Yours sincerely,',
-                'Please find attached the network audit. I am looking forward to hear from you soon. Best regard,',
-                'Here is the attachment of the network audit. I look forward to hearing from you soon. Yours faithfully,',
-              ],
-              correctAnswerIndex: 1,
+                'In a formal email: "I look forward to ___ from you soon."',
+              options: ['hear', 'heard', 'be hearing', 'hearing'],
+              correctAnswerIndex: 3,
               explanation:
-                '1) La formule standard pour une pièce jointe est **`Please find attached...`**.\n2) L\'expression **`look forward to`** est suivie d\'un gérondif en **`-ing`** (**`I look forward to hearing from you soon`**).\n3) Lorsque le destinataire est nommé (*Dear Ms. Bamba,*), la formule de clôture formelle correspondante est **`Yours sincerely,`** (*Yours faithfully* s\'emploie après *Dear Sir or Madam*).',
-              hint: 'Vérifiez : 1) "Please find attached" ; 2) "look forward to + V-ing" ; 3) "Dear Ms. Bamba" -> "Yours sincerely".',
+                'Dans **`look forward to`**, `to` est une préposition, donc le verbe prend la forme en **`-ing`** : *I look forward to hearing from you*.',
             },
           },
           {
@@ -2283,6 +2297,28 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               explanation:
                 '1) Après *explained* (au passé, *yesterday*), le verbe actif `caused` (le bug a causé la panne) recule au **Past Perfect actif** : **`had caused`**.\n2) L\'ordre négatif rapporté après *warned the team* se construit avec **`not to + Base Verb`** : **`not to reboot`**.\n3) Dans la subordonnée temporelle passive introduite par **`until`** au discours indirect passé, la configuration de sauvegarde subit l\'action d\'être sauvegardée (voix passive au passé, sans `will/would`) : **`was saved`**.',
               hint: '1) Discours indirect au passé : le bug a causé la panne (actif -> had caused) ; 2) Ordre négatif : warned + Object + not to + BV ; 3) Passif après "until" au passé : was saved.',
+            },
+          },
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : technical vocabulary',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_anglais_c3_p3_relier',
+              type: 'match',
+              prompt: 'Match each networking term with its definition.',
+              pairs: [
+                { left: 'Bandwidth', right: 'maximum theoretical capacity of a link' },
+                { left: 'Throughput', right: 'amount of data really transferred per second' },
+                { left: 'Latency', right: 'time a packet takes to arrive' },
+                { left: 'Jitter', right: 'variation of the latency' },
+              ],
+              explanation:
+                '`Bandwidth` est la capacité maximale, `throughput` le débit réel. `Latency` est le délai, `jitter` la variation de ce délai.',
             },
           },
         ],

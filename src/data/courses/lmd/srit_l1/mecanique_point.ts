@@ -145,18 +145,28 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Produit scalaire', 'Le produit scalaire',
             r`Le produit scalaire de $\vec u = (x, y, z)$ et $\vec v = (x', y', z')$ est un **nombre** : $\vec u\cdot\vec v = xx' + yy' + zz' = \|\vec u\|\,\|\vec v\|\cos\alpha$, où $\alpha$ est l’angle entre les vecteurs. Il est nul quand les vecteurs sont perpendiculaires.`,
-            qcm('lmd_srit_l1_meca_ch1_p1_ex1',
-              r`Que vaut le produit scalaire $\vec u\cdot\vec v$ pour $\vec u = (1, 2, 2)$ et $\vec v = (2, 0, 1)$ ?`,
-              ['2', '4', '5', '(2, 0, 2)'],
-              1, r`$\vec u\cdot\vec v = 1\times2 + 2\times0 + 2\times1 = 2 + 0 + 2 = 4$. C’est un nombre, pas un vecteur.`,
-              'Multiplie composante par composante, puis additionne.')),
+            {
+              id: 'lmd_srit_l1_meca_ch1_p1_ex1',
+              type: 'fill_words',
+              prompt:
+                'Le produit scalaire de $\\vec u = (1, 2, 2)$ et $\\vec v = (2, 0, 1)$ vaut ___.',
+              options: ['2', '4', '5', '3'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\vec u\\cdot\\vec v = 1\\times2 + 2\\times0 + 2\\times1 = 2 + 0 + 2 = 4$. C’est un nombre, pas un vecteur.',
+            }),
           step(2, 'propriete', 'Norme', 'La norme d’un vecteur',
             r`La norme (longueur) d’un vecteur s’obtient avec le produit scalaire du vecteur par lui-même : $\|\vec u\| = \sqrt{\vec u\cdot\vec u} = \sqrt{x^2 + y^2 + z^2}$. Un vecteur **unitaire** a une norme égale à 1.`,
-            qcm('lmd_srit_l1_meca_ch1_p1_ex2',
-              r`Quelle est la norme du vecteur $\vec u = (2, 3, 6)$ ?`,
-              ['11', '49', '7', r`$\sqrt{11}$`],
-              2, r`$\|\vec u\| = \sqrt{4 + 9 + 36} = \sqrt{49} = 7$.`,
-              'Additionne les carrés des composantes, puis prends la racine.')),
+            {
+              id: 'lmd_srit_l1_meca_ch1_p1_ex2',
+              type: 'fill_words',
+              prompt:
+                'La norme du vecteur $\\vec u = (2, 3, 6)$ vaut ___.',
+              options: ['11', '49', '36', '7'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$\\|\\vec u\\| = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7$.',
+            }),
           step(3, 'methode', 'Produit vectoriel', 'Calculer un produit vectoriel',
             r`Le produit vectoriel $\vec u\wedge\vec v$ est un **vecteur** perpendiculaire à $\vec u$ et à $\vec v$, orienté par la règle de la main droite. Composantes : $(yz' - zy',\; zx' - xz',\; xy' - yx')$. Pour la base : $\vec i\wedge\vec j = \vec k$, $\vec j\wedge\vec k = \vec i$, $\vec k\wedge\vec i = \vec j$.`,
             qcm('lmd_srit_l1_meca_ch1_p1_ex3',
@@ -181,11 +191,38 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Dérive d’abord $\theta(t) = 3t$.`)),
           step(6, 'piege', 'Ordre', 'Le produit vectoriel n’est pas commutatif',
             r`Piège : $\vec v\wedge\vec u = -\,\vec u\wedge\vec v$ (antisymétrie). Inverser l’ordre change le sens du vecteur obtenu. En particulier $\vec j\wedge\vec i = -\vec k$. Le produit scalaire, lui, est commutatif.`,
-            qcm('lmd_srit_l1_meca_ch1_p1_ex6',
-              r`On sait que $\vec u\wedge\vec v = (6, -3, 1)$. Que vaut $\vec v\wedge\vec u$ ?`,
-              ['(6, −3, 1)', '(−6, 3, −1)', '(0, 0, 0)', '(1, −3, 6)'],
-              1, r`Antisymétrie : $\vec v\wedge\vec u = -\vec u\wedge\vec v = (-6, 3, -1)$.`,
-              'Inverser l’ordre change tous les signes.')),
+            {
+              id: 'lmd_srit_l1_meca_ch1_p1_ex6',
+              type: 'true_false',
+              prompt:
+                'Si $\\vec u\\wedge\\vec v = (6, -3, 1)$, alors $\\vec v\\wedge\\vec u = (6, -3, 1)$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Le produit vectoriel est antisymétrique : en échangeant les deux vecteurs, on change le signe. $\\vec v\\wedge\\vec u = (-6, 3, -1)$.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le calcul vectoriel',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch1_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque opération à ce qu’elle donne.',
+              pairs: [
+                { left: 'Produit scalaire', right: 'un nombre, $uv\\cos\\theta$' },
+                { left: 'Produit vectoriel', right: 'un vecteur perpendiculaire aux deux autres' },
+                { left: 'Norme du produit vectoriel', right: 'l’aire du parallélogramme' },
+                { left: 'Produit scalaire nul', right: 'deux vecteurs perpendiculaires (non nuls)' },
+              ],
+              explanation:
+                'Le produit scalaire sert au travail d’une force, le produit vectoriel au moment d’une force et à la force magnétique.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -221,18 +258,28 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$\cos\frac{\pi}{3} = \frac12$ et $\sin\frac{\pi}{3} = \frac{\sqrt3}{2}$.`)),
           step(2, 'methode', 'Inverse', 'Retrouver ρ et θ',
             r`À partir des cartésiennes : $\rho = \sqrt{x^2 + y^2}$ et $\tan\theta = \frac{y}{x}$ (en choisissant l’angle selon le quadrant où se trouve le point).`,
-            qcm('lmd_srit_l1_meca_ch1_p2_ex2',
-              r`Un point du plan a pour coordonnées cartésiennes $x = 3\text{ m}$ et $y = 4\text{ m}$. Que vaut sa coordonnée polaire $\rho$ ?`,
-              [r`$7\text{ m}$`, r`$25\text{ m}$`, r`$1\text{ m}$`, r`$5\text{ m}$`],
-              3, r`$\rho = \sqrt{3^2 + 4^2} = \sqrt{25} = 5\text{ m}$.`,
-              'Pense au théorème de Pythagore.')),
+            {
+              id: 'lmd_srit_l1_meca_ch1_p2_ex2',
+              type: 'fill_words',
+              prompt:
+                'Un point du plan a pour coordonnées $x = 3\\text{ m}$ et $y = 4\\text{ m}$. Sa coordonnée polaire $\\rho$ vaut ___.',
+              options: ['5 m', '7 m', '25 m', '1 m'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$\\rho = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5\\text{ m}$.',
+            }),
           step(3, 'propriete', 'Vecteur position', 'Le vecteur position en cylindriques',
             r`La base cylindrique $(\vec e_\rho, \vec e_\theta, \vec e_z)$ est **mobile** : $\vec e_\rho$ pointe de l’axe vers le point. Le vecteur position s’écrit donc simplement $\overrightarrow{OM} = \rho\,\vec e_\rho + z\,\vec e_z$ : toute l’information sur $\theta$ est cachée dans la direction de $\vec e_\rho$.`,
-            qcm('lmd_srit_l1_meca_ch1_p2_ex3',
-              'Quelle est l’expression correcte du vecteur position OM en coordonnées cylindriques (ρ, θ, z) ?',
-              [r`$\rho\,\vec e_\rho + \theta\,\vec e_\theta + z\,\vec e_z$`, r`$\rho\,\vec e_\rho + z\,\vec e_z$`, r`$\rho\,\vec e_\rho + \rho\theta\,\vec e_\theta + z\,\vec e_z$`, r`$\rho\,\vec e_\theta + z\,\vec e_z$`],
-              1, r`$\vec e_\rho$ pointe déjà dans la direction du point : $\overrightarrow{OM} = \rho\,\vec e_\rho + z\,\vec e_z$, sans composante sur $\vec e_\theta$.`,
-              r`Dans quelle direction pointe $\vec e_\rho$ ?`)),
+            {
+              id: 'lmd_srit_l1_meca_ch1_p2_ex3',
+              type: 'true_false',
+              prompt:
+                'En coordonnées cylindriques, le vecteur position s’écrit $\\rho\\,\\vec e_\\rho + \\theta\\,\\vec e_\\theta + z\\,\\vec e_z$.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\vec e_\\rho$ pointe déjà dans la direction du point : $\\overrightarrow{OM} = \\rho\\,\\vec e_\\rho + z\\,\\vec e_z$, sans composante sur $\\vec e_\\theta$.',
+            }),
           step(4, 'methode', 'Déplacement', 'Le déplacement élémentaire',
             r`Quand M se déplace de $d\rho$, $d\theta$ et $dz$, il parcourt $d\overrightarrow{OM} = d\rho\,\vec e_\rho + \rho\,d\theta\,\vec e_\theta + dz\,\vec e_z$. Sur un cercle de rayon $\rho$ constant, la longueur d’un arc d’angle $\Delta\theta$ vaut $\rho\,\Delta\theta$ (θ en radians). Le volume élémentaire vaut $d\tau = \rho\,d\rho\,d\theta\,dz$.`,
             qcm('lmd_srit_l1_meca_ch1_p2_ex4',
@@ -249,11 +296,38 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$\cos\frac{\pi}{3} = \frac12$.`)),
           step(6, 'piege', 'Base mobile', 'Les vecteurs de la base cylindrique bougent',
             r`Piège : contrairement à $\vec i$, $\vec j$, $\vec k$, les vecteurs $\vec e_\rho$ et $\vec e_\theta$ **changent de direction** quand le point tourne. On ne peut donc pas les sortir d’une dérivée comme des constantes. Seul $\vec e_z$ est fixe.`,
-            qcm('lmd_srit_l1_meca_ch1_p2_ex6',
-              'Un point M tourne autour de l’axe Oz. Parmi les vecteurs de la base cylindrique, lequel reste constant au cours du mouvement ?',
-              [r`$\vec e_\rho$`, r`$\vec e_\theta$`, r`$\vec e_z$`, 'Les trois'],
-              2, r`$\vec e_\rho$ et $\vec e_\theta$ tournent avec le point (ils dépendent de $\theta$) ; seul $\vec e_z$, parallèle à l’axe, reste fixe.`,
-              'Lequel ne dépend pas de θ ?')),
+            {
+              id: 'lmd_srit_l1_meca_ch1_p2_ex6',
+              type: 'fill_words',
+              prompt:
+                'Un point tourne autour de l’axe $Oz$. Dans la base cylindrique, le seul vecteur qui reste constant est ___.',
+              options: ['$\\vec e_\\rho$', '$\\vec e_z$', '$\\vec e_\\theta$'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\vec e_\\rho$ et $\\vec e_\\theta$ tournent avec le point (ils dépendent de $\\theta$) ; seul $\\vec e_z$, parallèle à l’axe, reste fixe.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les systèmes de coordonnées',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch1_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque relation à ce qu’elle permet de trouver.',
+              pairs: [
+                { left: '$\\rho\\cos\\theta$', right: 'l’abscisse $x$ en cylindriques' },
+                { left: '$\\sqrt{x^2 + y^2}$', right: 'la distance $\\rho$ à l’axe $Oz$' },
+                { left: '$r\\cos\\theta$', right: 'la cote $z$ en sphériques' },
+                { left: '$\\rho\\,\\Delta\\theta$', right: 'la longueur d’un arc de cercle' },
+              ],
+              explanation:
+                'En sphériques, $\\theta$ se mesure depuis l’axe $Oz$ : ce n’est pas le même angle qu’en cylindriques.',
+            },
+          },
         ],
       }),
     ],
@@ -297,11 +371,16 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Vitesse', 'Le vecteur vitesse en cartésiennes',
             r`$\vec v = \frac{d\overrightarrow{OM}}{dt} = \dot x\,\vec i + \dot y\,\vec j + \dot z\,\vec k$ (le point au-dessus signifie « dérivée par rapport au temps »). La vitesse est toujours **tangente à la trajectoire**. Sa norme vaut $\sqrt{\dot x^2 + \dot y^2 + \dot z^2}$.`,
-            qcm('lmd_srit_l1_meca_ch2_p1_ex1',
-              r`Un point se déplace dans le plan avec $x(t) = 2t^2$ et $y(t) = 3t$ (en mètres, $t$ en secondes). Quelle est la norme de sa vitesse à $t = 1\text{ s}$ ?`,
-              [r`$7\text{ m/s}$`, r`$5\text{ m/s}$`, r`$3{,}6\text{ m/s}$`, r`$4\text{ m/s}$`],
-              1, r`$\dot x = 4t = 4$ et $\dot y = 3$ à $t = 1\text{ s}$, donc $v = \sqrt{16 + 9} = 5\text{ m/s}$.`,
-              'Dérive chaque coordonnée, puis calcule la norme.')),
+            {
+              id: 'lmd_srit_l1_meca_ch2_p1_ex1',
+              type: 'fill_words',
+              prompt:
+                'Un point a pour coordonnées $x(t) = 2t^2$ et $y(t) = 3t$ (en mètres). À $t = 1\\text{ s}$, sa vitesse vaut ___.',
+              options: ['7 m/s', '3,6 m/s', '5 m/s', '4 m/s'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$\\dot x = 4t = 4$ et $\\dot y = 3$ à $t = 1\\text{ s}$, donc $v = \\sqrt{16 + 9} = 5\\text{ m/s}$.',
+            }),
           step(2, 'definition', 'Accélération', 'Le vecteur accélération en cartésiennes',
             r`$\vec a = \frac{d\vec v}{dt} = \ddot x\,\vec i + \ddot y\,\vec j + \ddot z\,\vec k$. Elle mesure comment la vitesse change, en norme **et** en direction.`,
             qcm('lmd_srit_l1_meca_ch2_p1_ex2',
@@ -311,19 +390,29 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Dérive deux fois chaque coordonnée.')),
           step(3, 'propriete', 'Vitesse polaire', 'La vitesse en coordonnées polaires',
             r`En dérivant $\overrightarrow{OM} = \rho\,\vec e_\rho$ (et $\frac{d\vec e_\rho}{dt} = \dot\theta\,\vec e_\theta$) : $\vec v = \dot\rho\,\vec e_\rho + \rho\dot\theta\,\vec e_\theta$. La composante **radiale** $\dot\rho$ vient de l’éloignement, la composante **orthoradiale** $\rho\dot\theta$ vient de la rotation.`,
-            qcm('lmd_srit_l1_meca_ch2_p1_ex3',
-              r`Un point parcourt un cercle de rayon $\rho = R = 2\text{ m}$ avec $\theta(t) = 3t$ (radians). Quelle est sa vitesse, avec $\vec v = \dot\rho\,\vec e_\rho + \rho\dot\theta\,\vec e_\theta$ ?`,
-              [r`$3\,\vec e_\theta$ (m/s)`, r`$2\,\vec e_\rho$ (m/s)`, r`$6\,\vec e_\rho$ (m/s)`, r`$6\,\vec e_\theta$ (m/s)`],
-              3, r`$\dot\rho = 0$ (rayon constant) et $\rho\dot\theta = 2\times3 = 6$ : $\vec v = 6\,\vec e_\theta$, tangente au cercle.`,
-              r`Sur un cercle, $\dot\rho = 0$.`),
+            {
+              id: 'lmd_srit_l1_meca_ch2_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un point parcourt un cercle de rayon $2\\text{ m}$ avec $\\theta(t) = 3t$ (en radians). Sa vitesse vaut ___.',
+              options: ['3 m/s', '2 m/s', '1,5 m/s', '6 m/s'],
+              correctAnswerIndex: 3,
+              explanation:
+                'Le rayon est constant, donc $v = \\rho\\dot\\theta = 2 \\times 3 = 6\\text{ m/s}$, tangente au cercle.',
+            },
             { formula: { name: 'Vitesse en polaires', formula: r`\vec v = \dot\rho\,\vec e_\rho + \rho\dot\theta\,\vec e_\theta` } }),
           step(4, 'propriete', 'Accélération polaire', 'L’accélération en coordonnées polaires',
             r`En dérivant encore : $\vec a = (\ddot\rho - \rho\dot\theta^2)\,\vec e_\rho + (\rho\ddot\theta + 2\dot\rho\dot\theta)\,\vec e_\theta$. Pour un mouvement circulaire uniforme ($\rho = R$, $\dot\theta = \omega$ constant) : $\vec a = -R\omega^2\,\vec e_\rho$, accélération **centripète** (vers le centre).`,
-            qcm('lmd_srit_l1_meca_ch2_p1_ex4',
-              r`Un point parcourt un cercle de rayon $R = 2\text{ m}$ avec $\theta(t) = 3t$. Quelle est son accélération, avec $\vec a = (\ddot\rho - \rho\dot\theta^2)\,\vec e_\rho + (\rho\ddot\theta + 2\dot\rho\dot\theta)\,\vec e_\theta$ ?`,
-              [r`$\vec 0$ (vitesse constante)`, r`$-18\,\vec e_\rho$ (m/s²)`, r`$-6\,\vec e_\rho$ (m/s²)`, r`$18\,\vec e_\theta$ (m/s²)`],
-              1, r`$\ddot\rho = 0$, $\dot\rho = 0$, $\ddot\theta = 0$ : il reste $-\rho\dot\theta^2 = -2\times9 = -18$. Donc $\vec a = -18\,\vec e_\rho$, dirigée vers le centre.`,
-              r`Seul le terme $-\rho\dot\theta^2$ est non nul.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch2_p1_ex4',
+              type: 'true_false',
+              prompt:
+                'Un point qui parcourt un cercle à vitesse constante a une accélération nulle.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La direction de la vitesse change sans cesse : il reste l’accélération $-\\rho\\dot\\theta^2\\,\\vec e_\\rho$, dirigée vers le centre.',
+            }),
           step(5, 'exemple', 'Hélice', 'Le mouvement hélicoïdal',
             r`Avec $\rho = R$, $\theta = \omega t$ et $z = at$, le point monte en tournant : c’est une **hélice**. $\vec v = R\omega\,\vec e_\theta + a\,\vec e_z$, de norme $\sqrt{R^2\omega^2 + a^2}$, et $\vec a = -R\omega^2\,\vec e_\rho$.`,
             qcm('lmd_srit_l1_meca_ch2_p1_ex5',
@@ -338,6 +427,28 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$0\text{ m/s}^2$`, r`$2\text{ m/s}^2$`, r`$-4\text{ m/s}^2$`, r`$4\text{ m/s}^2$`],
               3, r`$\ddot\theta = 0$, $\dot\rho = 1$, $\dot\theta = 2$ : $a_\theta = 0 + 2\times1\times2 = 4\text{ m/s}^2$ (à tout instant).`,
               r`$\ddot\theta = 0$ mais $\dot\rho\dot\theta \ne 0$.`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la vitesse et l’accélération polaires',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch2_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque composante à son expression.',
+              pairs: [
+                { left: 'Vitesse selon $\\vec e_\\rho$', right: '$\\dot\\rho$' },
+                { left: 'Vitesse selon $\\vec e_\\theta$', right: '$\\rho\\dot\\theta$' },
+                { left: 'Accélération selon $\\vec e_\\rho$', right: '$\\ddot\\rho - \\rho\\dot\\theta^2$' },
+                { left: 'Accélération selon $\\vec e_\\theta$', right: '$\\rho\\ddot\\theta + 2\\dot\\rho\\dot\\theta$' },
+              ],
+              explanation:
+                'Les termes en plus viennent de la rotation des vecteurs de base. N’oublie pas le facteur 2 dans $2\\dot\\rho\\dot\\theta$.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -365,25 +476,40 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Frenet', 'Le repère qui suit la trajectoire',
             r`On repère la position sur la trajectoire par l’**abscisse curviligne** $s$ (distance parcourue). La vitesse vaut $\vec v = \frac{ds}{dt}\,\vec T = v\,\vec T$ : elle est portée par le vecteur unitaire tangent $\vec T$. Le vecteur $\vec N$, perpendiculaire à $\vec T$, pointe vers l’intérieur de la courbe.`,
-            qcm('lmd_srit_l1_meca_ch2_p2_ex1',
-              'Dans le repère de Frenet, quelle est la direction du vecteur vitesse d’un point matériel ?',
-              ['Toujours vers le centre de courbure', 'Toujours selon N', 'Toujours tangente à la trajectoire, selon T', 'Elle dépend de l’accélération'],
-              2, r`$\vec v = v\,\vec T$ : la vitesse est toujours tangente à la trajectoire. C’est l’accélération qui peut avoir une composante selon $\vec N$.`,
-              'Pense à une voiture : où pointe sa vitesse ?')),
+            {
+              id: 'lmd_srit_l1_meca_ch2_p2_ex1',
+              type: 'true_false',
+              prompt:
+                'Dans le repère de Frenet, la vitesse a toujours une composante normale.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La vitesse est toujours tangente à la trajectoire : $\\vec v = v\\,\\vec T$. C’est l’accélération qui peut avoir une composante normale.',
+            }),
           step(2, 'propriete', 'Accélération normale', 'L’accélération normale',
             r`$\vec a = \frac{dv}{dt}\,\vec T + \frac{v^2}{\rho}\,\vec N$. La composante normale $a_N = \frac{v^2}{\rho}$ (avec $\rho$ le rayon de courbure) est toujours positive : elle pointe vers le centre de courbure. Elle existe dès que la trajectoire tourne, même à vitesse constante.`,
-            qcm('lmd_srit_l1_meca_ch2_p2_ex2',
-              r`Une voiture roule à vitesse constante $v = 20\text{ m/s}$ dans un virage de rayon $\rho = 50\text{ m}$. Que vaut son accélération normale $a_N = \frac{v^2}{\rho}$ ?`,
-              [r`$0{,}4\text{ m/s}^2$`, r`$2{,}5\text{ m/s}^2$`, r`$0\text{ m/s}^2$`, r`$8\text{ m/s}^2$`],
-              3, r`$a_N = \frac{20^2}{50} = \frac{400}{50} = 8\text{ m/s}^2$.`,
-              r`$20^2 = 400$.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch2_p2_ex2',
+              type: 'fill_words',
+              prompt:
+                'Une voiture roule à $20\\text{ m/s}$ dans un virage de rayon $50\\text{ m}$. Son accélération normale vaut ___.',
+              options: ['0,4 m/s²', '2,5 m/s²', '8 m/s²', '0 m/s²'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$a_N = \\frac{20^2}{50} = \\frac{400}{50} = 8\\text{ m/s}^2$.',
+            }),
           step(3, 'methode', 'Rayon', 'Trouver le rayon de courbure',
             r`Méthode : (1) $a_T = \frac{dv}{dt}$ ; (2) $a_N = \sqrt{a^2 - a_T^2}$ ; (3) $\rho = \frac{v^2}{a_N}$. Cela permet de trouver la courbure de la trajectoire à un instant donné.`,
-            qcm('lmd_srit_l1_meca_ch2_p2_ex3',
-              r`À un instant donné, un point a une vitesse $v = 6\text{ m/s}$, une accélération totale $a = 5\text{ m/s}^2$ et une accélération tangentielle $a_T = 3\text{ m/s}^2$. Quel est le rayon de courbure de sa trajectoire ?`,
-              [r`$9\text{ m}$`, r`$12\text{ m}$`, r`$7{,}2\text{ m}$`, r`$1{,}5\text{ m}$`],
-              0, r`$a_N = \sqrt{25 - 9} = 4\text{ m/s}^2$, puis $\rho = \frac{v^2}{a_N} = \frac{36}{4} = 9\text{ m}$.`,
-              r`Calcule d’abord $a_N$.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch2_p2_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un point a une vitesse de $6\\text{ m/s}$, une accélération de $5\\text{ m/s}^2$ et une accélération tangentielle de $3\\text{ m/s}^2$. Le rayon de courbure vaut ___.',
+              options: ['12 m', '9 m', '7,2 m', '1,5 m'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$a_N = \\sqrt{25 - 9} = 4\\text{ m/s}^2$, puis $\\rho = \\frac{v^2}{a_N} = \\frac{36}{4} = 9\\text{ m}$.',
+            }),
           step(4, 'propriete', 'Formule', 'Le rayon de courbure par le produit vectoriel',
             r`Sans passer par $a_T$ : $\vec v\wedge\vec a = v\,\vec T\wedge\frac{v^2}{\rho}\vec N$, d’où $\rho = \frac{\|\vec v\|^3}{\|\vec v\wedge\vec a\|}$. C’est la formule utilisée dans les sujets d’examen quand $\vec v$ et $\vec a$ sont connus en coordonnées.`,
             qcm('lmd_srit_l1_meca_ch2_p2_ex4',
@@ -406,6 +532,28 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$0\text{ m/s}^2$`, r`$2\text{ m/s}^2$`, r`$50\text{ m/s}^2$`, r`$20\text{ m/s}^2$`],
               3, r`$a_T = 0$ mais $a_N = \frac{v^2}{R} = \frac{100}{5} = 20\text{ m/s}^2$ : $a = 20\text{ m/s}^2$, dirigée vers le centre.`,
               'La direction de la vitesse change en permanence.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le repère de Frenet',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch2_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque situation ou grandeur à ce qui lui correspond.',
+              pairs: [
+                { left: 'Accélération tangentielle $a_T$', right: '$\\dfrac{dv}{dt}$' },
+                { left: 'Accélération normale $a_N$', right: '$\\dfrac{v^2}{\\rho}$' },
+                { left: '$a_N = 0$ à chaque instant', right: 'trajectoire rectiligne' },
+                { left: '$a_T = 0$ et $a_N$ constante non nulle', right: 'mouvement circulaire uniforme (plan)' },
+              ],
+              explanation:
+                '$a_T$ change la valeur de la vitesse, $a_N$ change sa direction.',
+            },
+          },
         ],
       }),
     ],
@@ -457,11 +605,16 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'C’est le train qui « entraîne » le passager.')),
           step(2, 'propriete', 'Translation', 'Composition des vitesses en translation',
             r`Si $R'$ est en **translation** par rapport à $R$, tous ses points ont la même vitesse $\vec v(O')$ : $\vec v_e = \vec v(O')$ et $\vec v_a = \vec v_r + \vec v(O')$. On additionne les vecteurs (pas seulement les normes).`,
-            qcm('lmd_srit_l1_meca_ch3_p1_ex2',
-              r`Un train roule en ligne droite à $20\text{ m/s}$ par rapport au quai. Un passager marche vers l’avant du train à $1{,}5\text{ m/s}$ par rapport au train. Quelle est sa vitesse par rapport au quai ?`,
-              [r`$18{,}5\text{ m/s}$`, r`$20\text{ m/s}$`, r`$21{,}5\text{ m/s}$`, r`$30\text{ m/s}$`],
-              2, r`Les deux vitesses ont le même sens : $v_a = v_r + v_e = 1{,}5 + 20 = 21{,}5\text{ m/s}$.`,
-              'Vitesse absolue = vitesse relative + vitesse d’entraînement.')),
+            {
+              id: 'lmd_srit_l1_meca_ch3_p1_ex2',
+              type: 'fill_words',
+              prompt:
+                'Un train roule à $20\\text{ m/s}$. Un passager marche vers l’avant à $1{,}5\\text{ m/s}$ par rapport au train. Par rapport au quai, il va à ___.',
+              options: ['18,5 m/s', '20 m/s', '21,5 m/s', '30 m/s'],
+              correctAnswerIndex: 2,
+              explanation:
+                'Les deux vitesses ont le même sens : $v_a = v_r + v_e = 1{,}5 + 20 = 21{,}5\\text{ m/s}$.',
+            }),
           step(3, 'methode', 'Rotation', 'La vitesse d’entraînement en rotation',
             r`Si $R'$ tourne à la vitesse angulaire $\vec\Omega$ autour d’un axe passant par $O'$ : $\vec v_e = \vec v(O') + \vec\Omega\wedge\overrightarrow{O'M}$. Pour un manège ($O'$ fixe), un point à la distance $r$ de l’axe a $v_e = \Omega r$, perpendiculaire au rayon.`,
             qcm('lmd_srit_l1_meca_ch3_p1_ex3',
@@ -479,18 +632,50 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Accélération de Coriolis', formula: r`\vec a_c = 2\,\vec\Omega\wedge\vec v_r` } }),
           step(5, 'exemple', 'Entraînement', 'L’accélération d’entraînement d’un manège',
             r`Un point **fixe** sur un manège qui tourne uniformément a un mouvement circulaire uniforme : son accélération d’entraînement est centripète, $a_e = \Omega^2 r$, dirigée vers l’axe.`,
-            qcm('lmd_srit_l1_meca_ch3_p1_ex5',
-              r`Un manège tourne uniformément à $\Omega = 0{,}5\text{ rad/s}$. Quelle est l’accélération d’entraînement d’un point situé à $r = 4\text{ m}$ de l’axe ?`,
-              [r`$2\text{ m/s}^2$ vers l’extérieur`, r`$1\text{ m/s}^2$ vers l’axe`, r`$0{,}25\text{ m/s}^2$ vers l’axe`, r`$0\text{ m/s}^2$`],
-              1, r`$a_e = \Omega^2 r = 0{,}25\times4 = 1\text{ m/s}^2$, dirigée vers l’axe (centripète).`,
-              r`$\Omega^2 = 0{,}25$.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch3_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Un manège tourne uniformément à $0{,}5\\text{ rad/s}$. À $4\\text{ m}$ de l’axe, l’accélération d’entraînement vaut ___ , dirigée vers l’axe.',
+              options: ['1 m/s²', '2 m/s²', '0,25 m/s²', '0 m/s²'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$a_e = \\Omega^2 r = 0{,}25\\times4 = 1\\text{ m/s}^2$, dirigée vers l’axe (centripète).',
+            }),
           step(6, 'piege', 'Coriolis nulle', 'Quand l’accélération de Coriolis s’annule',
             r`Piège : $\vec a_c = 2\,\vec\Omega\wedge\vec v_r$ est nulle si le point est **immobile dans $R'$** ($\vec v_r = \vec 0$), si $R'$ est en translation ($\vec\Omega = \vec 0$), ou si $\vec v_r$ est **parallèle** à l’axe de rotation.`,
-            qcm('lmd_srit_l1_meca_ch3_p1_ex6',
-              r`Un manège tourne à $\Omega = 1\text{ rad/s}$. Un enfant est assis, immobile sur son siège, à $3\text{ m}$ de l’axe. Que vaut son accélération de Coriolis ?`,
-              [r`$6\text{ m/s}^2$`, r`$3\text{ m/s}^2$`, r`$0\text{ m/s}^2$`, r`$2\text{ m/s}^2$`],
-              2, r`L’enfant est immobile dans le manège : $\vec v_r = \vec 0$, donc $\vec a_c = \vec 0$. (Son accélération d’entraînement, elle, vaut $\Omega^2 r = 3\text{ m/s}^2$.)`,
-              'Que vaut sa vitesse relative ?')),
+            {
+              id: 'lmd_srit_l1_meca_ch3_p1_ex6',
+              type: 'true_false',
+              prompt:
+                'Un enfant assis, immobile sur un manège qui tourne, subit une accélération de Coriolis.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'L’enfant est immobile dans le manège : $\\vec v_r = \\vec 0$, donc $\\vec a_c = \\vec 0$. (Son accélération d’entraînement, elle, vaut $\\Omega^2 r = 3\\text{ m/s}^2$.)',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : la composition des mouvements',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch3_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque terme à sa définition.',
+              pairs: [
+                { left: 'Vitesse relative', right: 'vitesse mesurée dans le référentiel mobile' },
+                { left: 'Vitesse d’entraînement', right: 'vitesse du référentiel mobile au point étudié' },
+                { left: 'Vitesse absolue', right: 'somme des vitesses relative et d’entraînement' },
+                { left: 'Accélération de Coriolis', right: '$2\\,\\vec\\Omega\\wedge\\vec v_r$' },
+              ],
+              explanation:
+                'L’accélération de Coriolis n’existe que si le référentiel mobile tourne et si le point bouge dans ce référentiel.',
+            },
+          },
         ],
       }),
     ],
@@ -536,11 +721,16 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Inertie', 'Le principe d’inertie',
             r`**Première loi** : dans un référentiel galiléen, un point matériel **isolé** (ou dont les forces se compensent) est soit au repos, soit en mouvement **rectiligne uniforme**. Un référentiel galiléen est justement un référentiel où ce principe est vérifié.`,
-            qcm('lmd_srit_l1_meca_ch4_p1_ex1',
-              'Dans un référentiel galiléen, un palet glisse sur une glace parfaitement lisse : les forces qui s’exercent sur lui se compensent. Quel est son mouvement ?',
-              ['Il ralentit jusqu’à l’arrêt', 'Rectiligne uniforme', 'Circulaire uniforme', 'Uniformément accéléré'],
-              1, 'D’après le principe d’inertie, si les forces se compensent, le palet garde sa vitesse : mouvement rectiligne uniforme.',
-              'Sans frottement, rien ne le freine.')),
+            {
+              id: 'lmd_srit_l1_meca_ch4_p1_ex1',
+              type: 'true_false',
+              prompt:
+                'Dans un référentiel galiléen, un objet sur lequel les forces se compensent finit toujours par s’arrêter.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'D’après le principe d’inertie, il garde sa vitesse : il reste au repos ou continue en ligne droite à vitesse constante. S’il ralentit, c’est qu’une force, comme le frottement, n’est pas compensée.',
+            }),
           step(2, 'propriete', 'PFD', 'Le principe fondamental de la dynamique',
             r`**Deuxième loi** : $m\,\vec a = \sum\vec F$. La somme des forces donne l’accélération, pas la vitesse. Une force de $1\text{ N}$ donne une accélération de $1\text{ m/s}^2$ à une masse de $1\text{ kg}$.`,
             qcm('lmd_srit_l1_meca_ch4_p1_ex2',
@@ -550,18 +740,28 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$a = \frac{\sum F}{m}$.`)),
           step(3, 'exemple', 'Forces', 'Les forces usuelles',
             r`**Poids** $\vec P = m\vec g$. **Tension d’un ressort** de raideur $k$ : norme $k|\ell - \ell_0|$, elle ramène vers la longueur à vide $\ell_0$. **Frottement fluide** à faible vitesse : $\vec f = -c\,\vec v$. **Réaction** d’un support : perpendiculaire au support s’il n’y a pas de frottement.`,
-            qcm('lmd_srit_l1_meca_ch4_p1_ex3',
-              r`Un ressort de raideur $k = 100\text{ N/m}$ et de longueur à vide $\ell_0 = 20\text{ cm}$ est étiré jusqu’à $\ell = 25\text{ cm}$. Quelle est la norme de sa tension ?`,
-              [r`$5\text{ N}$`, r`$25\text{ N}$`, r`$500\text{ N}$`, r`$0{,}05\text{ N}$`],
-              0, r`$T = k(\ell - \ell_0) = 100\times0{,}05 = 5\text{ N}$ (allongement $5\text{ cm} = 0{,}05\text{ m}$).`,
-              'Convertis l’allongement en mètres.')),
+            {
+              id: 'lmd_srit_l1_meca_ch4_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un ressort de raideur $100\\text{ N/m}$ et de longueur à vide $20\\text{ cm}$ est étiré jusqu’à $25\\text{ cm}$. Sa tension vaut ___.',
+              options: ['25 N', '500 N', '0,05 N', '5 N'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$T = k(\\ell - \\ell_0) = 100\\times0{,}05 = 5\\text{ N}$ (allongement $5\\text{ cm} = 0{,}05\\text{ m}$).',
+            }),
           step(4, 'methode', 'Plan incliné', 'Projeter le PFD',
             r`Méthode : choisis un axe dans la direction du mouvement. Sur un plan incliné d’angle $\alpha$ sans frottement, la réaction est perpendiculaire au plan et ne travaille pas ; la projection du poids sur le plan vaut $mg\sin\alpha$, d’où $a = g\sin\alpha$.`,
-            qcm('lmd_srit_l1_meca_ch4_p1_ex4',
-              r`Un solide glisse sans frottement sur un plan incliné d’angle $\alpha = 30°$, avec $g = 10\text{ m/s}^2$. Quelle est son accélération $a = g\sin\alpha$ ?`,
-              [r`$10\text{ m/s}^2$`, r`$8{,}7\text{ m/s}^2$`, r`$5\text{ m/s}^2$`, r`$0\text{ m/s}^2$`],
-              2, r`$a = 10\times\sin30° = 10\times0{,}5 = 5\text{ m/s}^2$, quelle que soit la masse.`,
-              r`$\sin30° = 0{,}5$.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch4_p1_ex4',
+              type: 'fill_words',
+              prompt:
+                'Un solide glisse sans frottement sur un plan incliné de $30°$, avec $g = 10\\text{ m/s}^2$. Son accélération vaut ___.',
+              options: ['10 m/s²', '8,7 m/s²', '0 m/s²', '5 m/s²'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$a = 10\\times\\sin30° = 10\\times0{,}5 = 5\\text{ m/s}^2$, quelle que soit la masse.',
+            }),
           step(5, 'propriete', 'Non galiléen', 'Les forces d’inertie',
             r`Dans un référentiel $R'$ **non galiléen**, on écrit $m\,\vec a_r = \sum\vec F + \vec F_{ie} + \vec F_{ic}$, avec la force d’inertie d’entraînement $\vec F_{ie} = -m\,\vec a_e$ et la force de Coriolis $\vec F_{ic} = -m\,\vec a_c$. Exemple : dans une voiture qui freine, on est « projeté » vers l’avant.`,
             qcm('lmd_srit_l1_meca_ch4_p1_ex5',
@@ -576,6 +776,28 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['Aucune, la pomme est trop légère', 'Une force de 2 N dirigée vers la pomme', 'Une force de 2 N vers le bas', 'Une force très petite, proportionnelle à la masse de la pomme'],
               1, 'Principe des actions réciproques : la pomme attire la Terre avec une force de même norme (2 N), de sens opposé, donc dirigée vers la pomme. Son effet sur la Terre est imperceptible car la masse de la Terre est énorme.',
               'Même norme, sens opposé.')),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les lois de Newton',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch4_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque loi ou force à son énoncé.',
+              pairs: [
+                { left: 'Principe d’inertie', right: 'forces compensées : vitesse constante' },
+                { left: 'Principe fondamental', right: '$\\sum\\vec F = m\\,\\vec a$' },
+                { left: 'Actions réciproques', right: '$\\vec F_{A/B} = -\\vec F_{B/A}$' },
+                { left: 'Force d’inertie d’entraînement', right: '$-m\\,\\vec a_e$' },
+              ],
+              explanation:
+                'Les deux forces réciproques s’appliquent à deux corps différents : elles ne se compensent donc pas. La force d’inertie n’apparaît que dans un référentiel non galiléen.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -603,11 +825,16 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Travail', 'Le travail d’une force constante',
             r`Pour une force **constante** sur un déplacement rectiligne de A à B : $W = \vec F\cdot\overrightarrow{AB}$ (en joules). Il est **moteur** ($W > 0$) si la force aide le mouvement, **résistant** ($W < 0$) si elle s’y oppose, nul si elle est perpendiculaire au déplacement.`,
-            qcm('lmd_srit_l1_meca_ch4_p2_ex1',
-              r`Une force constante $\vec F = (2, 1)$ N déplace son point d’application de A à B avec $\overrightarrow{AB} = (3, 4)$ m. Quel est son travail $W = \vec F\cdot\overrightarrow{AB}$ ?`,
-              [r`$10\text{ J}$`, r`$11\text{ J}$`, r`$5\text{ J}$`, r`$(6, 4)\text{ J}$`],
-              0, r`$W = 2\times3 + 1\times4 = 6 + 4 = 10\text{ J}$.`,
-              'C’est un produit scalaire.')),
+            {
+              id: 'lmd_srit_l1_meca_ch4_p2_ex1',
+              type: 'fill_words',
+              prompt:
+                'Une force $\\vec F = (2, 1)$ N déplace son point d’application de $\\overrightarrow{AB} = (3, 4)$ m. Son travail vaut ___.',
+              options: ['10 J', '11 J', '5 J', '24 J'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$W = 2\\times3 + 1\\times4 = 6 + 4 = 10\\text{ J}$.',
+            }),
           step(2, 'propriete', 'Puissance', 'La puissance d’une force',
             r`La puissance est le travail fourni par seconde : $P = \frac{\delta W}{dt} = \vec F\cdot\vec v$ (en watts). Une force perpendiculaire à la vitesse (réaction sans frottement, force magnétique) a une puissance nulle.`,
             qcm('lmd_srit_l1_meca_ch4_p2_ex2',
@@ -617,11 +844,16 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$P = \vec F\cdot\vec v$.`)),
           step(3, 'methode', 'Énergie cinétique', 'Le théorème de l’énergie cinétique',
             r`Dans un référentiel galiléen : $\frac12 m v_B^2 - \frac12 m v_A^2 = \sum W_{A\to B}$ (somme des travaux de **toutes** les forces). Méthode rapide pour trouver une vitesse sans calculer l’accélération.`,
-            qcm('lmd_srit_l1_meca_ch4_p2_ex3',
-              r`Un objet de masse $2\text{ kg}$, initialement au repos, reçoit un travail total de $100\text{ J}$. Quelle est sa vitesse finale ?`,
-              [r`$50\text{ m/s}$`, r`$100\text{ m/s}$`, r`$7{,}1\text{ m/s}$`, r`$10\text{ m/s}$`],
-              3, r`$\frac12\times2\times v^2 = 100$, donc $v^2 = 100$ et $v = 10\text{ m/s}$.`,
-              r`$\frac12 m v^2 = W$ quand on part du repos.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch4_p2_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un objet de $2\\text{ kg}$, au repos, reçoit un travail total de $100\\text{ J}$. Sa vitesse finale vaut ___.',
+              options: ['10 m/s', '50 m/s', '100 m/s', '7,1 m/s'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$\\frac12\\times2\\times v^2 = 100$, donc $v^2 = 100$ et $v = 10\\text{ m/s}$.',
+            }),
           step(4, 'methode', 'Conservative', 'Reconnaître une force conservative',
             r`Une force est **conservative** si son travail ne dépend que des points de départ et d’arrivée. Dans le plan, $\vec F = F_x\vec i + F_y\vec j$ est conservative si $\frac{\partial F_x}{\partial y} = \frac{\partial F_y}{\partial x}$ (rotationnel nul). Elle dérive alors d’une énergie potentielle : $\vec F = -\overrightarrow{\text{grad}}\,E_p$.`,
             qcm('lmd_srit_l1_meca_ch4_p2_ex4',
@@ -639,11 +871,38 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
             { formula: { name: 'Énergie mécanique', formula: r`E_m = \tfrac12 m v^2 + E_p = \text{constante}` } }),
           step(6, 'piege', 'Chemin', 'Le travail sur un chemin fermé',
             r`Piège : le travail d’une force **non** conservative (frottement) dépend du chemin, et n’est pas nul sur un aller-retour. Mais pour une force **conservative**, le travail sur un chemin **fermé** (retour au point de départ) est toujours nul : $W = E_p(A) - E_p(A) = 0$.`,
-            qcm('lmd_srit_l1_meca_ch4_p2_ex6',
-              r`Une particule fait un tour complet d’un cercle de rayon $2\text{ m}$ dans un champ de forces CONSERVATIF. Quel travail ce champ lui fournit-il sur ce tour ?`,
-              [r`$4\pi\text{ J}$`, 'Il dépend du sens de parcours', r`$0\text{ J}$`, 'On ne peut pas le savoir sans l’expression de la force'],
-              2, r`Pour une force conservative, $W_{A\to A} = E_p(A) - E_p(A) = 0$ sur tout chemin fermé.`,
-              'Le point de départ et le point d’arrivée sont les mêmes.')),
+            {
+              id: 'lmd_srit_l1_meca_ch4_p2_ex6',
+              type: 'true_false',
+              prompt:
+                'Le travail d’une force conservative sur un chemin fermé est nul.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 0,
+              explanation:
+                'Pour une force conservative, $W_{A\\to A} = E_p(A) - E_p(A) = 0$ sur tout chemin fermé.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : le travail et l’énergie',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch4_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur ou loi à son expression.',
+              pairs: [
+                { left: 'Travail d’une force constante', right: '$\\vec F\\cdot\\overrightarrow{AB}$' },
+                { left: 'Puissance', right: '$\\vec F\\cdot\\vec v$' },
+                { left: 'Théorème de l’énergie cinétique', right: '$\\Delta E_c = \\sum W$' },
+                { left: 'Travail d’une force conservative', right: '$W_{A \\to B} = E_p(A) - E_p(B)$' },
+              ],
+              explanation:
+                'Quand seules des forces conservatives travaillent, l’énergie mécanique $E_c + E_p$ reste constante.',
+            },
+          },
         ],
       }),
     ],
@@ -697,26 +956,41 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`Vitesse perpendiculaire au rayon : $L = mrv$.`)),
           step(2, 'propriete', 'Conservation', 'Le moment cinétique d’une force centrale se conserve',
             r`Théorème du moment cinétique : $\frac{d\vec L_O}{dt} = \overrightarrow{OM}\wedge\vec F$. Pour une force centrale, $\vec F$ est colinéaire à $\overrightarrow{OM}$ : le produit vectoriel est nul et $\vec L_O$ est **constant**. Comme $\overrightarrow{OM}$ reste perpendiculaire à ce vecteur fixe, le mouvement est **plan**.`,
-            qcm('lmd_srit_l1_meca_ch5_p1_ex2',
-              r`Un point matériel n’est soumis qu’à une force centrale de centre O. Que peut-on dire de son moment cinétique $\vec L_O$ et de sa trajectoire ?`,
-              [r`$\vec L_O$ est constant et la trajectoire est plane`, r`$\vec L_O$ est nul et la trajectoire est une droite`, r`$\vec L_O$ augmente et la trajectoire est une spirale`, r`$\vec L_O$ change de sens à chaque tour`],
-              0, r`$\overrightarrow{OM}\wedge\vec F = \vec 0$ pour une force centrale, donc $\vec L_O$ est constant ; le mouvement reste dans le plan perpendiculaire à $\vec L_O$ passant par O.`,
-              r`Que vaut $\overrightarrow{OM}\wedge\vec F$ quand les deux vecteurs sont colinéaires ?`)),
+            {
+              id: 'lmd_srit_l1_meca_ch5_p1_ex2',
+              type: 'true_false',
+              prompt:
+                'Sous l’action d’une force centrale, le moment cinétique par rapport au centre change sans cesse.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                '$\\overrightarrow{OM}\\wedge\\vec F = \\vec 0$ pour une force centrale, donc $\\vec L_O$ est constant ; le mouvement reste dans le plan perpendiculaire à $\\vec L_O$ passant par O.',
+            }),
           step(3, 'propriete', 'Loi des aires', 'La constante des aires',
             r`En polaires, $L = m r^2\dot\theta$. Sa conservation donne la **constante des aires** $C = r^2\dot\theta$. Le rayon $OM$ balaie des aires égales pendant des durées égales : la **vitesse aréolaire** vaut $\frac{dA}{dt} = \frac{C}{2}$.`,
-            qcm('lmd_srit_l1_meca_ch5_p1_ex3',
-              r`À un instant, un point soumis à une force centrale est à $r = 2\text{ m}$ de O avec $\dot\theta = 3\text{ rad/s}$. Quelle est sa vitesse aréolaire $\frac{dA}{dt} = \frac{r^2\dot\theta}{2}$ ?`,
-              [r`$12\text{ m}^2/\text{s}$`, r`$3\text{ m}^2/\text{s}$`, r`$6\text{ m}^2/\text{s}$`, r`$18\text{ m}^2/\text{s}$`],
-              2, r`$C = r^2\dot\theta = 4\times3 = 12\text{ m}^2/\text{s}$ et $\frac{dA}{dt} = \frac{C}{2} = 6\text{ m}^2/\text{s}$.`,
-              'Calcule d’abord C, puis divise par 2.'),
+            {
+              id: 'lmd_srit_l1_meca_ch5_p1_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un point soumis à une force centrale est à $2\\text{ m}$ du centre, avec $\\dot\\theta = 3\\text{ rad/s}$. Sa vitesse aréolaire $\\frac{r^2\\dot\\theta}{2}$ vaut ___.',
+              options: ['6 m²/s', '12 m²/s', '3 m²/s', '18 m²/s'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$C = r^2\\dot\\theta = 4\\times3 = 12\\text{ m}^2/\\text{s}$ et $\\frac{dA}{dt} = \\frac{C}{2} = 6\\text{ m}^2/\\text{s}$.',
+            },
             { formula: { name: 'Constante des aires', formula: r`C = r^2\dot\theta = \text{constante}` } }),
           step(4, 'methode', 'Points extrêmes', 'Comparer les vitesses sur une orbite',
             r`Aux points le plus proche et le plus éloigné de O, la vitesse est perpendiculaire au rayon : $C = r v$. La conservation donne $r_1 v_1 = r_2 v_2$ : le point va **plus vite près de O**.`,
-            qcm('lmd_srit_l1_meca_ch5_p1_ex4',
-              r`Une planète passe au plus près de son étoile à $r_1 = 1\text{ ua}$ avec $v_1 = 30\text{ km/s}$. Au plus loin, elle est à $r_2 = 1{,}5\text{ ua}$. Quelle est alors sa vitesse ($r_1 v_1 = r_2 v_2$) ?`,
-              [r`$45\text{ km/s}$`, r`$20\text{ km/s}$`, r`$30\text{ km/s}$`, r`$13{,}3\text{ km/s}$`],
-              1, r`$v_2 = \frac{r_1 v_1}{r_2} = \frac{1\times30}{1{,}5} = 20\text{ km/s}$.`,
-              'Plus loin, plus lent.')),
+            {
+              id: 'lmd_srit_l1_meca_ch5_p1_ex4',
+              type: 'fill_words',
+              prompt:
+                'Une planète va à $30\\text{ km/s}$ au plus près de son étoile, à $1\\text{ ua}$. Au plus loin, à $1{,}5\\text{ ua}$, elle va à ___.',
+              options: ['45 km/s', '30 km/s', '20 km/s', '13,3 km/s'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$v_2 = \\frac{r_1 v_1}{r_2} = \\frac{1\\times30}{1{,}5} = 20\\text{ km/s}$.',
+            }),
           step(5, 'exemple', 'Binet', 'Les formules de Binet',
             r`Avec $u = \frac{1}{r}$, on élimine le temps : $v^2 = C^2\left(u^2 + \left(\frac{du}{d\theta}\right)^2\right)$ et $\vec a = -C^2u^2\left(u + \frac{d^2u}{d\theta^2}\right)\vec e_r$. Si l’on connaît la trajectoire $r(\theta)$, on en déduit la force. Pour un cercle ($u$ constant), $a = C^2u^3 = \frac{C^2}{R^3}$.`,
             qcm('lmd_srit_l1_meca_ch5_p1_ex5',
@@ -731,6 +1005,28 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               ['Au point le plus éloigné du Soleil', 'Elle est la même partout (loi des aires)', 'Au point le plus proche du Soleil', 'Au milieu de l’orbite'],
               2, r`$r v_\perp = C$ est constant : quand $r$ est minimal, la vitesse est maximale. La comète est la plus rapide au plus près du Soleil.`,
               r`Si $r$ diminue, que doit faire $v$ pour garder $rv$ constant ?`)),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les forces centrales',
+            paragraphText:
+              'Avant de finir, vérifie que tout est en place : chaque élément de gauche va avec un seul élément de droite.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch5_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur à son expression ou à sa propriété.',
+              pairs: [
+                { left: 'Moment cinétique', right: '$\\overrightarrow{OM}\\wedge m\\vec v$' },
+                { left: 'Constante des aires', right: '$C = r^2\\dot\\theta$' },
+                { left: 'Vitesse aréolaire', right: '$C/2$' },
+                { left: 'Point le plus proche du centre', right: 'vitesse la plus grande' },
+              ],
+              explanation:
+                'La loi des aires dit que le rayon balaie des aires égales en des temps égaux : plus on est près, plus on va vite.',
+            },
+          },
         ],
       }),
     ],
@@ -777,11 +1073,16 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         structuredSteps: [
           step(1, 'definition', 'Pulsation propre', 'L’équation de l’oscillateur',
             r`Avec $x$ l’écart à l’équilibre, le PFD donne $m\ddot x = -kx$, soit $\ddot x + \omega_0^2 x = 0$ avec la **pulsation propre** $\omega_0 = \sqrt{\frac{k}{m}}$ (en rad/s). Plus le ressort est raide ou la masse légère, plus ça oscille vite.`,
-            qcm('lmd_srit_l1_meca_ch6_p1_ex1',
-              r`Une masse $m = 0{,}5\text{ kg}$ est accrochée à un ressort de raideur $k = 50\text{ N/m}$. Quelle est sa pulsation propre $\omega_0 = \sqrt{\frac{k}{m}}$ ?`,
-              [r`$100\text{ rad/s}$`, r`$25\text{ rad/s}$`, r`$5\text{ rad/s}$`, r`$10\text{ rad/s}$`],
-              3, r`$\omega_0 = \sqrt{\frac{50}{0{,}5}} = \sqrt{100} = 10\text{ rad/s}$.`,
-              r`$\frac{50}{0{,}5} = 100$.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch6_p1_ex1',
+              type: 'fill_words',
+              prompt:
+                'Une masse de $0{,}5\\text{ kg}$ est accrochée à un ressort de raideur $50\\text{ N/m}$. Sa pulsation propre vaut ___.',
+              options: ['100 rad/s', '25 rad/s', '5 rad/s', '10 rad/s'],
+              correctAnswerIndex: 3,
+              explanation:
+                '$\\omega_0 = \\sqrt{\\frac{50}{0{,}5}} = \\sqrt{100} = 10\\text{ rad/s}$.',
+            }),
           step(2, 'propriete', 'Période', 'Période et fréquence propres',
             r`La période propre est $T_0 = \frac{2\pi}{\omega_0} = 2\pi\sqrt{\frac{m}{k}}$ (en secondes) et la fréquence $f_0 = \frac{1}{T_0}$ (en hertz).`,
             qcm('lmd_srit_l1_meca_ch6_p1_ex2',
@@ -805,18 +1106,50 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$X_m^2 = 0{,}01$.`)),
           step(5, 'methode', 'Associations', 'Ressorts en parallèle et en série',
             r`En **parallèle**, les ressorts ont le même allongement : les raideurs s’ajoutent, $k_{eq} = k_1 + k_2$. En **série**, ils subissent la même force : $\frac{1}{k_{eq}} = \frac{1}{k_1} + \frac{1}{k_2}$ (le ressort équivalent est plus souple que chacun).`,
-            qcm('lmd_srit_l1_meca_ch6_p1_ex5',
-              r`Deux ressorts de raideurs $k_1 = 100\text{ N/m}$ et $k_2 = 300\text{ N/m}$ sont montés en SÉRIE. Quelle est la raideur équivalente ?`,
-              [r`$400\text{ N/m}$`, r`$200\text{ N/m}$`, r`$133\text{ N/m}$`, r`$75\text{ N/m}$`],
-              3, r`$\frac{1}{k_{eq}} = \frac{1}{100} + \frac{1}{300} = \frac{4}{300}$, donc $k_{eq} = 75\text{ N/m}$ (plus petite que chacune).`,
-              'En série, ce sont les inverses qui s’ajoutent.')),
+            {
+              id: 'lmd_srit_l1_meca_ch6_p1_ex5',
+              type: 'fill_words',
+              prompt:
+                'Deux ressorts de raideurs $100\\text{ N/m}$ et $300\\text{ N/m}$ sont montés en série. La raideur équivalente vaut ___.',
+              options: ['400 N/m', '200 N/m', '75 N/m', '133 N/m'],
+              correctAnswerIndex: 2,
+              explanation:
+                '$\\frac{1}{k_{eq}} = \\frac{1}{100} + \\frac{1}{300} = \\frac{4}{300}$, donc $k_{eq} = 75\\text{ N/m}$ (plus petite que chacune).',
+            }),
           step(6, 'piege', 'Isochronisme', 'La période ne dépend pas de l’amplitude',
             r`Piège : écarter plus la masse ne change **pas** la période (isochronisme) ; elle oscille plus loin mais plus vite. Seules $m$ et $k$ comptent : $T_0 = 2\pi\sqrt{\frac{m}{k}}$. Multiplier la masse par 4 multiplie la période par $\sqrt4 = 2$.`,
-            qcm('lmd_srit_l1_meca_ch6_p1_ex6',
-              r`Un oscillateur masse-ressort a une période $T_0 = 0{,}5\text{ s}$. On remplace la masse par une masse 4 fois plus grande (même ressort) et on double l’amplitude. Quelle est la nouvelle période ?`,
-              [r`$1\text{ s}$`, r`$2\text{ s}$`, r`$0{,}5\text{ s}$`, r`$4\text{ s}$`],
-              0, r`$T_0 \propto\sqrt m$ : avec une masse 4 fois plus grande, la période est multipliée par 2, soit $1\text{ s}$. L’amplitude n’a aucun effet.`,
-              'L’amplitude ne compte pas.')),
+            {
+              id: 'lmd_srit_l1_meca_ch6_p1_ex6',
+              type: 'true_false',
+              prompt:
+                'Quand on double l’amplitude d’un oscillateur harmonique masse-ressort, sa période double.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'La période $T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$ ne dépend que de la masse et de la raideur. L’amplitude n’a aucun effet.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : l’oscillateur harmonique',
+            paragraphText:
+              'Pour bien retenir, on fait le lien entre les notions vues dans cette mini-leçon. Commence par la paire dont tu es le plus sûr.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch6_p1_relier',
+              type: 'match',
+              prompt: 'Relie chaque grandeur d’un système masse-ressort à son expression.',
+              pairs: [
+                { left: 'Pulsation propre', right: '$\\sqrt{k/m}$' },
+                { left: 'Période propre', right: '$2\\pi\\sqrt{m/k}$' },
+                { left: 'Énergie mécanique', right: '$\\frac{1}{2} k X_m^2$' },
+                { left: 'Deux ressorts en parallèle', right: '$k = k_1 + k_2$' },
+              ],
+              explanation:
+                'L’énergie passe sans cesse du ressort à la masse, mais leur somme reste constante sans frottement.',
+            },
+          },
         ],
       }),
       makePoint({
@@ -852,18 +1185,28 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$\sqrt{100} = 10$.`)),
           step(2, 'propriete', 'Régimes', 'Les trois régimes',
             r`$\zeta < 1$ : régime **pseudo-périodique**, la masse oscille avec une amplitude qui décroît. $\zeta = 1$ : régime **critique**, retour à l’équilibre le plus rapide sans oscillation (amortisseurs de voiture). $\zeta > 1$ : régime **apériodique**, retour lent sans oscillation.`,
-            qcm('lmd_srit_l1_meca_ch6_p2_ex2',
-              r`Un oscillateur a $m = 1\text{ kg}$, $k = 100\text{ N/m}$ et un coefficient de frottement $c = 4\text{ N·s/m}$ (son amortissement critique vaut $20\text{ N·s/m}$). Quel est son régime ?`,
-              ['Apériodique (ζ = 5)', 'Critique (ζ = 1)', 'Pseudo-périodique (ζ = 0,2)', 'Harmonique sans amortissement'],
-              2, r`$\zeta = \frac{c}{c_c} = \frac{4}{20} = 0{,}2 < 1$ : régime pseudo-périodique, la masse oscille en s’amortissant.`,
-              r`Compare $c$ à $c_c$.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch6_p2_ex2',
+              type: 'true_false',
+              prompt:
+                'Un oscillateur dont le taux d’amortissement vaut $\\zeta = 0{,}2$ revient à l’équilibre sans osciller.',
+              options: ['Vrai', 'Faux'],
+              correctAnswerIndex: 1,
+              explanation:
+                'Pour $\\zeta < 1$, le régime est pseudo-périodique : la masse oscille avec une amplitude qui diminue. Il faut $\\zeta \\ge 1$ pour qu’elle revienne sans osciller.',
+            }),
           step(3, 'methode', 'Pseudo-pulsation', 'La pseudo-pulsation',
             r`En régime pseudo-périodique, la masse oscille à la **pseudo-pulsation** $\omega = \omega_0\sqrt{1 - \zeta^2}$, un peu plus faible que $\omega_0$ : l’amortissement ralentit légèrement les oscillations.`,
-            qcm('lmd_srit_l1_meca_ch6_p2_ex3',
-              r`Un oscillateur a une pulsation propre $\omega_0 = 10\text{ rad/s}$ et un taux d’amortissement $\zeta = 0{,}6$. Quelle est sa pseudo-pulsation $\omega = \omega_0\sqrt{1 - \zeta^2}$ ?`,
-              [r`$6\text{ rad/s}$`, r`$10\text{ rad/s}$`, r`$4\text{ rad/s}$`, r`$8\text{ rad/s}$`],
-              3, r`$\sqrt{1 - 0{,}36} = \sqrt{0{,}64} = 0{,}8$, donc $\omega = 10\times0{,}8 = 8\text{ rad/s}$.`,
-              r`$0{,}6^2 = 0{,}36$.`),
+            {
+              id: 'lmd_srit_l1_meca_ch6_p2_ex3',
+              type: 'fill_words',
+              prompt:
+                'Un oscillateur a une pulsation propre de $10\\text{ rad/s}$ et un taux d’amortissement $\\zeta = 0{,}6$. Sa pseudo-pulsation vaut ___.',
+              options: ['8 rad/s', '6 rad/s', '10 rad/s', '4 rad/s'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$\\sqrt{1 - 0{,}36} = \\sqrt{0{,}64} = 0{,}8$, donc $\\omega = 10\\times0{,}8 = 8\\text{ rad/s}$.',
+            },
             { formula: { name: 'Pseudo-pulsation', formula: r`\omega = \omega_0\sqrt{1 - \zeta^2}` } }),
           step(4, 'exemple', 'Décroissance', 'L’amplitude décroît exponentiellement',
             r`L’amplitude des oscillations amorties suit l’enveloppe $Xe^{-\zeta\omega_0 t}$. Après une durée $t$, elle est multipliée par $e^{-\zeta\omega_0 t}$.`,
@@ -881,11 +1224,38 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               r`$m\Omega^2 = 100$ : le premier terme est nul.`)),
           step(6, 'piege', 'Résonance', 'Le facteur d’amplification à la résonance',
             r`Piège : à la résonance, l’amplitude n’est pas « infinie » mais vaut environ $\frac{1}{2\zeta}$ fois le déplacement statique $\frac{F_0}{k}$. Plus l’amortissement est faible, plus la résonance est violente : c’est ce qui peut détruire un pont ou une machine.`,
-            qcm('lmd_srit_l1_meca_ch6_p2_ex6',
-              r`Un oscillateur a un taux d’amortissement $\zeta = 0{,}2$. On l’excite à sa pulsation propre. Par combien son amplitude est-elle multipliée par rapport au déplacement statique (facteur $\frac{1}{2\zeta}$) ?`,
-              [r`$0{,}4$`, r`$2{,}5$`, r`$5$`, 'Infini'],
-              1, r`$\frac{1}{2\zeta} = \frac{1}{0{,}4} = 2{,}5$ : l’amplitude vaut 2,5 fois le déplacement statique $\frac{F_0}{k}$.`,
-              r`$2\times0{,}2 = 0{,}4$.`)),
+            {
+              id: 'lmd_srit_l1_meca_ch6_p2_ex6',
+              type: 'fill_words',
+              prompt:
+                'Un oscillateur de taux d’amortissement $\\zeta = 0{,}2$ est excité à sa pulsation propre. Son amplitude est multipliée par ___ par rapport au déplacement statique.',
+              options: ['2,5', '0,4', '5', '0,2'],
+              correctAnswerIndex: 0,
+              explanation:
+                '$\\frac{1}{2\\zeta} = \\frac{1}{0{,}4} = 2{,}5$ : l’amplitude vaut 2,5 fois le déplacement statique $\\frac{F_0}{k}$.',
+            }),
+          {
+            stepNumber: 7,
+            stepKind: 'methode',
+            stepBadge: 'Retenir',
+            stepTheme: 'blue',
+            stepTitle: 'Retenir : les régimes d’amortissement',
+            paragraphText:
+              'Dernière étape : on range les idées de cette mini-leçon. Relis-les dans ta tête, puis relie chaque élément à ce qui lui correspond.',
+            exercise: {
+              id: 'lmd_srit_l1_meca_ch6_p2_relier',
+              type: 'match',
+              prompt: 'Relie chaque valeur du taux d’amortissement $\\zeta$ au mouvement.',
+              pairs: [
+                { left: '$\\zeta = 0$', right: 'oscillations d’amplitude constante' },
+                { left: '$0 < \\zeta < 1$', right: 'oscillations qui diminuent peu à peu' },
+                { left: '$\\zeta = 1$', right: 'retour le plus rapide sans osciller' },
+                { left: '$\\zeta > 1$', right: 'retour lent sans osciller' },
+              ],
+              explanation:
+                '$\\zeta = \\dfrac{c}{2\\sqrt{km}}$ compare le frottement réel au frottement critique. À la résonance, seul l’amortissement limite l’amplitude.',
+            },
+          },
         ],
       }),
     ],
