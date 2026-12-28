@@ -53,10 +53,13 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q1",
             "type": "true_false",
-            "prompt": "$F$ est une primitive de $f$ sur $I$ lorsque $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "$F(x) = x^3 - 4$ est une primitive de $f(x) = 3x^2$ sur $\\mathbb{R}$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : c'est la définition d'une primitive."
+            "explanation": "Vrai : $F$ est dérivable sur $\\mathbb{R}$ et $F'(x) = 3x^2 = f(x)$ pour tout $x$."
           }
         },
         {
@@ -85,10 +88,14 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q3",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = 2x + 5$, parmi $F(x) = x^2$, $G(x) = x^2 + 5x - 7$ et $H(x) = x^2 + 5x$, les primitives de $f$ sur $\\mathbb{R}$ sont ___.",
-            "options": ["$G$ et $H$","$F$ et $G$","$F$ et $H$"],
+            "prompt": "Pour $f(x) = 4x - 3$, parmi $F(x) = 2x^2 - 3x + 1$, $G(x) = 2x^2 - 3$ et $H(x) = 2x^2 - 3x$, les primitives de $f$ sur $\\mathbb{R}$ sont ___.",
+            "options": [
+              "$F$ et $H$",
+              "$F$ et $G$",
+              "$G$ et $H$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$G'(x) = H'(x) = 2x + 5$, alors que $F'(x) = 2x$."
+            "explanation": "$F'(x) = H'(x) = 4x - 3$, alors que $G'(x) = 4x$."
           }
         },
         {
@@ -101,15 +108,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q4",
             "type": "mcq",
-            "prompt": "Parmi $f(x) = x^3 - 1$, $g(x) = \\frac{1}{x}$, $h(x) = \\sqrt{x}$ et $u(x) = \\frac{x}{x^2+1}$, lesquelles admettent des primitives sur $\\mathbb{R}$ ?",
+            "prompt": "Parmi $f(x) = \\cos x$, $g(x) = \\frac{1}{x-1}$, $h(x) = \\sqrt{x^2+1}$ et $u(x) = \\frac{1}{x^2}$, lesquelles admettent des primitives sur $\\mathbb{R}$ ?",
             "options": [
-              "$f$ et $u$",
+              "$f$ et $h$",
               "$f$ et $g$",
-              "$g$ et $h$",
+              "$g$ et $u$",
               "$h$ et $u$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$f$ et $u$ sont continues sur $\\mathbb{R}$ : elles admettent des primitives sur $\\mathbb{R}$. $g$ n'est pas définie en $0$ et $h$ n'est pas définie sur $\\mathbb{R}$."
+            "explanation": "$f$ et $h$ sont continues sur $\\mathbb{R}$ (car $x^2 + 1 > 0$) : elles admettent des primitives sur $\\mathbb{R}$. $g$ n'est pas définie en $1$ et $u$ n'est pas définie en $0$."
           }
         },
         {
@@ -122,15 +129,21 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q5",
             "type": "mcq",
-            "prompt": "Pour vérifier que $F$ est une primitive de $f$ sur $I$, que faut-il faire ?",
+            "prompt": "Laquelle de ces fonctions est une primitive de $f(x) = \\frac{3}{2}\\sqrt{x}$ sur $]0 ; +\\infty[$ ?",
             "options": [
-              "Calculer $f'(x)$ et comparer à $F(x)$",
-              "Vérifier que $F$ est dérivable sur $I$ et que $F'(x) = f(x)$",
-              "Calculer $F(x) - f(x)$ et vérifier qu'il vaut $0$",
-              "Vérifier que $F$ et $f$ ont le même ensemble de définition"
+              "$F(x) = x\\sqrt{x}$",
+              "$F(x) = \\frac{3}{4\\sqrt{x}}$",
+              "$F(x) = \\frac{3}{2}x\\sqrt{x}$",
+              "$F(x) = \\sqrt{x}$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On vérifie que $F$ est dérivable sur $I$ puis on calcule $F'(x)$ : il faut obtenir $F'(x) = f(x)$ pour tout $x \\in I$."
+            "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Tu as dérivé $f$. Une primitive, c'est dans l'autre sens : on cherche $F$ dont la dérivée est $f$.",
+              "Vérifie en dérivant. $x\\sqrt{x} = x^{\\frac{3}{2}}$ : quel nombre descend devant ?",
+              "Vérifie en dérivant : que vaut $(\\sqrt{x})'$ ? Est-ce $\\frac{3}{2}\\sqrt{x}$ ?"
+            ],
+            "explanation": "$F(x) = x\\sqrt{x} = x^{\\frac{3}{2}}$ est dérivable sur $]0 ; +\\infty[$ et $F'(x) = \\frac{3}{2}x^{\\frac{1}{2}} = \\frac{3}{2}\\sqrt{x} = f(x)$."
           }
         },
         {
@@ -143,15 +156,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q6",
             "type": "mcq",
-            "prompt": "Pourquoi $P(x) = x^2 + 5x + \\frac{1}{x}$ n'est-elle pas une primitive de $f(x) = 2x + 5$ sur $\\mathbb{R}$ ?",
+            "prompt": "Sur lequel de ces intervalles $F(x) = \\frac{1}{x-4}$ est-elle une primitive de $f(x) = -\\frac{1}{(x-4)^2}$ ?",
             "options": [
-              "Parce que $P'(x) = 2x + 5 - \\frac{1}{x^2} \\neq f(x)$ et $P$ n'est pas définie en $0$",
-              "Parce que $P$ n'est pas dérivable sur $\\mathbb{R}$",
-              "Parce que $P(0) \\neq 0$",
-              "Parce que $f$ n'admet pas de primitive"
+              "$]4 ; +\\infty[$",
+              "$\\mathbb{R}$",
+              "$[0 ; 5]$",
+              "$]-\\infty ; 4]$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$P'(x) = 2x + 5 - \\frac{1}{x^2} \\neq f(x)$ et $P$ n'est même pas définie en $0$ : $P$ n'est pas une primitive de $f$ sur $\\mathbb{R}$."
+            "explanation": "$F'(x) = f(x)$, mais $F$ et $f$ ne sont pas définies en $4$ : il faut un intervalle qui ne contient pas $4$. Seul $]4 ; +\\infty[$ convient."
           }
         },
         {
@@ -191,10 +204,13 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q1",
           "type": "true_false",
-          "prompt": "$F$ est une primitive de $f$ sur $I$ lorsque $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "$F(x) = x^3 - 4$ est une primitive de $f(x) = 3x^2$ sur $\\mathbb{R}$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : c'est la définition d'une primitive."
+          "explanation": "Vrai : $F$ est dérivable sur $\\mathbb{R}$ et $F'(x) = 3x^2 = f(x)$ pour tout $x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q2",
@@ -207,49 +223,59 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q3",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = 2x + 5$, parmi $F(x) = x^2$, $G(x) = x^2 + 5x - 7$ et $H(x) = x^2 + 5x$, les primitives de $f$ sur $\\mathbb{R}$ sont ___.",
-          "options": ["$G$ et $H$","$F$ et $G$","$F$ et $H$"],
+          "prompt": "Pour $f(x) = 4x - 3$, parmi $F(x) = 2x^2 - 3x + 1$, $G(x) = 2x^2 - 3$ et $H(x) = 2x^2 - 3x$, les primitives de $f$ sur $\\mathbb{R}$ sont ___.",
+          "options": [
+            "$F$ et $H$",
+            "$F$ et $G$",
+            "$G$ et $H$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$G'(x) = H'(x) = 2x + 5$, alors que $F'(x) = 2x$."
+          "explanation": "$F'(x) = H'(x) = 4x - 3$, alors que $G'(x) = 4x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q4",
           "type": "mcq",
-          "prompt": "Parmi $f(x) = x^3 - 1$, $g(x) = \\frac{1}{x}$, $h(x) = \\sqrt{x}$ et $u(x) = \\frac{x}{x^2+1}$, lesquelles admettent des primitives sur $\\mathbb{R}$ ?",
+          "prompt": "Parmi $f(x) = \\cos x$, $g(x) = \\frac{1}{x-1}$, $h(x) = \\sqrt{x^2+1}$ et $u(x) = \\frac{1}{x^2}$, lesquelles admettent des primitives sur $\\mathbb{R}$ ?",
           "options": [
-            "$f$ et $u$",
+            "$f$ et $h$",
             "$f$ et $g$",
-            "$g$ et $h$",
+            "$g$ et $u$",
             "$h$ et $u$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$f$ et $u$ sont continues sur $\\mathbb{R}$ : elles admettent des primitives sur $\\mathbb{R}$. $g$ n'est pas définie en $0$ et $h$ n'est pas définie sur $\\mathbb{R}$."
+          "explanation": "$f$ et $h$ sont continues sur $\\mathbb{R}$ (car $x^2 + 1 > 0$) : elles admettent des primitives sur $\\mathbb{R}$. $g$ n'est pas définie en $1$ et $u$ n'est pas définie en $0$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q5",
           "type": "mcq",
-          "prompt": "Pour vérifier que $F$ est une primitive de $f$ sur $I$, que faut-il faire ?",
+          "prompt": "Laquelle de ces fonctions est une primitive de $f(x) = \\frac{3}{2}\\sqrt{x}$ sur $]0 ; +\\infty[$ ?",
           "options": [
-            "Calculer $f'(x)$ et comparer à $F(x)$",
-            "Vérifier que $F$ est dérivable sur $I$ et que $F'(x) = f(x)$",
-            "Calculer $F(x) - f(x)$ et vérifier qu'il vaut $0$",
-            "Vérifier que $F$ et $f$ ont le même ensemble de définition"
+            "$F(x) = x\\sqrt{x}$",
+            "$F(x) = \\frac{3}{4\\sqrt{x}}$",
+            "$F(x) = \\frac{3}{2}x\\sqrt{x}$",
+            "$F(x) = \\sqrt{x}$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On vérifie que $F$ est dérivable sur $I$ puis on calcule $F'(x)$ : il faut obtenir $F'(x) = f(x)$ pour tout $x \\in I$."
+          "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Tu as dérivé $f$. Une primitive, c'est dans l'autre sens : on cherche $F$ dont la dérivée est $f$.",
+            "Vérifie en dérivant. $x\\sqrt{x} = x^{\\frac{3}{2}}$ : quel nombre descend devant ?",
+            "Vérifie en dérivant : que vaut $(\\sqrt{x})'$ ? Est-ce $\\frac{3}{2}\\sqrt{x}$ ?"
+          ],
+          "explanation": "$F(x) = x\\sqrt{x} = x^{\\frac{3}{2}}$ est dérivable sur $]0 ; +\\infty[$ et $F'(x) = \\frac{3}{2}x^{\\frac{1}{2}} = \\frac{3}{2}\\sqrt{x} = f(x)$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q6",
           "type": "mcq",
-          "prompt": "Pourquoi $P(x) = x^2 + 5x + \\frac{1}{x}$ n'est-elle pas une primitive de $f(x) = 2x + 5$ sur $\\mathbb{R}$ ?",
+          "prompt": "Sur lequel de ces intervalles $F(x) = \\frac{1}{x-4}$ est-elle une primitive de $f(x) = -\\frac{1}{(x-4)^2}$ ?",
           "options": [
-            "Parce que $P'(x) = 2x + 5 - \\frac{1}{x^2} \\neq f(x)$ et $P$ n'est pas définie en $0$",
-            "Parce que $P$ n'est pas dérivable sur $\\mathbb{R}$",
-            "Parce que $P(0) \\neq 0$",
-            "Parce que $f$ n'admet pas de primitive"
+            "$]4 ; +\\infty[$",
+            "$\\mathbb{R}$",
+            "$[0 ; 5]$",
+            "$]-\\infty ; 4]$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$P'(x) = 2x + 5 - \\frac{1}{x^2} \\neq f(x)$ et $P$ n'est même pas définie en $0$ : $P$ n'est pas une primitive de $f$ sur $\\mathbb{R}$."
+          "explanation": "$F'(x) = f(x)$, mais $F$ et $f$ ne sont pas définies en $4$ : il faut un intervalle qui ne contient pas $4$. Seul $]4 ; +\\infty[$ convient."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_relier",
@@ -312,15 +338,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q1",
             "type": "mcq",
-            "prompt": "Si $F$ est une primitive de $f$ sur $I$, quelle est la forme générale des primitives de $f$ sur $I$ ?",
+            "prompt": "$F$ et $G$ sont deux primitives de la même fonction $f$ sur $\\mathbb{R}$. On sait que $F(0) = 2$, $G(0) = 7$ et $F(3) = 10$. Que vaut $G(3)$ ?",
             "options": [
-              "$x \\mapsto F(x) + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto F(x) \\times c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto F(x + c)$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto F(x) - x + c$, où $c \\in \\mathbb{R}$"
+              "$15$",
+              "$10$",
+              "$17$",
+              "$35$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Toutes les primitives de $f$ sur $I$ sont de la forme $x \\mapsto F(x) + c$ avec $c \\in \\mathbb{R}$."
+            "explanation": "Deux primitives d'une même fonction diffèrent d'une constante : $G(0) - F(0) = 5$, donc $G(3) = F(3) + 5 = 15$."
           }
         },
         {
@@ -352,6 +378,12 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{3}{x^4}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
             "options": ["$-\\frac{1}{x^3}$","$\\frac{1}{x^3}$","$-\\frac{12}{x^5}$","$-\\frac{3}{x^3}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie en dérivant : $\\frac{1}{x^3} = x^{-3}$. Quel est le signe de sa dérivée ?",
+              "Tu as dérivé $\\frac{3}{x^4}$. Pour une primitive, on fait l'inverse : l'exposant $-4$ augmente de $1$.",
+              "L'exposant est bon. Vérifie le nombre devant en dérivant $-3x^{-3}$ : trouves-tu $3x^{-4}$ ?"
+            ],
             "explanation": "$\\left(-\\frac{1}{x^3}\\right)' = \\left(-x^{-3}\\right)' = 3x^{-4} = \\frac{3}{x^4}$."
           }
         },
@@ -365,10 +397,21 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q4",
             "type": "fill_words",
-            "prompt": "Pour $g(x) = 2x - 1$, la primitive de $g$ sur $\\mathbb{R}$ qui vaut $5$ en $-1$ est $H(x)$ = ___.",
-            "options": ["$x^2 - x + 3$","$x^2 - x + 5$","$x^2 - x - 3$","$x^2 + x + 3$"],
+            "prompt": "Pour $g(x) = 4x + 1$, la primitive de $g$ sur $\\mathbb{R}$ qui vaut $3$ en $2$ est $H(x)$ = ___.",
+            "options": [
+              "$2x^2 + x - 7$",
+              "$2x^2 + x + 3$",
+              "$2x^2 + x + 7$",
+              "$4x^2 + x - 15$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$H(x) = x^2 - x + c$ et $H(-1) = 1 + 1 + c = 5$, donc $c = 3$."
+            "wrongHints": [
+              null,
+              "$3$ est la valeur de $H(2)$, pas la constante. Écris $H(x) = 2x^2 + x + c$ et remplace $x$ par $2$.",
+              "Attention au signe : $H(2) = 8 + 2 + c$ doit donner $3$. $c$ est-il positif ou négatif ?",
+              "Vérifie en dérivant : la dérivée de $4x^2$ est-elle $4x$ ?"
+            ],
+            "explanation": "$H(x) = 2x^2 + x + c$ et $H(2) = 8 + 2 + c = 3$, donc $c = -7$."
           }
         },
         {
@@ -381,10 +424,13 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q5",
             "type": "true_false",
-            "prompt": "La primitive de $p(x) = x - \\frac{1}{x^2} - \\frac{1}{\\sqrt{x}}$ qui vaut $-\\frac{1}{2}$ en $1$ est $P(x) = \\frac{x^2}{2} + \\frac{1}{x} - 2\\sqrt{x} + 1$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "La primitive de $p(x) = 3x^2 - \\frac{1}{x^2}$ sur $]0 ; +\\infty[$ qui vaut $5$ en $1$ est $P(x) = x^3 + \\frac{1}{x} + 5$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : $P$ est bien une primitive de $p$, mais $P(1) = \\frac{1}{2} + 1 - 2 + 1 = \\frac{1}{2} \\neq -\\frac{1}{2}$."
+            "explanation": "Faux : $P$ est bien une primitive de $p$, mais $P(1) = 1 + 1 + 5 = 7 \\neq 5$. Il faut la constante $3$."
           }
         },
         {
@@ -397,15 +443,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q6",
             "type": "mcq",
-            "prompt": "Combien de primitives une fonction continue admet-elle sur un intervalle, et combien avec une condition initiale $H(x_0) = y_0$ ?",
+            "prompt": "Combien de primitives de $f(x) = 2x$ sur $\\mathbb{R}$ vérifient à la fois $F(0) = 1$ et $F(1) = 5$ ?",
             "options": [
-              "Une infinité, puis une seule",
-              "Une seule, puis une infinité",
-              "Une infinité dans les deux cas",
-              "Une seule dans les deux cas"
+              "Aucune",
+              "Une seule",
+              "Deux",
+              "Une infinité"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Sans condition initiale, il y a une infinité de primitives ($F + c$) ; la condition initiale fixe $c$ et sélectionne une primitive unique."
+            "explanation": "$F(x) = x^2 + c$. $F(0) = 1$ impose $c = 1$, mais alors $F(1) = 2 \\neq 5$. Une seule condition suffit à fixer la constante : les deux ensemble sont impossibles ici."
           }
         },
         {
@@ -445,15 +491,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q1",
           "type": "mcq",
-          "prompt": "Si $F$ est une primitive de $f$ sur $I$, quelle est la forme générale des primitives de $f$ sur $I$ ?",
+          "prompt": "$F$ et $G$ sont deux primitives de la même fonction $f$ sur $\\mathbb{R}$. On sait que $F(0) = 2$, $G(0) = 7$ et $F(3) = 10$. Que vaut $G(3)$ ?",
           "options": [
-            "$x \\mapsto F(x) + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto F(x) \\times c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto F(x + c)$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto F(x) - x + c$, où $c \\in \\mathbb{R}$"
+            "$15$",
+            "$10$",
+            "$17$",
+            "$35$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Toutes les primitives de $f$ sur $I$ sont de la forme $x \\mapsto F(x) + c$ avec $c \\in \\mathbb{R}$."
+          "explanation": "Deux primitives d'une même fonction diffèrent d'une constante : $G(0) - F(0) = 5$, donc $G(3) = F(3) + 5 = 15$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q2",
@@ -469,36 +515,56 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{3}{x^4}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
           "options": ["$-\\frac{1}{x^3}$","$\\frac{1}{x^3}$","$-\\frac{12}{x^5}$","$-\\frac{3}{x^3}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie en dérivant : $\\frac{1}{x^3} = x^{-3}$. Quel est le signe de sa dérivée ?",
+            "Tu as dérivé $\\frac{3}{x^4}$. Pour une primitive, on fait l'inverse : l'exposant $-4$ augmente de $1$.",
+            "L'exposant est bon. Vérifie le nombre devant en dérivant $-3x^{-3}$ : trouves-tu $3x^{-4}$ ?"
+          ],
           "explanation": "$\\left(-\\frac{1}{x^3}\\right)' = \\left(-x^{-3}\\right)' = 3x^{-4} = \\frac{3}{x^4}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q4",
           "type": "fill_words",
-          "prompt": "Pour $g(x) = 2x - 1$, la primitive de $g$ sur $\\mathbb{R}$ qui vaut $5$ en $-1$ est $H(x)$ = ___.",
-          "options": ["$x^2 - x + 3$","$x^2 - x + 5$","$x^2 - x - 3$","$x^2 + x + 3$"],
+          "prompt": "Pour $g(x) = 4x + 1$, la primitive de $g$ sur $\\mathbb{R}$ qui vaut $3$ en $2$ est $H(x)$ = ___.",
+          "options": [
+            "$2x^2 + x - 7$",
+            "$2x^2 + x + 3$",
+            "$2x^2 + x + 7$",
+            "$4x^2 + x - 15$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$H(x) = x^2 - x + c$ et $H(-1) = 1 + 1 + c = 5$, donc $c = 3$."
+          "wrongHints": [
+            null,
+            "$3$ est la valeur de $H(2)$, pas la constante. Écris $H(x) = 2x^2 + x + c$ et remplace $x$ par $2$.",
+            "Attention au signe : $H(2) = 8 + 2 + c$ doit donner $3$. $c$ est-il positif ou négatif ?",
+            "Vérifie en dérivant : la dérivée de $4x^2$ est-elle $4x$ ?"
+          ],
+          "explanation": "$H(x) = 2x^2 + x + c$ et $H(2) = 8 + 2 + c = 3$, donc $c = -7$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q5",
           "type": "true_false",
-          "prompt": "La primitive de $p(x) = x - \\frac{1}{x^2} - \\frac{1}{\\sqrt{x}}$ qui vaut $-\\frac{1}{2}$ en $1$ est $P(x) = \\frac{x^2}{2} + \\frac{1}{x} - 2\\sqrt{x} + 1$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "La primitive de $p(x) = 3x^2 - \\frac{1}{x^2}$ sur $]0 ; +\\infty[$ qui vaut $5$ en $1$ est $P(x) = x^3 + \\frac{1}{x} + 5$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : $P$ est bien une primitive de $p$, mais $P(1) = \\frac{1}{2} + 1 - 2 + 1 = \\frac{1}{2} \\neq -\\frac{1}{2}$."
+          "explanation": "Faux : $P$ est bien une primitive de $p$, mais $P(1) = 1 + 1 + 5 = 7 \\neq 5$. Il faut la constante $3$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q6",
           "type": "mcq",
-          "prompt": "Combien de primitives une fonction continue admet-elle sur un intervalle, et combien avec une condition initiale $H(x_0) = y_0$ ?",
+          "prompt": "Combien de primitives de $f(x) = 2x$ sur $\\mathbb{R}$ vérifient à la fois $F(0) = 1$ et $F(1) = 5$ ?",
           "options": [
-            "Une infinité, puis une seule",
-            "Une seule, puis une infinité",
-            "Une infinité dans les deux cas",
-            "Une seule dans les deux cas"
+            "Aucune",
+            "Une seule",
+            "Deux",
+            "Une infinité"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Sans condition initiale, il y a une infinité de primitives ($F + c$) ; la condition initiale fixe $c$ et sélectionne une primitive unique."
+          "explanation": "$F(x) = x^2 + c$. $F(0) = 1$ impose $c = 1$, mais alors $F(1) = 2 \\neq 5$. Une seule condition suffit à fixer la constante : les deux ensemble sont impossibles ici."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_relier",
@@ -565,15 +631,21 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q1",
             "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = x^3$ ?",
+            "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = x^{\\frac{3}{2}}$ ?",
             "options": [
-              "$x \\mapsto \\frac{1}{4}x^4 + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto 3x^2 + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{1}{3}x^3 + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto x^4 + c$, où $c \\in \\mathbb{R}$"
+              "$x \\mapsto \\frac{2}{5}x^{\\frac{5}{2}} + c$, où $c \\in \\mathbb{R}$",
+              "$x \\mapsto \\frac{3}{2}x^{\\frac{1}{2}} + c$, où $c \\in \\mathbb{R}$",
+              "$x \\mapsto \\frac{5}{2}x^{\\frac{5}{2}} + c$, où $c \\in \\mathbb{R}$",
+              "$x \\mapsto \\frac{2}{3}x^{\\frac{5}{2}} + c$, où $c \\in \\mathbb{R}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $r = 3$, une primitive de $x^3$ est $\\frac{1}{3+1}x^{3+1} = \\frac{1}{4}x^4$ : les primitives sont $x \\mapsto \\frac{1}{4}x^4 + c$."
+            "wrongHints": [
+              null,
+              "Tu as dérivé. Pour une primitive, l'exposant augmente de $1$ : combien fait $\\frac{3}{2} + 1$ ?",
+              "L'exposant est bon. Mais on divise par le nouvel exposant : que vaut $1$ divisé par $\\frac{5}{2}$ ?",
+              "L'exposant est bon. On divise par le nouvel exposant, $\\frac{5}{2}$, pas par l'ancien."
+            ],
+            "explanation": "Avec $r = \\frac{3}{2}$, $r + 1 = \\frac{5}{2}$ : une primitive est $\\frac{1}{5/2}x^{\\frac{5}{2}} = \\frac{2}{5}x^{\\frac{5}{2}}$."
           }
         },
         {
@@ -589,6 +661,12 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x^3}$ ?",
             "options": ["$x \\mapsto -\\frac{1}{2x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto \\frac{1}{2x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto -\\frac{1}{4x^4} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto -3x^{-4} + c$, où $c \\in \\mathbb{R}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie le signe : l'exposant $-3$ devient $-2$, et on divise par ce nouvel exposant.",
+              "C'est la réponse pour $\\frac{1}{x^5}$. Ici l'exposant est $-3$ : que devient-il quand on lui ajoute $1$ ?",
+              "Tu as dérivé $x^{-3}$. Pour une primitive, l'exposant augmente de $1$ au lieu de baisser."
+            ],
             "explanation": "$\\frac{1}{x^3} = x^{-3}$ : avec $r = -3$, une primitive est $\\frac{1}{-2}x^{-2} = -\\frac{1}{2x^2}$."
           }
         },
@@ -602,10 +680,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q3",
             "type": "fill_words",
-            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{\\sqrt{x}}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
-            "options": ["$2\\sqrt{x}$","$\\frac{1}{2\\sqrt{x}}$","$\\sqrt{x}$","$\\frac{2}{\\sqrt{x}}$"],
+            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{5}{\\sqrt{x}}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+            "options": [
+              "$10\\sqrt{x}$",
+              "$\\frac{5}{2\\sqrt{x}}$",
+              "$5\\sqrt{x}$",
+              "$\\frac{10}{\\sqrt{x}}$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$(2\\sqrt{x})' = 2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$."
+            "explanation": "$(10\\sqrt{x})' = 10 \\times \\frac{1}{2\\sqrt{x}} = \\frac{5}{\\sqrt{x}}$."
           }
         },
         {
@@ -618,10 +701,13 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q4",
             "type": "true_false",
-            "prompt": "Les primitives sur $\\mathbb{R}$ de $x \\mapsto \\sin x$ sont les fonctions $x \\mapsto -\\cos x + c$, $c \\in \\mathbb{R}$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $x \\mapsto 3\\cos x - \\sin x$ sont les fonctions $x \\mapsto 3\\sin x + \\cos x + c$, $c \\in \\mathbb{R}$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : $(-\\cos x)' = \\sin x$."
+            "explanation": "Vrai : $(3\\sin x + \\cos x)' = 3\\cos x - \\sin x$."
           }
         },
         {
@@ -634,10 +720,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q5",
             "type": "fill_words",
-            "prompt": "Une primitive de $f(x) = \\frac{1}{\\cos^2 x}$ est ___.",
-            "options": ["$\\tan x$","$-\\tan x$","$\\sin x$","$\\frac{1}{\\cos x}$"],
+            "prompt": "Une primitive de $f(x) = 2 + \\frac{1}{\\cos^2 x}$ sur $]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}[$ est ___.",
+            "options": [
+              "$2x + \\tan x$",
+              "$2x - \\tan x$",
+              "$2 + \\tan x$",
+              "$2x + \\sin x$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$(\\tan x)' = \\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$."
+            "explanation": "$(2x)' = 2$ et $(\\tan x)' = \\frac{1}{\\cos^2 x}$."
           }
         },
         {
@@ -650,15 +741,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q6",
             "type": "mcq",
-            "prompt": "Pourquoi la règle $x^r \\mapsto \\frac{1}{r+1}x^{r+1}$ ne s'applique-t-elle pas à $f(x) = \\frac{1}{x}$ ?",
+            "prompt": "À laquelle de ces fonctions, définies sur $]0 ; +\\infty[$, la règle $x^r \\mapsto \\frac{1}{r+1}x^{r+1}$ ne s'applique-t-elle PAS ?",
             "options": [
-              "Parce que $\\frac{1}{x}$ n'admet pas de primitive",
-              "Parce que $r = -1$ donnerait une division par zéro",
-              "Parce que $\\frac{1}{x}$ n'est pas une puissance",
-              "Parce que $\\frac{1}{x}$ n'est pas continue"
+              "$x \\mapsto \\frac{1}{x^2}$",
+              "$x \\mapsto \\frac{x^2}{x^3}$",
+              "$x \\mapsto \\sqrt{x}$",
+              "$x \\mapsto x^4$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Pour $r = -1$, on aurait $r + 1 = 0$ : la formule donnerait une division par zéro. La primitive de $\\frac{1}{x}$ est $\\ln|x|$."
+            "explanation": "$\\frac{x^2}{x^3} = \\frac{1}{x} = x^{-1}$ : avec $r = -1$, on diviserait par $r + 1 = 0$."
           }
         },
         {
@@ -698,15 +789,21 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q1",
           "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = x^3$ ?",
+          "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = x^{\\frac{3}{2}}$ ?",
           "options": [
-            "$x \\mapsto \\frac{1}{4}x^4 + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto 3x^2 + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{1}{3}x^3 + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto x^4 + c$, où $c \\in \\mathbb{R}$"
+            "$x \\mapsto \\frac{2}{5}x^{\\frac{5}{2}} + c$, où $c \\in \\mathbb{R}$",
+            "$x \\mapsto \\frac{3}{2}x^{\\frac{1}{2}} + c$, où $c \\in \\mathbb{R}$",
+            "$x \\mapsto \\frac{5}{2}x^{\\frac{5}{2}} + c$, où $c \\in \\mathbb{R}$",
+            "$x \\mapsto \\frac{2}{3}x^{\\frac{5}{2}} + c$, où $c \\in \\mathbb{R}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $r = 3$, une primitive de $x^3$ est $\\frac{1}{3+1}x^{3+1} = \\frac{1}{4}x^4$ : les primitives sont $x \\mapsto \\frac{1}{4}x^4 + c$."
+          "wrongHints": [
+            null,
+            "Tu as dérivé. Pour une primitive, l'exposant augmente de $1$ : combien fait $\\frac{3}{2} + 1$ ?",
+            "L'exposant est bon. Mais on divise par le nouvel exposant : que vaut $1$ divisé par $\\frac{5}{2}$ ?",
+            "L'exposant est bon. On divise par le nouvel exposant, $\\frac{5}{2}$, pas par l'ancien."
+          ],
+          "explanation": "Avec $r = \\frac{3}{2}$, $r + 1 = \\frac{5}{2}$ : une primitive est $\\frac{1}{5/2}x^{\\frac{5}{2}} = \\frac{2}{5}x^{\\frac{5}{2}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q2",
@@ -714,44 +811,63 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x^3}$ ?",
           "options": ["$x \\mapsto -\\frac{1}{2x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto \\frac{1}{2x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto -\\frac{1}{4x^4} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto -3x^{-4} + c$, où $c \\in \\mathbb{R}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie le signe : l'exposant $-3$ devient $-2$, et on divise par ce nouvel exposant.",
+            "C'est la réponse pour $\\frac{1}{x^5}$. Ici l'exposant est $-3$ : que devient-il quand on lui ajoute $1$ ?",
+            "Tu as dérivé $x^{-3}$. Pour une primitive, l'exposant augmente de $1$ au lieu de baisser."
+          ],
           "explanation": "$\\frac{1}{x^3} = x^{-3}$ : avec $r = -3$, une primitive est $\\frac{1}{-2}x^{-2} = -\\frac{1}{2x^2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q3",
           "type": "fill_words",
-          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{\\sqrt{x}}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
-          "options": ["$2\\sqrt{x}$","$\\frac{1}{2\\sqrt{x}}$","$\\sqrt{x}$","$\\frac{2}{\\sqrt{x}}$"],
+          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{5}{\\sqrt{x}}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+          "options": [
+            "$10\\sqrt{x}$",
+            "$\\frac{5}{2\\sqrt{x}}$",
+            "$5\\sqrt{x}$",
+            "$\\frac{10}{\\sqrt{x}}$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$(2\\sqrt{x})' = 2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$."
+          "explanation": "$(10\\sqrt{x})' = 10 \\times \\frac{1}{2\\sqrt{x}} = \\frac{5}{\\sqrt{x}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q4",
           "type": "true_false",
-          "prompt": "Les primitives sur $\\mathbb{R}$ de $x \\mapsto \\sin x$ sont les fonctions $x \\mapsto -\\cos x + c$, $c \\in \\mathbb{R}$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $x \\mapsto 3\\cos x - \\sin x$ sont les fonctions $x \\mapsto 3\\sin x + \\cos x + c$, $c \\in \\mathbb{R}$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : $(-\\cos x)' = \\sin x$."
+          "explanation": "Vrai : $(3\\sin x + \\cos x)' = 3\\cos x - \\sin x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q5",
           "type": "fill_words",
-          "prompt": "Une primitive de $f(x) = \\frac{1}{\\cos^2 x}$ est ___.",
-          "options": ["$\\tan x$","$-\\tan x$","$\\sin x$","$\\frac{1}{\\cos x}$"],
+          "prompt": "Une primitive de $f(x) = 2 + \\frac{1}{\\cos^2 x}$ sur $]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}[$ est ___.",
+          "options": [
+            "$2x + \\tan x$",
+            "$2x - \\tan x$",
+            "$2 + \\tan x$",
+            "$2x + \\sin x$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$(\\tan x)' = \\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$."
+          "explanation": "$(2x)' = 2$ et $(\\tan x)' = \\frac{1}{\\cos^2 x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q6",
           "type": "mcq",
-          "prompt": "Pourquoi la règle $x^r \\mapsto \\frac{1}{r+1}x^{r+1}$ ne s'applique-t-elle pas à $f(x) = \\frac{1}{x}$ ?",
+          "prompt": "À laquelle de ces fonctions, définies sur $]0 ; +\\infty[$, la règle $x^r \\mapsto \\frac{1}{r+1}x^{r+1}$ ne s'applique-t-elle PAS ?",
           "options": [
-            "Parce que $\\frac{1}{x}$ n'admet pas de primitive",
-            "Parce que $r = -1$ donnerait une division par zéro",
-            "Parce que $\\frac{1}{x}$ n'est pas une puissance",
-            "Parce que $\\frac{1}{x}$ n'est pas continue"
+            "$x \\mapsto \\frac{1}{x^2}$",
+            "$x \\mapsto \\frac{x^2}{x^3}$",
+            "$x \\mapsto \\sqrt{x}$",
+            "$x \\mapsto x^4$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Pour $r = -1$, on aurait $r + 1 = 0$ : la formule donnerait une division par zéro. La primitive de $\\frac{1}{x}$ est $\\ln|x|$."
+          "explanation": "$\\frac{x^2}{x^3} = \\frac{1}{x} = x^{-1}$ : avec $r = -1$, on diviserait par $r + 1 = 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_relier",
@@ -814,10 +930,13 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q1",
             "type": "true_false",
-            "prompt": "Si $U$ et $V$ sont des primitives de $u$ et $v$ sur $I$, une primitive de $u + v$ est $U \\times V$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Une primitive de $x \\mapsto x\\cos x$ est $x \\mapsto \\frac{x^2}{2}\\sin x$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : c'est $U + V$, car $(U + V)' = u + v$."
+            "explanation": "Faux : on ne primitive pas un produit facteur par facteur. La dérivée de $\\frac{x^2}{2}\\sin x$ est $x\\sin x + \\frac{x^2}{2}\\cos x$."
           }
         },
         {
@@ -830,10 +949,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q2",
             "type": "fill_words",
-            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = x + \\sin x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
-            "options": ["$\\frac{1}{2}x^2 - \\cos x$","$\\frac{1}{2}x^2 + \\cos x$","$x^2 - \\cos x$","$\\frac{1}{2}x^2 - \\sin x$"],
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = 4x - \\sin x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+            "options": [
+              "$2x^2 + \\cos x$",
+              "$2x^2 - \\cos x$",
+              "$4x^2 + \\cos x$",
+              "$4 - \\cos x$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Une primitive de $x$ est $\\frac{1}{2}x^2$, une primitive de $\\sin x$ est $-\\cos x$."
+            "explanation": "Une primitive de $4x$ est $2x^2$ ; une primitive de $-\\sin x$ est $\\cos x$."
           }
         },
         {
@@ -846,10 +970,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q3",
             "type": "fill_words",
-            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = \\sin x + \\cos x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
-            "options": ["$-\\cos x + \\sin x$","$\\cos x - \\sin x$","$-\\cos x - \\sin x$","$\\cos x + \\sin x$"],
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = 2\\cos x - 3\\sin x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+            "options": [
+              "$2\\sin x + 3\\cos x$",
+              "$2\\sin x - 3\\cos x$",
+              "$-2\\sin x + 3\\cos x$",
+              "$-2\\sin x - 3\\cos x$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$(-\\cos x)' = \\sin x$ et $(\\sin x)' = \\cos x$."
+            "explanation": "$(2\\sin x)' = 2\\cos x$ et $(3\\cos x)' = -3\\sin x$."
           }
         },
         {
@@ -878,15 +1007,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q5",
             "type": "mcq",
-            "prompt": "Si $U$ est une primitive de $u$ sur $I$ et $k$ un nombre réel, que vaut une primitive de $ku$ ?",
+            "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $f(x) = \\frac{x^2}{6}$ ?",
             "options": [
-              "$kU$",
-              "$U + k$",
-              "$\\frac{U}{k}$",
-              "$U(kx)$"
+              "$\\frac{x^3}{18}$",
+              "$\\frac{x^3}{6}$",
+              "$\\frac{x^3}{2}$",
+              "$\\frac{x}{3}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$(kU)' = kU' = ku$ : $kU$ est une primitive de $ku$."
+            "explanation": "On garde le facteur $\\frac{1}{6}$ et on primitive $x^2$ : $\\frac{1}{6} \\times \\frac{x^3}{3} = \\frac{x^3}{18}$."
           }
         },
         {
@@ -902,6 +1031,12 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{3x^5 + 2x - 6}{x^3}$ ?",
             "options": ["$x \\mapsto x^3 - \\frac{2}{x} + \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto x^3 + \\frac{2}{x} - \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto x^3 - \\frac{2}{x} - \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 3x^3 - \\frac{2}{x} + \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$"],
             "correctAnswerIndex": 0,
+            "wrongHints": [
+              null,
+              "Vérifie les signes des deux derniers termes : une primitive de $x^{-2}$ est $\\frac{x^{-1}}{-1}$, et une primitive de $x^{-3}$ est $\\frac{x^{-2}}{-2}$.",
+              "Revois le dernier terme : pour $-6x^{-3}$, on divise par le nouvel exposant, $-2$. Quel signe obtient-on ?",
+              "Revois le premier terme : une primitive de $3x^2$ s'obtient en divisant par le nouvel exposant."
+            ],
             "explanation": "On décompose $f(x) = 3x^2 + 2x^{-2} - 6x^{-3}$, puis terme à terme : $3x^2 \\mapsto x^3$, $2x^{-2} \\mapsto -\\frac{2}{x}$, $-6x^{-3} \\mapsto \\frac{3}{x^2}$."
           }
         },
@@ -942,26 +1077,39 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q1",
           "type": "true_false",
-          "prompt": "Si $U$ et $V$ sont des primitives de $u$ et $v$ sur $I$, une primitive de $u + v$ est $U \\times V$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Une primitive de $x \\mapsto x\\cos x$ est $x \\mapsto \\frac{x^2}{2}\\sin x$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : c'est $U + V$, car $(U + V)' = u + v$."
+          "explanation": "Faux : on ne primitive pas un produit facteur par facteur. La dérivée de $\\frac{x^2}{2}\\sin x$ est $x\\sin x + \\frac{x^2}{2}\\cos x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q2",
           "type": "fill_words",
-          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = x + \\sin x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
-          "options": ["$\\frac{1}{2}x^2 - \\cos x$","$\\frac{1}{2}x^2 + \\cos x$","$x^2 - \\cos x$","$\\frac{1}{2}x^2 - \\sin x$"],
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = 4x - \\sin x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+          "options": [
+            "$2x^2 + \\cos x$",
+            "$2x^2 - \\cos x$",
+            "$4x^2 + \\cos x$",
+            "$4 - \\cos x$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Une primitive de $x$ est $\\frac{1}{2}x^2$, une primitive de $\\sin x$ est $-\\cos x$."
+          "explanation": "Une primitive de $4x$ est $2x^2$ ; une primitive de $-\\sin x$ est $\\cos x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q3",
           "type": "fill_words",
-          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = \\sin x + \\cos x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
-          "options": ["$-\\cos x + \\sin x$","$\\cos x - \\sin x$","$-\\cos x - \\sin x$","$\\cos x + \\sin x$"],
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = 2\\cos x - 3\\sin x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+          "options": [
+            "$2\\sin x + 3\\cos x$",
+            "$2\\sin x - 3\\cos x$",
+            "$-2\\sin x + 3\\cos x$",
+            "$-2\\sin x - 3\\cos x$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$(-\\cos x)' = \\sin x$ et $(\\sin x)' = \\cos x$."
+          "explanation": "$(2\\sin x)' = 2\\cos x$ et $(3\\cos x)' = -3\\sin x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q4",
@@ -974,15 +1122,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q5",
           "type": "mcq",
-          "prompt": "Si $U$ est une primitive de $u$ sur $I$ et $k$ un nombre réel, que vaut une primitive de $ku$ ?",
+          "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $f(x) = \\frac{x^2}{6}$ ?",
           "options": [
-            "$kU$",
-            "$U + k$",
-            "$\\frac{U}{k}$",
-            "$U(kx)$"
+            "$\\frac{x^3}{18}$",
+            "$\\frac{x^3}{6}$",
+            "$\\frac{x^3}{2}$",
+            "$\\frac{x}{3}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$(kU)' = kU' = ku$ : $kU$ est une primitive de $ku$."
+          "explanation": "On garde le facteur $\\frac{1}{6}$ et on primitive $x^2$ : $\\frac{1}{6} \\times \\frac{x^3}{3} = \\frac{x^3}{18}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q6",
@@ -990,6 +1138,12 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{3x^5 + 2x - 6}{x^3}$ ?",
           "options": ["$x \\mapsto x^3 - \\frac{2}{x} + \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto x^3 + \\frac{2}{x} - \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto x^3 - \\frac{2}{x} - \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 3x^3 - \\frac{2}{x} + \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$"],
           "correctAnswerIndex": 0,
+          "wrongHints": [
+            null,
+            "Vérifie les signes des deux derniers termes : une primitive de $x^{-2}$ est $\\frac{x^{-1}}{-1}$, et une primitive de $x^{-3}$ est $\\frac{x^{-2}}{-2}$.",
+            "Revois le dernier terme : pour $-6x^{-3}$, on divise par le nouvel exposant, $-2$. Quel signe obtient-on ?",
+            "Revois le premier terme : une primitive de $3x^2$ s'obtient en divisant par le nouvel exposant."
+          ],
           "explanation": "On décompose $f(x) = 3x^2 + 2x^{-2} - 6x^{-3}$, puis terme à terme : $3x^2 \\mapsto x^3$, $2x^{-2} \\mapsto -\\frac{2}{x}$, $-6x^{-3} \\mapsto \\frac{3}{x^2}$."
         },
         {
@@ -1058,10 +1212,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q1",
             "type": "fill_words",
-            "prompt": "Si $u$ est dérivable sur $I$, une primitive de $u'\\cos u$ est ___.",
-            "options": ["$\\sin u$","$-\\sin u$","$\\cos u$","$-\\cos u$"],
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 2x\\cos(x^2)$ est ___.",
+            "options": [
+              "$\\sin(x^2)$",
+              "$-\\sin(x^2)$",
+              "$x^2\\sin(x^2)$",
+              "$2\\sin(x^2)$"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "$(\\sin u)' = u'\\cos u$."
+            "explanation": "Avec $u = x^2$ et $u' = 2x$, $f = u'\\cos u$ : une primitive est $\\sin u = \\sin(x^2)$."
           }
         },
         {
@@ -1090,15 +1249,21 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q3",
             "type": "mcq",
-            "prompt": "Quelle est une primitive sur $]0 ; +\\infty[$ de $f(x) = 2\\sqrt{2x+1}$ ?",
+            "prompt": "Quelle est une primitive sur $]0 ; +\\infty[$ de $f(x) = \\sqrt{5x+1}$ ?",
             "options": [
-              "$\\frac{2}{3}(2x+1)^{\\frac{3}{2}}$",
-              "$(2x+1)^{\\frac{3}{2}}$",
-              "$\\frac{4}{3}(2x+1)^{\\frac{3}{2}}$",
-              "$\\frac{2}{3}(2x+1)^{\\frac{1}{2}}$"
+              "$\\frac{2}{15}(5x+1)^{\\frac{3}{2}}$",
+              "$\\frac{2}{3}(5x+1)^{\\frac{3}{2}}$",
+              "$\\frac{10}{3}(5x+1)^{\\frac{3}{2}}$",
+              "$\\frac{5}{2\\sqrt{5x+1}}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = 2x+1$ et $u'(x) = 2$, $f = u' \\times u^{\\frac{1}{2}}$ : une primitive est $\\frac{1}{\\frac{3}{2}}u^{\\frac{3}{2}} = \\frac{2}{3}(2x+1)^{\\frac{3}{2}}$."
+            "wrongHints": [
+              null,
+              "Vérifie en dérivant : la dérivée de $5x + 1$ fait apparaître un facteur $5$ en trop. Comment le compenser ?",
+              "Le facteur $5$ vient de la dérivée de $5x + 1$. Pour une primitive, faut-il multiplier par $5$ ou diviser par $5$ ?",
+              "Tu as dérivé $f$. Pour une primitive, l'exposant $\\frac{1}{2}$ augmente de $1$."
+            ],
+            "explanation": "Avec $u(x) = 5x+1$ et $u'(x) = 5$, $f = \\frac{1}{5}u' \\times u^{\\frac{1}{2}}$ : une primitive est $\\frac{1}{5} \\times \\frac{2}{3}u^{\\frac{3}{2}} = \\frac{2}{15}(5x+1)^{\\frac{3}{2}}$."
           }
         },
         {
@@ -1111,15 +1276,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q4",
             "type": "mcq",
-            "prompt": "Quelle est une primitive sur $]0 ; +\\infty[$ de $f(x) = \\frac{3}{(3x+5)^2}$ ?",
+            "prompt": "Quelle est une primitive sur $]0 ; +\\infty[$ de $f(x) = \\frac{6}{(2x+1)^2}$ ?",
             "options": [
-              "$-\\frac{1}{3x+5}$",
-              "$\\frac{1}{3x+5}$",
-              "$-\\frac{3}{3x+5}$",
-              "$\\frac{3}{3x+5}$"
+              "$-\\frac{3}{2x+1}$",
+              "$\\frac{3}{2x+1}$",
+              "$-\\frac{6}{2x+1}$",
+              "$-\\frac{12}{2x+1}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = 3x+5$, $f = \\frac{u'}{u^2}$ : une primitive est $-\\frac{1}{u} = -\\frac{1}{3x+5}$."
+            "explanation": "Avec $u(x) = 2x+1$ et $u'(x) = 2$, $f = 3 \\times \\frac{u'}{u^2}$ : une primitive est $3 \\times \\left(-\\frac{1}{u}\\right) = -\\frac{3}{2x+1}$."
           }
         },
         {
@@ -1132,10 +1297,13 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q5",
             "type": "true_false",
-            "prompt": "Une primitive sur $\\mathbb{R}$ de $h(x) = (2x + 1)(x^2 + x + 6)^3$ est $\\frac{1}{4}(x^2 + x + 6)^4$.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $h(x) = 3x^2(x^3 + 2)^4$ est $\\frac{1}{5}(x^3 + 2)^5$.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 0,
-            "explanation": "Vrai : $h = u'u^3$ avec $u = x^2 + x + 6$, et une primitive de $u'u^3$ est $\\frac{u^4}{4}$."
+            "explanation": "Vrai : $h = u'u^4$ avec $u = x^3 + 2$, et une primitive de $u'u^4$ est $\\frac{u^5}{5}$."
           }
         },
         {
@@ -1148,15 +1316,21 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q6",
             "type": "mcq",
-            "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $h(x) = \\frac{2x+1}{\\sqrt{x^2+x+1}}$ ?",
+            "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $h(x) = \\frac{x}{\\sqrt{x^2+4}}$ ?",
             "options": [
-              "$2\\sqrt{x^2+x+1}$",
-              "$\\sqrt{x^2+x+1}$",
-              "$\\frac{1}{2\\sqrt{x^2+x+1}}$",
-              "$2(x^2+x+1)$"
+              "$\\sqrt{x^2+4}$",
+              "$2\\sqrt{x^2+4}$",
+              "$\\frac{1}{2\\sqrt{x^2+4}}$",
+              "$\\frac{x^2}{2}\\sqrt{x^2+4}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = x^2+x+1$, $h = \\frac{u'}{\\sqrt{u}}$ : une primitive est $2\\sqrt{u} = 2\\sqrt{x^2+x+1}$."
+            "wrongHints": [
+              null,
+              "Avec $u = x^2 + 4$, on a $u' = 2x$. Mais le haut est $x$, pas $2x$ : quel facteur faut-il ajouter ?",
+              "La racine doit revenir en haut : quelle fonction a pour dérivée $\\frac{u'}{2\\sqrt{u}}$ ?",
+              "On ne primitive pas un produit facteur par facteur. Pose $u = x^2 + 4$ et cherche $u'$."
+            ],
+            "explanation": "Avec $u(x) = x^2+4$ et $u'(x) = 2x$, $h = \\frac{u'}{2\\sqrt{u}}$ : une primitive est $\\sqrt{u} = \\sqrt{x^2+4}$."
           }
         },
         {
@@ -1196,10 +1370,15 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q1",
           "type": "fill_words",
-          "prompt": "Si $u$ est dérivable sur $I$, une primitive de $u'\\cos u$ est ___.",
-          "options": ["$\\sin u$","$-\\sin u$","$\\cos u$","$-\\cos u$"],
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 2x\\cos(x^2)$ est ___.",
+          "options": [
+            "$\\sin(x^2)$",
+            "$-\\sin(x^2)$",
+            "$x^2\\sin(x^2)$",
+            "$2\\sin(x^2)$"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "$(\\sin u)' = u'\\cos u$."
+          "explanation": "Avec $u = x^2$ et $u' = 2x$, $f = u'\\cos u$ : une primitive est $\\sin u = \\sin(x^2)$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q2",
@@ -1212,49 +1391,64 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q3",
           "type": "mcq",
-          "prompt": "Quelle est une primitive sur $]0 ; +\\infty[$ de $f(x) = 2\\sqrt{2x+1}$ ?",
+          "prompt": "Quelle est une primitive sur $]0 ; +\\infty[$ de $f(x) = \\sqrt{5x+1}$ ?",
           "options": [
-            "$\\frac{2}{3}(2x+1)^{\\frac{3}{2}}$",
-            "$(2x+1)^{\\frac{3}{2}}$",
-            "$\\frac{4}{3}(2x+1)^{\\frac{3}{2}}$",
-            "$\\frac{2}{3}(2x+1)^{\\frac{1}{2}}$"
+            "$\\frac{2}{15}(5x+1)^{\\frac{3}{2}}$",
+            "$\\frac{2}{3}(5x+1)^{\\frac{3}{2}}$",
+            "$\\frac{10}{3}(5x+1)^{\\frac{3}{2}}$",
+            "$\\frac{5}{2\\sqrt{5x+1}}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = 2x+1$ et $u'(x) = 2$, $f = u' \\times u^{\\frac{1}{2}}$ : une primitive est $\\frac{1}{\\frac{3}{2}}u^{\\frac{3}{2}} = \\frac{2}{3}(2x+1)^{\\frac{3}{2}}$."
+          "wrongHints": [
+            null,
+            "Vérifie en dérivant : la dérivée de $5x + 1$ fait apparaître un facteur $5$ en trop. Comment le compenser ?",
+            "Le facteur $5$ vient de la dérivée de $5x + 1$. Pour une primitive, faut-il multiplier par $5$ ou diviser par $5$ ?",
+            "Tu as dérivé $f$. Pour une primitive, l'exposant $\\frac{1}{2}$ augmente de $1$."
+          ],
+          "explanation": "Avec $u(x) = 5x+1$ et $u'(x) = 5$, $f = \\frac{1}{5}u' \\times u^{\\frac{1}{2}}$ : une primitive est $\\frac{1}{5} \\times \\frac{2}{3}u^{\\frac{3}{2}} = \\frac{2}{15}(5x+1)^{\\frac{3}{2}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q4",
           "type": "mcq",
-          "prompt": "Quelle est une primitive sur $]0 ; +\\infty[$ de $f(x) = \\frac{3}{(3x+5)^2}$ ?",
+          "prompt": "Quelle est une primitive sur $]0 ; +\\infty[$ de $f(x) = \\frac{6}{(2x+1)^2}$ ?",
           "options": [
-            "$-\\frac{1}{3x+5}$",
-            "$\\frac{1}{3x+5}$",
-            "$-\\frac{3}{3x+5}$",
-            "$\\frac{3}{3x+5}$"
+            "$-\\frac{3}{2x+1}$",
+            "$\\frac{3}{2x+1}$",
+            "$-\\frac{6}{2x+1}$",
+            "$-\\frac{12}{2x+1}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = 3x+5$, $f = \\frac{u'}{u^2}$ : une primitive est $-\\frac{1}{u} = -\\frac{1}{3x+5}$."
+          "explanation": "Avec $u(x) = 2x+1$ et $u'(x) = 2$, $f = 3 \\times \\frac{u'}{u^2}$ : une primitive est $3 \\times \\left(-\\frac{1}{u}\\right) = -\\frac{3}{2x+1}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q5",
           "type": "true_false",
-          "prompt": "Une primitive sur $\\mathbb{R}$ de $h(x) = (2x + 1)(x^2 + x + 6)^3$ est $\\frac{1}{4}(x^2 + x + 6)^4$.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $h(x) = 3x^2(x^3 + 2)^4$ est $\\frac{1}{5}(x^3 + 2)^5$.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 0,
-          "explanation": "Vrai : $h = u'u^3$ avec $u = x^2 + x + 6$, et une primitive de $u'u^3$ est $\\frac{u^4}{4}$."
+          "explanation": "Vrai : $h = u'u^4$ avec $u = x^3 + 2$, et une primitive de $u'u^4$ est $\\frac{u^5}{5}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q6",
           "type": "mcq",
-          "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $h(x) = \\frac{2x+1}{\\sqrt{x^2+x+1}}$ ?",
+          "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $h(x) = \\frac{x}{\\sqrt{x^2+4}}$ ?",
           "options": [
-            "$2\\sqrt{x^2+x+1}$",
-            "$\\sqrt{x^2+x+1}$",
-            "$\\frac{1}{2\\sqrt{x^2+x+1}}$",
-            "$2(x^2+x+1)$"
+            "$\\sqrt{x^2+4}$",
+            "$2\\sqrt{x^2+4}$",
+            "$\\frac{1}{2\\sqrt{x^2+4}}$",
+            "$\\frac{x^2}{2}\\sqrt{x^2+4}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = x^2+x+1$, $h = \\frac{u'}{\\sqrt{u}}$ : une primitive est $2\\sqrt{u} = 2\\sqrt{x^2+x+1}$."
+          "wrongHints": [
+            null,
+            "Avec $u = x^2 + 4$, on a $u' = 2x$. Mais le haut est $x$, pas $2x$ : quel facteur faut-il ajouter ?",
+            "La racine doit revenir en haut : quelle fonction a pour dérivée $\\frac{u'}{2\\sqrt{u}}$ ?",
+            "On ne primitive pas un produit facteur par facteur. Pose $u = x^2 + 4$ et cherche $u'$."
+          ],
+          "explanation": "Avec $u(x) = x^2+4$ et $u'(x) = 2x$, $h = \\frac{u'}{2\\sqrt{u}}$ : une primitive est $\\sqrt{u} = \\sqrt{x^2+4}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_relier",
@@ -1366,15 +1560,21 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q4",
             "type": "mcq",
-            "prompt": "Que vaut le coût total $P(v)$ du trajet en fonction de la vitesse $v$ ?",
+            "prompt": "Pour un trajet à la vitesse $v$, le salaire du chauffeur coûte $\\frac{1200000}{v}$ F CFA et le carburant $5000\\left(\\frac{200}{v} + \\frac{v}{4}\\right)$ F CFA. Que vaut le coût total $P(v)$ ?",
             "options": [
-              "$P(v) = \\frac{4050000}{v} + 3000v$",
-              "$P(v) = \\frac{1350000}{v} + 3000v$",
-              "$P(v) = \\frac{4050000}{v} - 3000v$",
-              "$P(v) = 4050000v + 3000$"
+              "$P(v) = \\frac{2200000}{v} + 1250v$",
+              "$P(v) = \\frac{1200000}{v} + 1250v$",
+              "$P(v) = \\frac{2200000}{v} + 5000v$",
+              "$P(v) = \\frac{1201000}{v} + 1250v$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$P(v) = \\frac{1350000}{v} + \\frac{2700000}{v} + 3000v = \\frac{4050000}{v} + 3000v$."
+            "wrongHints": [
+              null,
+              "Il manque un morceau du carburant : développe $5000 \\times \\frac{200}{v}$, puis ajoute-le au salaire.",
+              "Le premier terme est juste. Revois le second : que vaut $5000 \\times \\frac{v}{4}$ ?",
+              "$5000$ multiplie toute la parenthèse : que vaut $5000 \\times 200$ ?"
+            ],
+            "explanation": "$5000\\left(\\frac{200}{v} + \\frac{v}{4}\\right) = \\frac{1000000}{v} + 1250v$, donc $P(v) = \\frac{1200000}{v} + \\frac{1000000}{v} + 1250v = \\frac{2200000}{v} + 1250v$."
           }
         },
         {
@@ -1387,10 +1587,13 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q5",
             "type": "true_false",
-            "prompt": "Le coût total $P(v) = \\frac{4050000}{v} + 3000v$ est minimal pour $v = 60$ km/h.",
-            "options": ["Vrai","Faux"],
+            "prompt": "Le coût d'un trajet, $P(v) = \\frac{3600000}{v} + 1000v$ (en F CFA, $v$ en km/h), est minimal pour $v = 36$ km/h.",
+            "options": [
+              "Vrai",
+              "Faux"
+            ],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : $P'(v) = -\\frac{4050000}{v^2} + 3000$ s'annule pour $v = \\sqrt{1350} \\approx 37$ km/h."
+            "explanation": "Faux : $P'(v) = -\\frac{3600000}{v^2} + 1000$ s'annule quand $v^2 = 3600$, donc pour $v = 60$ km/h."
           }
         },
         {
@@ -1470,23 +1673,32 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q4",
           "type": "mcq",
-          "prompt": "Que vaut le coût total $P(v)$ du trajet en fonction de la vitesse $v$ ?",
+          "prompt": "Pour un trajet à la vitesse $v$, le salaire du chauffeur coûte $\\frac{1200000}{v}$ F CFA et le carburant $5000\\left(\\frac{200}{v} + \\frac{v}{4}\\right)$ F CFA. Que vaut le coût total $P(v)$ ?",
           "options": [
-            "$P(v) = \\frac{4050000}{v} + 3000v$",
-            "$P(v) = \\frac{1350000}{v} + 3000v$",
-            "$P(v) = \\frac{4050000}{v} - 3000v$",
-            "$P(v) = 4050000v + 3000$"
+            "$P(v) = \\frac{2200000}{v} + 1250v$",
+            "$P(v) = \\frac{1200000}{v} + 1250v$",
+            "$P(v) = \\frac{2200000}{v} + 5000v$",
+            "$P(v) = \\frac{1201000}{v} + 1250v$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$P(v) = \\frac{1350000}{v} + \\frac{2700000}{v} + 3000v = \\frac{4050000}{v} + 3000v$."
+          "wrongHints": [
+            null,
+            "Il manque un morceau du carburant : développe $5000 \\times \\frac{200}{v}$, puis ajoute-le au salaire.",
+            "Le premier terme est juste. Revois le second : que vaut $5000 \\times \\frac{v}{4}$ ?",
+            "$5000$ multiplie toute la parenthèse : que vaut $5000 \\times 200$ ?"
+          ],
+          "explanation": "$5000\\left(\\frac{200}{v} + \\frac{v}{4}\\right) = \\frac{1000000}{v} + 1250v$, donc $P(v) = \\frac{1200000}{v} + \\frac{1000000}{v} + 1250v = \\frac{2200000}{v} + 1250v$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q5",
           "type": "true_false",
-          "prompt": "Le coût total $P(v) = \\frac{4050000}{v} + 3000v$ est minimal pour $v = 60$ km/h.",
-          "options": ["Vrai","Faux"],
+          "prompt": "Le coût d'un trajet, $P(v) = \\frac{3600000}{v} + 1000v$ (en F CFA, $v$ en km/h), est minimal pour $v = 36$ km/h.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : $P'(v) = -\\frac{4050000}{v^2} + 3000$ s'annule pour $v = \\sqrt{1350} \\approx 37$ km/h."
+          "explanation": "Faux : $P'(v) = -\\frac{3600000}{v^2} + 1000$ s'annule quand $v^2 = 3600$, donc pour $v = 60$ km/h."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q6",
