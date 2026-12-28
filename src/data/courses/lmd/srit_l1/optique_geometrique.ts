@@ -104,11 +104,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_opt_c1_p1_q2',
               type: 'true_false',
               prompt:
-                'Quand la lumière passe du vide à l\'eau, sa fréquence change et sa longueur d\'onde reste la même.',
+                'Quand la lumière passe du vide à l’eau, sa longueur d’onde change et sa fréquence reste la même.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'C\'est l\'inverse : la fréquence est imposée par la source et reste constante. La vitesse étant divisée par n, la longueur d\'onde devient λ = λ₀ / n.',
+                'La fréquence est imposée par la source. La vitesse étant divisée par n, la longueur d’onde devient λ = λ₀ / n.',
             },
           },
           {
@@ -638,9 +638,9 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_opt_c1_p3_q5',
               type: 'true_false',
               prompt:
-                'L\'angle d\'acceptance d\'une fibre optique reste le même quand sa face d\'entrée est plongée dans un liquide.',
+                'L’angle d’acceptance d’une fibre optique diminue quand sa face d’entrée est plongée dans un liquide.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'On a $n_0 \\sin\\theta_{0,\\max} = \\text{ON}$. Si l\'indice extérieur $n_0$ augmente, le sinus de l\'angle d\'acceptance diminue : par exemple, avec ON = 0,26 et n₀ = 1,30, il passe de 0,26 dans l\'air à 0,20 dans le liquide.',
             },
@@ -1935,11 +1935,11 @@ export const OPTIQUE_GEOMETRIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_opt_c3_p3_q3',
               type: 'true_false',
               prompt:
-                'Un œil myope se corrige avec une lentille convergente.',
+                'Un œil myope se corrige avec une lentille divergente.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'L\'œil myope est trop convergent : l\'image d\'un objet lointain se forme avant la rétine. On le corrige avec une lentille divergente, de vergence négative.',
+                'L’œil myope est trop convergent : l’image d’un objet lointain se forme avant la rétine. Une vergence négative la repousse sur la rétine.',
             },
           },
           {

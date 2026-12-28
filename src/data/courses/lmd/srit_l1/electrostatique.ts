@@ -156,11 +156,11 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_estat_ch1_p1_ex1',
               type: 'true_false',
               prompt:
-                'La température de l’air en chaque point d’une salle forme un champ vectoriel.',
+                'La vitesse de l’air en chaque point d’une salle forme un champ vectoriel.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'La température n’a ni direction ni sens : c’est un champ scalaire. La vitesse de l’air, elle, a une direction et un sens : c’est un champ vectoriel.',
+                'La vitesse a une direction et un sens. La température, elle, n’en a pas : c’est un champ scalaire.',
             }),
           step(2, 'propriete', 'Coordonnées', 'Coordonnées cylindriques et sphériques',
             r`En **sphériques** $(r,\theta,\varphi)$, l’élément de volume vaut $d\tau = r^2\sin\theta\,dr\,d\theta\,d\varphi$ et l’élément de surface d’une sphère de rayon $R$ vaut $dS = R^2\sin\theta\,d\theta\,d\varphi$. En **cylindriques** $(\rho,\varphi,z)$ : $d\tau = \rho\,d\rho\,d\varphi\,dz$ et la surface latérale d’un cylindre vaut $dS = \rho\,d\varphi\,dz$.`,
@@ -596,9 +596,9 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_estat_ch2_p3_ex1',
               type: 'true_false',
               prompt:
-                'Une charge placée à l’extérieur d’une surface fermée fait augmenter le flux total à travers cette surface.',
+                'Une charge placée à l’extérieur d’une surface fermée ne change pas le flux total à travers cette surface.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Dans le théorème de Gauss, $\\Phi = \\frac{Q_{\\text{int}}}{\\varepsilon_0}$ : seules les charges intérieures comptent. Une charge extérieure donne autant de flux entrant que de flux sortant.',
             },
@@ -869,9 +869,9 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_estat_ch3_p2_ex6',
               type: 'true_false',
               prompt:
-                'Quand on remplit un condensateur d’un diélectrique, sa capacité diminue.',
+                'Quand on remplit un condensateur d’un diélectrique, sa capacité augmente.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'La capacité est multipliée par la permittivité relative : $C = \\varepsilon_r C_0$ avec $\\varepsilon_r > 1$. Avec $\\varepsilon_r = 3$, un condensateur de 50 pF passe à 150 pF.',
             }),
@@ -1177,11 +1177,11 @@ export const ELECTROSTATIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_estat_ch4_p3_ex3',
               type: 'true_false',
               prompt:
-                'Deux fils parallèles parcourus par des courants de même sens se repoussent.',
+                'Deux fils parallèles parcourus par des courants de même sens s’attirent.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Deux courants de même sens s’attirent, deux courants de sens contraires se repoussent. La force par mètre vaut $\\frac{\\mu_0 I_1 I_2}{2\\pi d}$.',
+                'Deux courants de sens contraires, eux, se repoussent. La force par mètre vaut $\\frac{\\mu_0 I_1 I_2}{2\\pi d}$.',
             }),
           step(4, 'exemple', 'Ampère (unité)', 'L’ancienne définition de l’ampère',
             r`Jusqu’en 2019, l’ampère était défini par cette interaction : deux fils parallèles infinis distants de $1\text{ m}$, parcourus par $1\text{ A}$, s’attirent avec une force de $2\times10^{-7}\text{ N}$ par mètre. C’est pourquoi $\mu_0$ valait exactement $4\pi\times10^{-7}\text{ H/m}$.`,

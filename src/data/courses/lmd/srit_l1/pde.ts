@@ -168,9 +168,9 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_pde_c1_p1_s3',
               type: 'true_false',
               prompt:
-                'La conductivité d’un semi-conducteur intrinsèque diminue quand sa température augmente.',
+                'La conductivité d’un semi-conducteur intrinsèque augmente avec la température.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Lorsque $T$ croît, le nombre d’électrons franchissant le gap $E_g$ par agitation thermique augmente exponentiellement en $e^{-E_g/(2k_B T)}$, ce qui accroît fortement la conductivité.',
             },
@@ -677,9 +677,9 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_pde_c1_p3_s2',
               type: 'true_false',
               prompt:
-                'Dans du Silicium dopé au Bore, les porteurs majoritaires sont les électrons.',
+                'Dans du silicium dopé au bore, les porteurs majoritaires sont les trous.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Le Bore (3 électrons de valence) est un accepteur : il capte un 4ème électron dans la bande de valence pour former ses 4 liaisons covalentes. Il devient donc un ion fixe négatif $\\text{B}^-$ tout en libérant un trou mobile $+q$ dans la bande de valence.',
             },
@@ -1443,9 +1443,9 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_pde_c2_p3_s1',
               type: 'true_false',
               prompt:
-                'Lors d’une recombinaison, une paire électron-trou est créée.',
+                'Lors d’une recombinaison, une paire électron-trou disparaît.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Lors d’une recombinaison, l’électron libre de la BC occupe la liaison covalente incomplète (trou) de la BV : les deux porteurs libres disparaissent et l’énergie $E_g = E_C - E_V$ est restituée sous forme lumineuse (photon) ou thermique (phonons).',
             },
@@ -1987,9 +1987,9 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_pde_c3_p2_s1',
               type: 'true_false',
               prompt:
-                'En polarisation directe, la zone de charge d’espace d’une jonction PN s’élargit.',
+                'En polarisation directe, la zone de charge d’espace d’une jonction PN rétrécit.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'En polarisation directe ($V > 0$), le champ appliqué s’oppose au champ interne de la ZCE : la barrière de potentiel s’abaisse à $(V_0 - V)$ et la largeur de déplétion $W \\propto \\sqrt{V_0 - V}$ rétrécit.',
             },

@@ -149,9 +149,9 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_archi_ch1_p1_ex1',
               type: 'true_false',
               prompt:
-                'Dans l’architecture de von Neumann, le programme et les données sont rangés dans deux mémoires séparées.',
+                'Dans l’architecture de von Neumann, le programme et les données sont rangés dans la même mémoire.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Von Neumann : une seule mémoire centrale contient le programme (codé en binaire) et les données. (Une architecture à deux mémoires séparées s’appelle Harvard.)',
             }),
@@ -495,9 +495,9 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_archi_ch2_p3_ex3',
               type: 'true_false',
               prompt:
-                'Le nombre décimal 0,1 a une écriture binaire finie.',
+                'Le nombre décimal 0,1 a une écriture binaire infinie.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 '$0{,}75 = \\frac{3}{4} = (0{,}11)_2$. Les nombres $0{,}1$, $0{,}2$ et $0{,}3$ ont un dénominateur contenant le facteur 5 : leur écriture binaire est infinie.',
             }),
@@ -826,11 +826,11 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_archi_ch4_p1_ex1',
               type: 'true_false',
               prompt:
-                'Un compteur est un circuit combinatoire.',
+                'Un compteur est un circuit séquentiel.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Faux : un compteur mémorise un état, il est séquentiel. Un circuit combinatoire (comme un additionneur) ne dépend que de ses entrées du moment.',
+                'Il mémorise un état. Un circuit combinatoire (comme un additionneur) ne dépend que de ses entrées du moment.',
             }),
           step(2, 'propriete', 'Demi-additionneur', 'Additionner deux bits',
             r`Le **demi-additionneur** additionne deux bits $A$ et $B$ : la somme $S = A\oplus B$ (porte OU exclusif) et la retenue $R = A\cdot B$ (porte ET). Il ne tient pas compte d’une retenue venant d’un étage précédent.`,
@@ -1220,11 +1220,11 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_archi_ch6_p2_ex6',
               type: 'true_false',
               prompt:
-                'Le pipeline raccourcit le temps de traversée d’une instruction seule.',
+                'Le pipeline ne raccourcit pas le temps de traversée d’une instruction seule.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Faux : une instruction seule traverse toujours tous les étages. Le pipeline augmente le débit : plusieurs instructions avancent en même temps.',
+                'Une instruction seule traverse toujours tous les étages. Le pipeline augmente le débit : plusieurs instructions avancent en même temps.',
             }),
           {
             stepNumber: 7,

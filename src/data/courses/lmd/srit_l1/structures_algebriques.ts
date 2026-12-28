@@ -395,9 +395,9 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_l1_sa_c1_p2_s2',
               type: 'true_false',
               prompt:
-                'Le morphisme $f : (\\mathbb{C}^*, \\times) \\to (\\mathbb{C}^*, \\times)$ défini par $f(z) = z^4$ est injectif.',
+                'Le morphisme $f : (\\mathbb{C}^*, \\times) \\to (\\mathbb{C}^*, \\times)$ défini par $f(z) = z^4$ n’est pas injectif.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Son noyau est $\\{z \\in \\mathbb{C}^* \\mid z^4 = 1\\} = \\{1, -1, i, -i\\}$. Il ne se réduit pas au neutre $1$, donc $f$ n’est pas injectif.',
             },
@@ -949,11 +949,11 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_l1_sa_c2_p1_s1',
               type: 'true_false',
               prompt:
-                'Dans un anneau quelconque, on a toujours $(a - b)(a + b) = a^2 - b^2$.',
+                'Si $a$ et $b$ commutent dans un anneau, alors $(a - b)(a + b) = a^2 - b^2$.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'En développant, $(a - b)(a + b) = a^2 + ab - ba - b^2$. On ne retrouve $a^2 - b^2$ que si $a$ et $b$ commutent, c’est-à-dire si $ab = ba$.',
+                'En développant, $(a - b)(a + b) = a^2 + ab - ba - b^2$. Les termes $ab$ et $ba$ s’annulent quand $ab = ba$.',
             },
           },
           {
@@ -2103,11 +2103,11 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_l1_sa_c3_p2_s5',
               type: 'true_false',
               prompt:
-                'Le polynôme $X^4 + X^2 + 1$ n’a pas de racine réelle, donc il est irréductible dans $\\mathbb{R}[X]$.',
+                'Le polynôme $X^4 + X^2 + 1$ n’a pas de racine réelle, et pourtant il se factorise dans $\\mathbb{R}[X]$.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                '$X^4 + X^2 + 1 = (X^2 + 1)^2 - X^2 = (X^2 - X + 1)(X^2 + X + 1)$ : il se factorise même sans racine réelle. Dans $\\mathbb{R}[X]$, aucun polynôme de degré $\\ge 3$ n’est irréductible.',
+                '$X^4 + X^2 + 1 = (X^2 + 1)^2 - X^2 = (X^2 - X + 1)(X^2 + X + 1)$. Dans $\\mathbb{R}[X]$, aucun polynôme de degré $\\ge 3$ n’est irréductible.',
             },
           },
           {

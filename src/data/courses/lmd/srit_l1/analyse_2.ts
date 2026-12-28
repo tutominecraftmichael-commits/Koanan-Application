@@ -247,11 +247,11 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_analyse2_ch1_p1_ex5',
               type: 'true_false',
               prompt:
-                'Le développement limité de $\\tan x$ à l’ordre 3 en $0$ est $x - \\dfrac{x^3}{3} + o(x^3)$.',
+                'Le développement limité de $\\tan x$ à l’ordre 3 en $0$ est $x + \\dfrac{x^3}{3} + o(x^3)$.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Le développement limité à l’ordre 3 en $0$ de $\\tan x$ est $x + \\frac{x^3}{3} + o(x^3)$ (tandis que $x - \\frac{x^3}{3} + o(x^3)$ est celui de $\\arctan x$, et $x - \\frac{x^3}{6} + o(x^3)$ est celui de $\\sin x$).',
+                'Ne confonds pas : $x - \\frac{x^3}{3} + o(x^3)$ est celui de $\\arctan x$, et $x - \\frac{x^3}{6} + o(x^3)$ est celui de $\\sin x$.',
             },
           },
           {
@@ -1305,11 +1305,11 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_analyse2_ch2_p2_ex4',
               type: 'true_false',
               prompt:
-                'Sur $]1, +\\infty[$, une primitive de $\\dfrac{3}{(x-1)^2}$ est $3\\ln\\big((x-1)^2\\big)$.',
+                'Sur $]1, +\\infty[$, une primitive de $\\dfrac{3}{(x-1)^2}$ est $-\\dfrac{3}{x-1}$.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'On écrit $\\dfrac{3}{(x-1)^2} = 3(x-1)^{-2}$, dont une primitive est $-\\dfrac{3}{x-1}$. Le logarithme apparaît seulement pour la puissance $1$ : $\\dfrac{1}{x-1}$ a pour primitive $\\ln(x-1)$.',
+                'On écrit $\\dfrac{3}{(x-1)^2} = 3(x-1)^{-2}$ : la puissance passe de $-2$ à $-1$. Le logarithme apparaît seulement pour la puissance $1$ : $\\dfrac{1}{x-1}$ a pour primitive $\\ln(x-1)$.',
             },
           },
           {
@@ -1901,11 +1901,11 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_analyse2_ch3_p1_ex4',
               type: 'true_false',
               prompt:
-                'L’intégrale $\\int_{1}^{+\\infty} \\dfrac{\\cos t}{t^2}\\,dt$ est seulement semi-convergente.',
+                'L’intégrale $\\int_{1}^{+\\infty} \\dfrac{\\cos t}{t^2}\\,dt$ est absolument convergente.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Pour tout $t \\ge 1$, $\\left|\\frac{\\cos t}{t^2}\\right| \\le \\frac{1}{t^2}$. Comme $\\int_1^{+\\infty} \\frac{dt}{t^2}$ converge (Riemann avec $\\alpha = 2 > 1$), $\\int_1^{+\\infty} \\left|\\frac{\\cos t}{t^2}\\right|dt$ converge par majoration, donc $I$ est absolument convergente.',
+                'Pour tout $t \\ge 1$, $\\left|\\frac{\\cos t}{t^2}\\right| \\le \\frac{1}{t^2}$. Comme $\\int_1^{+\\infty} \\frac{dt}{t^2}$ converge (Riemann avec $\\alpha = 2 > 1$), l’intégrale de la valeur absolue converge aussi.',
             },
           },
           {
@@ -2305,11 +2305,11 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_analyse2_ch3_p3_ex1',
               type: 'true_false',
               prompt:
-                'Les solutions de $y\'\' - 4y\' + 4y = 0$ sont les fonctions $C_1 e^{2x} + C_2 e^{-2x}$.',
+                'Les solutions de $y\'\' - 4y\' + 4y = 0$ sont les fonctions $(C_1 + C_2 x)e^{2x}$.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'L’équation caractéristique est $r^2 - 4r + 4 = (r - 2)^2 = 0$, qui admet une racine double $r_0 = 2$ ($\\Delta = 0$). La solution générale est donc $y_h(x) = (C_1 + C_2 x)e^{2x}$.',
+                'L’équation caractéristique est $r^2 - 4r + 4 = (r - 2)^2 = 0$ : elle a une racine double $r_0 = 2$ ($\\Delta = 0$). C’est pour cela qu’un facteur $x$ apparaît.',
             },
           },
           {

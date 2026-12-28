@@ -94,11 +94,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_droit_c1_p1_ex2',
               type: 'true_false',
               prompt:
-                'Un article de la Constitution qui parle du Président de la République n’est pas général, car il n’y a qu’un seul Président.',
+                'Un article de la Constitution qui parle du Président de la République est une règle générale.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'La règle vise la fonction, donc tout titulaire présent ou futur, et non une personne désignée par son nom : elle reste générale et impersonnelle.',
+                'La règle vise la fonction, donc tout titulaire présent ou futur, et non une personne désignée par son nom.',
             },
           },
           {
@@ -586,11 +586,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_droit_c1_p3_ex4',
               type: 'true_false',
               prompt:
-                'Le divorce d’un Ivoirien et d’une Canadienne relève du droit international public.',
+                'Le divorce d’un Ivoirien et d’une Canadienne relève du droit international privé.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'C’est une relation entre personnes privées, avec un élément étranger : elle relève du droit international privé. Le droit international public règle les relations entre États.',
+                'C’est une relation entre personnes privées, avec un élément étranger. Le droit international public règle les relations entre États.',
             },
           },
           {
@@ -1217,11 +1217,11 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_droit_c2_p3_ex2',
               type: 'true_false',
               prompt:
-                'La Cour de cassation rejuge les faits de l’affaire.',
+                'La Cour de cassation contrôle l’application du droit, sans rejuger les faits.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Les juridictions du 1er degré (TPI) et du 2nd degré (Cour d’appel) sont les juges du fond qui apprécient souverainement les faits. La Cour de cassation ne réexamine pas les faits : elle contrôle uniquement la légalité juridique de la décision attaquée.',
+                'Les juridictions du 1er degré (TPI) et du 2nd degré (Cour d’appel) sont les juges du fond : ce sont elles qui apprécient les faits.',
             },
           },
           {
@@ -1616,9 +1616,9 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_droit_c3_p2_ex1',
               type: 'true_false',
               prompt:
-                'Selon Aubry et Rau, une personne sans aucun bien n’a pas de patrimoine.',
+                'Selon Aubry et Rau, une personne sans aucun bien a quand même un patrimoine.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Toute personne a un patrimoine, et un seul, même s’il est vide ou s’il ne contient que des dettes : c’est un contenant lié à la personnalité.',
             },

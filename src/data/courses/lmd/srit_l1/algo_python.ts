@@ -122,9 +122,9 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_py_c1_p1_q3',
               type: 'true_false',
               prompt:
-                'En Python 3, l’expression `-7 // 2` vaut -3.',
+                'En Python 3, l’expression `-7 // 2` vaut -4.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Python arrondit le quotient entier vers moins l\'infini : floor(-3.5) = -4. Le reste vaut alors -7 - (-4 × 2) = -7 + 8 = 1.',
             },
@@ -520,9 +520,9 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_py_c1_p3_q2',
               type: 'true_false',
               prompt:
-                'En Python, `enumerate(["A", "B"])` commence par défaut la numérotation à 1.',
+                'En Python, `enumerate(["A", "B"])` commence par défaut la numérotation à 0.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Par défaut, enumerate() génère des tuples (indice, élément) en commençant l\'indexation à 0.',
             },
@@ -1822,9 +1822,9 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_py_c3_p3_q2',
               type: 'true_false',
               prompt:
-                'Ouvrir un fichier existant en mode `"w"` conserve son contenu et écrit à la suite.',
+                'Ouvrir un fichier existant en mode `"w"` efface son contenu.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Le mode "w" (write) écrase systématiquement le fichier s\'il existe déjà. Pour conserver le contenu existant et écrire à la suite, il faut utiliser le mode "a" (append).',
             },

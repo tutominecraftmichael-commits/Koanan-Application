@@ -133,9 +133,9 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_anglais_c1_p1_ex3',
               type: 'true_false',
               prompt:
-                'This sentence is correct: "Our network always is secure."',
+                'This sentence is correct: "Our network is always secure."',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'L’adverbe de fréquence se place **après** le verbe **`be`** : *Our network **is always** secure*. Il se place avant les autres verbes : *The admin **never forgets** the update*.',
             },
@@ -627,9 +627,9 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_anglais_c1_p3_ex2',
               type: 'true_false',
               prompt:
-                'This sentence is correct: "We have used this server for 2021."',
+                'This sentence is correct: "We have used this server since 2021."',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'On emploie **`since`** avec un point de départ (*since 2021*) et **`for`** avec une durée (*for five years*).',
             },
@@ -1229,11 +1229,11 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_anglais_c2_p2_ex5',
               type: 'true_false',
               prompt:
-                'This sentence is correct: "Unless the client does not renew the certificate, browsers will display a warning."',
+                'This sentence is correct: "Unless the client renews the certificate, browsers will display a warning."',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                '**`Unless`** contient déjà la négation (= *if ... not*). Il faut donc un verbe affirmatif : *Unless the client **renews** the certificate*.',
+                '**`Unless`** contient déjà la négation (= *if ... not*). Il faut donc un verbe affirmatif : *renews*, et non *does not renew*.',
             },
           },
           {
@@ -1642,9 +1642,9 @@ export const ANGLAIS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_anglais_c3_p1_ex2',
               type: 'true_false',
               prompt:
-                'This noun phrase is correct: "a 48-ports switch".',
+                'This noun phrase is correct: "a 48-port switch".',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Devant un nom, l’adjectif composé reste au singulier : *a **48-port** switch*. Un adjectif anglais ne prend jamais de `-s`.',
             },

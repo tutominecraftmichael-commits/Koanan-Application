@@ -498,11 +498,11 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_elecnum_ch1_p2_ex6',
               type: 'true_false',
               prompt:
-                'En BCD, le nombre $2026$ s’écrit sur $11$ bits.',
+                'En BCD, le nombre $2026$ s’écrit sur $16$ bits.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'En BCD, chaque chiffre décimal prend $4$ bits : $4 \\times 4 = 16$ bits. C’est en binaire pur que $2026$ tient sur $11$ bits.',
+                'En BCD, chaque chiffre décimal prend $4$ bits : $4 \\times 4 = 16$. En binaire pur, $2026$ tient sur $11$ bits.',
             },
           },
           {
@@ -1738,7 +1738,7 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               note: 'Un MUX 8 → 1 (3 bits d’adresse) suffit donc pour câbler n’importe quelle fonction logique à 4 variables.',
             },
             keyRule:
-              'Pour synthétiser une fonction de $N$ variables avec un minimum de matériel, on utilise un MUX $2^{N-1} \\to 1$ commandé par $N-1$ variables, et on injecte $\{0, 1, X, \\bar{X}\}$ sur ses entrées de données.',
+              'Pour synthétiser une fonction de $N$ variables avec un minimum de matériel, on utilise un MUX $2^{N-1} \\to 1$ commandé par $N-1$ variables, et on injecte $\\{0, 1, X, \\bar{X}\\}$ sur ses entrées de données.',
             konanTip:
               'Sur chaque paire de lignes correspondant à l’adresse $i$ ($X_0=0$ puis $X_0=1$) : si $F=(0,0) \\implies E_i=0$ ; si $F=(1,1) \\implies E_i=1$ ; si $F=(0,1) \\implies E_i=X_0$ ; si $F=(1,0) \\implies E_i=\\overline{X_0}$.',
             exercise: {
@@ -1779,11 +1779,11 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_elecnum_ch3_p1_ex6',
               type: 'true_false',
               prompt:
-                'Dans $F = A\\cdot\\bar{C} + B\\cdot C$, ajouter le terme $A \\cdot B$ change la valeur de $F$.',
+                'Dans $F = A\\cdot\\bar{C} + B\\cdot C$, ajouter le terme $A \\cdot B$ ne change pas la valeur de $F$.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                '$A \\cdot B$ est le terme de consensus : il est déjà contenu dans la fonction. Il ne change pas $F$, mais il supprime l’aléa quand $C$ commute avec $A = B = 1$.',
+                '$A \\cdot B$ est le terme de consensus : il est déjà contenu dans la fonction. On l’ajoute pour supprimer l’aléa quand $C$ commute avec $A = B = 1$.',
             },
           },
           {
@@ -2090,11 +2090,11 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_elecnum_ch3_p3_ex1',
               type: 'true_false',
               prompt:
-                'Pour transformer un flux de bits reçu en série en un octet disponible d’un coup, on utilise un registre PISO.',
+                'Pour transformer un flux de bits reçu en série en un octet disponible d’un coup, on utilise un registre SIPO.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'PISO veut dire « entrée parallèle, sortie série » : c’est l’inverse. Il faut un registre SIPO, « entrée série, sortie parallèle ».',
+                'SIPO veut dire « entrée série, sortie parallèle ». Le registre PISO fait l’inverse.',
             },
           },
           {

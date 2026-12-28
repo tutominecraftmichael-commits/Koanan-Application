@@ -195,11 +195,11 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_meca_ch1_p1_ex6',
               type: 'true_false',
               prompt:
-                'Si $\\vec u\\wedge\\vec v = (6, -3, 1)$, alors $\\vec v\\wedge\\vec u = (6, -3, 1)$.',
+                'Si $\\vec u\\wedge\\vec v = (6, -3, 1)$, alors $\\vec v\\wedge\\vec u = (-6, 3, -1)$.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Le produit vectoriel est antisymétrique : en échangeant les deux vecteurs, on change le signe. $\\vec v\\wedge\\vec u = (-6, 3, -1)$.',
+                'Le produit vectoriel est antisymétrique : en échangeant les deux vecteurs, on change le signe de chaque coordonnée.',
             }),
           {
             stepNumber: 7,
@@ -407,11 +407,11 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_meca_ch2_p1_ex4',
               type: 'true_false',
               prompt:
-                'Un point qui parcourt un cercle à vitesse constante a une accélération nulle.',
+                'Un point qui parcourt un cercle à vitesse constante a une accélération dirigée vers le centre.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'La direction de la vitesse change sans cesse : il reste l’accélération $-\\rho\\dot\\theta^2\\,\\vec e_\\rho$, dirigée vers le centre.',
+                'La direction de la vitesse change sans cesse : l’accélération $-\\rho\\dot\\theta^2\\,\\vec e_\\rho$ n’est pas nulle.',
             }),
           step(5, 'exemple', 'Hélice', 'Le mouvement hélicoïdal',
             r`Avec $\rho = R$, $\theta = \omega t$ et $z = at$, le point monte en tournant : c’est une **hélice**. $\vec v = R\omega\,\vec e_\theta + a\,\vec e_z$, de norme $\sqrt{R^2\omega^2 + a^2}$, et $\vec a = -R\omega^2\,\vec e_\rho$.`,
@@ -960,9 +960,9 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_meca_ch5_p1_ex2',
               type: 'true_false',
               prompt:
-                'Sous l’action d’une force centrale, le moment cinétique par rapport au centre change sans cesse.',
+                'Sous l’action d’une force centrale, le moment cinétique par rapport au centre reste constant.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 '$\\overrightarrow{OM}\\wedge\\vec F = \\vec 0$ pour une force centrale, donc $\\vec L_O$ est constant ; le mouvement reste dans le plan perpendiculaire à $\\vec L_O$ passant par O.',
             }),
@@ -1189,11 +1189,11 @@ export const MECANIQUE_POINT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_meca_ch6_p2_ex2',
               type: 'true_false',
               prompt:
-                'Un oscillateur dont le taux d’amortissement vaut $\\zeta = 0{,}2$ revient à l’équilibre sans osciller.',
+                'Un oscillateur dont le taux d’amortissement vaut $\\zeta = 0{,}2$ oscille avec une amplitude qui diminue.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Pour $\\zeta < 1$, le régime est pseudo-périodique : la masse oscille avec une amplitude qui diminue. Il faut $\\zeta \\ge 1$ pour qu’elle revienne sans osciller.',
+                'Pour $\\zeta < 1$, le régime est pseudo-périodique. Il faut $\\zeta \\ge 1$ pour que la masse revienne sans osciller.',
             }),
           step(3, 'methode', 'Pseudo-pulsation', 'La pseudo-pulsation',
             r`En régime pseudo-périodique, la masse oscille à la **pseudo-pulsation** $\omega = \omega_0\sqrt{1 - \zeta^2}$, un peu plus faible que $\omega_0$ : l’amortissement ralentit légèrement les oscillations.`,

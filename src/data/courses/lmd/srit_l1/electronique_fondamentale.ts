@@ -141,9 +141,9 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_elnf_ch1_p1_ex1',
               type: 'true_false',
               prompt:
-                'Un filtre RC passe-bas est un quadripôle actif.',
+                'Un filtre RC passe-bas est un quadripôle passif.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Il ne contient que des composants passifs, une résistance et un condensateur : il ne fournit aucune puissance au signal. Un amplificateur à transistor alimenté est, lui, un quadripôle actif.',
             }),
@@ -370,11 +370,11 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_elnf_ch2_p1_ex1',
               type: 'true_false',
               prompt:
-                'Une diode au silicium, avec l’anode à $3\\text{ V}$ et la cathode à $5\\text{ V}$, est passante.',
+                'Une diode au silicium, avec l’anode à $3\\text{ V}$ et la cathode à $5\\text{ V}$, est bloquée.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                '$V_{AK} = 3 - 5 = -2\\text{ V} < 0$ : la diode est polarisée en inverse, elle est bloquée.',
+                '$V_{AK} = 3 - 5 = -2\\text{ V} < 0$ : la diode est polarisée en inverse.',
             }),
           step(2, 'propriete', 'Shockley', 'La loi exponentielle de la diode',
             r`Le courant réel suit la loi de Shockley : $I = I_s\left(e^{V/(nV_T)} - 1\right)$, avec $I_s$ (courant de saturation, très petit), $n$ entre 1 et 2, et $V_T \approx 26\text{ mV}$ à température ambiante. Le courant reste minuscule jusqu’à environ $0{,}5\text{ V}$ puis grimpe très vite : d’où la notion de seuil.`,
@@ -625,11 +625,11 @@ export const ELECTRONIQUE_FONDAMENTALE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_elnf_ch2_p3_ex6',
               type: 'true_false',
               prompt:
-                'Dans un pont de Graetz, une seule diode conduit à chaque alternance.',
+                'Dans un pont de Graetz, deux diodes conduisent à chaque alternance.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Deux diodes conduisent en série à chaque alternance : on perd donc deux seuils, soit environ $1{,}4\\text{ V}$ avec des diodes au silicium.',
+                'Elles conduisent en série : on perd donc deux seuils, soit environ $1{,}4\\text{ V}$ avec des diodes au silicium.',
             }),
           {
             stepNumber: 7,

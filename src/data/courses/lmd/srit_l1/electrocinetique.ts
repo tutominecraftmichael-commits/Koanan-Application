@@ -247,11 +247,11 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_electrocine_ch1_p1_ex5',
               type: 'true_false',
               prompt:
-                'Pour éteindre une source idéale de courant dans un schéma, on la remplace par un court-circuit.',
+                'Pour éteindre une source idéale de courant dans un schéma, on la remplace par un circuit ouvert.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Une source de courant éteinte impose un courant nul : on la remplace par un circuit ouvert. C’est la source idéale de tension que l’on remplace par un court-circuit.',
+                'Une source de courant éteinte impose un courant nul. C’est la source idéale de tension que l’on remplace par un court-circuit.',
             },
           },
           {
@@ -913,9 +913,9 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_electrocine_ch2_p1_ex2',
               type: 'true_false',
               prompt:
-                'Dans un réseau à $3$ nœuds, la méthode des potentiels de nœuds comporte $3$ inconnues.',
+                'Dans un réseau à $3$ nœuds, la méthode des potentiels de nœuds comporte $2$ inconnues.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'On choisit un nœud comme masse, à $0\\text{ V}$. Il reste $N - 1 = 2$ potentiels inconnus.',
             },
@@ -1699,9 +1699,9 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_electrocine_ch3_p1_ex2',
               type: 'true_false',
               prompt:
-                'Le courant dans une bobine peut changer brusquement à la fermeture d’un interrupteur.',
+                'Le courant dans une bobine ne peut pas changer brusquement à la fermeture d’un interrupteur.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Le courant dans une bobine est toujours continu : $i_L(0^+) = i_L(0^-)$. C’est la tension à ses bornes qui peut sauter.',
             },
@@ -2290,11 +2290,11 @@ export const ELECTROCINETIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_electrocine_ch3_p3_ex4',
               type: 'true_false',
               prompt:
-                'D’après le théorème de Boucherot, on additionne les puissances apparentes des appareils branchés en parallèle.',
+                'D’après le théorème de Boucherot, on additionne les puissances actives des appareils branchés en parallèle.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'On additionne séparément les puissances actives $P$ et les puissances réactives $Q$. Ensuite seulement, on calcule $S = \\sqrt{P_{\\text{tot}}^2 + Q_{\\text{tot}}^2}$.',
+                'On additionne séparément les puissances actives $P$ et les puissances réactives $Q$. Mais on n’additionne pas les puissances apparentes : on calcule $S = \\sqrt{P_{\\text{tot}}^2 + Q_{\\text{tot}}^2}$.',
             },
           },
           {

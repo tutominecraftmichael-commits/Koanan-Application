@@ -205,11 +205,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_anaeco_c1_p1_ex5',
               type: 'true_false',
               prompt:
-                'Si la hausse du prix de B fait augmenter la quantité demandée de A, les biens A et B sont complémentaires.',
+                'Si la hausse du prix de B fait augmenter la quantité demandée de A, les biens A et B sont substituables.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Les consommateurs reportent leur achat du bien B devenu plus cher vers le bien A qui satisfait le même besoin : A et B sont substituables.',
+                'Les consommateurs quittent le bien B, devenu plus cher, pour le bien A qui satisfait le même besoin.',
             },
           },
           {
@@ -579,9 +579,9 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_anaeco_c1_p3_ex3',
               type: 'true_false',
               prompt:
-                'En comptabilité nationale, une entreprise étrangère installée depuis cinq ans dans un pays fait partie du Reste du Monde.',
+                'En comptabilité nationale, une entreprise étrangère installée depuis cinq ans dans un pays est résidente de ce pays.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 'Le critère est la résidence, et non la nationalité : une unité qui a un centre d’intérêt économique dans le pays depuis au moins un an est résidente.',
             },
@@ -1112,11 +1112,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_anaeco_c2_p2_ex3',
               type: 'true_false',
               prompt:
-                'Un bien dont l’élasticité-revenu est négative est un bien de luxe.',
+                'Un bien dont l’élasticité-revenu est négative est un bien inférieur.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'Une élasticité-revenu négative est la marque d’un bien inférieur : quand le revenu monte, on en achète moins. Pour un bien de luxe, elle est supérieure à 1.',
+                'Quand le revenu monte, on en achète moins. Pour un bien de luxe, l’élasticité-revenu est supérieure à 1.',
             },
           },
           {
@@ -1628,11 +1628,11 @@ export const ANALYSE_ECONOMIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_anaeco_c3_p1_ex3',
               type: 'true_false',
               prompt:
-                'Une carte bancaire est une monnaie scripturale.',
+                'Une carte bancaire n’est pas de la monnaie, mais un instrument de paiement.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                'La carte n’est qu’un instrument, comme le chèque ou le virement. La monnaie scripturale est la somme inscrite sur le compte à vue.',
+                'Comme le chèque ou le virement, elle sert à faire circuler la monnaie scripturale, c’est-à-dire la somme inscrite sur le compte à vue.',
             },
           },
           {

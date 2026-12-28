@@ -150,9 +150,9 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_geod_ch1_p1_ex2',
               type: 'true_false',
               prompt:
-                'L’arc $\\gamma(t) = (t^2, t^3)$, pour $t \\in \\mathbb R$, est régulier en tout point.',
+                'L’arc $\\gamma(t) = (t^2, t^3)$, pour $t \\in \\mathbb R$, a un seul point singulier.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
                 '$\\gamma\'(t) = (2t, 3t^2)$ s’annule seulement pour $t = 0$ : le point $M(0) = (0, 0)$ est singulier (c’est un point de rebroussement).',
             }),
@@ -399,11 +399,11 @@ export const GEOMETRIE_DIFF_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_geod_ch1_p3_ex6',
               type: 'true_false',
               prompt:
-                'La courbe $y = \\dfrac{x^3}{3}$ a une courbure nulle en $x = 0$, donc c’est une droite près de ce point.',
+                'La courbe $y = \\dfrac{x^3}{3}$ a une courbure nulle en $x = 0$, et pourtant ce n’est pas une droite.',
               options: ['Vrai', 'Faux'],
-              correctAnswerIndex: 1,
+              correctAnswerIndex: 0,
               explanation:
-                '$f\'\'(x) = 2x$ s’annule en $0$ en changeant de signe : $\\kappa(0) = 0$ et la concavité change, c’est un point d’inflexion (la courbe n’est pas une droite pour autant).',
+                '$f\'\'(x) = 2x$ s’annule en $0$ en changeant de signe : $\\kappa(0) = 0$ et la concavité change. C’est un point d’inflexion.',
             }),
           {
             stepNumber: 7,
