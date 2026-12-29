@@ -1,6 +1,6 @@
 /**
  * L'explication animée d'une mini-leçon, ouverte par la leçon (chargée à la demande, voir registry.ts).
- * Elle démarre seule, en plein écran : l'appui sur « Commencer la leçon » autorise le plein écran et le son.
+ * Elle démarre seule, en plein écran : l'appui sur « Jouer » autorise le plein écran et le son.
  * L'explication EST la mini-leçon (fondateur, 2026-12-23 : ses questions sont posées pendant l'animation, on
  * n'en repose pas après) : à la fin, la leçon reçoit le score et valide la mini-leçon. Pas de croix pour sauter.
  */

@@ -5,9 +5,9 @@
  * - téléphone en hauteur : le dessin en haut, les sous-titres dessous ; en largeur (et sur ordinateur) : le dessin
  *   remplit l'écran et les sous-titres passent par-dessus, comme au cinéma ;
  * - sous-titres qui s'écrivent pendant que la voix parle, mots importants en couleur avec particules bleues ;
- * - pas de barre de progression, pas de pause ni d'avance : à la fin de chaque partie, un grand bouton jaune
- *   « Continuer » ; un bouton « Revenir » rejoue la partie (ou la précédente) si l'élève n'a pas compris ;
- * - une question monte du bas de l'écran ; après la réponse, « Continuer » la fait redescendre ;
+ * - pas de barre de progression, pas de pause ni d'avance : à la fin de chaque partie, un grand bouton rouge
+ *   ▶ « Jouer », comme une vidéo (fondateur 2026-12-28 ; avant « Continuer ») ; un bouton « Revenir » rejoue la partie (ou la précédente) si l'élève n'a pas compris ;
+ * - une question monte du bas de l'écran ; après la réponse, « Jouer » la fait redescendre ;
  * - la voix parle seulement pendant le cours, jamais pendant les questions ;
  * - la calculatrice KONAN (languette à gauche, ou glisser vers la droite), comme dans la mini-leçon, pour faire
  *   les calculs (fondateur 2026-12-27 : « la calculatrice n'est pas disponible dans le mode animation »).
@@ -18,6 +18,7 @@ import type { ExplainerDef, ExplainerScene } from './types';
 import { audioPath, loadTimings, playLine, preloadVoices, sceneLine, stopAudio, type LineHandle, type VoiceTimings } from './audio';
 import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { Subtitles } from './Subtitles';
+import { PlayButton } from './PlayButton';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { KonanCalculatorDrawer, shouldShowCalculator, type CalculatorQuestionContext } from '../../components/konan-calculator';
 import { soundFX } from '../../lib/audioEffects';
@@ -87,19 +88,6 @@ function Rich({ text }: { text: string }) {
         ),
       )}
     </>
-  );
-}
-
-/** Grand bouton jaune, celui qui fait avancer l'explication. */
-function BigYellowButton({ label, onClick }: { label: string; onClick: () => void }) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className="explainer-pop w-full rounded-2xl border-b-4 border-amber-500 bg-amber-400 py-4 text-[16px] font-extrabold uppercase tracking-wide text-slate-900 shadow-[0_8px_24px_rgba(251,191,36,0.35)] transition active:translate-y-[2px] active:border-b-2"
-    >
-      {label}
-    </button>
   );
 }
 
@@ -438,6 +426,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
     } else goFullscreen();
   };
 
+  /** Le « Relier » final n'a rien après lui : là seulement, on ne propose pas de jouer la suite. */
+  const isLast = pos === order.length - 1 && quiz?.kind === 'match';
   const canContinue = started && spoken && !quiz && (!scene.interactive || interactionDone);
   const Stage = def.Stage;
   const spokenText = !quiz ? scene.text : '';
@@ -467,7 +457,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
         {/* léger assombrissement des bords, comme une image de film */}
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,transparent_55%,rgba(2,6,23,0.45)_100%)]" />
 
-        {/* Bas de l'écran : manipulation, sous-titres, grand bouton jaune */}
+        {/* Bas de l'écran : manipulation, sous-titres, grand bouton « Jouer » */}
         <div className="relative z-10 px-4 pb-[calc(env(safe-area-inset-bottom)_+_16px)] pt-2 landscape:absolute landscape:inset-x-0 landscape:bottom-0 landscape:bg-gradient-to-t landscape:from-slate-950/85 landscape:via-slate-950/45 landscape:to-transparent landscape:pt-14">
           {/* Téléphone debout : un voile sombre derrière les sous-titres blancs (illisibles sur un décor clair) */}
           <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-10 bottom-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/75 via-70% to-transparent landscape:hidden" />
@@ -476,7 +466,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
             <div className="flex min-h-[84px] flex-1 items-end justify-center landscape:min-h-[60px]">
               {started && spokenText && <Subtitles text={spokenText} getProgress={getProgress} getTime={getTime} timings={lineTimings} playKey={`${index}-${playId}`} />}
             </div>
-            <div className="h-[60px] shrink-0 landscape:w-60">{canContinue && <BigYellowButton label="Continuer" onClick={onContinue} />}</div>
+            <div className="h-[60px] shrink-0 landscape:w-60">{canContinue && <PlayButton onClick={onContinue} className="explainer-pop" />}</div>
           </div>
         </div>
       </div>
@@ -510,7 +500,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
           <h3 className="mt-4 text-2xl font-extrabold">{def.title}</h3>
           <p className="mt-1 text-base text-white/80">{def.question}</p>
           <div className="mt-8 w-full max-w-sm">
-            <BigYellowButton label="Commencer" onClick={start} />
+            <PlayButton onClick={start} />
           </div>
         </div>
       )}
@@ -538,7 +528,11 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
             <ExplainerQuizCard key={`${pos}-${playId}`} quiz={quiz} onAnswered={onAnswered} onMistake={onMatchMistake} reshuffle={isRetry} />
             {quizAnswered && (
               <div className="mt-4">
-                <BigYellowButton label="Continuer" onClick={onContinue} />
+                {isLast ? (
+                  <button type="button" onClick={onContinue} className="k-btn k-btn-green explainer-pop">Terminer</button>
+                ) : (
+                  <PlayButton onClick={onContinue} className="explainer-pop" />
+                )}
               </div>
             )}
           </div>

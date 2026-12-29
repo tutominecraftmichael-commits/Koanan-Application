@@ -5,6 +5,8 @@ import { KonanMascot } from '../../components/common/KonanMascot';
 import { MINI_LESSON_XP_MAX } from '../../lib/gamification/gamification';
 import { cleanChapterTitle } from '../tutor/lessonCrumbs';
 import { useMascotCheer } from '../../lib/useMascotCheer';
+import { hasExplainer } from '../explainer/registry';
+import { PlayBadge, PlayButton } from '../explainer/PlayButton';
 import type { ResumeTarget } from './resumeTarget';
 import { SubjectTile } from './SubjectGlyph';
 
@@ -34,6 +36,8 @@ export const ResumeCard: React.FC<{
   const { ref: mascotRef, hop: mascotHop } = useMascotCheer<HTMLButtonElement>();
   // Volet (« Numérique ») sur la ligne du chapitre : « Mathématiques · Numérique » se coupait en deux lignes
   const voletPrefix = card.tracks.length > 1 && track.positioned ? `${track.name} · ` : '';
+  // Cours animé pas encore fait : bouton rouge ▶ « Jouer », comme une vidéo (une leçon déjà faite se revoit en questions)
+  const isVideo = Boolean(point && point.status !== 'done' && hasExplainer(point.id));
   if (compact) {
     const ready = track.positioned && chapter && point;
     return (
@@ -46,13 +50,17 @@ export const ResumeCard: React.FC<{
             {ready ? <MathRenderer text={point.title} /> : card.title}
           </p>
           <p className="mt-0.5 line-clamp-1 text-[13px] text-slate-600 dark:text-slate-400">
-            {ready ? <>{card.title} · Leçon {point.index + 1} sur {chapter.points.length}</> : 'Ton prof en est à quel chapitre ?'}
+            {ready ? <>{isVideo && 'Vidéo animée · '}{card.title} · Leçon {point.index + 1} sur {chapter.points.length}</> : 'Ton prof en est à quel chapitre ?'}
           </p>
         </div>
-        <button type="button" onClick={() => (ready ? onLaunch(point.id) : onAskProf())} className="k-btn !w-auto shrink-0 !px-6">
-          {ready && <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />}
-          {ready ? ctaLabel || 'C’est parti !' : 'Répondre'}
-        </button>
+        {ready && isVideo ? (
+          <PlayButton onClick={() => onLaunch(point.id)} className="!w-auto shrink-0 !px-7" />
+        ) : (
+          <button type="button" onClick={() => (ready ? onLaunch(point.id) : onAskProf())} className="k-btn !w-auto shrink-0 !px-6">
+            {ready && <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />}
+            {ready ? ctaLabel || 'C’est parti !' : 'Répondre'}
+          </button>
+        )}
       </section>
     );
   }
@@ -84,9 +92,16 @@ export const ResumeCard: React.FC<{
           )}
           {point && (
             <div className="mt-3 flat:hidden flex flex-wrap gap-2">
-              <span className="inline-flex items-center gap-1 rounded-full bg-sky-100 px-2.5 py-1 text-[12.5px] font-bold text-sky-800 dark:bg-sky-400/15 dark:text-sky-200">
-                <Clock3 className="h-3.5 w-3.5" aria-hidden="true" /> ≈ 3 min
-              </span>
+              {/* Une vidéo dure plus longtemps qu’une fiche : pas de « ≈ 3 min » */}
+              {isVideo ? (
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-red-50 px-2.5 py-1 text-[12.5px] font-bold text-red-800 dark:bg-red-400/15 dark:text-red-200">
+                  <PlayBadge width={20} /> Vidéo animée
+                </span>
+              ) : (
+                <span className="inline-flex items-center gap-1 rounded-full bg-sky-100 px-2.5 py-1 text-[12.5px] font-bold text-sky-800 dark:bg-sky-400/15 dark:text-sky-200">
+                  <Clock3 className="h-3.5 w-3.5" aria-hidden="true" /> ≈ 3 min
+                </span>
+              )}
               <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-1 text-[12.5px] font-bold text-amber-800 dark:bg-amber-400/15 dark:text-amber-200">
                 <Zap className="h-3.5 w-3.5" aria-hidden="true" /> Jusqu’à +{MINI_LESSON_XP_MAX} XP
               </span>
@@ -98,7 +113,9 @@ export const ResumeCard: React.FC<{
             </div>
             <span className="shrink-0 font-display text-[15px] font-black tabular-nums dark:brightness-150" style={{ color: card.color }}>{chapter.percent} %</span>
           </div>
-          {point ? (
+          {point && isVideo ? (
+            <PlayButton onClick={() => onLaunch(point.id)} className="relative mt-5 flat:mt-3.5 flat:!min-h-[46px]">{buttonDecor}</PlayButton>
+          ) : point ? (
             <button type="button" onClick={() => onLaunch(point.id)} className="k-btn relative mt-5 flat:mt-3.5 flat:!min-h-[46px]">
               {buttonDecor}
               <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />

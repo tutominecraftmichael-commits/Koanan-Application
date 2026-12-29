@@ -61,6 +61,8 @@ import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
 import { getOralStoryForPoint, hasHeardStory, markStoryHeard } from './storyBuilder';
 import { hasExplainer, markExplainerSeen } from '../explainer/registry';
+import { PlayButton } from '../explainer/PlayButton';
+import { VideoPoster } from '../explainer/VideoPoster';
 
 // Explication animée (2026-12-23) : son code (dessins, voix, scénario) n'est chargé qu'à l'ouverture.
 const LessonExplainer = React.lazy(() => import('../explainer/LessonExplainer'));
@@ -2141,6 +2143,20 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // =========================================================================
   if (phase === 'intro' && currentItem && currentPoint) {
     const numQuestions = pointExercises.length || currentPoint.structuredSteps?.length || 8;
+    // Cours animé : présenté comme une vidéo (affiche + bouton rouge ▶ « Jouer »). Pas pour une révision, ni pour une
+    // leçon commencée en questions avant que son animation existe (elle reprend dans ses questions).
+    const isVideo = hasExplainer(currentPoint.id) && !currentItem.isReview
+      && !(resumeRef.current?.pointId === currentPoint.id && resumeRef.current.exerciseIndex > 0);
+    const startLabel = isVideo ? 'Jouer' : 'Commencer la leçon';
+    const startLesson = () => {
+      try { soundFX.playCheckmarkPop(); } catch {}
+      // La lumière traverse le bouton, puis la leçon commence
+      afterShine(() => {
+        // Time Blocking : mode concentration, l'écran entier est consacré à la matière
+        if (isTimeBlocking && activeItemIndex === 0) enterFocusMode();
+        startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
+      })();
+    };
     const objectives = [
       `Comprendre le contexte réel et la définition simple de : ${currentPoint.title}`,
       currentPoint.formulas && currentPoint.formulas.length > 0
@@ -2149,7 +2165,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       currentPoint.keyRule
         ? `Retenir le réflexe d'examen : ${currentPoint.keyRule}`
         : `Éviter les erreurs classiques et pièges fréquents signalés aux examens`,
-      hasExplainer(currentPoint.id) && !currentItem.isReview
+      isVideo
         ? 'Suivre l’explication animée jusqu’au bout et répondre aux questions posées pendant l’histoire'
         : `Réussir les ${numQuestions} étapes progressives pour valider cette leçon avec un score de ${numQuestions}/${numQuestions}`
     ];
@@ -2183,7 +2199,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               ? <>{pomo.breaksAtWorkMinutes.length + 1} blocs de travail (25 min au plus) séparés par {POMODORO_BREAK_MIN} minutes de pause, soit {pomo.workMinutes} minutes de vrai travail, puis {POMODORO_PAUSE_SEC / 60} minutes de pause à la fin.</>
               : <>{Math.round(workLimitSec / 60)} minutes de vrai travail{isTimeBlocking ? ' sur cette seule matière, sans changer de sujet' : ''}, puis {POMODORO_PAUSE_SEC / 60} minutes de pause.</>}
             La séance compte quand tes {items.length} mini-leçon{items.length > 1 ? 's sont faites' : ' est faite'}.
-            Le chrono démarre quand tu cliques sur « Commencer la leçon », et il s’arrête si tu quittes l’appli ou si tu ne fais plus rien.
+            Le chrono démarre quand tu cliques sur « {startLabel} », et il s’arrête si tu quittes l’appli ou si tu ne fais plus rien.
           </div>
         )}
 
@@ -2216,13 +2232,21 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           </h1>
         </div>
 
+        {/* Cours animé : l'affiche de la vidéo, avec le bouton de lecture */}
+        {isVideo && (
+          <>
+            <VideoPoster pointId={currentPoint.id} onPlay={startLesson} className="flat:aspect-auto flat:h-[44vh]" />
+            <PlayButton onClick={startLesson} className="flat:!hidden" />
+          </>
+        )}
+
         {/* KONAN accueille l'élève : c'est lui qui explique la leçon (fondateur 2026-12-14) */}
         <KonanSays pose={activeItemIndex === 0 && !currentItem.isReview ? 'wave' : 'explain'} size={screenShape === 'flat' ? 64 : 92}>
           <p className="text-[15px] font-semibold leading-snug text-slate-900 dark:text-white">
             {/* Fondateur 2026-12-14 : plus aucun nom de méthode (« Rappel actif »…), des phrases simples */}
             {currentItem.isReview
               ? 'Te revoilà sur cette leçon ! Petit défi : réponds de mémoire. La fiche revient si tu te trompes.'
-              : hasExplainer(currentPoint.id)
+              : isVideo
                 ? 'Salut ! Pour cette leçon, je te fais une explication animée, avec ma voix, et je te pose des questions au fil de l’histoire. Mets le son !'
                 : activeItemIndex === 0
                 ? 'Salut ! On y va étape par étape : tu lis la fiche, tu réponds à ma question. Et si tu te trompes, tu auras une deuxième chance à la fin.'
@@ -2256,22 +2280,18 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
         {/* Bouton d'action rebondissant */}
         <div className="pt-2 duo:pt-0 flat:min-h-14">
-          <button
-            type="button"
-            onClick={() => {
-              try { soundFX.playCheckmarkPop(); } catch {}
-              // La lumière traverse le bouton, puis la leçon commence
-              afterShine(() => {
-                // Time Blocking : mode concentration, l'écran entier est consacré à la matière
-                if (isTimeBlocking && activeItemIndex === 0) enterFocusMode();
-                startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
-              })();
-            }}
-            className="k-btn flat:fixed flat:bottom-2.5 flat:right-[max(1rem,env(safe-area-inset-right))] flat:z-10 flat:!w-[calc(50vw-2.6rem)]"
-          >
-            <span>Commencer la leçon</span>
-            <ArrowRight className="w-5 h-5" aria-hidden="true" />
-          </button>
+          {isVideo ? (
+            <PlayButton onClick={startLesson} className="!hidden flat:!inline-flex flat:fixed flat:bottom-2.5 flat:right-[max(1rem,env(safe-area-inset-right))] flat:z-10 flat:!w-[calc(50vw-2.6rem)]" />
+          ) : (
+            <button
+              type="button"
+              onClick={startLesson}
+              className="k-btn flat:fixed flat:bottom-2.5 flat:right-[max(1rem,env(safe-area-inset-right))] flat:z-10 flat:!w-[calc(50vw-2.6rem)]"
+            >
+              <span>{startLabel}</span>
+              <ArrowRight className="w-5 h-5" aria-hidden="true" />
+            </button>
+          )}
         </div>
         </div>
       </div>

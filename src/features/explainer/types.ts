@@ -34,7 +34,7 @@ export interface ExplainerScene<S> {
   state: S;
   /** Scène où l'élève manipule : la suite attend que la scène dessinée appelle onInteractiveDone. */
   interactive?: boolean;
-  /** Question posée pendant l'explication : la suite attend la réponse puis « Continuer ». */
+  /** Question posée pendant l'explication : la suite attend la réponse puis « Jouer ». */
   quiz?: ExplainerQuiz;
   /** Temps d'animation minimal de la scène (ms), si la scène dessinée a besoin de plus que la phrase. */
   minMs?: number;
