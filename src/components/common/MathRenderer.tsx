@@ -600,7 +600,8 @@ export function sanitizeFormulaForKatex(raw: string): string {
   s = s.replace(/⟨/g, '\\langle ').replace(/⟩/g, '\\rangle ').replace(/ᵀ/g, '^{\\top}');
 
   // Phrases avec égalité littérale en français (ex: Nombre de protons = Nombre d'électrons)
-  if (/^[A-Za-zÀ-ÿ\s'()-]+\s*=\s*[A-Za-zÀ-ÿ\s'()-]+$/.test(s) && !s.includes('\\')) {
+  // (il faut au moins un mot : f(x) = x reste une formule)
+  if (/^[A-Za-zÀ-ÿ\s'()-]+\s*=\s*[A-Za-zÀ-ÿ\s'()-]+$/.test(s) && /[A-Za-zÀ-ÿ]{2}/.test(s) && !s.includes('\\')) {
     const eqIdx = s.indexOf('=');
     const left = s.slice(0, eqIdx).trim();
     const right = s.slice(eqIdx + 1).trim();
@@ -800,7 +801,8 @@ export function sanitizeFormulaForKatex(raw: string): string {
   s = s.replace(/(?<!\\text\{)décroissante/gi, '\\text{décroissante}');
 
   // Remplacement des parenthèses contenant du texte français (ex: (croissante), (décroissante), (remplacer x par a))
-  s = s.replace(/(?<!\\text)\(([a-zA-ZÀ-ÿ\s'-]{2,})\)/g, '\\;\\text{($1)}');
+  // (sauf une soustraction de lettres seules, comme (n - p) : c'est un calcul, pas des mots)
+  s = s.replace(/(?<!\\text)\((?!\s*[a-zA-Z](?:\s*-\s*[a-zA-Z])+\s*\))([a-zA-ZÀ-ÿ\s'-]{2,})\)/g, '\\;\\text{($1)}');
 
   // Remplacement des crochets contenant du texte français (ex: [Unité SI])
   s = s.replace(/(?<!\\text)\[([a-zA-ZÀ-ÿ\s'-]{2,})\]/g, '\\;\\text{[$1]}');
@@ -1063,7 +1065,7 @@ export const MathRenderer: React.FC<MathRendererProps> = ({ text, className = ''
     }
 
     const regex = /(\$\$[\s\S]+?\$\$|\$[^\$\n]+?\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\))/g;
-    const parts: Array<{ type: 'text'; content: string } | { type: 'math'; html: string; display: boolean }> = [];
+    const parts: Array<{ type: 'text'; content: string } | { type: 'math'; html: string; display: boolean; before?: string; after?: string }> = [];
     let lastIndex = 0;
     let match: RegExpExecArray | null;
 
@@ -1111,6 +1113,29 @@ export const MathRenderer: React.FC<MathRendererProps> = ({ text, className = ''
       });
     }
 
+    // La ponctuation reste collée à sa formule (2026-12-29 : un point ou un « ? » partait seul à la ligne suivante).
+    // Formule d'un seul bloc : formule et ponctuation dans un même morceau insécable. Formule longue, qui doit pouvoir
+    // passer à la ligne : la ponctuation est glissée dans son dernier bloc.
+    parts.forEach((part, i) => {
+      if (part.type !== 'math' || part.display) return;
+      const blocks = (part.html.match(/class="(?:katex-)?base"/g) || []).length;
+      const END = '</span></span></span>';
+      if (blocks === 0 || (blocks > 1 && !part.html.endsWith(END))) return;
+      const next = parts[i + 1];
+      const after = next?.type === 'text' ? /^[ \u00a0]?[.,;:?!)…]+/.exec(next.content) : null;
+      if (after && next?.type === 'text') {
+        const mark = after[0].replace(' ', '\u00a0');
+        if (blocks === 1) part.after = mark;
+        else part.html = `${part.html.slice(0, -END.length)}<span class="mord">${mark}</span>${END}`;
+        next.content = next.content.slice(after[0].length);
+      }
+      const prev = parts[i - 1];
+      if (blocks === 1 && prev?.type === 'text' && prev.content.endsWith('(')) {
+        part.before = '(';
+        prev.content = prev.content.slice(0, -1);
+      }
+    });
+
     return parts;
   }, [text]);
 
@@ -1140,13 +1165,15 @@ export const MathRenderer: React.FC<MathRendererProps> = ({ text, className = ''
             />
           );
         }
-        return (
+        const formula = (
           <span
             key={idx}
             className={`inline-math align-middle mx-0.5${state.bold ? ' font-extrabold' : ''}`}
             dangerouslySetInnerHTML={{ __html: segment.html }}
           />
         );
+        if (!segment.before && !segment.after) return formula;
+        return <span key={idx} className={`whitespace-nowrap${state.bold ? ' font-extrabold' : ''}`}>{segment.before}{formula}{segment.after}</span>;
       })}
     </span>
   );
