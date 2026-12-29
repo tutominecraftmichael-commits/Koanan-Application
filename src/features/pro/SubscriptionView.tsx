@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { AlertTriangle, CheckCircle2, Clock, Copy, Crown, Gem, Loader2, RefreshCw, X } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, Clock, Copy, Loader2, RefreshCw, X } from 'lucide-react';
+import { KonanMascot } from '../../components/common/KonanMascot';
 import {
   PERIOD_LABEL, checkSaspayPayment, declarePayment, startSaspayPayment, subscriptionErrorText,
   type PaidPeriod, type PaidTier, type PaymentProvider, type SubscriptionInfo,
@@ -69,6 +70,8 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
   // Compte administrateur : il ne paie pas (il change de formule avec « Mode Pro » / « Mode Plus »)
   const adminAccount = Boolean(status?.admin);
   const canBuy = !coveredByPlus && !adminAccount;
+  const pickedLook = tier === 'plus' ? 'border-orange-500 bg-orange-50 dark:bg-orange-500/15' : 'border-blue-600 bg-blue-50 dark:border-blue-400 dark:bg-blue-500/15';
+  const payStyle = tier === 'plus' ? { background: '#C2410C', boxShadow: '0 4px 0 #7C2D12' } : undefined;
   const mustAccept = (noCoursesNotice && !hasActive && !understood) || (upgrading && !lossUnderstood);
   const pending = status?.pending || null;
   // Dernier paiement refusé, seulement s'il est le plus récent (sinon c'est de l'histoire ancienne)
@@ -141,16 +144,14 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
 
   return (
     <div className="fixed inset-0 z-[90] bg-slate-900/50 dark:bg-black/70 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4" role="dialog" aria-modal="true" aria-label={`KONAN ${name}`}>
-      <div className="w-full sm:max-w-lg max-h-[95vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl">
+      <div className="w-full sm:max-w-lg max-h-[95vh] overflow-y-auto rounded-t-[28px] sm:rounded-[28px] k-keep-white bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl">
         {/* En-tête */}
         <div className="sticky top-0 z-10 flex items-center justify-between gap-3 px-4 sm:px-5 py-3.5 bg-white/95 dark:bg-slate-900/95 border-b border-slate-200 dark:border-slate-800">
           <div className="flex items-center gap-2.5">
-            {tier === 'plus'
-              ? <span className="w-9 h-9 rounded-xl bg-[#0F172A] ring-1 ring-amber-400/50 flex items-center justify-center shadow"><Gem className="w-5 h-5 text-amber-300" /></span>
-              : <span className="w-9 h-9 rounded-xl bg-yellow-400 flex items-center justify-center shadow"><Crown className="w-5 h-5 text-yellow-900" /></span>}
+            <KonanMascot pose={tier === 'plus' ? 'jump' : 'done'} size={52} still className="shrink-0" />
             <div>
-              <h2 className="text-base font-black text-slate-900 dark:text-white leading-tight">KONAN {name}</h2>
-              <p className="text-[11px] text-slate-600 dark:text-slate-400">{useSaspay ? 'Wave, Orange Money, MTN, Moov ou Djamo' : 'Paiement par Wave ou Orange Money'}</p>
+              <h2 className="font-display text-[19px] font-black text-slate-900 dark:text-white leading-tight">KONAN {name}</h2>
+              <p className="text-[12.5px] text-slate-600 dark:text-slate-400">{useSaspay ? 'Wave, Orange Money, MTN, Moov ou Djamo' : 'Paiement par Wave ou Orange Money'}</p>
             </div>
           </div>
           <button onClick={onClose} className="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Fermer"><X className="w-5 h-5" /></button>
@@ -262,12 +263,12 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
                 </div>
               )}
 
-              <p className="text-sm font-bold text-slate-900 dark:text-white">{isActive ? 'Prolonger mon abonnement' : upgrading ? 'Passer à KONAN Plus' : 'Choisis ta formule'}</p>
+              <p className="text-sm font-bold text-slate-900 dark:text-white">{isActive ? 'Prolonger mon abonnement' : upgrading ? 'Passer à KONAN Plus' : 'Tu paies pour combien de temps ?'}</p>
               <div className="grid grid-cols-2 gap-2">
                 {offers.map((o) => (
                   <button type="button" key={o.period} onClick={() => setPeriod(o.period)}
-                    className={`rounded-2xl p-3 text-left border-2 transition ${o.period === offer.period ? 'border-sky-500 bg-sky-50 dark:bg-sky-500/10' : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60'}`}>
-                    <span className="block text-xs font-bold text-slate-600 dark:text-slate-300">{name} · {PERIOD_LABEL[o.period]}</span>
+                    className={`rounded-2xl p-3 text-left border-2 transition ${o.period === offer.period ? pickedLook : 'border-slate-200 dark:border-slate-700 k-keep-white bg-white dark:bg-slate-800/60'}`}>
+                    <span className="block text-xs font-bold text-slate-600 dark:text-slate-300">{PERIOD_LABEL[o.period]}</span>
                     <span className="block text-lg font-black text-slate-900 dark:text-white">{fcfa(o.amount)}</span>
                   </button>
                 ))}
@@ -286,24 +287,24 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
               {error && <p className="text-sm font-bold text-rose-700 dark:text-rose-300">{error}</p>}
 
               <button type="button" onClick={paySaspay} disabled={redirecting || Boolean(mustAccept)}
-                className="w-full rounded-2xl py-3.5 text-base font-black bg-sky-600 hover:bg-sky-500 text-white shadow-lg disabled:opacity-60 inline-flex items-center justify-center gap-2">
-                {redirecting ? <Loader2 className="w-5 h-5 animate-spin" /> : tier === 'plus' ? <Gem className="w-5 h-5" /> : <Crown className="w-5 h-5" />} Payer {fcfa(offer.amount)}
+                className="k-btn disabled:opacity-60" style={payStyle}>
+                {redirecting ? <Loader2 className="w-5 h-5 animate-spin" /> : null} Payer {fcfa(offer.amount)}
               </button>
-              <p className="text-[11px] text-center text-slate-600 dark:text-slate-400">Tu paies sur la page sécurisée de SasPay avec Wave, Orange Money, MTN MoMo, Moov Money ou Djamo. KONAN {name} s’active dès que le paiement est confirmé.</p>
+              <p className="text-[12.5px] leading-snug text-center text-slate-600 dark:text-slate-400">Tu paies sur la page sécurisée de SasPay avec Wave, Orange Money, MTN MoMo, Moov Money ou Djamo. KONAN {name} s’active dès que le paiement est confirmé.</p>
             </div>
           )}
 
           {/* Formulaire : seulement s'il n'y a pas déjà un paiement en attente */}
           {info && config?.enabled && canBuy && !useSaspay && providers.length > 0 && offer && !pending && (
             <form onSubmit={submit} className="space-y-4">
-              <p className="text-sm font-bold text-slate-900 dark:text-white">{isActive ? 'Prolonger mon abonnement' : upgrading ? 'Passer à KONAN Plus' : 'Choisis ta formule'}</p>
+              <p className="text-sm font-bold text-slate-900 dark:text-white">{isActive ? 'Prolonger mon abonnement' : upgrading ? 'Passer à KONAN Plus' : 'Tu paies pour combien de temps ?'}</p>
 
               {/* 1. Formule */}
               <div className="grid grid-cols-2 gap-2">
                 {offers.map((o) => (
                   <button type="button" key={o.period} onClick={() => setPeriod(o.period)}
-                    className={`rounded-2xl p-3 text-left border-2 transition ${o.period === offer.period ? 'border-sky-500 bg-sky-50 dark:bg-sky-500/10' : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60'}`}>
-                    <span className="block text-xs font-bold text-slate-600 dark:text-slate-300">{name} · {PERIOD_LABEL[o.period]}</span>
+                    className={`rounded-2xl p-3 text-left border-2 transition ${o.period === offer.period ? pickedLook : 'border-slate-200 dark:border-slate-700 k-keep-white bg-white dark:bg-slate-800/60'}`}>
+                    <span className="block text-xs font-bold text-slate-600 dark:text-slate-300">{PERIOD_LABEL[o.period]}</span>
                     <span className="block text-lg font-black text-slate-900 dark:text-white">{fcfa(o.amount)}</span>
                     {o.amount !== o.normalAmount && <span className="block text-[10px] text-slate-500 dark:text-slate-400">vrai prix : {fcfa(o.normalAmount)}</span>}
                   </button>
@@ -364,10 +365,10 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
               {error && <p className="text-sm font-bold text-rose-700 dark:text-rose-300">{error}</p>}
 
               <button type="submit" disabled={sending}
-                className="w-full rounded-2xl py-3.5 text-base font-black bg-sky-600 hover:bg-sky-500 text-white shadow-lg disabled:opacity-60 inline-flex items-center justify-center gap-2">
+                className="k-btn disabled:opacity-60" style={payStyle}>
                 {sending ? <Loader2 className="w-5 h-5 animate-spin" /> : <CheckCircle2 className="w-5 h-5" />} J’ai payé
               </button>
-              <p className="text-[11px] text-center text-slate-600 dark:text-slate-400">Tu deviens KONAN {name} tout de suite. Ton paiement est vérifié ensuite.</p>
+              <p className="text-[12.5px] leading-snug text-center text-slate-600 dark:text-slate-400">Tu deviens KONAN {name} tout de suite. Ton paiement est vérifié ensuite.</p>
             </form>
           )}
 

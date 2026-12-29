@@ -63,7 +63,7 @@ export const refractionExplainer: ExplainerDef<RefractionState> = {
     {
       id: 'loi',
       text: 'C’est la **deuxième loi** de Snell-Descartes : **n₁·sin i₁ = n₂·sin i₂**, où n₁ et n₂ sont les **indices** des deux milieux : 1,00 pour l’air, 1,33 pour l’eau.',
-      say: 'C’est la deuxième loi de Snell-Descartes : ène un fois sinus de i un égale ène deux fois sinus de i deux, où ène un et ène deux sont les indices des deux milieux : un pour l’air, un virgule trente-trois pour l’eau.',
+      say: 'C’est la deuxième loi de Snell-Descartes : ène un fois sinus de i un égale ène deux fois sinus de i deux, où ène un et ène deux sont les indices des deux milieux : un pour l’air, et un virgule trois trois pour l’eau.',
       state: { mode: 'bench', i1: 60, angles: true, calc: true, card: 'loi' },
       minMs: 15000,
     },

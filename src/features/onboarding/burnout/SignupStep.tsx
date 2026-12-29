@@ -20,7 +20,7 @@ const benefitsOf = (trial: { firstTry: number; total: number; xp: number } | nul
   const list: Benefit[] = [
     { icon: Zap, tone: 'amber', text: `Tes ${trial.xp} XP et ta leçon déjà faite` },
     ...(trial.firstTry < trial.total ? [{ icon: RotateCcw, tone: 'blue', text: 'Tes questions ratées, à revoir au bon moment' } as Benefit] : []),
-    ...(hasPlan ? plan : [{ icon: BookOpen, tone: 'emerald', text: 'Toutes les leçons de ta classe' } as Benefit]),
+    ...(hasPlan ? plan : [{ icon: BookOpen, tone: 'emerald', text: 'Les leçons de ta classe, même sans Internet' } as Benefit]),
     DEVICES,
   ];
   return list.slice(0, 4);

@@ -52,10 +52,11 @@ function containsAnswer(card: string, answer: string): boolean {
   return false;
 }
 
-export function isVisibleAnswer(step: { paragraphText?: string; formula?: { formula?: string; note?: string }; keyRule?: string; konanTip?: string }, ex: { prompt: string; options?: string[]; correctAnswerIndex?: number; correctAnswerText?: string }): boolean {
+export function isVisibleAnswer(step: { paragraphText?: string; formula?: { formula?: string; note?: string }; keyRule?: string; konanTip?: string; tryFirst?: { prompt: string; options: string[]; reveal: string } }, ex: { prompt: string; options?: string[]; correctAnswerIndex?: number; correctAnswerText?: string }): boolean {
   const answer = ex.options && ex.correctAnswerIndex != null ? ex.options[ex.correctAnswerIndex] : ex.correctAnswerText || '';
   if (!/\d/.test(answer) || !/\d/.test(ex.prompt)) return false;
-  const card = [step.paragraphText, step.formula?.formula, step.formula?.note, step.keyRule, step.konanTip].filter(Boolean).join(' ');
+  // « Essaie d'abord » est lu juste avant la fiche : sa réponse non plus ne doit pas donner celle de la question
+  const card = [step.tryFirst?.prompt, step.tryFirst?.reveal, step.paragraphText, step.formula?.formula, step.formula?.note, step.keyRule, step.konanTip].filter(Boolean).join(' ');
   if (!containsAnswer(card, answer)) return false;
   const nums = ex.prompt.match(NUM) || [];
   const cardNums = new Set(card.match(NUM) || []);
@@ -94,6 +95,11 @@ for (const grade of [...GRADES, 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1', 'lm
           const ex = step.exercise;
           if (!ex) continue;
           checked++;
+          // Variante (posée au rattrapage, la fiche sous les yeux) : aucune tolérance, elle est toujours nouvelle
+          if (ex.variant) {
+            checked++;
+            if (isVisibleAnswer(step, ex.variant)) fresh.push(`${grade}/${subject} › ${chapter.title} › ${point.title} : variante « ${ex.variant.prompt.slice(0, 90)} » (${ex.id})`);
+          }
           if (!isVisibleAnswer(step, ex)) continue;
           const id = sourceId(point, step.stepNumber, ex);
           found.add(id);

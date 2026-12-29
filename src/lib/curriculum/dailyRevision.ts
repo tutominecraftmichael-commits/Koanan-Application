@@ -15,7 +15,7 @@
 import type { CurriculumGradeLevel, InteractiveExercise, StemSubjectId } from './types';
 import { findReviewExercise, getReviewMap, localYmd, recordReviewAnswer, type ReviewEntry } from './reviewMemory';
 import { dependsOnLessonContext } from './contextDependence';
-import { shuffleExerciseOptions } from './optionShuffle';
+import { exerciseForReturn } from './optionShuffle';
 
 export const REVISION_SIZE = 10;
 
@@ -109,7 +109,8 @@ async function usableQuestions(ordered: ReviewEntry[], grade: CurriculumGradeLev
     seen.add(key);
     const number = chapters.findIndex((c) => c.id === entry.chapterId) + 1;
     out.push({
-      exercise: shuffleExerciseOptions(found.exercise),
+      // Autre ordre des réponses à chaque retour de la question
+      exercise: exerciseForReturn(found.exercise, (entry.seen || 0) + 1),
       entry,
       label: `${titleOf(entry)}${number > 0 ? ` · Chapitre ${number}` : ''}`,
     });

@@ -180,6 +180,8 @@ export interface LabSlider {
   unit: string;
   tone: 'blue' | 'orange' | 'green' | 'purple';
   aria: string;
+  /** Remplace « nom = valeur unité » (quand la valeur du curseur ne parle pas à l'élève). */
+  label?: string;
 }
 
 const TONE: Record<LabSlider['tone'], { fill: string; light: string; accent: string }> = {
@@ -211,7 +213,7 @@ export const LabPanel: React.FC<{
     {sliders?.map((s) => (
       <label key={s.key} className="mt-1.5 flex items-center gap-3">
         <span className={`min-w-24 shrink-0 whitespace-nowrap text-sm font-black ${fill ? TONE[s.tone].fill : TONE[s.tone].light}`}>
-          {s.name} = {fmt(s.value, s.step < 1 ? 1 : 0)} {s.unit}
+          {s.label ?? `${s.name} = ${fmt(s.value, s.step < 1 ? 1 : 0)} ${s.unit}`}
         </span>
         <input
           type="range"

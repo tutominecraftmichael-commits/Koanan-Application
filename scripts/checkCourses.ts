@@ -26,7 +26,8 @@ registerHooks({
 const { getCurriculumChapters, loadAllCurriculum } = await import('../src/lib/curriculum/curriculumRegistry');
 await loadAllCurriculum();
 const { renderTextWithStackedFractions, StackedFraction } = await import('../src/components/common/StackedFraction');
-const { shuffleExerciseOptions } = await import('../src/lib/curriculum/optionShuffle');
+const { shuffleExerciseOptions, exerciseForReturn } = await import('../src/lib/curriculum/optionShuffle');
+const { dependsOnLessonContext } = await import('../src/lib/curriculum/contextDependence');
 const { cleanFormulasAndIndices, sanitizeFormulaForKatex } = await import('../src/components/common/MathRenderer');
 
 const GRADES = ['6eme', '5eme', '4eme', '3eme', 'seconde_a', 'seconde_c', 'premiere_a1', 'premiere_a2', 'premiere_c', 'premiere_d', 'terminale_a1', 'terminale_a2', 'terminale_c', 'terminale_d'] as const;
@@ -175,12 +176,76 @@ for (const [grade, topics] of Object.entries(TRIAL_TOPICS)) {
 let nEx = 0;
 let nMatch = 0;
 let nHints = 0;
+let nWhy = 0;
+let nVariants = 0;
+let nTry = 0;
+let nNotebook = 0;
 const norm = (o: string) => String(o).toLowerCase().replace(/\s+/g, ' ').trim();
+
+/** « Ton erreur : … » (2026-12-29) : une phrase par réponse fausse, aucune sur la bonne ; questions de calcul seulement. */
+function checkWrongWhy(w: string, type: string, prompt: string, opts: string[], correct: number, why?: (string | null)[]) {
+  if (!why) return;
+  if (type === 'true_false' || type === 'match' || !/\d/.test(prompt)) problems.push(`« TON ERREUR » HORS D'UN CALCUL : ${w}`);
+  if (why.length !== opts.length) { problems.push(`« TON ERREUR » : ${why.length} POUR ${opts.length} PROPOSITIONS : ${w}`); return; }
+  why.forEach((t, i) => {
+    if (i === correct) { if (t !== null) problems.push(`« TON ERREUR » SUR LA BONNE RÉPONSE : ${w}`); return; }
+    if (!t?.trim()) { problems.push(`« TON ERREUR » MANQUANTE : ${w} proposition ${i}`); return; }
+    if (t.length > 230) problems.push(`« TON ERREUR » TROP LONGUE (${t.length}, 230 au maximum) : ${w} proposition ${i}`);
+    nWhy++;
+    checkMath(`${w} erreur ${i}`, t); checkDisplay(`${w} erreur ${i}`, t);
+  });
+}
+
+/** Variante (mêmes calculs, autres nombres) : elle est posée seule, elle doit donc tenir debout toute seule. */
+function checkVariant(w: string, raw: any) {
+  const v = raw.variant;
+  if (!v) return;
+  nVariants++;
+  if (raw.type === 'match') { problems.push(`VARIANTE SUR UN « RELIER » : ${w}`); return; }
+  const opts: string[] = v.options || [];
+  if (!v.prompt?.trim() || !v.explanation?.trim()) problems.push(`VARIANTE : TEXTE MANQUANT : ${w}`);
+  if (norm(v.prompt || '') === norm(raw.prompt) && opts.map(norm).join('|') === (raw.options || []).map(norm).join('|')) problems.push(`VARIANTE IDENTIQUE À LA QUESTION : ${w}`);
+  if (dependsOnLessonContext(v.prompt || '')) problems.push(`VARIANTE QUI RENVOIE À LA LEÇON : ${w}`);
+  if (opts.length < 2 || new Set(opts.map(norm)).size !== opts.length) problems.push(`VARIANTE : PROPOSITIONS MANQUANTES OU EN DOUBLE : ${w}`);
+  if (raw.type === 'true_false' && !(opts.length === 2 && opts[0] === 'Vrai' && opts[1] === 'Faux')) problems.push(`VARIANTE VRAI/FAUX MAL FORMÉE : ${w}`);
+  if (raw.type === 'fill_words' && ((String(v.prompt).match(/___/g) || []).length !== 1 || opts.length < 3 || opts.length > 5 || opts.some((o) => o.length > 32))) problems.push(`VARIANTE À COMPLÉTER MAL FORMÉE : ${w}`);
+  if (!(Number.isInteger(v.correctAnswerIndex) && v.correctAnswerIndex >= 0 && v.correctAnswerIndex < opts.length)) { problems.push(`VARIANTE : BONNE RÉPONSE INVALIDE : ${w}`); return; }
+  const back = exerciseForReturn(raw, 1);
+  if (back.prompt !== v.prompt || back.id !== raw.id || back.options?.[back.correctAnswerIndex!] !== opts[v.correctAnswerIndex]) problems.push(`VARIANTE MAL REPRISE AU RATTRAPAGE : ${w}`);
+  for (const [label, txt] of [['variante', v.prompt], ['variante explication', v.explanation], ...opts.map((o) => ['variante proposition', o] as const)] as const) {
+    checkMath(`${w} ${label}`, txt); checkDisplay(`${w} ${label}`, txt);
+  }
+  checkComputedAnswer(w, v.prompt, opts, v.correctAnswerIndex);
+  checkWrongWhy(`${w} variante`, raw.type, v.prompt, opts, v.correctAnswerIndex, v.wrongWhy);
+}
+
+/** « Essaie d'abord » (2 au maximum par mini-leçon) et résumé à recopier (3 lignes). */
+function checkLesson(w: string, p: any) {
+  const tries = (p.structuredSteps || []).map((s: any) => s.tryFirst).filter(Boolean);
+  if (tries.length > 2) problems.push(`TROP DE « ESSAIE D'ABORD » (${tries.length}, 2 au maximum) : ${w}`);
+  for (const t of tries) {
+    nTry++;
+    const opts: string[] = t.options || [];
+    if (!t.prompt?.trim() || !t.reveal?.trim()) problems.push(`ESSAIE D'ABORD : TEXTE MANQUANT : ${w}`);
+    if (opts.length < 2 || opts.length > 4 || new Set(opts.map(norm)).size !== opts.length) problems.push(`ESSAIE D'ABORD : 2 À 4 PROPOSITIONS DIFFÉRENTES : ${w}`);
+    if (!opts[t.correctAnswerIndex]) problems.push(`ESSAIE D'ABORD : BONNE RÉPONSE INVALIDE : ${w}`);
+    for (const txt of [t.prompt, t.reveal, ...opts]) { checkMath(`${w} essaie d'abord`, txt); checkDisplay(`${w} essaie d'abord`, txt); }
+  }
+  if (p.notebook) {
+    nNotebook++;
+    if (p.notebook.length !== 3) problems.push(`RÉSUMÉ À RECOPIER : ${p.notebook.length} LIGNE(S) (3 attendues) : ${w}`);
+    for (const line of p.notebook as string[]) {
+      if (!line?.trim() || line.replace(/\\[a-z]+/gi, '').length > 130) problems.push(`RÉSUMÉ À RECOPIER : LIGNE VIDE OU TROP LONGUE : ${w} « ${String(line).slice(0, 60)} »`);
+      checkMath(`${w} résumé`, line); checkDisplay(`${w} résumé`, line);
+    }
+  }
+}
 for (const c of seen.values()) {
   for (const p of c.points) {
     for (const [label, txt] of [['cours', p.conceptExplanation], ['règle', p.keyRule], ['exemple', p.workedExample?.statement], ['conclusion', p.workedExample?.conclusion]] as const) {
       checkMath(`${c.id}/${p.id} ${label}`, txt); checkDisplay(`${c.id}/${p.id} ${label}`, txt);
     }
+    checkLesson(`${c.id}/${p.id}`, p);
     const steps = p.structuredSteps || [];
     for (const st of steps) { checkMath(`${c.id}/${p.id} carte`, st.paragraphText); checkDisplay(`${c.id}/${p.id} carte`, st.paragraphText); }
     const exercises = steps.length ? steps.map((st: any) => st.exercise) : p.exercises || [];
@@ -225,6 +290,8 @@ for (const c of seen.values()) {
         checkMath(`${w} ${label}`, txt); checkDisplay(`${w} ${label}`, txt);
       }
       checkComputedAnswer(w, raw.prompt, opts, raw.correctAnswerIndex);
+      checkWrongWhy(w, raw.type, raw.prompt, opts, raw.correctAnswerIndex, raw.wrongWhy);
+      checkVariant(w, raw);
       // Pistes (2026-12-28) : une par réponse fausse, jamais la bonne réponse dedans, même texte dans les deux copies
       const copy = (p.exercises || []).find((e: any) => e?.id === raw.id);
       if (copy && JSON.stringify(copy.wrongHints ?? null) !== JSON.stringify(raw.wrongHints ?? null)) problems.push(`PISTES DIFFÉRENTES ENTRE LES DEUX COPIES : ${w}`);
@@ -245,7 +312,7 @@ for (const c of seen.values()) {
   }
 }
 
-console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées, ${nTrial} sujets de leçon d'essai trouvés, ${nHints} pistes contrôlées.`);
+console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées, ${nTrial} sujets de leçon d'essai trouvés, ${nHints} pistes, ${nWhy} « Ton erreur », ${nVariants} variantes, ${nTry} « Essaie d'abord » et ${nNotebook} résumés contrôlés.`);
 if (problems.length) {
   console.log(`\n${problems.length} problème(s) :\n` + problems.join('\n'));
   process.exit(1);

@@ -8,6 +8,8 @@ import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { readLastSubject, rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { resumeTargetOf } from './resumeTarget';
 import { ResumeCard } from './ResumeCard';
+import { hasExplainer } from '../explainer/registry';
+import { PlayBadge, PlayTriangle } from '../explainer/PlayButton';
 import { cleanChapterTitle } from '../tutor/lessonCrumbs';
 import { UnlockTestView } from './UnlockTestView';
 import { HomeworkView } from './HomeworkView';
@@ -561,12 +563,14 @@ const LessonList: React.FC<{ points: PointNode[]; color: string; onOpen: (p: Poi
       {points.map((p, i) => {
         const locked = p.status === 'locked';
         const next = p.status === 'next';
+        // Cours animé à suivre : ▶ « Jouer », comme une vidéo (une leçon déjà faite se revoit en questions)
+        const isVideo = p.status !== 'done' && hasExplainer(p.id);
         return (
           <li key={p.id}>
             <button
               type="button"
               onClick={() => (locked ? onLocked() : onOpen(p))}
-              aria-label={`Leçon ${i + 1} : ${p.title}${locked ? ' (verrouillée)' : ''}`}
+              aria-label={`Leçon ${i + 1} : ${p.title}${isVideo ? ' (vidéo animée)' : ''}${locked ? ' (verrouillée)' : ''}`}
               className={`flex w-full min-h-[52px] items-center gap-3 rounded-2xl px-2.5 py-2.5 text-left cursor-pointer ${next ? '' : 'hover:bg-slate-200/50 dark:hover:bg-white/5'}`}
               style={next ? { background: `${color}14`, boxShadow: `inset 0 0 0 2px ${color}40` } : undefined}
             >
@@ -588,13 +592,23 @@ const LessonList: React.FC<{ points: PointNode[]; color: string; onOpen: (p: Poi
                 </span>
                 <span className="mt-0.5 block text-[12.5px] text-slate-600 dark:text-slate-400">
                   {p.status === 'done' && (p.score !== null ? <>Faite · score <span className="font-bold tabular-nums">{p.score} %</span></> : 'Faite')}
+                  {isVideo && 'Vidéo animée · '}
                   {next && 'Prochaine leçon'}
                   {p.status === 'open' && 'À faire'}
                   {locked && 'Verrouillée'}
                 </span>
               </span>
               {locked && <Lock className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />}
-              {next && (
+              {next && isVideo && (
+                <span
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-[#E11D2E] px-3.5 py-2 font-display text-[14px] font-extrabold text-white"
+                  style={{ boxShadow: 'inset 0 -3px 0 rgba(0,0,0,0.2)' }}
+                >
+                  <PlayTriangle size={15} /> Jouer
+                </span>
+              )}
+              {p.status === 'open' && isVideo && <PlayBadge width={30} />}
+              {next && !isVideo && (
                 <span
                   className="shrink-0 rounded-xl px-3.5 py-2 font-display text-[14px] font-extrabold"
                   style={{ background: color, color: '#FFFFFF', boxShadow: 'inset 0 -3px 0 rgba(0,0,0,0.2)' }}

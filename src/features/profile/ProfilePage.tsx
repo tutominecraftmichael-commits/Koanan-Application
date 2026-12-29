@@ -5,7 +5,7 @@
  * La fiche publique d'un élève (ligue, liste d'amis) est ici aussi.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, BarChart3, Camera, Check, ChevronRight, Copy, CreditCard, Moon, Search, Settings, Settings2, Shield, Sun, Trophy, UserCheck, UserPlus, Users, X } from 'lucide-react';
+import { ArrowLeft, BarChart3, Camera, Check, ChevronRight, Copy, CreditCard, Images, Moon, Search, Settings, Settings2, Shield, Sun, Trophy, UserCheck, UserPlus, Users, X } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { useScreenShape } from '../../lib/useScreenShape';
 import { resizeImageToAvatar } from '../../lib/avatar';
@@ -404,6 +404,8 @@ export interface ProfilePageProps {
   onOpenLeague?: () => void;
   onOpenStats?: () => void;
   onOpenSubjectSettings?: () => void;
+  /** « Ma galerie » : cadres, titres et fonds de profil (dans les Paramètres jusqu'au 2026-12-28) */
+  onOpenGallery?: () => void;
   /** Ouvrir directement un écran (ex. « Ajouter des amis » depuis la cloche) */
   initialScreen?: 'menu' | 'friends' | 'privacy';
   /** Carte « La Positivité — Lien Parents » (étape 3), affichée dans le menu */
@@ -439,7 +441,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
   const {
     onClose, name, photo, onChangePhoto, classLabel, konanId, planTier,
     totalXp, friends, friendsError, leaguePeers = [], onReloadFriends, onOpenPlans, onOpenSettings, onOpenPrivacyPolicy,
-    onOpenLeague, onOpenStats, onOpenSubjectSettings, divisionName,
+    onOpenLeague, onOpenStats, onOpenSubjectSettings, onOpenGallery, divisionName,
     ownedCosmetics = [], equippedFrame = null, equippedTitle = null, equippedBackground = null, onEquipCosmetic,
   } = props;
   const ownedFrames = ownedCosmetics.filter(isFrameId);
@@ -631,7 +633,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                 <CosmeticChips label="Fond" items={ownedBackgrounds.map((id) => ({ id, label: BACKGROUND_LABELS[id] }))} current={equippedBackground} onPick={(id) => onEquipCosmetic('background', id as ProfileBackgroundId | null)} />
               </div>
             )}
-            {(onOpenLeague || onOpenStats || onOpenSubjectSettings) && (
+            {(onOpenLeague || onOpenStats || onOpenSubjectSettings || onOpenGallery) && (
               <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] divide-y divide-slate-100 dark:divide-white/[0.06] overflow-hidden">
                 {onOpenLeague && (
                   <MenuItem
@@ -642,6 +644,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                   />
                 )}
                 {onOpenStats && <MenuItem icon={<BarChart3 className="w-[18px] h-[18px]" />} label="Mes statistiques" onClick={onOpenStats} />}
+                {onOpenGallery && <MenuItem icon={<Images className="w-[18px] h-[18px]" />} label="Ma galerie" detail={<span className="text-xs font-semibold text-slate-600 dark:text-slate-400">Cadres, titres, fonds</span>} onClick={onOpenGallery} />}
                 {onOpenSubjectSettings && <MenuItem icon={<Settings2 className="w-[18px] h-[18px]" />} label="Réglages des matières" onClick={onOpenSubjectSettings} />}
               </div>
             )}
@@ -654,7 +657,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
               />
               <MenuItem
                 icon={<CreditCard className="w-[18px] h-[18px]" />}
-                label="Modèle de paiement"
+                label="Mon abonnement"
                 detail={<span className={`text-xs font-extrabold ${tierTone(planTier)}`}>{tierLabel(planTier)}</span>}
                 onClick={onOpenPlans}
               />
@@ -671,7 +674,6 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                 detail={<span className="text-xs font-bold text-slate-500 dark:text-slate-400">{friendsCount} {friendsCount === 1 ? 'ami' : 'amis'}</span>}
                 onClick={() => setScreen('privacy')}
               />
-              <MenuItem icon={<Settings className="w-[18px] h-[18px]" />} label="Paramètres" onClick={onOpenSettings} />
             </div>
           </>
         )}

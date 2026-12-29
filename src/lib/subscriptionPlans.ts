@@ -91,9 +91,9 @@ export const PLAN_DETAILS: Record<PlanTier, PlanDetails> = {
   plus: {
     id: 'plus',
     name: 'KONAN PLUS',
-    tagline: '5 000 F CFA / mois • 25 000 F CFA / semestre • Disponible bientôt',
+    tagline: '5 000 F CFA / mois • 25 000 F CFA / semestre • Paiement Wave ou Orange Money',
     priceLabel: '5 000 F',
-    periodLabel: 'CFA / mois (Disponible bientôt)',
+    periodLabel: 'CFA / mois',
     priceAmount: 5000,
     maxPdfImports: 3,
     maxConcurrentMethods: 1,
@@ -212,6 +212,12 @@ export const PRO_NO_COURSES_NOTICE =
 export const PRO_OUTSIDE_PROGRAM_NOTICE =
   'Les cours et les devoirs de KONAN suivent le programme de Côte d’Ivoire, pas celui de ton pays. '
   + 'Beaucoup de notions de maths et de physique-chimie sont les mêmes, mais pas toutes.';
+
+/**
+ * KONAN Famille : 4 places KONAN Plus, 10 000 F par mois (prix fixé par le fondateur, 2026-12-28).
+ * PAS en vente : le serveur ne connaît pas cette formule tant que le suivi des parents sur WhatsApp n'existe pas.
+ */
+export const FAMILY_PLAN = { monthly: 10_000, seats: 4 } as const;
 
 /** Formules affichées aux élèves. */
 export const VISIBLE_DISPLAY_PLANS: DisplayPlan[] = DISPLAY_PLANS.filter((p) => p.id !== 'plus' || PLUS_VISIBLE);

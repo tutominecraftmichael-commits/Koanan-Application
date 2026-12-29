@@ -43,6 +43,14 @@ import { meiosisExplainer } from './meiosis';
 import { actionPotentialExplainer } from './actionPotential';
 import { synapseExplainer } from './synapse';
 import { contractionExplainer } from './contraction';
+import { junctionExplainer } from './junction';
+import { flipFlopsExplainer } from './flipFlops';
+import { bodeExplainer } from './bode';
+import { carnotExplainer } from './carnot';
+import { encapsulationExplainer } from './encapsulation';
+import { marketExplainer } from './market';
+import { searchSortExplainer } from './searchSort';
+import { gradientExplainer } from './gradient';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const EXPLAINERS: ExplainerDef<any>[] = [
@@ -89,4 +97,12 @@ export const EXPLAINERS: ExplainerDef<any>[] = [
   actionPotentialExplainer,
   synapseExplainer,
   contractionExplainer,
+  junctionExplainer,
+  flipFlopsExplainer,
+  bodeExplainer,
+  carnotExplainer,
+  encapsulationExplainer,
+  marketExplainer,
+  searchSortExplainer,
+  gradientExplainer,
 ];

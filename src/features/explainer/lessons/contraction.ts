@@ -191,6 +191,7 @@ export const contractionExplainer: ExplainerDef<ContractionState> = {
     {
       id: 'a-toi',
       text: 'À toi ! Ajoute ou retire le Ca²⁺ et l’ATP, et regarde le sarcomère. Obtiens une **contraction**, puis un **relâchement**, puis la **rigidité** : retire l’ATP pendant une contraction.',
+      say: 'À toi ! Ajoute ou retire le calcium et l’a-té-pé, et regarde le sarcomère. Obtiens une contraction, puis un relâchement, puis la rigidité : retire l’a-té-pé pendant une contraction.',
       state: { mode: 'lab' },
       interactive: true,
     },

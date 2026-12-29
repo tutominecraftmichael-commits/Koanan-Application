@@ -970,7 +970,7 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               "Les opérateurs NAND ($\\uparrow$) et NOR ($\\downarrow$) sont dits universels (ou fonctionnellement complets) car tout circuit logique combinatoire ou séquentiel peut être câblé uniquement avec des portes NAND, ou uniquement avec des portes NOR. En technologie CMOS industrielle, les portes NAND et NOR sont d'ailleurs les portes physiques natives (4 transistors CMOS pour un NAND2 contre 6 transistors pour un ET2 qui est un NAND2 suivi d'un NON). Pour convertir une Somme de Produits (SDP) en schéma tout-NAND, on applique une double complémentation globale $\\overline{\\overline{F}}$ et on casse uniquement la barre inférieure par De Morgan.",
             formula: {
               name: 'Réalisation des fonctions de base en tout-NAND et en tout-NOR',
-              formula: '\\begin{aligned} &\\text{Tout-NAND : } \\bar{A} = \\overline{A\\cdot A},\\quad A\\cdot B = \\overline{(\\overline{A\\cdot B})\\cdot(\\overline{A\\cdot B})},\\quad A+B = \\overline{\\bar{A}\\cdot\\bar{B}} \\\\ &\\text{Tout-NOR : } \\bar{A} = \\overline{A+A},\\quad A+B = \\overline{(\\overline{A+B})+(\\overline{A+B})},\\quad A\\cdot B = \\overline{\\bar{A}+\\bar{B}} \\end{aligned}',
+              formula: '\\text{Tout-NAND : } \\bar{A} = \\overline{A\\cdot A} ; A\\cdot B = \\overline{(\\overline{A\\cdot B})\\cdot(\\overline{A\\cdot B})} ; A+B = \\overline{\\bar{A}\\cdot\\bar{B}} ; \\text{Tout-NOR : } \\bar{A} = \\overline{A+A} ; A+B = \\overline{(\\overline{A+B})+(\\overline{A+B})} ; A\\cdot B = \\overline{\\bar{A}+\\bar{B}}',
               note: 'Un XOR (A ⊕ B) nécessite au minimum 4 portes NAND à 2 entrées (ou 5 portes NOR à 2 entrées).',
             },
             keyRule:

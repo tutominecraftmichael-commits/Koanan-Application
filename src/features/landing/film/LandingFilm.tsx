@@ -523,7 +523,7 @@ const FinalCredits: React.FC<LandingFilmProps> = ({ onStart, onLogin }) => (
       Révise comme <span style={{ color: '#2563EB' }}>les meilleurs.</span>
     </h1>
     <p style={{ margin: '18px auto 0', maxWidth: 560, fontSize: 'clamp(1rem, 3.6vw, 1.2rem)', lineHeight: 1.55, color: '#475569', fontWeight: 500 }}>
-      Des cours complets, des exercices corrigés pas à pas et une semaine de révision faite pour ton rythme. Chaque jour, ta bougie t’attend.
+      Des cours complets, des exercices corrigés pas à pas et une semaine de révision faite pour ton rythme. Tes leçons marchent même sans Internet.
     </p>
     <div style={{ marginTop: 30, width: '100%', maxWidth: 380, display: 'flex', flexDirection: 'column', gap: 12 }}>
       <button type="button" onClick={onStart} className="kf-btn" style={{ height: 58, borderRadius: 18, border: 0, background: '#2563EB', color: '#fff', fontSize: 17, fontWeight: 800, boxShadow: '0 5px 0 #1E40AF', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10 }}>

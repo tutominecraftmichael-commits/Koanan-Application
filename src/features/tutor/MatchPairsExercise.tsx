@@ -10,7 +10,7 @@ import { MathRenderer } from '../../components/common/MathRenderer';
 import { soundFX } from '../../lib/audioEffects';
 import { buzz } from './lessonFxHooks';
 
-/** Mélange reproductible (même question = même ordre, y compris au rattrapage). */
+/** Mélange reproductible (même graine = même ordre ; la graine change quand la question revient). */
 function seededOrder(n: number, seed: string): number[] {
   let h = 0x811c9dc5;
   for (let i = 0; i < seed.length; i++) { h ^= seed.charCodeAt(i); h = Math.imul(h, 0x01000193); }
@@ -30,7 +30,7 @@ type Line = { key: string; d: string; kind: 'ok' | 'bad' };
 
 interface Props {
   pairs: MatchPair[];
-  /** Identifiant de la question : fixe l'ordre des deux colonnes. */
+  /** Identifiant de la question et numéro du passage : fixe l'ordre des deux colonnes. */
   seed: string;
   /** Après la vérification : plus aucune touche, toutes les paires restent reliées. */
   locked?: boolean;

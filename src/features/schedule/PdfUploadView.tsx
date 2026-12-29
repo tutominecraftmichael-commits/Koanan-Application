@@ -19,7 +19,6 @@ import {
   Key,
   Sliders,
   Sparkles,
-  Lock,
   ArrowRight,
   Plus,
   Minus,
@@ -29,7 +28,6 @@ import {
   Moon,
   Clock,
   ChevronDown,
-  BarChart2,
   BookOpen
 } from 'lucide-react';
 import type { 
@@ -37,8 +35,7 @@ import type {
   ClassSlot, 
   StudyPreferences, 
   StudySession,
-  Chronotype,
-  StudyPacing
+  Chronotype
 } from '../../types';
 import { Button } from '../../components/ui/Button';
 import { soundFX } from '../../lib/audioEffects';
@@ -58,14 +55,6 @@ import {
   setCustomGeminiApiKey
 } from '../../services/geminiExtractionService';
 import { buildStateFromExtractedSchedule } from '../../services/aiAcademicAnalyzer';
-import { 
-  PACING_STRATEGIES, 
-  getPacingStrategy,
-  isPacingAllowedForPlan,
-  recommendPacingStrategies,
-  type PacingRecommendation
-} from '../../lib/pacingStrategies';
-import { WaitlistModal } from '../../components/common/WaitlistModal';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import { GRADE_LEVELS } from '../../lib/curriculum/types';
 import type { StructuredTimetableResult } from '../../services/geminiExtractionService';
@@ -76,8 +65,6 @@ export interface PdfUploadViewProps {
   studentName: string;
   planTier?: 'free' | 'pro' | 'plus';
   pdfImportsCount?: number;
-  userEmail?: string;
-  userId?: string;
   initialAcademicLevel?: string;
   initialGradeLevel?: CurriculumGradeLevel;
   onApplyExtractedSchedule: (payload: {
@@ -87,15 +74,15 @@ export interface PdfUploadViewProps {
     studySessions: StudySession[];
   }) => void;
   onCancel?: () => void;
+  /** Ouvre la page des formules (Pro, Plus) */
   onViewPricing?: () => void;
-  onUpgradeToPro?: () => void;
 }
 
 const FORMAT_CONFIG: Record<ScheduleFormatType, { label: string; short: string; mobile: string; fileName: string; icon: React.ReactNode; placeholder: string; demoId: string }> = {
   lmd: {
     label: 'LMD (Université / Grandes Écoles)',
-    short: 'Système LMD',
-    mobile: 'LMD',
+    short: 'Université',
+    mobile: 'Université',
     fileName: 'Emploi_du_Temps_LMD.txt',
     icon: <GraduationCap className="w-4 h-4" />,
     demoId: 'pdf-lmd-entd2',
@@ -112,7 +99,7 @@ const FORMAT_CONFIG: Record<ScheduleFormatType, { label: string; short: string; 
   },
   scolaire: {
     label: 'Scolaire (Lycée)',
-    short: 'Lycée / Scolaire',
+    short: 'Lycée',
     mobile: 'Lycée',
     fileName: 'Emploi_du_Temps_Lycee.txt',
     icon: <School className="w-4 h-4" />,
@@ -138,14 +125,11 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
   studentName,
   planTier = 'free',
   pdfImportsCount = 0,
-  userEmail = '',
-  userId = '',
   initialAcademicLevel,
   initialGradeLevel,
   onApplyExtractedSchedule,
   onCancel,
   onViewPricing,
-  onUpgradeToPro,
 }) => {
   // Navigation entre les 2 étapes fluides
   const [currentStep, setCurrentStep] = useState<'upload' | 'customize'>('upload');
@@ -190,24 +174,15 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
   const [apiKeyConfigured, setApiKeyConfigured] = useState<boolean>(() => hasGeminiApiKey());
   const [showKeyModal, setShowKeyModal] = useState<boolean>(false);
   const [tempApiKey, setTempApiKey] = useState<string>('');
-  const [waitlistModalState, setWaitlistModalState] = useState<{
-    isOpen: boolean;
-    featureTitle: string;
-    featureDescription?: string;
-    requiredTier: 'pro' | 'plus';
-  }>({
-    isOpen: false,
-    featureTitle: '',
-    requiredTier: 'pro',
-  });
+  /** Classe déjà connue du compte : la liste des classes reste fermée tant que l'élève ne touche pas « Changer » */
+  const [showClasses, setShowClasses] = useState(!initialGradeLevel && !initialAcademicLevel);
+  /** Formule gratuite : les 3 imports sont utilisés → on le dit et on montre les formules */
+  const [importsUsed, setImportsUsed] = useState(false);
 
-  // Étape 2 : Personnalisation des Matières & Méthodes
+  // Étape 2 : matières et coefficients
   const [editableSubjects, setEditableSubjects] = useState<EditableSubject[]>([]);
   const [extractedSlots, setExtractedSlots] = useState<any[]>([]);
-  const [selectedPacings, setSelectedPacings] = useState<StudyPacing[]>(['pomodoro']);
   const [selectedChronotype, setSelectedChronotype] = useState<Chronotype>('evening');
-  const [proModalPacingNotice, setProModalPacingNotice] = useState<string | null>(null);
-  const [showFullDiagnostic, setShowFullDiagnostic] = useState<boolean>(false);
 
   // Hidden file inputs
   const pdfInputRef = useRef<HTMLInputElement>(null);
@@ -271,19 +246,6 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
     }
   };
 
-  // Recommandation IA contextuelle selon l'emploi du temps scanné et les matières actives (Audio 2)
-  const pacingRecommendation: PacingRecommendation = useMemo(() => {
-    const activeCount = editableSubjects.filter(s => s.enabled).length || 6;
-    return recommendPacingStrategies(
-      activeCount,
-      extractedSlots.map(s => ({
-        startTime: s.startTime,
-        endTime: s.endTime,
-        dayOfWeek: s.dayOfWeek
-      }))
-    );
-  }, [editableSubjects, extractedSlots]);
-
   // Enregistrer une clé API Gemini personnalisée
   const handleSaveCustomKey = () => {
     if (tempApiKey.trim()) {
@@ -319,7 +281,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
     // 1. Validation de sécurité & intégrité : taille maximale 15 Mo
     const MAX_FILE_SIZE = 15 * 1024 * 1024;
     if (file.size > MAX_FILE_SIZE) {
-      setError("Le fichier dépasse la taille maximale autorisée (15 Mo). Veuillez fournir un document PDF ou une image plus légère.");
+      setError("Ce fichier est trop lourd (15 Mo au maximum). Envoie un PDF ou une photo plus légère.");
       return;
     }
 
@@ -329,18 +291,13 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
     const isImage = file.type.startsWith('image/') || /\.(png|jpe?g|webp|heic|heif|bmp)$/i.test(fileNameLower);
 
     if (!isPdf && !isImage) {
-      setError("Format non pris en charge. Veuillez importer un document PDF ou une image (PNG, JPG, WEBP).");
+      setError("KONAN ne lit pas ce type de fichier. Envoie un PDF ou une photo (PNG, JPG, WEBP).");
       return;
     }
 
     // Barrière de niveau : Formule GRATUITE limitée à 3 générations/imports via PDF
     if (planTier === 'free' && (pdfImportsCount || 0) >= 3) {
-      setWaitlistModalState({
-        isOpen: true,
-        featureTitle: "Import & Numérisation illimités d'EDT PDF",
-        featureDescription: "Votre version Gratuite est limitée à 3 imports/générations d'emploi du temps. L'accès illimité arrive très bientôt avec le paiement simplifié par Wave et Orange Money.",
-        requiredTier: 'pro',
-      });
+      setImportsUsed(true);
       return;
     }
 
@@ -387,7 +344,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
     if (!hasGeminiApiKey()) {
       setError("Clé API Gemini non configurée et aucun créneau détecté localement. Cliquez sur 'Configurer la clé' ou collez votre emploi du temps ci-dessous.");
     } else {
-      setError("Aucun créneau n'a pu être extrait automatiquement de ce fichier. Vous pouvez coller ou saisir votre emploi du temps dans l'éditeur texte ci-dessous.");
+      setError("KONAN n’a trouvé aucun cours dans ce fichier. Essaie avec une photo plus nette, ou écris tes cours dans la case plus bas.");
     }
   };
 
@@ -430,7 +387,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
   // Passer à l'étape 2 de personnalisation
   const handleProceedToCustomization = () => {
     if (!scheduleText.trim()) {
-      setError("Veuillez importer un fichier ou saisir votre emploi du temps.");
+      setError("Envoie un fichier ou écris ton emploi du temps.");
       return;
     }
 
@@ -444,7 +401,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
       );
 
       if (!parsed.slots || parsed.slots.length === 0) {
-        setError("Aucun créneau de cours valide détecté. Vérifiez la syntaxe (ex: - 08:00 - 10:00 : Nom Matière).");
+        setError("Aucun cours trouvé. Écris chaque cours comme ceci : - 08:00 - 10:00 : Mathématiques");
         return;
       }
 
@@ -464,25 +421,10 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
 
       setEditableSubjects(subjectsMap);
 
-      // Présélection intelligente de la méthode recommandée unique selon l'emploi du temps
-      if (planTier !== 'free') {
-        const rec = recommendPacingStrategies(
-          subjectsMap.length,
-          harmonizedSlots.map(s => ({
-            startTime: s.startTime,
-            endTime: s.endTime,
-            dayOfWeek: s.dayOfWeek
-          }))
-        );
-        if (rec?.primaryId) {
-          setSelectedPacings([rec.primaryId]);
-        }
-      }
-
       setCurrentStep('customize');
     } catch (err: any) {
       console.error("[KONAN] Erreur parsing emploi du temps :", err);
-      setError("Erreur de lecture. Assurez-vous que chaque jour commence par 'JOUR: LUNDI' et chaque cours par '- HH:MM - HH:MM : Matière'.");
+      setError("KONAN n’arrive pas à lire ce texte. Commence chaque jour par « JOUR: LUNDI » et chaque cours par « - 08:00 - 10:00 : Matière ».");
     }
   };
 
@@ -519,46 +461,6 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
     }));
   };
 
-  // Sélection ou combinaison des techniques d'espacement (Audio 1 & Audio 2)
-  const handleSelectPacingStrategy = (pacingId: StudyPacing) => {
-    const isAllowed = isPacingAllowedForPlan(pacingId, planTier);
-    if (!isAllowed) {
-      // Méthode Pro (Feynman, Time Blocking) sur la formule Gratuite : on explique et on propose le Pro
-      const strat = PACING_STRATEGIES.find(p => p.id === pacingId);
-      setProModalPacingNotice(
-        pacingId === 'feynman'
-          ? `« ${strat?.title || 'Feynman'} » est une méthode KONAN PRO : tu expliques ta leçon à voix haute et KONAN te corrige (3 vocaux par jour). KONAN PRO est offert pendant le lancement. Avec la formule Gratuite, tu gardes Pomodoro, le Rappel actif et la Règle des 2 minutes.`
-          : `« ${strat?.title || 'Time Blocking'} » est une méthode KONAN PRO : de longs blocs en mode concentration, sans distraction. KONAN PRO est offert pendant le lancement. Avec la formule Gratuite, tu gardes Pomodoro, le Rappel actif et la Règle des 2 minutes.`,
-      );
-      return;
-    }
-
-    if (planTier === 'free') {
-      // Formule Gratuite : 1 seule méthode active
-      setSelectedPacings([pacingId]);
-      setProModalPacingNotice(null);
-      return;
-    }
-
-    // Formule PRO ou PLUS : combinaison possible de 1 à 3 méthodes simultanément
-    setSelectedPacings(prev => {
-      if (prev.includes(pacingId)) {
-        // Désélection si déjà présente (garder au minimum 1 méthode active)
-        if (prev.length > 1) {
-          return prev.filter(id => id !== pacingId);
-        }
-        return prev;
-      }
-      // Ajout si moins de 3 méthodes
-      if (prev.length < 3) {
-        return [...prev, pacingId];
-      }
-      // Si 3 méthodes déjà sélectionnées : remplacer la dernière
-      return [prev[0], prev[1], pacingId];
-    });
-    setProModalPacingNotice(null);
-  };
-
   // Calcul du libellé officiel de la classe ou filière
   const getAcademicTrackLabel = (): string => {
     if (selectedFormat === 'scolaire') {
@@ -576,7 +478,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
   const handleFinalSubmit = () => {
     const activeSubjects = editableSubjects.filter(s => s.enabled);
     if (activeSubjects.length === 0) {
-      setError("Veuillez conserver au moins une matière active pour générer votre planning.");
+      setError("Garde au moins une matière.");
       return;
     }
 
@@ -613,15 +515,16 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
           .filter((s): s is NonNullable<typeof s> => s !== null),
         totalWeeklyClassHours: Math.round(extractedSlots.length * 2),
         recommendedStudyHours: Math.round(activeSubjects.length * 3),
-        summaryNote: `Planning généré avec ${selectedPacings.length > 1 ? `${selectedPacings.length} méthodes combinées` : `méthode ${selectedPacings[0]}`}`,
+        summaryNote: 'Emploi du temps importé',
       };
 
       const finalPayload = buildStateFromExtractedSchedule(
         finalSchedule,
         studentName,
         selectedChronotype,
-        selectedPacings[0] || 'pomodoro',
-        selectedPacings,
+        // Plus de choix de méthode ici : même valeur que l'accueil, l'appli règle le rythme toute seule
+        'pomodoro',
+        ['pomodoro'],
         planTier
       );
 
@@ -631,7 +534,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
       onApplyExtractedSchedule(finalPayload);
     } catch (err: any) {
       console.error("[KONAN] Erreur génération finale :", err);
-      setError("Une erreur est survenue lors du calcul du planning d'étude. Veuillez vérifier vos données.");
+      setError("Ton emploi du temps n’a pas pu être enregistré. Vérifie tes cours et réessaie.");
     }
   };
 
@@ -698,50 +601,6 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
         </div>
       )}
 
-      {/* NOTICE BLOQUANTE TECHNIQUE PRO / PLUS POUR L'UTILISATEUR FREE */}
-      {proModalPacingNotice && (
-        <div className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white dark:bg-slate-900 border-2 border-sky-300 dark:border-sky-500/40 rounded-2xl max-w-md w-full p-5 sm:p-6 space-y-4 shadow-2xl">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <span className="px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-sky-500 text-white">
-                  PRO
-                </span>
-                <h3 className="text-sm font-black text-slate-900 dark:text-white">Méthode KONAN PRO</h3>
-              </div>
-              <button onClick={() => setProModalPacingNotice(null)} className="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white" aria-label="Fermer">
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-            <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-              {proModalPacingNotice}
-            </p>
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-2 pt-2 border-t border-slate-200 dark:border-slate-800">
-              <Button
-                variant="ghost"
-                size="sm"
-                onClick={() => setProModalPacingNotice(null)}
-                className="text-xs text-slate-600 dark:text-slate-300"
-              >
-                Garder Pomodoro (Gratuit)
-              </Button>
-              <Button 
-                variant="primary" 
-                size="sm" 
-                onClick={() => {
-                  setProModalPacingNotice(null);
-                  if (onUpgradeToPro) onUpgradeToPro();
-                  else if (onViewPricing) onViewPricing();
-                }}
-                className="text-xs font-bold"
-              >
-                Passer à KONAN PRO
-              </Button>
-            </div>
-          </div>
-        </div>
-      )}
-
       {/* TOP HEADER */}
       <div className="flex items-start sm:items-center justify-between gap-3 border-b border-white/10 pb-4 relative z-10">
         <div className="flex items-start sm:items-center gap-3 min-w-0 flex-1">
@@ -767,8 +626,8 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             <div className="flex flex-wrap items-center gap-2">
               <h1 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight leading-snug">
                 {currentStep === 'upload' 
-                  ? "Extraction & Catégorisation de l'EDT" 
-                  : "Configuration des Matières & Méthodes"}
+                  ? "Mon emploi du temps" 
+                  : "Mes matières"}
               </h1>
               <span className="bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-500/15 dark:text-sky-300 border dark:border-sky-400/30 px-2 py-0.5 rounded-full text-xs font-semibold whitespace-nowrap">
                 {currentStep === 'upload' ? 'Étape 1/2' : 'Étape 2/2'}
@@ -776,8 +635,8 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             </div>
             <p className="text-xs text-slate-400 mt-1 leading-relaxed">
               {currentStep === 'upload'
-                ? "Choisissez votre système d'étude (Université LMD ou Lycée) pour catégoriser l'extraction et la transformer en fichier texte structuré."
-                : "Ajustez les coefficients de vos matières et choisissez votre méthode d'étude."}
+                ? "Envoie une photo ou un PDF : KONAN lit tes cours."
+                : "Vérifie tes matières et leurs coefficients."}
             </p>
           </div>
         </div>
@@ -785,12 +644,24 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
         <button
           onClick={handleReset}
           className="text-xs text-slate-400 hover:text-white inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 transition-all cursor-pointer active:scale-95 shrink-0 whitespace-nowrap mt-1 sm:mt-0"
-          title="Réinitialiser"
+          title="Tout effacer et recommencer"
         >
-          <span>Réinitialiser</span>
+          <span>Effacer</span>
           <RotateCcw className="w-3.5 h-3.5 text-slate-400 transition-transform hover:-rotate-180" />
         </button>
       </div>
+
+      {importsUsed && (
+        <div className="rounded-2xl border border-blue-200 bg-blue-50 p-4 dark:border-blue-400/25 dark:bg-blue-500/10" role="alert">
+          <p className="m-0 text-[15px] font-bold text-slate-900 dark:text-white">Tes 3 imports gratuits sont utilisés.</p>
+          <p className="m-0 mt-1 text-[13.5px] leading-snug text-slate-700 dark:text-slate-300">
+            Tu peux encore écrire ou coller ton emploi du temps dans la case plus bas : c’est gratuit. Avec KONAN Pro, les imports sont illimités.
+          </p>
+          {onViewPricing && (
+            <button type="button" onClick={onViewPricing} className="k-btn mt-3 !min-h-[46px] !text-[15px]">Voir les formules</button>
+          )}
+        </div>
+      )}
 
       {/* ERROR ALERT */}
       {error && (
@@ -832,10 +703,19 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             </div>
           )}
 
+          {!showClasses && (
+            <div className="flex items-center gap-3 rounded-2xl border border-slate-200 k-keep-white bg-white px-4 py-3 dark:border-white/10 dark:bg-slate-900">
+              <GraduationCap className="h-5 w-5 shrink-0 text-blue-700 dark:text-blue-300" />
+              <p className="m-0 min-w-0 flex-1 text-[15px] font-bold leading-snug text-slate-900 dark:text-white">{getAcademicTrackLabel()}</p>
+              <button type="button" onClick={() => setShowClasses(true)} className="min-h-11 shrink-0 cursor-pointer px-1 text-[14.5px] font-bold text-blue-700 dark:text-blue-300">Changer</button>
+            </div>
+          )}
+
           {/* SECTION: NIVEAU D'ÉTUDE */}
+          {showClasses && <>
           <div className="space-y-2">
             <label className="text-xs font-semibold text-slate-300">
-              Catégorie académique (définit la structure du fichier texte extrait)
+              Tu es au lycée ou à l’université ?
             </label>
             <div className="grid grid-cols-2 gap-1.5 sm:gap-2 p-1 rounded-xl bg-slate-900/80 border border-slate-800">
               {VISIBLE_FORMATS.map((fmt) => {
@@ -872,14 +752,14 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                   <GraduationCap className="w-4 h-4 text-sky-700 shrink-0 dark:text-sky-300" />
                   <span>
                     {selectedFormat === 'scolaire'
-                      ? 'Classe officielle (programme national)'
-                      : 'Niveau & Filière universitaire (LMD)'}
+                      ? 'Ta classe'
+                      : 'Ta filière et ton niveau'}
                   </span>
                 </h3>
                 <p className="text-[11px] text-slate-400 mt-0.5">
                   {selectedFormat === 'scolaire'
-                    ? 'Sélectionnez votre classe exacte. Les cours et devoirs sont strictement isolés (ex: les cours de Terminale D sont réservés à la Terminale D et jamais mélangés).'
-                    : 'Précisez votre niveau et établissement pour structurer votre planning d’étude.'}
+                    ? 'Choisis ta classe exacte : tu recevras seulement ses cours.'
+                    : 'Choisis ta filière et ton niveau.'}
                 </p>
               </div>
               <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-md bg-sky-400/20 text-sky-300 border border-sky-400/30 shrink-0 self-start sm:self-auto">
@@ -896,7 +776,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                 <div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400 flex items-center gap-1.5 mb-2">
                     <Sparkles className="w-3.5 h-3.5 text-sky-700 dark:text-sky-400" />
-                    <span>Lycée — Séries Scientifiques (Maths, PC, SVT)</span>
+                    <span>Séries scientifiques</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
                     {[
@@ -945,7 +825,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                 <div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 flex items-center gap-1.5 mb-2">
                     <BookOpen className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
-                    <span>Lycée — Séries Littéraires (Distinction A1 & A2)</span>
+                    <span>Séries littéraires</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
                     {[
@@ -996,7 +876,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             {selectedFormat === 'lmd' && (
               <div className="space-y-3">
                 <label className="text-[11px] font-bold uppercase tracking-wider text-sky-700 block dark:text-sky-300">
-                  Choisis ta filière LMD et ton niveau (prédéfinis) :
+                  Filières disponibles
                 </label>
                 <div className="space-y-2.5">
                   {LMD_TRACKS.map((track) => (
@@ -1049,10 +929,12 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             )}
           </div>
 
+          </>}
+
           {/* SECTION: SOURCE DU DOCUMENT */}
           <div className="space-y-3">
             <label className="text-xs font-semibold text-slate-300">
-              Source du document
+              Envoie ton emploi du temps
             </label>
             
             <div 
@@ -1097,7 +979,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                   <Camera className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
-                  <span className="text-xs font-bold text-slate-900 dark:text-white block">Prendre Photo</span>
+                  <span className="text-xs font-bold text-slate-900 dark:text-white block">Prendre une photo</span>
                   <span className="text-[11px] text-slate-500 dark:text-slate-400 block truncate">Appareil photo</span>
                 </div>
               </button>
@@ -1113,7 +995,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                   <ImageIcon className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
-                  <span className="text-xs font-bold text-slate-900 dark:text-white block">Galerie Photo</span>
+                  <span className="text-xs font-bold text-slate-900 dark:text-white block">Mes photos</span>
                   <span className="text-[11px] text-slate-500 dark:text-slate-400 block truncate">PNG, JPG, WEBP</span>
                 </div>
               </button>
@@ -1130,7 +1012,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                 {isAnalyzing ? (
                   <div className="flex items-center gap-2 text-sky-700 text-xs font-semibold shrink-0 dark:text-sky-300">
                     <Loader2 className="w-4 h-4 animate-spin" />
-                    <span>Extraction & Catégorisation ({FORMAT_CONFIG[selectedFormat].short})...{selectedFormat === 'lmd' ? ' Lecture minutieuse : en général moins d’une minute' : ''}</span>
+                    <span>KONAN lit ton document…{selectedFormat === 'lmd' ? ' En général, moins d’une minute.' : ''}</span>
                   </div>
                 ) : (
                   <button
@@ -1148,7 +1030,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
 
           {/* EXEMPLES PRÉDÉFINIS */}
           <div className="flex items-center gap-2 flex-wrap text-xs text-slate-400">
-            <span className="text-[11px] font-medium text-slate-500">Exemples certifiés :</span>
+            <span className="text-[11px] font-medium text-slate-500">Voir un exemple :</span>
             <button
               type="button"
               onClick={() => handleLoadDemo('pdf-lmd-entd2', 'lmd')}
@@ -1169,7 +1051,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
           <div className="space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <label className="text-xs font-semibold text-slate-300 flex items-center gap-2">
-                <span>Fichier texte extrait ({FORMAT_CONFIG[selectedFormat].fileName})</span>
+                <span>Tes cours (tu peux corriger ici)</span>
                 {detectedSlotsCount > 0 && (
                   <span className="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-[10px] font-bold">
                      {detectedSlotsCount} cours détecté{detectedSlotsCount > 1 ? 's' : ''}
@@ -1231,14 +1113,14 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
               rightIcon={<ArrowRight className="w-4 h-4 ml-1 transition-transform duration-300 group-hover:translate-x-1.5 group-active:translate-x-2" />}
               className="group w-full py-3.5 text-sm font-bold bg-sky-400 hover:bg-sky-300 text-slate-950 rounded-xl shadow-lg shadow-sky-400/25 cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed transition-all duration-200 active:scale-[0.98] hover:shadow-sky-400/40"
             >
-              <span>Continuer : Configurer les coefficients & méthodes ({detectedSlotsCount} cours)</span>
+              <span>Continuer ({detectedSlotsCount} cours trouvés)</span>
             </Button>
           </div>
         </div>
       )}
 
       {/* =========================================================================
-          ÉTAPE 2 : PERSONNALISATION DES COEFFICIENTS & MÉTHODES D'ESPACEMENT
+          ÉTAPE 2 : MATIÈRES ET COEFFICIENTS
           ========================================================================= */}
       {currentStep === 'customize' && (
         <div className="space-y-6 sm:space-y-8 animate-in fade-in duration-300">
@@ -1248,14 +1130,14 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             <div className="flex items-center justify-between gap-2">
               <h2 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <Sliders className="w-4 h-4 text-sky-700 dark:text-sky-400 shrink-0" />
-                <span>1. Coefficients & Notes Cibles de vos Matières</span>
+                <span>Tes matières</span>
               </h2>
               <span className="text-xs font-mono font-bold text-sky-700 dark:text-sky-400 shrink-0">
-                {editableSubjects.filter(s => s.enabled).length} / {editableSubjects.length} actives
+                {editableSubjects.filter(s => s.enabled).length} / {editableSubjects.length} gardées
               </span>
             </div>
             <p className="text-[13px] text-slate-600 dark:text-slate-400 leading-[1.4]">
-              Ajustez le coefficient de chaque matière : plus le coefficient est élevé, plus l'algorithme lui réserve des créneaux de travail.
+              Mets le bon coefficient : une matière à gros coefficient revient plus souvent dans tes révisions.
             </p>
 
             <div className="space-y-3">
@@ -1290,263 +1172,46 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                     />
                   </div>
 
-                  {/* Ligne inférieure de contrôles : Cible à gauche + Widget Coefficient à droite */}
-                  <div className="flex justify-between items-center bg-slate-50 dark:bg-black/20 p-2 sm:p-2.5 rounded-lg border border-slate-200 dark:border-white/5 gap-2">
-
-                    {/* Sélecteur Note Cible avec petite flèche ▾ */}
-                    <div className="relative flex items-center">
-                      <span className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 font-medium mr-1.5 whitespace-nowrap">Cible :</span>
-                      <div className="relative flex items-center">
+                  {/* Note visée à gauche, coefficient à droite */}
+                  <div className="flex flex-wrap items-end justify-between gap-x-3 gap-y-2.5">
+                    <label className="block">
+                      <span className="mb-1 block text-[13px] font-semibold text-slate-600 dark:text-slate-400">Note visée</span>
+                      <span className="relative inline-flex items-center">
                         <select
                           value={subject.targetGrade}
                           onChange={(e) => handleUpdateTargetGrade(subject.id, Number(e.target.value))}
-                          className="appearance-none bg-white hover:bg-slate-100 border border-slate-300 dark:bg-white/5 dark:hover:bg-white/10 dark:border-white/10 rounded-md px-2.5 py-1 pr-6 text-xs font-semibold text-slate-900 dark:text-white focus:outline-none focus:border-sky-400 cursor-pointer transition-colors"
+                          className="h-10 cursor-pointer appearance-none rounded-xl border border-slate-300 k-keep-white bg-white pl-3 pr-8 text-[15px] font-bold text-slate-900 focus:border-blue-500 focus:outline-none dark:border-white/15 dark:bg-slate-900 dark:text-white"
                         >
-                          <option value={10} className="bg-white text-slate-900 dark:bg-[#0B0F19] dark:text-white">10/20 (Validation)</option>
-                          <option value={12} className="bg-white text-slate-900 dark:bg-[#0B0F19] dark:text-white">12/20 (Assez Bien)</option>
-                          <option value={14} className="bg-white text-slate-900 dark:bg-[#0B0F19] dark:text-white">14/20 (Bien)</option>
-                          <option value={16} className="bg-white text-slate-900 dark:bg-[#0B0F19] dark:text-white">16/20 (Très Bien)</option>
-                          <option value={18} className="bg-white text-slate-900 dark:bg-[#0B0F19] dark:text-white">18/20 (Major)</option>
+                          {[10, 12, 14, 16, 18].map((n) => <option key={n} value={n}>{n}/20</option>)}
                         </select>
-                        <ChevronDown className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400 pointer-events-none absolute right-1.5" />
+                        <ChevronDown className="pointer-events-none absolute right-2.5 h-4 w-4 text-slate-500 dark:text-slate-400" />
+                      </span>
+                    </label>
+                    <div>
+                      <span className="mb-1 block text-[13px] font-semibold text-slate-600 dark:text-slate-400">Coefficient</span>
+                      <div className="flex items-center gap-1">
+                        <button type="button" onClick={() => handleUpdateCoeff(subject.id, -1)} disabled={subject.coefficient <= 1} aria-label={`Diminuer le coefficient : ${subject.name}`}
+                          className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-slate-300 k-keep-white bg-white text-slate-800 disabled:cursor-not-allowed disabled:opacity-40 dark:border-white/15 dark:bg-slate-900 dark:text-slate-200">
+                          <Minus className="h-4 w-4" />
+                        </button>
+                        <span className="w-9 text-center text-[17px] font-bold tabular-nums text-slate-900 dark:text-white">{subject.coefficient}</span>
+                        <button type="button" onClick={() => handleUpdateCoeff(subject.id, 1)} disabled={subject.coefficient >= 10} aria-label={`Augmenter le coefficient : ${subject.name}`}
+                          className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-slate-300 k-keep-white bg-white text-slate-800 disabled:cursor-not-allowed disabled:opacity-40 dark:border-white/15 dark:bg-slate-900 dark:text-slate-200">
+                          <Plus className="h-4 w-4" />
+                        </button>
                       </div>
                     </div>
-
-                    {/* Widget Coefficient : [-] COEFF X [+] */}
-                    <div className="flex items-center gap-1.5 shrink-0">
-                      <button
-                        type="button"
-                        onClick={() => handleUpdateCoeff(subject.id, -1)}
-                        disabled={subject.coefficient <= 1}
-                        className="w-7 h-7 rounded-md bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 hover:text-slate-900 dark:bg-white/5 dark:hover:bg-white/10 dark:border-white/10 dark:text-slate-300 dark:hover:text-white disabled:opacity-30 disabled:cursor-not-allowed flex items-center justify-center transition-colors cursor-pointer shrink-0"
-                        title="Diminuer coefficient"
-                      >
-                        <Minus className="w-3.5 h-3.5" />
-                      </button>
-                      <div className="px-1 text-center min-w-[50px]">
-                        <span className="text-[9px] text-slate-500 dark:text-slate-400 block font-mono leading-none">COEFF</span>
-                        <span className="text-xs font-bold text-sky-700 dark:text-sky-400 leading-tight">{subject.coefficient}</span>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => handleUpdateCoeff(subject.id, 1)}
-                        disabled={subject.coefficient >= 10}
-                        className="w-7 h-7 rounded-md bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 hover:text-slate-900 dark:bg-white/5 dark:hover:bg-white/10 dark:border-white/10 dark:text-slate-300 dark:hover:text-white disabled:opacity-30 disabled:cursor-not-allowed flex items-center justify-center transition-colors cursor-pointer shrink-0"
-                        title="Augmenter coefficient"
-                      >
-                        <Plus className="w-3.5 h-3.5" />
-                      </button>
-                    </div>
-
                   </div>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* 2. CHOIX DE LA MÉTHODE D'ESPACEMENT & RECOMMANDATION IA */}
-          <div className="space-y-3 pt-2">
-            <div>
-              <div className="flex items-center justify-between gap-2">
-                <h2 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-amber-500 dark:text-amber-400 shrink-0" />
-                  <span>2. Technique d’Espacement & Méthode de Révision</span>
-                </h2>
-                <span className="text-[11px] font-semibold text-slate-600 dark:text-slate-400 shrink-0">
-                  Formule active : <strong className={planTier === 'pro' ? 'text-amber-600 dark:text-amber-500' : planTier === 'plus' ? 'text-sky-700 dark:text-sky-400' : 'text-slate-700 dark:text-slate-300'}>{planTier.toUpperCase()}</strong>
-                </span>
-              </div>
-              {planTier !== 'free' ? (
-                <div className="flex flex-wrap items-center justify-between gap-2 mt-1">
-                  <p className="text-[11px] text-slate-600 dark:text-slate-400">
-                    La méthode recommandée ci-dessous est calibrée sur votre emploi du temps. Vous pouvez aussi combiner librement jusqu'à 3 techniques.
-                  </p>
-                  <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-800 border-sky-200 dark:bg-sky-500/10 dark:text-sky-300 border dark:border-sky-500/30 flex items-center gap-1">
-                    <Sparkles className="w-3 h-3 text-sky-700 dark:text-sky-400" />
-                    {selectedPacings.length}/3 méthode{selectedPacings.length > 1 ? 's' : ''} sélectionnée{selectedPacings.length > 1 ? 's' : ''}
-                  </span>
-                </div>
-              ) : (
-                <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-                  Choisissez comment KONAN cadence vos séances d'étude en dehors de vos cours.
-                </p>
-              )}
-            </div>
-
-            {/* BANNIÈRE DE RECOMMANDATION CONTEXTUELLE */}
-            {planTier !== 'free' ? (
-              <div className="rounded-2xl bg-sky-50/80 border border-sky-200 dark:bg-[#0F172A] dark:border-sky-400/25 p-4 sm:p-5 shadow-sm dark:shadow-lg dark:shadow-slate-950/40 space-y-3">
-                {(() => {
-                  const targetPacings = pacingRecommendation.recommendedIds && pacingRecommendation.recommendedIds.length > 0
-                    ? pacingRecommendation.recommendedIds
-                    : [pacingRecommendation.primaryId];
-                  const isRecActive = selectedPacings.length === targetPacings.length &&
-                    targetPacings.every(id => selectedPacings.includes(id));
-                  return (
-                    <div className="space-y-3">
-                      <div className="flex items-start gap-3 min-w-0">
-                        <div className="p-2 rounded-xl bg-sky-100 text-sky-700 border border-sky-200 dark:bg-sky-500/15 dark:text-sky-300 dark:border-sky-400/30 shrink-0 mt-0.5">
-                          <BarChart2 className="w-4 h-4 text-sky-700 dark:text-sky-300" />
-                        </div>
-                        <div className="min-w-0 flex-1 space-y-1.5">
-                          <div className="flex flex-wrap items-center gap-1.5">
-                            <span className="text-xs font-black uppercase tracking-wider text-sky-800 dark:text-sky-400">
-                              RECOMMANDATION KONAN
-                            </span>
-                            {targetPacings.map(id => (
-                              <span key={id} className="text-[10px] px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-500/15 dark:text-sky-300 font-bold border dark:border-sky-400/30">
-                                {getPacingStrategy(id).title.replace('La Technique de ', '').replace('La Technique ', '').replace("L'", '')}
-                              </span>
-                            ))}
-                            <span className="text-[10px] px-2 py-0.5 rounded-full bg-white text-slate-700 border-slate-200 dark:bg-slate-800/90 dark:text-slate-300 border dark:border-slate-700">
-                              {pacingRecommendation.contextTag}
-                            </span>
-                          </div>
-
-                          <div className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-                            <span className="font-semibold text-slate-900 dark:text-white flex items-center gap-1.5 mb-1">
-                              <span>Diagnostic de votre emploi du temps</span>
-                            </span>
-                            <p className={`${showFullDiagnostic ? '' : 'line-clamp-3'} whitespace-pre-line text-slate-700 dark:text-slate-300`}>
-                              {pacingRecommendation.rationale}
-                            </p>
-                            <button
-                              type="button"
-                              onClick={() => setShowFullDiagnostic(!showFullDiagnostic)}
-                              className="text-xs font-bold text-sky-700 hover:text-sky-900 dark:text-sky-400 dark:hover:text-sky-300 mt-1 inline-flex items-center gap-1 cursor-pointer transition-colors"
-                            >
-                              {showFullDiagnostic ? 'Voir moins ▴' : 'Voir plus ▾'}
-                            </button>
-                          </div>
-                        </div>
-                      </div>
-
-                      {isRecActive ? (
-                        <div className="w-full py-2.5 px-4 rounded-xl bg-emerald-50 border-emerald-300 text-emerald-800 dark:bg-emerald-500/20 border dark:border-emerald-500/40 dark:text-emerald-300 text-xs font-bold flex items-center justify-center gap-2">
-                          <Check className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                          <span> Recommandation active</span>
-                        </div>
-                      ) : (
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setSelectedPacings(targetPacings);
-                          }}
-                          className="bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white py-3 px-6 rounded-xl font-bold w-full transition shadow-md shadow-sky-500/20 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
-                        >
-                          <Check className="w-4 h-4" />
-                          <span>Appliquer la recommandation</span>
-                        </button>
-                      )}
-                    </div>
-                  );
-                })()}
-              </div>
-            ) : (
-              <div className="p-3.5 rounded-xl bg-slate-100 border-slate-200 text-slate-700 dark:bg-slate-900/70 border dark:border-slate-800 dark:text-slate-400 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <Sparkles className="w-4 h-4 text-amber-500 dark:text-amber-400 shrink-0" />
-                  <span>
-                    Les recommandations personnalisées selon la charge horaire de vos cours sont réservées à <strong>KONAN PRO</strong>.
-                  </span>
-                </div>
-                {onViewPricing && (
-                  <button
-                    type="button"
-                    onClick={onViewPricing}
-                    className="text-[11px] font-black uppercase tracking-wider px-3 py-1.5 rounded-lg bg-amber-100 text-amber-800 border-amber-300 dark:bg-amber-500/20 dark:text-amber-300 border dark:border-amber-500/40 shrink-0 cursor-pointer hover:bg-amber-200 dark:hover:bg-amber-500/30 transition-colors text-center"
-                  >
-                    ⭐ Découvrir KONAN PRO
-                  </button>
-                )}
-              </div>
-            )}
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {PACING_STRATEGIES.map((strategy) => {
-                const isSelected = selectedPacings.includes(strategy.id);
-                const isAllowed = isPacingAllowedForPlan(strategy.id, planTier);
-                const isPrimaryRec = planTier !== 'free' && pacingRecommendation.primaryId === strategy.id;
-                const isRecommended = planTier !== 'free' && pacingRecommendation.recommendedIds.includes(strategy.id);
-
-                return (
-                  <div
-                    key={strategy.id}
-                    onClick={() => handleSelectPacingStrategy(strategy.id)}
-                    className={`group p-4 rounded-xl border transition-all duration-200 cursor-pointer relative active:scale-[0.99] ${
-                      isSelected
-                        ? 'bg-sky-50 border-sky-400 dark:bg-[#131B2E]/80 dark:border-sky-400 shadow-md dark:shadow-slate-950/50 ring-1 ring-sky-400/40'
-                        : isPrimaryRec
-                        ? 'bg-white border-sky-400 hover:border-sky-500 dark:bg-[#131B2E]/50 dark:border-sky-500/40'
-                        : isAllowed
-                        ? 'bg-white border-slate-200 hover:border-slate-300 dark:bg-[#131B2E]/40 dark:border-white/5 dark:hover:border-white/10 dark:hover:bg-[#131B2E]/60'
-                        : 'bg-slate-50 border-slate-200 dark:bg-black/20 dark:border-white/5 opacity-70'
-                    }`}
-                  >
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="min-w-0 flex-1">
-                        <h3 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-tight">
-                          {strategy.title}
-                        </h3>
-                        <p className="text-[11px] text-slate-600 dark:text-slate-400 font-medium mt-0.5">
-                          {strategy.tagline}
-                        </p>
-                      </div>
-
-                      {/* Badges */}
-                      <div className="flex flex-wrap items-center justify-end gap-1 shrink-0">
-                        {isPrimaryRec && (
-                          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-500/15 dark:text-sky-300 border dark:border-sky-400/30">
-                             Recommandé
-                          </span>
-                        )}
-                        {isRecommended && !isPrimaryRec && (
-                          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sky-50 text-sky-800 border-sky-200 dark:bg-sky-500/10 dark:text-sky-300 border dark:border-sky-500/30">
-                            Alternatif
-                          </span>
-                        )}
-                        {isAllowed ? (
-                          <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0 ${
-                            isSelected
-                              ? 'bg-sky-500 text-white shadow-xs'
-                              : 'bg-slate-100 border border-slate-200 text-slate-700 dark:bg-white/5 dark:border-white/10 dark:text-slate-300 dark:hover:text-white'
-                          }`}>
-                            {isSelected 
-                              ? (planTier !== 'free' && selectedPacings.length > 1 ? ` Méthode ${selectedPacings.indexOf(strategy.id) + 1}/3` : ' Sélectionnée')
-                              : (planTier !== 'free' ? '+ Combiner' : 'Inclus')}
-                          </span>
-                        ) : (
-                          <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-sky-100 text-sky-700 border border-sky-300 dark:bg-sky-500/20 dark:text-sky-300 dark:border-sky-500/40 flex items-center gap-1 shrink-0">
-                            <Lock className="w-3 h-3" />
-                            PRO
-                          </span>
-                        )}
-                      </div>
-                    </div>
-
-                    <p className="text-xs text-slate-700 dark:text-slate-300 mt-2 leading-relaxed">
-                      {strategy.explanation}
-                    </p>
-
-                    <div className="mt-2.5 pt-2 border-t border-slate-200 dark:border-white/5 flex items-center justify-between text-[11px] text-slate-600 dark:text-slate-400">
-                      <span className="font-mono text-slate-700 dark:text-slate-300">{strategy.badge}</span>
-                      {!isAllowed && (
-                        <span className="text-sky-700 dark:text-sky-300 text-[10px] font-bold">
-                          Réservé à KONAN PRO
-                        </span>
-                      )}
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* 3. MOMENT PRÉFÉRÉ D'ÉTUDE (CHRONOTYPE) */}
+          {/* 2. MOMENT PRÉFÉRÉ (CHRONOTYPE) */}
           <div className="space-y-2.5 pt-2">
             <label className="text-xs font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-sky-700 dark:text-sky-400" />
-              <span>Moment de la journée le plus productif pour vous</span>
+              <span>Quand préfères-tu réviser ?</span>
             </label>
             <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
               {[
@@ -1601,7 +1266,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             </div>
           </div>
 
-          {/* 4. APPELS À L'ACTION DU BAS */}
+          {/* 3. BOUTONS DU BAS */}
           <div className="pt-6 pb-28 sm:pb-32 flex flex-col items-center gap-3">
             <button
               type="button"
@@ -1609,10 +1274,10 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                 soundFX.playSuccessChime();
                 handleFinalSubmit();
               }}
-              className="w-full py-4 px-6 text-sm sm:text-base font-bold text-white rounded-2xl cursor-pointer bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 shadow-xl shadow-sky-500/25 hover:shadow-sky-500/35 flex items-center justify-center gap-3 transition-all duration-300 active:scale-[0.98]"
+              className="k-btn"
             >
               <Calendar className="w-5 h-5 text-white shrink-0" />
-              <span>Générer mon planning d'étude avec ces paramètres ({editableSubjects.filter(s => s.enabled).length} matières) </span>
+              <span>Enregistrer mon emploi du temps</span>
             </button>
 
             <button
@@ -1630,17 +1295,6 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
 
         </div>
       )}
-
-      {/* Modale Waitlist d'accès verrouillé (Wave & Orange Money) */}
-      <WaitlistModal
-        isOpen={waitlistModalState.isOpen}
-        onClose={() => setWaitlistModalState(prev => ({ ...prev, isOpen: false }))}
-        featureTitle={waitlistModalState.featureTitle}
-        featureDescription={waitlistModalState.featureDescription}
-        requiredTier={waitlistModalState.requiredTier}
-        userEmail={userEmail}
-        userId={userId}
-      />
 
     </div>
   );
