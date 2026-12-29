@@ -485,7 +485,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
               if (!place) return;
               if (openUpTo(userId, grade, card, place)) refresh();
               const data = readRdv(userId);
-              writeRdv(userId, { places: { ...data.places, [placeKey(card.key, place.volet)]: { chapterId: place.chapterId, pointId: place.pointId, ymd: today } } });
+              writeRdv(userId, { places: { ...data.places, [placeKey(card.key, place.volet)]: { chapterId: place.chapterId, pointId: place.pointId, ymd: today, at: timestamp() } } });
               setTask(placeTask(task, place));
             }}
             className="k-btn"
