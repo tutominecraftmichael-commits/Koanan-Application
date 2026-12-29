@@ -107,7 +107,7 @@ export const actionPotentialExplainer: ExplainerDef<ActionPotentialState> = {
     {
       id: 'repolarisation',
       text: '**CD** : la **repolarisation**. Les canaux à Na⁺ se **ferment** ; les canaux à **K⁺ voltage dépendants** s’ouvrent : les ions K⁺ **sortent** progressivement. L’intérieur redevient **négatif**.',
-      say: 'Puis la repolarisation. Les canaux à sodium se ferment ; les canaux à potassium voltage dépendants s’ouvrent : les ions potassium sortent progressivement. L’intérieur redevient négatif.',
+      say: 'Puis la repolarisation. Les canaux à sodium se ferment ; les canaux à potassium voltage dépendants s’ouvrent : les ions potassium sortent progressivement. L’intérieur est de nouveau négatif.',
       state: { mode: 'curve', phase: 'CD', card: 'CD' },
       minMs: 11000,
     },

@@ -145,7 +145,7 @@ export const searchSortExplainer: ExplainerDef<SearchSortState> = {
     {
       id: 'orders',
       text: 'Attention au coût. Ces trois tris ont deux boucles l’une dans l’autre : au pire, environ **N × N** opérations. Taille multipliée par 10, temps multiplié par **100**. Pour les gros volumes, on utilise des tris plus malins, comme le tri fusion.',
-      say: 'Attention au coût. Ces trois tris ont deux boucles l’une dans l’autre : au pire, environ ène fois ène opérations. Taille multipliée par dix, temps multiplié par cent. Pour les gros volumes, on utilise des tris plus malins, comme le tri fusion.',
+      say: 'Attention au coût. Ces trois tris ont deux boucles l’une dans l’autre : au pire, il faut environ ène fois ène opérations. Si la taille est multipliée par dix, le temps est multiplié par cent. Pour les gros volumes, on utilise des tris plus malins, comme le tri fusion.',
       state: { mode: 'orders', card: 'orders' },
       minMs: 14000,
     },

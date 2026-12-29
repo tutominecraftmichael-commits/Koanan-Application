@@ -44,7 +44,7 @@ export const carnotExplainer: ExplainerDef<CarnotState> = {
     {
       id: 'etape-1',
       text: 'En 1824, Sadi Carnot imagine le cycle parfait, en **quatre étapes**. Première étape : le gaz touche la source chaude et pousse le piston. Il reçoit de la chaleur, sa température reste T₁ : c’est une **détente isotherme**.',
-      say: 'En mille huit cent vingt-quatre, Sadi Carnot imagine le cycle parfait, en quatre étapes. Première étape : le gaz touche la source chaude et pousse le piston. Il reçoit de la chaleur, sa température reste la même : c’est une détente isotherme.',
+      say: 'En mille huit cent vingt-quatre, Sadi Carnot imagine le cycle parfait, en quatre étapes. Première étape : le gaz touche la source chaude et pousse le piston. Il reçoit de la chaleur, sa température reste la même : c’est une détente iso-terme.',
       state: { mode: 'cycle', step: 1, card: 'e1' },
       minMs: 14000,
     },
@@ -142,7 +142,7 @@ export const carnotExplainer: ExplainerDef<CarnotState> = {
     {
       id: 'frigo',
       text: 'Tournons la machine à l’envers : on **paie du travail** pour prendre de la chaleur au froid. C’est le **réfrigérateur**. Ici, 100 J de travail retirent 650 J : efficacité **6,5**. Elle peut dépasser 1, car on déplace la chaleur, on ne la crée pas.',
-      say: 'Tournons la machine à l’envers : on paie du travail pour prendre de la chaleur au froid. C’est le réfrigérateur. Ici, cent joules de travail retirent six cent cinquante joules : une efficacité de six et demi. Elle peut dépasser un, car on déplace la chaleur, on ne la crée pas.',
+      say: 'Tournons la machine à l’envers : on paie du travail pour prendre de la chaleur au froid. C’est le réfrigérateur. Ici, cent joules de travail retirent six cent cinquante joules : une efficacité de six et demi. Elle peut dépasser un, car on déplace la chaleur, on ne la fabrique pas.',
       state: { mode: 'machine', kind: 'frigo', card: 'frigo' },
       minMs: 14000,
     },

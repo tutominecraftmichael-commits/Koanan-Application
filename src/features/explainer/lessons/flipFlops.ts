@@ -43,7 +43,7 @@ export const flipFlopsExplainer: ExplainerDef<FlipFlopState> = {
     {
       id: 'reset',
       text: 'Pour effacer, on envoie 1 sur **R**, comme « Reset ». La porte du haut tombe à 0 : **Q = 0**. Et quand R revient à 0, Q reste à 0. S met à 1, R remet à 0, et les deux au repos : le verrou **garde**.',
-      say: 'Pour effacer, on envoie un sur ère, comme reset. La porte du haut tombe à zéro : ku vaut zéro. Et quand ère revient à zéro, ku reste à zéro. Esse met à un, ère remet à zéro, et les deux au repos : le verrou garde.',
+      say: 'Pour effacer, on envoie un sur ère, comme risète. La porte du haut tombe à zéro : la sortie ku vaut zéro. Et quand ère revient à zéro, la sortie ku reste à zéro. Esse met à un, ère remet à zéro. Et si les deux sont au repos, le verrou garde sa valeur.',
       state: { mode: 'rs', rs: 'reset', card: 'reset' },
       minMs: 13000,
     },

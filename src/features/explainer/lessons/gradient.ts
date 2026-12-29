@@ -108,7 +108,7 @@ export const gradientExplainer: ExplainerDef<GradientState> = {
     {
       id: 'courbure',
       text: 'Le bon pas dépend de la **courbure**. Même pas, α = 0,3 : dans la cuvette large, ça descend ; dans la cuvette serrée, ça s’échappe. On note **L** la plus forte courbure. La règle : **α < 2 / L**.',
-      say: 'Le bon pas dépend de la courbure. Même pas, alpha égale zéro virgule trois : dans la cuvette large, ça descend ; dans la cuvette serrée, ça s’échappe. On note èle la plus forte courbure. La règle : alpha plus petit que deux sur èle.',
+      say: 'Le bon pas dépend de la courbure. Prenons le même pas, alpha égale zéro virgule trois. Dans la cuvette large, ça descend. Dans la cuvette serrée, ça s’échappe. On note èle la plus forte courbure. La règle : alpha plus petit que deux sur èle.',
       state: { mode: 'courbure', card: 'courbure' },
       minMs: 14000,
     },

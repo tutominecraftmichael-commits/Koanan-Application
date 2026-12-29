@@ -24,7 +24,7 @@ export const encapsulationExplainer: ExplainerDef<EncapsState> = {
     {
       id: 'descente',
       text: 'Le message descend. À chaque étage, on lui ajoute un **en-tête**, comme une enveloppe. Transport : c’est un **segment**. Réseau : un **paquet**. Liaison : une **trame**. C’est l’**encapsulation**. Tout en bas, il ne reste que des bits.',
-      say: 'Le message descend. À chaque étage, on lui ajoute un en-tête, comme une enveloppe. Transport : c’est un segment. Réseau : un paquet. Liaison : une trame. C’est l’encapsulation. Tout en bas, il ne reste que des bits.',
+      say: 'Le message descend. À chaque étage, on lui ajoute un en-tête, comme une enveloppe. Transport : c’est un segment. Réseau : un paquet. Liaison : une trame. C’est l’encapsulation. Tout en bas, il ne reste que des zéros et des uns.',
       state: { mode: 'pile', phase: 'descente', card: 'descente' },
       minMs: 15000,
     },
@@ -63,7 +63,7 @@ export const encapsulationExplainer: ExplainerDef<EncapsState> = {
     {
       id: 'montee',
       text: 'Les bits arrivent. L’autre machine remonte les étages et retire les enveloppes **dans l’ordre inverse** : d’abord MAC, puis IP, puis TCP. C’est la **désencapsulation**. L’application reçoit le message, tout simple. Une trame mal formée, elle, est jetée.',
-      say: 'Les bits arrivent. L’autre machine remonte les étages et retire les enveloppes dans l’ordre inverse : d’abord mac, puis i pé, puis té cé pé. C’est la désencapsulation. L’application reçoit le message, tout simple. Une trame mal formée, elle, est jetée.',
+      say: 'Les zéros et les uns arrivent. L’autre machine remonte les étages et retire les enveloppes dans l’ordre inverse : d’abord mac, puis i pé, puis té cé pé. C’est la désencapsulation. L’application reçoit le message, tout simple. Une trame mal formée, elle, est jetée.',
       state: { mode: 'pile', phase: 'montee', card: 'montee' },
       minMs: 17000,
     },
@@ -81,7 +81,7 @@ export const encapsulationExplainer: ExplainerDef<EncapsState> = {
     {
       id: 'decoupe',
       text: 'Et une vidéo de 500 Mo ? Impossible en une fois : une trame Ethernet ne dépasse pas **1 518 octets**. Alors on **coupe** le fichier en petits morceaux. Chacun a ses en-têtes et son **numéro** : c’est la **segmentation**.',
-      say: 'Et une vidéo de cinq cents mégaoctets ? Impossible en une fois : une trame Ethernet ne dépasse pas mille cinq cent dix-huit octets. Alors on coupe le fichier en petits morceaux. Chacun a ses en-têtes et son numéro : c’est la segmentation.',
+      say: 'Et une vidéo de cinq cents mégaoctets ? Impossible en une fois : une trame éthèrenette ne dépasse pas mille cinq cent dix-huit octets. Alors on coupe le fichier en petits morceaux. Chacun a ses en-têtes et son numéro : c’est la segmentation.',
       state: { mode: 'segments', seg: 'decoupe', card: 'decoupe' },
       minMs: 13500,
     },

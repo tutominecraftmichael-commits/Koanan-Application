@@ -150,7 +150,7 @@ export const osmosisExplainer: ExplainerDef<OsmosisState> = {
     {
       id: 'calc2',
       text: 'Le glucose à 36 g/L : n = 1 et C₂ = 36 / 180 = **0,2 mol/L**. Pos₂ = 1 × 0,082 × 0,2 × 301 ≈ **4,94 atm** : la **même** pression que le sel !',
-      say: 'Le glucose à trente-six grammes par litre : ène égale un, et sa concentration vaut trente-six divisé par cent quatre-vingts, soit zéro virgule deux mole par litre. Sa pression osmotique vaut environ quatre virgule quatre-vingt-quatorze atmosphères : la même pression que le sel !',
+      say: 'Le glucose à trente-six grammes par litre : ène égale un, et sa concentration vaut trente-six divisé par cent quatre-vingts, soit zéro virgule deux mole par litre. Sa pression osmotique vaut environ quatre virgule neuf quatre atmosphères. C’est la même pression que le sel !',
       state: { mode: 'calc', step: 2, card: 'calc2' },
       minMs: 18000,
     },
