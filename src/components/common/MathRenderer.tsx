@@ -434,8 +434,11 @@ function wrapWordRuns(free: string, chem: boolean): string {
   const tokens = free.match(/[A-Za-zÀ-ÖØ-öø-ÿ]+(?:['’][A-Za-zÀ-ÖØ-öø-ÿ]+)*|\s+|[^A-Za-zÀ-ÖØ-öø-ÿ\s]+/g);
   if (!tokens) return free;
   const isWord = (t: string) => /^[A-Za-zÀ-ÖØ-öø-ÿ]/.test(t);
+  // u'v, nu'u : un produit de dérivées, pas un mot élidé comme « n'a » ou « d'un »
+  const isPrimeProduct = (w: string) =>
+    /^[A-Za-z]{1,2}(?:['’][A-Za-z]{1,2})+$/.test(w) && !/^(?:[cdjlmnstCDJLMNST]|[qQ]u)['’](?:[aeiouyh]|[A-Z][a-z])/.test(w);
   const isText = (w: string) =>
-    !MATH_FUNCS.has(w) && !NAMED_OPS.has(w) &&
+    !isPrimeProduct(w) && !MATH_FUNCS.has(w) && !NAMED_OPS.has(w) &&
     (w.length >= 3 || SMALL_WORDS.has(w.toLowerCase()) || UNIT_WORDS.has(w) || /[À-ÖØ-öø-ÿ'’]/.test(w) || (chem && /^[A-Z]/.test(w)));
   let out = '';
   let i = 0;
