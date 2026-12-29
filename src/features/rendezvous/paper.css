@@ -1,0 +1,45 @@
+/* La feuille de cahier du rendez-vous avec KONAN : petits carreaux et marge rouge, comme à l'école */
+.rdv-paper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid #D3DEEC;
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.075) 1px, transparent 1px);
+  background-size: 22px 22px;
+  background-position: 0 -1px, -1px 0;
+  padding: 16px 16px 18px 30px;
+  box-shadow: 0 14px 30px -22px rgba(30, 64, 175, 0.5);
+}
+.rdv-paper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 17px;
+  width: 1.5px;
+  background: rgba(225, 29, 72, 0.42);
+}
+.dark .rdv-paper {
+  border-color: rgba(148, 178, 255, 0.2);
+  background-color: #111D3A;
+  background-image:
+    linear-gradient(rgba(148, 178, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 178, 255, 0.07) 1px, transparent 1px);
+}
+.dark .rdv-paper::before { background: rgba(251, 113, 133, 0.45); }
+
+/* Passé au surligneur : le titre de l'idée */
+.rdv-fluo {
+  background: linear-gradient(transparent 12%, #FDEB8B 12%, #FDEB8B 92%, transparent 92%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding: 0 5px;
+  margin-left: -5px;
+  border-radius: 4px;
+}
+.dark .rdv-fluo { background: linear-gradient(transparent 12%, rgba(250, 204, 21, 0.24) 12%, rgba(250, 204, 21, 0.24) 92%, transparent 92%); }
+.rdv-fluo-piege { background: linear-gradient(transparent 12%, #FFD9BF 12%, #FFD9BF 92%, transparent 92%); }
+.dark .rdv-fluo-piege { background: linear-gradient(transparent 12%, rgba(249, 115, 22, 0.32) 12%, rgba(249, 115, 22, 0.32) 92%, transparent 92%); }

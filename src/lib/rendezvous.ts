@@ -12,7 +12,9 @@
  * - devoir dans 3 jours au plus : toute la séance ; dans 4 à 7 jours : le devoir d'abord, puis une matière ;
  *   plus loin : noté, programme normal ; pas de devoir : 2 matières ;
  * - un devoir qui tombe avant le prochain rendez-vous fait avancer (ou ajouter) un rendez-vous ;
- * - dans une matière : 5 questions d'abord ; réussies → révision (12 questions), ratées → la leçon, puis les questions.
+ * - dans une matière, comme un vrai maître de maison (fondateur, 2026-12-29 : « même s'il a 5 sur 5, il va faire le
+ *   cours aussi ») : 5 questions de départ, puis TOUJOURS le cours expliqué, récité, un exemple fait ensemble, les
+ *   exercices et ce qu'on écrit dans le cahier. S'il reste du temps, KONAN reprend une autre leçon (≈ 20 min par matière).
  *
  * Calcul pur, testé à part : aucun accès au stockage (voir rendezvousStore.ts).
  */
@@ -20,6 +22,7 @@ import type { ClassSlot } from '../types';
 import type { StemSubCategory } from './curriculum/types';
 import type { HomeworkItem } from './homework';
 import { addDays, dateLabel, daysUntil, homeworkPhrase } from './homework';
+import { deLabel } from './frenchText';
 
 // ---------------------------------------------------------------- Heures
 
@@ -343,13 +346,24 @@ export function homeworkDays(classDays: number[] | undefined, today: string, isO
 // ---------------------------------------------------------------- Le programme imposé
 
 export type RdvTaskKind = 'comprendre' | 'devoir' | 'cours';
-export interface ProgrammeItem { kind: RdvTaskKind; subjectKey: string; homeworkId?: string; why: string }
+export interface ProgrammeItem {
+  kind: RdvTaskKind;
+  subjectKey: string;
+  homeworkId?: string;
+  /** La raison du choix : un fait. */
+  why: string;
+  /** Les autres faits qui ont compté (rien n'est pris au hasard). */
+  facts?: string[];
+}
 
 export interface ProgrammeInput {
   today: string;
-  cards: { key: string; title: string; subjectId: string }[];
+  /** `school` : nom de la matière à l'école (« Physique-Chimie » pour Physique). */
+  cards: { key: string; title: string; subjectId: string; school?: string }[];
   /** Jours de cours par carte (0 = lundi ; vide = pas d'emploi du temps). */
   classDays: Record<string, number[]>;
+  /** Heure du cours (minutes) par carte et par jour. */
+  classStarts?: Record<string, Partial<Record<number, number>>>;
   weights: Record<string, number>;
   /** Devoirs à venir (≥ demain), avec la préparation de leurs chapitres (%). */
   homework: (Pick<HomeworkItem, 'id' | 'subjectKey' | 'kind' | 'date'> & { readiness: number })[];
@@ -443,15 +457,24 @@ export function buildProgramme(input: ProgrammeInput): ProgrammeItem[] {
       + (hash(`${input.seed}|${today}|${key}`) % 100) / 1000;
   };
   const ranked = [...pool].sort((a, b) => score(b.key) - score(a.key));
-  const why = (key: string): string => {
+  /** Les faits qui ont fait monter la matière, du plus fort au moins fort. */
+  const reasons = (key: string): string[] => {
+    const out: string[] = [];
     const n = holiday ? null : nextClassIn(classDays[key], today);
     const since = daysSince(key);
-    if (n === 1) return 'Tu as cours demain dans cette matière.';
-    if (since !== null && since >= 7) return `On ne l’a pas travaillée ensemble depuis ${since} jours.`;
-    if (since === null && !(minutes14[key] > 0)) return 'Tu ne l’as pas travaillée avec KONAN ces deux dernières semaines.';
-    if (n === 2) return 'Tu as cours après-demain dans cette matière.';
-    if ((weights[key] ?? 1) >= 4) return 'C’est une grosse matière dans ta série.';
-    return 'C’est son tour.';
+    if (n !== null && n <= 3) {
+      const day = (weekdayOf(today) + n) % 7;
+      const start = input.classStarts?.[key]?.[day];
+      out.push(`Tu as cours ${deLabel(cardOf(key)!.school || cardOf(key)!.title)} ${n <= 2 ? inDays(n) : DAY_NAMES[day]}${start === undefined ? '' : ` à ${hourLabel(start)}`}.`);
+    }
+    if (since !== null && since >= 5) out.push(`On ne l’a pas travaillée ensemble depuis ${since} jours.`);
+    if (since === null) out.push(minutes14[key] > 0 ? 'On ne l’a pas encore travaillée ensemble.' : 'Tu ne l’as pas travaillée ces deux dernières semaines.');
+    if ((weights[key] ?? 1) >= 4) out.push('C’est une grosse matière dans ta série.');
+    return out.length ? out.slice(0, 3) : ['On change de matière à chaque séance.'];
+  };
+  const course = (key: string): ProgrammeItem => {
+    const [why, ...facts] = reasons(key);
+    return { kind: 'cours', subjectKey: key, why, facts };
   };
   const mark = input.badMark?.subjectKey;
   if (mark && cardOf(mark) && !taken(mark) && items.length < max) {
@@ -463,7 +486,7 @@ export function buildProgramme(input: ProgrammeInput): ProgrammeItem[] {
       if (items.length >= max) break;
       // Pas Physique ET Chimie le même jour s'il y a une autre matière
       if (taken(c.key) || (strict && sameSubject(c.key))) continue;
-      items.push({ kind: 'cours', subjectKey: c.key, why: why(c.key) });
+      items.push(course(c.key));
     }
   }
   return items;
@@ -484,7 +507,18 @@ export function programmeSpeech(items: ProgrammeItem[], titleOf: (key: string) =
 // ---------------------------------------------------------------- Le travail dans une matière
 
 export interface Score { correct: number; total: number }
-export type TaskStage = 'where' | 'test' | 'lesson' | 'revision' | 'done';
+/** Où en est la classe → questions de départ → cours, récitation, exemple → exercices → (une autre leçon) → cahier. */
+export type TaskStage = 'where' | 'test' | 'lesson' | 'exercises' | 'more' | 'cahier' | 'done';
+
+export interface RdvLesson {
+  pointId: string;
+  /** 'lecon' : la mini-leçon entière (« ce cours n'est pas passé ») ; 'resume' : KONAN fait le cours lui-même. */
+  mode: 'lecon' | 'resume';
+  /** 'seen' : mini-leçon finie ; il reste à la réciter et à faire l'exemple. */
+  state: 'todo' | 'seen' | 'done' | 'skipped';
+  /** 0 : première partie ; 1, 2… : leçons ajoutées parce qu'il restait du temps. */
+  round: number;
+}
 
 export interface RdvTask extends ProgrammeItem {
   stage: TaskStage;
@@ -493,29 +527,48 @@ export interface RdvTask extends ProgrammeItem {
   chapterIds: string[];
   /** Leçon où en est la classe (pas pour un devoir). */
   pointId?: string;
-  /** Leçons à refaire après les 5 questions. */
-  lessons: { pointId: string; state: 'todo' | 'done' | 'skipped' }[];
+  /** Leçons du cours, dans l'ordre. */
+  lessons: RdvLesson[];
+  round: number;
+  /** Temps passé sur cette matière (secondes). */
+  seconds: number;
+  /** Idées dites « pas claires » ou oubliées : leurs questions passent d'abord (identifiants des exercices). */
+  unclear: string[];
+  /** Leçon proposée pour le temps qui reste. */
+  next?: string;
   test?: Score;
   revision?: Score;
 }
 
 export const TEST_QUESTIONS = 5;
-export const TEST_PASS_RATIO = 0.8;
-export const passedTest = (s: Score) => s.total > 0 && s.correct / s.total >= TEST_PASS_RATIO;
+/** Il reste au moins ce temps : KONAN reprend une autre leçon (8 min quand une a déjà été ajoutée). */
+export const MORE_LEFT_SECONDS = 6 * 60;
 
-/** Nombre de questions de la série : 8 du chapitre + 4 anciennes ; 5 après une leçon ; 6 un jour de fatigue. */
-export function revisionSize(task: Pick<RdvTask, 'kind' | 'lessons'>, short: boolean): { chapter: number; old: number } {
-  if (short) return { chapter: 4, old: 2 };
-  if (task.kind !== 'devoir' && task.lessons.length) return { chapter: 5, old: 0 };
-  return { chapter: 8, old: 4 };
+/**
+ * Temps prévu pour une matière : 20 min chacune, 40 min si elle est seule, 15 min un jour de fatigue.
+ * `before` : secondes déjà travaillées dans la séance. La deuxième matière prend ce qui reste des 45 min (entre 12 et
+ * 26 min) : les deux matières sont faites, et la séance n'est ni trop courte ni trop longue.
+ */
+export function subjectBudget(subjects: number, short: boolean, before = 0): number {
+  if (short) return 15 * 60;
+  if (subjects < 2) return 40 * 60;
+  return before > 0 ? Math.min(26 * 60, Math.max(12 * 60, SESSION_MINUTES * 60 - before)) : 20 * 60;
 }
 
-export function maxLessons(kind: RdvTaskKind, alone: boolean, short: boolean): number {
-  return short ? 1 : kind === 'devoir' && alone ? 3 : 2;
+/** Nombre d'exercices : le cours du jour d'abord, puis quelques-uns d'avant ; moins quand le cours a pris du temps. */
+export function exerciseSize(task: Pick<RdvTask, 'round'>, alone: boolean, short: boolean, left = Infinity): { chapter: number; old: number } {
+  if (short) return { chapter: 5, old: 1 };
+  if (task.round > 0 || left < 5 * 60) return { chapter: 4, old: 1 };
+  return alone ? { chapter: 7, old: 3 } : { chapter: 6, old: 2 };
+}
+
+/** Leçons du premier cours : 2 par matière, 3 si elle est seule, 1 un jour de fatigue ou s'il reste peu de temps. */
+export function maxLessons(alone: boolean, short: boolean, budget = Infinity): number {
+  return short || budget < 18 * 60 ? 1 : alone ? 3 : 2;
 }
 
 export function newTask(item: ProgrammeItem, homeworkChapters: string[] = []): RdvTask {
-  return { ...item, stage: item.kind === 'devoir' && homeworkChapters.length ? 'test' : 'where', chapterIds: homeworkChapters, lessons: [] };
+  return { ...item, stage: item.kind === 'devoir' && homeworkChapters.length ? 'test' : 'where', chapterIds: homeworkChapters, lessons: [], round: 0, seconds: 0, unclear: [] };
 }
 
 /** L'élève a dit où en est sa classe (ou quelle leçon n'est pas passée). */
@@ -523,27 +576,50 @@ export function placeTask(task: RdvTask, place: { volet: StemSubCategory; chapte
   const base = { ...task, volet: place.volet, chapterIds: [place.chapterId], pointId: place.pointId };
   // Cours pas compris : pas de questions pour vérifier, l'élève l'a déjà dit
   return task.kind === 'comprendre'
-    ? { ...base, stage: 'lesson', lessons: [{ pointId: place.pointId, state: 'todo' }] }
+    ? { ...base, stage: 'lesson', lessons: [{ pointId: place.pointId, mode: 'lecon', state: 'todo', round: 0 }] }
     : { ...base, stage: 'test' };
 }
 
-/** Après les 5 questions : solide → la révision ; sinon les leçons ratées, dans l'ordre du cours. */
-export function applyTest(task: RdvTask, score: Score, missedPoints: string[], max: number): RdvTask {
-  if (passedTest(score) || !missedPoints.length) return { ...task, test: score, stage: 'revision' };
-  return { ...task, test: score, stage: 'lesson', lessons: missedPoints.slice(0, max).map((pointId) => ({ pointId, state: 'todo' as const })) };
+/**
+ * Après les 5 questions, le cours a TOUJOURS lieu, même si tout est juste : d'abord une leçon ratée d'avant, puis celle
+ * de la classe. Devoir : les leçons ratées ; si tout est juste, la plus fragile (`weakest`).
+ * KONAN fait toujours le cours lui-même : pas de renvoi vers la mini-leçon et ses questions (fondateur, 2026-12-29).
+ */
+export function applyTest(task: RdvTask, score: Score, missed: string[], opts: { max: number; weakest?: string }): RdvTask {
+  const main = task.pointId;
+  const ids = main
+    ? [...missed.filter((id) => id !== main).slice(0, opts.max - 1), main]
+    : missed.length ? missed.slice(0, opts.max) : opts.weakest ? [opts.weakest] : [];
+  if (!ids.length) return { ...task, test: score, stage: 'exercises' };
+  return { ...task, test: score, stage: 'lesson', lessons: ids.map((pointId) => ({ pointId, mode: 'resume', state: 'todo', round: 0 })) };
 }
 
-export function applyLesson(task: RdvTask, pointId: string, state: 'done' | 'skipped'): RdvTask {
-  const lessons = task.lessons.map((l) => (l.pointId === pointId && l.state === 'todo' ? { ...l, state } : l));
-  return { ...task, lessons, stage: lessons.some((l) => l.state === 'todo') ? 'lesson' : 'revision' };
+export const currentLesson = (task: RdvTask): RdvLesson | undefined => task.lessons.find((l) => l.state === 'todo' || l.state === 'seen');
+
+export function applyLesson(task: RdvTask, pointId: string, state: 'seen' | 'done' | 'skipped'): RdvTask {
+  const lessons = task.lessons.map((l) => (l.pointId === pointId && (l.state === 'todo' || l.state === 'seen') ? { ...l, state } : l));
+  return { ...task, lessons, stage: lessons.some((l) => l.state === 'todo' || l.state === 'seen') ? 'lesson' : 'exercises' };
 }
 
-export function applyRevision(task: RdvTask, score: Score): RdvTask {
-  return { ...task, revision: score, stage: 'done' };
+/** Mini-leçon pas finie : KONAN en reprend seulement l'essentiel. */
+export function summarize(task: RdvTask, pointId: string): RdvTask {
+  return { ...task, lessons: task.lessons.map((l) => (l.pointId === pointId ? { ...l, mode: 'resume' as const } : l)) };
+}
+
+/** Exercices finis : une autre leçon s'il reste du temps (`next`), sinon le cahier. */
+export function applyExercises(task: RdvTask, score: Score, secondsLeft: number, next?: string | null): RdvTask {
+  const revision = { correct: (task.revision?.correct || 0) + score.correct, total: (task.revision?.total || 0) + score.total };
+  return next && secondsLeft >= MORE_LEFT_SECONDS + (task.round > 0 ? 120 : 0) ? { ...task, revision, stage: 'more', next } : { ...task, revision, stage: 'cahier', next: undefined };
+}
+
+export function startMore(task: RdvTask): RdvTask {
+  if (!task.next) return { ...task, stage: 'cahier' };
+  const round = task.round + 1;
+  return { ...task, round, next: undefined, unclear: [], stage: 'lesson', lessons: [...task.lessons, { pointId: task.next, mode: 'resume', state: 'todo', round }] };
 }
 
 /** Temps de travail à partir duquel on n'entame plus une nouvelle matière. */
-export const ENOUGH_SECONDS = 38 * 60;
+export const ENOUGH_SECONDS = 40 * 60;
 
 /** Pourquoi s'arrêter avant la matière suivante : assez travaillé, ou bientôt 23 h. */
 export function stopReason(workedSeconds: number, now: Now): 'enough' | 'late' | null {

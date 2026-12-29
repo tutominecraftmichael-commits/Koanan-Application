@@ -32,11 +32,13 @@ export interface RdvSession {
   workedSeconds: number;
   /** Leçon ouverte dans l'écran de cours : on attend son retour. */
   openLesson?: string | null;
+  /** Page du cours où l'élève s'est arrêté. */
+  page?: number;
   endReason?: 'enough' | 'late' | null;
 }
 
 const KEY = (uid: string) => `konan_rdv_v1_${uid}`;
-const SESSION_KEY = (uid: string) => `konan_rdv_session_v1_${uid}`;
+const SESSION_KEY = (uid: string) => `konan_rdv_session_v2_${uid}`;
 /** Quelque chose a changé (horaires, séance) : l'accueil se met à jour. */
 export const RDV_EVENT = 'konan-rdv-changed';
 /** Ouvrir l'écran des rendez-vous ; detail : 'reglage' ou 'seance'. */
@@ -174,8 +176,9 @@ export function noteLessonDone(uid: string, pointId: string, seconds: number, to
   const s = readSession(uid, today);
   const task = s?.tasks[s.index];
   if (!s || !task || s.openLesson !== pointId) return;
-  const tasks = s.tasks.map((t, i) => (i === s.index ? applyLesson(t, pointId, 'done') : t));
-  writeSession(uid, { ...s, tasks, openLesson: null, workedSeconds: s.workedSeconds + Math.min(30 * 60, Math.max(0, Math.round(seconds) || 0)) });
+  const spent = Math.min(30 * 60, Math.max(0, Math.round(seconds) || 0));
+  const tasks = s.tasks.map((t, i) => (i === s.index ? { ...applyLesson(t, pointId, 'seen'), seconds: t.seconds + spent } : t));
+  writeSession(uid, { ...s, tasks, openLesson: null, page: 0, workedSeconds: s.workedSeconds + spent });
 }
 
 /** Notification touchée : la séance peut-elle s'ouvrir maintenant ? (rendez-vous d'aujourd'hui, pas fait, avant 22 h 15) */

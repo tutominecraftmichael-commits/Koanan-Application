@@ -1,12 +1,14 @@
-import React, { useState } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Check, ChevronRight, X } from 'lucide-react';
 import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
+import type { MascotReaction } from '../../lib/mascotMotion';
 import { MathRenderer } from '../../components/common/MathRenderer';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { dayPhaseAt } from '../../lib/dayPhase';
 import { useScreenShape } from '../../lib/useScreenShape';
 import { IconTile, type Tone } from '../onboarding/burnout/ui';
 import { SKY, STARS } from '../v2/sky';
+import { fitMath } from './fitMath';
 import { chapterName, guessPlace, type KnownPlace, type Place } from './place';
 import { keepSigns } from './typography';
 import { SubjectTile } from '../v2/SubjectGlyph';
@@ -15,6 +17,8 @@ import { SubjectTile } from '../v2/SubjectGlyph';
  * Le décor des rendez-vous : KONAN reçoit l'élève sous le ciel de l'heure et lui parle dans une bulle ; les réponses
  * sont des gros boutons (jamais de texte à écrire). Téléphone debout : la scène en haut ; couché et ordinateur :
  * la scène à gauche, les réponses à droite.
+ * Pendant le travail (`compact`) : la scène est plus basse et les parties de la séance (Questions, Cours, Exemple…) se
+ * voient en haut de la page, pour que l'élève sache toujours où il en est.
  */
 export const RdvScene: React.FC<{
   /** Change à chaque étape : la bulle et les réponses arrivent de nouveau, en haut de page. */
@@ -25,25 +29,44 @@ export const RdvScene: React.FC<{
   onClose: () => void;
   /** Matières de la séance, pour savoir où on en est. */
   steps?: { label: string; state: 'done' | 'now' | 'next' }[];
+  /** Les parties du travail dans la matière en cours. */
+  phases?: Phase[];
+  compact?: boolean;
+  /** Réaction de KONAN (saut, mine penchée), rejouée quand `reactKey` change. */
+  react?: MascotReaction | null;
+  reactKey?: number | string;
+  /** La page garde sa place quand la bulle change (bonne réponse, étape suivante d'un exemple). */
+  pageId?: string;
   footer?: React.ReactNode;
+  /** Hors de la page (calculatrice). */
+  extra?: React.ReactNode;
   children?: React.ReactNode;
-}> = ({ id, say, detail, pose = 'idle', onClose, steps, footer, children }) => {
+}> = ({ id, say, detail, pose = 'idle', onClose, steps, phases, compact = false, react = null, reactKey, pageId, footer, extra, children }) => {
   const shape = useScreenShape();
   const side = shape !== 'tall';
   const kind = dayPhaseAt(new Date().getHours());
   const sky = SKY[kind];
-  const mascot = shape === 'wide' ? 210 : shape === 'flat' ? 104 : 118;
+  const mascot = shape === 'wide' ? 210 : shape === 'flat' ? 104 : compact ? 88 : 118;
+  const page = useRef<HTMLDivElement>(null);
+  // Les formules tiennent dans la page : à chaque écran, quand le téléphone tourne et quand les polices arrivent
+  useLayoutEffect(() => { fitMath(page.current); });
+  useEffect(() => {
+    const again = () => fitMath(page.current);
+    window.addEventListener('resize', again);
+    void document.fonts?.ready.then(again);
+    return () => window.removeEventListener('resize', again);
+  }, []);
 
   const bubble = (
     <div key={id} className={`k-stagger min-w-0 ${side ? 'shrink-0' : 'flex-1'}`}>
       <div className="relative rounded-[22px] px-4 py-3.5 shadow-[0_14px_30px_-18px_rgba(2,6,23,0.7)]" style={{ background: '#FFFFFF', color: '#0F172A' }}>
-        <p className="font-display text-[18.5px] font-black leading-[1.22] lg:text-[22px] flat:text-[16.5px]">{keepSigns(say)}</p>
+        <p className={`font-display font-black leading-[1.22] lg:text-[22px] flat:text-[16.5px] ${compact ? 'text-[17px]' : 'text-[18.5px]'}`}>{keepSigns(say)}</p>
         {detail && <p className="mt-1.5 text-[14px] font-medium leading-snug flat:text-[13px]" style={{ color: '#334155' }}>{keepSigns(detail)}</p>}
         {/* Pointe de la bulle, vers KONAN */}
         <span
           aria-hidden="true"
           className="absolute h-4 w-4 rotate-45 rounded-[3px]"
-          style={side ? { background: '#FFFFFF', bottom: -6, right: 46 } : { background: '#FFFFFF', bottom: 26, right: -6 }}
+          style={side ? { background: '#FFFFFF', bottom: -6, right: 46 } : { background: '#FFFFFF', bottom: 'min(26px, calc(50% - 8px))', right: -6 }}
         />
       </div>
     </div>
@@ -87,18 +110,30 @@ export const RdvScene: React.FC<{
         {side ? (
           <div className="flex min-h-0 flex-1 flex-col justify-end gap-4 px-5 pb-0 pt-3 lg:gap-6 lg:px-8 lg:pb-[7vh] flat:gap-2.5">
             {bubble}
-            <span className="flex shrink-0 justify-end pr-3"><KonanMascot pose={pose} size={mascot} still /></span>
+            <span className="flex shrink-0 justify-end pr-3"><KonanMascot pose={pose} size={mascot} still react={react} reactKey={reactKey} /></span>
           </div>
         ) : (
-          <div className="flex items-end gap-3 px-4 pb-0 pt-3">
+          <div className={`flex items-end gap-3 px-4 pb-0 ${compact ? 'min-h-[132px] pt-2' : 'pt-3'}`}>
             <div className="flex min-w-0 flex-1 items-center self-stretch pb-9">{bubble}</div>
-            <span className="shrink-0 pb-3"><KonanMascot pose={pose} size={mascot} still /></span>
+            <span className="shrink-0 pb-3"><KonanMascot pose={pose} size={mascot} still react={react} reactKey={reactKey} /></span>
           </div>
         )}
       </section>
 
       <div className={`relative flex min-h-0 min-w-0 flex-1 flex-col bg-slate-50 dark:bg-[#0B1120] ${side ? '' : '-mt-5 rounded-t-[26px]'}`}>
-        <div key={id} className="min-h-0 flex-1 overflow-y-auto px-4 pb-5 pt-5 lg:px-10 flat:pt-4">
+        {phases && phases.length > 0 && (
+          <div className="px-4 pt-3.5 lg:px-10 lg:pt-6 flat:pt-3">
+            <ol className="mx-auto flex w-full max-w-xl gap-1.5" aria-label="Les parties de la séance">
+              {phases.map((p) => (
+                <li key={p.label} aria-current={p.state === 'now' ? 'step' : undefined} className="min-w-0 flex-1">
+                  <span className={`block h-[7px] rounded-full ${p.state === 'done' ? 'bg-emerald-500' : p.state === 'now' ? 'bg-blue-600 dark:bg-blue-500' : 'bg-slate-200 dark:bg-white/10'}`} />
+                  <span className={`mt-1 block truncate text-center text-[11.5px] font-bold ${p.state === 'now' ? 'text-blue-700 dark:text-blue-300' : p.state === 'done' ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}`}>{p.label}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
+        <div key={pageId || id} ref={page} className={`min-h-0 flex-1 overflow-y-auto px-4 pb-5 lg:px-10 ${phases?.length ? 'pt-3' : 'pt-5 flat:pt-4'}`}>
           <div className={`k-stagger mx-auto w-full max-w-xl space-y-3 ${side ? 'lg:flex lg:min-h-full lg:flex-col lg:justify-center' : ''}`}>{children}</div>
         </div>
         {footer && (
@@ -107,9 +142,12 @@ export const RdvScene: React.FC<{
           </div>
         )}
       </div>
+      {extra}
     </div>
   );
 };
+
+export interface Phase { label: string; state: 'done' | 'now' | 'next' }
 
 /** Une réponse à toucher. */
 export const Choice: React.FC<{ icon?: React.ElementType; tone?: Tone; tile?: React.ReactNode; label: React.ReactNode; hint?: React.ReactNode; selected?: boolean; onClick: () => void }> = ({ icon, tone = 'blue', tile, label, hint, selected, onClick }) => (
