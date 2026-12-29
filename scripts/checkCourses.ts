@@ -182,10 +182,10 @@ let nTry = 0;
 let nNotebook = 0;
 const norm = (o: string) => String(o).toLowerCase().replace(/\s+/g, ' ').trim();
 
-/** « Ton erreur : … » (2026-12-29) : une phrase par réponse fausse, aucune sur la bonne ; questions de calcul seulement. */
+/** « Ton erreur : … » (2026-12-29) : une phrase par réponse fausse, aucune sur la bonne ; questions de calcul seulement (un nombre dans la question, ou une dérivée à trouver). */
 function checkWrongWhy(w: string, type: string, prompt: string, opts: string[], correct: number, why?: (string | null)[]) {
   if (!why) return;
-  if (type === 'true_false' || type === 'match' || !/\d/.test(prompt)) problems.push(`« TON ERREUR » HORS D'UN CALCUL : ${w}`);
+  if (type === 'true_false' || type === 'match' || !/\d|La dérivée de \$f\(x\)/.test(prompt)) problems.push(`« TON ERREUR » HORS D'UN CALCUL : ${w}`);
   if (why.length !== opts.length) { problems.push(`« TON ERREUR » : ${why.length} POUR ${opts.length} PROPOSITIONS : ${w}`); return; }
   why.forEach((t, i) => {
     if (i === correct) { if (t !== null) problems.push(`« TON ERREUR » SUR LA BONNE RÉPONSE : ${w}`); return; }

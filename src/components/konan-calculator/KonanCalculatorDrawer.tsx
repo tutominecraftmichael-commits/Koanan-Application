@@ -486,6 +486,8 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
       {/* =====================================================================
           LANGUETTE LUMINEUSE CYAN SUR LE BORD GAUCHE (QUAND FERMÉ)
           Ouvrable d'un tap OU en tirant vers la droite (→).
+          Téléphone : languette fine (icône seule, 23 px) qui tient dans la marge, pour ne jamais cacher le début
+          d'une réponse (« 320 000 F » se lisait « 20 000 F ») ; la zone à toucher, elle, reste large (36 px).
           ===================================================================== */}
       {!isOpen && !isDragging && (
         <button
@@ -496,10 +498,10 @@ export const KonanCalculatorDrawer: React.FC<KonanCalculatorDrawerProps> = ({ qu
           onTouchEnd={onTabTouchEnd}
           aria-label="Ouvrir la Calculatrice KONAN (glisser vers la droite)"
           title="Calculatrice KONAN (glisser →)"
-          className={`fixed left-0 ${tabTopClass} -translate-y-1/2 z-[115] flex items-center gap-0.5 pl-1.5 pr-2 py-3 rounded-r-2xl bg-[#0A1128]/92 hover:bg-[#0F172A] border border-l-0 border-[#38BDF8]/65 text-[#38BDF8] shadow-[0_0_18px_rgba(56,189,248,0.32)] backdrop-blur-md transition-transform active:scale-95 cursor-pointer touch-none select-none`}
+          className={`fixed left-0 ${tabTopClass} -translate-y-1/2 z-[115] flex items-center gap-0.5 pl-1.5 pr-2 py-3 rounded-r-2xl bg-[#0A1128]/92 hover:bg-[#0F172A] border border-l-0 border-[#38BDF8]/65 text-[#38BDF8] shadow-[0_0_18px_rgba(56,189,248,0.32)] max-lg:gap-0 max-lg:pl-0.5 max-lg:pr-1 max-lg:py-5 max-lg:rounded-r-xl max-lg:shadow-[0_0_8px_rgba(56,189,248,0.25)] max-lg:before:absolute max-lg:before:-inset-y-1 max-lg:before:left-0 max-lg:before:w-9 max-lg:before:content-[''] backdrop-blur-md transition-transform active:scale-95 cursor-pointer touch-none select-none`}
         >
           <Calculator className="w-4 h-4 shrink-0" />
-          <ChevronRight className="w-3.5 h-3.5 -ml-0.5 opacity-85 shrink-0" />
+          <ChevronRight className="hidden lg:block w-3.5 h-3.5 -ml-0.5 opacity-85 shrink-0" />
         </button>
       )}
 
