@@ -1,12 +1,14 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  BatteryLow, BookX, CalendarCheck, CalendarClock, CheckCircle2, CircleDashed, FileWarning, Frown, HeartHandshake,
-  ListChecks, Meh, MessageCircleOff, Play, Smile, ThumbsUp,
+  BatteryLow, BookX, CalendarCheck, CalendarClock, Check, FileWarning, Frown, HeartHandshake,
+  Meh, MessageCircleOff, Play, Smile, ThumbsUp,
 } from 'lucide-react';
 import type { ClassSlot, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { MathRenderer } from '../../components/common/MathRenderer';
+import { getVoletChapters } from '../../lib/curriculum/studentProgressService';
+import { courseOfQuestion, notebookPage } from '../../lib/curriculum/rendezvousCourse';
 import { subjectWeight } from '../../lib/burnout/weekPlan';
 import { followsIvorianProgram } from '../../lib/country';
 import { classDaysByCard } from '../../lib/dailyQuests';
@@ -16,21 +18,24 @@ import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { holidayOn } from '../../lib/schoolCalendar';
 import { getMinutesBySubject } from '../../lib/studyChrono';
 import { soundFX } from '../../lib/audioEffects';
-import { drawRevision, drawTest, missedPoints, recordRdvAnswer, type QuestionScope, type RdvQuestion } from '../../lib/curriculum/rendezvousQuestions';
+import { drawExercises, drawTest, missedPoints, recordRdvAnswer, type QuestionScope, type RdvQuestion } from '../../lib/curriculum/rendezvousQuestions';
 import {
-  applyLesson, applyRevision, applyTest, buildProgramme, dayLabel, homeworkDays, hourLabel, maxLessons, newTask,
-  nextRendezvous, nowOf, occurrences, passedTest, placeTask, planExtras, programmeSpeech, revisionSize, stopReason,
-  suggestedStart, TEST_QUESTIONS, upcomingHomework, weekdayOf, type RdvTask,
+  applyExercises, applyLesson, applyTest, buildProgramme, currentLesson, dayLabel, exerciseSize, homeworkDays, hourLabel,
+  loadOfDay, maxLessons, newTask, nextRendezvous, nowOf, occurrences, placeTask, planExtras, programmeSpeech, startMore,
+  stopReason, subjectBudget, suggestedStart, summarize, TEST_QUESTIONS, upcomingHomework, weekdayOf, type RdvTask,
 } from '../../lib/rendezvous';
 import { closedDays, placeKey, readRdv, readSession, writeRdv, writeSession, type RdvSession } from '../../lib/rendezvousStore';
 import { hasExplainer } from '../explainer/registry';
 import { PlayBadge, PlayButton } from '../explainer/PlayButton';
 import type { LaunchLessonArgs } from '../v2/MatieresV2';
 import { SubjectTile } from '../v2/SubjectGlyph';
-import { UnlockTestView } from '../v2/UnlockTestView';
 import { dismissCheckIn } from '../checkin/checkInLogic';
+import { CourseBoard } from './CourseBoard';
+import { Exercises } from './Exercises';
 import { HomeworkForm, type HomeworkDraft } from './HomeworkForm';
-import { Choice, PlacePicker, RdvScene, SubjectGrid, TextButton } from './parts';
+import { exactName, schoolName } from './names';
+import { Paper, PaperFormula, Prose } from './Paper';
+import { Choice, PlacePicker, RdvScene, SubjectGrid, TextButton, type Phase } from './parts';
 import { chapterName, guessPlace, openChapters, openUpTo, type Place } from './place';
 
 const sfx = (fn: () => void) => { try { fn(); } catch { /* son indisponible */ } };
@@ -76,10 +81,13 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
   const [told, setTold] = useState<Told>({ short: false });
   const [draft, setDraft] = useState<HomeworkDraft>({ kind: 'interro', date: '', chapterIds: [] });
   const [place, setPlace] = useState<Place | null>(null);
-  const [quiz, setQuiz] = useState<{ kind: 'test' | 'revision'; questions: RdvQuestion[] } | null>(null);
+  const [quiz, setQuiz] = useState<{ kind: 'test' | 'exercices'; questions: RdvQuestion[] } | null>(null);
   const [leaving, setLeaving] = useState(false);
   const [offline, setOffline] = useState(false);
   const results = useRef<boolean[]>([]);
+  /** Début de l'écran affiché : le temps passé est compté à chaque pas. */
+  const since = useRef(0);
+  useEffect(() => { since.current = Date.now(); }, []);
 
   const classDays = useMemo(() => classDaysByCard(cards, subjects, classSlots, grade), [cards, subjects, classSlots, grade]);
   const cardOf = (key: string) => cards.find((c) => c.key === key);
@@ -101,8 +109,9 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
     const hws = listHomework(userId);
     const items = buildProgramme({
       today: now.ymd,
-      cards,
+      cards: cards.map((c) => ({ key: c.key, title: c.title, subjectId: c.subjectId, school: schoolName(c) })),
       classDays,
+      classStarts: classStarts(cards, subjects, classSlots, grade),
       weights: Object.fromEntries(cards.map((c) => [c.key, subjectWeight(c.title, grade)])),
       homework: hws.filter((h) => cardOf(h.subjectKey)).map((h) => ({ ...h, readiness: buildRevisionPlan(userId, cardOf(h.subjectKey)!, h).readiness })),
       minutes14: getMinutesBySubject(userId, 14),
@@ -117,7 +126,19 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
       const card = cardOf(item.subjectKey);
       const chapters = item.homeworkId ? (hws.find((h) => h.id === item.homeworkId)?.chapterIds || []).filter((id) => card?.tracks.some((t) => t.chapters.some((c) => c.id === id))) : [];
       const task = newTask(item, chapters);
-      return item.kind === 'comprendre' && info.lost ? placeTask(task, info.lost.place) : task;
+      if (item.kind === 'comprendre' && info.lost) return placeTask(task, info.lost.place);
+      if (!card || card.tracks.length < 2) return task;
+      // Deux parties (Numérique et Géométrie) : on dit laquelle dès l'annonce
+      if (chapters.length) {
+        const parts = card.tracks.filter((t) => t.chapters.some((c) => chapters.includes(c.id)));
+        return parts.length === 1 ? { ...task, volet: parts[0].volet } : task;
+      }
+      const before = data.done.flatMap((d) => d.items).filter((i) => i.subjectKey === item.subjectKey && i.volet);
+      const last = before[before.length - 1]?.volet;
+      const other = last && card.tracks.find((t) => t.volet !== last);
+      const volet = other ? other.volet : card.next?.volet || card.tracks[0].volet;
+      const lastName = last && card.tracks.find((t) => t.volet === last)?.name.toLowerCase();
+      return { ...task, volet, facts: [...(task.facts || []).slice(0, 1), ...(lastName ? [`La dernière fois, c’était : ${lastName}.`] : (task.facts || []).slice(1, 2))] };
     });
     // La question « Comment était ta journée ? » de l'accueil ne se pose pas une deuxième fois
     dismissCheckIn(userId);
@@ -290,26 +311,29 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
     );
   }
 
-  // ------------------------------------------------------------ Quitter en cours de séance
-  if (leaving) {
-    return (
-      <RdvScene
-        id="quitter"
-        pose="watch"
-        onClose={() => setLeaving(false)}
-        say="On s’arrête là ?"
-        detail="Ta séance t’attend jusqu’à ce soir. Tu la reprends sur l’accueil, au même endroit."
-        footer={<><button type="button" onClick={() => setLeaving(false)} className="k-btn">Continuer</button><TextButton onClick={onClose}>Quitter</TextButton></>}
-      />
-    );
-  }
-
   const homeworkList = listHomework(userId);
   const homeworkOf = (t: RdvTask): HomeworkItem | undefined => homeworkList.find((h) => h.id === t.homeworkId);
+  const nameOf = (t: RdvTask) => { const c = cardOf(t.subjectKey); return c ? exactName(c, t.volet) : { name: '', spoken: 'la suite' }; };
   const steps = [
-    ...session.tasks.map((t, i) => ({ label: titleOf(t.subjectKey), state: session.step === 'fin' || i < session.index ? 'done' as const : i === session.index && session.step === 'travail' ? 'now' as const : 'next' as const })),
+    ...session.tasks.map((t, i) => ({ label: nameOf(t).name, state: session.step === 'fin' || i < session.index ? 'done' as const : i === session.index && session.step === 'travail' ? 'now' as const : 'next' as const })),
     { label: 'Bilan', state: session.step === 'fin' ? 'now' as const : 'next' as const },
   ];
+  /** Quitter en cours de séance : posé par-dessus, l'élève retrouve sa page exacte s'il continue. */
+  const withQuit = (screen: React.ReactNode) => (
+    <>
+      {screen}
+      {leaving && (
+        <RdvScene
+          id="quitter"
+          pose="watch"
+          onClose={() => setLeaving(false)}
+          say="On s’arrête là ?"
+          detail="Ta séance t’attend jusqu’à ce soir. Tu la reprends sur l’accueil, au même endroit."
+          footer={<><button type="button" onClick={() => setLeaving(false)} className="k-btn">Continuer</button><TextButton onClick={onClose}>Quitter</TextButton></>}
+        />
+      )}
+    </>
+  );
 
   // ------------------------------------------------------------ L'annonce du programme
   if (session.step === 'programme') {
@@ -320,7 +344,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         pose="explain"
         onClose={onClose}
         say={programmeSpeech(session.tasks, titleOf)}
-        detail={session.short ? 'Environ 20 minutes, puis tu te reposes.' : 'Environ 45 minutes.'}
+        detail={session.short ? 'Environ 20 minutes, puis tu te reposes.' : inTimetable.length ? 'J’ai regardé ton emploi du temps, ta série et ce qu’on a déjà travaillé.' : 'Je n’ai pas ton emploi du temps. J’ai regardé ta série et ce qu’on a déjà travaillé.'}
         footer={<button type="button" disabled={!session.tasks.length} onClick={() => startTask({ ...session, step: 'travail' }, 0)} className="k-btn">On commence</button>}
       >
         {session.tasks.map((t, i) => {
@@ -331,12 +355,25 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
               <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1.5" style={{ background: card.color }} />
               <SubjectTile glyph={card.glyph} color={card.color} size={56} />
               <div className="min-w-0 flex-1">
-                <h2 className="font-display text-[19px] font-black leading-tight text-slate-900 dark:text-white">{session.tasks.length > 1 && `${i + 1}. `}{card.title}</h2>
-                <p className="mt-1 text-[14.5px] leading-snug text-slate-700 dark:text-slate-300">{t.why}</p>
+                {exactName(card, t.volet).school && <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400">{exactName(card, t.volet).school}</p>}
+                <h2 className="font-display text-[21px] font-black leading-tight text-slate-900 dark:text-white">{session.tasks.length > 1 && `${i + 1}. `}{exactName(card, t.volet).name}</h2>
+                <ul className="mt-1.5 space-y-1">
+                  {[t.why, ...(t.facts || [])].map((f) => (
+                    <li key={f} className="flex items-start gap-1.5 text-[14.5px] leading-snug text-slate-700 dark:text-slate-300">
+                      <Check className="mt-[3px] h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" strokeWidth={3} aria-hidden="true" />
+                      <span className="min-w-0">{f}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </section>
           );
         })}
+        {session.tasks.length > 0 && (
+          <p className="px-1 text-[14px] leading-snug text-slate-700 dark:text-slate-300">
+            {session.tasks.length > 1 ? 'Pour chaque matière\u00a0: des questions, le cours' : session.tasks[0].kind === 'comprendre' ? 'Le cours' : 'Des questions, le cours'}, un exemple ensemble, des exercices.{!session.short && ` Environ ${Math.round(subjectBudget(session.tasks.length, false) / 60)} minutes${session.tasks.length > 1 ? ' chacune' : ''}.`}
+          </p>
+        )}
         {far && (
           <p className="px-1 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">
             {cap(homeworkPhrase(far, titleOf(far.subjectKey)))} est {/^\d|\s\d/.test(dayLabel(far.date, today)) ? 'le ' : ''}{dayLabel(far.date, today)} : c’est noté, on s’y mettra à temps.
@@ -354,23 +391,19 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
   // ------------------------------------------------------------ Le travail, matière par matière
   const task = session.tasks[session.index];
   const card = cardOf(task.subjectKey);
+  const alone = session.tasks.length === 1;
 
   function startTask(s: RdvSession, index: number) {
     const t = s.tasks[index];
     const c = t && cardOf(t.subjectKey);
-    if (c && t.stage === 'where') {
-      // Deux volets (Algèbre et Géométrie…) : l'autre que la dernière fois
-      const done = readRdv(userId).done.flatMap((d) => d.items).filter((i) => i.subjectKey === t.subjectKey && i.volet);
-      const last = done[done.length - 1]?.volet;
-      const other = c.tracks.length > 1 && last ? c.tracks.find((x) => x.volet !== last && x.positioned)?.volet : undefined;
-      setPlace(guessPlace(c, known(c.key), other));
-    }
-    save({ ...s, index });
+    if (c && t.stage === 'where') setPlace(guessPlace(c, known(c.key), t.volet));
+    since.current = timestamp();
+    save({ ...s, index, page: 0 });
   }
   function finish(s: RdvSession, endReason: RdvSession['endReason']) {
     const data = readRdv(userId);
     const now = nowOf();
-    const items = s.tasks.filter((t) => t.test || t.revision || t.lessons.some((l) => l.state === 'done')).map((t) => ({
+    const items = s.tasks.filter(workedOn).map((t) => ({
       subjectKey: t.subjectKey,
       ...(t.volet ? { volet: t.volet } : {}),
       kind: t.kind,
@@ -389,26 +422,74 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
     refresh();
     save({ ...s, step: 'fin', endReason });
   }
-  const goOn = () => {
-    if (!session) return;
-    const next = session.index + 1;
-    if (next >= session.tasks.length) { finish(session, null); return; }
-    const stop = stopReason(session.workedSeconds, nowOf());
-    if (stop) finish(session, stop); else startTask(session, next);
+  /** Temps passé sur l'écran quitté (laissé ouvert, il ne compte pas plus de 3 minutes ; 8 pour écrire dans le cahier). */
+  const spent = () => {
+    const now = timestamp();
+    const most = task.stage === 'cahier' ? 480 : 180;
+    const s = since.current ? Math.min(most, Math.max(0, Math.round((now - since.current) / 1000))) : 0;
+    since.current = now;
+    return s;
   };
-  const setTask = (t: RdvTask, patch: Partial<RdvSession> = {}) => save({ ...session, ...patch, tasks: session.tasks.map((x, i) => (i === session.index ? t : x)) });
+  const setTask = (t: RdvTask, patch: Partial<RdvSession> = {}) => {
+    const s = spent();
+    save({ ...session, ...patch, workedSeconds: session.workedSeconds + s, tasks: session.tasks.map((x, i) => (i === session.index ? { ...t, seconds: t.seconds + s } : x)) });
+  };
+  const goOn = () => {
+    const s = spent();
+    const ended = { ...session, workedSeconds: session.workedSeconds + s, tasks: session.tasks.map((x, i) => (i === session.index ? { ...x, stage: 'done' as const, seconds: x.seconds + s } : x)) };
+    const next = session.index + 1;
+    if (next >= session.tasks.length) { finish(ended, null); return; }
+    const stop = stopReason(ended.workedSeconds, nowOf());
+    if (stop) finish(ended, stop); else startTask(ended, next);
+  };
 
   if (!card) {
     return <RdvScene id="absente" pose="notes" steps={steps} onClose={onClose} say="Cette matière n’est plus dans tes cours." footer={<button type="button" onClick={goOn} className="k-btn">Continuer</button>} />;
   }
 
+  const name = nameOf(task);
   const volets = task.volet ? [task.volet] : card.tracks.map((t) => t.volet);
   const points = new Map<string, PointNode>(card.tracks.flatMap((t) => t.chapters.flatMap((c) => c.points.map((p) => [p.id, p] as const))));
-  const scope: QuestionScope = { userId, grade, subject: card.subjectId, volets, chapterIds: task.chapterIds, pointId: task.pointId, scoreOf: (id) => points.get(id)?.score ?? null };
+  /** La leçon écrite (cours chargés avant l'ouverture de la séance). */
+  const contentOf = (pointId: string) => {
+    for (const t of card.tracks) for (const c of getVoletChapters(card.subjectId, grade, t.volet)) {
+      const index = c.points.findIndex((p) => p.id === pointId);
+      if (index >= 0) return { chapter: c, point: c.points[index], index, number: t.chapters.find((x) => x.id === c.id)?.number || 1 };
+    }
+    return null;
+  };
+  // Leçon ajoutée d'un chapitre d'avant : ses questions aussi
+  const extraChapters = task.lessons.map((l) => contentOf(l.pointId)?.chapter.id).filter((id): id is string => Boolean(id));
+  const scope: QuestionScope = { userId, grade, subject: card.subjectId, volets, chapterIds: [...new Set([...task.chapterIds, ...extraChapters])], pointId: task.pointId, scoreOf: (id) => points.get(id)?.score ?? null };
   const hw = homeworkOf(task);
+  const phasesFor = (now: string): Phase[] => {
+    const all = [...(task.kind === 'comprendre' ? [] : ['Questions']), 'Cours', 'Exemple', 'Exercices', 'Cahier'];
+    return all.map((label, i) => ({ label, state: i < all.indexOf(now) ? 'done' : label === now ? 'now' : 'next' }));
+  };
+  const budget = subjectBudget(session.tasks.length, session.short, session.workedSeconds - task.seconds);
+  const left = budget - task.seconds;
+
+  /** Leçons déjà vues par la classe, de la plus fragile à la plus solide (jamais faite : la plus fragile). */
+  const weakest = (skip: string[]): string | null => {
+    const list: { id: string; score: number; far: number }[] = [];
+    for (const t of card.tracks) {
+      if (!volets.includes(t.volet)) continue;
+      const here = Math.max(...task.chapterIds.map((id) => t.chapters.findIndex((c) => c.id === id)));
+      if (here < 0) continue;
+      t.chapters.forEach((c, ci) => {
+        const inside = task.chapterIds.includes(c.id);
+        // Devoir : ses chapitres seulement. Sinon celui de la classe, puis les deux d'avant
+        if (!inside && (task.kind === 'devoir' || ci > here || ci < here - 2)) return;
+        const stop = inside && task.pointId ? c.points.findIndex((p) => p.id === task.pointId) : -1;
+        c.points.forEach((p, i) => { if ((stop < 0 || i <= stop) && !skip.includes(p.id)) list.push({ id: p.id, score: p.score ?? 0, far: here - ci }); });
+      });
+    }
+    list.sort((a, b) => a.far - b.far || a.score - b.score);
+    return list[0]?.id ?? null;
+  };
 
   /** Tire les questions (cours chargés avant) ; trop peu de questions : l'étape est passée. */
-  const openQuiz = async (kind: 'test' | 'revision') => {
+  const openQuiz = async (kind: 'test' | 'exercices') => {
     try {
       const { loadCurriculumFor } = await import('../../lib/curriculum/curriculumRegistry');
       await loadCurriculumFor(grade, [card.subjectId]);
@@ -417,24 +498,28 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
     const asked = new Set(session.asked);
     const questions = kind === 'test'
       ? drawTest(scope, TEST_QUESTIONS, asked)
-      : drawRevision(scope, revisionSize(task, session.short), asked, task.lessons.filter((l) => l.state === 'done').map((l) => l.pointId), session.missed);
-    if (questions.length < (kind === 'test' ? 3 : 2)) {
-      if (kind === 'revision') { setTask(applyRevision(task, { correct: 0, total: 0 })); return; }
-      const first = task.pointId || card.tracks.flatMap((t) => t.chapters).find((c) => task.chapterIds.includes(c.id))?.points[0]?.id;
-      setTask(first ? { ...task, stage: 'lesson', lessons: [{ pointId: first, state: 'todo' }] } : applyRevision(task, { correct: 0, total: 0 }));
+      : drawExercises(scope, exerciseSize(task, alone, session.short, left), asked, { focus: task.lessons.filter((l) => l.round === task.round && l.state === 'done').map((l) => l.pointId), unclear: task.unclear, missed: session.missed });
+    if (questions.length < 2) {
+      if (kind === 'exercices') setTask({ ...task, stage: 'cahier' });
+      else setTask(applyTest(task, { correct: 0, total: 0 }, [], { max: 1, weakest: weakest([]) || undefined }), { page: 0 });
       return;
     }
     results.current = [];
+    since.current = timestamp();
     setQuiz({ kind, questions });
   };
   const onQuizDone = (r: { correct: number; total: number; seconds: number }) => {
     if (!quiz) return;
     const missed = quiz.questions.filter((_, i) => results.current[i] === false).map((q) => q.key);
-    const patch = { asked: [...session.asked, ...quiz.questions.map((q) => q.key)], missed: [...(session.missed || []), ...missed], workedSeconds: session.workedSeconds + Math.min(r.seconds, 45 * 60) };
+    const patch = { asked: [...session.asked, ...quiz.questions.map((q) => q.key)], missed: [...(session.missed || []), ...missed], page: 0 };
     if (quiz.kind === 'test') {
-      setTask(applyTest(task, r, missedPoints(scope, quiz.questions, results.current), maxLessons(task.kind, session.tasks.length === 1, session.short)), patch);
+      setTask(applyTest(task, r, missedPoints(scope, quiz.questions, results.current), {
+        max: maxLessons(alone, session.short, budget),
+        weakest: weakest([]) || undefined,
+      }), patch);
     } else {
-      setTask(applyRevision(task, r), patch);
+      const more = !session.short && task.lessons.length < (alone ? 6 : 3) ? weakest(task.lessons.map((l) => l.pointId)) : null;
+      setTask(applyExercises(task, r, left, more), patch);
       if (r.total >= 5) onRevisionDone({ subjectKey: card.key, chapterId: quiz.questions[0].chapterId, ...r });
     }
     setQuiz(null);
@@ -451,32 +536,38 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
   };
 
   if (quiz) {
-    return (
-      <UnlockTestView
-        variant="rendezvous"
-        color={card.color}
+    return withQuit(
+      <Exercises
+        key={`${session.index}-${quiz.kind}-${task.round}`}
+        kind={quiz.kind}
+        questions={quiz.questions}
+        courseFor={(q) => { const c = contentOf(q.pointId); return c ? courseOfQuestion(c.point, q.exercise.id) : null; }}
+        name={name.name}
+        chapterTitle={contentOf(quiz.questions[0].pointId)?.chapter.title || name.name}
         subjectKey={card.key}
-        test={{ targetChapterId: '', targetNumber: 0, targetTitle: card.title, covered: [], questions: quiz.questions.map((q) => q.exercise), passMark: Math.ceil(quiz.questions.length * 0.8) }}
-        questionLabels={quiz.questions.map((q) => (q.old ? `${card.title} · Déjà vu` : card.title))}
+        steps={steps}
+        phases={phasesFor(quiz.kind === 'test' ? 'Questions' : 'Exercices')}
         onAnswer={(i, correct, picked) => { results.current[i] = correct; const q = quiz.questions[i]; if (q) recordRdvAnswer(userId, grade, q, correct, picked); }}
-        onFinish={onQuizDone}
-        onClose={() => setQuiz(null)}
-      />
+        onNext={() => setTask(task)}
+        onDone={onQuizDone}
+        onClose={close}
+      />,
     );
   }
 
   const connection = offline ? <p className="text-center text-[13.5px] font-semibold text-red-700 dark:text-red-300">Connexion trop faible pour charger ce cours. Réessaie dans un instant.</p> : null;
-  const last = session.index + 1 >= session.tasks.length;
 
   if (task.stage === 'where') {
-    return (
+    // Physique ou Chimie : un seul cours dans l'emploi du temps, l'élève corrige si sa classe fait l'autre
+    const twin = card.tracks.length === 1 ? cards.find((c) => c.subjectId === card.subjectId && c.key !== card.key && !session.tasks.some((t) => t.subjectKey === c.key)) : undefined;
+    return withQuit(
       <RdvScene
-        id={`ou-${session.index}`}
+        id={`ou-${session.index}-${card.key}`}
         pose="notes"
         steps={steps}
         onClose={close}
-        say={`Ta classe en est où en ${card.title} ?`}
-        detail="La dernière leçon vue avec ton prof."
+        say={`${session.index ? 'Maintenant' : 'On commence par'}${session.index ? ', ' : ' '}${name.spoken}. Ta classe en est où ?`}
+        detail="Touche la dernière leçon vue avec ton prof."
         footer={(
           <button
             type="button"
@@ -485,7 +576,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
               if (!place) return;
               if (openUpTo(userId, grade, card, place)) refresh();
               const data = readRdv(userId);
-              writeRdv(userId, { places: { ...data.places, [placeKey(card.key, place.volet)]: { chapterId: place.chapterId, pointId: place.pointId, ymd: today } } });
+              writeRdv(userId, { places: { ...data.places, [placeKey(card.key, place.volet)]: { chapterId: place.chapterId, pointId: place.pointId, ymd: today, at: timestamp() } } });
               setTask(placeTask(task, place));
             }}
             className="k-btn"
@@ -494,22 +585,36 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
           </button>
         )}
       >
+        {twin && (
+          <button
+            type="button"
+            onClick={() => {
+              setPlace(guessPlace(twin, known(twin.key)));
+              setTask({ ...task, subjectKey: twin.key, volet: undefined });
+            }}
+            className="min-h-[40px] px-1 text-left text-[14.5px] font-bold text-blue-700 hover:underline dark:text-blue-300 cursor-pointer"
+          >
+            Ma classe fait plutôt {exactName(twin).spoken.replace(/^la /, 'de la ').replace(/^le /, 'du ').replace(/^l’/, 'de l’')} en ce moment
+          </button>
+        )}
         <PlacePicker card={card} value={place} unsure={!card.started} onChange={setPlace} known={known(card.key)} />
-      </RdvScene>
+      </RdvScene>,
     );
   }
 
   if (task.stage === 'test') {
     const chapters = card.tracks.flatMap((t) => t.chapters).filter((c) => task.chapterIds.includes(c.id));
-    return (
+    return withQuit(
       <RdvScene
         id={`test-${session.index}`}
         pose="explain"
+        compact
         steps={steps}
+        phases={phasesFor('Questions')}
         onClose={close}
-        say={`${TEST_QUESTIONS} questions, sans la fiche.`}
-        detail={hw ? `Je regarde ce qui est déjà solide pour ${homeworkPhrase(hw, card.title)}.` : 'Je regarde ce qui est déjà solide. Après, on sait quoi faire.'}
-        footer={<>{connection}<button type="button" onClick={() => { void openQuiz('test'); }} className="k-btn">Commencer</button></>}
+        say="Avant le cours, dis-moi ce que tu sais déjà."
+        detail={hw ? `${TEST_QUESTIONS} questions, pour voir où tu en es avant ${homeworkPhrase(hw, card.title)}.` : `${TEST_QUESTIONS} questions, sans regarder ton cahier. Ce n’est pas une note.`}
+        footer={<>{connection}<button type="button" onClick={() => { void openQuiz('test'); }} className="k-btn">C’est parti</button></>}
       >
         <ul className="k-card divide-y divide-slate-100 dark:divide-white/10">
           {chapters.map((c) => (
@@ -519,94 +624,185 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
             </li>
           ))}
         </ul>
-      </RdvScene>
+      </RdvScene>,
     );
   }
 
-  if (task.stage === 'lesson') {
-    const todo = task.lessons.find((l) => l.state === 'todo');
-    const done = task.lessons.filter((l) => l.state !== 'todo').length;
-    const interrupted = Boolean(todo && session.openLesson === todo.pointId);
-    const animated = Boolean(todo && hasExplainer(todo.pointId) && points.get(todo.pointId)?.status !== 'done');
-    const say = interrupted ? 'La leçon n’est pas finie. On la reprend ?'
-      : done ? 'Bien. On passe à la leçon suivante.'
-        : task.kind === 'comprendre' ? 'On reprend cette leçon depuis le début.'
-          : `${task.test?.correct ?? 0} sur ${task.test?.total ?? TEST_QUESTIONS}. ${task.lessons.length > 1 ? 'Ces leçons ne sont pas encore solides.' : 'Cette leçon n’est pas encore solide.'}`;
-    return (
-      <RdvScene
-        id={`lecon-${session.index}-${done}-${interrupted}`}
-        pose={interrupted ? 'watch' : done ? 'done' : 'encourage'}
+  const lesson = task.stage === 'lesson' ? currentLesson(task) : undefined;
+  if (task.stage === 'lesson' && lesson) {
+    const content = contentOf(lesson.pointId);
+    const position = task.lessons.indexOf(lesson);
+    // « Ce cours n'est pas passé » : la mini-leçon entière d'abord
+    if (lesson.mode === 'lecon' && lesson.state === 'todo') {
+      const interrupted = session.openLesson === lesson.pointId;
+      const animated = hasExplainer(lesson.pointId) && points.get(lesson.pointId)?.status !== 'done';
+      return withQuit(
+        <RdvScene
+          id={`lecon-${session.index}-${position}-${interrupted}`}
+          pose={interrupted ? 'watch' : 'encourage'}
+          compact
+          steps={steps}
+          phases={phasesFor('Cours')}
+          onClose={close}
+          say={interrupted ? 'La leçon n’est pas finie. On la reprend ?' : 'On reprend cette leçon depuis le début.'}
+          detail={interrupted ? undefined : 'Après, tu me la récites et on fait un exemple ensemble.'}
+          footer={(
+            <>
+              {animated
+                ? <PlayButton onClick={() => openLesson(lesson.pointId)} />
+                : <button type="button" onClick={() => openLesson(lesson.pointId)} className="k-btn"><Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />{interrupted ? 'Reprendre la leçon' : 'Ouvrir la leçon'}</button>}
+              {interrupted && <TextButton onClick={() => setTask(summarize(task, lesson.pointId), { openLesson: null, page: 0 })}>Faire seulement l’essentiel avec KONAN</TextButton>}
+            </>
+          )}
+        >
+          <Paper>
+            {content && <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400"><MathRenderer text={chapterName({ title: content.chapter.title, number: content.number })} /></p>}
+            <div className="mt-1 flex items-start gap-3">
+              <h2 className="min-w-0 flex-1 font-display text-[20px] font-black leading-[1.3] text-slate-900 dark:text-white"><span className="rdv-fluo"><MathRenderer text={points.get(lesson.pointId)?.title || 'La leçon'} /></span></h2>
+              {animated && <PlayBadge width={34} />}
+            </div>
+          </Paper>
+        </RdvScene>,
+      );
+    }
+    if (!content) {
+      return withQuit(<RdvScene id="sans-cours" pose="notes" compact steps={steps} onClose={close} say="Cette leçon n’est pas encore prête. On continue." footer={<button type="button" onClick={() => setTask(applyLesson(task, lesson.pointId, 'skipped'), { page: 0 })} className="k-btn">Continuer</button>} />);
+    }
+    const ratio = task.test && task.test.total ? task.test.correct / task.test.total : 1;
+    const intro = task.round > 0 ? 'On reprend cette leçon ensemble.'
+      : position > 0 ? 'Bien. On passe à la leçon suivante.'
+        : !task.test?.total ? 'On fait le cours ensemble.'
+          : ratio === 1 ? 'Tout est juste. On fait quand même le cours, pour que ça reste.'
+            : ratio >= 0.6 ? 'Tu connais une bonne partie. On fait le cours pour le reste.'
+              : 'Il y a des trous, et c’est normal. On fait le cours ensemble.';
+    return withQuit(
+      <CourseBoard
+        key={`${session.index}-${lesson.pointId}`}
+        point={content.point}
+        chapterTitle={chapterName({ title: content.chapter.title, number: content.number })}
+        before={content.chapter.points.slice(Math.max(0, content.index - 2), content.index).filter((p) => p.keyRule).map((p) => ({ title: p.title, rule: p.keyRule! }))}
+        explain={lesson.state !== 'seen'}
+        intro={intro}
+        subjectKey={card.key}
         steps={steps}
+        phasesFor={phasesFor}
+        page={session.page || 0}
+        onPage={(page) => setTask(task, { page })}
+        onDone={(unclear) => setTask(applyLesson({ ...task, unclear: [...new Set([...task.unclear, ...unclear])] }, lesson.pointId, 'done'), { page: 0 })}
         onClose={close}
-        say={say}
-        detail={!interrupted && !done && task.kind !== 'comprendre' ? `On ${task.lessons.length > 1 ? 'les' : 'la'} revoit maintenant, puis je te repose des questions.` : undefined}
-        footer={todo && (
+      />,
+    );
+  }
+
+  if (task.stage === 'more' && task.next) {
+    const content = contentOf(task.next);
+    const minutes = Math.max(10, Math.round(left / 300) * 5);
+    const following = session.tasks[session.index + 1];
+    return withQuit(
+      <RdvScene
+        id={`encore-${session.index}-${task.round}`}
+        pose="watch"
+        compact
+        steps={steps}
+        phases={phasesFor('Exercices')}
+        onClose={close}
+        say={`Il nous reste environ ${minutes} minutes.`}
+        detail={task.kind === 'devoir' ? 'On prend une autre leçon du devoir.' : 'On reprend une leçon d’avant, pour ne pas l’oublier.'}
+        footer={(
           <>
-            {animated
-              ? <PlayButton onClick={() => openLesson(todo.pointId)} />
-              : <button type="button" onClick={() => openLesson(todo.pointId)} className="k-btn"><Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />{interrupted ? 'Reprendre la leçon' : 'Ouvrir la leçon'}</button>}
-            {interrupted && <TextButton onClick={() => setTask(applyLesson(task, todo.pointId, 'skipped'), { openLesson: null })}>Passer aux questions</TextButton>}
+            <button type="button" onClick={() => setTask(startMore(task), { page: 0 })} className="k-btn">On y va</button>
+            <TextButton onClick={() => setTask({ ...task, stage: 'cahier', next: undefined })}>{following ? `Passer à ${nameOf(following).spoken}`.replace('à le ', 'au ').replace('à les ', 'aux ') : 'Finir ici'}</TextButton>
           </>
         )}
       >
-        <ul className="k-card divide-y divide-slate-100 dark:divide-white/10">
-          {task.lessons.map((l) => (
-            <li key={l.pointId} className="flex min-h-[58px] items-center gap-3 px-4 py-2.5">
-              {l.state === 'done'
-                ? <CheckCircle2 className="h-6 w-6 shrink-0 text-emerald-600 dark:text-emerald-400" aria-label="Faite" />
-                : <CircleDashed className="h-6 w-6 shrink-0 text-slate-400" aria-hidden="true" />}
-              <span className={`min-w-0 flex-1 text-[15px] font-bold leading-snug ${l === todo ? 'text-slate-900 dark:text-white' : 'text-slate-500 dark:text-slate-400'}`}><MathRenderer text={points.get(l.pointId)?.title || 'Leçon'} /></span>
-              {l === todo && animated && <PlayBadge width={30} />}
-            </li>
-          ))}
-        </ul>
-      </RdvScene>
+        {content && (
+          <Paper>
+            <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400"><MathRenderer text={chapterName({ title: content.chapter.title, number: content.number })} /></p>
+            <h2 className="mt-1 font-display text-[20px] font-black leading-[1.3] text-slate-900 dark:text-white"><span className="rdv-fluo"><MathRenderer text={content.point.title} /></span></h2>
+          </Paper>
+        )}
+      </RdvScene>,
     );
   }
 
-  if (task.stage === 'revision') {
-    const size = revisionSize(task, session.short);
-    const good = task.test && passedTest(task.test);
-    return (
+  if (task.stage === 'exercises' || (task.stage === 'lesson' && !lesson)) {
+    const size = exerciseSize(task, alone, session.short, left);
+    return withQuit(
       <RdvScene
-        id={`revision-${session.index}`}
-        pose={good ? 'done' : 'explain'}
+        id={`exercices-${session.index}-${task.round}`}
+        pose="encourage"
+        compact
         steps={steps}
+        phases={phasesFor('Exercices')}
         onClose={close}
-        say={good ? `${task.test!.correct} sur ${task.test!.total}. C’est solide.` : 'Maintenant, sans la fiche.'}
-        detail={size.old
-          ? 'Une série de questions, avec quelques-unes d’avant pour ne pas les oublier.'
-          : 'Quelques questions sur ce qu’on vient de revoir.'}
-        footer={<>{connection}<button type="button" onClick={() => { void openQuiz('revision'); }} className="k-btn">Commencer</button></>}
+        say="Maintenant, tu fais les exercices."
+        detail="Prends un brouillon. Si tu te trompes, on regarde pourquoi, et l’exercice revient à la fin."
+        footer={<>{connection}<button type="button" onClick={() => { void openQuiz('exercices'); }} className="k-btn">Commencer</button></>}
       >
         <div className="k-card flex items-center gap-4 p-4">
           <SubjectTile glyph={card.glyph} color={card.color} size={60} />
           <div className="min-w-0">
-            <p className="font-display text-[19px] font-black leading-tight text-slate-900 dark:text-white">{card.title}</p>
-            <p className="mt-1 inline-flex items-center gap-1.5 text-[14.5px] text-slate-700 dark:text-slate-300"><ListChecks className="h-4 w-4" aria-hidden="true" /> Questions sans la fiche</p>
+            {name.school && <p className="text-[13px] font-bold text-slate-600 dark:text-slate-400">{name.school}</p>}
+            <p className="font-display text-[19px] font-black leading-tight text-slate-900 dark:text-white">{name.name}</p>
+            <p className="mt-1 text-[14.5px] leading-snug text-slate-700 dark:text-slate-300">{size.chapter + size.old} exercices{size.old ? `, dont ${size.old} d’avant` : ''}</p>
           </div>
         </div>
-      </RdvScene>
+      </RdvScene>,
     );
   }
 
-  // Matière finie
-  const r = task.revision;
-  const ratio = r && r.total ? r.correct / r.total : 0;
-  return (
+  // Le cahier : ce qu'il faut garder de la matière
+  const studied = task.lessons.filter((l) => l.state === 'done').map((l) => contentOf(l.pointId)).filter((c) => c !== null);
+  const wrong = (task.test ? task.test.total - task.test.correct : 0) + (task.revision ? task.revision.total - task.revision.correct : 0);
+  const following = session.tasks[session.index + 1];
+  return withQuit(
     <RdvScene
-      id={`fini-${session.index}`}
-      pose={ratio >= 0.6 ? 'jump' : 'encourage'}
+      id={`cahier-${session.index}`}
+      pose="notes"
+      compact
       steps={steps}
+      phases={phasesFor('Cahier')}
       onClose={close}
-      say={r?.total ? `${r.correct} sur ${r.total}. ${ratio >= 0.8 ? 'C’est dans la tête.' : ratio >= 0.6 ? 'C’est bien parti.' : 'Ce n’est pas encore fixé, et c’est normal.'}` : `${card.title}, c’est fait.`}
-      detail={r?.total && r.correct < r.total ? 'Les questions ratées reviendront demain dans tes révisions.' : undefined}
-      footer={<button type="button" onClick={goOn} className="k-btn">{last ? 'Voir le bilan' : `Passer à ${titleOf(session.tasks[session.index + 1].subjectKey)}`}</button>}
+      say={studied.length ? 'Prends ton cahier et écris ça.' : `${cap(name.spoken)}, c’est fait.`}
+      detail={studied.length ? 'C’est ce qu’il faut garder de notre séance.' : undefined}
+      footer={<button type="button" onClick={goOn} className="k-btn">{studied.length ? 'C’est écrit' : following ? 'Continuer' : 'Voir le bilan'}</button>}
     >
-      <TaskLine task={task} card={card} />
-    </RdvScene>
+      {studied.map((c) => {
+        const page = notebookPage(c.point);
+        return (
+          <Paper key={c.point.id}>
+            <h2 className="font-display text-[18px] font-black leading-[1.35] text-slate-900 dark:text-white"><span className="rdv-fluo"><MathRenderer text={page.title} /></span></h2>
+            <div className="mt-2.5 space-y-2 text-[16px] leading-[1.6] text-slate-900 dark:text-slate-100">
+              {page.lines.map((l) => <p key={l}><Prose text={l} /></p>)}
+            </div>
+            {page.formulas.map((f) => <PaperFormula key={f.formula} formula={f} />)}
+          </Paper>
+        );
+      })}
+      {wrong > 0 && <p className="px-1 text-[14.5px] leading-snug text-slate-700 dark:text-slate-300">{wrong > 1 ? `Les ${wrong} questions ratées reviendront` : 'La question ratée reviendra'} demain dans tes révisions.</p>}
+    </RdvScene>,
   );
 };
+
+const workedOn = (t: RdvTask): boolean => Boolean(t.test || t.revision || t.lessons.some((l) => l.state === 'done'));
+
+/** Heure du premier cours de chaque jour, par matière. */
+function classStarts(cards: SubjectCardModel[], subjects: Subject[], slots: ClassSlot[], grade: CurriculumGradeLevel): Record<string, Partial<Record<number, number>>> {
+  const out: Record<string, Partial<Record<number, number>>> = {};
+  for (let day = 0; day < 7; day++) {
+    const today = slots.filter((s) => s.dayOfWeek === day);
+    for (const s of today) {
+      const start = loadOfDay([s], day);
+      if (start.lastEnd === null) continue;
+      const at = start.lastEnd - start.minutes;
+      for (const key of Object.keys(classDaysByCard(cards, subjects, [s], grade))) {
+        const known = (out[key] ||= {})[day];
+        if (known === undefined || at < known) out[key][day] = at;
+      }
+    }
+  }
+  return out;
+}
 
 const timestamp = (): number => new Date().getTime();
 
@@ -615,19 +811,26 @@ function nextDay(ymd: string): string {
   return localYmd(new Date(y, m - 1, d + 1));
 }
 
-/** Une matière travaillée : leçons revues et réponses justes. */
+/** Une matière travaillée : les leçons du cours et les exercices faits (pas de note). */
 const TaskLine: React.FC<{ task: RdvTask; card: SubjectCardModel }> = ({ task, card }) => {
-  const lessons = task.lessons.filter((l) => l.state === 'done').length;
-  const correct = (task.test?.correct || 0) + (task.revision?.correct || 0);
-  const total = (task.test?.total || 0) + (task.revision?.total || 0);
+  const titles = new Map(card.tracks.flatMap((t) => t.chapters.flatMap((c) => c.points.map((p) => [p.id, p.title] as const))));
+  const lessons = task.lessons.filter((l) => l.state === 'done');
+  const count = (task.test?.total || 0) + (task.revision?.total || 0);
+  const { school, name } = exactName(card, task.volet);
   return (
-    <div className="k-card flex items-center gap-3.5 p-4">
+    <div className="k-card flex items-start gap-3.5 p-4">
       <SubjectTile glyph={card.glyph} color={card.color} size={52} />
       <div className="min-w-0 flex-1">
-        <p className="font-display text-[17px] font-black leading-tight text-slate-900 dark:text-white">{card.title}</p>
-        <p className="mt-1 text-[14px] leading-snug text-slate-700 dark:text-slate-300">
-          {[lessons ? `${plural(lessons, 'leçon')} ${lessons > 1 ? 'revues' : 'revue'}` : '', total ? `${plural(correct, 'bonne réponse', 'bonnes réponses')} sur ${total}` : ''].filter(Boolean).join(' · ') || 'Pas encore commencé'}
-        </p>
+        {school && <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400">{school}</p>}
+        <p className="font-display text-[18px] font-black leading-tight text-slate-900 dark:text-white">{name}</p>
+        <ul className="mt-1.5 space-y-1 text-[14.5px] leading-snug text-slate-700 dark:text-slate-300">
+          {[...lessons.map((l) => titles.get(l.pointId) || 'Leçon'), ...(count ? [plural(count, 'question faite', 'questions faites')] : [])].map((line) => (
+            <li key={line} className="flex items-start gap-1.5">
+              <Check className="mt-[3px] h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" strokeWidth={3} aria-hidden="true" />
+              <span className="min-w-0"><MathRenderer text={line} /></span>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   );
@@ -646,7 +849,7 @@ const Summary: React.FC<{
 }> = ({ userId, session, cards, steps, titleOf, onOpenHomework, onClose }) => {
   const now = nowOf();
   const data = readRdv(userId);
-  const worked = session.tasks.filter((t) => t.test || t.revision || t.lessons.some((l) => l.state === 'done'));
+  const worked = session.tasks.filter(workedOn);
   const left = session.tasks.filter((t) => !worked.includes(t));
   const next = data.plan ? nextRendezvous(data.plan, data.extras, closedDays(data), now) : null;
   const homework = listHomework(userId);
@@ -663,7 +866,7 @@ const Summary: React.FC<{
       pose="jump"
       steps={steps}
       onClose={onClose}
-      say={session.endReason === 'late' ? 'Il est tard, on s’arrête là. Va dormir.' : session.endReason === 'enough' ? 'Tu as assez travaillé pour aujourd’hui.' : 'C’est fini pour aujourd’hui.'}
+      say={session.endReason === 'late' ? 'Il est tard, on s’arrête là. Va dormir.' : session.endReason === 'enough' ? 'Tu as assez travaillé pour aujourd’hui.' : 'C’est fini. Tu as bien travaillé.'}
       detail={left.length ? `${left.map((t) => titleOf(t.subjectKey)).join(' et ')} : on le fera au prochain rendez-vous.` : undefined}
       footer={<button type="button" onClick={onClose} className="k-btn">{next ? `À ${day}` : 'Terminer'}</button>}
     >

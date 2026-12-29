@@ -94,7 +94,8 @@ function pullOnce(userId: string): Promise<void> {
       try {
         const sync = await import('../../lib/curriculum/learningCloudSync');
         sync.startLearningSync();
-        await sync.pullLearning(userId).catch(() => false);
+        // En arrière-plan : une connexion lente a le temps de répondre (nouveau téléphone)
+        await sync.pullLearning(userId, 20_000).catch(() => false);
       } catch { /* hors ligne : progression de ce téléphone */ }
     })();
     pulled.set(userId, p);

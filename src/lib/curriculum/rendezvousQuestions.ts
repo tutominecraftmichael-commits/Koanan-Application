@@ -1,7 +1,9 @@
 /**
  * Questions d'un rendez-vous avec KONAN (2026-12-29) : tirées des mini-leçons, sans la fiche.
- * - les 5 premières cherchent ce qui n'est pas solide (la leçon de la classe, puis les plus faibles) ;
- * - la révision ajoute des questions d'avant : celles arrivées à leur date, sinon des chapitres précédents.
+ * - les 5 premières cherchent ce qui n'est pas solide : la leçon de la classe, les plus faibles, puis le chapitre d'avant
+ *   (2 par leçon au plus, pour garder des questions pour les exercices) ;
+ * - les exercices portent surtout sur le cours du jour, avec quelques questions d'avant : celles arrivées à leur date,
+ *   sinon des chapitres précédents.
  * Jamais deux fois la même question dans la séance, sauf une question ratée au début quand la leçon n'en a pas
  * d'autres (réponses mélangées, ou autres nombres). Chaque réponse va dans la mémoire des révisions.
  */
@@ -40,10 +42,12 @@ interface Pile { volet: StemSubCategory; chapter: CurriculumChapter; index: numb
 const order = (memory: Memory, e: InteractiveExercise) => { const m = memory[e.id]; return !m ? 0 : m.lastResult === 'ko' ? 1 : 2; };
 
 /** Une question par leçon, tour après tour, dans l'ordre des piles. */
-function draw(piles: Pile[], count: number, asked: Set<string>, memory: Memory, subject: StemSubjectId, old: boolean): RdvQuestion[] {
-  const lists = piles.map((p) => ({ p, list: shuffle(pointQuestions(p.chapter, p.index)).filter((q) => !asked.has(q.prompt.trim())).sort((a, b) => order(memory, a) - order(memory, b)) }));
+function draw(piles: Pile[], count: number, asked: Set<string>, memory: Memory, subject: StemSubjectId, old: boolean, opts: { perLesson?: number; first?: string[] } = {}): RdvQuestion[] {
+  const { perLesson = Infinity, first = [] } = opts;
+  const rank = (e: InteractiveExercise) => (first.includes(e.id) ? -1 : order(memory, e));
+  const lists = piles.map((p) => ({ p, list: shuffle(pointQuestions(p.chapter, p.index)).filter((q) => !asked.has(q.prompt.trim())).sort((a, b) => rank(a) - rank(b)) }));
   const out: RdvQuestion[] = [];
-  for (let round = 0; out.length < count; round++) {
+  for (let round = 0; out.length < count && round < perLesson; round++) {
     let added = false;
     for (const { p, list } of lists) {
       if (out.length >= count) break;
@@ -88,10 +92,14 @@ function pilesOf(scope: QuestionScope): Pile[] {
     || (scope.scoreOf(idOf(a)) ?? -1) - (scope.scoreOf(idOf(b)) ?? -1));
 }
 
-/** Les 5 questions du début (`only` : seulement ces leçons-là). */
-export function drawTest(scope: QuestionScope, count: number, asked: Set<string>, only?: string[]): RdvQuestion[] {
-  const piles = pilesOf(scope).filter((p) => !only || only.includes(p.chapter.points[p.index].id));
-  return shuffle(draw(piles, count, asked, getReviewMap(scope.userId), scope.subject, false));
+/** Les 5 questions du début : la leçon de la classe d'abord, puis ce qui vient avant. */
+export function drawTest(scope: QuestionScope, count: number, asked: Set<string>): RdvQuestion[] {
+  const piles = pilesOf(scope);
+  const memory = getReviewMap(scope.userId);
+  const out = draw(piles, count, asked, memory, scope.subject, false, { perLesson: 2 });
+  if (out.length < count) out.push(...draw(pilesBefore(scope), count - out.length, asked, memory, scope.subject, true, { perLesson: 1 }));
+  if (out.length < count) out.push(...draw(piles, count - out.length, asked, memory, scope.subject, false));
+  return [...out.filter((q) => !q.old), ...out.filter((q) => q.old)];
 }
 
 /** Leçons des chapitres juste avant dans le programme (3 au plus). */
@@ -106,11 +114,12 @@ function pilesBefore(scope: QuestionScope): Pile[] {
 }
 
 /**
- * La révision : `size.chapter` questions du chapitre, `size.old` d'avant. S'il manque des anciennes, le chapitre
- * complète ; s'il manque des questions du chapitre (classe à la première leçon), les ratées du début (`missed`)
- * reviennent, puis d'autres anciennes.
+ * Les exercices : `size.chapter` questions du chapitre (les deux tiers sur le cours du jour, `focus` ; les idées pas
+ * claires d'abord), `size.old` d'avant. S'il manque des anciennes, le chapitre complète ; s'il manque des questions du
+ * chapitre (classe à la première leçon), les ratées du début (`missed`) reviennent, puis d'autres anciennes.
  */
-export function drawRevision(scope: QuestionScope, size: { chapter: number; old: number }, asked: Set<string>, focus: string[] = [], missed: string[] = [], today: string = localYmd()): RdvQuestion[] {
+export function drawExercises(scope: QuestionScope, size: { chapter: number; old: number }, asked: Set<string>, opts: { focus?: string[]; unclear?: string[]; missed?: string[]; today?: string } = {}): RdvQuestion[] {
+  const { focus = [], unclear = [], missed = [], today = localYmd() } = opts;
   const memory = getReviewMap(scope.userId);
   const old: RdvQuestion[] = [];
   if (size.old > 0) {
@@ -133,11 +142,11 @@ export function drawRevision(scope: QuestionScope, size: { chapter: number; old:
     }
   }
   const piles = pilesOf(scope);
-  // Après une leçon refaite : ses questions d'abord
-  const id = (p: Pile) => p.chapter.points[p.index].id;
-  if (focus.length) piles.sort((a, b) => Number(focus.includes(id(b))) - Number(focus.includes(id(a))));
+  const taught = piles.filter((p) => focus.includes(p.chapter.points[p.index].id));
   const wanted = size.chapter + size.old;
-  const fresh = draw(piles, wanted - old.length, asked, memory, scope.subject, false);
+  const fresh = draw(taught, Math.ceil(size.chapter * 0.67), asked, memory, scope.subject, false, { first: unclear });
+  fresh.push(...draw(piles.filter((p) => !taught.includes(p)), size.chapter - fresh.length, asked, memory, scope.subject, false, { perLesson: 2 }));
+  fresh.push(...draw(piles, wanted - old.length - fresh.length, asked, memory, scope.subject, false));
   if (fresh.length + old.length < wanted && missed.length) {
     const free = new Set([...asked].filter((k) => !missed.includes(k)));
     fresh.push(...draw(piles, wanted - old.length - fresh.length, free, memory, scope.subject, false));
@@ -163,7 +172,7 @@ export function recordRdvAnswer(userId: string, grade: CurriculumGradeLevel, q: 
   }
 }
 
-/** Leçons ratées pendant les 5 questions, dans l'ordre du cours. */
+/** Leçons ratées pendant les questions, dans l'ordre du cours. */
 export function missedPoints(scope: Pick<QuestionScope, 'subject' | 'grade' | 'volets'>, questions: RdvQuestion[], results: boolean[]): string[] {
   const missed = new Set(questions.filter((_, i) => results[i] === false).map((q) => q.pointId));
   const out: string[] = [];

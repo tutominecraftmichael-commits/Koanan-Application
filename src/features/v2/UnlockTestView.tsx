@@ -19,9 +19,7 @@ interface Props {
    * « practice » : entraînement d'un devoir ; « revision » : « Révisions » (questions déjà vues arrivées à leur
    * date, rien à débloquer, pas d'XP — remplace « Mes erreurs » et l'entraînement du soir, 2026-12-14).
    */
-  variant?: 'unlock' | 'practice' | 'revision' | 'rendezvous';
-  /** « rendezvous » : pas d’écran d’entrée ni de résultat, KONAN reprend la main à la fin. */
-  onFinish?: (result: { correct: number; total: number; seconds: number }) => void;
+  variant?: 'unlock' | 'practice' | 'revision';
   /** Matière (clé de carte) : le temps passé compte dans ses statistiques. */
   subjectKey?: string;
   /** « Mes erreurs » : matière et chapitre de chaque question (« Maths · Chapitre 3 »). */
@@ -35,11 +33,10 @@ interface Props {
  * réussite à 80 %. Lisible en mode jour et en mode nuit.
  * KONAN sérieux (2026-12-12) : un seul bleu (la couleur de matière `color` n'est plus utilisée), sans mascotte.
  */
-export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, variant = 'unlock', subjectKey, questionLabels, onAnswer, onFinish }) => {
+export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, variant = 'unlock', subjectKey, questionLabels, onAnswer }) => {
   const errors = variant === 'revision';
-  const inRdv = variant === 'rendezvous';
-  const practice = variant === 'practice' || errors || inRdv;
-  const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>(inRdv ? 'quiz' : 'intro');
+  const practice = variant === 'practice' || errors;
+  const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>('intro');
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [correct, setCorrect] = useState(0);
@@ -59,9 +56,6 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
     onPassed?.({ correct, total, seconds: Math.round((Date.now() - startedAt.current) / 1000) });
   }, [phase, passed, correct, total, onPassed]);
 
-  // Rendez-vous : les questions commencent tout de suite
-  useEffect(() => { if (inRdv) startedAt.current = Date.now(); }, [inRdv]);
-
   // Chrono discret (statistiques + suggestion de pause) pendant les questions
   useEffect(() => (phase === 'quiz' ? startStudyActivity('unlock-test', undefined, subjectKey) : undefined), [phase, subjectKey]);
 
@@ -80,8 +74,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
 
   const next = () => {
     if (idx + 1 >= total) {
-      if (inRdv) onFinish?.({ correct, total, seconds: Math.round((Date.now() - startedAt.current) / 1000) });
-      else setPhase('result');
+      setPhase('result');
       return;
     }
     setIdx(idx + 1);
@@ -102,10 +95,10 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
       : `les chapitres ${nums.slice(0, -1).join(', ')} et ${nums[nums.length - 1]}`;
 
   return createPortal(
-    <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={errors ? 'Révisions' : inRdv ? 'Questions du rendez-vous' : practice ? 'Entraînement du devoir' : `Test pour débloquer le chapitre ${test.targetNumber}`}>
+    <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={errors ? 'Révisions' : practice ? 'Entraînement du devoir' : `Test pour débloquer le chapitre ${test.targetNumber}`}>
       {/* Barre du haut : quitter + progression */}
       <div className="flex items-center gap-3 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3">
-        <button type="button" onClick={requestClose} aria-label={inRdv ? 'Quitter les questions' : 'Quitter le test'} className="flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
+        <button type="button" onClick={requestClose} aria-label="Quitter le test" className="flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
           <X className="h-6 w-6" strokeWidth={2} />
         </button>
         <div className="h-1 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
@@ -259,7 +252,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
               className="flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-blue-600 text-[16px] font-semibold text-white hover:bg-blue-700 disabled:bg-slate-100 disabled:text-slate-500 dark:bg-blue-600 dark:hover:bg-blue-500 dark:disabled:bg-slate-800 dark:disabled:text-slate-500 cursor-pointer disabled:cursor-default"
             >
               {answered && isRight && <Check className="h-5 w-5" aria-hidden="true" />}
-              {idx + 1 >= total && !inRdv ? 'Voir mon résultat' : 'Continuer'}
+              {idx + 1 >= total ? 'Voir mon résultat' : 'Continuer'}
             </button>
           )}
           {phase === 'result' && (
@@ -288,14 +281,14 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
         <div className="fixed inset-0 z-[95] flex items-end justify-center bg-slate-950/50 p-4 sm:items-center" role="dialog" aria-modal="true" aria-labelledby="unlock-quit">
           <div className="w-full max-w-sm space-y-4 rounded-xl border border-slate-200 bg-white p-5 shadow-xl dark:border-slate-800 dark:bg-slate-900">
             <div className="space-y-1">
-              <h3 id="unlock-quit" className="text-[18px] font-bold text-slate-900 dark:text-white">{inRdv ? 'Quitter les questions ?' : 'Quitter le test ?'}</h3>
+              <h3 id="unlock-quit" className="text-[18px] font-bold text-slate-900 dark:text-white">Quitter le test ?</h3>
               <p className="text-[14px] text-slate-700 dark:text-slate-300">
-                {inRdv ? 'Tes réponses sont gardées. Tu referas une nouvelle série.' : errors ? 'Tes réponses déjà données sont gardées. Le reste t’attendra dans « Révisions ».' : practice ? 'Tu pourras refaire l’entraînement plus tard.' : 'Le chapitre restera verrouillé. Tu pourras retenter le test plus tard.'}
+                {errors ? 'Tes réponses déjà données sont gardées. Le reste t’attendra dans « Révisions ».' : practice ? 'Tu pourras refaire l’entraînement plus tard.' : 'Le chapitre restera verrouillé. Tu pourras retenter le test plus tard.'}
               </p>
             </div>
             <div className="grid gap-2">
               <button type="button" onClick={() => setConfirmQuit(false)} className="h-12 w-full rounded-lg bg-blue-600 font-semibold text-white hover:bg-blue-700 cursor-pointer">
-                {inRdv ? 'Continuer les questions' : 'Continuer le test'}
+                Continuer le test
               </button>
               <button type="button" onClick={onClose} className="h-12 w-full rounded-lg border border-slate-300 font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer">
                 Quitter
