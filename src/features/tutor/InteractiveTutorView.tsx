@@ -68,14 +68,14 @@ import { VideoPoster } from '../explainer/VideoPoster';
 const LessonExplainer = React.lazy(() => import('../explainer/LessonExplainer'));
 import { afterShine } from '../../lib/shineClick';
 import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
-import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
+import { exerciseForReturn } from '../../lib/curriculum/optionShuffle';
 import { soundFX } from '../../lib/audioEffects';
 import { lessonXp, lessonXpAfterMistakes, type MiniLessonXp } from '../../lib/gamification/gamification';
 import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
 import { reportStudyAnswer, startStudyActivity, subjectCardKey } from '../../lib/studyChrono';
 import { ChaptersInProgressNote } from '../../components/common/ChaptersInProgressNote';
 import { EMPTY_SUBJECT_KONAN_MESSAGE } from '../../lib/contentNotices';
-import { findReviewExercise, forgetReview, getDueReviews, recordReviewAnswer } from '../../lib/curriculum/reviewMemory';
+import { findReviewExercise, forgetReview, getDueReviews, getReviewMap, recordReviewAnswer } from '../../lib/curriculum/reviewMemory';
 import { useKonanCoach, KonanCoachBubble } from './konanCoach';
 import { FeynmanChallenge } from './FeynmanChallenge';
 import { pullLearning, startLearningSync } from '../../lib/curriculum/learningCloudSync';
@@ -145,6 +145,8 @@ interface WarmupItem {
   stepIndex: number;
   point: CurriculumPoint;
   chapterId: string;
+  /** Combien de fois l'élève a déjà vu cette question : l'ordre des réponses change à chaque retour. */
+  seen: number;
 }
 
 type LessonPhase =
@@ -495,6 +497,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // File d'attente pour la boucle de rattrapage
   const [catchupQueue, setCatchupQueue] = useState<number[]>([]);
   const [currentCatchupQueueIndex, setCurrentCatchupQueueIndex] = useState<number>(0);
+  // Essais ratés pendant le rattrapage, par étape : la question revient avec un autre ordre de réponses
+  const [catchupFails, setCatchupFails] = useState<Record<number, number>>({});
 
   // Statistiques globales de la séance
   const [totalFirstTryCorrect, setTotalFirstTryCorrect] = useState<number>(0);
@@ -581,7 +585,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         if (out.length >= limit) break;
         const found = findReviewExercise(chapters, entry);
         if (!found) { forgetReview(userId, entry.exerciseId); continue; }
-        out.push({ exercise: found.exercise, stepIndex: found.stepIndex, point: found.point, chapterId: found.chapter.id });
+        out.push({ exercise: found.exercise, stepIndex: found.stepIndex, point: found.point, chapterId: found.chapter.id, seen: entry.seen || 0 });
       }
       return out;
     } catch {
@@ -712,6 +716,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         const queue = bm.missed.filter((i) => !bm.mastered.includes(i));
         if (queue.length > 0) {
           setCatchupQueue(queue);
+          setCatchupFails({});
           setCurrentCatchupQueueIndex(0);
           setPhase('catchup');
           return;
@@ -816,18 +821,35 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     return exerciseIndex;
   }, [phase, exerciseIndex, catchupQueue, currentCatchupQueueIndex, warmupItem]);
 
+  // Fois où chaque question de la leçon avait déjà été vue AVANT cette leçon (figé pendant la leçon)
+  const seenBefore: Record<string, number> = useMemo(() => {
+    const map = getReviewMap(userId);
+    return Object.fromEntries(pointExercises.map((e) => [e.id, map[e.id]?.seen ?? 0]));
+  }, [userId, pointExercises]);
+
+  /**
+   * Numéro du passage de la question affichée (0 = première fois). Il monte à chaque retour : rattrapage de fin de
+   * leçon, nouvel essai du rattrapage, leçon refaite, révision. L'ordre des réponses change avec lui.
+   */
+  const activeAttempt: number = useMemo(() => {
+    if (phase === 'warmup') return (warmupItem?.seen ?? 0) + 1;
+    const seen = seenBefore[pointExercises[activeStepIndex]?.id ?? ''] ?? 0;
+    const learningAttempt = seen > 0 ? seen + 1 : 0;
+    return phase === 'catchup' ? learningAttempt + 1 + (catchupFails[activeStepIndex] ?? 0) : learningAttempt;
+  }, [phase, warmupItem, seenBefore, pointExercises, activeStepIndex, catchupFails]);
+
   // Exercice de compréhension associé à l'étape active
   const activeExercise: InteractiveExercise | undefined = useMemo(() => {
     if (phase === 'warmup') {
-      return warmupItem ? shuffleExerciseOptions(warmupItem.exercise) : undefined;
+      return warmupItem ? exerciseForReturn(warmupItem.exercise, activeAttempt) : undefined;
     }
     if (phase === 'learning' || phase === 'catchup') {
       const exercise = pointExercises[activeStepIndex];
-      // Ordre des propositions mélangé (la bonne réponse n'est plus toujours en A)
-      return exercise ? shuffleExerciseOptions(exercise) : undefined;
+      // Ordre des propositions mélangé (la bonne réponse n'est plus toujours en A), et changé à chaque retour
+      return exercise ? exerciseForReturn(exercise, activeAttempt) : undefined;
     }
     return undefined;
-  }, [phase, activeStepIndex, pointExercises, warmupItem]);
+  }, [phase, activeStepIndex, pointExercises, warmupItem, activeAttempt]);
 
   // Question suivante, leçon suivante, rattrapage : l'écran remonte en haut (fondateur 2026-12-25 : l'élève
   // descendait pour répondre et la question suivante restait affichée en bas)
@@ -1047,6 +1069,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         if (missedIndices.length > 0) {
           setPhase('catchup');
           setCatchupQueue([...missedIndices]);
+          setCatchupFails({});
           setCurrentCatchupQueueIndex(0);
         } else {
           finishMiniLesson();
@@ -1062,6 +1085,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           setCurrentCatchupQueueIndex(0);
         }
       } else {
+        setCatchupFails(prev => ({ ...prev, [activeStepIndex]: (prev[activeStepIndex] ?? 0) + 1 }));
         setCurrentCatchupQueueIndex(prev => (prev + 1) % catchupQueue.length);
       }
     }
@@ -2162,9 +2186,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       currentPoint.formulas && currentPoint.formulas.length > 0
         ? `Manipuler la formule clé : ${currentPoint.formulas[0].name}`
         : `Identifier les principes d’application et la démarche rigoureuse`,
-      currentPoint.keyRule
-        ? `Retenir le réflexe d'examen : ${currentPoint.keyRule}`
-        : `Éviter les erreurs classiques et pièges fréquents signalés aux examens`,
+      // Jamais la règle elle-même ici (fondateur 2026-12-29) : l'élève doit d'abord chercher
+      `Éviter les erreurs classiques et pièges fréquents signalés aux examens`,
       isVideo
         ? 'Suivre l’explication animée jusqu’au bout et répondre aux questions posées pendant l’histoire'
         : `Réussir les ${numQuestions} étapes progressives pour valider cette leçon avec un score de ${numQuestions}/${numQuestions}`
@@ -2725,7 +2748,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               <MatchPairsExercise
                 key={`${phase}-${activeExercise.id}-${activeStepIndex}-${warmupIndex}-${currentCatchupQueueIndex}-${catchupQueue.length}-${attemptNonce}`}
                 pairs={activeExercise.pairs!}
-                seed={activeExercise.id}
+                seed={activeAttempt > 0 ? `${activeExercise.id}#${activeAttempt}` : activeExercise.id}
                 locked={isAnswerChecked}
                 onMistake={handleMatchMistake}
                 onComplete={handleMatchDone}
