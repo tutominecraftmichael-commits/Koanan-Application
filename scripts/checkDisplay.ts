@@ -102,9 +102,15 @@ for (const [g, s] of PAIRS) {
       checkVisual(w, p.visualSchema);
       for (const st of p.structuredSteps || []) {
         checkText(`${w} fiche`, st.paragraphText); checkText(`${w} astuce`, (st as { konanTip?: string }).konanTip);
+        checkText(`${w} titre d'étape`, st.stepTitle); checkText(`${w} règle d'étape`, st.keyRule);
+        if (st.formula) { checkText(`${w} nom de formule`, st.formula.name); checkFormulaBox(w, st.formula.formula); checkText(`${w} note de formule`, st.formula.note); }
+        for (const t of [st.tryFirst?.prompt, st.tryFirst?.reveal, ...(st.tryFirst?.options || [])]) checkText(`${w} essaie d'abord`, t);
         checkVisual(w, st.visualSchema); checkVisual(w, st.exercise?.courseVisualSchema); checkVisual(w, st.exercise?.visualSchema);
       }
+      for (const line of p.notebook || []) checkText(`${w} résumé à recopier`, line);
       for (const ex of p.exercises || []) {
+        const v = ex.variant;
+        for (const t of [...(ex.wrongWhy || []), ...(ex.wrongHints || []), v?.prompt, v?.explanation, ...(v?.options || []), ...(v?.wrongWhy || [])]) checkText(`${w} correction ou variante`, t ?? undefined);
         checkVisual(w, ex.courseVisualSchema); checkVisual(w, ex.visualSchema);
         checkText(`${w} question`, ex.prompt); checkText(`${w} explication`, ex.explanation);
         for (const o of ex.options || []) checkText(`${w} proposition`, o);

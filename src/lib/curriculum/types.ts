@@ -1318,10 +1318,41 @@ export interface InteractiveExercise {
    * Pas partout (fondateur) : 2 questions au maximum par mini-leçon, sur les calculs difficiles seulement.
    */
   wrongHints?: (string | null)[];
+  /**
+   * « Ton erreur : … » (fondateur 2026-12-29) : une phrase par proposition fausse, dans l'ordre de `options` (null pour
+   * la bonne réponse), montrée APRÈS la réponse, dans la correction. Elle dit l'erreur exacte que l'élève a faite.
+   * Seulement sur les questions de calcul. Rien à voir avec les pistes (`wrongHints`), données AVANT le 2e essai.
+   */
+  wrongWhy?: (string | null)[];
+  /**
+   * Même type de question avec d'autres nombres : c'est elle qui est posée quand la question revient (rattrapage,
+   * révision), une fois sur deux. La mémoire de l'élève reste attachée à la question d'origine (même `id`).
+   */
+  variant?: ExerciseVariant;
   /** Figure affichée dans la FICHE DE COURS de l'étape qui pose cette question (elle enseigne la notion). */
   courseVisualSchema?: PointVisualSchema;
   /** Force l'affichage (true) ou le masquage (false) de la Calculatrice KONAN sur cette question. */
   allowCalculator?: boolean;
+}
+
+export interface ExerciseVariant {
+  prompt: string;
+  options: string[];
+  correctAnswerIndex: number;
+  explanation: string;
+  wrongWhy?: (string | null)[];
+}
+
+/**
+ * « Essaie d'abord » : une petite question posée AVANT la fiche, pour que l'élève cherche avant de lire la règle.
+ * Aucun XP, aucune erreur comptée. 1 ou 2 par mini-leçon au maximum, seulement à la première lecture de la leçon.
+ */
+export interface StepTryFirst {
+  prompt: string;
+  options: string[];
+  correctAnswerIndex: number;
+  /** Ce qu'on dit après son choix (juste ou faux) : la réponse, et pourquoi, en une ou deux phrases. */
+  reveal: string;
 }
 
 export interface PointFormula {
@@ -1390,6 +1421,8 @@ export interface StructuredLessonStep {
   visualSchema?: PointVisualSchema;
   oralStory?: OralStorySpec;
   interactiveLab?: InteractiveLabSpec;
+  /** Question posée avant de montrer la fiche (l'élève essaie d'abord). */
+  tryFirst?: StepTryFirst;
   exercise: InteractiveExercise;
 }
 
@@ -1407,6 +1440,8 @@ export interface CurriculumPoint {
   exercise?: InteractiveExercise; // Rétrocompatibilité
   formula?: PointFormula; // Formule principale unique (ancien format des fichiers 2de C, conservé pour compatibilité)
   structuredSteps?: StructuredLessonStep[]; // 8 étapes séquentielles 1-pour-1 (cours dédié + formule dédiée + QCM dédié)
+  /** « À recopier dans ton cahier » : exactement 3 lignes courtes, montrées à la fin de la mini-leçon. */
+  notebook?: string[];
 }
 
 /**

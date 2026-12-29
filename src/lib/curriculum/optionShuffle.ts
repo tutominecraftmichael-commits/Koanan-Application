@@ -61,8 +61,9 @@ function withOrder(exercise: InteractiveExercise, order: number[]): InteractiveE
     ...exercise,
     options: order.map(i => options[i]),
     correctAnswerIndex: order.indexOf(correct),
-    // Les pistes suivent leur proposition
+    // Les pistes et les explications d'erreur suivent leur proposition
     ...(exercise.wrongHints ? { wrongHints: order.map(i => exercise.wrongHints![i] ?? null) } : {}),
+    ...(exercise.wrongWhy ? { wrongWhy: order.map(i => exercise.wrongWhy![i] ?? null) } : {}),
   };
 }
 
@@ -78,22 +79,42 @@ const MAX_PASSAGES = 40;
  * Question qui REVIENT (fondateur, 2026-12-29 : « mélanger les réponses quand une question revient ») : l'élève doit
  * retrouver la réponse, pas se souvenir de sa place. `attempt` = numéro du passage (0 = première fois, même ordre
  * qu'avant). À chaque passage l'ordre change, et la bonne réponse n'est jamais à la même place qu'au passage précédent.
+ * Si la question a une variante (même calcul, autres nombres), c'est elle qui est posée un passage sur deux : tout de
+ * suite après une erreur, l'élève refait donc le calcul au lieu de se rappeler la bonne réponse qu'il vient de lire.
  */
 export function exerciseForReturn(exercise: InteractiveExercise, attempt: number): InteractiveExercise {
   const n = Math.max(0, Math.floor(attempt)) % MAX_PASSAGES;
   let shown = shuffleExerciseOptions(exercise);
   let lastPlace = shown.correctAnswerIndex;
   for (let k = 1; k <= n; k++) {
-    if (!canShuffle(exercise)) { shown = exercise; lastPlace = exercise.correctAnswerIndex; continue; }
-    const seed = `${exercise.id}::${exercise.prompt}::${k}`;
-    const order = seededOrder(exercise.options!.length, seed);
-    const place = order.indexOf(exercise.correctAnswerIndex!);
+    const asked = k % 2 === 1 ? withVariant(exercise) : exercise;
+    if (!canShuffle(asked)) { shown = asked; lastPlace = asked.correctAnswerIndex; continue; }
+    const seed = `${asked.id}::${asked.prompt}::${k}`;
+    const order = seededOrder(asked.options!.length, seed);
+    const place = order.indexOf(asked.correctAnswerIndex!);
     if (place === lastPlace) {
       const other = (place + 1 + (hashString(seed) % (order.length - 1))) % order.length;
       [order[place], order[other]] = [order[other], order[place]];
     }
-    shown = withOrder(exercise, order);
+    shown = withOrder(asked, order);
     lastPlace = shown.correctAnswerIndex;
   }
   return shown;
+}
+
+/** La variante à la place de la question, sous le même identifiant (les pistes sont celles des nombres d'origine). */
+function withVariant(exercise: InteractiveExercise): InteractiveExercise {
+  const v = exercise.variant;
+  if (!v) return exercise;
+  return {
+    ...exercise,
+    prompt: v.prompt,
+    options: v.options,
+    correctAnswerIndex: v.correctAnswerIndex,
+    explanation: v.explanation,
+    wrongWhy: v.wrongWhy,
+    wrongHints: undefined,
+    hint: undefined,
+    visualSchema: undefined,
+  };
 }

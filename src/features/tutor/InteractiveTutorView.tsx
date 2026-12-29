@@ -24,7 +24,8 @@ import {
   Target,
   Timer,
   X,
-  Lightbulb
+  Lightbulb,
+  NotebookPen
 } from 'lucide-react';
 import type { TutorContext } from '../../services/tutorApi';
 import type {
@@ -78,6 +79,7 @@ import { EMPTY_SUBJECT_KONAN_MESSAGE } from '../../lib/contentNotices';
 import { findReviewExercise, forgetReview, getDueReviews, getReviewMap, recordReviewAnswer } from '../../lib/curriculum/reviewMemory';
 import { useKonanCoach, KonanCoachBubble } from './konanCoach';
 import { FeynmanChallenge } from './FeynmanChallenge';
+import { TryFirstCard } from './TryFirstCard';
 import { pullLearning, startLearningSync } from '../../lib/curriculum/learningCloudSync';
 import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../components/common/MathRenderer';
 import { MatchPairsExercise } from './MatchPairsExercise';
@@ -851,6 +853,17 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     return undefined;
   }, [phase, activeStepIndex, pointExercises, warmupItem, activeAttempt]);
 
+  /**
+   * « Essaie d'abord » (fondateur 2026-12-29) : certaines étapes posent une petite question AVANT la fiche. Seulement la
+   * première fois qu'on suit la leçon ; ni XP ni erreur. La fiche et la question de l'étape arrivent juste après.
+   */
+  const [triedSteps, setTriedSteps] = useState<string[]>([]);
+  const tryKey = `${currentPoint?.id}#${activeStepIndex}`;
+  const tryFirst = phase === 'learning' && activeAttempt === 0 && !currentItem?.isReview && !triedSteps.includes(tryKey)
+    ? currentPoint?.structuredSteps?.[activeStepIndex]?.tryFirst
+    : undefined;
+  const tryOpen = Boolean(tryFirst);
+
   // Question suivante, leçon suivante, rattrapage : l'écran remonte en haut (fondateur 2026-12-25 : l'élève
   // descendait pour répondre et la question suivante restait affichée en bas)
   useEffect(() => {
@@ -861,7 +874,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     } catch {
       // Ignore
     }
-  }, [phase, activeItemIndex, activeStepIndex, warmupIndex, attemptNonce]);
+  }, [phase, activeItemIndex, activeStepIndex, warmupIndex, attemptNonce, tryOpen]);
 
   const isMatchExercise = activeExercise?.type === 'match' && (activeExercise.pairs?.length ?? 0) >= 2;
   // Phrase à compléter (mots proposés) et Vrai / Faux : mêmes réponses qu'un QCM, autre présentation
@@ -2455,7 +2468,16 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       {/* =================================================================== */}
       {/* MODE DUOLINGO : 1 SEUL POINT DE COURS -> 1 QCM -> SUIVANT           */}
       {/* =================================================================== */}
-      {questionPhase && activeExercise && activeCourseSlice && (
+      {tryFirst && (
+        <TryFirstCard
+          key={tryKey}
+          id={tryKey}
+          question={tryFirst}
+          small={screenShape === 'flat'}
+          onDone={() => setTriedSteps(prev => [...prev, tryKey])}
+        />
+      )}
+      {questionPhase && !tryOpen && activeExercise && activeCourseSlice && (
         <div className="space-y-4 duo:grid duo:grid-cols-2 duo:grid-rows-[auto_auto_1fr] duo:items-start flat:gap-x-4 duo:space-y-0 lg:gap-x-7">
           <div className="space-y-4 empty:hidden duo:col-start-1 duo:row-start-1 duo:mb-3">
           {/* Question DE MÉMOIRE : la fiche reste cachée tant que l'élève n'a pas répondu */}
@@ -2869,6 +2891,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             const fixedMatch = isAnswerCorrect && isMatchExercise && matchMistakes > 0;
             // Libellés honnêtes : « Terminer la leçon » seulement quand c'est vraiment la fin
             const lastStep = activeStepIndex === totalSteps - 1;
+            const myMistake = !isAnswerCorrect && selectedOptionIndex !== null ? activeExercise.wrongWhy?.[selectedOptionIndex] : null;
             const errorsPending = missedIndices.length > 0 || !isAnswerCorrect;
             const label = phase === 'warmup'
               ? (isLastQuestionOfPhase ? 'Passer à la leçon du jour' : 'Question suivante')
@@ -2916,7 +2939,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       </span>
                     )}
                   </div>
-                  <div className={`text-[14px] leading-relaxed max-h-44 overflow-y-auto duo:col-start-1 duo:row-start-2 duo:mt-2 lg:text-[15px] flat:mt-1 flat:max-h-[30vh] flat:leading-snug ${isAnswerCorrect ? 'text-emerald-950 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
+                  <div className={`text-[14px] leading-relaxed ${myMistake ? 'max-h-[38vh] flat:max-h-[50vh]' : 'max-h-44 flat:max-h-[30vh]'} overflow-y-auto pb-1.5 duo:col-start-1 duo:row-start-2 duo:mt-2 lg:text-[15px] flat:mt-1 flat:leading-snug ${isAnswerCorrect ? 'text-emerald-950 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
                     {fixedMatch && (
                       <p className="font-semibold mb-1">
                         {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier. Tu t’es corrigé, la question est faite.
@@ -2924,6 +2947,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     )}
                     {!isAnswerCorrect && !isMatchExercise && activeExercise.options && activeExercise.correctAnswerIndex !== undefined && (
                       <p className="font-semibold mb-1">La bonne réponse : <MathRenderer text={activeExercise.options[activeExercise.correctAnswerIndex]} /></p>
+                    )}
+                    {/* Questions de calcul : l'erreur exacte que l'élève vient de faire (fondateur 2026-12-29) */}
+                    {myMistake && (
+                      <p className="my-1.5 border-l-4 border-orange-400 pl-2.5">
+                        <span className="font-semibold">Ton erreur : </span><MathRenderer text={myMistake} />
+                      </p>
                     )}
                     <MathRenderer text={activeExercise.explanation} />
                   </div>
@@ -3092,6 +3121,20 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               </p>
             ) : mistakeCount > 0 && (
               <p className="-mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">{sessionBaseXp} XP moins 1 XP par erreur ({mistakeCount} erreur{mistakeCount > 1 ? 's' : ''} : −{sessionBaseXp - sessionXp} XP). Les questions ratées reviendront dans tes révisions.</p>
+            )}
+
+            {/* Le résumé de la leçon en 3 lignes, à recopier (fondateur 2026-12-29). Rien à valider : le bouton est juste dessous. */}
+            {currentPoint?.notebook && currentPoint.notebook.length > 0 && (
+              <div className="k-card p-4 text-left flat:p-3">
+                <p className="flex items-center gap-2 font-display text-[15.5px] font-extrabold text-slate-900 dark:text-white">
+                  <NotebookPen className="h-[18px] w-[18px] shrink-0 text-blue-600 dark:text-blue-300" aria-hidden="true" /> À recopier dans ton cahier
+                </p>
+                <ol className="mt-2 divide-y divide-blue-100 border-l-2 border-red-300 pl-3 dark:divide-white/10 dark:border-red-400/50">
+                  {currentPoint.notebook.map((line, i) => (
+                    <li key={i} className="py-1.5 text-[14.5px] leading-snug text-slate-800 dark:text-slate-100"><MathRenderer text={line} /></li>
+                  ))}
+                </ol>
+              </div>
             )}
 
             {/* KONAN Pro : méthode Feynman à la demande, après chaque leçon */}

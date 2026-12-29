@@ -58,6 +58,9 @@ for (const grade of GRADES) {
           const at = `${where} › étape ${s.stepNumber}`;
           for (const f of ['stepTitle', 'stepTheme', 'paragraphText']) check(f, s[f], stepVisual, at);
           if (s.exercise) for (const f of ['prompt', 'explanation']) check(f, s.exercise[f], stepVisual, at);
+          // Variante et « Essaie d'abord » : affichés sans la figure de l'étape
+          for (const f of ['prompt', 'explanation']) check(`variante.${f}`, s.exercise?.variant?.[f], false, at);
+          for (const f of ['prompt', 'reveal']) check(`essaie d'abord.${f}`, s.tryFirst?.[f], false, at);
         }
         // Les questions reprises dans exercises[] n'ont pas l'illustration de leur étape
         for (const q of (p.exercises || []) as any[]) {
@@ -68,6 +71,7 @@ for (const grade of GRADES) {
         // Textes absents : « le sujet 1 », « le texte d'Epictète », « Selon le texte »… (aucun texte n'est affiché avec la question)
         const questions = [...((p.structuredSteps || []) as any[]).map((s) => s.exercise).filter(Boolean), ...((p.exercises || []) as any[])];
         for (const q of questions) {
+          if (q.variant && missingTextRef(q.variant.prompt)) problems.push(`${where} [variante] texte absent : ${q.variant.prompt.slice(0, 110)}`);
           if (typeof q.prompt !== 'string') continue;
           const ref = missingTextRef(q.prompt);
           if (!ref) continue;

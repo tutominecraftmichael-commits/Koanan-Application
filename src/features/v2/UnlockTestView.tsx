@@ -177,6 +177,10 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
               {answered && q.explanation && (
                 <div className={`mt-4 rounded-lg border px-4 py-3 text-[14px] leading-relaxed text-slate-800 dark:text-slate-200 ${isRight ? 'border-emerald-300 bg-emerald-50/60 dark:border-emerald-800 dark:bg-emerald-500/10' : 'border-orange-300 bg-orange-50/60 dark:border-orange-800 dark:bg-orange-500/10'}`}>
                   <p className={`mb-1 font-semibold ${isRight ? 'text-emerald-800 dark:text-emerald-300' : 'text-orange-800 dark:text-orange-300'}`}>{isRight ? 'Bonne réponse.' : 'Réponse incorrecte.'}</p>
+                  {/* Questions de calcul : l'erreur exacte que l'élève a faite, avant la correction */}
+                  {!isRight && picked !== null && q.wrongWhy?.[picked] && (
+                    <p className="mb-1.5"><strong className="font-semibold">Ton erreur :</strong> <MathRenderer text={q.wrongWhy[picked]!} /></p>
+                  )}
                   <MathRenderer text={q.explanation} />
                 </div>
               )}
