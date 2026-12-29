@@ -9,6 +9,7 @@ import { Choice, RdvScene, TextButton } from './parts';
 const pop = () => { try { soundFX.playCheckmarkPop(); } catch { /* son indisponible */ } };
 const SHORT_DAYS = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
 const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const notificationsOn = () => typeof Notification !== 'undefined' && Notification.permission === 'granted';
 
 /**
  * Les 3 rendez-vous de la semaine : KONAN les propose d'après l'emploi du temps et le trajet, l'élève peut changer un
@@ -85,7 +86,9 @@ export const RendezvousSetup: React.FC<{ userId: string; classSlots: ClassSlot[]
         pose="done"
         onClose={onClose}
         say={next ? `C’est noté. On se voit ${dayLabel(next.ymd, now.ymd)}, à ${hourLabel(next.start)}.` : 'C’est noté.'}
-        detail="Ouvre KONAN à cette heure-là : je t’attends sur l’accueil."
+        detail={notificationsOn()
+          ? 'Je t’envoie une notification 10 minutes avant. Tu la touches, et on commence.'
+          : 'Active les notifications sur l’accueil : je te préviens 10 minutes avant.'}
         footer={<button type="button" onClick={onClose} className="k-btn">D’accord</button>}
       >
         <SlotList slots={slots} />

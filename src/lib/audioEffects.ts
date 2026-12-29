@@ -338,6 +338,23 @@ class SoundFX {
   }
 
   /**
+   * Notification reçue pendant que KONAN est à l'écran (fondateur, 2026-12-29) : le son d'une bonne réponse.
+   * Renvoie false si le son n'a pas pu être joué (sons coupés, ou téléphone qui attend un premier toucher).
+   */
+  public async playNotification(): Promise<boolean> {
+    if (this.isMuted) return false;
+    const ctx = this.getContext();
+    if (!ctx) return false;
+    if (ctx.state !== 'running') {
+      this.safelyResume(ctx);
+      for (let i = 0; i < 5 && (ctx.state as string) !== 'running'; i++) await new Promise((r) => window.setTimeout(r, 50));
+      if ((ctx.state as string) !== 'running') return false;
+    }
+    this.playCorrect();
+    return true;
+  }
+
+  /**
    * Bonne réponse avec progression musicale selon la série (`streak`) :
    * la note monte d'un cran à chaque réussite d'affilée (gamme pentatonique sobre et cristalline).
    */

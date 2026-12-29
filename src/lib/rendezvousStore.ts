@@ -1,9 +1,9 @@
 /**
  * Rendez-vous avec KONAN : ce qui est gardé sur le téléphone (par compte).
- * Étape 1 : essai sur le compte administrateur seulement ; pas encore copié dans le compte ni relié aux notifications.
+ * Essai sur le compte administrateur seulement ; pas encore copié dans le compte. Notifications : services/rendezvousAlerts.ts.
  */
 import type { StemSubCategory } from './curriculum/types';
-import { applyLesson, type RdvDone, type RdvExtra, type RdvPlan, type RdvTask } from './rendezvous';
+import { applyLesson, DAY_OPEN, LAST_CALL, nextRendezvous, nowOf, type RdvDone, type RdvExtra, type RdvPlan, type RdvTask } from './rendezvous';
 
 export interface ClassPlace { chapterId: string; pointId: string; ymd: string }
 
@@ -47,7 +47,22 @@ function signal(): void {
   try { window.dispatchEvent(new Event(RDV_EVENT)); } catch { /* pas de fenêtre (tests) */ }
 }
 
+/** Interrupteur des rendez-vous (compte administrateur), lu par le dépôt des notifications. */
+let mode = false;
+export function setRendezvousMode(on: boolean): void {
+  if (mode === on) return;
+  mode = on;
+  signal();
+}
+export const rendezvousMode = (): boolean => mode;
+
+/** Demande faite avant que l'écran des rendez-vous soit chargé (notification touchée, appli fermée). */
+let waiting: RdvOpen | null = null;
+export const waitingOpen = (): RdvOpen | null => waiting;
+export function clearWaitingOpen(): void { waiting = null; }
+
 export function openRendezvous(what: RdvOpen): void {
+  waiting = what;
   try { window.dispatchEvent(new CustomEvent(RDV_OPEN_EVENT, { detail: what })); } catch { /* pas de fenêtre */ }
 }
 
@@ -110,4 +125,13 @@ export function noteLessonDone(uid: string, pointId: string, seconds: number, to
   if (!s || !task || s.openLesson !== pointId) return;
   const tasks = s.tasks.map((t, i) => (i === s.index ? applyLesson(t, pointId, 'done') : t));
   writeSession(uid, { ...s, tasks, openLesson: null, workedSeconds: s.workedSeconds + Math.min(30 * 60, Math.max(0, Math.round(seconds) || 0)) });
+}
+
+/** Notification touchée : la séance peut-elle s'ouvrir maintenant ? (rendez-vous d'aujourd'hui, pas fait, avant 22 h 15) */
+export function canStartNow(uid: string): boolean {
+  const now = nowOf();
+  if (now.minute < DAY_OPEN || now.minute > LAST_CALL) return false;
+  if (readSession(uid, now.ymd)) return true;
+  const data = readRdv(uid);
+  return Boolean(data.plan && nextRendezvous(data.plan, data.extras, closedDays(data), now)?.ymd === now.ymd);
 }

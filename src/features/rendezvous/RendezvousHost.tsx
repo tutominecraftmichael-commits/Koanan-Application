@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
-import { RDV_OPEN_EVENT, type RdvOpen } from '../../lib/rendezvousStore';
+import { clearWaitingOpen, RDV_OPEN_EVENT, waitingOpen, type RdvOpen } from '../../lib/rendezvousStore';
 import { useSubjectCards } from '../v2/useSubjectCards';
 import { RendezvousSession, type RendezvousSessionProps } from './RendezvousSession';
 import { RendezvousSetup } from './RendezvousSetup';
@@ -13,13 +13,16 @@ type Props = Omit<RendezvousSessionProps, 'grade' | 'cards' | 'refresh' | 'onClo
   onOpenChange: (open: boolean) => void;
 };
 
-/** Les écrans des rendez-vous avec KONAN, ouverts depuis la carte de l'accueil (RDV_OPEN_EVENT). */
+/** Les écrans des rendez-vous avec KONAN, ouverts depuis la carte de l'accueil ou une notification (RDV_OPEN_EVENT). */
 export const RendezvousHost: React.FC<Props> = ({ grade, inLesson, onOpenChange, ...rest }) => {
   const { cards, refresh } = useSubjectCards(rest.userId, grade);
-  const [open, setOpen] = useState<RdvOpen | null>(null);
+  const [open, setOpen] = useState<RdvOpen | null>(waitingOpen);
 
   useEffect(() => {
+    if (waitingOpen() === 'seance') onOpenChange(true);
+    clearWaitingOpen();
     const onRequest = (e: Event) => {
+      clearWaitingOpen();
       const what = (e as CustomEvent).detail === 'reglage' ? 'reglage' : 'seance';
       setOpen(what);
       if (what === 'seance') onOpenChange(true);
