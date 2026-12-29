@@ -177,6 +177,7 @@ const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
 import { addQuestLesson, GOLD_EVENT, QUEST_EVENT, setTomorrowPlanMode } from './lib/questTime';
+import { canStartNow, noteLessonDone, openRendezvous, RDV_EVENT, setRendezvousMode } from './lib/rendezvousStore';
 import { schoolCalendarFor, setSchoolCalendar } from './lib/schoolCalendar';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
@@ -187,6 +188,7 @@ import { consumeFreeMock, daysUntil, freeMockAvailable, homeworkTitle, markMockD
 import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
 import { setWorkRhythm } from './lib/studyChrono';
 // Série « Révisions », ouverte depuis Mes matières ou le programme du jour
+const RendezvousHost = lazyView(() => import('./features/rendezvous/RendezvousHost').then(m => m.RendezvousHost));
 const EveningPracticeHost = lazyView(() => import('./features/v2/EveningPractice').then(m => m.EveningPracticeHost));
 import type { SubjectCardModel } from './lib/curriculum/mastery';
 
@@ -238,6 +240,22 @@ function takeEntraideParam(): string | null {
   return id;
 }
 
+/** « ?rendezvous=1 » : notification d'un rendez-vous avec KONAN. */
+function isRendezvousUrl(url: string): boolean {
+  try { return new URL(url, window.location.origin).searchParams.get('rendezvous') === '1'; } catch { return false; }
+}
+
+/** Lit « ?rendezvous=1 » à l'ouverture de l'appli puis l'enlève de l'adresse. */
+function takeRendezvousParam(): boolean {
+  if (typeof window === 'undefined' || !isRendezvousUrl(window.location.href)) return false;
+  try {
+    const u = new URL(window.location.href);
+    u.searchParams.delete('rendezvous');
+    window.history.replaceState(window.history.state, '', `${u.pathname}${u.search}${u.hash}`);
+  } catch { /* adresse laissée telle quelle */ }
+  return true;
+}
+
 export function App() {
   const [state, setState] = useState<AppState>(() => loadAppState());
 
@@ -258,6 +276,8 @@ export function App() {
   // Quêtes du jour : en sortant d'une leçon, l'écran « Quêtes du jour » montre les barres qui ont avancé
   // (il se ferme tout seul si aucune quête n'a bougé)
   const [questRecapOpen, setQuestRecapOpen] = useState(false);
+  // Rendez-vous avec KONAN à l'écran (ou mini-leçon ouverte par lui) : pas de coffres ni de ligue pendant la séance
+  const [rdvOpen, setRdvOpen] = useState(false);
   const closeQuestRecap = useCallback(() => setQuestRecapOpen(false), []);
   // « Pour demain » (2026-12-25) : notification touchée → /?pourdemain=<matière> : l'accueil ouvre la mini-leçon.
   // Appli déjà ouverte : le Service Worker transmet l'adresse (KONAN_OPEN_URL).
@@ -265,15 +285,24 @@ export function App() {
   // Notification Entraide touchée (2026-12-26) : /?entraide=<post> ouvre l'onglet Entraide sur ce post
   const [entraideTarget, setEntraideTarget] = useState<string | null>(() => takeEntraideParam());
   const clearEntraideTarget = useCallback(() => setEntraideTarget(null), []);
+  // Notification d'un rendez-vous touchée (2026-12-29) : /?rendezvous=1 ouvre la séance
+  const [rdvAsked, setRdvAsked] = useState<boolean>(() => takeRendezvousParam());
   useEffect(() => {
     const sw = typeof navigator !== 'undefined' ? navigator.serviceWorker : undefined;
     if (!sw) return;
     const onMessage = (e: MessageEvent) => {
+      // Notification reçue pendant que KONAN est à l'écran : le son d'une bonne réponse, à la place de celui du téléphone
+      if (e.data?.type === 'KONAN_NOTIF_SOUND') {
+        const port = e.ports[0];
+        soundFX.playNotification().then((ok) => port?.postMessage(ok)).catch(() => port?.postMessage(false));
+        return;
+      }
       if (e.data?.type !== 'KONAN_OPEN_URL') return;
       const key = pourDemainParamOf(String(e.data.url || ''));
       if (key) setPourDemainKey(key);
       const post = entraideParamOf(String(e.data.url || ''));
       if (post) setEntraideTarget(post);
+      if (isRendezvousUrl(String(e.data.url || ''))) setRdvAsked(true);
     };
     sw.addEventListener('message', onMessage);
     return () => sw.removeEventListener('message', onMessage);
@@ -282,8 +311,8 @@ export function App() {
   useEffect(() => {
     const prev = prevViewRef.current;
     prevViewRef.current = activeView;
-    if (prev === 'tutor' && activeView !== 'tutor') setQuestRecapOpen(true);
-  }, [activeView]);
+    if (prev === 'tutor' && activeView !== 'tutor' && !rdvOpen) setQuestRecapOpen(true);
+  }, [activeView, rdvOpen]);
   const [focusSession, setFocusSession] = useState<StudySession | null>(null);
   const [activeTutorSession, setActiveTutorSession] = useState<{
     subjectTitle: string;
@@ -787,7 +816,7 @@ export function App() {
   // Plein écran pour TOUTES les séances (2026-12-01, demande du fondateur : 5 min comme 45 min, pour la
   // concentration). Demandé à l'ouverture de la séance (juste après le toucher « Prêt » ou « Commencer »),
   // quitté dès que l'élève revient ailleurs. iPhone : refusé par Apple, la séance reste en plein écran d'appli.
-  const inSessionView = activeView === 'focus' || activeView === 'tutor' || activeView === 'exam';
+  const inSessionView = activeView === 'focus' || activeView === 'tutor' || activeView === 'exam' || rdvOpen;
   // Pas de musique de fond pendant les cours (fondateur 2026-12-22 : « il faut que l'utilisateur se concentre ») :
   // leçon, révisions, devoir, sujet d'examen, correction de devoir en photo. Elle reprend à la sortie.
   const studyQuiet = inSessionView || activeView === 'devoir-photo';
@@ -984,8 +1013,14 @@ export function App() {
       window.addEventListener('konan-homework-changed', register);
       // Quêtes recalculées ou interrupteur « Pour demain » changé : les notifications suivent
       window.addEventListener('konan-quests-changed', register);
+      // Rendez-vous choisis, déplacés, séance commencée ou faite : la relance devenue inutile est retirée
+      let rdvTimer: ReturnType<typeof setTimeout> | undefined;
+      const onRdv = () => { clearTimeout(rdvTimer); rdvTimer = setTimeout(register, 1500); };
+      window.addEventListener(RDV_EVENT, onRdv);
       return () => {
         clearTimeout(timer);
+        clearTimeout(rdvTimer);
+        window.removeEventListener(RDV_EVENT, onRdv);
         clearInterval(retry);
         document.removeEventListener('visibilitychange', onVisible);
         window.removeEventListener('konan-homework-changed', register);
@@ -1410,6 +1445,17 @@ export function App() {
   // « Pour demain » (2026-12-25) : essai sur le compte administrateur (et sur l'ordinateur de développement)
   // avant de l'allumer pour tout le monde
   useEffect(() => { setTomorrowPlanMode(isAdminAccount || import.meta.env.DEV); }, [isAdminAccount]);
+  // Rendez-vous avec KONAN (étape 1, 2026-12-29) : même essai, sur le compte administrateur seulement
+  const rendezvousOn = (isAdminAccount || import.meta.env.DEV) && Boolean(state.userAccount?.isLoggedIn || state.isDemoMode);
+  useEffect(() => { setRendezvousMode(rendezvousOn); }, [rendezvousOn]);
+  // Notification d'un rendez-vous touchée : l'accueil, puis la séance si elle peut commencer (jamais en pleine leçon)
+  useEffect(() => {
+    if (!rdvAsked || !rendezvousOn || !state.userAccount?.isLoggedIn) return;
+    if (activeView === 'landing' || activeView === 'tutor' || activeView === 'exam' || activeView === 'focus') return;
+    if (activeView !== 'dashboard') { setActiveView('dashboard'); return; }
+    setRdvAsked(false);
+    if (canStartNow(state.userAccount.googleId || 'local_student')) openRendezvous('seance');
+  }, [rdvAsked, rendezvousOn, state.userAccount?.isLoggedIn, state.userAccount?.googleId, activeView, setActiveView]);
   // Vacances scolaires : le programme et les notifications ne parlent plus de « cours demain »
   const calendarId = schoolCalendarFor(studentCountry, canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)));
   useEffect(() => { if (setSchoolCalendar(calendarId)) window.dispatchEvent(new Event(QUEST_EVENT)); }, [calendarId]);
@@ -3399,6 +3445,7 @@ export function App() {
                 onOpenLeague={() => setActiveView('league')}
                 onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
                 openQuestKey={pourDemainKey}
+                rendezvous={rendezvousOn}
                 onQuestKeyConsumed={() => setPourDemainKey(null)}
                 notices={screenShape === 'flat' ? <>{holidayBanner('')}{notificationCard}</> : undefined}
               />
@@ -3637,6 +3684,7 @@ export function App() {
                   const { after } = recordCandleActivity(uid, key);
                   const firstTimeToday = markPointDoneToday(uid, pointId);
                   recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
+                  noteLessonDone(uid, pointId, stats.seconds, localYmdOf()); // leçon ouverte par un rendez-vous avec KONAN
                   if (stats.total <= 0) return undefined;
                   // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
                   if (stats.total >= 2) addQuestLesson(uid, key);
@@ -3790,7 +3838,7 @@ export function App() {
 
       {/* Séance sortie du plein écran (bouton retour, geste) : petit bouton pour y revenir, jamais bloquant.
           Mini-leçon : l'icône est dans l'en-tête de la leçon (lot 2 « aube »), le bouton flottant cachait « Continuer ». */}
-      {inSessionView && activeView !== 'tutor' && !isFullscreenNow && isFullscreenSupported() && (
+      {inSessionView && activeView !== 'tutor' && !rdvOpen && !isFullscreenNow && isFullscreenSupported() && (
         <button
           type="button"
           onClick={enterSessionFullscreen}
@@ -3830,6 +3878,28 @@ export function App() {
             grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
             onToast={(m) => showToast(m, 4000)}
           />
+          {rendezvousOn && (
+            <RendezvousHost
+              userId={state.userAccount?.googleId || 'local_student'}
+              grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+              firstName={(effectiveStudentName || '').trim().split(/\s+/)[0] || ''}
+              country={studentCountry || undefined}
+              subjects={state.subjects}
+              classSlots={state.classSlots}
+              inLesson={activeView === 'tutor'}
+              onOpenChange={setRdvOpen}
+              onLaunchLesson={handleLaunchMapLesson}
+              onOpenHomework={openHomeworkPage}
+              onRevisionDone={(info) => {
+                // Une série de questions vaut une mini-leçon pour la bougie, sans XP (comme les révisions)
+                const uid = state.userAccount?.googleId || 'local_student';
+                recordCandleActivity(uid, info.subjectKey, true);
+                updateGamification((prev) => awardMiniLesson(prev.gamification, {
+                  subjectKey: info.subjectKey, pointId: `rdv_${info.chapterId}`, total: info.total, firstTry: info.correct, seconds: info.seconds, inSession: true, multiplier: 1, firstTimeToday: false,
+                }).gamification);
+              }}
+            />
+          )}
         </Suspense>
       )}
 

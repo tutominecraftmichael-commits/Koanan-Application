@@ -27,9 +27,12 @@ import {
 import { usualStudyTime } from './studyHabit';
 import { homeworkToRemind } from '../lib/homework';
 import type { TomorrowAlertDay } from '../lib/dailyQuests';
+import type { RendezvousAlert, RendezvousAlertPlan } from './rendezvousAlerts';
 
 /** Identifiant de « séance » de la notification « Pour demain » (une par soir). */
 export const TOMORROW_ALERT_ID = 'pour-demain';
+/** Rendez-vous avec KONAN : le rappel d'avant et la relance (deux au plus par rendez-vous). */
+export const RENDEZVOUS_ALERT_IDS = { avant: 'rendez-vous', relance: 'rendez-vous-relance' } as const;
 
 /**
  * Alertes de séance (5 min avant, retard, séance manquée, rattrapage) : COUPÉES le 2026-12-26. KONAN V2 ne montre
@@ -65,6 +68,8 @@ export interface PlannedAlert {
   vague?: KonanReminderWave;
   /** Notification « Pour demain » : exactement la quête du soir (le clic ouvre la première mini-leçon). */
   pourDemain?: { pour: TomorrowAlertDay['pour']; items: TomorrowAlertDay['items'] };
+  /** Notification d'un rendez-vous avec KONAN (le clic ouvre la séance). */
+  rendezvous?: Pick<RendezvousAlert, 'moment' | 'heure' | 'unique' | 'devoir'>;
 }
 
 export interface AlertPlanInput {
@@ -80,6 +85,8 @@ export interface AlertPlanInput {
    * (18 h sans cours), qui remplace toutes les autres alertes (séances, 3 vagues du mode libre).
    */
   pourDemain?: TomorrowAlertDay[];
+  /** Rendez-vous avec KONAN (2026-12-29) : ces jours-là, leurs notifications remplacent toutes les autres. */
+  rendezvous?: RendezvousAlertPlan | null;
 }
 
 const MINUTE = 60 * 1000;
@@ -180,11 +187,38 @@ export function planAlerts(
   const subjects = input.subjects || [];
   const out: PlannedAlert[] = [];
 
+  const last = getTodayDateString(addDays(now, days - 1));
+
+  // Rendez-vous avec KONAN : 10 min avant, puis une relance si la séance n'est pas commencée
+  const rdvDays = new Set(input.rendezvous?.days);
+  for (const r of input.rendezvous?.alerts || []) {
+    const sendAt = atLocal(r.ymd, r.time);
+    if (r.ymd > last || sendAt < minSendAt) continue;
+    const alertId = RENDEZVOUS_ALERT_IDS[r.moment];
+    out.push({
+      id: alertDocId(uid, alertId, r.ymd, 'rappel'),
+      key: `${alertId}_${r.ymd}_rappel`,
+      kind: 'rappel',
+      situation: ALERT_KINDS.rappel.situation,
+      sendAt,
+      sessionId: alertId,
+      date: r.ymd,
+      subjectId: '',
+      subjectName: 'ton rendez-vous',
+      startTime: r.heure,
+      endTime: r.heure,
+      durationMinutes: 45,
+      rattrapageA: null,
+      isRattrapage: false,
+      rendezvous: { moment: r.moment, heure: r.heure, ...(r.unique ? { unique: true } : {}), ...(r.devoir ? { devoir: r.devoir } : {}) },
+      ...(input.etudiant ? { etudiant: true } : {}),
+    });
+  }
+
   // « Pour demain » : une seule notification par soir, rien d'autre
   if (input.pourDemain) {
-    const last = getTodayDateString(addDays(now, days - 1));
     for (const day of input.pourDemain) {
-      if (day.ymd > last) continue;
+      if (day.ymd > last || rdvDays.has(day.ymd)) continue;
       const sendAt = atLocal(day.ymd, day.time);
       if (sendAt < minSendAt) continue;
       out.push({
@@ -254,6 +288,7 @@ export function planAlerts(
     const day = addDays(now, d);
     const ymd = getTodayDateString(day);
     const dow = (day.getDay() + 6) % 7;
+    if (rdvDays.has(ymd)) continue; // jour de rendez-vous : ses notifications suffisent
     const started = d === 0 ? getStartedSessionIds(ymd) : new Set<string>();
 
     if (freeMode) {
@@ -387,6 +422,7 @@ function envelopeOf(uid: string, a: PlannedAlert) {
     ...(a.etudiant ? { etudiant: true } : {}),
     ...(a.vague ? { vague: a.vague } : {}),
     ...(a.pourDemain ? { pourDemain: a.pourDemain } : {}),
+    ...(a.rendezvous ? { rendezvous: a.rendezvous } : {}),
   };
 }
 

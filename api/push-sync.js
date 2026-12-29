@@ -19,6 +19,7 @@
 import { loadLocalEnvIfPresent } from './_env.js';
 import { verifyFirebaseIdToken } from './_firebaseToken.js';
 import { cleanPourDemain } from './_tomorrowAlert.js';
+import { cleanRendezvous } from './_rendezvousAlert.js';
 
 const KINDS = new Set(['avant', 'retard', 'manquee', 'rattrapage', 'rappel']);
 const SITUATIONS = new Set(['5_MIN_AVANT', 'RETARD_15_MIN', 'SEANCE_MANQUEE', 'RAPPEL_JOUR']);
@@ -104,9 +105,12 @@ export function cleanEnvelope(data, uid, nowMs = Date.now()) {
   const vague = data.kind === 'rappel' && ['matin', 'soir', 'urgence'].includes(data.vague) ? data.vague : null;
   // « Pour demain » (2026-12-25) : la quête du soir, matière par matière
   const pourDemain = data.kind === 'rappel' && data.pourDemain ? cleanPourDemain(data.pourDemain) : null;
+  // Rendez-vous avec KONAN (2026-12-29) : l'heure, et le devoir qui approche
+  const rendezvous = data.kind === 'rappel' && data.rendezvous ? cleanRendezvous(data.rendezvous) : null;
   return {
     ...(devoir ? { devoir } : {}),
     ...(pourDemain ? { pourDemain } : {}),
+    ...(rendezvous ? { rendezvous } : {}),
     // Étudiant (LMD, BTS) : rappel « bougie + quête » seulement (voir isEtudiantUser dans _konanVoice.js)
     ...(data.kind === 'rappel' && data.etudiant === true ? { etudiant: true } : {}),
     ...(vague ? { vague } : {}),

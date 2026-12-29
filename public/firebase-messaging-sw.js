@@ -11,7 +11,7 @@
 // est gardé au moment où il est chargé. Un cours ouvert une fois reste donc disponible sans Internet.
 // Les fichiers /assets/ ne changent jamais de contenu : ils sont gardés d'une version à l'autre.
 
-const SW_VERSION = 'v-2026-12-25-02';
+const SW_VERSION = 'v-2026-12-29-01';
 const SHELL_CACHE = 'konan-shell-v1';   // page d'accueil, icônes, petits fichiers fixes (rafraîchis à chaque version)
 const ASSETS_CACHE = 'konan-assets-v1'; // morceaux de l'application et cours (nom unique par contenu)
 // Voix des explications animées (2026-12-25) : nom unique par texte dit, donc jamais périmées ;
@@ -158,17 +158,36 @@ function readPush(event) {
   }
 }
 
+/**
+ * Son de KONAN (fondateur, 2026-12-29 : le son d'une bonne réponse). Un site ne peut PAS choisir le son d'une
+ * notification : appli fermée, c'est celui du téléphone. Quand KONAN est à l'écran, la page joue le sien et répond
+ * « joué » : la notification est alors muette, pour ne pas entendre deux sons. Pas de réponse : son du téléphone.
+ */
+async function konanSoundPlayed() {
+  const pages = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+  const page = pages.find((c) => c.focused) || pages.find((c) => c.visibilityState === 'visible');
+  if (!page) return false;
+  return new Promise((resolve) => {
+    const channel = new MessageChannel();
+    const timer = setTimeout(() => resolve(false), 600);
+    channel.port1.onmessage = (e) => { clearTimeout(timer); resolve(e.data === true); };
+    page.postMessage({ type: 'KONAN_NOTIF_SOUND' }, [channel.port2]);
+  });
+}
+
 self.addEventListener('push', (event) => {
   const msg = readPush(event);
   // Toujours une vraie notification du téléphone (jamais de message affiché dans l'application)
   event.waitUntil((async () => {
+    const played = await konanSoundPlayed().catch(() => false);
     await self.registration.showNotification(msg.title, {
       body: msg.body,
       icon: msg.icon || '/icons/konan-notif-192.png',
       badge: msg.badge || '/icons/konan-badge-96.png',
       tag: msg.tag,
       renotify: true,
-      vibrate: [300, 150, 300],
+      // « silent » et « vibrate » ensemble sont refusés par le navigateur
+      ...(played ? { silent: true } : { vibrate: [300, 150, 300] }),
       data: msg.data,
     });
   })());

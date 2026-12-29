@@ -17,6 +17,8 @@ import { ResumeCard } from './ResumeCard';
 import { IconTile } from '../onboarding/burnout/ui';
 import { DailyCheckIn } from '../checkin/DailyCheckIn';
 import { useScreenShape } from '../../lib/useScreenShape';
+import { RendezvousCard } from '../rendezvous/RendezvousCard';
+import { useRendezvous } from '../rendezvous/useRendezvous';
 import { isSnowSeason, SnowCap } from '../../components/konan-holiday-event/HolidaySnow';
 
 /**
@@ -60,6 +62,8 @@ interface Props {
   /** Notification « Pour demain » touchée : matière dont la mini-leçon s'ouvre tout de suite */
   openQuestKey?: string | null;
   onQuestKeyConsumed?: () => void;
+  /** Rendez-vous avec KONAN (étape 1 : compte administrateur seulement). */
+  rendezvous?: boolean;
   /** Téléphone couché : bandeau de l'événement et carte des notifications, rangés dans la colonne de gauche */
   notices?: React.ReactNode;
 }
@@ -77,6 +81,8 @@ function reviewTarget(card: SubjectCardModel): { volet: SubjectCardModel['tracks
   const point = chapter ? pickPoint(chapter.points) : undefined;
   return point ? { volet: track.volet, pointId: point.id } : null;
 }
+
+const NO_SLOTS: ClassSlot[] = [];
 
 /** Prochain devoir (aujourd'hui ou plus tard), le plus proche d'abord ; `ask` : question du dimanche à poser. */
 function useNextHomework(userId: string): { next: HomeworkItem | null; ask: boolean } {
@@ -99,7 +105,7 @@ function useNextHomework(userId: string): { next: HomeworkItem | null; ask: bool
 
 export const HomeV2: React.FC<Props> = ({
   userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, onToast, subjects, classSlots, onImportSchedule,
-  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, onRhythmChange, planTier, openQuestKey, onQuestKeyConsumed, notices,
+  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, onRhythmChange, planTier, openQuestKey, onQuestKeyConsumed, rendezvous = false, notices,
 }) => {
   const shape = useScreenShape();
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
@@ -109,6 +115,9 @@ export const HomeV2: React.FC<Props> = ({
   // « Pour demain » : noter un devoir sans quitter l'accueil
   const quickHomework = tomorrowPlanMode() && Boolean(subjects && classSlots);
   const [noting, setNoting] = useState(false);
+  const rdv = useRendezvous(userId, classSlots || NO_SLOTS, rendezvous);
+  // Le jour d'un rendez-vous (pas encore fait), il remplace le programme du jour
+  const rdvToday = Boolean(rdv?.dayTaken);
   const noteHomework = quickHomework ? () => setNoting(true) : onOpenSchedule;
 
   // Leçon à reprendre : volet travaillé en dernier (s'il lui reste des leçons), sinon le moins avancé (resumeTarget.ts)
@@ -160,13 +169,16 @@ export const HomeV2: React.FC<Props> = ({
   const hero = <HomeHero userId={userId} firstName={firstName} classLabel={classLabel} plan={planTier} shape={shape} />;
 
   // Ton rythme : indice du jour, séances ratées, rattrapage
-  const rhythm = rhythmPlan ? <RhythmCard userId={userId} plan={rhythmPlan} onChange={onRhythmChange} /> : null;
+  // Avec des rendez-vous, les horaires viennent d'eux : pas une deuxième carte d'horaires
+  const rhythm = rhythmPlan && !rdv?.hasPlan ? <RhythmCard userId={userId} plan={rhythmPlan} onChange={onRhythmChange} /> : null;
 
   // À reprendre (fondateur 2026-12-26) : la carte partagée avec « Mes matières », un seul gros bouton
   const resume = (
       <ResumeCard
         target={target}
-        label="À travailler maintenant"
+        label={rdvToday ? 'En plus, si tu veux' : 'À travailler maintenant'}
+        noMascot={Boolean(rdv)}
+        quiet={rdvToday}
         ctaLabel={target.started ? 'Continuer la leçon' : 'C’est parti !'}
         onLaunch={launch}
         onAskProf={() => setProfOpen(true)}
@@ -260,7 +272,7 @@ export const HomeV2: React.FC<Props> = ({
   );
 
   // Programme du jour
-  const quests = subjects && classSlots ? (
+  const quests = subjects && classSlots && !rdvToday ? (
         <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} rhythmPlan={rhythmPlan} onImportSchedule={onImportSchedule} onOpenHomework={onOpenHomework} onOpenQuest={openQuest} />
   ) : null;
 
@@ -311,15 +323,17 @@ export const HomeV2: React.FC<Props> = ({
       )}
 
       {/* « Comment était ta journée ? » : après une journée chargée, 16 h 30 – 21 h 30, au plus une fois en 48 h */}
-      <DailyCheckIn userId={userId} classSlots={classSlots} classLabel={classLabel} />
+      {!rdv?.hasPlan && <DailyCheckIn userId={userId} classSlots={classSlots} classLabel={classLabel} />}
     </>
   );
+
+  const meeting = rdv ? <RendezvousCard rdv={rdv} /> : null;
 
   // Ordinateur : la leçon et le programme au milieu, le reste à droite (fondateur 2026-12-28)
   if (shape === 'wide') {
     return (
       <div className="grid grid-cols-[minmax(0,1fr)_270px] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(280px,340px)]">
-        <div className="k-stagger space-y-5">{hero}{resume}{quests}</div>
+        <div className="k-stagger space-y-5">{hero}{meeting}{resume}{quests}</div>
         <div className="k-stagger space-y-5">{rhythm}{homeworkBlock}{leagueAndKone}</div>
         {sheets}
       </div>
@@ -330,7 +344,7 @@ export const HomeV2: React.FC<Props> = ({
     return (
       <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] items-start gap-3">
         <div className="k-stagger space-y-3">{hero}{notices}{rhythm}{homeworkBlock}</div>
-        <div className="k-stagger space-y-3">{resume}{quests}{leagueAndKone}</div>
+        <div className="k-stagger space-y-3">{meeting}{resume}{quests}{leagueAndKone}</div>
         {sheets}
       </div>
     );
@@ -338,6 +352,7 @@ export const HomeV2: React.FC<Props> = ({
   return (
     <div className="k-stagger mx-auto w-full max-w-xl space-y-4">
       {hero}
+      {meeting}
       {rhythm}
       {resume}
       {homeworkBlock}
