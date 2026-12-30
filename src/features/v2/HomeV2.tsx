@@ -17,7 +17,6 @@ import { ResumeCard } from './ResumeCard';
 import { IconTile } from '../onboarding/burnout/ui';
 import { DailyCheckIn } from '../checkin/DailyCheckIn';
 import { useScreenShape } from '../../lib/useScreenShape';
-import { RendezvousCard } from '../rendezvous/RendezvousCard';
 import { useRendezvous } from '../rendezvous/useRendezvous';
 import { isSnowSeason, SnowCap } from '../../components/konan-holiday-event/HolidaySnow';
 
@@ -62,7 +61,7 @@ interface Props {
   /** Notification « Pour demain » touchée : matière dont la mini-leçon s'ouvre tout de suite */
   openQuestKey?: string | null;
   onQuestKeyConsumed?: () => void;
-  /** Rendez-vous avec KONAN (étape 1 : compte administrateur seulement). */
+  /** Rendez-vous avec KONAN (compte administrateur seulement) ; leur bouton est dans la barre du bas. */
   rendezvous?: boolean;
   /** Téléphone couché : bandeau de l'événement et carte des notifications, rangés dans la colonne de gauche */
   notices?: React.ReactNode;
@@ -116,7 +115,7 @@ export const HomeV2: React.FC<Props> = ({
   const quickHomework = tomorrowPlanMode() && Boolean(subjects && classSlots);
   const [noting, setNoting] = useState(false);
   const rdv = useRendezvous(userId, classSlots || NO_SLOTS, rendezvous);
-  // Le jour d'un rendez-vous (pas encore fait), il remplace le programme du jour
+  // Le jour d'un rendez-vous, KONAN a le programme : pas une deuxième liste sur l'accueil
   const rdvToday = Boolean(rdv?.dayTaken);
   const noteHomework = quickHomework ? () => setNoting(true) : onOpenSchedule;
 
@@ -176,9 +175,7 @@ export const HomeV2: React.FC<Props> = ({
   const resume = (
       <ResumeCard
         target={target}
-        label={rdvToday ? 'En plus, si tu veux' : 'À travailler maintenant'}
-        noMascot={Boolean(rdv)}
-        quiet={rdvToday}
+        label="À travailler maintenant"
         ctaLabel={target.started ? 'Continuer la leçon' : 'C’est parti !'}
         onLaunch={launch}
         onAskProf={() => setProfOpen(true)}
@@ -327,13 +324,11 @@ export const HomeV2: React.FC<Props> = ({
     </>
   );
 
-  const meeting = rdv ? <RendezvousCard rdv={rdv} /> : null;
-
   // Ordinateur : la leçon et le programme au milieu, le reste à droite (fondateur 2026-12-28)
   if (shape === 'wide') {
     return (
       <div className="grid grid-cols-[minmax(0,1fr)_270px] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(280px,340px)]">
-        <div className="k-stagger space-y-5">{hero}{meeting}{resume}{quests}</div>
+        <div className="k-stagger space-y-5">{hero}{resume}{quests}</div>
         <div className="k-stagger space-y-5">{rhythm}{homeworkBlock}{leagueAndKone}</div>
         {sheets}
       </div>
@@ -344,7 +339,7 @@ export const HomeV2: React.FC<Props> = ({
     return (
       <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] items-start gap-3">
         <div className="k-stagger space-y-3">{hero}{notices}{rhythm}{homeworkBlock}</div>
-        <div className="k-stagger space-y-3">{meeting}{resume}{quests}{leagueAndKone}</div>
+        <div className="k-stagger space-y-3">{resume}{quests}{leagueAndKone}</div>
         {sheets}
       </div>
     );
@@ -352,7 +347,6 @@ export const HomeV2: React.FC<Props> = ({
   return (
     <div className="k-stagger mx-auto w-full max-w-xl space-y-4">
       {hero}
-      {meeting}
       {rhythm}
       {resume}
       {homeworkBlock}

@@ -39,7 +39,7 @@ export interface RdvSession {
 
 const KEY = (uid: string) => `konan_rdv_v1_${uid}`;
 const SESSION_KEY = (uid: string) => `konan_rdv_session_v2_${uid}`;
-/** Quelque chose a changé (horaires, séance) : l'accueil se met à jour. */
+/** Quelque chose a changé (horaires, séance) : la barre du bas et l'accueil se mettent à jour. */
 export const RDV_EVENT = 'konan-rdv-changed';
 /** Ouvrir l'écran des rendez-vous ; detail : 'reglage' ou 'seance'. */
 export const RDV_OPEN_EVENT = 'konan-rdv-open';

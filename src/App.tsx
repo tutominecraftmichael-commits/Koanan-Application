@@ -3003,6 +3003,7 @@ export function App() {
           onNavigate={(view) => { setProfileScreen(null); handleNavigate(view); }}
           profileOpen={Boolean(profileScreen)}
           topSlot={screenShape === 'wide' && activeView === 'dashboard' ? holidayBanner('max-w-lg') : undefined}
+          rendezvous={rendezvousOn ? { userId: state.userAccount?.googleId || 'local_student', classSlots: state.classSlots } : null}
           onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
           onViewPricing={handleViewPricing}
           onOpenPlans={() => setIsPlansOpen(true)}

@@ -148,47 +148,31 @@ function captureHtml(htmlName, outputPng, size) {
   execSync(`"${browser}" --headless --disable-gpu --no-sandbox --window-size=${size},${size} --screenshot="${outPath}" "${fileUri}"`);
 }
 
-// 1. Générer cube-icon-512.png (512x512)
-fs.writeFileSync('temp_icon512.html', renderHtml(svgColor, 512, '#0a172c'));
-captureHtml('temp_icon512.html', 'public/cube-icon-512.png', 512);
-
-// 2. Générer cube-icon.png (192x192)
+// 1. Générer cube-icon.png (192x192)
 fs.writeFileSync('temp_icon192.html', renderHtml(svgColor, 192, '#0a172c'));
 captureHtml('temp_icon192.html', 'public/cube-icon.png', 192);
 
-// 3. Générer logo-konan.png (512x512) - Utilisé par manifest & PWA maskable
-captureHtml('temp_icon512.html', 'public/logo-konan.png', 512);
-
-// 4. Générer logo.png (512x512)
-captureHtml('temp_icon512.html', 'public/logo.png', 512);
-
-// 5. Générer logo192.png (192x192)
+// 2. Générer logo192.png (192x192)
 captureHtml('temp_icon192.html', 'public/logo192.png', 192);
 
-// 6. Générer konan-logo.png (512x512)
+// 3. Générer konan-logo.png (512x512)
+fs.writeFileSync('temp_icon512.html', renderHtml(svgColor, 512, '#0a172c'));
 captureHtml('temp_icon512.html', 'public/konan-logo.png', 512);
 
-// 7. Générer konan-logo-square.png (512x512)
-captureHtml('temp_icon512.html', 'public/konan-logo-square.png', 512);
-
-// 8. Générer favicon.png (64x64)
+// 4. Générer favicon.png (64x64)
 fs.writeFileSync('temp_fav64.html', renderHtml(svgColor, 64, '#0a172c'));
 captureHtml('temp_fav64.html', 'public/favicon.png', 64);
 
-// 9. Générer favicon-32x32.png (32x32)
+// 5. Générer favicon-32x32.png (32x32)
 fs.writeFileSync('temp_fav32.html', renderHtml(svgColor, 32, '#0a172c'));
 captureHtml('temp_fav32.html', 'public/favicon-32x32.png', 32);
 
-// 10. Générer cube-badge.png (96x96)
+// 6. Générer cube-badge.png (96x96)
 fs.writeFileSync('temp_badge96.html', renderHtml(svgBadge, 96, 'transparent'));
 captureHtml('temp_badge96.html', 'public/cube-badge.png', 96);
 
-// 11. Générer cube-badge-192.png (192x192)
-fs.writeFileSync('temp_badge192.html', renderHtml(svgBadge, 192, 'transparent'));
-captureHtml('temp_badge192.html', 'public/cube-badge-192.png', 192);
-
 // Nettoyage temporaire
-['temp_icon512.html', 'temp_icon192.html', 'temp_fav64.html', 'temp_fav32.html', 'temp_badge96.html', 'temp_badge192.html'].forEach(f => {
+['temp_icon512.html', 'temp_icon192.html', 'temp_fav64.html', 'temp_fav32.html', 'temp_badge96.html'].forEach(f => {
   if (fs.existsSync(f)) fs.unlinkSync(f);
 });
 

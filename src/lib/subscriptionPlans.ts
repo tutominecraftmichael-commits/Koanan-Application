@@ -219,9 +219,6 @@ export const PRO_OUTSIDE_PROGRAM_NOTICE =
  */
 export const FAMILY_PLAN = { monthly: 10_000, seats: 4 } as const;
 
-/** Formules affichées aux élèves. */
-export const VISIBLE_DISPLAY_PLANS: DisplayPlan[] = DISPLAY_PLANS.filter((p) => p.id !== 'plus' || PLUS_VISIBLE);
-
 /** « 1 200 » : séparateur des milliers à la française. */
 export function formatFcfa(amount: number): string {
   return amount.toLocaleString('fr-FR').replace(/ | /g, ' ');

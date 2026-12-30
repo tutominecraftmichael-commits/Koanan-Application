@@ -12,15 +12,6 @@ export const DAYS_OF_WEEK = [
 
 export type CourseType = 'lecture' | 'tutorial' | 'lab' | 'exam' | 'project' | 'other';
 
-export const COURSE_TYPE_LABELS: Record<CourseType, { label: string; badge: string }> = {
-  lecture: { label: 'Cours Magistral (CM)', badge: 'CM' },
-  tutorial: { label: 'Travaux Dirigés (TD)', badge: 'TD' },
-  lab: { label: 'Travaux Pratiques (TP)', badge: 'TP' },
-  exam: { label: 'Partiel / Examen', badge: 'EXAM' },
-  project: { label: 'Projet de groupe', badge: 'PROJET' },
-  other: { label: 'Autre engagement', badge: 'AUTRE' },
-};
-
 export type EvaluationType = 'examen' | 'devoir' | 'rattrapage';
 
 export interface Subject {
@@ -418,4 +409,3 @@ export interface ExtractedPdfSchedule {
   summaryNote: string;
   rawText?: string;
 }
-

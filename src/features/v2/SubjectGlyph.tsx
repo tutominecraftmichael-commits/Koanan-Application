@@ -50,19 +50,6 @@ export const SubjectTile: React.FC<{ glyph: Glyph; color: string; size?: number 
   );
 };
 
-/** Petit sac à dos dessiné (bouton des matières en haut de l'écran). */
-export const BackpackIcon: React.FC<{ size?: number }> = ({ size = 30 }) => (
-  <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-    <path d="M11 8.5C11 5.5 13.2 3.5 16 3.5s5 2 5 5" fill="none" stroke="#1E3A8A" strokeWidth="2.4" strokeLinecap="round" />
-    <rect x="6" y="8" width="20" height="21" rx="7" fill="#2563EB" />
-    <rect x="6" y="8" width="20" height="9" rx="6" fill="#3B82F6" />
-    <rect x="9.5" y="18.5" width="13" height="8" rx="3" fill="#1D4ED8" />
-    <rect x="9.5" y="18.5" width="13" height="2.6" rx="1.3" fill="#60A5FA" />
-    <rect x="14.6" y="13.2" width="2.8" height="3.6" rx="1.2" fill="#FBBF24" />
-    <path d="M6 14v8M26 14v8" stroke="#1E40AF" strokeWidth="1.6" strokeLinecap="round" />
-  </svg>
-);
-
 /**
  * Barre de progression fine, couleur de la matière.
  * `memoryKey` : la barre part du dernier pourcentage affiché et file jusqu'au nouveau (fin de mini-leçon).

@@ -15,6 +15,8 @@ export interface SideNavItem {
   /** Absent de la barre fine (la ligue est dans Profil, comme sur le téléphone debout). */
   wideOnly?: boolean;
   onSelect: () => void;
+  /** Bouton complet à la place (rendez-vous avec KONAN). */
+  node?: React.ReactNode;
 }
 
 export const SideNav: React.FC<{ kind: 'wide' | 'flat'; items: SideNavItem[]; onHome: () => void; onAskKone?: () => void }> = ({ kind, items, onHome, onAskKone }) => {
@@ -24,7 +26,7 @@ export const SideNav: React.FC<{ kind: 'wide' | 'flat'; items: SideNavItem[]; on
         aria-label="Navigation principale"
         className="fixed inset-y-0 left-0 z-50 grid w-[var(--k-side)] auto-rows-fr gap-0.5 border-r border-slate-200 bg-white py-1.5 pl-[calc(6px+env(safe-area-inset-left))] pr-1.5 dark:border-white/10 dark:bg-[#0C1730]"
       >
-        {items.filter((i) => !i.wideOnly).map(({ id, label, short, icon: Icon, active, onSelect }) => (
+        {items.filter((i) => !i.wideOnly).map(({ id, label, short, icon: Icon, active, onSelect, node }) => (node ? <React.Fragment key={id}>{node}</React.Fragment> : (
           <button
             key={id}
             type="button"
@@ -38,7 +40,7 @@ export const SideNav: React.FC<{ kind: 'wide' | 'flat'; items: SideNavItem[]; on
             <Icon className="h-[21px] w-[21px]" strokeWidth={active ? 2.4 : 2} />
             {short || label}
           </button>
-        ))}
+        )))}
       </nav>
     );
   }
@@ -51,7 +53,7 @@ export const SideNav: React.FC<{ kind: 'wide' | 'flat'; items: SideNavItem[]; on
         <img src="/icons/konan-icon-192.png" alt="" width={42} height={42} className="rounded-xl" />
         <span className="font-display text-[22px] font-black tracking-[0.03em] text-slate-900 dark:text-white">KONAN</span>
       </button>
-      {items.map(({ id, label, icon: Icon, active, onSelect }) => (
+      {items.map(({ id, label, icon: Icon, active, onSelect, node }) => (node ? <React.Fragment key={id}>{node}</React.Fragment> : (
         <button
           key={id}
           type="button"
@@ -64,7 +66,7 @@ export const SideNav: React.FC<{ kind: 'wide' | 'flat'; items: SideNavItem[]; on
           <span className="flex w-6 shrink-0 justify-center"><Icon className="h-[22px] w-[22px]" strokeWidth={active ? 2.4 : 2.1} /></span>
           {label}
         </button>
-      ))}
+      )))}
       {onAskKone && (
         <button
           type="button"
