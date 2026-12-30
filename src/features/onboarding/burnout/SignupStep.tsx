@@ -5,7 +5,6 @@
  */
 import React, { useState } from 'react';
 import { ArrowLeft, BookOpen, CalendarDays, Eye, EyeOff, HeartPulse, Mail, RotateCcw, Smartphone, Zap } from 'lucide-react';
-import { KonanMascot } from '../../../components/common/KonanMascot';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, type Tone } from './ui';
 
 type Benefit = { icon: React.ElementType; tone: Tone; text: string };
@@ -143,8 +142,7 @@ export const SignupStep: React.FC<{
         </button>
       </div>
       <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3">
-        <div className="flex justify-center"><span className="kb-mascot-in inline-flex"><KonanMascot pose="jump" size={96} /></span></div>
-        <h1 className="m-0 mt-2 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">{trial ? `Garde ta leçon et tes ${trial.xp} XP` : 'Garde ton rythme'}</h1>
+        <h1 className="m-0 mt-1 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">{trial ? `Garde ta leçon et tes ${trial.xp} XP` : 'Garde ton rythme'}</h1>
         <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">
           {!trial ? 'Crée ton compte pour garder tout ce qu’on vient de régler.'
             : hasPlan ? 'Crée ton compte pour garder ta leçon et le rythme qu’on vient de régler.'

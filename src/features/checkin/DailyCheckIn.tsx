@@ -1,9 +1,8 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Globe2, Lock, Users } from 'lucide-react';
+import { Globe2, Heart, Lock, Users } from 'lucide-react';
 import type { ClassSlot } from '../../types';
 import { HOMEWORK_EVENT, listHomework } from '../../lib/homework';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import { checkCommunityText, communityErrorMessage } from '../../../api/_communityRules.js';
 import { PARENT_OPEN_EVENT, readCachedConfig } from '../parent-positivity/parentStore';
 import {
@@ -168,7 +167,9 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, classLabel, 
 
         {reassure ? (
           <div className="flex flex-col items-center py-4 text-center" aria-live="polite">
-            <KonanMascot pose="encourage" size={92} />
+            <span aria-hidden="true" className="kb-mascot-in flex h-16 w-16 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-500/20 dark:text-blue-300">
+              <Heart className="h-8 w-8 fill-current" />
+            </span>
             <p className="mt-3 max-w-xs text-[15px] font-semibold leading-snug text-slate-800 dark:text-slate-100">{reassure}</p>
             {inviteParents && (
               <button

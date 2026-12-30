@@ -4,11 +4,10 @@
  * Ouvert depuis la première page, l'étape « classe » et les Paramètres. Toujours en clair, comme l'accueil.
  */
 import React, { useState } from 'react';
-import { ArrowLeft, Loader2 } from 'lucide-react';
-import { KonanMascot } from '../../../components/common/KonanMascot';
+import { ArrowLeft, Check, Loader2 } from 'lucide-react';
 import { COUNTRIES, OTHER_COUNTRY, countryName } from '../../../lib/country';
 import { sendCourseRequest } from '../../../services/courseRequest';
-import { KB_BG, KB_CARD, KB_PRIMARY } from './ui';
+import { IconTile, KB_BG, KB_CARD, KB_PRIMARY } from './ui';
 
 const FIELD = 'mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 text-[16px] text-[#0F172A] placeholder:text-slate-400 focus:border-blue-600 focus:outline-none';
 const LABEL = 'block text-[14.5px] font-bold text-[#0F172A]';
@@ -46,7 +45,7 @@ export const CourseRequestStep: React.FC<{ onBack: () => void; initialCountry?: 
 
       {state === 'sent' ? (
         <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col items-center justify-center px-5 pb-10 text-center" role="status">
-          <KonanMascot pose="wave" size={112} />
+          <IconTile tone="emerald" icon={Check} size={72} solid className="kb-mascot-in" />
           <h1 className="m-0 mt-4 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Demande envoyée</h1>
           <p className="m-0 mt-2 text-[15.5px] leading-relaxed text-[#475569]">
             {contact.trim()

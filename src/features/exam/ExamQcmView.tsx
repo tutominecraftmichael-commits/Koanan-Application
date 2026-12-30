@@ -13,7 +13,6 @@ import type { TutorContext } from '../../services/tutorApi';
 import type { StudySession } from '../../types';
 import type { CurriculumGradeLevel, StemSubjectId } from '../../lib/curriculum/types';
 import { MathRenderer } from '../../components/common/MathRenderer';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import { KonanCalculatorDrawer } from '../../components/konan-calculator';
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { buildExamQcmSeries, type ExamQcmItem } from '../../lib/exam/examQcmSeries';
@@ -235,7 +234,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
   if (loadError) {
     return (
       <div className="max-w-md mx-auto py-12 px-4 text-center space-y-4">
-        <KonanMascot pose="sad" size={120} />
+        <AlertCircle className="mx-auto h-12 w-12 text-amber-500" aria-hidden="true" />
         <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">{loadError}</p>
         <button type="button" onClick={onExit} className="w-full py-3 rounded-2xl bg-blue-600 text-white font-black uppercase shadow-[0_4px_0_#1D4ED8] cursor-pointer">
           Retour
@@ -262,7 +261,6 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
 
     return (
       <div className="max-w-xl mx-auto py-8 px-4 space-y-5 text-center animate-in zoom-in-95 duration-300">
-        <div className="flex justify-center"><KonanMascot pose={note >= 10 ? 'jump' : 'encourage'} size={130} /></div>
         <div className="space-y-1">
           <h1 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">Série terminée !</h1>
           <p className="text-sm font-bold text-slate-600 dark:text-slate-300">

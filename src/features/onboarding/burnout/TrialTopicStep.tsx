@@ -4,7 +4,6 @@
  */
 import React from 'react';
 import { ArrowLeft, ChevronRight, Dices } from 'lucide-react';
-import { KonanMascot } from '../../../components/common/KonanMascot';
 import { SubjectTile } from '../../v2/SubjectGlyph';
 import { STEM_SUBJECTS } from '../../../lib/curriculum/types';
 import type { SubjectGlyph } from '../../../lib/curriculum/mastery';
@@ -36,10 +35,7 @@ export const TrialTopicStep: React.FC<{
       </button>
     </div>
     <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-1">
-      <div className="flex items-end gap-3">
-        <span className="kb-mascot-in inline-flex shrink-0"><KonanMascot pose="wave" size={84} /></span>
-        <h1 className="m-0 pb-1 text-[26px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Qu’est-ce qui te bloque en ce moment ?</h1>
-      </div>
+      <h1 className="m-0 mt-2 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Qu’est-ce qui te bloque en ce moment ?</h1>
       <p className="m-0 mt-3 text-[15px] leading-snug text-[#475569]">Choisis : on le travaille ensemble tout de suite. Quelques minutes, sans créer de compte.</p>
 
       <ul className="kb-stagger m-0 mt-5 list-none space-y-2.5 p-0">

@@ -1,10 +1,8 @@
 import React from 'react';
 import { Clock3, Play, Zap } from 'lucide-react';
 import { MathRenderer } from '../../components/common/MathRenderer';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import { MINI_LESSON_XP_MAX } from '../../lib/gamification/gamification';
 import { cleanChapterTitle } from '../tutor/lessonCrumbs';
-import { useMascotCheer } from '../../lib/useMascotCheer';
 import { hasExplainer } from '../explainer/registry';
 import type { ResumeTarget } from './resumeTarget';
 import { SubjectTile } from './SubjectGlyph';
@@ -32,7 +30,6 @@ export const ResumeCard: React.FC<{
   compact?: boolean;
 }> = ({ target, onLaunch, onAskProf, label = 'À reprendre', ctaLabel, buttonDecor, footer, compact = false }) => {
   const { card, track, chapter, point } = target;
-  const { ref: mascotRef, hop: mascotHop } = useMascotCheer<HTMLButtonElement>();
   // Volet (« Numérique ») sur la ligne du chapitre : « Mathématiques · Numérique » se coupait en deux lignes
   const voletPrefix = card.tracks.length > 1 && track.positioned ? `${track.name} · ` : '';
   // Cours animé pas encore fait : même bouton que les autres leçons, avec le mot « Lire » (fondateur 2026-12-30)
@@ -70,10 +67,6 @@ export const ResumeCard: React.FC<{
           <p className="k-label">{label}</p>
           <p className="mt-0.5 line-clamp-2 break-words font-display text-[19px] font-black leading-tight text-slate-900 dark:text-white">{card.title}</p>
         </div>
-        {/* KONAN sourit ; il saute si on le touche */}
-        <button type="button" ref={mascotRef} onClick={mascotHop} aria-label="KONAN" className="-my-2 -mr-1 shrink-0 cursor-pointer">
-          <KonanMascot pose="wave" size={58} still />
-        </button>
       </div>
       {track.positioned && chapter ? (
         <>

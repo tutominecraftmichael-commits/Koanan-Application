@@ -19,7 +19,6 @@ const CARD_LOOK: Record<CardId, { icon: React.ElementType; tone: Tone }> = {
   break: { icon: Coffee, tone: 'amber' },
   sleep: { icon: BedDouble, tone: 'teal' },
 };
-import { KonanMascot } from '../../../components/common/KonanMascot';
 import { formatClock, formatHours, zoneOf, ZONE_STYLE } from '../../../lib/burnout/burnoutScore';
 import {
   applyCard, consequenceOf, effectiveSleep, finalizeRhythm, proposals, revisionHoursOf, scoreOf, windowLabel,
@@ -291,7 +290,7 @@ export const NegotiationScreen: React.FC<{
       {toast && (
         <div className="fixed inset-x-0 bottom-28 z-40 flex justify-center px-5" role="status">
           <div className="kb-toast flex items-center gap-2.5 rounded-2xl border border-emerald-200 bg-white py-2 pl-2 pr-4 shadow-lg">
-            <span className="kb-mascot-in inline-flex" style={{ animationDelay: '120ms' }}><KonanMascot pose="done" size={40} /></span>
+            <IconTile tone="emerald" icon={Check} size={36} />
             <span className="text-[14.5px] font-medium text-[#0F172A]">Si tu tiens ça, ton rythme devient tenable.</span>
           </div>
         </div>

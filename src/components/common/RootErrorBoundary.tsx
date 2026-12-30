@@ -1,4 +1,5 @@
 import React from 'react';
+import { RefreshCw } from 'lucide-react';
 import { crashCameBack, reloadAfterCrash, repairAfterCrash, restartFromAccountCopy } from '../../lib/crashRecovery';
 
 /** Écran affiché quand toute l'appli s'arrête : des mots simples, un gros bouton, jamais de message technique. */
@@ -9,10 +10,9 @@ const CrashScreen: React.FC = () => {
   return (
     <main className="min-h-screen bg-slate-50 dark:bg-[#0F172A] flex items-center justify-center px-6 py-10 text-center">
       <div className="w-full max-w-sm">
-        <img
-          src="/konan-char/cube.webp" alt="" width={96} height={96} className="mx-auto h-24 w-24 object-contain"
-          onError={(e) => { e.currentTarget.style.display = 'none'; }}
-        />
+        <span aria-hidden="true" className="mx-auto flex h-16 w-16 items-center justify-center rounded-[20px] bg-blue-100 text-blue-600 dark:bg-blue-500/20 dark:text-blue-300">
+          <RefreshCw className="h-8 w-8" strokeWidth={2.4} />
+        </span>
         <h1 className="mt-5 text-2xl font-extrabold text-slate-900 dark:text-white">
           {again ? 'Ça n’a pas suffi' : 'Oups, KONAN s’est arrêté'}
         </h1>
