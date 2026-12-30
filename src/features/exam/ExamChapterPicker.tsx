@@ -106,7 +106,7 @@ export const ExamChapterPicker: React.FC<ExamChapterPickerProps> = ({ subjectNam
   if (!groups.length) {
     return (
       <div className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200 dark:bg-slate-900/60 dark:border-slate-700">
-        <Clock className="w-5 h-5 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
+        <Clock className="w-5 h-5 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5" />
         <p className="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
           Il n’y a pas encore de cours de <strong>{subjectName || 'cette matière'}</strong> dans KONAN pour ta classe.
           Tes séances de préparation seront des <strong>révisions chronométrées de 75 minutes</strong> : tu révises sur ton cahier, puis tu valides la séance.
@@ -118,12 +118,12 @@ export const ExamChapterPicker: React.FC<ExamChapterPickerProps> = ({ subjectNam
   return (
     <div ref={rootRef} className="space-y-3">
       <div className="flex items-center gap-2">
-        <BookOpen className="w-4 h-4 text-sky-600 dark:text-sky-400" />
+        <BookOpen className="w-4 h-4 text-blue-600 dark:text-blue-400" />
         <p className="text-xs font-black text-slate-800 dark:text-slate-100">Coche les chapitres de ton devoir</p>
         <span className="ml-auto text-[11px] font-bold text-slate-500 dark:text-slate-400">{value.length} choisi{value.length > 1 ? 's' : ''}</span>
       </div>
       {preselectedSemester && (
-        <p className="text-[11px] font-semibold text-sky-800 bg-sky-50 border border-sky-200 rounded-lg px-3 py-2 dark:text-sky-200 dark:bg-sky-900/30 dark:border-sky-800">
+        <p className="text-[11px] font-semibold text-blue-800 bg-blue-50 border border-blue-200 rounded-lg px-3 py-2 dark:text-blue-200 dark:bg-blue-900/30 dark:border-blue-800">
           J’ai coché les chapitres du semestre {preselectedSemester}. Ajuste selon ce que ton enseignant a annoncé pour le devoir.
         </p>
       )}
@@ -133,14 +133,14 @@ export const ExamChapterPicker: React.FC<ExamChapterPickerProps> = ({ subjectNam
           <div key={g.key} className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden">
             <div className="flex items-center justify-between gap-2 px-3 py-2 bg-slate-50 dark:bg-slate-800/70">
               <span className="text-[11px] font-black uppercase tracking-wider text-slate-600 dark:text-slate-300">{g.label}</span>
-              <button type="button" onClick={() => toggleGroup(g)} className="text-[11px] font-bold text-sky-700 dark:text-sky-300 cursor-pointer">
+              <button type="button" onClick={() => toggleGroup(g)} className="text-[11px] font-bold text-blue-700 dark:text-blue-300 cursor-pointer">
                 {allOn ? 'Tout décocher' : 'Tout cocher'}
               </button>
             </div>
             <div data-chapter-list className="relative max-h-56 overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800">
               {g.chapters.map((c) => (
                 <label key={c.id} className="flex items-start gap-3 px-3 py-2.5 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50">
-                  <input type="checkbox" checked={value.includes(c.id)} onChange={() => toggle(c.id)} className="w-4 h-4 mt-0.5 accent-sky-500 shrink-0" />
+                  <input type="checkbox" checked={value.includes(c.id)} onChange={() => toggle(c.id)} className="w-4 h-4 mt-0.5 accent-blue-500 shrink-0" />
                   <span className="text-xs text-slate-800 dark:text-slate-100 leading-snug">
                     {c.title}
                     <span className="block text-[10px] text-slate-500 dark:text-slate-400">

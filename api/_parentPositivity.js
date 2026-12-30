@@ -12,7 +12,7 @@
  */
 import { randomBytes } from 'node:crypto';
 import { leagueCol } from './_leagueRules.js';
-import { firstNameOf } from './_feed.js';
+import { firstNameOf } from './_nameRules.js';
 import {
   PARENT_MAX_ENCOURAGEMENTS, PARENT_ROLES, PARENT_SEND_COOLDOWN_MS, isParentToken, parentMessage, senderLine,
 } from './_parentRules.js';

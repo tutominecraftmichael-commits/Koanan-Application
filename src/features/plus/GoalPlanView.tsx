@@ -153,7 +153,7 @@ export const GoalPlanView: React.FC<Props> = ({ goal, subjects, dailyMinutes, on
                   value={grades[r.id] ?? ''}
                   onChange={(e) => setGrades((g) => ({ ...g, [r.id]: e.target.value.replace(/[^\d,.]/g, '').slice(0, 5) }))}
                   placeholder="—"
-                  className={`w-16 h-10 text-center rounded-xl border-2 text-sm font-black tabular-nums bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none ${bad ? 'border-rose-400' : 'border-slate-200 dark:border-slate-700 focus:border-sky-400'}`}
+                  className={`w-16 h-10 text-center rounded-xl border-2 text-sm font-black tabular-nums bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none ${bad ? 'border-rose-400' : 'border-slate-200 dark:border-slate-700 focus:border-blue-400'}`}
                 />
                 <ArrowRight className="w-4 h-4 text-slate-400 shrink-0" aria-hidden="true" />
                 <span className={`w-14 h-10 rounded-xl flex items-center justify-center text-sm font-black tabular-nums shrink-0 ${r.current !== null && r.suggested > r.current ? 'bg-amber-50 text-amber-800 ring-1 ring-amber-200 dark:bg-amber-400/10 dark:text-amber-200 dark:ring-amber-400/30' : 'bg-slate-50 text-slate-700 ring-1 ring-slate-200 dark:bg-white/5 dark:text-slate-200 dark:ring-white/10'}`} title="Note visée">
@@ -169,10 +169,10 @@ export const GoalPlanView: React.FC<Props> = ({ goal, subjects, dailyMinutes, on
 
       {/* Rythme conseillé */}
       <section className="p-4 rounded-3xl bg-white dark:bg-slate-900 border-2 border-slate-100 dark:border-slate-800 space-y-2">
-        <h2 className="text-[15px] font-black text-slate-900 dark:text-white inline-flex items-center gap-2"><Clock className="w-4 h-4 text-sky-600 dark:text-sky-300" /> Ton rythme</h2>
+        <h2 className="text-[15px] font-black text-slate-900 dark:text-white inline-flex items-center gap-2"><Clock className="w-4 h-4 text-blue-600 dark:text-blue-300" /> Ton rythme</h2>
         {recommended > dailyMinutes ? (
           <label className="flex items-start gap-3 cursor-pointer">
-            <input type="checkbox" checked={useRhythm} onChange={(e) => setUseRhythm(e.target.checked)} className="mt-1 w-4 h-4 accent-sky-600" />
+            <input type="checkbox" checked={useRhythm} onChange={(e) => setUseRhythm(e.target.checked)} className="mt-1 w-4 h-4 accent-blue-600" />
             <span className="text-[13px] text-slate-700 dark:text-slate-300">Pour cet objectif, KONAN conseille <strong>{duration(recommended)} de révision par jour</strong> (tu as réglé {duration(dailyMinutes)}). Passer à {duration(recommended)}.</span>
           </label>
         ) : (

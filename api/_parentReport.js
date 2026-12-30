@@ -12,7 +12,7 @@
  */
 import { randomBytes } from 'node:crypto';
 import { leagueCol } from './_leagueRules.js';
-import { firstNameOf } from './_feed.js';
+import { firstNameOf } from './_nameRules.js';
 import { cleanEmail, maskEmail, sendMail } from './_mail.js';
 import { takeOnce, unchanged } from './_once.js';
 

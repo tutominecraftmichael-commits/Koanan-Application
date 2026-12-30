@@ -10,7 +10,7 @@
  * Le serveur recompte et borne chaque gain d'XP (api/_leagueRules.js) : c'est LUI qui fait foi pour le
  * classement. Les collections league_* ne sont lisibles et modifiables que par le serveur.
  * Classement : photo, nom de l'élève (vérifié, changeable une fois tous les 3 mois), classe, XP ;
- * nom jaune pour Pro, multicolore pour Plus. Réservé aux classes qui ont des cours (pas LMD ni BTS).
+ * nom jaune pour Pro, multicolore pour Plus. Toute classe connue y entre, licence comprise.
  */
 import { isDeepStrictEqual } from 'node:util';
 import { getDb, send, readBody, isAllowedOrigin, str } from './_examCommon.js';
@@ -19,7 +19,6 @@ import { isAdminPayload, verifyFirebaseIdToken } from './_firebaseToken.js';
 import { nextNameChangeAt } from './_nameRules.js';
 import { serverPlanTier } from './_subscriptionStore.js';
 import { paymentsEnabled } from './_subscriptionRules.js';
-import { feedEventsFromSync, feedLike, feedList, feedReact, postFeedItems, setShareFeed } from './_feed.js';
 import { clearFriendNotices, friendsState, konanIdFromUid, normalizeKonanId, publicProfile, removeFriend, respondFriendRequest, savePrivacy, sendFriendRequest } from './_friends.js';
 import {
   cancelFriendQuest, claimQuestReward, ensureUserGold, getQuestState, nudgeQuestPartner, proposeFriendQuest, recordQuestXp, respondFriendQuest,
@@ -258,12 +257,6 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
     await recordQuestXp(db, uid, result.validQuestXp, nowMs).catch((e) => console.warn('[quests/xp]', e?.message || e));
   }
 
-  // Fil de la communauté : réussites détectées ici (XP vérifiés), prénom + avatar seulement
-  try {
-    const feedItems = feedEventsFromSync(result.prev, result.next, body.events, result.accepted, nowMs);
-    if (feedItems.length) await postFeedItems(db, uid, feedItems, { name: result.next.displayName, konanId: result.next.konanId, avatarConfig: result.next.avatarConfig }, nowMs);
-  } catch (e) { console.warn('[feed]', e?.message || e); }
-
   // Photo de profil : vérifiée une fois (contenu inapproprié jamais montré aux autres)
   try {
     const check = await ensureAvatarChecked(db, uid, result.next, { apiKey: String(process.env.GEMINI_API_KEY || '').trim(), nowMs });
@@ -439,19 +432,6 @@ export default async function handler(req, res) {
           target: body.target,
           unlimitedEnergy: tier === 'pro' || tier === 'plus',
         });
-        // Fil de la communauté : seulement un coffre Légendaire (rare) ; plus les coffres Épiques ni les quêtes
-        // du jour (fondateur, 2026-12-10 : publier rarement, comme Duolingo)
-        if (out?.chest && !out.error) {
-          const day = new Date().toISOString().slice(0, 10);
-          const items = [];
-          if (out.chest.rarity === 'legendaire') {
-            items.push({ key: `chest_${str(String(body.subjectKey || ''), 60)}_${day}`, kind: 'chest', text: 'a ouvert un coffre Légendaire' });
-          }
-          if (items.length) {
-            const lp = await leagueCol(db, 'league_players').doc(uid).get();
-            await postFeedItems(db, uid, items, { name: lp.get('displayName'), konanId: lp.get('konanId'), avatarConfig: lp.get('avatarConfig') }).catch(() => {});
-          }
-        }
       }
       // Coffre déjà ouvert (autre appareil) : on renvoie son contenu comme une réussite
       if (out?.error === 'ALREADY_OPENED') return send(res, 200, { success: true, alreadyOpened: true, chest: out.chest, gold: out.gold });
@@ -478,27 +458,12 @@ export default async function handler(req, res) {
     }
   }
 
-  // Fil de la communauté (2026-12-09) : réussites du monde entier et réactions. Les commentaires libres sont FERMÉS
-  // (audit sécurité 2026-12-30) : aucun écran ne les montrait plus, mais la porte du serveur restait ouverte.
-  const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_react', 'feed_share'];
-  if (FEED_ACTIONS.includes(body?.action)) {
-    try {
-      const db = await getDb();
-      const id = str(String(body.id || ''), 140);
-      let out;
-      if (body.action === 'feed_list') out = await feedList(db, uid);
-      else if (body.action === 'feed_like') out = await feedLike(db, uid, id, body.like !== false);
-      else if (body.action === 'feed_react') out = await feedReact(db, uid, id, body.reaction ?? null);
-      else out = await setShareFeed(db, uid, body.share === true);
-      if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
-      return send(res, 200, { success: true, ...out });
-    } catch (err) {
-      console.error('[league/feed]', err?.message || err);
-      return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
-    }
+  // Ancien fil des réussites, remplacé par l'Entraide et retiré le 2026-12-30 : plus rien n'y est écrit. Une vieille
+  // version de l'appli peut encore le demander : refus net, sans lancer une synchronisation de la ligue.
+  if (['feed_list', 'feed_like', 'feed_react', 'feed_share', 'feed_comment'].includes(body?.action)) {
+    return send(res, 410, { success: false, error: 'GONE' });
   }
 
-  // Communauté d'entraide (étape 2, 2026-12-15) : questions de cours montrées (sans réponses) et check-ins, réactions
   // Photo de profil choisie dans la galerie : vérifiée tout de suite (refusée si inappropriée)
   if (body?.action === 'photo_check') {
     try {

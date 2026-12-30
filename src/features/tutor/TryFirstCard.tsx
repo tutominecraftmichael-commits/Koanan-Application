@@ -8,19 +8,19 @@ import { CheckCircle2 } from 'lucide-react';
 import type { StepTryFirst } from '../../lib/curriculum/types';
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { MathRenderer } from '../../components/common/MathRenderer';
+import { Paper, PaperLabel, Prose } from '../../components/notebook/Paper';
 import { soundFX } from '../../lib/audioEffects';
-import { KonanSays } from './lessonUi';
 
 interface Props {
   /** Fixe l'ordre des réponses. */
   id: string;
   question: StepTryFirst;
-  /** Téléphone couché : KONAN plus petit. */
-  small?: boolean;
+  /** Numéro de l'étape, en haut de la feuille (« 1/7 »). */
+  count: string;
   onDone: () => void;
 }
 
-export function TryFirstCard({ id, question, small = false, onDone }: Props) {
+export function TryFirstCard({ id, question, count, onDone }: Props) {
   const [picked, setPicked] = useState<number | null>(null);
   const shown = useMemo(
     () => shuffleExerciseOptions({ id, type: 'mcq', prompt: question.prompt, options: question.options, correctAnswerIndex: question.correctAnswerIndex, explanation: question.reveal }),
@@ -37,17 +37,13 @@ export function TryFirstCard({ id, question, small = false, onDone }: Props) {
 
   return (
     <section aria-label="Essaie d’abord" className="space-y-4 duo:grid duo:grid-cols-2 duo:items-start duo:gap-x-6 duo:space-y-0">
-      <div className="space-y-3">
-        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-          <span className="rounded-full bg-blue-600 px-3 py-1 font-display text-[12px] font-black uppercase tracking-[0.06em] text-white">Essaie d’abord</span>
-          <span className="text-[13px] font-semibold text-slate-600 dark:text-slate-300">Tu peux te tromper, ça ne compte pas.</span>
-        </div>
-        <KonanSays pose={answered ? (found ? 'done' : 'encourage') : 'notes'} size={small ? 50 : 76} react={answered ? (found ? 'hop' : 'nod') : null} reactKey={String(picked)}>
-          <p className="text-[17px] font-semibold leading-relaxed text-slate-900 dark:text-white flat:text-[15.5px] flat:leading-snug">
-            <MathRenderer text={question.prompt} />
-          </p>
-        </KonanSays>
-      </div>
+      <Paper count={count}>
+        <PaperLabel>Essaie d’abord</PaperLabel>
+        <p className="mt-1 text-[17px] font-bold leading-[1.55] text-slate-900 dark:text-white flat:text-[15.5px] flat:leading-snug">
+          <Prose text={question.prompt} />
+        </p>
+        <p className="mt-2 text-[13.5px] font-semibold text-slate-600 dark:text-slate-300">Tu peux te tromper, ça ne compte pas.</p>
+      </Paper>
 
       <div className="space-y-4 flat:space-y-2.5">
         <div role="radiogroup" aria-label="Réponses" className="grid gap-2.5 flat:gap-2">

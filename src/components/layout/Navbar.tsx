@@ -92,7 +92,7 @@ const FriendNoticeItem: React.FC<{ notice: FriendNotice; onRespond?: (konanId: s
     ? 'bg-rose-50/80 border-rose-200 dark:bg-rose-950/40 dark:border-rose-500/30'
     : notice.kind === 'accepted'
       ? 'bg-emerald-50/80 border-emerald-200 dark:bg-emerald-950/40 dark:border-emerald-500/30'
-      : 'bg-sky-50/80 border-sky-200 dark:bg-sky-950/40 dark:border-sky-500/30';
+      : 'bg-blue-50/80 border-blue-200 dark:bg-blue-950/40 dark:border-blue-500/30';
   const label = notice.kind === 'request' ? 'Demande d’ami' : notice.kind === 'accepted' ? 'Demande acceptée' : 'Demande refusée';
   const text = notice.kind === 'request'
     ? `${whoWithId} veut devenir ton ami sur KONAN.`
@@ -163,7 +163,7 @@ const QuestNoticeItem: React.FC<{
         ? 'bg-emerald-50/80 border-emerald-200 dark:bg-emerald-950/40 dark:border-emerald-500/30'
         : notice.kind === 'quest_nudge'
           ? 'bg-amber-50/80 border-amber-200 dark:bg-amber-950/40 dark:border-amber-500/30'
-          : 'bg-sky-50/80 border-sky-200 dark:bg-sky-950/40 dark:border-sky-500/30';
+          : 'bg-blue-50/80 border-blue-200 dark:bg-blue-950/40 dark:border-blue-500/30';
   const label =
     notice.kind === 'quest_invite'
       ? 'Invitation · Quête en duo'
@@ -612,7 +612,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     <KonanCube size={38} showStars={false} glow={true} />
                   </div>
                 ) : (
-                  <div ref={logoMascotRef} className="w-8 h-8 sm:w-10 sm:h-10 rounded-full p-[1.5px] bg-gradient-to-tr from-sky-400 via-blue-500 to-sky-400 shadow-md shadow-sky-500/25 group-hover:scale-105 transition-transform duration-200 shrink-0 flex items-center justify-center overflow-hidden">
+                  <div ref={logoMascotRef} className="w-8 h-8 sm:w-10 sm:h-10 rounded-full p-[1.5px] bg-gradient-to-tr from-blue-400 via-blue-500 to-blue-400 shadow-md shadow-blue-500/25 group-hover:scale-105 transition-transform duration-200 shrink-0 flex items-center justify-center overflow-hidden">
                     <img
                       src="/konan-logo.webp"
                       alt="Logo Officiel KONAN"
@@ -644,7 +644,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     aria-label={`Série : ${candle.streak} jour${candle.streak > 1 ? 's' : ''}. Bougie ${candle.litToday ? 'allumée' : 'éteinte'} aujourd'hui. Ouvrir la page Série`}
                     title={candle.litToday ? 'Bougie allumée aujourd’hui' : 'Une mini-leçon allume ta bougie'}
                     className={`flex items-center gap-0.5 h-10 pl-1.5 pr-3 rounded-full border font-display text-[17px] font-black tabular-nums cursor-pointer transition-transform active:scale-95 ${candle.litToday
-                        ? 'bg-sky-50 border-sky-200 text-sky-700 dark:bg-sky-400/10 dark:border-sky-400/30 dark:text-sky-300'
+                        ? 'bg-blue-50 border-blue-200 text-blue-700 dark:bg-blue-400/10 dark:border-blue-400/30 dark:text-blue-300'
                         : 'bg-white/80 border-slate-200 text-slate-500 dark:bg-white/[0.04] dark:border-white/10 dark:text-slate-400'
                       }`}
                   >
@@ -852,7 +852,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                             else if (onViewPricing) onViewPricing();
                             else onNavigate('landing');
                           }}
-                          className="hidden lg:inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-xs border bg-gradient-to-r from-amber-500/20 via-sky-400/20 to-cyan-500/20 text-amber-700 dark:text-amber-300 border-amber-500/40 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
+                          className="hidden lg:inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-xs border bg-gradient-to-r from-amber-500/20 via-blue-400/20 to-blue-500/20 text-amber-700 dark:text-amber-300 border-amber-500/40 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
                           title="KONAN Plus actif : voir les abonnements"
                           aria-label="KONAN Plus actif : voir les abonnements"
                         >
@@ -891,7 +891,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   ) : (
                     <button
                       onClick={() => onNavigate('auth')}
-                      className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-white border border-slate-300 hover:border-slate-400 text-slate-700 hover:text-slate-900 dark:bg-slate-900 dark:border-sky-400/40 dark:hover:border-sky-400 dark:text-white text-[11px] sm:text-xs font-semibold shadow-sm cursor-pointer shrink-0 transition-colors"
+                      className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-white border border-slate-300 hover:border-slate-400 text-slate-700 hover:text-slate-900 dark:bg-slate-900 dark:border-blue-400/40 dark:hover:border-blue-400 dark:text-white text-[11px] sm:text-xs font-semibold shadow-sm cursor-pointer shrink-0 transition-colors"
                     >
                       <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 shrink-0">
                         <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
@@ -913,7 +913,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       className="flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-200 dark:bg-white/[0.08] dark:hover:bg-white/[0.15] dark:text-white dark:border-white/10 backdrop-blur-md text-xs sm:text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
                     >
                       <span>Mon Espace</span>
-                      <span className="text-blue-600 dark:text-sky-300">→</span>
+                      <span className="text-blue-600 dark:text-blue-300">→</span>
                     </button>
                   ) : (
                     <>
@@ -923,7 +923,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           onClick={onEnterDemoMode}
                           className="hidden xs:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-900 border border-slate-200 dark:bg-white/[0.04] dark:hover:bg-white/[0.08] dark:text-slate-300 dark:hover:text-white dark:border-white/10 backdrop-blur-md text-xs font-medium transition-all cursor-pointer"
                         >
-                          <GraduationCap className="w-3.5 h-3.5 text-sky-700 dark:text-sky-400 shrink-0" />
+                          <GraduationCap className="w-3.5 h-3.5 text-blue-700 dark:text-blue-400 shrink-0" />
                           <span>Démo</span>
                         </button>
                       )}
@@ -931,10 +931,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <button
                         type="button"
                         onClick={() => onNavigate('auth')}
-                        className="flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 dark:bg-white/[0.08] dark:hover:bg-white/[0.15] dark:text-white dark:border-white/15 backdrop-blur-md text-xs sm:text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
+                        className="flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 dark:bg-white/[0.08] dark:hover:bg-white/[0.15] dark:text-white dark:border-white/15 backdrop-blur-md text-xs sm:text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
                       >
                         <span>Connexion</span>
-                        <span className="text-sky-700 dark:text-sky-300">→</span>
+                        <span className="text-blue-700 dark:text-blue-300">→</span>
                       </button>
                     </>
                   )}

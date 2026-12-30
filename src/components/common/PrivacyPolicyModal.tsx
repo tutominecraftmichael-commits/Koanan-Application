@@ -19,7 +19,7 @@ export interface PrivacyPolicyModalProps {
 const SECTIONS: { icon: React.ElementType; color: string; title: string; body: React.ReactNode }[] = [
   {
     icon: Database,
-    color: 'text-sky-600 dark:text-sky-400 bg-sky-100 dark:bg-sky-500/15',
+    color: 'text-blue-600 dark:text-blue-400 bg-blue-100 dark:bg-blue-500/15',
     title: 'Ce que KONAN enregistre',
     body: (
       <ul className="list-disc pl-4 space-y-1">
@@ -109,8 +109,8 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({
         <div className="p-5 sm:p-6 pb-4 border-b-2 border-slate-100 dark:border-slate-800 shrink-0">
           <div className="flex items-start justify-between gap-4">
             <div className="flex items-center gap-3 min-w-0">
-              <div className="w-12 h-12 rounded-2xl bg-sky-100 dark:bg-sky-500/15 flex items-center justify-center shrink-0">
-                <ShieldCheck className="w-6 h-6 text-sky-600 dark:text-sky-400" />
+              <div className="w-12 h-12 rounded-2xl bg-blue-100 dark:bg-blue-500/15 flex items-center justify-center shrink-0">
+                <ShieldCheck className="w-6 h-6 text-blue-600 dark:text-blue-400" />
               </div>
               <div className="min-w-0">
                 <h2 id="privacy-modal-title" className="text-lg sm:text-xl font-black text-slate-900 dark:text-white leading-tight">
@@ -138,7 +138,7 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({
         {/* Contenu */}
         <div className="p-5 sm:p-6 overflow-y-auto space-y-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
           {isGatekeeper && (
-            <div className="p-3.5 rounded-2xl bg-sky-50 border border-sky-200 dark:bg-sky-500/10 dark:border-sky-500/30 text-xs text-sky-900 dark:text-sky-200">
+            <div className="p-3.5 rounded-2xl bg-blue-50 border border-blue-200 dark:bg-blue-500/10 dark:border-blue-500/30 text-xs text-blue-900 dark:text-blue-200">
               Tant que tu n’as pas accepté, ton compte et tes informations <strong>ne sont pas enregistrés</strong>.
               Ils le sont seulement après ton accord, pour que tu puisses utiliser KONAN.
             </div>
@@ -161,7 +161,7 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({
             <label
               className={`flex items-start gap-3 p-4 rounded-2xl border-2 cursor-pointer transition-colors ${
                 hasAgreed
-                  ? 'bg-sky-50 border-sky-300 dark:bg-sky-500/10 dark:border-sky-500/40'
+                  ? 'bg-blue-50 border-blue-300 dark:bg-blue-500/10 dark:border-blue-500/40'
                   : 'bg-white border-slate-200 dark:bg-slate-900 dark:border-slate-700'
               }`}
             >
@@ -169,7 +169,7 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({
                 type="checkbox"
                 checked={hasAgreed}
                 onChange={(e) => setHasAgreed(e.target.checked)}
-                className="w-5 h-5 mt-0.5 rounded-lg cursor-pointer accent-sky-500 shrink-0"
+                className="w-5 h-5 mt-0.5 rounded-lg cursor-pointer accent-blue-500 shrink-0"
               />
               <span className="text-xs sm:text-sm text-slate-700 dark:text-slate-200">
                 <strong className="block text-slate-900 dark:text-white">J’ai lu et j’accepte</strong>
@@ -193,7 +193,7 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({
             size="md"
             disabled={isGatekeeper && !hasAgreed}
             onClick={isGatekeeper ? onAccept : (onClose || onAccept)}
-            className="w-full sm:w-auto text-sm font-black py-3 px-6 !bg-none !bg-sky-400 hover:!bg-sky-300 !text-slate-950 !border-sky-400 !shadow-[0_4px_0_#0369A1]"
+            className="w-full sm:w-auto text-sm font-black py-3 px-6 !bg-none !bg-blue-600 hover:!bg-blue-700 !text-white !border-blue-600 !shadow-[0_4px_0_#1D4ED8]"
           >
             {isGatekeeper ? 'Accepter et continuer' : 'J’ai compris'}
           </Button>

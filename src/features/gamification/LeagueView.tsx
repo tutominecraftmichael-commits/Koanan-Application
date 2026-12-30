@@ -131,14 +131,14 @@ function leagueErrorLabel(error: string): string {
 }
 
 export const LeagueCard: React.FC<{ board: LeagueBoard | null; hasCourses?: boolean; offline: boolean; errorText?: string; onOpen: () => void }> = ({ board, hasCourses = true, offline, errorText = '', onOpen }) => {
-  // Classe non admise dans la ligue (collège, ou classe pas encore indiquée). LMD et BTS y sont, au chronomètre.
+  // Classe non admise dans la ligue (collège, ou classe pas encore indiquée). La licence y est.
   if (!hasCourses || board?.reason === 'no_courses') {
     return (
       <div className="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900/70 p-3.5 sm:p-4 flex items-center gap-3">
         <span className="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center shrink-0"><Lock className="w-5 h-5 text-slate-500" /></span>
         <div className="min-w-0">
           <p className="text-sm font-semibold text-slate-900 dark:text-white">Ligue pas encore ouverte pour ta classe</p>
-          <p className="text-xs text-slate-600 dark:text-slate-300">La ligue est ouverte de la Seconde à la Terminale, et aux étudiants LMD et BTS. Si tu es dans l’une de ces classes, indique ta classe exacte en réimportant ton emploi du temps.</p>
+          <p className="text-xs text-slate-600 dark:text-slate-300">La ligue est ouverte de la Seconde à la Terminale, et en licence. Si c’est ton cas, choisis ta classe exacte dans Paramètres.</p>
         </div>
       </div>
     );
@@ -233,15 +233,16 @@ const LeagueRules: React.FC = () => (
   <div className="rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-slate-900 p-3.5 space-y-2.5 text-xs text-slate-700 dark:text-slate-300 leading-snug">
     <div className="space-y-1">
       <p className="font-extrabold text-slate-900 dark:text-white">Gagner des XP</p>
+      <p>Mini-leçon réussie : de <b>+4</b> à <b>+12</b>, selon tes bonnes réponses du premier coup. Dès la 2e matière de la journée, tes mini-leçons comptent <b>double</b> ; dès la 3e, <b>triple</b>.</p>
       <p>Séance terminée : 25 min <b>+35</b> · 45 min <b>+50</b> · 75 min <b>+90</b> · 2 h <b>+140</b>. Chaque erreur dans les questions de la séance retire <b>1 XP</b>, rattrapage compris.</p>
-      <p>LMD et BTS : pas encore de cours ni d’exercices ; tu gagnes tes XP en menant le chronomètre de tes séances jusqu’au bout, puis en validant.</p>
+      <p>Ta filière n’a pas encore de cours dans KONAN ? Tu gagnes tes XP en allant au bout de tes séances.</p>
       <p>Les XP du classement sont ceux de la semaine, vérifiés par KONAN : ils repartent de 0 chaque lundi.</p>
     </div>
     <div className="space-y-1">
       <p className="font-extrabold text-slate-900 dark:text-white">Zones du classement & Fin de semaine</p>
       <p>Groupes de 17 élèves au plus :</p>
       <ul className="space-y-1 pl-1">
-        <li><b className="text-emerald-600 dark:text-emerald-400">Zone de montée (10 premiers)</b> : ils montent d’une division (ou restent en Perle). Leur numéro est en vert.</li>
+        <li><b className="text-emerald-700 dark:text-emerald-400">Zone de montée (10 premiers)</b> : ils montent d’une division (ou restent en Perle). Leur numéro est en vert.</li>
         <li><b className="text-slate-700 dark:text-slate-200">Juste après (11e et 12e)</b> : ils restent dans leur division. Leur numéro est en gris.</li>
         <li><b className="text-rose-600 dark:text-rose-400">Zone de relégation (5 derniers)</b> : ils descendent d’une division à la fin de la semaine (sauf en Bronze). Leur numéro est en rouge.</li>
         <li>Le point vert sur une photo : l’élève est en ligne. Ta photo de profil est vue par tous les élèves après une vérification automatique ; sans photo, on voit tes initiales.</li>

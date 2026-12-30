@@ -4,7 +4,7 @@ import { KonanMascot, type KonanMascotPose } from '../../components/common/Konan
 import { homeworkPhrase } from '../../lib/homework';
 import { DAY_OPEN, dayLabel, hourLabel, LAST_CALL } from '../../lib/rendezvous';
 import type { RdvOpen } from '../../lib/rendezvousStore';
-import { keepSigns } from './typography';
+import { keepSigns } from '../../components/notebook/typography';
 import type { RendezvousToday } from './useRendezvous';
 
 const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);

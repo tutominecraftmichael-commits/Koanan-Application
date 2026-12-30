@@ -237,7 +237,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
       <div className="max-w-md mx-auto py-12 px-4 text-center space-y-4">
         <KonanMascot pose="sad" size={120} />
         <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">{loadError}</p>
-        <button type="button" onClick={onExit} className="w-full py-3 rounded-2xl bg-sky-500 text-white font-black uppercase shadow-[0_4px_0_#0284C7] cursor-pointer">
+        <button type="button" onClick={onExit} className="w-full py-3 rounded-2xl bg-blue-600 text-white font-black uppercase shadow-[0_4px_0_#1D4ED8] cursor-pointer">
           Retour
         </button>
       </div>
@@ -246,7 +246,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
   if (!series) {
     return (
       <div className="max-w-md mx-auto py-20 px-4 text-center space-y-3">
-        <div className="w-10 h-10 mx-auto rounded-full border-4 border-sky-200 border-t-sky-500 animate-spin" />
+        <div className="w-10 h-10 mx-auto rounded-full border-4 border-blue-200 border-t-blue-500 animate-spin" />
         <p className="text-sm font-bold text-slate-600 dark:text-slate-300">Je prépare tes 30 questions…</p>
       </div>
     );
@@ -269,31 +269,31 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
             {correctCount} bonne{correctCount > 1 ? 's' : ''} réponse{correctCount > 1 ? 's' : ''} sur {total}
           </p>
         </div>
-        <div className="inline-flex items-baseline gap-1 px-6 py-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-b-[6px] border-sky-300 dark:border-sky-600 shadow-sm">
-          <span className="text-4xl font-black text-sky-600 dark:text-sky-400 tabular-nums">{String(note).replace('.', ',')}</span>
+        <div className="inline-flex items-baseline gap-1 px-6 py-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-b-[6px] border-blue-300 dark:border-blue-600 shadow-sm">
+          <span className="text-4xl font-black text-blue-600 dark:text-blue-400 tabular-nums">{String(note).replace('.', ',')}</span>
           <span className="text-sm font-bold text-slate-500 dark:text-slate-400">/ 20</span>
         </div>
 
         {/* Temps exact et chronomètre figé */}
-        <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-sky-50 via-cyan-50/50 to-emerald-50 dark:from-slate-900 dark:via-sky-950/30 dark:to-emerald-950/20 border-2 border-sky-200 dark:border-sky-800 text-left space-y-2.5 shadow-sm">
-          <div className="flex items-center justify-between gap-2 border-b border-sky-200/70 dark:border-sky-800/60 pb-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-sky-800 dark:text-sky-300">
-              <Clock className="w-4 h-4 text-sky-600 dark:text-sky-400" />
+        <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-blue-50 via-blue-50/50 to-emerald-50 dark:from-slate-900 dark:via-blue-950/30 dark:to-emerald-950/20 border-2 border-blue-200 dark:border-blue-800 text-left space-y-2.5 shadow-sm">
+          <div className="flex items-center justify-between gap-2 border-b border-blue-200/70 dark:border-blue-800/60 pb-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-blue-800 dark:text-blue-300">
+              <Clock className="w-4 h-4 text-blue-600 dark:text-blue-400" />
               Temps de ta séance
             </span>
-            <span className="text-xs font-mono font-black px-2.5 py-0.5 rounded-lg bg-sky-200/70 dark:bg-sky-800/70 text-sky-900 dark:text-sky-100">
+            <span className="text-xs font-mono font-black px-2.5 py-0.5 rounded-lg bg-blue-200/70 dark:bg-blue-800/70 text-blue-900 dark:text-blue-100">
               Chronomètre figé · {fmt(elapsed)}
             </span>
           </div>
           <p className="text-sm sm:text-base font-extrabold text-slate-800 dark:text-slate-100 leading-snug">
-            🎯 Tu as fini tes {total} questions en <span className="text-sky-600 dark:text-sky-400 underline decoration-sky-400 decoration-2 underline-offset-2">exactement {exactDurationLabel}</span>.
+            🎯 Tu as fini tes {total} questions en <span className="text-blue-600 dark:text-blue-400 underline decoration-blue-400 decoration-2 underline-offset-2">exactement {exactDurationLabel}</span>.
           </p>
           {elapsed < TARGET_SEC ? (
             <p className="text-xs sm:text-sm font-bold text-emerald-700 dark:text-emerald-300">
               ⚡ Cadence remarquable : tu finis avec {formatExactDurationFrench(TARGET_SEC - elapsed)} d&apos;avance sur le temps repère officiel de 45 minutes !
             </p>
           ) : elapsed === TARGET_SEC ? (
-            <p className="text-xs sm:text-sm font-bold text-sky-700 dark:text-sky-300">
+            <p className="text-xs sm:text-sm font-bold text-blue-700 dark:text-blue-300">
               ⏱️ Timing parfait : tu as utilisé exactement les 45 minutes allouées à cette préparation !
             </p>
           ) : (
@@ -356,7 +356,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
             <p className="text-[11px] font-black uppercase tracking-wider text-slate-500 dark:text-slate-400 leading-tight break-words">{subjectName} · {daysLabel}</p>
           </div>
           <span className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs font-black tabular-nums ${
-            overtime ? 'bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-200' : 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200'
+            overtime ? 'bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-200' : 'bg-blue-100 text-blue-700 dark:bg-blue-500/20 dark:text-blue-200'
           }`}>
             <Clock className="w-3.5 h-3.5" />
             {overtime ? `+${fmt(elapsed - TARGET_SEC)}` : fmt(TARGET_SEC - elapsed)}
@@ -419,7 +419,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
 
       {/* Question */}
       <div className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-100 dark:border-slate-800 space-y-4">
-        <p className="text-[11px] font-black uppercase tracking-wider text-sky-600 dark:text-sky-400">
+        <p className="text-[11px] font-black uppercase tracking-wider text-blue-600 dark:text-blue-400">
           {subCategoryName(item.subCategory) ? `${subCategoryName(item.subCategory)} · ` : ''}{item.chapterTitle}
         </p>
         <div className="text-base font-bold text-slate-900 dark:text-white leading-snug">
@@ -428,8 +428,8 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
         <div className="grid gap-2.5">
           {(exercise.options || []).map((opt, oIdx) => {
             const isSel = selected === oIdx;
-            let style = 'bg-white dark:bg-slate-900/90 border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-sky-400';
-            if (isSel && !checked) style = 'bg-sky-50 dark:bg-sky-950/60 border-sky-500 text-sky-900 dark:text-sky-100 ring-2 ring-sky-500/20';
+            let style = 'bg-white dark:bg-slate-900/90 border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-blue-400';
+            if (isSel && !checked) style = 'bg-blue-50 dark:bg-blue-950/60 border-blue-500 text-blue-900 dark:text-blue-100 ring-2 ring-blue-500/20';
             if (checked) {
               if (oIdx === exercise.correctAnswerIndex) style = 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-500 text-emerald-900 dark:text-emerald-100';
               else if (isSel) style = 'bg-rose-50 dark:bg-rose-950/60 border-rose-500 text-rose-900 dark:text-rose-100';
@@ -446,7 +446,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
                 }`}
               >
                 <span className="flex items-start gap-3 min-w-0">
-                  <span className={`w-6 h-6 rounded-lg text-xs font-black flex items-center justify-center shrink-0 ${isSel ? 'bg-sky-500 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}`}>
+                  <span className={`w-6 h-6 rounded-lg text-xs font-black flex items-center justify-center shrink-0 ${isSel ? 'bg-blue-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}`}>
                     {String.fromCharCode(65 + oIdx)}
                   </span>
                   <span className="leading-snug pt-0.5"><MathRenderer text={opt} /></span>
@@ -488,7 +488,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
                   ].filter(Boolean).join('\n').slice(0, 1800),
                 });
               }}
-              className="mt-2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold border-2 border-sky-200 dark:border-sky-400/40 text-sky-800 dark:text-sky-200 bg-white dark:bg-slate-900 hover:bg-sky-50 dark:hover:bg-sky-400/10 cursor-pointer"
+              className="mt-2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold border-2 border-blue-200 dark:border-blue-400/40 text-blue-800 dark:text-blue-200 bg-white dark:bg-slate-900 hover:bg-blue-50 dark:hover:bg-blue-400/10 cursor-pointer"
             >
               <HelpCircle className="w-3.5 h-3.5" /> Je ne comprends pas
             </button>
@@ -503,7 +503,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
             type="button"
             disabled={selected === null}
             onClick={verify}
-            className="w-full py-4 rounded-2xl bg-sky-500 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#0284C7] active:translate-y-1 active:shadow-none disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            className="w-full py-4 rounded-2xl bg-blue-600 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#1D4ED8] active:translate-y-1 active:shadow-none disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
           >
             Vérifier
           </button>

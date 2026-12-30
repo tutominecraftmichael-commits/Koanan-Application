@@ -445,7 +445,7 @@ const ExamSujetViewInner: React.FC<ExamSujetViewProps> = ({ userId: _userId, ses
             <KonanMascot pose="sad" size={120} />
             <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">{error}</p>
             <div className="grid gap-2">
-              <button type="button" onClick={generate} className="w-full py-3 rounded-2xl bg-sky-500 text-white font-black uppercase shadow-[0_4px_0_#0284C7] cursor-pointer">Réessayer</button>
+              <button type="button" onClick={generate} className="w-full py-3 rounded-2xl bg-blue-600 text-white font-black uppercase shadow-[0_4px_0_#1D4ED8] cursor-pointer">Réessayer</button>
               <button type="button" onClick={onExit} className="w-full py-2.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 font-bold text-sm cursor-pointer">Retour</button>
             </div>
           </>
@@ -465,8 +465,8 @@ const ExamSujetViewInner: React.FC<ExamSujetViewProps> = ({ userId: _userId, ses
         <div className="text-center space-y-2">
           <div className="flex justify-center"><ResultPlush note={correction.note} /></div>
           <h1 className="text-xl font-black text-slate-900 dark:text-white">Ta copie est corrigée</h1>
-          <div className="inline-flex items-baseline gap-1 px-6 py-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-b-[6px] border-sky-300 dark:border-sky-600">
-            <span className="text-5xl font-black text-sky-600 dark:text-sky-400 tabular-nums">{String(correction.note).replace('.', ',')}</span>
+          <div className="inline-flex items-baseline gap-1 px-6 py-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-b-[6px] border-blue-300 dark:border-blue-600">
+            <span className="text-5xl font-black text-blue-600 dark:text-blue-400 tabular-nums">{String(correction.note).replace('.', ',')}</span>
             <span className="text-base font-bold text-slate-500 dark:text-slate-400">/ 20</span>
           </div>
           <p className="text-sm font-black uppercase tracking-wider text-slate-600 dark:text-slate-300">{mention(correction.note)}</p>
@@ -574,7 +574,7 @@ const ExamSujetViewInner: React.FC<ExamSujetViewProps> = ({ userId: _userId, ses
       {error && <p className="p-3 rounded-2xl bg-rose-50 border-2 border-rose-200 text-rose-800 dark:bg-rose-500/10 dark:border-rose-500/30 dark:text-rose-200 text-sm font-semibold">{error}</p>}
 
       {!showPhotos ? (
-        <button type="button" onClick={() => setShowPhotos(true)} className="w-full py-4 rounded-2xl bg-sky-400 text-slate-950 font-black uppercase tracking-wide shadow-[0_4px_0_#0369A1] active:translate-y-1 cursor-pointer flex items-center justify-center gap-2">
+        <button type="button" onClick={() => setShowPhotos(true)} className="w-full py-4 rounded-2xl bg-blue-600 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#1D4ED8] active:translate-y-1 cursor-pointer flex items-center justify-center gap-2">
           <FileText className="w-5 h-5" /> {timeUp ? 'Le temps est écoulé : faire corriger ma copie' : 'J’ai terminé : faire corriger ma copie'}
         </button>
       ) : (
@@ -595,7 +595,7 @@ const ExamSujetViewInner: React.FC<ExamSujetViewProps> = ({ userId: _userId, ses
             </div>
           )}
           {photos.length < 4 && (
-            <button type="button" onClick={() => fileRef.current?.click()} className="w-full py-3 rounded-2xl border-2 border-dashed border-sky-300 dark:border-sky-600 text-sky-700 dark:text-sky-300 font-black text-sm cursor-pointer flex items-center justify-center gap-2">
+            <button type="button" onClick={() => fileRef.current?.click()} className="w-full py-3 rounded-2xl border-2 border-dashed border-blue-300 dark:border-blue-600 text-blue-700 dark:text-blue-300 font-black text-sm cursor-pointer flex items-center justify-center gap-2">
               <Camera className="w-5 h-5" /> {photos.length ? 'Ajouter une page' : 'Photographier ma copie'}
             </button>
           )}
@@ -603,7 +603,7 @@ const ExamSujetViewInner: React.FC<ExamSujetViewProps> = ({ userId: _userId, ses
             type="button"
             disabled={!photos.length || busy === 'correction'}
             onClick={sendCopy}
-            className="relative overflow-hidden konan-btn-shine w-full py-4 rounded-2xl bg-sky-500 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#0284C7] active:translate-y-1 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            className="relative overflow-hidden konan-btn-shine w-full py-4 rounded-2xl bg-blue-600 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#1D4ED8] active:translate-y-1 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
           >
             {busy === 'correction' ? (retrying ? 'Je recommence la correction…' : 'Je corrige ta copie…') : 'Envoyer ma copie à KONAN'}
           </button>
@@ -792,9 +792,9 @@ export const CorrectionReport: React.FC<{ correction: Correction; sujet: Sujet; 
       )}
 
       {/* 3. Le mot de KONAN */}
-      <div className="flex gap-3 p-3.5 rounded-2xl bg-sky-50 border-2 border-sky-200 dark:bg-sky-500/10 dark:border-sky-500/30">
+      <div className="flex gap-3 p-3.5 rounded-2xl bg-blue-50 border-2 border-blue-200 dark:bg-blue-500/10 dark:border-blue-500/30">
         <KonanMascot pose="encourage" size={44} className="shrink-0" />
-        <p className="min-w-0 text-sm leading-relaxed text-sky-900 dark:text-sky-100">{correction.appreciation}</p>
+        <p className="min-w-0 text-sm leading-relaxed text-blue-900 dark:text-blue-100">{correction.appreciation}</p>
       </div>
 
       {/* 3 bis. Raisonnement et présentation : ils comptent dans la note (points retirés question par question) */}
@@ -886,7 +886,7 @@ export const CorrectionReport: React.FC<{ correction: Correction; sujet: Sujet; 
                               q.erreur ? `Erreur relevée : ${q.erreur}` : '',
                             ].filter(Boolean).join('\n'),
                           })}
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold border-2 border-sky-200 dark:border-sky-400/40 text-sky-800 dark:text-sky-200 bg-white dark:bg-slate-900 hover:bg-sky-50 dark:hover:bg-sky-400/10 cursor-pointer"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold border-2 border-blue-200 dark:border-blue-400/40 text-blue-800 dark:text-blue-200 bg-white dark:bg-slate-900 hover:bg-blue-50 dark:hover:bg-blue-400/10 cursor-pointer"
                         >
                           <HelpCircle className="w-3.5 h-3.5" /> Je ne comprends pas mon erreur
                         </button>
@@ -907,7 +907,7 @@ export const CorrectionReport: React.FC<{ correction: Correction; sujet: Sujet; 
                       <span className="shrink-0 font-black tabular-nums text-slate-800 dark:text-slate-100">{fr(g.obtenu)} / {fr(g.sur)}</span>
                     </div>
                     <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                      <div className="h-full rounded-full bg-sky-500" style={{ width: `${g.sur ? Math.min(100, (g.obtenu / g.sur) * 100) : 0}%` }} />
+                      <div className="h-full rounded-full bg-blue-600" style={{ width: `${g.sur ? Math.min(100, (g.obtenu / g.sur) * 100) : 0}%` }} />
                     </div>
                   </div>
                 ))}
@@ -924,7 +924,7 @@ export const CorrectionReport: React.FC<{ correction: Correction; sujet: Sujet; 
           <ol className="space-y-2">
             {correction.conseils.map((c, i) => (
               <li key={i} className="flex gap-2.5 text-sm text-slate-700 dark:text-slate-200">
-                <span className="w-6 h-6 shrink-0 rounded-full bg-sky-500 text-white text-xs font-black flex items-center justify-center">{i + 1}</span>
+                <span className="w-6 h-6 shrink-0 rounded-full bg-blue-600 text-white text-xs font-black flex items-center justify-center">{i + 1}</span>
                 <span className="min-w-0 pt-0.5">{c}</span>
               </li>
             ))}

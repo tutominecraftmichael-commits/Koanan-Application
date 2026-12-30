@@ -43,6 +43,12 @@ export function hasBannedWord(text, allowed = new Set()) {
   return words.some((w) => BANNED.has(w) && !allowed.has(w));
 }
 
+/** Prénom seul (protection des élèves, souvent mineurs) : premier mot du nom public. */
+export function firstNameOf(name) {
+  const first = String(name || '').trim().split(/\s+/)[0] || '';
+  return first && first !== 'Élève' ? first.slice(0, 24) : 'Un élève';
+}
+
 /** @returns {{ ok: true, name: string } | { ok: false, reason: string }} */
 export function checkStudentName(raw) {
   const name = String(raw || '').replace(/\s+/g, ' ').trim();

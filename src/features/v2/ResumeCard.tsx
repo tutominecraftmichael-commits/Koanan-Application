@@ -90,7 +90,7 @@ export const ResumeCard: React.FC<{
             <div className="mt-3 flat:hidden flex flex-wrap gap-2">
               {/* Un cours animé dure plus longtemps qu’une fiche : pas de « ≈ 3 min » */}
               {!isVideo && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-sky-100 px-2.5 py-1 text-[12.5px] font-bold text-sky-800 dark:bg-sky-400/15 dark:text-sky-200">
+                <span className="inline-flex items-center gap-1 rounded-full bg-blue-100 px-2.5 py-1 text-[12.5px] font-bold text-blue-800 dark:bg-blue-400/15 dark:text-blue-200">
                   <Clock3 className="h-3.5 w-3.5" aria-hidden="true" /> ≈ 3 min
                 </span>
               )}

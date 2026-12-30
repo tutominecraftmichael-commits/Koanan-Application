@@ -202,8 +202,8 @@ export const FocusMode: React.FC<FocusModeProps> = ({
       {/* Pause Pomodoro (obligatoire) : « Reprendre » seulement quand les 5 minutes sont passées */}
       {breakEndsAt !== null && (
         <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-label="Pause Pomodoro">
-          <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border-2 border-sky-300 dark:border-sky-700 p-5 text-center space-y-4">
-            <p className="text-[11px] font-black uppercase tracking-[0.2em] text-sky-700 dark:text-sky-300">
+          <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border-2 border-blue-300 dark:border-blue-700 p-5 text-center space-y-4">
+            <p className="text-[11px] font-black uppercase tracking-[0.2em] text-blue-700 dark:text-blue-300">
               Pomodoro · bloc {breaksDone} sur {(pomo?.breaksAtWorkMinutes.length || 0) + 1} terminé
             </p>
             <h3 className="text-lg font-black text-slate-900 dark:text-white">Pause ! Repose ton cerveau</h3>
@@ -215,7 +215,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
               type="button"
               disabled={breakLeftSec > 0}
               onClick={resumeAfterBreak}
-              className="w-full py-3.5 rounded-2xl font-black uppercase tracking-wide bg-sky-500 text-white shadow-[0_4px_0_#0369A1] active:translate-y-1 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+              className="w-full py-3.5 rounded-2xl font-black uppercase tracking-wide bg-blue-600 text-white shadow-[0_4px_0_#1D4ED8] active:translate-y-1 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
             >
               {breakLeftSec > 0 ? 'Pause en cours…' : 'Reprendre'}
             </button>
@@ -241,7 +241,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
             title={soundEnabled ? "Couper le son" : "Activer le son"}
             className="p-2 text-slate-400 hover:text-slate-200 hover:bg-slate-800 rounded-lg transition-colors cursor-pointer"
           >
-            {soundEnabled ? <Volume2 className="w-4 h-4 text-sky-700" /> : <VolumeX className="w-4 h-4" />}
+            {soundEnabled ? <Volume2 className="w-4 h-4 text-blue-700 dark:text-blue-300" /> : <VolumeX className="w-4 h-4" />}
           </button>
           {isCatchupMode ? (
             <Badge variant="amber" size="sm" className="font-bold px-2.5 py-0.5 border border-amber-500/50 bg-amber-500/20 text-amber-200 animate-pulse">
@@ -260,7 +260,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
           <div className={`relative rounded-3xl p-6 sm:p-12 border text-center overflow-hidden shadow-2xl transition-all duration-500 ${
             isCatchupMode 
               ? (isActive ? 'border-amber-400 shadow-amber-500/20 bg-amber-50/70 dark:bg-slate-900/90' : 'border-amber-300 bg-amber-50/50 dark:bg-slate-900/70')
-              : (isActive ? 'timer-active-aura border-sky-300 dark:border-blue-500/40 bg-white dark:bg-slate-900/90' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/80')
+              : (isActive ? 'timer-active-aura border-blue-300 dark:border-blue-500/40 bg-white dark:bg-slate-900/90' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/80')
           }`}>
             <div
               className="absolute -top-32 left-1/2 -translate-x-1/2 w-80 sm:w-96 h-80 sm:h-96 rounded-full blur-3xl opacity-20 pointer-events-none"
@@ -296,7 +296,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
                     <span>Mode Spécial Rattrapage Activé</span>
                   </div>
                   <p className="text-[11px] text-amber-950 dark:text-slate-300 leading-relaxed font-medium">
-                    Vous rattrapez votre séance de <strong className="text-amber-900 dark:text-amber-200">{currentSubject?.name || 'révision'}</strong>. Chaque minute vous rapproche de la maîtrise sans accumuler de retard !
+                    Tu rattrapes ta séance de <strong className="text-amber-900 dark:text-amber-200">{currentSubject?.name || 'révision'}</strong>. Chaque minute compte !
                   </p>
                 </div>
               )}
@@ -305,14 +305,14 @@ export const FocusMode: React.FC<FocusModeProps> = ({
               <div className="p-3 sm:p-4 rounded-2xl bg-slate-50/90 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-left max-w-lg mx-auto space-y-2 shadow-xs">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-black uppercase tracking-wider text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                    <BookOpen className="w-4 h-4 text-sky-700 dark:text-sky-400 shrink-0" />
+                    <BookOpen className="w-4 h-4 text-blue-700 dark:text-blue-400 shrink-0" />
                     Chapitre en cours d'étude
                   </span>
                   {chapterName && !isEditingChapter && (
                     <button
                       type="button"
                       onClick={() => setIsEditingChapter(true)}
-                      className="text-[11px] font-bold text-sky-700 dark:text-sky-400 hover:underline cursor-pointer"
+                      className="text-[11px] font-bold text-blue-700 dark:text-blue-400 hover:underline cursor-pointer"
                     >
                       Modifier
                     </button>
@@ -330,7 +330,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
                         value={chapterName}
                         onChange={(e) => setChapterName(e.target.value)}
                         placeholder="Ex : Nombres Complexes, Loi de Laplace, Tissu nerveux..."
-                        className="flex-1 px-3 py-2 text-xs rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500"
+                        className="flex-1 px-3 py-2 text-xs rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
                         autoFocus={!chapterName}
                         onKeyDown={(e) => {
                           if (e.key === 'Enter' && chapterName.trim()) {
@@ -352,9 +352,9 @@ export const FocusMode: React.FC<FocusModeProps> = ({
                     </div>
                   </div>
                 ) : (
-                  <div className="p-2.5 rounded-xl bg-sky-50/80 dark:bg-sky-950/50 border border-sky-200 dark:border-sky-800/40 text-xs font-bold text-sky-900 dark:text-sky-200 flex items-center justify-between">
+                  <div className="p-2.5 rounded-xl bg-blue-50/80 dark:bg-blue-950/50 border border-blue-200 dark:border-blue-800/40 text-xs font-bold text-blue-900 dark:text-blue-200 flex items-center justify-between">
                     <span className="truncate">📖 {chapterName}</span>
-                    <span className="text-[10px] text-sky-700 dark:text-sky-400 font-normal ml-2">Enregistré</span>
+                    <span className="text-[10px] text-blue-700 dark:text-blue-400 font-normal ml-2">Enregistré</span>
                   </div>
                 )}
               </div>
@@ -370,7 +370,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
                     className={`h-full transition-all duration-1000 ease-linear ${
                       isCatchupMode
                         ? 'bg-gradient-to-r from-amber-500 via-orange-400 to-emerald-400'
-                        : 'bg-gradient-to-r from-sky-400 via-sky-400 to-emerald-400'
+                        : 'bg-gradient-to-r from-blue-600 to-emerald-400'
                     }`}
                     style={{ width: `${progressPercent}%` }}
                   />
@@ -394,7 +394,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
                   size="md"
                   leftIcon={isActive ? <Pause className="w-4 h-4 sm:w-5 sm:h-5 fill-current" /> : <Play className="w-4 h-4 sm:w-5 sm:h-5 fill-current" />}
                   onClick={toggleTimer}
-                  className="px-6 sm:px-8 cursor-pointer text-xs sm:text-base font-bold shadow-sky-400/30 py-2.5 hover:scale-105 active:scale-95 transition-transform"
+                  className="px-6 sm:px-8 cursor-pointer text-xs sm:text-base font-bold shadow-blue-400/30 py-2.5 hover:scale-105 active:scale-95 transition-transform"
                 >
                   {isActive ? 'Pause' : 'Démarrer'}
                 </Button>
@@ -410,7 +410,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
             
             <Card className="border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 p-4 sm:p-6 space-y-3 shadow-xs">
               <h3 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-sky-700 dark:text-sky-400" />
+                <CheckCircle2 className="w-4 h-4 text-blue-700 dark:text-blue-400" />
                 Objectifs de la Séance
               </h3>
               
@@ -445,14 +445,14 @@ export const FocusMode: React.FC<FocusModeProps> = ({
 
             <Card className="border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 p-4 sm:p-6 space-y-3 shadow-xs">
               <h3 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider flex items-center gap-2">
-                <FileText className="w-4 h-4 text-sky-700 dark:text-sky-400" />
+                <FileText className="w-4 h-4 text-blue-700 dark:text-blue-400" />
                 Bloc-Notes & Synthèse Rapide
               </h3>
               <textarea
-                placeholder="Notez vos formules clés, doutes ou points d'attention..."
+                placeholder="Note tes formules clés, tes doutes, ce qu’il faut revoir…"
                 value={reflectionNotes}
                 onChange={(e) => setReflectionNotes(e.target.value)}
-                className="w-full h-32 sm:h-36 bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl p-3 text-xs text-slate-900 dark:text-slate-200 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-sky-400"
+                className="w-full h-32 sm:h-36 bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl p-3 text-xs text-slate-900 dark:text-slate-200 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-blue-400"
               />
             </Card>
 
@@ -472,8 +472,8 @@ export const FocusMode: React.FC<FocusModeProps> = ({
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
               {isCatchupMode 
-                ? `Votre séance de ${currentSubject?.name || 'révision'} a été officiellement rattrapée et enregistrée.`
-                : "Votre temps d'étude effectif a été sauvegardé en temps réel."}
+                ? `Ta séance de ${currentSubject?.name || 'révision'} est rattrapée et enregistrée.`
+                : 'Ta séance est enregistrée.'}
             </p>
           </div>
 
@@ -505,7 +505,7 @@ export const FocusMode: React.FC<FocusModeProps> = ({
           <div className="max-w-md mx-auto">
             <Textarea
               label="Bilan (optionnel)"
-              placeholder="Que retenez-vous de cette session ?"
+              placeholder="Qu’est-ce que tu retiens de cette séance ?"
               value={reflectionNotes}
               onChange={(e) => setReflectionNotes(e.target.value)}
             />

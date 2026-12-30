@@ -379,7 +379,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                   {COUNTRIES.filter((c) => c.code === savedCountry || AVAILABLE_COUNTRIES.includes(c)).map((c) => <option key={c.code} value={c.code}>{c.flag} {c.name}</option>)}
                 </select>
                 {!followsIvorianProgram(editCountry) && <p className="m-0 mt-1.5 text-[13px] font-semibold leading-snug text-amber-800 dark:text-amber-300">{OUTSIDE_PROGRAM_TEXT}</p>}
-                <button type="button" onClick={() => setRequesting(true)} className="mt-1 min-h-11 cursor-pointer text-left text-[14px] font-bold text-blue-700 underline underline-offset-4 dark:text-sky-300">
+                <button type="button" onClick={() => setRequesting(true)} className="mt-1 min-h-11 cursor-pointer text-left text-[14px] font-bold text-blue-700 underline underline-offset-4 dark:text-blue-300">
                   Mon pays ou ma filière n’est pas là
                 </button>
               </div>

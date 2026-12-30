@@ -590,7 +590,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
               value={tempApiKey}
               onChange={(e) => setTempApiKey(e.target.value)}
               placeholder="AIzaSy..."
-              className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs font-mono text-white focus:outline-none focus:border-sky-400"
+              className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs font-mono text-white focus:outline-none focus:border-blue-400"
             />
             <div className="flex items-center justify-end gap-2 pt-2">
               <Button variant="ghost" size="sm" onClick={() => setShowKeyModal(false)}>
@@ -632,7 +632,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                   ? "Mon emploi du temps" 
                   : "Mes matières"}
               </h1>
-              <span className="bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-500/15 dark:text-sky-300 border dark:border-sky-400/30 px-2 py-0.5 rounded-full text-xs font-semibold whitespace-nowrap">
+              <span className="bg-blue-100 text-blue-800 border-blue-200 dark:bg-blue-500/15 dark:text-blue-300 border dark:border-blue-400/30 px-2 py-0.5 rounded-full text-xs font-semibold whitespace-nowrap">
                 {currentStep === 'upload' ? 'Étape 1/2' : 'Étape 2/2'}
               </span>
             </div>
@@ -733,7 +733,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                     onClick={() => handleFormatChange(fmt)}
                     className={`py-2 px-1.5 sm:px-3 min-w-0 rounded-lg text-xs font-medium transition-all flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer ${
                       isSelected 
-                        ? 'bg-sky-400 text-slate-950 shadow-sm font-semibold' 
+                        ? 'bg-blue-600 text-white shadow-sm font-semibold' 
                         : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
                     }`}
                   >
@@ -752,7 +752,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
               <div>
                 <h3 className="text-xs sm:text-sm font-extrabold text-white flex items-center gap-2">
-                  <GraduationCap className="w-4 h-4 text-sky-700 shrink-0 dark:text-sky-300" />
+                  <GraduationCap className="w-4 h-4 text-blue-700 shrink-0 dark:text-blue-300" />
                   <span>
                     {selectedFormat === 'scolaire'
                       ? 'Ta classe'
@@ -765,7 +765,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                     : 'Choisis ta filière et ton niveau.'}
                 </p>
               </div>
-              <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-md bg-sky-400/20 text-sky-800 dark:text-sky-300 border border-sky-400/30 shrink-0 self-start sm:self-auto">
+              <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-md bg-blue-400/20 text-blue-800 dark:text-blue-300 border border-blue-400/30 shrink-0 self-start sm:self-auto">
                 {selectedFormat === 'scolaire' 
                   ? (GRADE_LEVELS.find(g => g.id === selectedGradeLevel)?.badge || 'Classe')
                   : (selectedLmdLevel || 'LMD')}
@@ -777,8 +777,8 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
               <div className="space-y-4">
                 {/* 1. Lycée - Séries Scientifiques */}
                 <div>
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400 flex items-center gap-1.5 mb-2">
-                    <Sparkles className="w-3.5 h-3.5 text-sky-700 dark:text-sky-400" />
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400 flex items-center gap-1.5 mb-2">
+                    <Sparkles className="w-3.5 h-3.5 text-blue-700 dark:text-blue-400" />
                     <span>Séries scientifiques</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
@@ -800,13 +800,13 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                           }}
                           className={`p-2.5 rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between gap-2.5 ${
                             isSelected
-                              ? 'bg-sky-50 dark:bg-slate-950/60 border-sky-400 text-slate-900 dark:text-white shadow-sm ring-1 ring-sky-400/50'
-                              : 'bg-white dark:bg-slate-800/40 border-slate-200 dark:border-slate-700/60 text-slate-700 dark:text-slate-300 hover:border-sky-400/40 hover:bg-slate-50 dark:hover:bg-slate-800/70'
+                              ? 'bg-blue-50 dark:bg-slate-950/60 border-blue-400 text-slate-900 dark:text-white shadow-sm ring-1 ring-blue-400/50'
+                              : 'bg-white dark:bg-slate-800/40 border-slate-200 dark:border-slate-700/60 text-slate-700 dark:text-slate-300 hover:border-blue-400/40 hover:bg-slate-50 dark:hover:bg-slate-800/70'
                           }`}
                         >
                           <div className="min-w-0 flex-1">
                             <div className="flex items-center gap-1.5">
-                              <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-sky-400/15 text-sky-800 dark:bg-sky-400/20 dark:text-sky-300">
+                              <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-blue-400/15 text-blue-800 dark:bg-blue-400/20 dark:text-blue-300">
                                 {lvl.badge}
                               </span>
                               <span className="text-xs font-bold text-slate-900 dark:text-white truncate">{lvl.label}</span>
@@ -814,7 +814,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                             <p className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">{lvl.desc}</p>
                           </div>
                           <div className={`w-4 h-4 rounded-full border flex items-center justify-center shrink-0 ${
-                            isSelected ? 'border-sky-400 bg-sky-400 text-slate-950' : 'border-slate-300 dark:border-slate-600'
+                            isSelected ? 'border-blue-400 bg-blue-600 text-white' : 'border-slate-300 dark:border-slate-600'
                           }`}>
                             {isSelected && <Check className="w-3 h-3 stroke-[3]" />}
                           </div>
@@ -878,7 +878,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             {/* SYSTÈME LMD : NIVEAU & UNIVERSITÉ */}
             {selectedFormat === 'lmd' && (
               <div className="space-y-3">
-                <label className="text-[11px] font-bold uppercase tracking-wider text-sky-700 block dark:text-sky-300">
+                <label className="text-[11px] font-bold uppercase tracking-wider text-blue-700 block dark:text-blue-300">
                   Filières disponibles
                 </label>
                 <div className="space-y-2.5">
@@ -888,7 +888,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                       className="p-3 rounded-xl bg-slate-900/70 border border-slate-700/80 space-y-2"
                     >
                       <div className="flex items-center gap-2">
-                        <span className="px-2 py-0.5 rounded-md bg-sky-400/20 text-sky-800 dark:text-sky-300 text-[10px] font-black uppercase">
+                        <span className="px-2 py-0.5 rounded-md bg-blue-400/20 text-blue-800 dark:text-blue-300 text-[10px] font-black uppercase">
                           {track.code}
                         </span>
                         <span className="text-xs font-extrabold text-white">
@@ -911,13 +911,13 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                               }}
                               className={`py-1.5 px-3 rounded-lg text-xs font-extrabold transition-all cursor-pointer flex items-center gap-1.5 ${
                                 isSelected
-                                  ? 'bg-sky-400 text-slate-950 shadow-sm'
+                                  ? 'bg-blue-600 text-white shadow-sm'
                                   : 'bg-slate-800/70 text-slate-200 hover:bg-slate-800 border border-slate-700/70'
                               }`}
                             >
                               <span>{lvl.fullLabel}</span>
                               <span className={`text-[10px] px-1.5 py-0.5 rounded font-black ${
-                                isSelected ? 'bg-slate-950/15 text-slate-950' : 'bg-emerald-500/20 text-emerald-800 dark:text-emerald-300'
+                                isSelected ? 'bg-white/20 text-white' : 'bg-emerald-500/20 text-emerald-800 dark:text-emerald-300'
                               }`}>
                                 {lvl.subjectIds.length} matières
                               </span>
@@ -951,7 +951,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
               }}
               className={`grid grid-cols-1 sm:grid-cols-3 gap-3 p-4 rounded-2xl border-2 border-dashed transition-all ${
                 isDragOver 
-                  ? 'border-sky-400 bg-sky-50 dark:bg-slate-950/20' 
+                  ? 'border-blue-400 bg-blue-50 dark:bg-slate-950/20' 
                   : 'border-slate-300 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/40 hover:border-slate-400 dark:hover:border-slate-700'
               }`}
             >
@@ -960,9 +960,9 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                 type="button"
                 disabled={isAnalyzing}
                 onClick={() => pdfInputRef.current?.click()}
-                className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400/50 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-3 transition-all cursor-pointer group text-left disabled:opacity-50 shadow-xs"
+                className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-400/50 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-3 transition-all cursor-pointer group text-left disabled:opacity-50 shadow-xs"
               >
-                <div className="w-10 h-10 rounded-lg bg-sky-50 text-sky-700 border border-sky-200 dark:bg-sky-400/10 dark:border-sky-400/20 dark:text-sky-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 dark:bg-blue-400/10 dark:border-blue-400/20 dark:text-blue-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                   <FileText className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
@@ -976,9 +976,9 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                 type="button"
                 disabled={isAnalyzing}
                 onClick={() => cameraInputRef.current?.click()}
-                className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500/50 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-3 transition-all cursor-pointer group text-left disabled:opacity-50 shadow-xs"
+                className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-500/50 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-3 transition-all cursor-pointer group text-left disabled:opacity-50 shadow-xs"
               >
-                <div className="w-10 h-10 rounded-lg bg-sky-50 text-sky-700 border border-sky-200 dark:bg-sky-500/10 dark:border-sky-500/20 dark:text-sky-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 dark:bg-blue-500/10 dark:border-blue-500/20 dark:text-blue-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                   <Camera className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
@@ -1008,12 +1008,12 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
             {selectedFile && (
               <div className="flex items-center justify-between p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs">
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <UploadCloud className="w-4 h-4 text-sky-700 shrink-0 dark:text-sky-300" />
+                  <UploadCloud className="w-4 h-4 text-blue-700 shrink-0 dark:text-blue-300" />
                   <span className="text-slate-800 dark:text-slate-200 font-medium truncate">{selectedFile.name}</span>
                   <span className="text-slate-500 text-[11px] shrink-0">({Math.round(selectedFile.size / 1024)} Ko)</span>
                 </div>
                 {isAnalyzing ? (
-                  <div className="flex items-center gap-2 text-sky-700 text-xs font-semibold shrink-0 dark:text-sky-300">
+                  <div className="flex items-center gap-2 text-blue-700 text-xs font-semibold shrink-0 dark:text-blue-300">
                     <Loader2 className="w-4 h-4 animate-spin" />
                     <span>KONAN lit ton document…{selectedFormat === 'lmd' ? ' En général, moins d’une minute.' : ''}</span>
                   </div>
@@ -1075,7 +1075,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                   <button
                     type="button"
                     onClick={handleDownloadTxt}
-                    className="text-[11px] px-2.5 py-1 rounded-lg bg-sky-400/15 hover:bg-sky-400/25 border border-sky-400/30 text-sky-800 dark:text-sky-300 dark:hover:text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors font-semibold"
+                    className="text-[11px] px-2.5 py-1 rounded-lg bg-blue-400/15 hover:bg-blue-400/25 border border-blue-400/30 text-blue-800 dark:text-blue-300 dark:hover:text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors font-semibold"
                   >
                     <Download className="w-3 h-3" />
                     <span>Télécharger .txt</span>
@@ -1102,7 +1102,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
               disabled={isAnalyzing}
               rows={10}
               placeholder={FORMAT_CONFIG[selectedFormat].placeholder}
-              className="w-full bg-slate-950/80 border border-slate-800 focus:border-sky-400 rounded-xl p-3.5 sm:p-4 text-xs sm:text-sm font-mono text-slate-100 placeholder:text-slate-600 focus:outline-none focus:ring-1 focus:ring-sky-400/30 leading-relaxed transition-all resize-y disabled:opacity-50"
+              className="w-full bg-slate-950/80 border border-slate-800 focus:border-blue-400 rounded-xl p-3.5 sm:p-4 text-xs sm:text-sm font-mono text-slate-100 placeholder:text-slate-600 focus:outline-none focus:ring-1 focus:ring-blue-400/30 leading-relaxed transition-all resize-y disabled:opacity-50"
             />
           </div>
 
@@ -1114,7 +1114,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
               variant="primary"
               size="lg"
               rightIcon={<ArrowRight className="w-4 h-4 ml-1 transition-transform duration-300 group-hover:translate-x-1.5 group-active:translate-x-2" />}
-              className="group w-full py-3.5 text-sm font-bold bg-sky-400 hover:bg-sky-300 text-slate-950 rounded-xl shadow-lg shadow-sky-400/25 cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed transition-all duration-200 active:scale-[0.98] hover:shadow-sky-400/40"
+              className="group w-full py-3.5 text-sm font-bold bg-blue-600 hover:bg-blue-700 text-white rounded-xl shadow-lg shadow-blue-400/25 cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed transition-all duration-200 active:scale-[0.98] hover:shadow-blue-400/40"
             >
               <span>Continuer ({detectedSlotsCount} cours trouvés)</span>
             </Button>
@@ -1132,10 +1132,10 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
           <div className="space-y-3">
             <div className="flex items-center justify-between gap-2">
               <h2 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <Sliders className="w-4 h-4 text-sky-700 dark:text-sky-400 shrink-0" />
+                <Sliders className="w-4 h-4 text-blue-700 dark:text-blue-400 shrink-0" />
                 <span>Tes matières</span>
               </h2>
-              <span className="text-xs font-mono font-bold text-sky-700 dark:text-sky-400 shrink-0">
+              <span className="text-xs font-mono font-bold text-blue-700 dark:text-blue-400 shrink-0">
                 {editableSubjects.filter(s => s.enabled).length} / {editableSubjects.length} gardées
               </span>
             </div>
@@ -1159,7 +1159,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                       type="checkbox"
                       checked={subject.enabled}
                       onChange={() => handleToggleSubject(subject.id)}
-                      className="w-4 h-4 rounded text-sky-700 focus:ring-sky-400 bg-white border-slate-300 dark:bg-white/5 dark:border-white/20 shrink-0 cursor-pointer dark:text-sky-300"
+                      className="w-4 h-4 rounded text-blue-700 focus:ring-blue-400 bg-white border-slate-300 dark:bg-white/5 dark:border-white/20 shrink-0 cursor-pointer dark:text-blue-300"
                       title={subject.enabled ? "Désactiver cette matière" : "Activer cette matière"}
                     />
                     <div 
@@ -1170,7 +1170,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                       type="text"
                       value={subject.name}
                       onChange={(e) => handleUpdateName(subject.id, e.target.value)}
-                      className="bg-transparent border-b border-transparent hover:border-slate-300 dark:hover:border-white/20 focus:border-sky-400 focus:bg-slate-50 dark:focus:bg-white/5 px-1 py-0.5 rounded text-xs sm:text-sm font-semibold text-slate-900 dark:text-white focus:outline-none flex-1 min-w-0 transition-colors break-words"
+                      className="bg-transparent border-b border-transparent hover:border-slate-300 dark:hover:border-white/20 focus:border-blue-400 focus:bg-slate-50 dark:focus:bg-white/5 px-1 py-0.5 rounded text-xs sm:text-sm font-semibold text-slate-900 dark:text-white focus:outline-none flex-1 min-w-0 transition-colors break-words"
                       placeholder="Nom de la matière"
                     />
                   </div>
@@ -1213,7 +1213,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
           {/* 2. MOMENT PRÉFÉRÉ (CHRONOTYPE) */}
           <div className="space-y-2.5 pt-2">
             <label className="text-xs font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-              <Clock className="w-3.5 h-3.5 text-sky-700 dark:text-sky-400" />
+              <Clock className="w-3.5 h-3.5 text-blue-700 dark:text-blue-400" />
               <span>Quand préfères-tu réviser ?</span>
             </label>
             <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
@@ -1234,13 +1234,13 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                   id: 'evening' as Chronotype, 
                   label: 'Soir (18h - 22h)',
                   icon: Sunset,
-                  iconClass: 'text-sky-700'
+                  iconClass: 'text-blue-700 dark:text-blue-300'
                 },
                 { 
                   id: 'night' as Chronotype, 
                   label: 'Nuit (22h - 02h)',
                   icon: Moon,
-                  iconClass: 'text-blue-400'
+                  iconClass: 'text-blue-600 dark:text-blue-400'
                 },
               ].map((c) => {
                 const Icon = c.icon;
@@ -1255,7 +1255,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                     }}
                     className={`group p-3 rounded-xl border text-xs font-medium transition-all duration-200 cursor-pointer text-center flex items-center justify-center gap-2 active:scale-95 ${
                       isSelected
-                        ? 'bg-gradient-to-r from-sky-500 to-blue-600 border-sky-400 text-white shadow-md shadow-sky-500/25 ring-2 ring-sky-400/35 font-bold scale-[1.01]'
+                        ? 'bg-blue-600 border-blue-600 text-white shadow-md shadow-blue-500/25 ring-2 ring-blue-400/35 font-bold scale-[1.01]'
                         : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50 hover:border-slate-300 dark:bg-transparent dark:border-white/5 dark:text-slate-400 dark:hover:text-white dark:hover:bg-white/5 dark:hover:border-white/10'
                     }`}
                   >

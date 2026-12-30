@@ -165,7 +165,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
           {!loading && !info && (
             <div className="space-y-2">
               <p className="text-sm text-rose-700 dark:text-rose-300">{subscriptionErrorText(loadError)}</p>
-              <button onClick={onRefresh} className="text-sm font-bold text-sky-700 dark:text-sky-300 inline-flex items-center gap-1"><RefreshCw className="w-4 h-4" /> Réessayer</button>
+              <button onClick={onRefresh} className="text-sm font-bold text-blue-700 dark:text-blue-300 inline-flex items-center gap-1"><RefreshCw className="w-4 h-4" /> Réessayer</button>
             </div>
           )}
 
@@ -213,7 +213,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
                 {proDaysLeft > 0 ? ` Il te reste ${proDaysLeft} jour${proDaysLeft > 1 ? 's' : ''} de Pro : ils seront perdus (ni remboursés, ni reportés).` : ' Les jours de Pro qu’il te reste seront perdus (ni remboursés, ni reportés).'}
               </p>
               <label className="flex items-start gap-2.5 cursor-pointer">
-                <input type="checkbox" checked={lossUnderstood} onChange={(e) => setLossUnderstood(e.target.checked)} className="mt-0.5 w-5 h-5 accent-sky-600 shrink-0" />
+                <input type="checkbox" checked={lossUnderstood} onChange={(e) => setLossUnderstood(e.target.checked)} className="mt-0.5 w-5 h-5 accent-blue-600 shrink-0" />
                 <span className="text-[13px] font-extrabold text-slate-900 dark:text-white">J’ai compris : je passe à Plus maintenant et je perds mes jours de Pro restants.</span>
               </label>
             </div>
@@ -249,7 +249,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
                   <p className="text-xs text-slate-700 dark:text-slate-300">Ta formule est activée dès que SasPay confirme ton paiement. Si tu as déjà payé, touche « Vérifier mon paiement ».</p>
                   <div className="flex flex-wrap gap-2">
                     <button type="button" onClick={verifySaspay} disabled={checking}
-                      className="flex-1 min-w-[150px] rounded-xl py-2.5 text-sm font-black bg-sky-600 hover:bg-sky-500 text-white disabled:opacity-60 inline-flex items-center justify-center gap-1.5">
+                      className="flex-1 min-w-[150px] rounded-xl py-2.5 text-sm font-black bg-blue-600 hover:bg-blue-700 text-white disabled:opacity-60 inline-flex items-center justify-center gap-1.5">
                       {checking ? <Loader2 className="w-4 h-4 animate-spin" /> : <RefreshCw className="w-4 h-4" />} Vérifier mon paiement
                     </button>
                     {saspayPending.checkoutUrl && (
@@ -278,7 +278,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
                 <div className="rounded-2xl p-3.5 bg-amber-50 dark:bg-amber-500/10 border-2 border-amber-300 dark:border-amber-500/40 space-y-2.5">
                   <p className="text-[13px] font-bold leading-snug text-amber-900 dark:text-amber-100">⚠️ {noCoursesNotice}</p>
                   <label className="flex items-start gap-2.5 cursor-pointer">
-                    <input type="checkbox" checked={understood} onChange={(e) => setUnderstood(e.target.checked)} className="mt-0.5 w-5 h-5 accent-sky-600 shrink-0" />
+                    <input type="checkbox" checked={understood} onChange={(e) => setUnderstood(e.target.checked)} className="mt-0.5 w-5 h-5 accent-blue-600 shrink-0" />
                     <span className="text-[13px] font-extrabold text-slate-900 dark:text-white">J’ai compris : ma classe n’a pas encore de cours dans KONAN.</span>
                   </label>
                 </div>
@@ -318,7 +318,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
                   <div className="flex gap-2">
                     {providers.map((p) => (
                       <button type="button" key={p} onClick={() => setProvider(p)}
-                        className={`flex-1 rounded-xl py-2 text-sm font-bold border-2 ${p === chosenProvider ? 'border-sky-500 bg-white dark:bg-slate-900 text-slate-900 dark:text-white' : 'border-transparent bg-slate-200/70 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300'}`}>
+                        className={`flex-1 rounded-xl py-2 text-sm font-bold border-2 ${p === chosenProvider ? 'border-blue-500 bg-white dark:bg-slate-900 text-slate-900 dark:text-white' : 'border-transparent bg-slate-200/70 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300'}`}>
                         {config.receivers[p]?.label}
                       </button>
                     ))}
@@ -357,7 +357,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
                     className="mt-1 w-full rounded-xl px-3 py-2.5 text-sm bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-900 dark:text-white placeholder:text-slate-400" />
                 </label>
                 <label className="flex items-start gap-2 text-xs text-slate-700 dark:text-slate-300">
-                  <input type="checkbox" checked={sentConfirmed} onChange={(e) => setSentConfirmed(e.target.checked)} className="mt-0.5 w-4 h-4 accent-sky-600" />
+                  <input type="checkbox" checked={sentConfirmed} onChange={(e) => setSentConfirmed(e.target.checked)} className="mt-0.5 w-4 h-4 accent-blue-600" />
                   <span>J’ai bien envoyé {fcfa(offer.amount)}. Je sais que chaque paiement est vérifié : un faux numéro retire ma formule.</span>
                 </label>
               </div>

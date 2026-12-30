@@ -28,7 +28,7 @@ export function prefetchViews(loaders: Array<() => Promise<unknown>>) {
 /** Écran d'attente très léger pendant le chargement d'une page. */
 export const ViewLoader: React.FC = () => (
   <div className="flex flex-col items-center justify-center gap-3 py-24" role="status" aria-live="polite">
-    <div className="w-9 h-9 rounded-full border-[3px] border-slate-200 dark:border-slate-700 border-t-indigo-500 dark:border-t-indigo-400 animate-spin motion-reduce:animate-none" />
+    <div className="w-9 h-9 rounded-full border-[3px] border-slate-200 dark:border-slate-700 border-t-blue-600 dark:border-t-blue-400 animate-spin motion-reduce:animate-none" />
     <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">Chargement…</p>
   </div>
 );
@@ -62,12 +62,12 @@ export class ViewErrorBoundary extends React.Component<{ children: React.ReactNo
           {offline ? 'Pas de connexion Internet' : 'Cette page n’a pas pu s’ouvrir'}
         </p>
         <p className="text-sm text-slate-600 dark:text-slate-300 max-w-sm">
-          {offline ? 'Reconnecte-toi puis réessaie.' : 'Le site vient peut-être d’être mis à jour. Réessaie, ça prend une seconde.'}
+          {offline ? 'Reconnecte-toi, puis réessaie.' : 'KONAN vient peut-être d’être mis à jour. Réessaie, ça prend une seconde.'}
         </p>
         <button
           type="button"
           onClick={() => window.location.reload()}
-          className="px-5 py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 text-sm font-bold cursor-pointer"
+          className="k-btn mt-2 max-w-[240px]"
         >
           Réessayer
         </button>
