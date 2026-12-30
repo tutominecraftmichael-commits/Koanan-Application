@@ -331,7 +331,7 @@ export const AuthPage: React.FC<AuthPageProps> = ({
           <div className="text-center space-y-2.5 relative z-10">
             <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full p-[2px] bg-gradient-to-tr from-sky-400 via-blue-500 to-sky-400 mx-auto shadow-lg shadow-sky-500/25 flex items-center justify-center overflow-hidden">
               <img
-                src="/konan-logo.png"
+                src="/konan-logo.webp"
                 alt="Logo Officiel KONAN"
                 className="w-full h-full object-contain rounded-full bg-[#091427]"
               />

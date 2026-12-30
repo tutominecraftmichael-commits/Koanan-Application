@@ -604,7 +604,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 ) : (
                   <div ref={logoMascotRef} className="w-8 h-8 sm:w-10 sm:h-10 rounded-full p-[1.5px] bg-gradient-to-tr from-sky-400 via-blue-500 to-sky-400 shadow-md shadow-sky-500/25 group-hover:scale-105 transition-transform duration-200 shrink-0 flex items-center justify-center overflow-hidden">
                     <img
-                      src="/konan-logo.png"
+                      src="/konan-logo.webp"
                       alt="Logo Officiel KONAN"
                       className="w-full h-full object-contain rounded-full bg-[#091427]"
                     />

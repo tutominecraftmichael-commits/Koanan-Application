@@ -210,7 +210,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           <div className="flex items-center gap-3">
             <div className="relative">
               <div className="w-10 h-10 rounded-2xl p-[2px] bg-gradient-to-tr from-purple-500 via-indigo-500 to-sky-400 flex items-center justify-center shadow-lg shadow-purple-500/30">
-                <img src="/konan-logo.png" alt="KONAN" className="w-full h-full object-contain rounded-xl bg-[#091427]" />
+                <img src="/konan-logo.webp" alt="KONAN" className="w-full h-full object-contain rounded-xl bg-[#091427]" />
               </div>
               <span className="absolute -bottom-1 -right-1 flex h-3 w-3">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>

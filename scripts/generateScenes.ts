@@ -29,7 +29,8 @@ const OUT = join(ROOT, 'src', 'data', 'illustrations', 'generatedScenes.ts');
 
 const { getAuthoredChaptersRaw, loadAllCurriculum } = await import('../src/lib/curriculum/curriculumRegistry');
 await loadAllCurriculum();
-const { HANDMADE_ILLUSTRATION_IDS, SCENE_SUBJECTS } = await import('../src/data/illustrations/index');
+const { loadHandmadeIllustrationIds, SCENE_SUBJECTS } = await import('../src/data/illustrations/index');
+const HANDMADE_ILLUSTRATION_IDS = await loadHandmadeIllustrationIds();
 const { GENERATED_SCENES } = await import('../src/data/illustrations/generatedScenes');
 const types = await import('../src/lib/scenes/sceneTypes');
 const { GoogleGenAI } = await import('@google/genai');

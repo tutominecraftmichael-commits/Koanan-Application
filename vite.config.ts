@@ -1,6 +1,47 @@
-import { defineConfig, loadEnv } from 'vite'
+import { defineConfig, loadEnv, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+
+/**
+ * Ordre d'arrivée à l'ouverture de KONAN (2026-12-30), appliqué à la page construite :
+ * 1. la feuille de style passe après l'écran d'ouverture : « KONAN » s'affiche sans l'attendre ;
+ * 2. les fichiers du premier écran (visiteur : l'accueil ; élève : son espace) sont notés sur #konan-splash,
+ *    et public/konan-splash.js les demande en même temps que l'application.
+ */
+const FIRST_SCREENS = { 'data-visiteur': 'BurnoutOnboarding.tsx', 'data-eleve': 'HomeV2.tsx' };
+function openingOrder(): Plugin {
+  return {
+    name: 'konan-opening-order',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      handler(html, { bundle }) {
+        const chunks = Object.values(bundle ?? {}).filter((c) => c.type === 'chunk');
+        const byName = new Map(chunks.map((c) => [c.fileName, c]));
+        const filesOf = (screen: string) => {
+          const first = chunks.find((c) => c.facadeModuleId?.endsWith(`/${screen}`));
+          if (!first) throw new Error(`[ouverture] écran introuvable dans la construction : ${screen}`);
+          const seen = new Set<string>();
+          const walk = (name: string) => {
+            if (seen.has(name) || html.includes(name)) return;
+            seen.add(name);
+            byName.get(name)?.imports.forEach(walk);
+          };
+          walk(first.fileName);
+          return [...seen].map((f) => `/${f}`).join(' ');
+        };
+        const attrs = Object.entries(FIRST_SCREENS).map(([attr, screen]) => `${attr}="${filesOf(screen)}"`).join(' ');
+        const css = html.match(/[ \t]*<link rel="stylesheet"[^>]*href="\/assets\/[^>]*>\n?/)?.[0];
+        const splashScript = '<script src="/konan-splash.js"></script>';
+        if (!css || !html.includes(splashScript) || !html.includes('<div id="konan-splash"')) throw new Error('[ouverture] index.html a changé : revoir openingOrder (vite.config.ts)');
+        return html
+          .replace(css, '')
+          .replace(splashScript, `${splashScript}\n    ${css.trim()}`)
+          .replace('<div id="konan-splash"', `<div id="konan-splash" ${attrs}`);
+      },
+    },
+  };
+}
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
@@ -15,6 +56,7 @@ export default defineConfig(({ mode }) => {
     plugins: [
       react(),
       tailwindcss(),
+      openingOrder(),
       {
         name: 'generate-version-json',
         generateBundle() {
@@ -169,6 +211,20 @@ export default defineConfig(({ mode }) => {
     // (page blanche) jusqu'au redémarrage.
     optimizeDeps: {
       include: ['pdfjs-dist', '@google/genai', 'katex'],
+    },
+    // Bibliothèques qui ne changent presque jamais, rangées à part (2026-12-30) : à chaque mise en ligne, l'élève
+    // ne retélécharge que le code de KONAN, pas React ni Firebase (déjà gardés sur son téléphone).
+    build: {
+      rolldownOptions: {
+        output: {
+          codeSplitting: {
+            groups: [
+              { name: 'react', test: /node_modules[\\/](?:react|react-dom|scheduler|tailwind-merge|clsx)[\\/]/ },
+              { name: 'firebase', test: /node_modules[\\/](?:@firebase|firebase|re2js|idb)[\\/]/ },
+            ],
+          },
+        },
+      },
     },
     envPrefix: ['VITE_', 'NEXT_PUBLIC_'],
     define: {

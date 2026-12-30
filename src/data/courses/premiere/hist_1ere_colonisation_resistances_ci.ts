@@ -53,7 +53,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
                 "heading": "1. Avant l'administration britannique : les chefs locaux",
                 "narration": "En Afrique de l'Ouest, les sociétés possèdent déjà leurs propres autorités : émirs, rois et chefs de village rendent la justice et organisent la vie de la communauté.",
                 "caption": "Autorités et institutions traditionnelles déjà en place",
-                "imageSrc": "/course-images/hist-indirect-rule/scene-1-village-chief.jpg",
+                "imageSrc": "/course-images/hist-indirect-rule/scene-1-village-chief.webp",
                 "imageAlt": "Un chef traditionnel africain tenant son bâton de commandement parle devant les notables et villageois sous l'arbre à palabres."
               },
               {
@@ -62,7 +62,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
                 "heading": "2. La méthode imaginée par Lord Lugard",
                 "narration": "À partir de 1900 au Nigeria du Nord puis en Gold Coast, le Britannique Lord Frédéric Lugard choisit de ne pas supprimer ces chefferies pour administrer d'immenses territoires.",
                 "caption": "Lord Lugard : Nigeria du Nord (1900) et Gold Coast",
-                "imageSrc": "/course-images/hist-indirect-rule/scene-2-lugard-treaty.jpg",
+                "imageSrc": "/course-images/hist-indirect-rule/scene-2-lugard-treaty.webp",
                 "imageAlt": "Lord Frédéric Lugard présente un accord sur parchemin à un émir ouest-africain devant la carte de la région."
               },
               {
@@ -71,7 +71,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
                 "heading": "3. Gouverner ensemble : l'Indirect Rule",
                 "narration": "Les autorités traditionnelles restent en poste, collectent l'impôt et rendent la justice locale aux côtés de l'administration britannique : c'est la politique d'association.",
                 "caption": "Politique d'association : chefs traditionnels + Britanniques",
-                "imageSrc": "/course-images/hist-indirect-rule/scene-3-indirect-council.jpg",
+                "imageSrc": "/course-images/hist-indirect-rule/scene-3-indirect-council.webp",
                 "imageAlt": "Conseil d'association réunissant l'administrateur britannique devant le registre d'impôts, le chef traditionnel et la balance de justice face à un habitant."
               }
             ],

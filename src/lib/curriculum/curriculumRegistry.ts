@@ -1,6 +1,6 @@
 import type { CurriculumChapter, CurriculumGradeLevel, StemSubjectId } from './types';
 import { expandChapterTo6MiniLessons } from './curriculumExpander';
-import { applyIllustrations } from '../../data/illustrations';
+import { applyIllustrations, loadIllustrationsFor } from '../../data/illustrations';
 import { isSubjectHidden } from './subjectVisibility';
 
 // ============================================================================
@@ -254,8 +254,9 @@ function loadPack(key: PackKey): Promise<void> {
   if (loadedPacks.has(key)) return Promise.resolve();
   let pending = pendingPacks.get(key);
   if (!pending) {
-    pending = PACK_LOADERS[key]!()
-      .then((m) => {
+    // Le cours et ses dessins arrivent ensemble : jamais une leçon sans sa figure.
+    pending = Promise.all([PACK_LOADERS[key]!(), loadIllustrationsFor(key)])
+      .then(([m]) => {
         loadedPacks.set(key, m.CHAPTERS);
         // Ordre stable : niveau puis matière / paquet
         AUTHORED_CHAPTERS = ALL_PACK_ORDER.flatMap((k) => loadedPacks.get(k) || []);
@@ -277,6 +278,11 @@ export async function loadCurriculumFor(gradeLevel?: string | null, subjects?: r
 /** Les cours de cette classe (et de ces matières) sont-ils déjà en mémoire ? */
 export function isCurriculumLoadedFor(gradeLevel?: string | null, subjects?: readonly StemSubjectId[]): boolean {
   return packKeysFor(gradeLevel, subjects).every((k) => loadedPacks.has(k));
+}
+
+/** Paquet où est rangé un chapitre chargé (contrôle des dessins). */
+export function packKeyOf(chapter: CurriculumChapter): string | undefined {
+  return ALL_PACK_ORDER.find((k) => loadedPacks.get(k)?.includes(chapter));
 }
 
 /** Tous les niveaux et toutes les matières (scripts de contrôle, générateur de dessins). */

@@ -170,7 +170,7 @@ export const MiniGamesHubView: React.FC<MiniGamesHubViewProps> = (props) => {
               aria-label="Lancer le mini-jeu XP à gogo"
             >
               <img
-                src="/mini-games/xp-a-gogo.jpg"
+                src="/mini-games/xp-a-gogo.webp"
                 alt="KONAN chargé d'XP avec les K sur le cube, aura dorée et yeux bleus — miniature XP à gogo"
                 className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
@@ -238,7 +238,7 @@ export const MiniGamesHubView: React.FC<MiniGamesHubViewProps> = (props) => {
               aria-label="Lancer le mini-jeu Course aux Questions"
             >
               <img
-                src="/mini-games/course-aux-questions.jpg"
+                src="/mini-games/course-aux-questions.webp"
                 alt="Deux élèves font la course vers l’arche d’arrivée, encouragés par la peluche KONAN — miniature Course aux Questions"
                 className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />

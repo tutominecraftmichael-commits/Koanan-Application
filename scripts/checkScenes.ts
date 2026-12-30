@@ -13,16 +13,23 @@ registerHooks({
 
 const { GENERATED_SCENES } = await import('../src/data/illustrations/generatedScenes');
 const { SCENE_ILLUSTRATIONS } = await import('../src/data/illustrations/scenes');
-const { SCENE_SUBJECTS } = await import('../src/data/illustrations/index');
-const { getAuthoredChaptersRaw, loadAllCurriculum } = await import('../src/lib/curriculum/curriculumRegistry');
+const { SCENE_SUBJECTS, ILLUSTRATION_FILE_NAMES, illustrationFilesOf, loadIllustrationFile } = await import('../src/data/illustrations/index');
+const { getAuthoredChaptersRaw, loadAllCurriculum, packKeyOf } = await import('../src/lib/curriculum/curriculumRegistry');
 await loadAllCurriculum();
 
 // Matière de chaque question, pour vérifier la règle : scènes UNIQUEMENT en Histoire-Géo et Philosophie
 const subjectOfExercise = new Map<string, string>();
+const packsOfExercise = new Map<string, Set<string>>();
 for (const ch of getAuthoredChaptersRaw() as any[]) {
+  const pack = packKeyOf(ch);
+  const note = (id?: string) => {
+    if (!id) return;
+    subjectOfExercise.set(id, ch.subjectId);
+    if (pack) packsOfExercise.set(id, (packsOfExercise.get(id) ?? new Set()).add(pack));
+  };
   for (const p of ch.points || []) {
-    for (const st of p.structuredSteps || []) if (st.exercise?.id) subjectOfExercise.set(st.exercise.id, ch.subjectId);
-    for (const ex of p.exercises || []) if (ex?.id) subjectOfExercise.set(ex.id, ch.subjectId);
+    for (const st of p.structuredSteps || []) note(st.exercise?.id);
+    for (const ex of p.exercises || []) note(ex?.id);
   }
 }
 
@@ -52,6 +59,14 @@ for (const [id, scene] of Object.entries(GENERATED_SCENES) as [string, any][]) {
 for (const id of [...Object.keys(GENERATED_SCENES), ...Object.keys(SCENE_ILLUSTRATIONS)]) {
   const subject = subjectOfExercise.get(id);
   if (subject && !SCENE_SUBJECTS.includes(subject)) problems.push(`${id} : scène en ${subject} (les scènes sont réservées à l'Histoire-Géo et à la Philosophie)`);
+}
+// Les dessins sont chargés avec leur cours : un dessin dont le fichier n'est pas rattaché au paquet ne s'afficherait jamais
+for (const file of ILLUSTRATION_FILE_NAMES) {
+  for (const id of Object.keys(await loadIllustrationFile(file))) {
+    for (const pack of packsOfExercise.get(id) ?? []) {
+      if (!illustrationFilesOf(pack).includes(file)) problems.push(`${id} : dessin de ${file}.ts jamais chargé avec ${pack} (à ajouter dans FILES_BY_PACK)`);
+    }
+  }
 }
 console.log(`Dessins : ${Object.keys(GENERATED_SCENES).length} scènes contrôlées.`);
 if (problems.length) {

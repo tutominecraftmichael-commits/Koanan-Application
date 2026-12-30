@@ -54,7 +54,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
                 "heading": "1. La phase de l'espoir (1944 – 1947)",
                 "narration": "En 1944, le général de Gaulle réunit les gouverneurs français à Brazzaville : aucun Africain n'est invité, mais la conférence annonce la fin prochaine du travail forcé.",
                 "caption": "Conférence de Brazzaville (1944) : réformes sans indépendance",
-                "imageSrc": "/course-images/hist-ci-independance/scene-1-brazzaville-1944.jpg",
+                "imageSrc": "/course-images/hist-ci-independance/scene-1-brazzaville-1944.webp",
                 "imageAlt": "Le général de Gaulle s'adresse aux gouverneurs coloniaux lors de la conférence de Brazzaville en 1944."
               },
               {
@@ -63,7 +63,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
                 "heading": "2. La phase de la lutte (1947 – 1950)",
                 "narration": "Entre 1947 et 1950, les Ivoiriens se mobilisent autour de Félix Houphouët-Boigny et du PDCI-RDA pour défendre leurs droits et affronter une répression sévère.",
                 "caption": "1947-1950 : mobilisation populaire en Côte d'Ivoire",
-                "imageSrc": "/course-images/hist-ci-independance/scene-2-lutte-ci-1947.jpg",
+                "imageSrc": "/course-images/hist-ci-independance/scene-2-lutte-ci-1947.webp",
                 "imageAlt": "Un dirigeant politique ivoirien s'adresse à la foule des planteurs et citoyens réunis."
               },
               {
@@ -72,7 +72,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
                 "heading": "3. Collaboration et indépendance (1950 – 1960)",
                 "narration": "Après la collaboration politique des années 1950 et les étapes de la loi-cadre, la Côte d'Ivoire accède finalement à l'indépendance le 7 août 1960.",
                 "caption": "7 août 1960 : indépendance de la Côte d'Ivoire",
-                "imageSrc": "/course-images/hist-ci-independance/scene-3-independance-1960.jpg",
+                "imageSrc": "/course-images/hist-ci-independance/scene-3-independance-1960.webp",
                 "imageAlt": "Célébration de l'indépendance à Abidjan en 1960 sous les drapeaux orange, blanc et vert."
               }
             ],
