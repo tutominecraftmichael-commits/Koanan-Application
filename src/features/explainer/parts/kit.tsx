@@ -155,7 +155,12 @@ export const StageShell: React.FC<{
       </svg>
     </div>
     {fill ? controlsHost && controls && createPortal(controls, controlsHost) : controls}
-    {!still && (
+    {!still && <StageFx />}
+  </div>
+);
+
+/** Animations CSS communes des dessins (apparition, rebond, clignotement). */
+export const StageFx: React.FC = () => (
       <style>{`
         .sp2-fade{animation:sp2-fade .6s ease-out both}
         @keyframes sp2-fade{from{opacity:0}to{opacity:1}}
@@ -164,8 +169,6 @@ export const StageShell: React.FC<{
         .sp2-pulse{animation:sp2-pulse 1.4s ease-in-out infinite}
         @keyframes sp2-pulse{0%,100%{opacity:1}50%{opacity:.45}}
       `}</style>
-    )}
-  </div>
 );
 
 /* ------------------------------------------------------------------ Commandes */

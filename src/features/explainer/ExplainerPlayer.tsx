@@ -208,7 +208,8 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
     [calcSubjectId, calcSubCategory, calcSubjectName, calcChapterTitle, def.id],
   );
   const calcAvailable = useMemo(
-    () => def.scenes.some((sc) => shouldShowCalculator({ ...calcSubject, ...sceneCalcText(sc as ExplainerScene<unknown>) })),
+    // Histoire-géo animée : rien à calculer (les tonnes et les dates ne sont pas des calculs)
+    () => !def.id.includes('_hg_') && def.scenes.some((sc) => shouldShowCalculator({ ...calcSubject, ...sceneCalcText(sc as ExplainerScene<unknown>) })),
     [def, calcSubject],
   );
   const calcContext = useMemo<CalculatorQuestionContext>(
