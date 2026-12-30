@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useLayoutEffect, useMemo, useRef } from 'react';
 import katex from 'katex';
 import 'katex/dist/katex.min.css';
 import { StackedFraction, renderTextWithStackedFractions } from './StackedFraction';
@@ -12,6 +12,7 @@ import {
 } from './CourseDiagrams';
 import type { PointVisualSchema } from '../../lib/curriculum/types';
 import { renderScene } from '../../lib/scenes/sceneRenderer';
+import { breakableFormula, fitWhenShown } from './fitMath';
 export { StackedFraction, renderTextWithStackedFractions };
 
 /**
@@ -894,34 +895,37 @@ const escapeHtml = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')
  */
 export function renderKatexSafe(latex: string, display: boolean): string {
   const sanitized = sanitizeFormulaForKatex(latex);
-  try {
-    return katex.renderToString(sanitized, { throwOnError: true, displayMode: display, strict: false });
-  } catch {
+  // La formule préparée, sinon celle d'origine telle quelle ; d'abord dans la version qui peut passer à la ligne
+  const versions = [sanitized, String(latex).replace(/^\$+|\$+$/g, '')];
+  for (const attempt of display ? versions : versions.flatMap((v) => [breakableFormula(v), v])) {
     try {
-      // Second essai : la formule d'origine telle quelle
-      return katex.renderToString(String(latex).replace(/^\$+|\$+$/g, ''), { throwOnError: true, displayMode: display, strict: false });
-    } catch {
-      return `<span class="math-fallback">${escapeHtml(formatMathUnicode(latex))}</span>`;
-    }
+      return katex.renderToString(attempt, { throwOnError: true, displayMode: display, strict: false });
+    } catch { /* essai suivant */ }
   }
+  return `<span class="math-fallback">${escapeHtml(formatMathUnicode(latex))}</span>`;
 }
 
 export const MathFormula: React.FC<MathFormulaProps> = ({ latex, display = false, className = '' }) => {
-  const renderedHtml = useMemo(() => (latex ? renderKatexSafe(latex, display) : ''), [latex, display]);
+  // Le même objet tant que la formule ne change pas : sinon React la redessine à chaque réponse de l'élève, et sa taille réglée se perd
+  const inner = useMemo(() => ({ __html: latex ? renderKatexSafe(latex, display) : '' }), [latex, display]);
+  const root = useRef<HTMLElement>(null);
+  useLayoutEffect(() => fitWhenShown(root.current), [inner]);
 
   if (display) {
     return (
       <div
+        ref={root as React.RefObject<HTMLDivElement>}
         className={`my-1.5 text-center overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden py-2 px-2.5 sm:py-2.5 sm:px-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 text-xs sm:text-sm md:text-base text-indigo-700 dark:text-indigo-300 font-medium ${className}`}
-        dangerouslySetInnerHTML={{ __html: renderedHtml }}
+        dangerouslySetInnerHTML={inner}
       />
     );
   }
 
   return (
     <span
+      ref={root}
       className={`inline-block text-indigo-700 dark:text-indigo-300 align-middle ${className}`}
-      dangerouslySetInnerHTML={{ __html: renderedHtml }}
+      dangerouslySetInnerHTML={inner}
     />
   );
 };
@@ -1139,8 +1143,11 @@ export const MathRenderer: React.FC<MathRendererProps> = ({ text, className = ''
       }
     });
 
-    return parts;
+    // Un seul objet par formule, gardé d'un affichage à l'autre (même raison que dans MathFormula)
+    return parts.map((part) => (part.type === 'math' ? { ...part, inner: { __html: part.html } } : part));
   }, [text]);
+  const root = useRef<HTMLSpanElement>(null);
+  useLayoutEffect(() => (Array.isArray(segments) ? fitWhenShown(root.current) : undefined), [segments]);
 
   if (!segments) return null;
 
@@ -1154,7 +1161,7 @@ export const MathRenderer: React.FC<MathRendererProps> = ({ text, className = ''
   // « **mot** » (gras de cours) : l'état gras traverse texte et formules (ex. « **$E_c$ en joules** »)
   const state = { bold: false };
   return (
-    <span className={`math-rendered-text leading-relaxed ${className}`}>
+    <span ref={root} className={`math-rendered-text leading-relaxed ${className}`}>
       {segments.map((segment, idx) => {
         if (segment.type === 'text') {
           return <React.Fragment key={idx}>{renderBoldText(segment.content, state, String(idx))}</React.Fragment>;
@@ -1164,7 +1171,7 @@ export const MathRenderer: React.FC<MathRendererProps> = ({ text, className = ''
             <span
               key={idx}
               className="block my-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden text-center py-2 px-2.5 sm:py-2.5 sm:px-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-xs sm:text-sm md:text-base text-indigo-700 dark:text-indigo-300 font-medium shadow-2xs"
-              dangerouslySetInnerHTML={{ __html: segment.html }}
+              dangerouslySetInnerHTML={segment.inner}
             />
           );
         }
@@ -1172,11 +1179,11 @@ export const MathRenderer: React.FC<MathRendererProps> = ({ text, className = ''
           <span
             key={idx}
             className={`inline-math align-middle mx-0.5${state.bold ? ' font-extrabold' : ''}`}
-            dangerouslySetInnerHTML={{ __html: segment.html }}
+            dangerouslySetInnerHTML={segment.inner}
           />
         );
         if (!segment.before && !segment.after) return formula;
-        return <span key={idx} className={`whitespace-nowrap${state.bold ? ' font-extrabold' : ''}`}>{segment.before}{formula}{segment.after}</span>;
+        return <span key={idx} data-held className={`whitespace-nowrap${state.bold ? ' font-extrabold' : ''}`}>{segment.before}{formula}{segment.after}</span>;
       })}
     </span>
   );

@@ -1764,7 +1764,7 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
         formulas: [
           {
             name: 'Bilan exact de la taille d’une trame Ethernet II',
-            formula: '\\text{Trame} = \\underbrace{6\\text{ (MAC Dst)} + 6\\text{ (MAC Src)} + 2\\text{ (EtherType)}}_{14\\text{ octets}} + \\underbrace{46 \\text{ à } 1500\\text{ octets}}_{\\text{Données (MTU = 1500)}} + \\underbrace{4\\text{ octets}}_{\\text{FCS}} = 64 \\text{ à } 1518\\text{ octets}',
+            formula: '\\text{En-tête : } 6\\text{ (MAC Dst)} + 6\\text{ (MAC Src)} + 2\\text{ (EtherType)} = 14\\text{ octets} ; \\text{Données (MTU = 1500) : } 46 \\text{ à } 1500\\text{ octets} ; \\text{FCS : } 4\\text{ octets} ; \\text{Trame} = 64 \\text{ à } 1518\\text{ octets}',
             note: 'Si les données font moins de 46 octets, un bourrage (padding) complète la trame jusqu’à 64 octets minimum.',
           },
           {

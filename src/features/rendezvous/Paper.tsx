@@ -1,15 +1,14 @@
 import React from 'react';
 import { MathRenderer, SmartKeyFormulaBox, VisualSchemaRenderer } from '../../components/common/MathRenderer';
 import type { PointFormula, PointVisualSchema, StepKind } from '../../lib/curriculum/types';
-import { breakableFormula } from './fitMath';
 import { keepSignsInCourse } from './typography';
 import './paper.css';
 
-/** Un texte du cours : longues équations sur deux lignes, et ponctuation jamais seule à la ligne. */
-export const Prose: React.FC<{ text: string }> = ({ text }) => <MathRenderer text={keepSignsInCourse(text).replace(/\$([^$]+)\$/g, (_, tex: string) => `$${breakableFormula(tex)}$`)} />;
+/** Un texte du cours : ponctuation jamais seule à la ligne. */
+export const Prose: React.FC<{ text: string }> = ({ text }) => <MathRenderer text={keepSignsInCourse(text)} />;
 
 export const PaperFormula: React.FC<{ formula: PointFormula }> = ({ formula }) => (
-  <SmartKeyFormulaBox name={formula.name} formula={breakableFormula(formula.formula)} note={formula.note} className="mt-3" />
+  <SmartKeyFormulaBox name={formula.name} formula={formula.formula} note={formula.note} className="mt-3" />
 );
 
 /** La feuille de cahier où KONAN écrit le cours. */

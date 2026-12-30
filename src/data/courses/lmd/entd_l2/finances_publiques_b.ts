@@ -1021,7 +1021,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
         "Le contrôle de la dépense se fait à plusieurs niveaux. A priori : contrôle financier avant l’engagement (visa) et contrôle de régularité par le comptable avant le paiement. Interne : inspections générales, audit interne des programmes. A posteriori : Cour des comptes (jugement des comptes, rapports) et Parlement (loi de règlement). Les marchés publics obéissent à des règles de mise en concurrence et d’ouverture transparente des offres ; une autorité de régulation des marchés publics veille au respect de la réglementation. Le contrôle citoyen s’appuie sur le budget citoyen, les plateformes de signalement et les observatoires de la société civile.\n\n" +
         "Trois risques classiques. Les arriérés intérieurs : factures liquidées mais non payées dans les délais, qui fragilisent les entreprises. La sous-exécution de l’investissement : engagements tardifs, marchés retardés, clôture précipitée en fin d’année. Les dépenses hors procédure : engagements sans crédit disponible.",
       formulas: [
-        { name: 'Taux d’exécution financière', formula: '\\text{taux} = \\dfrac{\\text{engagements (ou liquidations, ordonnancements, paiements)}}{\\text{dotation}} \\times 100' },
+        { name: 'Taux d’exécution financière', formula: '\\text{taux} = \\dfrac{\\text{engagements}}{\\text{dotation}} \\times 100 ; \\text{(même calcul avec les liquidations, les ordonnancements ou les paiements)}' },
         { name: 'Taux d’exécution physique', formula: '\\text{taux physique} = \\dfrac{\\text{réalisé}}{\\text{cible de l’extrant}} \\times 100' },
       ],
       keyRule:

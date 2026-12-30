@@ -1549,7 +1549,7 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Pour intégrer une fraction rationnelle en $\\cos x$ et $\\sin x$, notée $I = \\int f(x)\\,dx$, Charles Bioche a établi un critère basé sur l’invariance de la **forme différentielle** $\\omega(x) = f(x)\\,dx$ (attention : $d(-x) = -dx$, $d(\\pi - x) = -dx$ et $d(\\pi + x) = +dx$) : \n1. Si $\\omega(-x) = \\omega(x)$, on pose $u = \\cos x$ ;\n2. Si $\\omega(\\pi - x) = \\omega(x)$, on pose $u = \\sin x$ ;\n3. Si $\\omega(\\pi + x) = \\omega(x)$, on pose $u = \\tan x$.',
             formula: {
               name: 'Résumé des 3 invariances de Bioche pour ω(x) = f(x)dx',
-              formula: '\\begin{cases} \\omega(-x) = \\omega(x) \\iff f(-x) = -f(x) & \\implies u = \\cos x \\\\ \\omega(\\pi - x) = \\omega(x) \\iff f(\\pi - x) = -f(x) & \\implies u = \\sin x \\\\ \\omega(\\pi + x) = \\omega(x) \\iff f(\\pi + x) = +f(x) & \\implies u = \\tan x \\end{cases}',
+              formula: '\\omega(-x) = \\omega(x) \\iff f(-x) = -f(x) \\implies u = \\cos x ; \\omega(\\pi - x) = \\omega(x) \\iff f(\\pi - x) = -f(x) \\implies u = \\sin x ; \\omega(\\pi + x) = \\omega(x) \\iff f(\\pi + x) = +f(x) \\implies u = \\tan x',
               note: 'Moyen mnémotechnique : la transformation qui laisse ω(x) invariante est exactement celle qui laisse u(x) invariante !',
             },
             keyRule:
@@ -1946,7 +1946,7 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Contrairement aux séries numériques où $\\sum u_n$ converge implique $\\lim_{n \\to +\\infty} u_n = 0$, la convergence d’une intégrale généralisée $\\int_1^{+\\infty} f(t)\\,dt$ d’une fonction continue $f$ **n’implique PAS** que $\\lim_{t \\to +\\infty} f(t) = 0$ (on peut construire une fonction continue positive ayant des pics triangulaires de hauteur $1$ et de base $\\frac{1}{2^n}$ autour de chaque entier $n$). En revanche, **si $f$ admet une limite $l$ en $+\\infty$** et que $\\int_1^{+\\infty} f(t)\\,dt$ converge, alors nécessairement cette limite est nulle : $l = 0$ !',
             formula: {
               name: 'Implication correcte sur la limite en +∞',
-              formula: '\\left( \\int_a^{+\\infty} f(t)\\,dt \\text{ CV } \\;\\text{ET}\\; \\lim_{t \\to +\\infty} f(t) = l \\text{ existe} \\right) \\implies l = 0',
+              formula: '\\text{Si } \\int_a^{+\\infty} f(t)\\,dt \\text{ converge et si } \\lim_{t \\to +\\infty} f(t) = l \\text{ existe, alors } l = 0',
               note: 'En particulier, si f est décroissante et positive et que ∫_a^{+∞} f converge, alors lim_{+∞} f = 0.',
             },
             keyRule:
@@ -2259,7 +2259,7 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
         formulas: [
           {
             name: 'Solutions réelles de ay\'\' + by\' + cy = 0 suivant Δ = b^2 - 4ac',
-            formula: '\\begin{cases} \\Delta > 0 : & y_h(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x} \\\\ \\Delta = 0 : & y_h(x) = (C_1 + C_2 x) e^{r_0 x} \\\\ \\Delta < 0 \\; (r = \\alpha \\pm i\\omega) : & y_h(x) = e^{\\alpha x}\\big(C_1 \\cos(\\omega x) + C_2 \\sin(\\omega x)\\big) \\end{cases}',
+            formula: '\\Delta > 0 : y_h(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x} ; \\Delta = 0 : y_h(x) = (C_1 + C_2 x) e^{r_0 x} ; \\Delta < 0 \\text{ avec } r = \\alpha \\pm i\\omega : y_h(x) = e^{\\alpha x}\\big(C_1 \\cos(\\omega x) + C_2 \\sin(\\omega x)\\big)',
             note: 'C_1 et C_2 sont deux constantes réelles déterminées par les conditions initiales y(x_0) et y\'(x_0).',
           },
           {
@@ -2427,7 +2427,7 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Lorsque le second membre est de la forme $f(x) = \\alpha \\cos(\\omega x) + \\beta \\sin(\\omega x)$ (ou $e^{px}\\cos(\\omega x)$), deux approches sont possibles :\n1. **Approche réelle** : si $i\\omega$ n’est pas racine de $ar^2 + br + c = 0$, on cherche $y_p(x) = A\\cos(\\omega x) + B\\sin(\\omega x)$ (avec les deux termes $\\cos$ et $\\sin$ même si un seul figure dans $f(x)$ !). Si $i\\omega$ est racine (cas de résonance pure $y\'\' + \\omega^2 y = \\cos(\\omega x)$), on multiplie par $x$ : $y_p(x) = x(A\\cos(\\omega x) + B\\sin(\\omega x))$.\n2. **Approche complexe** : on résout avec le second membre $e^{i\\omega x}$, puis on prend la partie réelle (pour $\\cos$) ou imaginaire (pour $\\sin$).',
             formula: {
               name: 'Forme d’essai réelle pour f(x) = α cos(ωx) + β sin(ωx)',
-              formula: 'y_p(x) = \\begin{cases} A\\cos(\\omega x) + B\\sin(\\omega x) & \\text{si } a(i\\omega)^2 + b(i\\omega) + c \\neq 0 \\\\ x\\big(A\\cos(\\omega x) + B\\sin(\\omega x)\\big) & \\text{si } i\\omega \\text{ est racine caractéristique} \\end{cases}',
+              formula: '\\text{Si } a(i\\omega)^2 + b(i\\omega) + c \\neq 0 : y_p(x) = A\\cos(\\omega x) + B\\sin(\\omega x) ; \\text{Si } i\\omega \\text{ est racine caractéristique : } y_p(x) = x\\big(A\\cos(\\omega x) + B\\sin(\\omega x)\\big)',
               note: 'Dès que b ≠ 0 (présence d’un terme d’amortissement by\'), il faut inclure à la fois cos(ωx) et sin(ωx).',
             },
             keyRule:

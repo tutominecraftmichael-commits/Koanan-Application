@@ -1,4 +1,4 @@
-import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import React, { useState } from 'react';
 import { Check, ChevronRight, X } from 'lucide-react';
 import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
 import type { MascotReaction } from '../../lib/mascotMotion';
@@ -8,7 +8,6 @@ import { dayPhaseAt } from '../../lib/dayPhase';
 import { useScreenShape } from '../../lib/useScreenShape';
 import { IconTile, type Tone } from '../onboarding/burnout/ui';
 import { SKY, STARS } from '../v2/sky';
-import { fitMath } from './fitMath';
 import { chapterName, guessPlace, type KnownPlace, type Place } from './place';
 import { keepSigns } from './typography';
 import { SubjectTile } from '../v2/SubjectGlyph';
@@ -47,15 +46,6 @@ export const RdvScene: React.FC<{
   const kind = dayPhaseAt(new Date().getHours());
   const sky = SKY[kind];
   const mascot = shape === 'wide' ? 210 : shape === 'flat' ? 104 : compact ? 88 : 118;
-  const page = useRef<HTMLDivElement>(null);
-  // Les formules tiennent dans la page : à chaque écran, quand le téléphone tourne et quand les polices arrivent
-  useLayoutEffect(() => { fitMath(page.current); });
-  useEffect(() => {
-    const again = () => fitMath(page.current);
-    window.addEventListener('resize', again);
-    void document.fonts?.ready.then(again);
-    return () => window.removeEventListener('resize', again);
-  }, []);
 
   const bubble = (
     <div key={id} className={`k-stagger min-w-0 ${side ? 'shrink-0' : 'flex-1'}`}>
@@ -133,7 +123,7 @@ export const RdvScene: React.FC<{
             </ol>
           </div>
         )}
-        <div key={pageId || id} ref={page} className={`min-h-0 flex-1 overflow-y-auto px-4 pb-5 lg:px-10 ${phases?.length ? 'pt-3' : 'pt-5 flat:pt-4'}`}>
+        <div key={pageId || id} className={`min-h-0 flex-1 overflow-y-auto px-4 pb-5 lg:px-10 ${phases?.length ? 'pt-3' : 'pt-5 flat:pt-4'}`}>
           <div className={`k-stagger mx-auto w-full max-w-xl space-y-3 ${side ? 'lg:flex lg:min-h-full lg:flex-col lg:justify-center' : ''}`}>{children}</div>
         </div>
         {footer && (

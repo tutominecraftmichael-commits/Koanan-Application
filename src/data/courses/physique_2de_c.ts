@@ -2686,7 +2686,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
         "keyRule": "Le vecteur-vitesse est TOUJOURS tangent à la trajectoire au point considéré et orienté DANS LE SENS DU MOUVEMENT !",
         "formula": {
             "name": "Caractéristiques du vecteur-vitesse",
-            "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+            "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
             "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
         },
         "workedExample": {
@@ -2799,7 +2799,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
         "formulas": [
             {
                 "name": "Caractéristiques du vecteur-vitesse",
-                "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                 "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
             }
         ],
@@ -2812,7 +2812,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "paragraphText": "Loi & Modélisation cinématique :\n• Comme tout vecteur physique, le vecteur-vitesse est défini par son point d'application, sa direction, son sens et sa norme.\n• Règle : Vérifier scrupuleusement les unités SI (mètres, secondes, m/s).\n• Rigueur : Distinguer soigneusement vitesse moyenne, vitesse instantanée et vecteur-vitesse.",
                 "formula": {
                     "name": "Caractéristiques du vecteur-vitesse",
-                    "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                    "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                     "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
                 },
                 "konanTip": "L'Astuce du Professeur Konan : Comme tout vecteur physique, le vecteur-vitesse est défini par son point d'application, sa direction, son sens et sa norme !",
@@ -2839,7 +2839,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "paragraphText": "Loi & Modélisation cinématique :\n• Le vecteur-vitesse est rigoureusement porté par la tangente à la trajectoire au point d'application.\n• Règle : Vérifier scrupuleusement les unités SI (mètres, secondes, m/s).\n• Rigueur : Distinguer soigneusement vitesse moyenne, vitesse instantanée et vecteur-vitesse.",
                 "formula": {
                     "name": "Caractéristiques du vecteur-vitesse",
-                    "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                    "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                     "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
                 },
                 "konanTip": "L'Astuce du Professeur Konan : Le vecteur-vitesse est rigoureusement porté par la tangente à la trajectoire au point d'application !",
@@ -2866,7 +2866,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "paragraphText": "Loi & Modélisation cinématique :\n• Longueur = 6 / 2 = 3 cm.\n• Règle : Vérifier scrupuleusement les unités SI (mètres, secondes, m/s).\n• Rigueur : Distinguer soigneusement vitesse moyenne, vitesse instantanée et vecteur-vitesse.",
                 "formula": {
                     "name": "Caractéristiques du vecteur-vitesse",
-                    "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                    "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                     "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
                 },
                 "konanTip": "L'Astuce du Professeur Konan : Longueur = 6 / 2 = 3 cm !",
@@ -2888,7 +2888,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "paragraphText": "Loi & Modélisation cinématique :\n• Le vecteur-vitesse est toujours orienté dans le sens du déplacement du mobile.\n• Règle : Vérifier scrupuleusement les unités SI (mètres, secondes, m/s).\n• Rigueur : Distinguer soigneusement vitesse moyenne, vitesse instantanée et vecteur-vitesse.",
                 "formula": {
                     "name": "Caractéristiques du vecteur-vitesse",
-                    "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                    "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                     "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
                 },
                 "konanTip": "L'Astuce du Professeur Konan : Le vecteur-vitesse est toujours orienté dans le sens du déplacement du mobile !",
@@ -2915,7 +2915,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "paragraphText": "Loi & Modélisation cinématique :\n• Pour une droite, la tangente en tout point est la droite elle-même : le vecteur-vitesse est donc porté par la trajectoire rectiligne.\n• Règle : Vérifier scrupuleusement les unités SI (mètres, secondes, m/s).\n• Rigueur : Distinguer soigneusement vitesse moyenne, vitesse instantanée et vecteur-vitesse.",
                 "formula": {
                     "name": "Caractéristiques du vecteur-vitesse",
-                    "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                    "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                     "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
                 },
                 "konanTip": "L'Astuce du Professeur Konan : Pour une droite, la tangente en tout point est la droite elle-même : le vecteur-vitesse est donc porté par la trajectoire rectiligne !",
@@ -2942,7 +2942,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "paragraphText": "Loi & Modélisation cinématique :\n• En cinématique expérimentale, la direction de la sécante (Mi−1Mi+1) constitue la meilleure approximation de la tangente en Mi.\n• Règle : Vérifier scrupuleusement les unités SI (mètres, secondes, m/s).\n• Rigueur : Distinguer soigneusement vitesse moyenne, vitesse instantanée et vecteur-vitesse.",
                 "formula": {
                     "name": "Caractéristiques du vecteur-vitesse",
-                    "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                    "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                     "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
                 },
                 "konanTip": "L'Astuce du Professeur Konan : En cinématique expérimentale, la direction de la sécante (Mi−1Mi+1) constitue la meilleure approximation de la tangente en Mi !",
@@ -2969,7 +2969,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "paragraphText": "Loi & Modélisation cinématique :\n• Vitesse = 4,5 × 0,2 = 0,9 m/s.\n• Règle : Vérifier scrupuleusement les unités SI (mètres, secondes, m/s).\n• Rigueur : Distinguer soigneusement vitesse moyenne, vitesse instantanée et vecteur-vitesse.",
                 "formula": {
                     "name": "Caractéristiques du vecteur-vitesse",
-                    "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                    "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                     "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
                 },
                 "konanTip": "L'Astuce du Professeur Konan : Vitesse = 4,5 × 0,2 = 0,9 m/s !",
@@ -2991,7 +2991,7 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "paragraphText": "Loi & Modélisation cinématique :\n• Le vecteur-vitesse instantané v3 a pour point d'application (origine de la flèche) la position occupée par le mobile à la date t3, soit M3.\n• Règle : Vérifier scrupuleusement les unités SI (mètres, secondes, m/s).\n• Rigueur : Distinguer soigneusement vitesse moyenne, vitesse instantanée et vecteur-vitesse.",
                 "formula": {
                     "name": "Caractéristiques du vecteur-vitesse",
-                    "formula": "\\vec{v}(t_i) = \\left\\{ \\text{Origine : } M_i \\,;\\, \\text{Direction : Tangente} \\,;\\, \\text{Sens : du mouvement} \\,;\\, \\text{Norme : } v(t_i) \\right\\}",
+                    "formula": "\\text{Origine de } \\vec{v}(t_i) \\text{ : le point } M_i ; \\text{Direction : la tangente à la trajectoire} ; \\text{Sens : celui du mouvement} ; \\text{Norme : la vitesse } v(t_i)",
                     "note": "Le tracé d'un vecteur-vitesse exige le respect strict de l'échelle des vitesses."
                 },
                 "konanTip": "L'Astuce du Professeur Konan : Le vecteur-vitesse instantané v3 a pour point d'application (origine de la flèche) la position occupée par le mobile à la date t3, soit M3 !",
