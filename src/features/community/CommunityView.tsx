@@ -195,7 +195,7 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
             <span className="text-[14.5px] font-extrabold text-slate-900 dark:text-white">{mine ? 'Toi' : post.authorName}</span>
             {post.authorClass && <span className={`${badge} bg-slate-100 text-slate-600 dark:bg-white/10 dark:text-slate-300`}>{post.authorClass}</span>}
             {isQuestion && post.subject && <span className={`${badge} bg-blue-50 text-[#2563EB] dark:bg-blue-500/15 dark:text-blue-300`}>{post.subject}</span>}
-            {post.relation === 'friend' && <span className={`${badge} bg-sky-50 text-sky-700 dark:bg-sky-500/15 dark:text-sky-300`}>Ami</span>}
+            {post.relation === 'friend' && <span className={`${badge} bg-blue-50 text-blue-700 dark:bg-blue-500/15 dark:text-blue-300`}>Ami</span>}
           </div>
           <p className="mt-0.5 text-[11.5px] font-semibold text-slate-400 dark:text-slate-500">
             {timeOf(post.createdAt)}{post.visibility === 'friends' ? ' · visible par les amis' : ''}

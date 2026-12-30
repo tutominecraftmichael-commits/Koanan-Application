@@ -31,7 +31,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
             id={inputId}
             ref={ref}
             className={cn(
-              'w-full bg-white border border-slate-300 text-slate-900 placeholder-slate-400 dark:bg-slate-900/90 dark:border-slate-700/80 dark:text-slate-100 dark:placeholder-slate-500 rounded-xl px-3.5 py-2.5 text-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-sky-400/50 focus:border-sky-400 shadow-sm',
+              'w-full bg-white border border-slate-300 text-slate-900 placeholder-slate-400 dark:bg-slate-900/90 dark:border-slate-700/80 dark:text-slate-100 dark:placeholder-slate-500 rounded-xl px-3.5 py-2.5 text-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-400/50 focus:border-blue-400 shadow-sm',
               leftIcon && 'pl-10',
               rightIcon && 'pr-10',
               error && 'border-rose-500/80 focus:ring-rose-500/50 focus:border-rose-500',
@@ -75,7 +75,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
           id={textareaId}
           ref={ref}
           className={cn(
-            'w-full bg-white border border-slate-300 text-slate-900 placeholder-slate-400 dark:bg-slate-900/90 dark:border-slate-700/80 dark:text-slate-100 dark:placeholder-slate-500 rounded-xl p-3.5 text-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-sky-400/50 focus:border-sky-400 min-h-[90px] resize-y shadow-sm',
+            'w-full bg-white border border-slate-300 text-slate-900 placeholder-slate-400 dark:bg-slate-900/90 dark:border-slate-700/80 dark:text-slate-100 dark:placeholder-slate-500 rounded-xl p-3.5 text-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-400/50 focus:border-blue-400 min-h-[90px] resize-y shadow-sm',
             error && 'border-rose-500/80 focus:ring-rose-500/50 focus:border-rose-500',
             className
           )}
@@ -117,7 +117,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
             id={selectId}
             ref={ref}
             className={cn(
-              'w-full bg-white border border-slate-300 text-slate-900 dark:bg-slate-900/90 dark:border-slate-700/80 dark:text-slate-100 rounded-xl px-3.5 py-2.5 text-sm appearance-none transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-sky-400/50 focus:border-sky-400 cursor-pointer pr-10 shadow-sm',
+              'w-full bg-white border border-slate-300 text-slate-900 dark:bg-slate-900/90 dark:border-slate-700/80 dark:text-slate-100 rounded-xl px-3.5 py-2.5 text-sm appearance-none transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-400/50 focus:border-blue-400 cursor-pointer pr-10 shadow-sm',
               error && 'border-rose-500/80 focus:ring-rose-500/50 focus:border-rose-500',
               className
             )}

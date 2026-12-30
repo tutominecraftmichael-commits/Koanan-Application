@@ -209,7 +209,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           {/* Logo & Titre Console */}
           <div className="flex items-center gap-3">
             <div className="relative">
-              <div className="w-10 h-10 rounded-2xl p-[2px] bg-gradient-to-tr from-purple-500 via-indigo-500 to-sky-400 flex items-center justify-center shadow-lg shadow-purple-500/30">
+              <div className="w-10 h-10 rounded-2xl p-[2px] bg-gradient-to-tr from-purple-500 via-indigo-500 to-blue-400 flex items-center justify-center shadow-lg shadow-purple-500/30">
                 <img src="/konan-logo.webp" alt="KONAN" className="w-full h-full object-contain rounded-xl bg-[#091427]" />
               </div>
               <span className="absolute -bottom-1 -right-1 flex h-3 w-3">
@@ -365,7 +365,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 <span className="px-2 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">
                   Plus : {stats.plusUsers}
                 </span>
-                <span className="px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/30">
+                <span className="px-2 py-0.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">
                   Gratuit : {stats.freeUsers}
                 </span>
               </div>
@@ -400,18 +400,18 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           </div>
 
           {/* CARTE 4 : NOTIFICATIONS PUSH ACTIVES */}
-          <div className="p-5 rounded-3xl bg-[#0D1527] border border-slate-800/80 shadow-xl space-y-3 relative overflow-hidden group hover:border-sky-500/40 transition-all">
-            <div className="absolute top-0 right-0 w-24 h-24 bg-sky-500/10 rounded-full blur-2xl pointer-events-none group-hover:bg-sky-500/20 transition-all" />
+          <div className="p-5 rounded-3xl bg-[#0D1527] border border-slate-800/80 shadow-xl space-y-3 relative overflow-hidden group hover:border-blue-500/40 transition-all">
+            <div className="absolute top-0 right-0 w-24 h-24 bg-blue-500/10 rounded-full blur-2xl pointer-events-none group-hover:bg-blue-500/20 transition-all" />
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Notifications Web Push</span>
-              <div className="w-8 h-8 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center">
                 <Bell className="w-4 h-4" />
               </div>
             </div>
             <div>
               <div className="text-3xl sm:text-4xl font-black text-white font-mono tracking-tight flex items-baseline gap-2">
                 <AnimatedCounter value={stats.pushActiveUsers} duration={800} />
-                <span className="text-xs font-bold text-sky-400">téléphones armés</span>
+                <span className="text-xs font-bold text-blue-400">téléphones armés</span>
               </div>
               <p className="text-[11px] text-slate-400 mt-1">
                 Abonnés Pro recevant les alertes à 5 min & rattrapages en arrière-plan
@@ -483,7 +483,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 <button
                   onClick={() => setSelectedPlanFilter('free')}
                   className={`px-2.5 py-1.5 rounded-lg transition-all cursor-pointer ${
-                    selectedPlanFilter === 'free' ? 'bg-sky-600 text-white shadow-xs' : 'text-slate-400 hover:text-white'
+                    selectedPlanFilter === 'free' ? 'bg-blue-600 text-white shadow-xs' : 'text-slate-400 hover:text-white'
                   }`}
                 >
                   Gratuit ({stats.freeUsers})
@@ -573,7 +573,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                             <span>PLUS</span>
                           </span>
                         ) : (
-                          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-sky-500/15 text-sky-300 border border-sky-500/30">
+                          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-blue-500/15 text-blue-300 border border-blue-500/30">
                             <span>Gratuit</span>
                           </span>
                         )}

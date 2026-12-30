@@ -1601,13 +1601,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     try { soundFX.playClick(); } catch {}
                     refreshSessionPayload('physique');
                   }}
-                  className="p-5 rounded-2xl border-2 border-sky-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-sky-400 hover:bg-sky-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
+                  className="p-5 rounded-2xl border-2 border-blue-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-blue-400 hover:bg-blue-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
                 >
                   <div className="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                     <Zap className="w-6 h-6 stroke-[2.5]" />
                   </div>
                   <div>
-                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-700 dark:group-hover:text-sky-400">
+                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400">
                       Physique
                     </h3>
                     <p className="text-xs text-slate-500 dark:text-slate-400 leading-snug mt-0.5">
@@ -1622,13 +1622,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     try { soundFX.playClick(); } catch {}
                     refreshSessionPayload('chimie');
                   }}
-                  className="p-5 rounded-2xl border-2 border-sky-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-sky-400 hover:bg-sky-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
+                  className="p-5 rounded-2xl border-2 border-blue-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-blue-400 hover:bg-blue-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
                 >
                   <div className="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                     <FlaskConical className="w-6 h-6 stroke-[2.5]" />
                   </div>
                   <div>
-                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-700 dark:group-hover:text-sky-400">
+                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400">
                       Chimie
                     </h3>
                     <p className="text-xs text-slate-500 dark:text-slate-400 leading-snug mt-0.5">
@@ -1645,13 +1645,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     try { soundFX.playClick(); } catch {}
                     refreshSessionPayload('histoire');
                   }}
-                  className="p-5 rounded-2xl border-2 border-sky-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-sky-400 hover:bg-sky-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
+                  className="p-5 rounded-2xl border-2 border-blue-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-blue-400 hover:bg-blue-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
                 >
                   <div className="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                     <Landmark className="w-6 h-6 stroke-[2.5]" />
                   </div>
                   <div>
-                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-700 dark:group-hover:text-sky-400">
+                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400">
                       Histoire
                     </h3>
                     <p className="text-xs text-slate-500 dark:text-slate-400 leading-snug mt-0.5">
@@ -1666,13 +1666,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     try { soundFX.playClick(); } catch {}
                     refreshSessionPayload('geographie');
                   }}
-                  className="p-5 rounded-2xl border-2 border-sky-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-sky-400 hover:bg-sky-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
+                  className="p-5 rounded-2xl border-2 border-blue-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-blue-400 hover:bg-blue-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
                 >
                   <div className="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                     <Globe className="w-6 h-6 stroke-[2.5]" />
                   </div>
                   <div>
-                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-700 dark:group-hover:text-sky-400">
+                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400">
                       Géographie
                     </h3>
                     <p className="text-xs text-slate-500 dark:text-slate-400 leading-snug mt-0.5">
@@ -1689,13 +1689,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     try { soundFX.playClick(); } catch {}
                     refreshSessionPayload('numerique');
                   }}
-                  className="p-5 rounded-2xl border-2 border-sky-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-sky-400 hover:bg-sky-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
+                  className="p-5 rounded-2xl border-2 border-blue-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-blue-400 hover:bg-blue-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
                 >
                   <div className="w-12 h-12 rounded-2xl bg-blue-500/15 text-blue-600 dark:text-blue-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                     <Calculator className="w-6 h-6 stroke-[2.5]" />
                   </div>
                   <div>
-                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-700 dark:group-hover:text-sky-400">
+                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400">
                       Domaine Numérique
                     </h3>
                     <p className="text-xs text-slate-500 dark:text-slate-400 leading-snug mt-0.5">
@@ -1710,13 +1710,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     try { soundFX.playClick(); } catch {}
                     refreshSessionPayload('geometrie');
                   }}
-                  className="p-5 rounded-2xl border-2 border-sky-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-sky-400 hover:bg-sky-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
+                  className="p-5 rounded-2xl border-2 border-blue-200 dark:border-slate-800/80 bg-white dark:bg-slate-800/60 hover:border-blue-400 hover:bg-blue-50/50 dark:hover:bg-slate-950/40 transition-all cursor-pointer text-left space-y-2 group hover:scale-[1.02] shadow-sm"
                 >
                   <div className="w-12 h-12 rounded-2xl bg-purple-500/15 text-purple-600 dark:text-purple-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                     <Shapes className="w-6 h-6 stroke-[2.5]" />
                   </div>
                   <div>
-                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-700 dark:group-hover:text-sky-400">
+                    <h3 className="text-base font-black text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400">
                       Géométrie
                     </h3>
                     <p className="text-xs text-slate-500 dark:text-slate-400 leading-snug mt-0.5">
@@ -1761,10 +1761,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           </div>
 
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            Pour synchroniser vos révisions avec votre professeur en <strong>{subCategoryLabel}</strong>, sélectionnez votre chapitre actuel.
+            Pour suivre ton professeur en <strong>{subCategoryLabel}</strong>, choisis le chapitre où en est ta classe.
             {isTwoVoletLabel(subCategoryLabel)
-              ? ' Konan alternera automatiquement ensuite vos séances pour couvrir harmonieusement tout le programme.'
-              : ' Konan fera avancer automatiquement vos séances leçon après leçon dans le programme officiel.'}
+              ? ' KONAN alternera ensuite tes séances pour couvrir tout le programme.'
+              : ' KONAN avancera ensuite leçon après leçon dans le programme.'}
           </p>
 
           {/* Bannière d'alternance obligatoire (Règle 2) */}
@@ -1772,7 +1772,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-950/40 border border-slate-200 dark:border-slate-800 flex items-center gap-3">
               <RefreshCw className="w-5 h-5 shrink-0 text-slate-600 dark:text-slate-400" aria-hidden="true" />
               <div className="space-y-0.5">
-                <div className="text-[11px] font-black uppercase tracking-wider text-sky-800 dark:text-sky-300">
+                <div className="text-[11px] font-black uppercase tracking-wider text-blue-800 dark:text-blue-300">
                   Alternance obligatoire
                 </div>
                 <p className="text-xs sm:text-sm font-black text-slate-900 dark:text-white leading-snug">
@@ -1797,7 +1797,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       }}
                       className={`p-3 rounded-2xl border-2 text-left transition-all cursor-pointer flex items-center gap-3 ${
                         activeSubCategory === 'chimie'
-                          ? 'border-sky-400 bg-sky-50 dark:bg-slate-950/60 shadow-md ring-2 ring-sky-400/20 text-sky-900 dark:text-white'
+                          ? 'border-blue-400 bg-blue-50 dark:bg-slate-950/60 shadow-md ring-2 ring-blue-400/20 text-blue-900 dark:text-white'
                           : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 text-slate-700 dark:text-slate-300 hover:border-slate-300'
                       }`}
                     >
@@ -1819,7 +1819,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       }}
                       className={`p-3 rounded-2xl border-2 text-left transition-all cursor-pointer flex items-center gap-3 ${
                         activeSubCategory === 'physique'
-                          ? 'border-sky-400 bg-sky-50 dark:bg-slate-950/60 shadow-md ring-2 ring-sky-400/20 text-sky-900 dark:text-white'
+                          ? 'border-blue-400 bg-blue-50 dark:bg-slate-950/60 shadow-md ring-2 ring-blue-400/20 text-blue-900 dark:text-white'
                           : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 text-slate-700 dark:text-slate-300 hover:border-slate-300'
                       }`}
                     >
@@ -1843,7 +1843,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       }}
                       className={`p-3 rounded-2xl border-2 text-left transition-all cursor-pointer flex items-center gap-3 ${
                         activeSubCategory === 'numerique'
-                          ? 'border-sky-400 bg-sky-50 dark:bg-slate-950/60 shadow-md ring-2 ring-sky-400/20 text-sky-900 dark:text-white'
+                          ? 'border-blue-400 bg-blue-50 dark:bg-slate-950/60 shadow-md ring-2 ring-blue-400/20 text-blue-900 dark:text-white'
                           : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 text-slate-700 dark:text-slate-300 hover:border-slate-300'
                       }`}
                     >
@@ -1865,7 +1865,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       }}
                       className={`p-3 rounded-2xl border-2 text-left transition-all cursor-pointer flex items-center gap-3 ${
                         activeSubCategory === 'geometrie'
-                          ? 'border-sky-400 bg-sky-50 dark:bg-slate-950/60 shadow-md ring-2 ring-sky-400/20 text-sky-900 dark:text-white'
+                          ? 'border-blue-400 bg-blue-50 dark:bg-slate-950/60 shadow-md ring-2 ring-blue-400/20 text-blue-900 dark:text-white'
                           : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 text-slate-700 dark:text-slate-300 hover:border-slate-300'
                       }`}
                     >
@@ -1916,8 +1916,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   onClick={() => { soundFX.playCheckmarkPop(); setSelectedChapter(ch); }}
                   className={`w-full text-left p-3 rounded-xl border flex items-center justify-between cursor-pointer transition-all ${
                     selectedChapter?.id === ch.id
-                      ? 'bg-sky-50 dark:bg-slate-950/80 border-sky-400 dark:border-sky-400 text-sky-900 dark:text-sky-200 shadow-sm ring-2 ring-sky-400/20'
-                      : 'bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-sky-300 dark:hover:border-slate-600'
+                      ? 'bg-blue-50 dark:bg-slate-950/80 border-blue-400 dark:border-blue-400 text-blue-900 dark:text-blue-200 shadow-sm ring-2 ring-blue-400/20'
+                      : 'bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-blue-300 dark:hover:border-slate-600'
                   }`}
                 >
                   <span className="text-xs sm:text-sm font-bold break-words min-w-0">
@@ -2158,9 +2158,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               <button
                 type="button"
                 onClick={handleFinishAndPlayMiniGames}
-                className="w-full sm:w-auto mx-auto px-5 py-3 rounded-2xl border-2 border-sky-200 dark:border-sky-400/35 bg-white dark:bg-slate-900 hover:bg-sky-50 dark:hover:bg-sky-950/40 text-slate-900 dark:text-white transition cursor-pointer flex items-center justify-center gap-3 shadow-2xs"
+                className="w-full sm:w-auto mx-auto px-5 py-3 rounded-2xl border-2 border-blue-200 dark:border-blue-400/35 bg-white dark:bg-slate-900 hover:bg-blue-50 dark:hover:bg-blue-950/40 text-slate-900 dark:text-white transition cursor-pointer flex items-center justify-center gap-3 shadow-2xs"
               >
-                <Gamepad2 className="w-5 h-5 text-sky-600 dark:text-sky-400 shrink-0" />
+                <Gamepad2 className="w-5 h-5 text-blue-600 dark:text-blue-400 shrink-0" />
                 <div className="text-left">
                   <div className="text-xs sm:text-sm font-black">Valider et jouer aux Mini-jeux</div>
                   <div className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">

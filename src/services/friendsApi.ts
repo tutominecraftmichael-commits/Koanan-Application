@@ -302,11 +302,6 @@ export async function fetchDailyQuestState(): Promise<{ chests: Record<string, D
   return { chests: r.data.chests && typeof r.data.chests === 'object' ? r.data.chests : {}, importClaimed: Boolean(r.data.importClaimed), gold: r.data.gold };
 }
 
-// ---------------------------------------------------------------------------
-// Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime », commentaires entre amis
-// ---------------------------------------------------------------------------
-export interface FeedComment { name: string; text: string; at: number; mine: boolean }
-export type FeedReaction = 'bravo' | 'clap' | 'fire' | 'strong' | 'wow';
 /**
  * Photo de profil (fondateur, 2026-12-15) : vérifiée par le serveur avant d'être montrée aux autres.
  * 'ok' acceptée · 'refused' inappropriée · 'pending' vérification impossible pour l'instant (refaite plus tard).
@@ -316,27 +311,6 @@ export async function checkProfilePhoto(smallPhoto: string): Promise<'ok' | 'ref
   if (!r.ok) return r.error === 'DAY_LIMIT' ? 'limit' : 'pending';
   if (r.data?.pending) return 'pending';
   return r.data?.ok ? 'ok' : 'refused';
-}
-
-export interface FeedItem {
-  id: string;
-  name: string;
-  konanId: string;
-  /** Photo de profil vérifiée (fondateur, 2026-12-15) ; vide = initiales */
-  avatar?: string;
-  /** Ancien personnage (plus affiché) */
-  avatarConfig?: AvatarConfig | null;
-  kind: 'perfect' | 'streak' | 'lessons' | 'chest' | 'quests' | string;
-  text: string;
-  at: number;
-  likeCount: number;
-  liked: boolean;
-  /** Réactions au choix : nombre par sorte (« bravo », « clap », « fire », « strong », « wow »). */
-  reactions?: Record<string, number>;
-  myReaction?: FeedReaction | null;
-  comments: FeedComment[];
-  canComment: boolean;
-  relation: 'me' | 'friend' | 'league' | 'world';
 }
 
 export async function fetchQuestState(): Promise<FriendApiResult<QuestState>> {

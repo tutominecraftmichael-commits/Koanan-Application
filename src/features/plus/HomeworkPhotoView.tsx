@@ -66,7 +66,7 @@ const PhotoStrip: React.FC<{
   return (
     <section className="p-4 rounded-3xl bg-white dark:bg-slate-900 border-2 border-slate-100 dark:border-slate-800 space-y-3">
       <div className="flex items-start gap-3">
-        <span className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${photos.length ? 'bg-emerald-500 text-white' : 'bg-sky-100 text-sky-700 dark:bg-sky-400/15 dark:text-sky-300'}`}>{step}</span>
+        <span className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${photos.length ? 'bg-emerald-500 text-white' : 'bg-blue-100 text-blue-700 dark:bg-blue-400/15 dark:text-blue-300'}`}>{step}</span>
         <div className="min-w-0">
           <h2 className="text-[15px] font-black text-slate-900 dark:text-white">{title}</h2>
           <p className="text-[12.5px] text-slate-600 dark:text-slate-400">{hint}</p>
@@ -83,7 +83,7 @@ const PhotoStrip: React.FC<{
           </div>
         ))}
         {photos.length < MAX_PHOTOS && (
-          <button type="button" onClick={() => ref.current?.click()} disabled={disabled} className="aspect-[3/4] rounded-xl border-2 border-dashed border-sky-300 dark:border-sky-500/50 text-sky-700 dark:text-sky-300 hover:bg-sky-50 dark:hover:bg-sky-400/10 flex flex-col items-center justify-center gap-1 text-[11px] font-black cursor-pointer disabled:opacity-50">
+          <button type="button" onClick={() => ref.current?.click()} disabled={disabled} className="aspect-[3/4] rounded-xl border-2 border-dashed border-blue-300 dark:border-blue-500/50 text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-400/10 flex flex-col items-center justify-center gap-1 text-[11px] font-black cursor-pointer disabled:opacity-50">
             {photos.length ? <ImagePlus className="w-5 h-5" /> : <Camera className="w-6 h-6" />}
             {photos.length ? 'Page suivante' : 'Prendre en photo'}
           </button>
@@ -197,8 +197,8 @@ export const HomeworkPhotoView: React.FC<Props> = ({ userId, classe, country, su
         <div className="text-center space-y-2">
           <div className="flex justify-center"><ResultPlush note={note} /></div>
           <p className="text-sm font-bold text-slate-600 dark:text-slate-300">{sujet.titre}{sujet.matiere ? ` · ${sujet.matiere}` : ''}</p>
-          <div className="inline-flex items-baseline gap-1 px-6 py-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-b-[6px] border-sky-300 dark:border-sky-600">
-            <span className="text-5xl font-black text-sky-600 dark:text-sky-400 tabular-nums">{fr(note)}</span>
+          <div className="inline-flex items-baseline gap-1 px-6 py-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-b-[6px] border-blue-300 dark:border-blue-600">
+            <span className="text-5xl font-black text-blue-600 dark:text-blue-400 tabular-nums">{fr(note)}</span>
             <span className="text-base font-bold text-slate-500 dark:text-slate-400">/ 20</span>
           </div>
           {correction.noteSur !== undefined && correction.noteBrute !== undefined && (
@@ -209,7 +209,7 @@ export const HomeworkPhotoView: React.FC<Props> = ({ userId, classe, country, su
 
         {/* Honnêteté : d'où vient le barème, et c'est une estimation */}
         <div className="flex items-start gap-2.5 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 dark:bg-white/[0.03] dark:border-white/10">
-          <ShieldCheck className="w-5 h-5 shrink-0 mt-0.5 text-sky-700 dark:text-sky-300" />
+          <ShieldCheck className="w-5 h-5 shrink-0 mt-0.5 text-blue-700 dark:text-blue-300" />
           <p className="m-0 text-[13px] text-slate-700 dark:text-slate-300 leading-snug">
             {sujet.baremeLu ? 'Barème de ton professeur, lu sur le sujet.' : 'Aucun point n’était écrit sur le sujet : KONAN a proposé un barème sur 20.'}
             {' '}Note estimée par KONAN : ton professeur peut noter un peu différemment.
@@ -262,11 +262,11 @@ export const HomeworkPhotoView: React.FC<Props> = ({ userId, classe, country, su
 
       <section className="p-4 rounded-3xl bg-white dark:bg-slate-900 border-2 border-slate-100 dark:border-slate-800 space-y-2.5">
         <label htmlFor="devoir-matiere" className="block text-[14px] font-black text-slate-900 dark:text-white">Matière <span className="font-semibold text-slate-500 dark:text-slate-400">(facultatif : KONAN la reconnaît)</span></label>
-        <input id="devoir-matiere" value={matiere} onChange={(e) => setMatiere(e.target.value.slice(0, 60))} placeholder="Ex. Mathématiques" className="w-full h-11 px-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:outline-none focus:border-sky-400" />
+        <input id="devoir-matiere" value={matiere} onChange={(e) => setMatiere(e.target.value.slice(0, 60))} placeholder="Ex. Mathématiques" className="w-full h-11 px-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:outline-none focus:border-blue-400" />
         {suggestions.length > 0 && (
           <div className="flex flex-wrap gap-1.5">
             {suggestions.map((s) => (
-              <button key={s} type="button" onClick={() => setMatiere(s)} className={`px-2.5 py-1 rounded-full text-[12px] font-bold border cursor-pointer ${matiere === s ? 'bg-sky-600 border-sky-600 text-white' : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800'}`}>{s}</button>
+              <button key={s} type="button" onClick={() => setMatiere(s)} className={`px-2.5 py-1 rounded-full text-[12px] font-bold border cursor-pointer ${matiere === s ? 'bg-blue-600 border-blue-600 text-white' : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800'}`}>{s}</button>
             ))}
           </div>
         )}

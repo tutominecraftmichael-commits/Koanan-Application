@@ -122,7 +122,7 @@ const Gauge: React.FC<{ niveau: number; notion?: string }> = ({ niveau, notion }
   <div className="space-y-1">
     <div className="flex items-center justify-between gap-2 text-[11px] font-extrabold">
       <span className="text-slate-600 dark:text-slate-300 truncate">{notion || 'Ma compréhension'}</span>
-      <span className={niveau >= 3 ? 'text-emerald-700 dark:text-emerald-300' : 'text-sky-700 dark:text-sky-300'}>{LEVELS[niveau]}</span>
+      <span className={niveau >= 3 ? 'text-emerald-700 dark:text-emerald-300' : 'text-blue-700 dark:text-blue-300'}>{LEVELS[niveau]}</span>
     </div>
     <div className="grid grid-cols-4 gap-1" role="meter" aria-valuemin={0} aria-valuemax={3} aria-valuenow={niveau} aria-label="Niveau de compréhension">
       {LEVELS.map((label, i) => (
@@ -130,7 +130,7 @@ const Gauge: React.FC<{ niveau: number; notion?: string }> = ({ niveau, notion }
           key={label}
           className={`h-2 rounded-full transition-colors duration-500 ${
             i <= niveau
-              ? niveau >= 3 ? 'bg-emerald-500' : 'bg-sky-500'
+              ? niveau >= 3 ? 'bg-emerald-500' : 'bg-blue-600'
               : 'bg-slate-200 dark:bg-slate-800'
           }`}
         />
@@ -616,7 +616,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
       <div className="flex flex-col w-full min-w-0 h-full sm:h-[min(820px,92vh)] sm:max-w-2xl bg-white dark:bg-[#0B1120] sm:rounded-3xl sm:border sm:border-slate-200 dark:sm:border-slate-800 shadow-2xl overflow-hidden">
         {/* En-tête : KONÉ + batterie d'humeur + jauge de compréhension */}
         <div className={`shrink-0 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 border-b border-slate-200 dark:border-slate-800 space-y-2.5 ${
-          candleLit ? 'bg-sky-50 dark:bg-slate-900/80' : 'bg-slate-50 dark:bg-slate-900/80'
+          candleLit ? 'bg-blue-50 dark:bg-slate-900/80' : 'bg-slate-50 dark:bg-slate-900/80'
         }`}>
           <div className="flex items-center gap-3">
             <KonanPlush variant="bust" size={54} mood={mood} battery={batteryPct} talkLevel={talkLevel} />
@@ -640,7 +640,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                 title={voiceOn ? 'KONE lit ses réponses à voix haute (toucher pour couper)' : 'Voix coupée (toucher pour que KONE parle)'}
                 aria-label={voiceOn ? 'Couper la voix de KONE' : 'Activer la voix de KONE'}
                 aria-pressed={voiceOn}
-                className={`w-10 h-10 rounded-xl flex items-center justify-center cursor-pointer ${voiceOn ? 'text-sky-700 dark:text-sky-300 bg-white dark:bg-slate-800' : 'text-slate-500 dark:text-slate-400 hover:bg-white dark:hover:bg-slate-800'}`}
+                className={`w-10 h-10 rounded-xl flex items-center justify-center cursor-pointer ${voiceOn ? 'text-blue-700 dark:text-blue-300 bg-white dark:bg-slate-800' : 'text-slate-500 dark:text-slate-400 hover:bg-white dark:hover:bg-slate-800'}`}
               >
                 {voiceOn ? <Volume2 className="w-5 h-5" /> : <VolumeX className="w-5 h-5" />}
               </button>
@@ -690,12 +690,12 @@ export const TutorChat: React.FC<TutorChatProps> = ({
           {state.messages.map((m) => (
             m.role === 'eleve' ? (
               <div key={m.id} className="flex justify-end">
-                <div className="max-w-[85%] px-4 py-2.5 rounded-2xl rounded-br-md bg-sky-600 text-white text-sm leading-relaxed whitespace-pre-wrap break-words space-y-1.5">
+                <div className="max-w-[85%] px-4 py-2.5 rounded-2xl rounded-br-md bg-blue-600 text-white text-sm leading-relaxed whitespace-pre-wrap break-words space-y-1.5">
                   {/* KONAN Plus : photo de l'exercice (miniature gardée sur le téléphone) */}
                   {m.thumb && <img src={m.thumb} alt="Photo de l’exercice" className="block rounded-xl max-h-52 w-auto bg-white/10" />}
                   {m.pieceKind === 'image' && !m.thumb && <span className="inline-flex items-center gap-1.5 font-bold"><Camera className="w-4 h-4" /> Photo de l’exercice</span>}
                   {m.pieceKind === 'audio' && (
-                    <span className="flex items-center gap-1.5 text-[11.5px] font-black uppercase tracking-wide text-sky-100">
+                    <span className="flex items-center gap-1.5 text-[11.5px] font-black uppercase tracking-wide text-blue-100">
                       {m.pending ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Mic className="w-3.5 h-3.5" />}
                       {m.pending ? 'KONE écoute ta question…' : 'Question à l’oral'}
                     </span>
@@ -714,14 +714,14 @@ export const TutorChat: React.FC<TutorChatProps> = ({
               />
                 <div className={`max-w-[85%] px-4 py-3 rounded-2xl rounded-bl-md text-sm leading-relaxed break-words text-slate-800 dark:text-slate-100 ${
                   m.etape === 'conclusion' ? 'bg-emerald-50 dark:bg-emerald-500/10 border border-emerald-200 dark:border-emerald-500/30' : 'bg-slate-100 dark:bg-slate-800/80'
-                } ${speakingId === m.id ? 'ring-2 ring-sky-400/70' : ''}`}>
+                } ${speakingId === m.id ? 'ring-2 ring-blue-400/70' : ''}`}>
                   <RichText text={m.text} />
                   {paid && (
                     <button
                       type="button"
                       onClick={() => void speak(m)}
                       aria-label={speakingId === m.id ? 'Arrêter la voix de KONE' : 'Écouter KONE'}
-                      className="mt-2 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[12px] font-bold text-sky-800 dark:text-sky-200 bg-white/80 dark:bg-slate-900/60 border border-sky-200 dark:border-sky-400/30 hover:bg-sky-50 dark:hover:bg-sky-400/10 cursor-pointer"
+                      className="mt-2 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[12px] font-bold text-blue-800 dark:text-blue-200 bg-white/80 dark:bg-slate-900/60 border border-blue-200 dark:border-blue-400/30 hover:bg-blue-50 dark:hover:bg-blue-400/10 cursor-pointer"
                     >
                       {voiceLoadingId === m.id
                         ? <><Loader2 className="w-3.5 h-3.5 animate-spin" /> KONE prépare sa voix…</>
@@ -738,9 +738,9 @@ export const TutorChat: React.FC<TutorChatProps> = ({
           {sending && (
             <div className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 font-semibold" aria-live="polite">
               <span className="flex gap-1" aria-hidden="true">
-                <span className="w-2 h-2 rounded-full bg-sky-500 animate-bounce" />
-                <span className="w-2 h-2 rounded-full bg-sky-500 animate-bounce [animation-delay:120ms]" />
-                <span className="w-2 h-2 rounded-full bg-sky-500 animate-bounce [animation-delay:240ms]" />
+                <span className="w-2 h-2 rounded-full bg-blue-600 animate-bounce" />
+                <span className="w-2 h-2 rounded-full bg-blue-600 animate-bounce [animation-delay:120ms]" />
+                <span className="w-2 h-2 rounded-full bg-blue-600 animate-bounce [animation-delay:240ms]" />
               </span>
               KONE réfléchit…
             </div>
@@ -777,7 +777,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
               {state.messages.length === 0 && !sending && !pendingPhoto && !recording && (
                 <div className="flex flex-wrap gap-2">
                   {starters.map((s) => (
-                    <button key={s} type="button" onClick={() => send(s)} disabled={!canWrite} className="px-3 py-2 rounded-full border-2 border-sky-200 dark:border-sky-400/40 text-sky-800 dark:text-sky-200 text-xs font-bold hover:bg-sky-50 dark:hover:bg-sky-400/10 disabled:opacity-50 cursor-pointer text-left">
+                    <button key={s} type="button" onClick={() => send(s)} disabled={!canWrite} className="px-3 py-2 rounded-full border-2 border-blue-200 dark:border-blue-400/40 text-blue-800 dark:text-blue-200 text-xs font-bold hover:bg-blue-50 dark:hover:bg-blue-400/10 disabled:opacity-50 cursor-pointer text-left">
                       {s}
                     </button>
                   ))}
@@ -795,7 +795,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                           ? 'border-amber-300 dark:border-amber-500/50 text-amber-800 dark:text-amber-200 hover:bg-amber-50 dark:hover:bg-amber-500/10'
                           : q.startsWith('J’ai compris')
                             ? 'border-emerald-300 dark:border-emerald-500/50 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-50 dark:hover:bg-emerald-500/10'
-                            : 'border-sky-200 dark:border-sky-400/40 text-sky-800 dark:text-sky-200 hover:bg-sky-50 dark:hover:bg-sky-400/10'
+                            : 'border-blue-200 dark:border-blue-400/40 text-blue-800 dark:text-blue-200 hover:bg-blue-50 dark:hover:bg-blue-400/10'
                       }`}
                     >
                       {q}
@@ -805,7 +805,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
               )}
               {/* KONAN Plus : photo prête à partir avec le message */}
               {pendingPhoto && (
-                <div className="flex items-center gap-3 p-2 pr-3 rounded-2xl bg-sky-50 dark:bg-sky-400/10 border border-sky-200 dark:border-sky-400/30">
+                <div className="flex items-center gap-3 p-2 pr-3 rounded-2xl bg-blue-50 dark:bg-blue-400/10 border border-blue-200 dark:border-blue-400/30">
                   <img src={pendingPhoto.thumb} alt="Photo de l’exercice" className="w-14 h-14 rounded-xl object-cover shrink-0" />
                   <div className="min-w-0 flex-1">
                     <p className="text-[13px] font-black text-slate-900 dark:text-white">Photo de l’exercice prête</p>
@@ -833,7 +833,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                     {/* Temps utilisé sur la minute permise */}
                     <span className="absolute left-0 bottom-0 h-[3px] bg-rose-400/80 transition-[width] duration-300" style={{ width: `${((recSeconds ?? 0) / MAX_REC_SECONDS) * 100}%` }} aria-hidden="true" />
                   </div>
-                  <button type="button" onClick={() => stopRecording(false)} aria-label="Envoyer ta question à l’oral" className="h-[46px] px-3.5 shrink-0 rounded-2xl bg-sky-600 hover:bg-sky-500 text-white font-black text-sm flex items-center gap-1.5 cursor-pointer">
+                  <button type="button" onClick={() => stopRecording(false)} aria-label="Envoyer ta question à l’oral" className="h-[46px] px-3.5 shrink-0 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-black text-sm flex items-center gap-1.5 cursor-pointer">
                     <Send className="w-4 h-4" /> Envoyer
                   </button>
                 </div>
@@ -851,7 +851,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                       disabled={!canWrite || photoBusy || outOfPhotos}
                       aria-label="Prendre en photo ton exercice"
                       title={outOfPhotos ? 'Photos du jour utilisées' : 'Prends en photo ton exercice'}
-                      className="w-[46px] h-[46px] shrink-0 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-sky-700 dark:text-sky-300 hover:bg-sky-50 dark:hover:bg-sky-400/10 disabled:opacity-40 flex items-center justify-center cursor-pointer"
+                      className="w-[46px] h-[46px] shrink-0 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-400/10 disabled:opacity-40 flex items-center justify-center cursor-pointer"
                     >
                       {photoBusy ? <Loader2 className="w-5 h-5 animate-spin" /> : <Camera className="w-5 h-5" />}
                     </button>
@@ -869,15 +869,15 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                   rows={1}
                   disabled={!canWrite}
                   placeholder={outOfMonth ? 'Plus de messages ce mois-ci' : outOfMessages ? 'Plus de messages aujourd’hui' : pendingPhoto ? 'Ta question (facultatif)' : plus ? 'Écris, photo ou micro…' : 'Écris ce que tu ne comprends pas…'}
-                  className="flex-1 min-w-0 min-h-[46px] max-h-32 resize-none px-4 py-3 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white text-sm placeholder:text-slate-500 dark:placeholder:text-slate-500 focus:outline-none focus:border-sky-400 disabled:opacity-60"
+                  className="flex-1 min-w-0 min-h-[46px] max-h-32 resize-none px-4 py-3 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white text-sm placeholder:text-slate-500 dark:placeholder:text-slate-500 focus:outline-none focus:border-blue-400 disabled:opacity-60"
                 />
                 {/* KONAN Plus : rien d'écrit et pas de photo → le bouton devient le micro (comme une messagerie) */}
                 {plus && !input.trim() && !pendingPhoto ? (
-                  <button type="button" onClick={() => void startRecording()} disabled={!canWrite} aria-label="Poser ta question à l’oral" title="Pose ta question à l’oral" className="w-[46px] h-[46px] shrink-0 rounded-2xl bg-sky-600 hover:bg-sky-500 disabled:opacity-40 text-white flex items-center justify-center cursor-pointer">
+                  <button type="button" onClick={() => void startRecording()} disabled={!canWrite} aria-label="Poser ta question à l’oral" title="Pose ta question à l’oral" className="w-[46px] h-[46px] shrink-0 rounded-2xl bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white flex items-center justify-center cursor-pointer">
                     <Mic className="w-5 h-5" />
                   </button>
                 ) : (
-                  <button type="submit" disabled={!canWrite || (!input.trim() && !pendingPhoto)} aria-label="Envoyer" className="w-[46px] h-[46px] shrink-0 rounded-2xl bg-sky-600 hover:bg-sky-500 disabled:opacity-40 text-white flex items-center justify-center cursor-pointer">
+                  <button type="submit" disabled={!canWrite || (!input.trim() && !pendingPhoto)} aria-label="Envoyer" className="w-[46px] h-[46px] shrink-0 rounded-2xl bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white flex items-center justify-center cursor-pointer">
                     <Send className="w-5 h-5" />
                   </button>
                 )}

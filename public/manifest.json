@@ -2,7 +2,7 @@
   "id": "/",
   "short_name": "KONAN",
   "name": "KONAN",
-  "description": "Cours interactifs, QCM Bac/BEPC, histoires audio et planning d'étude intelligent anti-burnout (Lycée, LMD, BTS).",
+  "description": "Cours animés, exercices corrigés, devoirs blancs et planning de révision, de la Seconde à la Licence.",
   "icons": [
     {
       "src": "/icons/konan-icon-192.png",

@@ -241,7 +241,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
             onClick={() => selectOption(field, item)}
             className={`relative p-2.5 rounded-2xl border-2 text-left cursor-pointer transition-all flex flex-col items-center gap-2 ${
               selected
-                ? 'bg-sky-50 border-sky-400 dark:bg-sky-500/15 dark:border-sky-400 shadow-sm'
+                ? 'bg-blue-50 border-blue-400 dark:bg-blue-500/15 dark:border-blue-400 shadow-sm'
                 : legendary
                   ? 'bg-gradient-to-b from-violet-50 to-white dark:from-violet-500/15 dark:to-slate-900 border-violet-300 dark:border-violet-400/40 hover:border-violet-400'
                   : locked
@@ -261,7 +261,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                 {item.price}
               </span>
             ) : selected ? (
-              <span className="absolute top-2 right-2 w-5 h-5 rounded-full bg-sky-500 text-white flex items-center justify-center">
+              <span className="absolute top-2 right-2 w-5 h-5 rounded-full bg-blue-600 text-white flex items-center justify-center">
                 <Check className="w-3 h-3" />
               </span>
             ) : item.price > 0 ? (
@@ -337,7 +337,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                   ? 'ring-4 ring-amber-400 shadow-amber-500/30'
                   : isLegendaryItem(ALL_AVATAR_ITEMS[draft.outfit]) || (draft.aura && draft.aura !== 'aura_none')
                     ? 'ring-4 ring-violet-400 shadow-violet-500/30'
-                    : 'ring-4 ring-sky-400/45 shadow-sky-500/15'
+                    : 'ring-4 ring-blue-400/45 shadow-blue-500/15'
               }`}
               alt="Aperçu de ton personnage animé"
             />
@@ -357,7 +357,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
               }}
               title="Look aléatoire"
               aria-label="Générer un look aléatoire"
-              className="absolute -bottom-1 -right-1 w-9 h-9 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-white/15 text-slate-700 dark:text-slate-200 hover:text-sky-500 flex items-center justify-center shadow-md cursor-pointer transition-transform active:scale-90"
+              className="absolute -bottom-1 -right-1 w-9 h-9 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-white/15 text-slate-700 dark:text-slate-200 hover:text-blue-600 flex items-center justify-center shadow-md cursor-pointer transition-transform active:scale-90"
             >
               <Shuffle className="w-4 h-4" />
             </button>
@@ -370,7 +370,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
               onClick={() => handleSwitchGender('male')}
               className={`px-4 py-1.5 rounded-lg text-xs font-black transition-all cursor-pointer ${
                 draft.gender === 'male'
-                  ? 'bg-sky-500 text-white shadow-sm'
+                  ? 'bg-blue-600 text-white shadow-sm'
                   : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
               }`}
             >
@@ -381,7 +381,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
               onClick={() => handleSwitchGender('female')}
               className={`px-4 py-1.5 rounded-lg text-xs font-black transition-all cursor-pointer ${
                 draft.gender === 'female'
-                  ? 'bg-sky-500 text-white shadow-sm'
+                  ? 'bg-blue-600 text-white shadow-sm'
                   : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
               }`}
             >
@@ -406,7 +406,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                 onClick={() => setTab(t.id)}
                 className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold cursor-pointer transition-all whitespace-nowrap ${
                   active
-                    ? 'bg-sky-500 text-white shadow-sm'
+                    ? 'bg-blue-600 text-white shadow-sm'
                     : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-white/[0.06]'
                 }`}
               >
@@ -438,7 +438,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                         onClick={() => { soundFX.playCheckmarkPop(); setDraft((p) => ({ ...p, skinColor: tone.value })); }}
                         className={`p-2.5 rounded-2xl border-2 flex flex-col items-center gap-1.5 cursor-pointer transition-all ${
                           selected
-                            ? 'bg-sky-50 border-sky-400 dark:bg-sky-500/15 dark:border-sky-400'
+                            ? 'bg-blue-50 border-blue-400 dark:bg-blue-500/15 dark:border-blue-400'
                             : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/[0.08]'
                         }`}
                       >
@@ -470,7 +470,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                         aria-label={`Fond ${bg.label}`}
                         title={bg.label}
                         className={`w-10 h-10 rounded-full cursor-pointer transition-transform active:scale-90 ${
-                          selected ? 'ring-3 ring-sky-400 ring-offset-2 ring-offset-slate-50 dark:ring-offset-[#070B13] scale-105' : 'border border-white/20'
+                          selected ? 'ring-3 ring-blue-400 ring-offset-2 ring-offset-slate-50 dark:ring-offset-[#070B13] scale-105' : 'border border-white/20'
                         }`}
                         style={{ background: bg.value }}
                       />
@@ -500,7 +500,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                       onClick={() => { soundFX.playCheckmarkPop(); setDraft((p) => ({ ...p, hairColor: hc.value })); }}
                       className={`p-3 rounded-2xl border-2 flex flex-col items-center gap-2 cursor-pointer transition-all ${
                         selected
-                          ? 'bg-sky-50 border-sky-400 dark:bg-sky-500/15 dark:border-sky-400 shadow-sm'
+                          ? 'bg-blue-50 border-blue-400 dark:bg-blue-500/15 dark:border-blue-400 shadow-sm'
                           : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/20'
                       }`}
                     >
@@ -537,7 +537,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                         onClick={() => { soundFX.playCheckmarkPop(); setDraft((p) => ({ ...p, eyeColor: ec.value })); }}
                         className={`p-2 rounded-2xl border-2 flex flex-col items-center gap-1.5 cursor-pointer transition-all ${
                           selected
-                            ? 'bg-sky-50 border-sky-400 dark:bg-sky-500/15 dark:border-sky-400'
+                            ? 'bg-blue-50 border-blue-400 dark:bg-blue-500/15 dark:border-blue-400'
                             : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/[0.08]'
                         }`}
                       >
@@ -653,7 +653,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                 ? 'bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-500 text-slate-950 shadow-amber-500/30'
                 : lockedSelectedItem
                   ? 'bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 shadow-amber-500/25'
-                  : 'bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white shadow-sky-500/25'
+                  : 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-500/25'
             }`}
           >
             {previewingLockedPro ? (
@@ -759,7 +759,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
                         onClose();
                         onOpenQuests();
                       }}
-                      className="flex-1 h-11 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-black cursor-pointer"
+                      className="flex-1 h-11 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-black cursor-pointer"
                     >
                       Voir mes quêtes
                     </button>

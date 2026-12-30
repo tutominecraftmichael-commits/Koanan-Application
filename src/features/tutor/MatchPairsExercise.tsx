@@ -151,8 +151,8 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onC
     const isWrong = wrong && (side === 'l' ? wrong.l === pair : wrong.r === pair);
     if (isWrong) return 'cq-match-shake bg-orange-50 dark:bg-orange-400/[0.14] border-orange-400 shadow-[0_3px_0_#C2410C] text-slate-900 dark:text-white';
     if (isMatched) return 'bg-emerald-50 dark:bg-emerald-400/[0.12] border-emerald-500 dark:border-emerald-400 shadow-[0_3px_0_#047857] text-emerald-900 dark:text-emerald-100';
-    if (isPicked) return 'bg-sky-50 dark:bg-sky-400/[0.14] border-sky-400 shadow-[0_3px_0_#0369A1] text-slate-900 dark:text-white -translate-y-[1px]';
-    return 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10 shadow-[0_3px_0_rgba(15,23,42,0.08)] dark:shadow-[0_3px_0_rgba(255,255,255,0.06)] text-slate-900 dark:text-white hover:border-sky-300 dark:hover:border-sky-400/60';
+    if (isPicked) return 'bg-blue-50 dark:bg-blue-400/[0.14] border-blue-400 shadow-[0_3px_0_#1D4ED8] text-slate-900 dark:text-white -translate-y-[1px]';
+    return 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10 shadow-[0_3px_0_rgba(15,23,42,0.08)] dark:shadow-[0_3px_0_rgba(255,255,255,0.06)] text-slate-900 dark:text-white hover:border-blue-300 dark:hover:border-blue-400/60';
   };
 
   const tile = (side: 'l' | 'r', pair: number, slot: number) => (

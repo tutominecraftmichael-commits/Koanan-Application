@@ -15,7 +15,7 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
           'bg-white border border-slate-200 shadow-sm dark:bg-[#0e1626] dark:border-slate-800 rounded-2xl p-6 transition-all duration-300 relative overflow-hidden text-slate-900 dark:text-slate-100',
           hoverEffect && 'hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-0.5',
           glow === 'indigo' && 'border-blue-500/30 shadow-md shadow-blue-950/20',
-          glow === 'cyan' && 'border-sky-500/30 shadow-md shadow-sky-950/20',
+          glow === 'cyan' && 'border-blue-500/30 shadow-md shadow-blue-950/20',
           className
         )}
         {...props}

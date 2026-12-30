@@ -11,7 +11,7 @@ export const ChaptersInProgressNote: React.FC<{ className?: string }> = ({ class
     role="note"
     className={`flex items-start gap-2.5 px-3 py-2.5 rounded-xl border border-dashed border-slate-300 bg-slate-50 text-slate-600 dark:border-slate-700 dark:bg-slate-800/40 dark:text-slate-300 select-none ${className}`}
   >
-    <RefreshCw className="w-4 h-4 mt-0.5 shrink-0 text-sky-600 dark:text-sky-400" aria-hidden="true" />
+    <RefreshCw className="w-4 h-4 mt-0.5 shrink-0 text-blue-600 dark:text-blue-400" aria-hidden="true" />
     <p className="text-[11px] sm:text-xs leading-relaxed">{CHAPTERS_IN_PROGRESS_MESSAGE}</p>
   </div>
 );

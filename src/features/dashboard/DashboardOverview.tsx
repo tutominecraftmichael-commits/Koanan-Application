@@ -198,7 +198,7 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
             </p>
           </div>
 
-          <ProfilePhoto name={studentName} src={photo} size={58} className="ring-2 ring-sky-400/60" />
+          <ProfilePhoto name={studentName} src={photo} size={58} className="ring-2 ring-blue-400/60" />
         </div>
 
         {isCycleCompletedToday ? (
@@ -226,7 +226,7 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
             <div className="flex items-start justify-between gap-3">
               <div className="space-y-1.5 min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-1.5">
-                  <span className="text-[10.5px] font-bold uppercase tracking-[0.22em] text-sky-700 dark:text-sky-300">
+                  <span className="text-[10.5px] font-bold uppercase tracking-[0.22em] text-blue-700 dark:text-blue-300">
                     {nextStudySession.isRescheduledToday ? 'Rattrapage' : 'Prochaine séance'} · {nextStudySession.startTime}
                   </span>
                   {nextStudySession.isExamPrep && (
@@ -267,7 +267,7 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
               </span>
             </div>
             <div className="h-2 rounded-full bg-slate-200 dark:bg-white/[0.08] overflow-hidden" role="progressbar" aria-label="Séances du jour" aria-valuemin={0} aria-valuemax={allTodaysStudySessions.length} aria-valuenow={completedToday}>
-              <div className="h-full rounded-full bg-sky-500 dark:bg-sky-400 transition-all" style={{ width: `${allTodaysStudySessions.length ? Math.round((completedToday / allTodaysStudySessions.length) * 100) : 0}%` }} />
+              <div className="h-full rounded-full bg-blue-600 dark:bg-blue-500 transition-all" style={{ width: `${allTodaysStudySessions.length ? Math.round((completedToday / allTodaysStudySessions.length) * 100) : 0}%` }} />
             </div>
             <StartSessionButton
               key={nextStudySession.id}

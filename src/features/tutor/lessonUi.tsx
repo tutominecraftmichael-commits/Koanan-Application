@@ -154,7 +154,7 @@ export const LessonStreakLine: React.FC<{ uid: string }> = ({ uid }) => {
   const candle = useCandle(uid);
   if (!candle.litToday) return null;
   return (
-    <p className="text-center text-[14px] font-bold text-sky-700 dark:text-sky-300">
+    <p className="text-center text-[14px] font-bold text-blue-700 dark:text-blue-300">
       Bougie allumée{candle.streak > 1 ? ` · ${candle.streak} jours d’affilée` : ' aujourd’hui'}
     </p>
   );

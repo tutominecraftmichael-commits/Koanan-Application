@@ -60,23 +60,23 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-slate-950/85 backdrop-blur-md animate-in fade-in duration-200">
       <div 
-        className="relative w-full max-w-lg rounded-3xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border-2 border-sky-400/50 shadow-2xl shadow-sky-950/60 overflow-hidden flex flex-col"
+        className="relative w-full max-w-lg rounded-3xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border-2 border-blue-400/50 shadow-2xl shadow-blue-950/60 overflow-hidden flex flex-col"
         role="dialog"
         aria-modal="true"
       >
         {/* Ambient Top Glow */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-28 bg-gradient-to-b from-sky-500/20 to-transparent pointer-events-none" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-28 bg-gradient-to-b from-blue-500/20 to-transparent pointer-events-none" />
 
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-5 border-b border-slate-800/80 relative z-10">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-sky-600 to-blue-500 text-white flex items-center justify-center shadow-lg shadow-sky-500/20 shrink-0">
+            <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-blue-600 to-blue-500 text-white flex items-center justify-center shadow-lg shadow-blue-500/20 shrink-0">
               <Calendar className="w-5 h-5" />
             </div>
             <div>
               <div className="flex items-center gap-1.5">
-                <span className="text-[10px] uppercase font-black tracking-wider text-sky-400">Rappels Automatiques Quotidiens</span>
-                <span className="text-[9px] font-black px-1.5 py-0.2 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/40">TOUS LES JOURS</span>
+                <span className="text-[10px] uppercase font-black tracking-wider text-blue-400">Rappels Automatiques Quotidiens</span>
+                <span className="text-[9px] font-black px-1.5 py-0.2 rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/40">TOUS LES JOURS</span>
               </div>
               <h3 className="text-base sm:text-lg font-black text-white leading-tight">
                 Google Agenda • Rappels Automatiques
@@ -97,7 +97,7 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
           
           {/* Automatic Pro Onboarding Banner */}
           {autoOpenedReason === 'pro_activated' && (
-            <div className="p-4 rounded-2xl bg-gradient-to-r from-emerald-950/80 via-slate-900 to-sky-950/80 border border-emerald-500/50 space-y-1.5 shadow-lg animate-in slide-in-from-top-2 duration-300">
+            <div className="p-4 rounded-2xl bg-gradient-to-r from-emerald-950/80 via-slate-900 to-blue-950/80 border border-emerald-500/50 space-y-1.5 shadow-lg animate-in slide-in-from-top-2 duration-300">
               <div className="text-emerald-300 font-extrabold text-xs uppercase tracking-wide">
                 Modèle KONAN PRO Activé : Synchronisation Quotidienne Déclenchée !
               </div>
@@ -109,8 +109,8 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
 
           {/* Automatic Schedule Applied Banner */}
           {autoOpenedReason === 'plan_applied' && (
-            <div className="p-4 rounded-2xl bg-gradient-to-r from-slate-950/80 via-slate-900 to-sky-950/80 border border-sky-400/50 space-y-1.5 shadow-lg animate-in slide-in-from-top-2 duration-300">
-              <div className="text-sky-300 font-extrabold text-xs uppercase tracking-wide">
+            <div className="p-4 rounded-2xl bg-gradient-to-r from-slate-950/80 via-slate-900 to-blue-950/80 border border-blue-400/50 space-y-1.5 shadow-lg animate-in slide-in-from-top-2 duration-300">
+              <div className="text-blue-300 font-extrabold text-xs uppercase tracking-wide">
                 Nouvel Emploi du Temps : Synchronisation Quotidienne Déclenchée !
               </div>
               <p className="text-slate-200 text-xs leading-relaxed">
@@ -120,12 +120,12 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
           )}
 
           {/* Main Hero Card */}
-          <div className="p-4 rounded-2xl bg-sky-950/40 border border-sky-500/30 space-y-2">
+          <div className="p-4 rounded-2xl bg-blue-950/40 border border-blue-500/30 space-y-2">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-sky-300 font-bold text-xs uppercase tracking-wide">
+              <span className="text-blue-300 font-bold text-xs uppercase tracking-wide">
                 Rappels automatiques avant chaque session • Tous les jours
               </span>
-              <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30 shrink-0">
+              <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 border border-blue-500/30 shrink-0">
                 Répétition active
               </span>
             </div>
@@ -139,13 +139,13 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
             <div className="space-y-1.5">
               <div className="flex items-center justify-between text-[11px] font-bold text-slate-400 uppercase tracking-wider">
                 <span>Couverture des jours de la semaine :</span>
-                <span className="text-cyan-400 font-mono">{sessions.length} séances au total</span>
+                <span className="text-blue-400 font-mono">{sessions.length} séances au total</span>
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
                 {daysBreakdown.map(d => (
                   <div key={d.id} className="p-2 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center justify-between gap-1 text-[11px]">
                     <span className="font-bold text-white">{d.label}</span>
-                    <span className="text-[10px] font-mono px-1.5 py-0.2 rounded bg-sky-400/20 text-sky-300 font-semibold flex items-center gap-0.5">
+                    <span className="text-[10px] font-mono px-1.5 py-0.2 rounded bg-blue-400/20 text-blue-300 font-semibold flex items-center gap-0.5">
                       <Bell className="w-2.5 h-2.5 text-amber-400" />
                       <span>{d.count} répétés</span>
                     </span>
@@ -186,11 +186,11 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
             <div className="space-y-3 pt-1">
               
               {/* Option 1: Full Calendar Download (.ics) with All Days */}
-              <div className="p-4 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-sky-500/40 transition-all space-y-3 shadow-md">
+              <div className="p-4 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-blue-500/40 transition-all space-y-3 shadow-md">
                 <div className="flex items-start justify-between gap-2">
                   <div className="space-y-1">
                     <div className="flex items-center gap-2">
-                      <Download className="w-4 h-4 text-sky-400" />
+                      <Download className="w-4 h-4 text-blue-400" />
                       <h4 className="text-xs sm:text-sm font-bold text-white">
                         1. Fichier de Calendrier Universel (Tous les Jours)
                       </h4>
@@ -218,9 +218,9 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
                   <Button
                     variant="secondary"
                     size="sm"
-                    leftIcon={<ExternalLink className="w-3.5 h-3.5 text-sky-300" />}
+                    leftIcon={<ExternalLink className="w-3.5 h-3.5 text-blue-300" />}
                     onClick={handleOpenGoogleCalendarImport}
-                    className="w-full text-xs font-bold py-2.5 cursor-pointer text-sky-300 border-sky-500/30 hover:text-white"
+                    className="w-full text-xs font-bold py-2.5 cursor-pointer text-blue-300 border-blue-500/30 hover:text-white"
                     title="Ouvre la page d'importation directe de Google Agenda"
                   >
                     Importer dans Google Agenda
@@ -230,15 +230,15 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
 
               {/* Option 2: 1-Click Next Session on Google Calendar Web */}
               {nextSession && nextSubject && (
-                <div className="p-3.5 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-sky-400/40 transition-all space-y-2 shadow-sm">
+                <div className="p-3.5 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-blue-400/40 transition-all space-y-2 shadow-sm">
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
-                      <ExternalLink className="w-3.5 h-3.5 text-sky-700 dark:text-sky-300" />
+                      <ExternalLink className="w-3.5 h-3.5 text-blue-700 dark:text-blue-300" />
                       <h4 className="text-xs font-bold text-white">
                         2. Ajouter la prochaine séance en 1 clic
                       </h4>
                     </div>
-                    <span className="text-[10px] font-mono text-cyan-300">{nextSession.startTime}</span>
+                    <span className="text-[10px] font-mono text-blue-300">{nextSession.startTime}</span>
                   </div>
                   <p className="text-[11px] text-slate-400">
                     Prochaine révision : <strong className="text-white">{nextSubject.name}</strong> avec synchronisation automatique.
@@ -246,9 +246,9 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
                   <Button
                     variant="secondary"
                     size="sm"
-                    leftIcon={<ExternalLink className="w-3.5 h-3.5 text-sky-300" />}
+                    leftIcon={<ExternalLink className="w-3.5 h-3.5 text-blue-300" />}
                     onClick={handleOpenNextInGoogleCalendar}
-                    className="w-full text-xs font-semibold py-2 cursor-pointer border-sky-400/30 text-sky-200 hover:text-white"
+                    className="w-full text-xs font-semibold py-2 cursor-pointer border-blue-400/30 text-blue-200 hover:text-white"
                   >
                     Ouvrir la séance sur Google Agenda Web
                   </Button>
@@ -262,7 +262,7 @@ export const GoogleCalendarSyncModal: React.FC<GoogleCalendarSyncModalProps> = (
                   <span>Activation instantanée sur smartphone (Android / iPhone) :</span>
                 </div>
                 <ol className="list-decimal list-inside space-y-1 pl-1 text-slate-300">
-                  <li>Ouvrez le fichier <code className="text-sky-300 font-mono">.ics</code> téléchargé sur votre téléphone.</li>
+                  <li>Ouvrez le fichier <code className="text-blue-300 font-mono">.ics</code> téléchargé sur votre téléphone.</li>
                   <li>Sélectionnez <strong>"Ajouter à Google Agenda"</strong> ou <strong>"Ajouter à Calendrier"</strong>.</li>
                   <li>Tous les créneaux de tous les jours s'enregistrent en un instant avec notifications de rappel !</li>
                 </ol>

@@ -39,7 +39,7 @@ export default function LessonExplainer({
   if (!def) {
     return (
       <div className="keep-dark fixed inset-0 z-[80] flex items-center justify-center bg-[#050B1A]">
-        <div className="h-10 w-10 animate-spin rounded-full border-4 border-sky-400/30 border-t-sky-400" aria-label="Chargement de l’explication" />
+        <div className="h-10 w-10 animate-spin rounded-full border-4 border-blue-400/30 border-t-blue-400" aria-label="Chargement de l’explication" />
       </div>
     );
   }

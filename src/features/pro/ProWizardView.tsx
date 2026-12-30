@@ -86,17 +86,17 @@ function getStrategyTheme(id: StudyPacing) {
       return {
         accent: 'purple',
         badgeBg: 'bg-purple-500/15 border-purple-500/40 text-purple-700 dark:text-purple-300',
-        activeGlow: 'from-purple-500/15 via-sky-400/10 to-transparent border-purple-500 ring-2 ring-purple-500/30 shadow-lg shadow-purple-500/15',
+        activeGlow: 'from-purple-500/15 via-blue-400/10 to-transparent border-purple-500 ring-2 ring-purple-500/30 shadow-lg shadow-purple-500/15',
         checkBg: 'bg-purple-600 text-white',
         borderAccent: 'border-purple-500/50',
       };
     case 'time_blocking':
       return {
         accent: 'indigo',
-        badgeBg: 'bg-sky-400/15 border-sky-400/40 text-sky-800 dark:text-sky-300',
-        activeGlow: 'from-sky-400/15 via-cyan-500/10 to-transparent border-sky-400 ring-2 ring-sky-400/30 shadow-lg shadow-sky-400/15',
-        checkBg: 'bg-sky-400 text-slate-950',
-        borderAccent: 'border-sky-400/50',
+        badgeBg: 'bg-blue-400/15 border-blue-400/40 text-blue-800 dark:text-blue-300',
+        activeGlow: 'from-blue-400/15 via-blue-500/10 to-transparent border-blue-400 ring-2 ring-blue-400/30 shadow-lg shadow-blue-400/15',
+        checkBg: 'bg-blue-600 text-white',
+        borderAccent: 'border-blue-400/50',
       };
     case 'pomodoro':
       return {
@@ -109,10 +109,10 @@ function getStrategyTheme(id: StudyPacing) {
     case 'active_recall_spaced':
       return {
         accent: 'cyan',
-        badgeBg: 'bg-cyan-500/15 border-cyan-500/40 text-cyan-700 dark:text-cyan-300',
-        activeGlow: 'from-cyan-500/15 via-blue-500/10 to-transparent border-cyan-500 ring-2 ring-cyan-500/30 shadow-lg shadow-cyan-500/15',
-        checkBg: 'bg-cyan-600 text-white',
-        borderAccent: 'border-cyan-500/50',
+        badgeBg: 'bg-blue-500/15 border-blue-500/40 text-blue-700 dark:text-blue-300',
+        activeGlow: 'from-blue-500/15 via-blue-500/10 to-transparent border-blue-500 ring-2 ring-blue-500/30 shadow-lg shadow-blue-500/15',
+        checkBg: 'bg-blue-600 text-white',
+        borderAccent: 'border-blue-500/50',
       };
     case 'two_minutes_rule':
     default:
@@ -510,13 +510,13 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
         {/* =========================================================================
             BULLE INTERACTIVE KONAN (MOT PAR MOT, SANS "GUIDE PAS-À-PAS")
             ========================================================================= */}
-        <div className="flex items-center gap-3.5 sm:gap-4 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-slate-900/90 border-2 border-sky-400/30 dark:border-sky-400/40 shadow-md shadow-sky-400/5">
+        <div className="flex items-center gap-3.5 sm:gap-4 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-slate-900/90 border-2 border-blue-400/30 dark:border-blue-400/40 shadow-md shadow-blue-400/5">
           <div className="shrink-0">
             <KonanCube size={52} showStars={false} glow={true} />
           </div>
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-[10px] font-black uppercase tracking-widest px-2 py-0.5 rounded-full bg-sky-400/15 text-sky-700 dark:text-sky-400 border border-sky-400/30">
+              <span className="text-[10px] font-black uppercase tracking-widest px-2 py-0.5 rounded-full bg-blue-400/15 text-blue-700 dark:text-blue-400 border border-blue-400/30">
                 Konan
               </span>
               <span className="text-[11px] font-bold text-slate-400 dark:text-slate-500">
@@ -597,17 +597,17 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
         {currentStep === 1 && (
           <div className="space-y-6 animate-in fade-in duration-200">
             {/* Banner Recommandation Pédagogique - Épuré, Lumineux & Sans Répétition */}
-            <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-sky-400/10 via-purple-500/5 to-slate-900/5 dark:to-transparent border border-sky-400/30 dark:border-sky-400/40 shadow-sm space-y-3.5">
+            <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-blue-400/10 via-purple-500/5 to-slate-900/5 dark:to-transparent border border-blue-400/30 dark:border-blue-400/40 shadow-sm space-y-3.5">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <span className="text-[10px] font-black uppercase tracking-wider text-sky-700 dark:text-sky-400 flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-400/10 border border-sky-400/20 w-fit">
-                  <BookOpen className="w-3.5 h-3.5 text-sky-700 dark:text-sky-300" />
+                <span className="text-[10px] font-black uppercase tracking-wider text-blue-700 dark:text-blue-400 flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-blue-400/10 border border-blue-400/20 w-fit">
+                  <BookOpen className="w-3.5 h-3.5 text-blue-700 dark:text-blue-300" />
                   Recommandation de Konan
                 </span>
 
                 <button
                   type="button"
                   onClick={handleApplyAiRecommendation}
-                  className="px-4 py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 font-extrabold text-xs transition-all shadow-[0_4px_0_0_#0369A1] active:translate-y-0.5 active:shadow-[0_2px_0_0_#0369A1] cursor-pointer shrink-0 inline-flex items-center justify-center gap-2"
+                  className="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs transition-all shadow-[0_4px_0_0_#1D4ED8] active:translate-y-0.5 active:shadow-[0_2px_0_0_#1D4ED8] cursor-pointer shrink-0 inline-flex items-center justify-center gap-2"
                 >
                   <Check className="w-4 h-4 stroke-[2.5]" />
                   <span>✓ Appliquer le conseil</span>
@@ -623,7 +623,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
                   {aiRecommendation.recommendedIds.map(id => (
                     <span
                       key={id}
-                      className="text-xs font-bold px-3 py-1 rounded-lg bg-sky-100 text-sky-800 dark:bg-sky-400/20 dark:text-cyan-300 border border-sky-300/60 dark:border-sky-400/40 shadow-xs flex items-center gap-1.5"
+                      className="text-xs font-bold px-3 py-1 rounded-lg bg-blue-100 text-blue-800 dark:bg-blue-400/20 dark:text-blue-300 border border-blue-300/60 dark:border-blue-400/40 shadow-xs flex items-center gap-1.5"
                     >
                       <span className="text-amber-400">★</span>
                       <span>{getPacingStrategy(id).title}</span>
@@ -752,7 +752,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
         {currentStep === 2 && (
           <div className="space-y-6 animate-in fade-in duration-200">
             {/* Bannière Aucune matière n'est supprimée */}
-            <div className="p-3 rounded-xl bg-gradient-to-r from-emerald-500/10 via-cyan-500/5 to-transparent border border-emerald-500/30 dark:border-emerald-500/40 shadow-xs flex items-start gap-3 text-xs">
+            <div className="p-3 rounded-xl bg-gradient-to-r from-emerald-500/10 via-blue-500/5 to-transparent border border-emerald-500/30 dark:border-emerald-500/40 shadow-xs flex items-start gap-3 text-xs">
               <div className="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
                 <ShieldCheck className="w-4 h-4" />
               </div>
@@ -1176,7 +1176,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
               <div className="space-y-4 animate-in fade-in slide-in-from-bottom-2 duration-300">
                 {/* Cartes de statistiques clés */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                  <div className="p-3 rounded-2xl bg-sky-400/10 border border-sky-400/30 text-sky-800 dark:text-sky-300">
+                  <div className="p-3 rounded-2xl bg-blue-400/10 border border-blue-400/30 text-blue-800 dark:text-blue-300">
                     <span className="text-[10px] font-bold uppercase tracking-wider block">Séances</span>
                     <span className="text-base sm:text-lg font-black">{reorganizedSessions.length} sessions</span>
                   </div>

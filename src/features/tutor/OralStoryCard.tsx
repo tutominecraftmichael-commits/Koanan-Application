@@ -302,7 +302,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
             <VisualSchemaRenderer schema={currentBeat.visualSchema} />
           </div>
         ) : (
-          <div className="px-4 py-4 bg-gradient-to-br from-slate-900 via-slate-900 to-sky-950 text-white flex items-center justify-between gap-3 konan-scene-enter">
+          <div className="px-4 py-4 bg-gradient-to-br from-slate-900 via-slate-900 to-blue-950 text-white flex items-center justify-between gap-3 konan-scene-enter">
             <div className="flex items-center gap-3 min-w-0">
               <div className="shrink-0">
                 <KonanMascot pose={isSpeaking ? 'wave' : 'notes'} size={52} />
@@ -342,7 +342,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
                     className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer ${
                       isSpeaking || isPreparingVoice
                         ? 'bg-amber-100 text-amber-900 dark:bg-amber-400/20 dark:text-amber-200 border border-amber-300 dark:border-amber-400/40'
-                        : 'bg-sky-600 hover:bg-sky-700 text-white shadow-xs'
+                        : 'bg-blue-600 hover:bg-blue-700 text-white shadow-xs'
                     }`}
                   >
                     {isPreparingVoice ? (
@@ -398,7 +398,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
                       aria-label={`Aller à la scène ${i + 1}`}
                       className={`h-2 rounded-full transition-all cursor-pointer ${
                         i === beatIndex
-                          ? 'w-5 bg-sky-600 dark:bg-sky-400'
+                          ? 'w-5 bg-blue-600 dark:bg-blue-500'
                           : 'w-2 bg-slate-300 dark:bg-slate-600 hover:bg-slate-400'
                       }`}
                     />
@@ -425,11 +425,11 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
             </div>
 
             {(isLastBeat || heardCompleted) && (
-              <div className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-sky-50/90 dark:bg-sky-950/35 border border-sky-200 dark:border-sky-400/25 konan-scene-enter">
+              <div className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-blue-50/90 dark:bg-blue-950/35 border border-blue-200 dark:border-blue-400/25 konan-scene-enter">
                 <div className="shrink-0">
                   <KonanMascot pose={heardCompleted ? 'jump' : 'notes'} size={40} />
                 </div>
-                <p className="text-xs font-semibold text-sky-950 dark:text-sky-100 leading-snug">
+                <p className="text-xs font-semibold text-blue-950 dark:text-blue-100 leading-snug">
                   {story.konanPrompt}
                 </p>
               </div>
@@ -441,7 +441,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
             <button
               type="button"
               onClick={() => { try { soundFX.playClick(); } catch { /* noop */ } goToBeat(beatIndex + 1); }}
-              className="w-full py-3.5 px-5 rounded-2xl font-black text-sm tracking-wide uppercase flex items-center justify-center gap-2 transition cursor-pointer bg-sky-600 hover:bg-sky-700 text-white shadow-[0_3px_0_#075985]"
+              className="w-full py-3.5 px-5 rounded-2xl font-black text-sm tracking-wide uppercase flex items-center justify-center gap-2 transition cursor-pointer bg-blue-600 hover:bg-blue-700 text-white shadow-[0_3px_0_#1D4ED8]"
             >
               <span>Suivant</span>
               <ArrowRight className="w-4 h-4" />
@@ -458,7 +458,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
               className={`w-full py-3.5 px-5 rounded-2xl font-black text-sm tracking-wide uppercase flex items-center justify-center gap-2 transition cursor-pointer ${
                 isLastBeat || heardCompleted
                   ? 'bg-emerald-500 hover:bg-emerald-600 text-white shadow-[0_3px_0_#047857]'
-                  : 'border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 hover:border-sky-400'
+                  : 'border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 hover:border-blue-400'
               }`}
             >
               <span>{finishLabel}</span>

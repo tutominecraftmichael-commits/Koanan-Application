@@ -26,9 +26,9 @@ export const ExtractionReviewBar: React.FC<ExtractionReviewBarProps> = ({ result
   return (
     <div className="space-y-2.5">
       {classes.length > 1 && (
-        <div className="rounded-2xl border border-sky-200 bg-sky-50 p-3.5 dark:border-sky-400/30 dark:bg-sky-400/10">
-          <p className="flex items-center gap-2 text-xs font-bold text-sky-900 dark:text-sky-200">
-            <Users className="h-4 w-4 shrink-0 text-sky-700 dark:text-sky-300" />
+        <div className="rounded-2xl border border-blue-200 bg-blue-50 p-3.5 dark:border-blue-400/30 dark:bg-blue-400/10">
+          <p className="flex items-center gap-2 text-xs font-bold text-blue-900 dark:text-blue-200">
+            <Users className="h-4 w-4 shrink-0 text-blue-700 dark:text-blue-300" />
             Ce document contient {classes.length} classes. Laquelle est la tienne ?
           </p>
           <div className="mt-2.5 flex flex-wrap gap-2">
@@ -42,12 +42,12 @@ export const ExtractionReviewBar: React.FC<ExtractionReviewBarProps> = ({ result
                   aria-pressed={selected}
                   className={`cursor-pointer rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
                     selected
-                      ? 'border-sky-400 bg-sky-400 text-slate-950 dark:border-sky-400 dark:bg-sky-400'
-                      : 'border-sky-200 bg-white text-sky-900 hover:border-sky-400 dark:border-sky-400/30 dark:bg-slate-900/60 dark:text-sky-200 dark:hover:border-sky-400'
+                      ? 'border-blue-400 bg-blue-600 text-white dark:border-blue-400 dark:bg-blue-500'
+                      : 'border-blue-200 bg-white text-blue-900 hover:border-blue-400 dark:border-blue-400/30 dark:bg-slate-900/60 dark:text-blue-200 dark:hover:border-blue-400'
                   }`}
                 >
                   {c.name}
-                  <span className={`ml-1.5 font-normal ${selected ? 'text-sky-100' : 'text-slate-500 dark:text-slate-400'}`}>
+                  <span className={`ml-1.5 font-normal ${selected ? 'text-blue-100' : 'text-slate-500 dark:text-slate-400'}`}>
                     {c.slotCount} cours · {c.subjectCount} matières
                   </span>
                 </button>

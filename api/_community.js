@@ -18,7 +18,7 @@
  */
 import { FieldPath, FieldValue } from 'firebase-admin/firestore';
 import { leagueCol } from './_leagueRules.js';
-import { firstNameOf } from './_feed.js';
+import { firstNameOf } from './_nameRules.js';
 import { approvedAvatar } from './_photoModeration.js';
 import { COMMUNITY_LIMITS as L, COMMUNITY_REACTIONS, checkCommunityText, classKey, cleanQuestionSnapshot, sharedQuestionProblem } from './_communityRules.js';
 import { safeClassLabel } from './_classLabels.js';

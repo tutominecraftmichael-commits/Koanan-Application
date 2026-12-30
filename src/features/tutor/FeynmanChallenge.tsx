@@ -283,7 +283,7 @@ export const FeynmanChallenge: React.FC<Props> = ({ notion, reference, classe, m
                 {ok ? <Check className="w-3.5 h-3.5" /> : <X className="w-3.5 h-3.5" />} {label}
               </span>
             ))}
-            <span className="px-3 py-1 rounded-full text-xs font-black bg-sky-100 text-sky-900 dark:bg-sky-400/20 dark:text-sky-300">{verdict.note}/10</span>
+            <span className="px-3 py-1 rounded-full text-xs font-black bg-blue-100 text-blue-900 dark:bg-blue-400/20 dark:text-blue-300">{verdict.note}/10</span>
           </div>
           <div className="flex items-end gap-2">
             <KonanPlush variant="body" size={90} mood={plushMood} />
@@ -318,8 +318,8 @@ export const FeynmanChallenge: React.FC<Props> = ({ notion, reference, classe, m
 
           {/* Explication modèle, à comparer avec la sienne (cachée d'abord : l'élève réessaie seul s'il veut) */}
           {verdict.modele && (
-            <div className="rounded-2xl border border-sky-200 dark:border-sky-500/30 overflow-hidden">
-              <button type="button" onClick={() => setShowModele((v) => !v)} className="w-full flex items-center justify-between gap-2 px-3 py-2.5 bg-sky-50 dark:bg-sky-500/10 text-sm font-extrabold text-sky-900 dark:text-sky-100 cursor-pointer">
+            <div className="rounded-2xl border border-blue-200 dark:border-blue-500/30 overflow-hidden">
+              <button type="button" onClick={() => setShowModele((v) => !v)} className="w-full flex items-center justify-between gap-2 px-3 py-2.5 bg-blue-50 dark:bg-blue-500/10 text-sm font-extrabold text-blue-900 dark:text-blue-100 cursor-pointer">
                 Voir comment KONE l’expliquerait
                 {showModele ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
               </button>
@@ -341,7 +341,7 @@ export const FeynmanChallenge: React.FC<Props> = ({ notion, reference, classe, m
                   verdict.manquants?.length ? `Idées manquantes : ${verdict.manquants.join(' ; ')}` : '',
                 ].filter(Boolean).join('\n').slice(0, 1800),
               })}
-              className="w-full py-2.5 rounded-2xl border-2 border-sky-200 dark:border-sky-400/40 text-sky-800 dark:text-sky-200 text-sm font-extrabold flex items-center justify-center gap-2 hover:bg-sky-50 dark:hover:bg-sky-400/10 cursor-pointer"
+              className="w-full py-2.5 rounded-2xl border-2 border-blue-200 dark:border-blue-400/40 text-blue-800 dark:text-blue-200 text-sm font-extrabold flex items-center justify-center gap-2 hover:bg-blue-50 dark:hover:bg-blue-400/10 cursor-pointer"
             >
               <HelpCircle className="w-4 h-4" /> Je ne comprends pas cette notion
             </button>

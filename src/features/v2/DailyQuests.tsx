@@ -141,7 +141,7 @@ const QuestRow: React.FC<{ quest: QuestProgress; from?: number; animate?: boolea
         {(showReason || isHomework) && (
           <p className={`mt-0.5 text-[11.5px] font-bold ${isHomework ? 'text-orange-600 dark:text-orange-400' : 'text-slate-500 dark:text-slate-400'}`}>
             {reasonText(quest)}{isHomework && ` · ${quest.target} mini-leçons`}
-            {open && !quest.completed && <> · <button type="button" onClick={open} className="font-extrabold text-sky-700 dark:text-sky-300 cursor-pointer">{isHomework ? 'Réviser' : 'Commencer'} ›</button></>}
+            {open && !quest.completed && <> · <button type="button" onClick={open} className="font-extrabold text-blue-700 dark:text-blue-300 cursor-pointer">{isHomework ? 'Réviser' : 'Commencer'} ›</button></>}
           </p>
         )}
         <div className="mt-1.5 flex items-center gap-2">

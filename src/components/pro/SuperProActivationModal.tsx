@@ -47,8 +47,8 @@ export const SuperProActivationModal: React.FC<SuperProActivationModalProps> = (
         ? EXAM_PREP_PAUSED_MESSAGE
         : "Indique la date de ton devoir et ses chapitres : séries de 30 questions, sujets de 2 h au format officiel et correction de ta copie sur 20 (2nde A, 2nde C et Tle A pour l'instant).",
       tag: EXAM_PREP_PAUSED ? "Mise à jour" : "Nouveau",
-      color: "from-sky-500/20 to-blue-500/10 border-sky-500/30 text-sky-300",
-      badgeColor: "bg-sky-500/20 text-sky-300 border-sky-500/40",
+      color: "from-blue-500/20 to-blue-500/10 border-blue-500/30 text-blue-300",
+      badgeColor: "bg-blue-500/20 text-blue-300 border-blue-500/40",
     },
     {
       icon: Calendar,
@@ -63,7 +63,7 @@ export const SuperProActivationModal: React.FC<SuperProActivationModalProps> = (
       title: "Recommandations Intelligentes Konan",
       desc: "Analyse continue de votre emploi du temps et sélection de la meilleure méthode selon votre niveau de fatigue et vos heures de cours.",
       tag: "Guidage Personnalisé",
-      color: "from-purple-500/20 to-sky-400/10 border-purple-500/30 text-purple-300",
+      color: "from-purple-500/20 to-blue-400/10 border-purple-500/30 text-purple-300",
       badgeColor: "bg-purple-500/20 text-purple-300 border-purple-500/40",
     },
   ];

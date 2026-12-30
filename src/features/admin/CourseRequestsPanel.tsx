@@ -26,7 +26,7 @@ export const CourseRequestsPanel: React.FC = () => {
     <section className="p-5 rounded-3xl bg-[#0D1527] border border-slate-800/80 shadow-xl space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2.5">
-          <span className="w-9 h-9 rounded-xl bg-sky-500/20 text-sky-300 flex items-center justify-center"><BookOpen className="w-5 h-5" /></span>
+          <span className="w-9 h-9 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center"><BookOpen className="w-5 h-5" /></span>
           <div>
             <h2 className="text-sm sm:text-base font-black text-white">Cours demandés ({requests.length})</h2>
             <p className="text-[11px] text-slate-400">Élèves dont le pays ou la filière n’est pas encore dans KONAN.</p>

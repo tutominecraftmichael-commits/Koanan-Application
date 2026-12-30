@@ -82,7 +82,7 @@ function Rich({ text }: { text: string }) {
     <>
       {parts.map((p, i) =>
         i % 2 ? (
-          <strong key={i} className="font-bold text-blue-700 dark:text-sky-300">{p}</strong>
+          <strong key={i} className="font-bold text-blue-700 dark:text-blue-300">{p}</strong>
         ) : (
           <React.Fragment key={i}>{p}</React.Fragment>
         ),
