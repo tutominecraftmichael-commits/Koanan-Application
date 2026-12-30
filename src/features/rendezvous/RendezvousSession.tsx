@@ -34,7 +34,7 @@ import { CourseBoard } from './CourseBoard';
 import { Exercises } from './Exercises';
 import { HomeworkForm, type HomeworkDraft } from './HomeworkForm';
 import { exactName, schoolName } from './names';
-import { Paper, PaperFormula, Prose } from './Paper';
+import { Fluo, Paper, PaperFormula, Prose } from '../../components/notebook/Paper';
 import { Choice, PlacePicker, RdvScene, SubjectGrid, TextButton, type Phase } from './parts';
 import { chapterName, guessPlace, openChapters, openUpTo, type Place } from './place';
 
@@ -657,7 +657,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         >
           <Paper>
             {content && <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400"><MathRenderer text={chapterName({ title: content.chapter.title, number: content.number })} /></p>}
-            <h2 className="mt-1 font-display text-[20px] font-black leading-[1.3] text-slate-900 dark:text-white"><span className="rdv-fluo"><MathRenderer text={points.get(lesson.pointId)?.title || 'La leçon'} /></span></h2>
+            <h2 className="mt-1 font-display text-[20px] font-black leading-[1.3] text-slate-900 dark:text-white"><Fluo><MathRenderer text={points.get(lesson.pointId)?.title || 'La leçon'} /></Fluo></h2>
           </Paper>
         </RdvScene>,
       );
@@ -715,7 +715,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         {content && (
           <Paper>
             <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400"><MathRenderer text={chapterName({ title: content.chapter.title, number: content.number })} /></p>
-            <h2 className="mt-1 font-display text-[20px] font-black leading-[1.3] text-slate-900 dark:text-white"><span className="rdv-fluo"><MathRenderer text={content.point.title} /></span></h2>
+            <h2 className="mt-1 font-display text-[20px] font-black leading-[1.3] text-slate-900 dark:text-white"><Fluo><MathRenderer text={content.point.title} /></Fluo></h2>
           </Paper>
         )}
       </RdvScene>,
@@ -768,7 +768,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         const page = notebookPage(c.point);
         return (
           <Paper key={c.point.id}>
-            <h2 className="font-display text-[18px] font-black leading-[1.35] text-slate-900 dark:text-white"><span className="rdv-fluo"><MathRenderer text={page.title} /></span></h2>
+            <h2 className="font-display text-[18px] font-black leading-[1.35] text-slate-900 dark:text-white"><Fluo><MathRenderer text={page.title} /></Fluo></h2>
             <div className="mt-2.5 space-y-2 text-[16px] leading-[1.6] text-slate-900 dark:text-slate-100">
               {page.lines.map((l) => <p key={l}><Prose text={l} /></p>)}
             </div>

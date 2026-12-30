@@ -8,7 +8,7 @@ import { exerciseForReturn } from '../../lib/curriculum/optionShuffle';
 import type { CourseIdea } from '../../lib/curriculum/rendezvousCourse';
 import type { RdvQuestion } from '../../lib/curriculum/rendezvousQuestions';
 import { reportStudyAnswer, startStudyActivity } from '../../lib/studyChrono';
-import { Paper, PaperExtras, PaperText, PaperTitle, Prose } from './Paper';
+import { Paper, PaperExtras, PaperText, PaperTitle, Prose } from '../../components/notebook/Paper';
 import { RdvScene, type Phase } from './parts';
 
 const sfx = (fn: () => void) => { try { fn(); } catch { /* son indisponible */ } };

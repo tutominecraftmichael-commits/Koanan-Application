@@ -19,7 +19,7 @@ import { audioPath, loadTimings, playLine, preloadVoices, sceneLine, stopAudio, 
 import { ExplainerQuizCard } from './ExplainerQuizCard';
 import { Subtitles } from './Subtitles';
 import { PlayButton } from './PlayButton';
-import { KonanMascot } from '../../components/common/KonanMascot';
+import { Paper, PaperLabel } from '../../components/notebook/Paper';
 import { KonanCalculatorDrawer, shouldShowCalculator, type CalculatorQuestionContext } from '../../components/konan-calculator';
 import { soundFX } from '../../lib/audioEffects';
 import { COMBO_MIN, isComboCheer, LessonFxStyles, LessonProgressBar } from '../tutor/lessonFx';
@@ -496,8 +496,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
       {/* Avant de commencer (aperçu) : le titre, et le bouton qui lance le plein écran et le son */}
       {!started && (
         <div className="absolute inset-0 z-40 flex flex-col items-center justify-center bg-slate-950/60 px-6 text-center backdrop-blur-sm">
-          <KonanMascot pose="idle" size={88} still />
-          <h3 className="mt-4 text-2xl font-extrabold">{def.title}</h3>
+          <h3 className="text-2xl font-extrabold">{def.title}</h3>
           <p className="mt-1 text-base text-white/80">{def.question}</p>
           <div className="mt-8 w-full max-w-sm">
             <PlayButton onClick={start} />
@@ -514,17 +513,12 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
             className={`relative mx-auto max-h-[80%] w-full max-w-xl overflow-y-auto rounded-t-[28px] bg-white px-4 pb-[calc(env(safe-area-inset-bottom)_+_20px)] pt-4 text-slate-900 shadow-[0_-12px_40px_rgba(2,6,23,0.35)] dark:bg-[#111a2e] dark:text-white ${sheetLeaving ? 'explainer-sheet-out' : 'explainer-sheet-in'}`}
           >
             <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-slate-200 dark:bg-slate-700" />
-            <p className="mb-1.5 text-[11px] font-extrabold uppercase tracking-wide text-amber-600 dark:text-amber-400">
-              {isRetry ? 'Rattrapage · on reprend celle-là' : quiz.kind === 'match' ? 'Relie' : 'Petite question'}
-            </p>
-            <div className="mb-3 flex items-start gap-3">
-              <div className="shrink-0">
-                <KonanMascot pose={quizAnswered ? 'done' : 'notes'} size={40} still />
-              </div>
+            <Paper className="mb-3">
+              <PaperLabel warning={isRetry}>{isRetry ? 'Rattrapage · on reprend celle-là' : quiz.kind === 'match' ? 'Relie' : 'Petite question'}</PaperLabel>
               <p className="text-[16px] font-bold leading-relaxed text-slate-900 dark:text-white">
                 <Rich text={scene.text} />
               </p>
-            </div>
+            </Paper>
             <ExplainerQuizCard key={`${pos}-${playId}`} quiz={quiz} onAnswered={onAnswered} onMistake={onMatchMistake} reshuffle={isRetry} />
             {quizAnswered && (
               <div className="mt-4">

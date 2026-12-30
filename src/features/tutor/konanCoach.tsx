@@ -1,72 +1,59 @@
 /**
- * KONAN COACH : la mascotte intervient pendant le cours guidé, selon le comportement de l'élève.
+ * Petits messages pendant le cours guidé, selon le comportement de l'élève (sans mascotte depuis le
+ * 2026-12-30 : KONAN n'est plus que dans le rendez-vous).
  *
- *  - aucune réponse depuis 1 min 30 → triste : « Tu es encore là ? » + bouton « Je suis là ! »
- *  - toujours rien après 2 min      → triste, regarde sa montre
- *  - réponses au hasard (trop rapides et fausses) → surpris : « Doucement ! »
- *  - plusieurs erreurs en prenant le temps de réfléchir → encourageant
- *  - 5 bonnes réponses d'affilée    → saute de joie
- *  - l'élève revient dans l'appli   → content, le salue
+ *  - aucune réponse depuis 1 min 30 → « Tu es toujours là ? » + bouton « Je suis là ! »
+ *  - toujours rien après 2 min      → leçon en pause
+ *  - réponses au hasard (trop rapides et fausses) → « Doucement ! »
+ *  - plusieurs erreurs en prenant le temps de réfléchir → un encouragement
+ *  - l'élève revient dans l'appli   → « Te revoilà ! »
  *
  * Règles : jamais plus d'une intervention toutes les 2 minutes (sauf la suite « tu es encore là ? »),
  * des phrases qui changent à chaque fois, jamais de moquerie ni d'insulte.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
 
-export type CoachKind = 'idle' | 'idle_long' | 'random' | 'struggle' | 'streak' | 'back' | 'here';
+export type CoachKind = 'idle' | 'idle_long' | 'random' | 'struggle' | 'back' | 'here';
 
 export interface CoachMessage {
   kind: CoachKind;
-  pose: KonanMascotPose;
   text: string;
   action?: string;
 }
 
-// Fondateur 2026-12-26 : KONAN redevient chaleureux et joueur (fin de la règle « plus sérieux » du 12 décembre)
-const LINES: Record<CoachKind, { pose: KonanMascotPose; texts: string[]; action?: string }> = {
+const LINES: Record<CoachKind, { texts: string[]; action?: string }> = {
   idle: {
-    pose: 'sad',
     action: 'Je suis là !',
     texts: [
-      'Tu es toujours là ? Je garde ta place, le chrono est en pause.',
-      'Petite pause ? Ta leçon t’attend, on continue ensemble quand tu veux.',
+      'Tu es toujours là ? Ta place est gardée, le chrono est en pause.',
+      'Petite pause ? Ta leçon t’attend, reprends quand tu veux.',
     ],
   },
   idle_long: {
-    pose: 'sad_watch',
     action: 'On reprend !',
     texts: [
       'Leçon en pause. On reprend pile à cette question.',
-      'Je t’attends ici, ta place est gardée.',
+      'Ta place est gardée : tu reprendras à cette question.',
     ],
   },
   random: {
-    pose: 'whoa',
     texts: [
       'Doucement ! Lis la question jusqu’au bout, tu vas trouver.',
       'Pas si vite : une réponse réfléchie, c’est moins d’erreurs et plus d’XP.',
     ],
   },
   struggle: {
-    pose: 'encourage',
     texts: [
       'Cette notion est coriace. Relis l’explication : tu vas l’avoir !',
       'Pas grave, tout le monde bloque parfois. Relis la fiche et réessaie.',
     ],
   },
-  streak: {
-    pose: 'jump',
-    texts: ['Quelle série !'],
-  },
   back: {
-    pose: 'wave',
     texts: [
       'Te revoilà ! On reprend là où tu t’étais arrêté.',
     ],
   },
   here: {
-    pose: 'jump',
     texts: ['C’est reparti !'],
   },
 };
@@ -75,7 +62,7 @@ const pickLine = (kind: CoachKind, last: React.MutableRefObject<Record<string, n
   let i = Math.floor(Math.random() * def.texts.length);
   if (def.texts.length > 1 && i === last.current[kind]) i = (i + 1) % def.texts.length;
   last.current[kind] = i;
-  return { kind, pose: def.pose, text: def.texts[i], action: def.action };
+  return { kind, text: def.texts[i], action: def.action };
 };
 
 const IDLE_MS = 90 * 1000;
@@ -179,11 +166,10 @@ export function useKonanCoach(active: boolean) {
     } else if (!correct && recent.length === 3 && recent.every((h) => !h.correct && !h.fast)) {
       show('struggle');
     }
-    // KONAN sérieux (2026-12-12) : plus de bulle de félicitations pour une série de bonnes réponses
   }, [markActivity, show]);
 
   const dismiss = useCallback(() => setMessage(null), []);
-  /** Bouton « Je suis là ! » : KONAN redevient content. */
+  /** Bouton « Je suis là ! ». */
   const imHere = useCallback(() => {
     markActivity();
     setMessage(pickLine('here', lastLine));
@@ -200,7 +186,7 @@ export function useKonanCoach(active: boolean) {
   return { message, dismiss, imHere, questionShown, answered, markActivity, isIdle };
 }
 
-/** Message discret en bas de l'écran (inactivité, réponses au hasard…), dit par KONAN (fondateur 2026-12-14). */
+/** Message discret en bas de l'écran (inactivité, réponses au hasard…). */
 export const KonanCoachBubble: React.FC<{ message: CoachMessage | null; onDismiss: () => void; onAction: () => void }> = ({ message, onDismiss, onAction }) => {
   if (!message) return null;
   return (
@@ -210,10 +196,9 @@ export const KonanCoachBubble: React.FC<{ message: CoachMessage | null; onDismis
     >
       <div
         role="status"
-        className="pointer-events-auto w-full max-w-md flex items-start gap-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 shadow-lg px-3 py-3"
+        className="pointer-events-auto w-full max-w-md flex items-start gap-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 shadow-lg px-4 py-3"
         onClick={(e) => { if ((e.target as HTMLElement).closest('button')) return; onDismiss(); }}
       >
-        <span className="shrink-0 self-end -mb-1"><KonanMascot pose={message.pose} size={52} react={message.kind === 'here' || message.kind === 'back' ? 'hop' : message.kind === 'struggle' ? 'nod' : null} reactKey={message.text} /></span>
         <div className="flex-1 min-w-0 space-y-2">
           <p className="text-[14px] font-medium text-slate-900 dark:text-white leading-snug">{message.text}</p>
           {message.action && (

@@ -6,7 +6,7 @@ import type { CurriculumPoint, StepKind } from '../../lib/curriculum/types';
 import { courseIdeas, workedCase } from '../../lib/curriculum/rendezvousCourse';
 import { soundFX } from '../../lib/audioEffects';
 import { startStudyActivity } from '../../lib/studyChrono';
-import { Paper, PaperExtras, PaperText, PaperTitle, Prose } from './Paper';
+import { Fluo, Paper, PaperExtras, PaperLabel, PaperText, PaperTitle, Prose } from '../../components/notebook/Paper';
 import { RdvScene, TextButton, type Phase } from './parts';
 
 const sfx = (fn: () => void) => { try { fn(); } catch { /* son indisponible */ } };
@@ -97,7 +97,7 @@ export const CourseBoard: React.FC<CourseBoardProps> = ({ point, chapterTitle, b
       >
         <Paper>
           <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400"><Prose text={chapterTitle} /></p>
-          <h2 className="mt-1 font-display text-[21px] font-black leading-[1.3] text-slate-900 dark:text-white"><span className="rdv-fluo"><Prose text={point.title} /></span></h2>
+          <h2 className="mt-1 font-display text-[21px] font-black leading-[1.3] text-slate-900 dark:text-white"><Fluo><Prose text={point.title} /></Fluo></h2>
           <p className="mt-4 text-[14px] font-bold text-slate-700 dark:text-slate-300">Ce qu’on va voir&nbsp;:</p>
           <ol className="mt-2 space-y-2">
             {ideas.map((idea, i) => (
@@ -164,8 +164,7 @@ export const CourseBoard: React.FC<CourseBoardProps> = ({ point, chapterTitle, b
           </>
         )}
       >
-        <Paper>
-          <p className="absolute right-4 top-4 text-[13px] font-black tabular-nums text-slate-500 dark:text-slate-400">{now.i + 1}/{ideas.length}</p>
+        <Paper count={`${now.i + 1}/${ideas.length}`}>
           <PaperTitle kind={idea.kind} tag={idea.kind ? undefined : 'Le cours'} title={idea.title} />
           <PaperText text={idea.text} />
           <PaperExtras formula={idea.formula} rule={idea.rule} tip={idea.tip} figure={idea.figure} />
@@ -259,7 +258,7 @@ export const CourseBoard: React.FC<CourseBoardProps> = ({ point, chapterTitle, b
       )}
     >
       <Paper>
-        <p className="mb-2 text-[12px] font-black uppercase tracking-[0.07em] text-blue-700 dark:text-blue-300">L’énoncé</p>
+        <PaperLabel>L’énoncé</PaperLabel>
         <PaperText text={example!.statement} />
         {example!.figure && <VisualSchemaRenderer schema={example!.figure} />}
       </Paper>

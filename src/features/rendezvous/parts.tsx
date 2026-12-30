@@ -9,7 +9,7 @@ import { useScreenShape } from '../../lib/useScreenShape';
 import { IconTile, type Tone } from '../onboarding/burnout/ui';
 import { SKY, STARS } from '../v2/sky';
 import { chapterName, guessPlace, type KnownPlace, type Place } from './place';
-import { keepSigns } from './typography';
+import { keepSigns } from '../../components/notebook/typography';
 import { SubjectTile } from '../v2/SubjectGlyph';
 
 /**

@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Beaker, RotateCcw } from 'lucide-react';
 import type { InteractiveLabSpec } from '../../lib/curriculum/types';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import { soundFX } from '../../lib/audioEffects';
 
 interface InteractiveLabCardProps {
@@ -82,7 +81,7 @@ export const InteractiveLabCard: React.FC<InteractiveLabCardProps> = ({ lab }) =
       ? { label: `Équivalence · Véq = ${veq.toFixed(1).replace('.', ',')} mL · Vert`, tone: 'bg-emerald-100 text-emerald-900 dark:bg-emerald-400/20 dark:text-emerald-200' }
       : { label: `Excès de soude · ${(veq + 0.1).toFixed(1).replace('.', ',')} mL · Bleu`, tone: 'bg-sky-100 text-sky-900 dark:bg-sky-400/20 dark:text-sky-200' };
 
-  const konanGuidance =
+  const guidance =
     stage === 'add_bbt'
       ? 'Touche le flacon de BBT sur la paillasse pour verser 3 gouttes d’indicateur dans l’Erlenmeyer.'
       : stage === 'open_stopcock'
@@ -94,8 +93,6 @@ export const InteractiveLabCard: React.FC<InteractiveLabCardProps> = ({ lab }) =
       : stage === 'done_equivalence'
       ? `${lab.konanFinishNote} (Tu peux encore toucher le robinet pour tester 1 goutte de trop.)`
       : 'Une seule goutte en trop fait basculer la solution en milieu basique (bleu) !';
-
-  const konanPose = stage === 'done_equivalence' ? 'jump' : stage === 'over_titrated' ? 'whoa' : 'notes';
 
   // Action directe 1 : toucher le flacon BBT
   const handleTouchBbt = () => {
@@ -195,7 +192,7 @@ export const InteractiveLabCard: React.FC<InteractiveLabCardProps> = ({ lab }) =
             <div className="text-[11px] font-black uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
               Laboratoire interactif · Touche le schéma pour agir
             </div>
-            <div className="text-sm font-bold text-slate-900 dark:text-white truncate">{lab.title}</div>
+            <div className="text-sm font-bold leading-snug text-slate-900 dark:text-white">{lab.title}</div>
           </div>
         </div>
         <div className="flex items-center gap-2">
@@ -216,26 +213,17 @@ export const InteractiveLabCard: React.FC<InteractiveLabCardProps> = ({ lab }) =
         </div>
       </div>
 
-      {/* Consigne directe de KONAN au-dessus du schéma */}
+      {/* La consigne, au-dessus du schéma */}
       <div className="px-4 pt-3">
-        <div className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-white dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10">
-          <div className="shrink-0">
-            <KonanMascot key={`lab-konan-${stage}-${isPouring ? 'p' : 'i'}`} pose={konanPose} size={44} />
-          </div>
-          <div className="min-w-0 flex-1 space-y-0.5">
-            <div className="text-[10.5px] font-black uppercase tracking-wider text-sky-600 dark:text-sky-400">
-              Consigne du Professeur Konan
-            </div>
-            <p className="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 leading-snug">
-              {konanGuidance}
-            </p>
-          </div>
+        <div className="px-3 py-2.5 rounded-xl bg-white dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 space-y-0.5">
+          <div className="text-[11px] font-black uppercase tracking-wider text-blue-700 dark:text-blue-300">Consigne</div>
+          <p className="text-[14px] font-semibold text-slate-800 dark:text-slate-100 leading-snug">{guidance}</p>
         </div>
       </div>
 
       {/* Paillasse interactive pleine largeur */}
       <div className="p-4 flex flex-col items-center gap-2">
-        <div className="w-full max-w-[440px] rounded-2xl bg-slate-950 border border-slate-800 p-2 sm:p-3">
+        <div className="w-full max-w-[440px] rounded-2xl p-2 sm:p-3" style={{ backgroundColor: '#0B1220' }}>
           <svg
             viewBox="0 0 380 300"
             className="w-full h-auto select-none"
