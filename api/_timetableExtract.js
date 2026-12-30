@@ -516,8 +516,9 @@ function parseJsonLoose(text) {
  * Lit un emploi du temps (PDF ou image en base64) et renvoie :
  * { text, model, classes:[{name,text,slotCount,subjectCount}], chosenClass, warnings }
  * En dernier recours (réponse JSON impossible), revient à l'ancienne lecture en texte libre.
+ * onAnswer : appelé à chaque réponse de l'IA (donc payée), même inutilisable.
  */
-export async function extractTimetable({ apiKey, data, mimeType, format, classHint = '', models }) {
+export async function extractTimetable({ apiKey, data, mimeType, format, classHint = '', models, onAnswer = () => {} }) {
   const ai = new GoogleGenAI({ apiKey });
   const startedAt = Date.now();
   const isLmd = format === 'lmd';
@@ -548,6 +549,7 @@ export async function extractTimetable({ apiKey, data, mimeType, format, classHi
           httpOptions: { timeout: modelTimeout() },
         },
       });
+      onAnswer();
       const json = parseJsonLoose(response.text);
       const result = json && postProcessTimetable(json, format, classHint);
       if (result && result.text) return { ...result, model };
@@ -565,6 +567,7 @@ export async function extractTimetable({ apiKey, data, mimeType, format, classHi
         contents: [{ role: 'user', parts: [{ inlineData: { data, mimeType } }, { text: buildTimetablePrompt(format) }] }],
         config: { httpOptions: { timeout: Math.min(60_000, timeLeft()) } },
       });
+      onAnswer();
       const text = cleanTimetableOutput(response.text || '');
       if (text.length > 5) return { text, model, classes: [], chosenClass: '', warnings: [] };
     } catch (err) {

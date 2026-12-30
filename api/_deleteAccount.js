@@ -209,7 +209,7 @@ export async function eraseStudentData(db, firestore, uid, { email = '' } = {}) 
   await deleteWhere(db, leagueCol(db, 'friend_quests').where('participants', 'array-contains', uid));
   await leagueCol(db, 'quest_inbox').doc(uid).delete();
 
-  const byUid = ['learning', 'study_goals', 'tutor_memory', 'tutor_usage', 'feynman_usage', 'exam_usage', KONE_BATTERY_COLLECTION, 'admin_mode', 'duel_stats'];
+  const byUid = ['learning', 'study_goals', 'tutor_memory', 'tutor_usage', 'feynman_usage', 'exam_usage', 'ai_usage', KONE_BATTERY_COLLECTION, 'admin_mode', 'duel_stats'];
   await Promise.all(byUid.map((name) => db.collection(name).doc(uid).delete()));
   await deleteWhere(db, db.collection('exam_timers').where('uid', '==', uid));
   // Course aux Questions : parties et « fantômes » (prénom, classe, personnage) de l'élève

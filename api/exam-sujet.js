@@ -13,7 +13,7 @@
 import { getExamTemplate, canonicalExamGrade, COMMON_STYLE_RULES, EXAM_KINDS, levelRules, templateForKind } from './_examTemplates.js';
 import { isOutsideCI, neutralizeForCountry, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
-import { guard, readBody, send, str, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb, startExamTimer, examKind, restoreLatexControls } from './_examCommon.js';
+import { guard, readBody, send, str, takeExam, requestKey, askGeminiJson, aiErrorCode, getDb, startExamTimer, examKind, restoreLatexControls } from './_examCommon.js';
 import { codeExpected, codeProblem, englishExpected, englishProblem } from './_aiText.js';
 
 export const DAILY_SUJETS = 1;
@@ -476,15 +476,6 @@ export default async function handler(req, res) {
     : [];
   if (!chapitres.length) return send(res, 400, { success: false, error: 'NO_CHAPTERS' });
 
-  let usage;
-  try {
-    usage = await readUsage(ctx.uid, 'sujet');
-  } catch (e) {
-    return send(res, 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
-  }
-  // Compte administrateur : pas de limite du jour (pour tester librement)
-  if (!ctx.admin && usage.used >= DAILY_SUJETS) return send(res, 429, { success: false, error: 'DAILY_LIMIT', limit: DAILY_SUJETS, remaining: 0 });
-
   let sujet;
   let prompt;
   const t0 = Date.now();
@@ -492,6 +483,8 @@ export default async function handler(req, res) {
   const timeLeft = () => 285_000 - (Date.now() - t0);
   // Objectif KONAN Plus (lu par le serveur) : '' = sujet habituel
   const objectif = await getDb().then((db) => activeStudyGoal(db, ctx.uid, { admin: ctx.admin })).catch(() => '');
+  const taken = await takeExam(res, ctx, 'sujet', DAILY_SUJETS, requestKey(str(body.subjectKey, 40), gradeId, template.kind, chapitres));
+  if (!taken) return;
   try {
     prompt = buildSujetPrompt({ template, classe, gradeId, matiere, chapitres, country: str(body.country, 4), objectif });
     // Un essai du modèle principal plafonné à 120 s, pour garder 45 s au modèle de secours
@@ -500,7 +493,8 @@ export default async function handler(req, res) {
     });
   } catch (e) {
     console.error('[exam-sujet]', String(e?.message || e).slice(0, 200));
-    // Rien n'est décompté : le sujet raté ne compte pas dans les 4 du jour
+    // Le sujet raté ne compte pas dans la limite du jour
+    await taken.lost(e);
     return send(res, 503, { success: false, error: aiErrorCode(e) });
   }
 
@@ -509,10 +503,9 @@ export default async function handler(req, res) {
     apiKey: ctx.apiKey, prompt, sujet: { ...sujet, matiere }, template, classe, chapitres, timeLeft,
   });
 
-  await addUsage(usage.ref, ctx.uid, 'sujet');
   return send(res, 200, {
     success: true,
     sujet: { ...reviewed.sujet, matiere: template.matiere, duree: template.duree, kind: template.kind, source: template.source, relecture: reviewed.relecture },
-    remaining: Math.max(0, DAILY_SUJETS - usage.used - 1),
+    remaining: taken.remaining,
   });
 }

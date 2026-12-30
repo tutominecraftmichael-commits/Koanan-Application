@@ -146,6 +146,20 @@ export async function moderatePhoto(src, { apiKey, generate } = {}) {
 
 const checksCol = (db) => leagueCol(db, 'photo_checks');
 
+/** Prend une vérification du jour AVANT d'appeler l'IA (transaction) ; faux si les 12 sont utilisées. */
+async function takeCheck(db, uid, nowMs) {
+  const ref = checksCol(db).doc(uid);
+  const day = new Date(nowMs).toISOString().slice(0, 10);
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    const prev = snap.exists ? snap.data() : {};
+    const used = prev.day === day ? Number(prev.n) || 0 : 0;
+    if (used >= PHOTO_CHECKS_PER_DAY) return false;
+    tx.set(ref, { ...prev, day, n: used + 1 });
+    return true;
+  });
+}
+
 /**
  * L'élève vient de choisir une photo (action photo_check) : vérification tout de suite, pour lui dire de suite
  * si elle est refusée. Le résultat est gardé (empreinte) : la synchronisation de la ligue le reprend sans repayer.
@@ -159,20 +173,15 @@ export async function checkProfilePhoto(db, uid, rawPhoto, { apiKey, generate, n
   const prev = snap.exists ? snap.data() : {};
   const known = (prev.results || {})[hash];
   if (known && typeof known.ok === 'boolean') return { ok: known.ok };
-  const day = new Date(nowMs).toISOString().slice(0, 10);
-  const used = prev.day === day ? Number(prev.n) || 0 : 0;
-  if (used >= PHOTO_CHECKS_PER_DAY) return { error: 'DAY_LIMIT' };
+  if (!(await takeCheck(db, uid, nowMs))) return { error: 'DAY_LIMIT' };
   const v = await moderatePhoto(photo, { apiKey, generate });
-  if (v.error) {
-    await ref.set({ day, n: used + 1 }, { merge: true }).catch(() => {});
-    return { pending: true };
-  }
+  if (v.error) return { pending: true };
   // On garde les 20 dernières décisions (empreinte → résultat)
   const results = Object.fromEntries(
     Object.entries({ ...(prev.results || {}), [hash]: { ok: v.ok, at: nowMs } })
       .sort((x, y) => (y[1].at || 0) - (x[1].at || 0)).slice(0, 20),
   );
-  await ref.set({ day, n: used + 1, results }, { merge: false });
+  await ref.update({ results });
   await leagueCol(db, 'league_players').doc(uid).get().then((lp) => {
     if (lp.exists && shareablePhoto(lp.get('avatar')) === photo) {
       return lp.ref.update({ avatarCheck: { hash, ok: v.ok, at: nowMs } });
@@ -198,6 +207,8 @@ export async function ensureAvatarChecked(db, uid, player, { apiKey, generate, n
   let next;
   if (known && typeof known.ok === 'boolean') {
     next = { hash, ok: known.ok, at: nowMs };
+  } else if (!(await takeCheck(db, uid, nowMs))) {
+    next = { hash, pending: true, at: nowMs }; // trop de photos différentes aujourd'hui : pas montrée, vérifiée plus tard
   } else {
     const v = await moderatePhoto(photo, { apiKey, generate });
     next = v.error ? { hash, pending: true, at: nowMs } : { hash, ok: v.ok, at: nowMs };

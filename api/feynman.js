@@ -17,6 +17,7 @@ import { paymentsEnabled } from './_subscriptionRules.js';
 import { isOutsideCI, neutralizeForCountry, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
 import { parseAiJson } from './_aiText.js';
+import { WASTED_PER_DAY, giveBack, paidForNothing, takeUsage } from './_aiUsage.js';
 
 export const DAILY_LIMITS = { audio: 3, text: 10 };
 const MAX_AUDIO_BYTES = 3 * 1024 * 1024; // ~3 Mo : largement plus qu'une minute de voix compressée
@@ -78,9 +79,6 @@ function isAllowedOrigin(req) {
 }
 
 const str = (v, max) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, max) : '');
-
-/** Jour civil à Abidjan (UTC), pour le compteur quotidien. */
-const today = () => new Date().toISOString().slice(0, 10);
 
 export function buildFeynmanPrompt({ notion, reference, classe, written, country, objectif = '' }) {
   // KONAN Plus : exigence de l'écoute selon l'objectif de l'élève (12, 16, major)
@@ -243,39 +241,30 @@ export default async function handler(req, res) {
   const apiKey = String(process.env.GEMINI_API_KEY || '').trim();
   if (!apiKey) return send(res, 503, { success: false, error: 'AI_NOT_CONFIGURED' });
 
-  // Limite par jour et par élève (compteur côté serveur)
+  // Limite par jour et par élève, prise AVANT l'appel à l'IA. Compte administrateur : compté, jamais refusé
+  const limit = DAILY_LIMITS[kind];
   let db;
-  let usageRef;
-  let used = 0;
+  let ticket;
   try {
     db = await getDb();
-    usageRef = db.collection('feynman_usage').doc(uid);
-    const snap = await usageRef.get();
-    const data = snap.exists ? snap.data() : null;
-    used = data?.date === today() ? Number(data?.[kind] || 0) : 0;
+    ticket = await takeUsage(db, [{
+      ref: db.collection('feynman_usage').doc(uid), add: { [kind]: 1 },
+      max: admin ? {} : { [kind]: limit }, stop: admin ? {} : { rates: WASTED_PER_DAY }, info: { userId: uid },
+    }]);
   } catch (e) {
     return send(res, 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
   }
-  const limit = DAILY_LIMITS[kind];
-  // Compte administrateur : pas de limite du jour (pour tester librement)
-  if (!admin && used >= limit) return send(res, 429, { success: false, error: 'DAILY_LIMIT', limit, remaining: 0, kind });
+  const remaining = Math.max(0, limit - (Number(ticket.counts[0][kind]) || 0));
+  if (!ticket.ok) return send(res, 429, { success: false, error: ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining, kind });
 
   let verdict;
   try {
     verdict = await askGemini(apiKey, parts);
   } catch (e) {
     console.error('[feynman]', String(e?.message || e).slice(0, 200));
+    await giveBack(db, ticket, { wasted: paidForNothing(e) ? 'rates' : '' }); // pas de réponse : rien n'est décompté
     return send(res, 502, { success: false, error: 'AI_UNAVAILABLE' });
   }
 
-  // On ne compte que les analyses réussies
-  try {
-    const snap = await usageRef.get();
-    const data = snap.exists && snap.data()?.date === today() ? snap.data() : { date: today(), audio: 0, text: 0 };
-    await usageRef.set({ date: today(), audio: Number(data.audio || 0) + (kind === 'audio' ? 1 : 0), text: Number(data.text || 0) + (kind === 'text' ? 1 : 0), userId: uid }, { merge: true });
-  } catch {
-    // compteur non mis à jour : sans gravité
-  }
-
-  return send(res, 200, { success: true, verdict, kind, limit, remaining: Math.max(0, limit - used - 1) });
+  return send(res, 200, { success: true, verdict, kind, limit, remaining });
 }

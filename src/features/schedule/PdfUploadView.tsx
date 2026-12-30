@@ -306,6 +306,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
     setExtraction(null);
     setActiveExtractedClass('');
     setIsAnalyzing(true);
+    let limitMessage = '';
 
     try {
       const mimeType = file.type || (file.name.toLowerCase().endsWith('.pdf') ? 'application/pdf' : 'image/jpeg');
@@ -325,6 +326,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
       }
     } catch (aiErr: any) {
       console.warn('[KONAN] Notice extraction IA directe :', aiErr?.message || aiErr);
+      if (aiErr?.limitReached) limitMessage = aiErr.message;
     }
 
     // Moteur d'extraction vectoriel / OCR local (PDF & Image) catégorisé selon selectedFormat
@@ -344,7 +346,8 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
     if (!hasGeminiApiKey()) {
       setError("Clé API Gemini non configurée et aucun créneau détecté localement. Cliquez sur 'Configurer la clé' ou collez votre emploi du temps ci-dessous.");
     } else {
-      setError("KONAN n’a trouvé aucun cours dans ce fichier. Essaie avec une photo plus nette, ou écris tes cours dans la case plus bas.");
+      // Limite de lectures atteinte : une photo plus nette n'y changerait rien
+      setError(limitMessage || "KONAN n’a trouvé aucun cours dans ce fichier. Essaie avec une photo plus nette, ou écris tes cours dans la case plus bas.");
     }
   };
 
@@ -665,7 +668,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
 
       {/* ERROR ALERT */}
       {error && (
-        <div className="p-3.5 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-300 text-xs flex items-center justify-between gap-3">
+        <div className="p-3.5 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-800 dark:text-rose-300 text-xs flex items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <AlertCircle className="w-4 h-4 text-rose-400 shrink-0" />
             <span>{error}</span>
@@ -762,7 +765,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                     : 'Choisis ta filière et ton niveau.'}
                 </p>
               </div>
-              <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-md bg-sky-400/20 text-sky-300 border border-sky-400/30 shrink-0 self-start sm:self-auto">
+              <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-md bg-sky-400/20 text-sky-800 dark:text-sky-300 border border-sky-400/30 shrink-0 self-start sm:self-auto">
                 {selectedFormat === 'scolaire' 
                   ? (GRADE_LEVELS.find(g => g.id === selectedGradeLevel)?.badge || 'Classe')
                   : (selectedLmdLevel || 'LMD')}
@@ -885,7 +888,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                       className="p-3 rounded-xl bg-slate-900/70 border border-slate-700/80 space-y-2"
                     >
                       <div className="flex items-center gap-2">
-                        <span className="px-2 py-0.5 rounded-md bg-sky-400/20 text-sky-300 text-[10px] font-black uppercase">
+                        <span className="px-2 py-0.5 rounded-md bg-sky-400/20 text-sky-800 dark:text-sky-300 text-[10px] font-black uppercase">
                           {track.code}
                         </span>
                         <span className="text-xs font-extrabold text-white">
@@ -914,7 +917,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                             >
                               <span>{lvl.fullLabel}</span>
                               <span className={`text-[10px] px-1.5 py-0.5 rounded font-black ${
-                                isSelected ? 'bg-slate-950/15 text-slate-950' : 'bg-emerald-500/20 text-emerald-300'
+                                isSelected ? 'bg-slate-950/15 text-slate-950' : 'bg-emerald-500/20 text-emerald-800 dark:text-emerald-300'
                               }`}>
                                 {lvl.subjectIds.length} matières
                               </span>
@@ -1006,7 +1009,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
               <div className="flex items-center justify-between p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs">
                 <div className="flex items-center gap-2.5 min-w-0">
                   <UploadCloud className="w-4 h-4 text-sky-700 shrink-0 dark:text-sky-300" />
-                  <span className="text-slate-200 font-medium truncate">{selectedFile.name}</span>
+                  <span className="text-slate-800 dark:text-slate-200 font-medium truncate">{selectedFile.name}</span>
                   <span className="text-slate-500 text-[11px] shrink-0">({Math.round(selectedFile.size / 1024)} Ko)</span>
                 </div>
                 {isAnalyzing ? (
@@ -1072,7 +1075,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
                   <button
                     type="button"
                     onClick={handleDownloadTxt}
-                    className="text-[11px] px-2.5 py-1 rounded-lg bg-sky-400/15 hover:bg-sky-400/25 border border-sky-400/30 text-sky-300 hover:text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors font-semibold"
+                    className="text-[11px] px-2.5 py-1 rounded-lg bg-sky-400/15 hover:bg-sky-400/25 border border-sky-400/30 text-sky-800 dark:text-sky-300 dark:hover:text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors font-semibold"
                   >
                     <Download className="w-3 h-3" />
                     <span>Télécharger .txt</span>

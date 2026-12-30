@@ -116,6 +116,14 @@ export function fakeDb(seed = {}) {
     for (const op of ['set', 'create', 'update', 'delete']) w[op] = (r, ...a) => { ops.push(() => doWrite[op](r._col, r.id, ...a)); return w; };
     return w;
   };
+  /** Transactions l'une après l'autre : la vraie base verrouille les documents lus, deux demandes ne se croisent pas. */
+  let queue = Promise.resolve();
+  const transaction = async (fn) => {
+    const ops = [];
+    const out = await fn({ get: (r) => { if (ops.length) throw new Error('lecture après écriture dans une transaction'); return r.get(); }, getAll, ...writer(ops) });
+    ops.forEach((run) => run());
+    return out;
+  };
   const db = {
     store, count, byCol,
     /** Remet les compteurs à zéro et rend ce qui a été compté depuis la dernière fois. */
@@ -123,11 +131,10 @@ export function fakeDb(seed = {}) {
     data: (path) => structuredClone(store.get(path)),
     collection: (col) => ({ ...query(col), doc: (id) => ref(col, id === undefined ? `auto${(autoId += 1)}` : String(id)) }),
     getAll,
-    async runTransaction(fn) {
-      const ops = [];
-      const out = await fn({ get: (r) => { if (ops.length) throw new Error('lecture après écriture dans une transaction'); return r.get(); }, getAll, ...writer(ops) });
-      ops.forEach((run) => run());
-      return out;
+    runTransaction(fn) {
+      const run = queue.then(() => transaction(fn));
+      queue = run.catch(() => {});
+      return run;
     },
     batch() { const ops = []; return { ...writer(ops), commit: async () => { ops.forEach((run) => run()); } }; },
     async recursiveDelete(r) { for (const k of [...store.keys()]) if (k === r.path || k.startsWith(`${r.path}/`)) { count.deletes += 1; store.delete(k); } },

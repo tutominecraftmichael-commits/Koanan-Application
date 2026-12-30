@@ -22,6 +22,7 @@ import { isOutsideCI, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
 import { isRealAudio, isRealImage } from './_fileCheck.js';
 import { cleanTutorText, englishExpected } from './_aiText.js';
+import { giveBack, paidForNothing, takeUsage } from './_aiUsage.js';
 
 export const TUTOR_DAILY_LIMIT = 30;
 // KONAN Plus (étape 2, 2026-11-23) : KONE presque sans limite, photo de l'exercice et question à l'oral.
@@ -494,6 +495,10 @@ function dayCounts(snapData, day) {
 // La voix coûte plus cher que le texte (≈ 5 à 8 F par réponse lue, estimation) : plafonds prudents pour que la
 // voix ne vide jamais le plafond de dépense Gemini (qui couperait aussi devoirs, corrections et Feynman).
 export const TUTOR_VOICE_DAILY_LIMIT = 10; // 20 → 10 le 2026-11-22 (choix du fondateur : la voix coûte le plus cher)
+/** Suites d'une réponse lue en plusieurs morceaux : 3 par lecture au plus (avant : jamais comptées à l'élève). */
+const VOICE_PARTS_PER_READING = 3;
+/** Réponses de l'IA payées mais inutilisables, par élève et par jour. */
+const TUTOR_WASTED_PER_DAY = 10;
 export const TUTOR_VOICE_DEFAULT_BUDGET = 150;
 export function tutorVoiceBudget(env = process.env) {
   const n = Number.parseInt(String(env.KONAN_TUTOR_VOICE_BUDGET || ''), 10);
@@ -541,28 +546,26 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   // de la ligue (league_players/<uid>) : allumée → en forme (100), éteinte → boude un peu (40), jamais bloqué.
   const { leagueCol, candleOf } = await import('./_leagueRules.js');
   const playerRef = leagueCol(db, 'league_players').doc(uid);
-  let mine;
-  let all;
-  let playerSnap = null;
-  try {
-    const [a, b, p] = await Promise.all([usageRef.get(), globalRef.get(), playerRef.get().catch(() => null)]);
-    mine = dayCounts(a.exists ? a.data() : null, day);
-    all = dayCounts(b.exists ? b.data() : null, day);
-    playerSnap = p;
-  } catch {
-    return { status: 503, data: { success: false, error: 'SERVER_UNAVAILABLE' } };
-  }
-  const candleLit = Boolean(playerSnap?.exists && candleOf(playerSnap.data(), nowMs).litToday);
-  const serverKoneBattery = async () => (candleLit ? 100 : 40);
+  const serverKoneBattery = async () => {
+    const p = await playerRef.get().catch(() => null);
+    return p?.exists && candleOf(p.data(), nowMs).litToday ? 100 : 40;
+  };
   // Compte administrateur : pas de limite du jour (les compteurs restent tenus, rien n'est bloqué)
-  if (admin) { mine.count = 0; mine.voice = 0; mine.photo = 0; }
-  const left = (field, used) => (admin ? limits[field] : Math.max(0, limits[field] - used));
+  const left = (field, used) => (admin ? limits[field] : Math.max(0, limits[field] - (Number(used) || 0)));
   const remainingOf = (used) => left('count', used);
   const voiceRemainingOf = (used) => left('voice', used);
   const photoRemainingOf = (used) => left('photo', used);
 
   if (body.action === 'tutor_status') {
-    const koneBattery = await serverKoneBattery();
+    let mine;
+    let koneBattery;
+    try {
+      const [a, battery] = await Promise.all([usageRef.get(), serverKoneBattery()]);
+      mine = dayCounts(a.exists ? a.data() : null, day);
+      koneBattery = battery;
+    } catch {
+      return { status: 503, data: { success: false, error: 'SERVER_UNAVAILABLE' } };
+    }
     return {
       status: 200,
       data: {
@@ -578,64 +581,47 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   const apiKey = String(env.GEMINI_API_KEY || '').trim();
   if (!apiKey) return { status: 503, data: { success: false, error: 'AI_NOT_CONFIGURED' } };
 
-  // Compteurs (seules les réponses réussies comptent), élève + toute l'appli, en une transaction
-  // `forStudent: false` : compté seulement pour toute l'appli (suite d'une réponse déjà comptée à l'élève)
-  // Plusieurs compteurs à la fois (message + photo) : renvoie le nombre utilisé pour chacun
-  const bump = async (fieldOrFields, { forStudent = true } = {}) => {
-    const fields = Array.isArray(fieldOrFields) ? fieldOrFields : [fieldOrFields];
-    const used = {};
-    try {
-      await db.runTransaction(async (tx) => {
-        const [a, b] = await Promise.all([tx.get(usageRef), tx.get(globalRef)]);
-        const ua = dayCounts(a.exists ? a.data() : null, day);
-        const ub = dayCounts(b.exists ? b.data() : null, day);
-        for (const f of fields) {
-          if (forStudent) ua[f] += 1;
-          ub[f] += 1;
-          used[f] = ua[f];
-        }
-        if (forStudent) tx.set(usageRef, { date: day, ...ua, userId: uid, updatedAt: new Date(nowMs).toISOString() });
-        tx.set(globalRef, { date: day, ...ub });
-      });
-    } catch {
-      for (const f of fields) used[f] = mine[f] + (forStudent ? 1 : 0); // compteur non mis à jour : sans gravité
-    }
-    return Array.isArray(fieldOrFields) ? used : used[fieldOrFields];
-  };
+  // Compteurs de l'élève et de toute l'appli, pris ensemble AVANT l'appel à l'IA (rendus si KONE n'a pas pu répondre)
+  const take = (add, max, globalAdd, globalMax, stop) => takeUsage(db, [
+    { ref: usageRef, add, max: admin ? {} : max, stop: admin ? {} : stop, info: { userId: uid, updatedAt: new Date(nowMs).toISOString() } },
+    { ref: globalRef, add: globalAdd, max: globalMax },
+  ], nowMs).catch(() => null);
+  const unavailable = { status: 503, data: { success: false, error: 'SERVER_UNAVAILABLE' } };
 
   // ---------- KONAN lit sa réponse à voix haute ----------
   if (body.action === 'tutor_voice') {
     // Une réponse est lue en 2 morceaux préparés en même temps (début court = la voix démarre plus vite) :
     // seul le premier morceau (part 0) compte comme une lecture de l'élève ; tous comptent pour toute l'appli.
     const part = Math.max(0, Math.min(3, Number(body.part) || 0));
-    if (part === 0 && mine.voice >= limits.voice) return { status: 429, data: { success: false, error: 'VOICE_DAILY_LIMIT', voiceRemaining: 0 } };
-    if (all.voice >= tutorVoiceBudget(env)) return { status: 503, data: { success: false, error: 'TUTOR_BUSY' } };
     const { speakableText, synthesizeSpeech } = await import('./_tutorVoice.js');
     const text = speakableText(body.text);
     if (text.length < 2) return { status: 400, data: { success: false, error: 'EMPTY_MESSAGE' } };
+    const ticket = await take(
+      part === 0 ? { voice: 1 } : { voiceSuite: 1 },
+      { voice: limits.voice, voiceSuite: limits.voice * VOICE_PARTS_PER_READING },
+      { voice: 1 }, { voice: tutorVoiceBudget(env) }, { ratesVoix: TUTOR_WASTED_PER_DAY },
+    );
+    if (!ticket) return unavailable;
+    const voiceRemaining = voiceRemainingOf(ticket.counts[0].voice);
+    if (!ticket.ok && ticket.index === 1) return { status: 503, data: { success: false, error: 'TUTOR_BUSY' } };
+    if (!ticket.ok) return { status: 429, data: { success: false, error: 'VOICE_DAILY_LIMIT', voiceRemaining } };
     let audio;
     try {
       audio = await (speak || synthesizeSpeech)(apiKey, text);
     } catch (e) {
       const msg = String(e?.message || e);
       console.error('[tutor-voice]', msg.split(apiKey).join('***').slice(0, 200));
+      await giveBack(db, ticket, { wasted: paidForNothing(e) ? 'ratesVoix' : '' });
       return { status: 502, data: { success: false, error: /429|RESOURCE_EXHAUSTED|quota/i.test(msg) ? 'TUTOR_BUSY' : 'VOICE_UNAVAILABLE' } };
     }
-    const used = await bump('voice', { forStudent: part === 0 });
-    return { status: 200, data: { success: true, audio: audio.base64, mimeType: audio.mimeType, seconds: audio.seconds, voiceRemaining: voiceRemainingOf(used) } };
+    return { status: 200, data: { success: true, audio: audio.base64, mimeType: audio.mimeType, seconds: audio.seconds, voiceRemaining } };
   }
 
   // ---------- Message de l'élève ----------
-  if (mine.count >= limits.count) return { status: 429, data: { success: false, error: 'DAILY_LIMIT', limit: limits.count, remaining: 0 } };
-  if (all.count >= tutorBudget(env)) return { status: 503, data: { success: false, error: 'TUTOR_BUSY' } };
-
   // KONAN Plus : photo de l'exercice ou question à l'oral (jamais gardées : envoyées à l'IA puis oubliées)
   const piece = cleanPiece(body.piece);
   if (piece?.error) return { status: piece.error === 'PIECE_TOO_LARGE' ? 413 : 400, data: { success: false, error: piece.error } };
   if (piece && !plus) return { status: 403, data: { success: false, error: 'PLUS_REQUIRED' } };
-  if (piece?.kind === 'image' && mine.photo >= limits.photo) {
-    return { status: 429, data: { success: false, error: 'PHOTO_DAILY_LIMIT', photoRemaining: 0 } };
-  }
 
   const contents = cleanTutorHistory(body.messages);
   if (!contents.length) return { status: 400, data: { success: false, error: 'EMPTY_MESSAGE' } };
@@ -657,20 +643,31 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   const memory = memorySnap?.exists ? memorySnap.data() : null;
   ctx.objectif = objectif;
 
+  // Une photo compte comme un message ET une photo ; une question à l'oral compte comme un message
+  const add = piece?.kind === 'image' ? { count: 1, photo: 1 } : { count: 1 };
+  const ticket = await take(add, { count: limits.count, photo: limits.photo }, add, { count: tutorBudget(env) }, { rates: TUTOR_WASTED_PER_DAY });
+  if (!ticket) return unavailable;
+  const used = ticket.counts[0];
+  if (!ticket.ok && ticket.index === 1) return { status: 503, data: { success: false, error: 'TUTOR_BUSY' } };
+  if (!ticket.ok && ticket.field === 'photo') return { status: 429, data: { success: false, error: 'PHOTO_DAILY_LIMIT', photoRemaining: 0 } };
+  if (!ticket.ok) {
+    return { status: 429, data: { success: false, error: ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit: limits.count, remaining: remainingOf(used.count) } };
+  }
+
   let reply;
   try {
     reply = await ask(apiKey, ctx, contents, { memory });
   } catch (e) {
     const msg = String(e?.message || e);
     console.error('[tutor]', msg.split(apiKey).join('***').slice(0, 200));
+    await giveBack(db, ticket, { wasted: paidForNothing(e) ? 'rates' : '' });
     const busy = /429|RESOURCE_EXHAUSTED|quota/i.test(msg);
     return { status: 502, data: { success: false, error: busy ? 'TUTOR_BUSY' : 'AI_UNAVAILABLE' } };
   }
 
-  // Une photo compte comme un message ET une photo (sauf si KONE n'a rien pu y lire : floue, coupée…) ;
-  // une question à l'oral compte comme un message
-  const photoRead = piece?.kind === 'image' && Boolean(reply.piece);
-  const used = await bump(photoRead ? ['count', 'photo'] : ['count']);
+  // KONE n'a rien pu lire sur la photo (floue, coupée…) : elle compte comme un message, pas comme une photo
+  const photoUnread = piece?.kind === 'image' && !reply.piece;
+  if (photoUnread) await giveBack(db, ticket, { fields: ['photo'] });
   try {
     await memoryRef.set(updatedMemory(memory, reply, ctx, nowMs));
   } catch { /* mémoire non mise à jour : sans gravité */ }
@@ -681,7 +678,7 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
     status: 200,
     data: {
       success: true, reply: clean, limit: limits.count, remaining: remainingOf(used.count),
-      photoRemaining: photoRemainingOf(used.photo ?? mine.photo),
+      photoRemaining: photoRemainingOf((used.photo || 0) - (photoUnread ? 1 : 0)),
     },
   };
 }

@@ -29,6 +29,7 @@ const MAX_INPUT = 1200;
 const ERRORS: Record<TutorError, string> = {
   PAID_PRO_REQUIRED: 'Le mode « Je ne comprends pas » est réservé aux abonnés KONAN Pro.',
   DAILY_LIMIT: 'Tu as utilisé tous tes messages d’aujourd’hui. KONE t’attend demain pour continuer !',
+  TRIES_LIMIT: 'KONE n’a pas réussi à te répondre plusieurs fois aujourd’hui. Il t’attend demain.',
   TUTOR_BUSY: 'KONE a beaucoup d’élèves en ce moment. Réessaie dans quelques minutes.',
   AI_UNAVAILABLE: 'KONE n’a pas pu répondre. Réessaie dans un moment.',
   TUTOR_OFF: 'Le mode « Je ne comprends pas » arrive bientôt.',

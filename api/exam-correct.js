@@ -7,10 +7,10 @@
  *
  * Les photos ne sont pas gardées : elles sont envoyées à Gemini pour la correction, puis oubliées.
  * La note sur 20 est RECALCULÉE ici à partir des points de chaque exercice (jamais recopiée telle quelle).
- * Limite : 1 correction par jour et par élève (2026-11-17, comme les sujets). Une copie illisible ou une
- * panne de l'IA n'est pas décomptée : l'élève peut renvoyer ses photos.
+ * Limite : 1 correction par jour et par élève (2026-11-17, comme les sujets). Une panne de l'IA n'est pas décomptée ;
+ * une copie illisible non plus, mais au plus 5 fois par jour (l'IA est payée à chaque lecture, 2026-12-30).
  */
-import { guard, readBody, send, str, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb, examTiming } from './_examCommon.js';
+import { guard, readBody, send, str, takeExam, requestKey, askGeminiJson, aiErrorCode, getDb, examTiming } from './_examCommon.js';
 import { isOutsideCI, neutralizeForCountry, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines, GOAL_TEXT } from './_studyGoal.js';
 import { isRealImage } from './_fileCheck.js';
@@ -329,17 +329,9 @@ async function correctPhotoHomework(req, res, ctx, body) {
   if (!sujetParts.length) return send(res, 400, { success: false, error: 'NO_SUJET_IMAGE' });
   if (!copyParts.length) return send(res, 400, { success: false, error: 'NO_IMAGE' });
 
-  let usage;
-  try {
-    usage = await readUsage(ctx.uid, 'photoCorrection');
-  } catch (e) {
-    return send(res, 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
-  }
-  if (!ctx.admin && usage.used >= DAILY_PHOTO_CORRECTIONS) {
-    return send(res, 429, { success: false, error: 'DAILY_LIMIT', limit: DAILY_PHOTO_CORRECTIONS, remaining: 0 });
-  }
-
   const objectif = await activeStudyGoal(db, ctx.uid, { admin: ctx.admin }).catch(() => '');
+  const taken = await takeExam(res, ctx, 'photoCorrection', DAILY_PHOTO_CORRECTIONS, requestKey(sujetParts, copyParts));
+  if (!taken) return;
   let out;
   try {
     out = await runPhotoCorrection({
@@ -348,17 +340,17 @@ async function correctPhotoHomework(req, res, ctx, body) {
     });
   } catch (e) {
     console.error('[exam-correct photo]', String(e?.message || e).slice(0, 200));
+    await taken.lost(e);
     return send(res, 503, { success: false, error: aiErrorCode(e) });
   }
-  if (out.sujetIllisible) return send(res, 200, { success: true, sujetIllisible: true, raison: out.raison, remaining: Math.max(0, DAILY_PHOTO_CORRECTIONS - usage.used) });
+  // Un énoncé ou une copie illisible ne compte pas dans la limite du jour
+  if (out.sujetIllisible) return send(res, 200, { success: true, sujetIllisible: true, raison: out.raison, remaining: await taken.unreadable() });
   const { sujet, correction } = out;
-  // Une copie illisible ne compte pas dans la limite du jour
-  if (correction.lisible) await addUsage(usage.ref, ctx.uid, 'photoCorrection');
   return send(res, 200, {
     success: true,
     sujet,
     correction,
-    remaining: Math.max(0, DAILY_PHOTO_CORRECTIONS - usage.used - (correction.lisible ? 1 : 0)),
+    remaining: correction.lisible ? taken.remaining : await taken.unreadable(),
     seconds: Math.round((Date.now() - t0) / 1000),
   });
 }
@@ -408,15 +400,6 @@ export default async function handler(req, res) {
   }
   if (!parts.length) return send(res, 400, { success: false, error: 'NO_IMAGE' });
 
-  let usage;
-  try {
-    usage = await readUsage(ctx.uid, 'correction');
-  } catch (e) {
-    return send(res, 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
-  }
-  // Compte administrateur : pas de limite du jour (pour tester librement)
-  if (!ctx.admin && usage.used >= DAILY_CORRECTIONS) return send(res, 429, { success: false, error: 'DAILY_LIMIT', limit: DAILY_CORRECTIONS, remaining: 0 });
-
   // Temps mis (chrono du serveur) : au-delà de 2 h + 15 min, copie « hors temps » (corrigée, mais sans XP)
   let timing = null;
   try {
@@ -428,6 +411,8 @@ export default async function handler(req, res) {
   // Objectif KONAN Plus (lu par le serveur) : '' = conseils habituels
   const objectif = await getDb().then((db) => activeStudyGoal(db, ctx.uid, { admin: ctx.admin })).catch(() => '');
 
+  const taken = await takeExam(res, ctx, 'correction', DAILY_CORRECTIONS, requestKey(str(body.sessionId, 80) || parts));
+  if (!taken) return;
   let correction;
   try {
     const country = str(body.country, 4);
@@ -443,7 +428,8 @@ export default async function handler(req, res) {
     });
   } catch (e) {
     console.error('[exam-correct]', String(e?.message || e).slice(0, 200));
-    // Rien n'est décompté : la correction ratée ne compte pas dans les 4 du jour
+    // La correction ratée ne compte pas dans la limite du jour
+    await taken.lost(e);
     return send(res, 503, { success: false, error: aiErrorCode(e) });
   }
 
@@ -452,6 +438,5 @@ export default async function handler(req, res) {
   else delete correction.versObjectif;
 
   // Une copie illisible ne compte pas dans la limite du jour
-  if (correction.lisible) await addUsage(usage.ref, ctx.uid, 'correction');
-  return send(res, 200, { success: true, correction, timing, remaining: Math.max(0, DAILY_CORRECTIONS - usage.used - (correction.lisible ? 1 : 0)) });
+  return send(res, 200, { success: true, correction, timing, remaining: correction.lisible ? taken.remaining : await taken.unreadable() });
 }

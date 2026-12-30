@@ -2,10 +2,12 @@
  * Outils communs aux sujets de devoir (création et correction) :
  * réponse JSON, lecture du corps, origine autorisée, élève connecté, compteur du jour, appel à Gemini.
  */
+import { createHash } from 'node:crypto';
 import { loadLocalEnvIfPresent } from './_env.js';
 import { isAdminPayload, verifyFirebaseIdToken } from './_firebaseToken.js';
 import { paymentsEnabled } from './_subscriptionRules.js';
 import { parseAiJson, protectLatexEscapes, restoreLatexControls } from './_aiText.js';
+import { WASTED_PER_DAY, giveBack, paidForNothing, takeUsage } from './_aiUsage.js';
 
 export const MODELS = ['gemini-3.5-flash', 'gemini-3.5-flash-lite'];
 
@@ -60,8 +62,6 @@ export function isAllowedOrigin(req) {
 
 export const str = (v, max) => (typeof v === 'string' ? v.replace(/[ \t]+/g, ' ').trim().slice(0, max) : '');
 
-const today = () => new Date().toISOString().slice(0, 10);
-
 /** Contrôles d'entrée communs : méthode, origine, clé IA, élève connecté. Renvoie { uid, apiKey } ou null (réponse déjà envoyée). */
 export async function guard(req, res) {
   if (req.method !== 'POST') {
@@ -109,24 +109,40 @@ export async function guard(req, res) {
   return { uid, apiKey, admin };
 }
 
-/** Compteur du jour par élève (Firestore exam_usage/<uid>, écrit par le serveur seulement). */
-export async function readUsage(uid, kind) {
-  const db = await getDb();
-  const ref = db.collection('exam_usage').doc(uid);
-  const snap = await ref.get();
-  const data = snap.exists ? snap.data() : null;
-  const used = data?.date === today() ? Number(data?.[kind] || 0) : 0;
-  return { ref, used };
-}
+/** Empreinte d'une demande : la même, renvoyée après une coupure de réseau, n'est pas comptée deux fois. */
+export const requestKey = (...parts) => createHash('sha256').update(JSON.stringify(parts)).digest('hex').slice(0, 16);
 
-export async function addUsage(ref, uid, kind) {
+/**
+ * Prend un sujet ou une correction du jour (Firestore exam_usage/<uid>, écrit par le serveur seulement), AVANT d'appeler
+ * l'IA. Administrateur : compté, jamais refusé. Si la limite est atteinte, la réponse est déjà envoyée (null).
+ * @returns {{ remaining, lost(error), unreadable() }} lost et unreadable rendent l'unité et donnent le nouveau reste
+ */
+export async function takeExam(res, ctx, kind, limit, key) {
+  let db;
+  let ticket;
   try {
-    const snap = await ref.get();
-    const data = snap.exists && snap.data()?.date === today() ? snap.data() : { date: today() };
-    await ref.set({ ...data, date: today(), [kind]: Number(data[kind] || 0) + 1, userId: uid }, { merge: true });
-  } catch {
-    // compteur non mis à jour : sans gravité
+    db = await getDb();
+    ticket = await takeUsage(db, [{
+      ref: db.collection('exam_usage').doc(ctx.uid),
+      add: { [kind]: 1 },
+      max: ctx.admin ? {} : { [kind]: limit },
+      stop: ctx.admin ? {} : { rates: WASTED_PER_DAY },
+      redo: { field: kind, key },
+      info: { userId: ctx.uid },
+    }]);
+  } catch (e) {
+    send(res, 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
+    return null;
   }
+  const left = (used) => Math.max(0, limit - used);
+  const used = Number(ticket.counts[0][kind]) || 0;
+  if (!ticket.ok) {
+    send(res, 429, { success: false, error: ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining: left(used) });
+    return null;
+  }
+  const before = left(ticket.items[0].add[kind] ? used - 1 : used);
+  const back = async (wasted) => { await giveBack(db, ticket, { wasted }); return before; };
+  return { remaining: left(used), lost: (e) => back(paidForNothing(e) ? 'rates' : ''), unreadable: () => back('rates') };
 }
 
 /**
