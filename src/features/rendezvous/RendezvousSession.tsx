@@ -26,7 +26,7 @@ import {
 } from '../../lib/rendezvous';
 import { closedDays, placeKey, readRdv, readSession, writeRdv, writeSession, type RdvSession } from '../../lib/rendezvousStore';
 import { hasExplainer } from '../explainer/registry';
-import { PlayBadge, PlayButton } from '../explainer/PlayButton';
+import { PlayButton } from '../explainer/PlayButton';
 import type { LaunchLessonArgs } from '../v2/MatieresV2';
 import { SubjectTile } from '../v2/SubjectGlyph';
 import { dismissCheckIn } from '../checkin/checkInLogic';
@@ -657,10 +657,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         >
           <Paper>
             {content && <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400"><MathRenderer text={chapterName({ title: content.chapter.title, number: content.number })} /></p>}
-            <div className="mt-1 flex items-start gap-3">
-              <h2 className="min-w-0 flex-1 font-display text-[20px] font-black leading-[1.3] text-slate-900 dark:text-white"><span className="rdv-fluo"><MathRenderer text={points.get(lesson.pointId)?.title || 'La leçon'} /></span></h2>
-              {animated && <PlayBadge width={34} />}
-            </div>
+            <h2 className="mt-1 font-display text-[20px] font-black leading-[1.3] text-slate-900 dark:text-white"><span className="rdv-fluo"><MathRenderer text={points.get(lesson.pointId)?.title || 'La leçon'} /></span></h2>
           </Paper>
         </RdvScene>,
       );

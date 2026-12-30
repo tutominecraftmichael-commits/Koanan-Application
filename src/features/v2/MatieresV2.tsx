@@ -9,7 +9,7 @@ import { readLastSubject, rememberLastSubject, useSubjectCards } from './useSubj
 import { resumeTargetOf } from './resumeTarget';
 import { ResumeCard } from './ResumeCard';
 import { hasExplainer } from '../explainer/registry';
-import { PlayBadge, PlayTriangle } from '../explainer/PlayButton';
+import { PlayTriangle } from '../explainer/PlayButton';
 import { cleanChapterTitle } from '../tutor/lessonCrumbs';
 import { UnlockTestView } from './UnlockTestView';
 import { HomeworkView } from './HomeworkView';
@@ -563,7 +563,7 @@ const LessonList: React.FC<{ points: PointNode[]; color: string; onOpen: (p: Poi
       {points.map((p, i) => {
         const locked = p.status === 'locked';
         const next = p.status === 'next';
-        // Cours animé à suivre : ▶ « Jouer », comme une vidéo (une leçon déjà faite se revoit en questions)
+        // Cours animé à suivre : « Lire », dans la couleur de la matière comme « Commencer » (fondateur 2026-12-30)
         const isVideo = p.status !== 'done' && hasExplainer(p.id);
         return (
           <li key={p.id}>
@@ -599,21 +599,12 @@ const LessonList: React.FC<{ points: PointNode[]; color: string; onOpen: (p: Poi
                 </span>
               </span>
               {locked && <Lock className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />}
-              {next && isVideo && (
+              {next && (
                 <span
-                  className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-[#E11D2E] px-3.5 py-2 font-display text-[14px] font-extrabold text-white"
-                  style={{ boxShadow: 'inset 0 -3px 0 rgba(0,0,0,0.2)' }}
-                >
-                  <PlayTriangle size={15} /> Jouer
-                </span>
-              )}
-              {p.status === 'open' && isVideo && <PlayBadge width={30} />}
-              {next && !isVideo && (
-                <span
-                  className="shrink-0 rounded-xl px-3.5 py-2 font-display text-[14px] font-extrabold"
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-xl px-3.5 py-2 font-display text-[14px] font-extrabold"
                   style={{ background: color, color: '#FFFFFF', boxShadow: 'inset 0 -3px 0 rgba(0,0,0,0.2)' }}
                 >
-                  Commencer
+                  {isVideo ? <><PlayTriangle size={15} /> Lire</> : 'Commencer'}
                 </span>
               )}
               {(p.status === 'open' || p.status === 'done') && <ChevronRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />}
