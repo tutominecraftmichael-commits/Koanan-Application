@@ -21,8 +21,8 @@ export default lesson({
     q(1),
     say('Chaque peuple a sa langue, ses fêtes, son histoire. Mais tous doivent obéir au même empereur, qui n’est pas des leurs.', {
       date: null, top: 'Obéir à un pouvoir étranger',
-      scene: { decor: 'rue', props: [['drapeau:AUH', 350]], actors: [
-        { id: 's', who: 'soldat_allemand', x: 298, pose: 'montre', mood: 'determine', face: -1, say: 'Ici, c’est l’empereur qui commande !' },
+      scene: { decor: 'rue', props: [['drapeau:AUH', 326]], actors: [
+        { id: 's', who: 'soldat_allemand', x: 274, pose: 'montre', mood: 'determine', face: -1, say: 'Ici, c’est l’empereur qui commande !' },
         { id: 'a', who: 'paysan', x: 90, skin: 'tres_clair', pose: 'debout', mood: 'triste', face: 1 },
         { id: 'b', who: 'villageoise', x: 146, skin: 'tres_clair', pose: 'triste', mood: 'triste', face: 1 },
       ] },

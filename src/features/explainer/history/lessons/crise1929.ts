@@ -6,11 +6,11 @@ export default lesson({
   beats: [
     say('**24 octobre 1929**, à la Bourse de **New York**. Tout le monde veut vendre en même temps, et personne ne veut acheter.', {
       date: '24 octobre 1929', top: 'La Bourse de New York',
-      scene: { decor: 'salle', props: [['drapeau:USA', 352]], actors: [
-        { id: 'a', who: 'homme_politique', x: 96, skin: 'tres_clair', pose: 'court', mood: 'surpris', face: 1 },
-        { id: 'b', who: 'homme_politique', x: 172, skin: 'clair', pose: 'joie', mood: 'surpris', face: 1, say: 'Vendez ! Vendez tout !' },
-        { id: 'c', who: 'ecrivain', x: 244, skin: 'tres_clair', pose: 'triste', mood: 'triste', face: -1 },
-        { id: 'd', who: 'homme_politique', x: 304, skin: 'tres_clair', pose: 'court', mood: 'surpris', face: -1 },
+      scene: { decor: 'salle', props: [['drapeau:USA', 330]], actors: [
+        { id: 'a', who: 'homme_politique', x: 78, skin: 'tres_clair', pose: 'court', mood: 'surpris', face: 1 },
+        { id: 'b', who: 'homme_politique', x: 150, skin: 'clair', pose: 'joie', mood: 'surpris', face: 1, say: 'Vendez ! Vendez tout !' },
+        { id: 'c', who: 'ecrivain', x: 220, skin: 'tres_clair', pose: 'triste', mood: 'triste', face: -1 },
+        { id: 'd', who: 'homme_politique', x: 280, skin: 'tres_clair', pose: 'court', mood: 'surpris', face: -1 },
       ] },
     }),
     say('Les prix **s’effondrent**. Des gens riches le matin sont ruinés le soir. C’est le **crash boursier**.', {

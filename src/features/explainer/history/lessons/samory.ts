@@ -7,10 +7,10 @@ export default lesson({
   beats: [
     say('Fin du XIXe siècle : les Français veulent prendre le pays. En face, des peuples se défendent pour garder leur **liberté** et leur **dignité**.', {
       date: 'XIXe – XXe s.', top: 'Résister',
-      scene: { decor: 'village', props: [['drapeau:FRA', 352]], actors: [
+      scene: { decor: 'village', props: [['drapeau:FRA', 330]], actors: [
         { id: 'c', who: 'chef_traditionnel', x: 104, pose: 'salue', mood: 'determine', face: 1, say: 'Vous n’irez pas plus loin.' },
         { id: 'v', who: 'villageois', x: 58, pose: 'debout', mood: 'determine', face: 1, y: -6 },
-        { id: 's', who: 'soldat_colonial', x: 292, from: 420, n: 2, gap: 40, pose: 'debout', mood: 'neutre', face: -1 },
+        { id: 's', who: 'soldat_colonial', x: 270, from: 420, n: 2, gap: 40, pose: 'debout', mood: 'neutre', face: -1 },
       ] },
     }),
     q(0),

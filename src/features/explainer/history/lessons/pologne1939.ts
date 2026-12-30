@@ -61,7 +61,7 @@ export default lesson({
       map: { id: 'monde', view: [[-18, 34], 1.7], clear: 'tout', fill: { bleu: 'USA GBR FRA', orange: `${AOF} ${AEF} DZA MAR TUN`, gris: 'DEU AUT CZE ITA', rouge: 'JPN' }, routes: [{ via: ['newYork', 'londres'], tone: 'bleu', by: 'navire', bend: 0.14 }, { via: ['dakar', [-20, 24], [-11, 35], [-2, 36], 'marseille'], tone: 'orange', by: 'navire', cargo: ['soldats'] }] },
     }),
     say('Des dizaines de milliers de **tirailleurs** africains se battent pour la France, loin de chez eux.', {
-      scene: { decor: 'quai', props: [['drapeau:FRA', 356]], actors: [{ id: 't', who: 'tirailleur', x: 180, from: -20, n: 5, gap: 44, pose: 'debout', mood: 'determine', face: 1 }] },
+      scene: { decor: 'quai', props: [['drapeau:FRA', 330]], actors: [{ id: 't', who: 'tirailleur', x: 180, from: -20, n: 5, gap: 44, pose: 'debout', mood: 'determine', face: 1 }] },
     }),
     q(5),
     say('Garde l’ordre en tête : le **pacte**, l’**invasion**, puis les **déclarations de guerre**, deux jours après.', {

@@ -49,7 +49,7 @@ export default lesson({
     }),
     say('Il faut aussi plus de soldats. La **Russie** en compte un million deux cent mille. L’**Autriche-Hongrie**, elle, a la meilleure **artillerie** d’Europe.', {
       top: 'Toujours plus de soldats',
-      scene: { decor: 'champ', props: [['drapeau:RUS', 350]], actors: [{ id: 's', who: 'soldat_sovietique', x: 178, from: -60, n: 6, gap: 44, pose: 'debout', mood: 'determine', face: 1 }] },
+      scene: { decor: 'champ', props: [['drapeau:RUS', 330]], actors: [{ id: 's', who: 'soldat_sovietique', x: 178, from: -60, n: 6, gap: 44, pose: 'debout', mood: 'determine', face: 1 }] },
     }),
     q(3),
     say('Sur la mer aussi. Les deux rivaux construisent des **cuirassés** : des navires de guerre couverts d’acier.', {
