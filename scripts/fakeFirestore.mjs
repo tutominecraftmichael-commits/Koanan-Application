@@ -37,26 +37,37 @@ export function fakeDb(seed = {}) {
   const segs = (p) => (p instanceof FieldPath ? p.segments || p._segments : String(p).split('.'));
   const getIn = (d, path) => segs(path).reduce((o, s) => (o === undefined || o === null ? undefined : o[s]), d);
 
+  /** Version de chaque document, pour les écritures « seulement si rien n'a changé » (lastUpdateTime). */
+  const versions = new Map();
+  const bump = (key) => versions.set(key, (versions.get(key) || 0) + 1);
+  const isCondition = (v) => isMap(v) && Object.keys(v).length === 1 && ('lastUpdateTime' in v || 'exists' in v);
+  const check = (col, id, cond) => {
+    const key = `${col}/${id}`;
+    if (!store.has(key)) throw Object.assign(new Error(`NOT_FOUND ${key}`), { code: 5 });
+    if ('lastUpdateTime' in cond && cond.lastUpdateTime !== (versions.get(key) || 0) + 1) throw Object.assign(new Error('FAILED_PRECONDITION'), { code: 9 });
+  };
   const snap = (col, id) => {
     const d = store.get(`${col}/${id}`);
-    return { id, exists: d !== undefined, ref: ref(col, id), data: () => structuredClone(d), get: (f) => structuredClone(getIn(d, f)) };
+    return { id, exists: d !== undefined, updateTime: (versions.get(`${col}/${id}`) || 0) + 1, ref: ref(col, id), data: () => structuredClone(d), get: (f) => structuredClone(getIn(d, f)) };
   };
   const doWrite = {
-    set: (col, id, data, o) => { count.writes += 1; store.set(`${col}/${id}`, merge(o?.merge ? structuredClone(store.get(`${col}/${id}`) || {}) : {}, data)); },
+    set: (col, id, data, o) => { count.writes += 1; bump(`${col}/${id}`); store.set(`${col}/${id}`, merge(o?.merge ? structuredClone(store.get(`${col}/${id}`) || {}) : {}, data)); },
     create: (col, id, data) => {
       if (store.has(`${col}/${id}`)) throw Object.assign(new Error('ALREADY_EXISTS'), { code: 6 });
       doWrite.set(col, id, data);
     },
     update: (col, id, ...args) => {
+      if (args.length === 2 && isMap(args[0]) && isCondition(args[1])) check(col, id, args.pop());
       const cur = store.get(`${col}/${id}`);
       if (!cur) throw Object.assign(new Error(`NOT_FOUND ${col}/${id}`), { code: 5 });
       count.writes += 1;
       const next = structuredClone(cur);
       if (args.length === 1) for (const [k, v] of Object.entries(args[0])) setIn(next, k.split('.'), v);
       else for (let i = 0; i < args.length; i += 2) setIn(next, segs(args[i]), args[i + 1]);
+      bump(`${col}/${id}`);
       store.set(`${col}/${id}`, next);
     },
-    delete: (col, id) => { count.deletes += 1; store.delete(`${col}/${id}`); },
+    delete: (col, id, cond) => { if (cond) check(col, id, cond); count.deletes += 1; bump(`${col}/${id}`); store.delete(`${col}/${id}`); },
   };
   let autoId = 0;
   function ref(col, id) {
@@ -66,7 +77,7 @@ export function fakeDb(seed = {}) {
       set: async (d, o) => doWrite.set(col, id, d, o),
       create: async (d) => doWrite.create(col, id, d),
       update: async (...a) => doWrite.update(col, id, ...a),
-      delete: async () => doWrite.delete(col, id),
+      delete: async (cond) => doWrite.delete(col, id, cond),
     };
   }
   const sameType = (a, b) => typeof a === typeof b && a !== null;

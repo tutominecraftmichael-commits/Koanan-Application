@@ -12,6 +12,7 @@
  */
 import { DEFAULT_TIMEZONE, hourIn, ymdIn } from './_konanVoice.js';
 import { DIVISIONS, ONLINE_WINDOW_MS, PROMOTE_COUNT, leagueCol, weekIdOf } from './_leagueRules.js';
+import { takeOnce, unchanged } from './_once.js';
 
 export const OVERTAKE_MIN_GAP_MS = 4 * 60 * 60 * 1000;
 export const OVERTAKE_MAX_PER_DAY = 2;
@@ -182,7 +183,8 @@ export async function runOvertakeAlerts(db, nowMs, h) {
     if (plan.action === 'wait') { stats.waiting += 1; await d.ref.update({ dueAt: plan.at }); return; }
     if (plan.action !== 'send') { stats.dropped += 1; await d.ref.update(clear); return; }
     // Marquée d'abord : deux passages du cron qui se croisent n'envoient jamais deux fois
-    await d.ref.update({ ...clear, lastSentAt: nowMs, sentDay: plan.day, sentCount: plan.count });
+    const mark = { ...clear, lastSentAt: nowMs, sentDay: plan.day, sentCount: plan.count };
+    if (!(await takeOnce(() => d.ref.update(mark, ...unchanged(d))))) return;
     const subs = h.subscriptionsOf(person.device);
     if (!subs.length) return;
     const msg = overtakeMessage({ me, ahead, rank: Number(alert.rank) || null, division: Number(me.division) || 1, seed: Math.floor(nowMs / 60000) });

@@ -123,7 +123,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
     const last = st?.history?.[0];
     const justPaid = last?.provider === 'saspay' && last.status === 'confirmed' && Date.now() - Date.parse(last.declaredAt) < 3 * 3600 * 1000;
     onUpdated(r.info);
-    if (!justPaid) setCheckNote('Aucun paiement réussi trouvé : tu n’as pas été débité. Tu peux recommencer.');
+    if (!justPaid) setCheckNote('SasPay ne trouve aucun paiement réussi pour l’instant. Si l’argent est parti de ton compte, ne paie pas une deuxième fois : KONAN revérifie tout seul pendant 24 heures. Sinon, tu peux recommencer.');
   };
 
   const submit = async (e: React.FormEvent) => {
@@ -259,9 +259,9 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
                       </a>
                     )}
                   </div>
-                  {checkNote && <p className="text-xs font-bold text-slate-800 dark:text-slate-200">{checkNote}</p>}
                 </div>
               )}
+              {checkNote && <p role="status" className="text-xs font-bold text-slate-800 dark:text-slate-200">{checkNote}</p>}
 
               <p className="text-sm font-bold text-slate-900 dark:text-white">{isActive ? 'Prolonger mon abonnement' : upgrading ? 'Passer à KONAN Plus' : 'Tu paies pour combien de temps ?'}</p>
               <div className="grid grid-cols-2 gap-2">

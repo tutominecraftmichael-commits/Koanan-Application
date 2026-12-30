@@ -12,8 +12,8 @@ import {
   launchGraceUntil, paymentsEnabled, publicStatus, serverTierFrom, validateDeclaration, validateSaspayStart,
 } from './_subscriptionRules.js';
 import {
-  SASPAY_CHECK_WINDOW_MS, SASPAY_MAX_SESSIONS_PER_DAY, createCheckoutSession, getCheckoutStatus,
-  isSaspayId, judgeSaspay, saspayConfig, saspayPaymentId, verifyPayment,
+  SASPAY_CHECK_WINDOW_MS, SASPAY_FOLLOW_MS, SASPAY_MAX_SESSIONS_PER_DAY, createCheckoutSession, getCheckoutStatus,
+  isSaspayId, judgeSaspay, nextSaspayCheck, saspayConfig, saspayPaymentId, verifyPayment,
 } from './_saspay.js';
 
 export const isProduction = (env = process.env) => Boolean(env.VERCEL) || env.NODE_ENV === 'production';
@@ -191,6 +191,8 @@ export async function startSaspayCheckout(db, uid, body, who = {}, { appUrl = ''
     status: SASPAY_OPEN,
     checkoutUrl: s.checkout_url,
     createdAt: new Date(nowMs).toISOString(),
+    // Le cron vérifie aussi ce paiement, même si l'élève ne revient jamais dans l'appli
+    nextCheckAt: nextSaspayCheck(nowMs, 'pending', nowMs),
     expiresAt: s.expires_at || new Date(nowMs + 3600_000).toISOString(),
     studentName: String(who.name || '').slice(0, 80),
     studentEmail: email.slice(0, 120),
@@ -203,12 +205,12 @@ export async function startSaspayCheckout(db, uid, body, who = {}, { appUrl = ''
  * Vérifie auprès de SasPay une session de l'élève et, SEULEMENT si le paiement est « SUCCESS », active Pro.
  * Livraison unique : le paiement porte l'identifiant de la transaction SasPay (« create » échoue s'il existe déjà).
  */
-async function settleSaspaySession(db, session, { nowMs, env, sp, fetchImpl }) {
-  const st = await getCheckoutStatus(sp, session.id, { fetchImpl });
+async function settleSaspaySession(db, session, { nowMs, env, sp, fetchImpl, timeoutMs }) {
+  const st = await getCheckoutStatus(sp, session.id, { fetchImpl, timeoutMs });
   if (!st.ok) return { outcome: 'pending', reason: st.error };
   let verify = null;
   if (String(st.data?.status || '').toUpperCase() === 'PAID' && isSaspayId(st.data?.transaction_id)) {
-    const v = await verifyPayment(sp, st.data.transaction_id, { fetchImpl });
+    const v = await verifyPayment(sp, st.data.transaction_id, { fetchImpl, timeoutMs });
     if (!v.ok) return { outcome: 'pending', reason: v.error };
     verify = v.data;
   }
@@ -217,7 +219,10 @@ async function settleSaspaySession(db, session, { nowMs, env, sp, fetchImpl }) {
   const at = new Date(nowMs).toISOString();
 
   if (decision.outcome === 'closed' || decision.outcome === 'failed') {
-    await sessionRef.update({ status: decision.outcome === 'closed' ? String(decision.reason || 'CLOSED') : 'FAILED', checkedAt: at, failReason: decision.reason || null });
+    await sessionRef.update({
+      status: decision.outcome === 'closed' ? String(decision.reason || 'CLOSED') : 'FAILED', checkedAt: at, failReason: decision.reason || null,
+      nextCheckAt: nextSaspayCheck(Date.parse(session.createdAt), decision.outcome, nowMs),
+    });
     if (decision.outcome === 'failed') console.error('[saspay] paiement non livré :', session.id, decision.reason);
     return decision;
   }
@@ -231,7 +236,7 @@ async function settleSaspaySession(db, session, { nowMs, env, sp, fetchImpl }) {
     await tx.get(subRef);
     if (paySnap.exists) {
       // Déjà livré (deux vérifications au même moment) : on referme seulement la session
-      if (sessSnap.exists && sessSnap.data().status === SASPAY_OPEN) tx.update(sessionRef, { status: 'PAID', paymentId, checkedAt: at });
+      if (sessSnap.exists && sessSnap.data().status !== 'PAID') tx.update(sessionRef, { status: 'PAID', paymentId, checkedAt: at, nextCheckAt: null });
       return;
     }
     const existing = await paymentsOf(db, session.uid, tx, env);
@@ -258,21 +263,21 @@ async function settleSaspaySession(db, session, { nowMs, env, sp, fetchImpl }) {
       testMode: !isProduction(env) || Boolean(session.sandbox),
     };
     tx.create(payRef, payment);
-    tx.update(sessionRef, { status: 'PAID', paymentId, checkedAt: at });
+    tx.update(sessionRef, { status: 'PAID', paymentId, checkedAt: at, nextCheckAt: null });
     tx.set(subRef, subscriptionDoc([...existing, payment], nowMs, env));
   }, { maxAttempts: 5 });
   return { outcome: 'paid' };
 }
 
 /**
- * Vérifie les sessions SasPay encore ouvertes d'un élève (au plus 3, des 48 dernières heures).
+ * Vérifie les sessions SasPay encore ouvertes d'un élève (au plus 3, des 30 derniers jours).
  * Appelé à chaque lecture de l'abonnement : l'élève qui revient dans l'appli après avoir payé devient Pro.
  */
 export async function checkSaspayForUser(db, uid, { nowMs = Date.now(), env = process.env, fetchImpl } = {}) {
   const sp = saspayConfig(env, isProduction(env));
   if (!sp.enabled) return [];
   const open = (await saspaySessionsOf(db, uid, env))
-    .filter((s) => s.status === SASPAY_OPEN && nowMs - Date.parse(s.createdAt) < SASPAY_CHECK_WINDOW_MS)
+    .filter((s) => s.status === SASPAY_OPEN && nowMs - Date.parse(s.createdAt) < SASPAY_FOLLOW_MS)
     .sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt))
     .slice(0, 3);
   const results = [];
@@ -285,6 +290,48 @@ export async function checkSaspayForUser(db, uid, { nowMs = Date.now(), env = pr
     }
   }
   return results;
+}
+
+/** Au plus 10 paiements par passage, 3 à la fois ; SasPay a 6 s pour répondre (le cron entier dure 60 s au plus). */
+const FOLLOW_MAX = 10;
+const FOLLOW_TIMEOUT_MS = 6000;
+
+/**
+ * Cron : conclut les paiements commencés dont l'élève n'a pas attendu la fin (2026-12-30). Avant, un élève qui payait
+ * puis ne rouvrait pas KONAN dans les 48 h n'avait jamais son abonnement. Coûte une lecture quand il n'y a rien.
+ * `sweep` : reprend aussi les sessions créées avant ce suivi (sans nextCheckAt).
+ */
+export async function followSaspay(db, { nowMs = Date.now(), env = process.env, fetchImpl, sweep = false, isLate = () => false } = {}) {
+  const sp = saspayConfig(env, isProduction(env));
+  if (!paymentsEnabled(env) || !sp.enabled) return null;
+  const col = payCol(db, 'saspay_sessions', env);
+  if (sweep) {
+    const open = await col.where('status', '==', SASPAY_OPEN).limit(50).get();
+    await Promise.all(open.docs.filter((d) => d.get('nextCheckAt') === undefined).map((d) => d.ref.update({ nextCheckAt: nowMs })));
+  }
+  const due = await col.where('nextCheckAt', '<=', nowMs).limit(FOLLOW_MAX).get();
+  if (!due.docs.length) return null;
+  const stats = { checked: 0, paid: 0 };
+  const queue = [...due.docs];
+  const worker = async () => {
+    for (let d = queue.shift(); d && !isLate(); d = queue.shift()) {
+      const session = docData(d);
+      stats.checked += 1;
+      try {
+        const { outcome } = await settleSaspaySession(db, session, { nowMs, env, sp, fetchImpl, timeoutMs: FOLLOW_TIMEOUT_MS });
+        if (outcome === 'paid') stats.paid += 1;
+        if (outcome !== 'pending') continue; // déjà rangée par settleSaspaySession
+        const nextCheckAt = nextSaspayCheck(Date.parse(session.createdAt), 'pending', nowMs);
+        await d.ref.update({ nextCheckAt, ...(nextCheckAt ? {} : { status: 'ABANDONED' }) });
+        if (!nextCheckAt) console.error('[saspay] paiement jamais conclu en 30 jours :', session.id);
+      } catch (e) {
+        console.error('[saspay] suivi impossible :', session.id, e?.message || e);
+        await d.ref.update({ nextCheckAt: nowMs + 3600 * 1000 }).catch(() => {});
+      }
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
+  return stats;
 }
 
 /** Session ouverte de l'élève (pour l'écran d'abonnement). */

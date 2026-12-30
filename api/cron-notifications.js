@@ -11,7 +11,8 @@
  * 3. Pour chacune, il relit la fiche de l'élève (users/{uid}) : séance pas déjà faite, pas déplacée ?
  *    (Notifications pour TOUS les élèves : Gratuit, Pro et Plus.) Puis il construit le contexte de l'élève et demande à Gemini d'écrire le message
  *    (3 secondes maximum, sinon banque de messages locale), et l'envoie sur TOUS ses appareils.
- * 4. Chaque enveloppe traitée est supprimée. Une enveloppe en retard de plus de 20 minutes est jetée sans envoi.
+ * 4. Chaque enveloppe est supprimée juste AVANT son envoi (jamais envoyée deux fois, même si un passage est coupé).
+ *    Une enveloppe en retard de plus de 20 minutes est jetée sans envoi.
  *
  * Accès : secret CRON_SECRET, dans l'en-tête « X-Cron-Secret », « Authorization: Bearer … » ou « ?key=… ».
  * Outils (même secret) : ?diagnostic=1 (état de la configuration), ?test=<email>&situation=avant|retard|manquee|rattrapage|rappel
@@ -36,6 +37,7 @@ import { activeGoalOf, savedGoalOf } from './_studyGoal.js';
 import { rolloverLeague } from './_leagueRollover.js';
 import { leagueCol, candleOf, weekStartMs } from './_leagueRules.js';
 import { firstNameOf, nextWeekPourDemain, tomorrowMessage, tomorrowPayload } from './_tomorrowAlert.js';
+import { takeOnce, unchanged } from './_once.js';
 import { nextWeekRendezvous, rendezvousMessage, rendezvousPayload, rendezvousTtl } from './_rendezvousAlert.js';
 
 // Clé PUBLIQUE utilisée par l'application pour abonner les téléphones (src/services/webPushService.ts).
@@ -43,6 +45,10 @@ import { nextWeekRendezvous, rendezvousMessage, rendezvousPayload, rendezvousTtl
 const APP_VAPID_PUBLIC_KEY = 'BFMUUoknQ9de4CCl1wew4j3SGHtMDBRpk9DhE1vAH3OewLXF8m43FhO26yq1X5eeOZ97jNvbScN_41u10gxy4PY';
 const STALE_MS = 20 * 60 * 1000;
 const MAX_PER_RUN = 150;
+/** Vercel coupe la route à 60 s : après 40 s, on ne commence plus rien, le passage suivant (1 min) continue. */
+const RUN_BUDGET_MS = 40 * 1000;
+/** Service d'envoi qui ne répond pas : abandonné après 8 s (sans limite, un seul appareil bloquait tout le passage). */
+const PUSH_TIMEOUT_MS = 8000;
 /** Rappel du jour (bougie + quête, « Pour demain ») : encore utile 1 h plus tard si le téléphone était hors connexion. */
 const REMINDER_TTL_S = 60 * 60;
 /**
@@ -377,7 +383,7 @@ async function sendToDevices(subs, payload, { ttl = 900 } = {}) {
   const errors = [];
   await Promise.all(subs.map(async ({ key, subscription }) => {
     try {
-      await webpush.sendNotification(subscription, payload, { TTL: ttl, urgency: 'high' });
+      await webpush.sendNotification(subscription, payload, { TTL: ttl, urgency: 'high', timeout: PUSH_TIMEOUT_MS });
       delivered += 1;
     } catch (err) {
       const code = err?.statusCode;
@@ -386,6 +392,17 @@ async function sendToDevices(subs, payload, { ttl = 900 } = {}) {
     }
   }));
   return { delivered, dead, errors };
+}
+
+/**
+ * Prend une enveloppe : la supprime (et dépose, s'il y a lieu, celle de la semaine suivante) dans la même écriture.
+ * Faux si un autre passage l'a déjà prise, ou si l'appli vient de la changer ou de l'annuler : on n'envoie rien.
+ */
+async function takeEnvelope(db, e, next) {
+  const batch = db.batch();
+  batch.delete(e.ref, ...unchanged(e.snap));
+  if (next) batch.set(db.collection('push_queue').doc(next.id), next.data);
+  return takeOnce(() => batch.commit());
 }
 
 async function removeDeadSubscriptions(db, userId, deadKeys) {
@@ -431,14 +448,14 @@ async function examReminders(db, nowMs) {
     .where('endsAt', '<', nowMs + 31 * 60000)
     .limit(200)
     .get();
-  const due = snap.docs.map((d) => ({ ref: d.ref, data: d.data(), plan: dueExamReminder(d.data(), nowMs) })).filter((x) => x.plan);
+  const due = snap.docs.map((d) => ({ snap: d, ref: d.ref, data: d.data(), plan: dueExamReminder(d.data(), nowMs) })).filter((x) => x.plan);
   if (!due.length) return { sent: 0 };
   const people = await loadUsers(db, due.map((x) => x.data.uid), { goals: false });
   let sent = 0;
-  await Promise.all(due.map(async ({ ref, data, plan }) => {
+  await Promise.all(due.map(async ({ snap: seen, ref, data, plan }) => {
     const subs = subscriptionsOf(people.get(data.uid)?.device);
     // Marqué « envoyé » d'abord : un passage du cron qui se croise avec celui-ci n'envoie pas en double
-    await ref.update({ sent: [...new Set([...(data.sent || []), ...plan.markSent])] });
+    if (!(await takeOnce(() => ref.update({ sent: [...new Set([...(data.sent || []), ...plan.markSent])] }, ...unchanged(seen))))) return;
     if (!subs.length) return;
     const payload = JSON.stringify({
       title: plan.reminder.title,
@@ -495,8 +512,8 @@ async function holidayHeartReminders(db, nowMs) {
     if (plan.action === 'wait') return;
     if (plan.action === 'defer') { await d.ref.update({ heartsFullAt: plan.at }); return; }
     // Marqué d'abord : un passage du cron qui se croise avec celui-ci n'envoie pas en double
-    await d.ref.update(plan.action === 'send' ? { heartsFullAt: null, heartsNotifiedDay: plan.day } : { heartsFullAt: null });
-    if (plan.action !== 'send') return;
+    const mark = plan.action === 'send' ? { heartsFullAt: null, heartsNotifiedDay: plan.day } : { heartsFullAt: null };
+    if (!(await takeOnce(() => d.ref.update(mark, ...unchanged(d)))) || plan.action !== 'send') return;
     const subs = subscriptionsOf(person.device);
     if (!subs.length) return;
     const payload = JSON.stringify({
@@ -800,7 +817,7 @@ export default async function handler(req, res) {
     // ----- Traitement normal de la file -----
     const snap = await db.collection('push_queue').where('sendAt', '<=', nowMs).limit(MAX_PER_RUN).get();
     const envelopes = snap.docs
-      .map((d) => ({ id: d.id, ref: d.ref, data: d.data() }))
+      .map((d) => ({ id: d.id, ref: d.ref, data: d.data(), snap: d }))
       .filter((e) => e.data?.type !== 'device_sub' && !e.id.startsWith('device_'));
 
     // « Pour demain » et les rendez-vous ont leur propre texte : l'objectif n'est pas lu pour eux
@@ -820,10 +837,24 @@ export default async function handler(req, res) {
     const stats = { found: envelopes.length, sent: 0, delivered: 0, ai: 0, fallback: 0, skipped: {}, errors: [] };
     const skip = (reason) => { stats.skipped[reason] = (stats.skipped[reason] || 0) + 1; };
     const sentByUser = new Map(); // messages envoyés pendant ce passage, par élève
+    const late = () => Date.now() - nowMs > RUN_BUDGET_MS;
+    let requeued = 0;
 
     await mapWithLimit(envelopes, 8, async (e) => {
+      if (late()) return skip('passage trop long : au suivant');
       const env = e.data;
       const person = people.get(env.userId) || {};
+      // Prise d'abord : envoyée ou écartée, elle quitte la file. Si l'élève n'a pas rouvert KONAN depuis 6 jours, la
+      // même alerte est reprogrammée la semaine suivante (notifications autonomes)
+      const next = nextWeekEnvelope(e.id, env, person.device, nowMs);
+      let taken = false;
+      try {
+        taken = await takeEnvelope(db, e, next);
+      } catch {
+        return skip('base indisponible : au passage suivant'); // surtout ne pas envoyer : elle repartirait chaque minute
+      }
+      if (!taken) return skip('déjà prise ou changée');
+      if (next) requeued += 1;
       if (nowMs - Number(env.sendAt) > STALE_MS) return skip('trop tard (plus de 20 min)');
       // Notifications ouvertes à TOUS les élèves (Gratuit, Pro, Plus) : pas de filtre sur la formule
       const subs = subscriptionsOf(person.device);
@@ -886,29 +917,14 @@ export default async function handler(req, res) {
     await Promise.all([...sentByUser.entries()].map(([userId, msgs]) =>
       rememberMessages(db, userId, recentOf(people.get(userId)?.device), msgs)));
 
-    // Chaque enveloppe traitée (envoyée ou écartée) quitte la file ; si l'élève n'a pas rouvert KONAN
-    // depuis 6 jours, la même alerte est reprogrammée la semaine suivante (notifications autonomes)
-    let requeued = 0;
-    for (let i = 0; i < envelopes.length; i += 200) {
-      const batch = db.batch();
-      for (const e of envelopes.slice(i, i + 200)) {
-        batch.delete(e.ref);
-        const next = nextWeekEnvelope(e.id, e.data, people.get(e.data.userId)?.device, nowMs);
-        if (next) {
-          batch.set(db.collection('push_queue').doc(next.id), next.data);
-          requeued += 1;
-        }
-      }
-      await batch.commit();
-    }
     stats.requeued = requeued;
 
     // Le cron passe chaque minute, mais une recherche dans Firestore compte même quand elle ne trouve rien
     // (≈ 13 000 lectures par jour pour rien, avant le 2026-12-30) : chaque tâche a son rythme.
-    const every = (minutes) => cronTurn(nowMs, minutes);
+    const every = (minutes) => cronTurn(nowMs, minutes) && !late();
 
     // Ligue : fin de semaine (montées et descentes de division), une seule fois par semaine
-    if (every(5) || nowMs - weekStartMs(nowMs) < 60 * 60000) {
+    if (every(5) || (nowMs - weekStartMs(nowMs) < 60 * 60000 && !late())) {
       try {
         const league = await rolloverLeague(db, nowMs);
         if (league) stats.league = league;
@@ -924,6 +940,17 @@ export default async function handler(req, res) {
         if (exams.sent) stats.examReminders = exams;
       } catch (e) {
         stats.examError = String(e?.message || e).slice(0, 120);
+      }
+    }
+
+    // Paiements SasPay commencés : vérifiés ici aussi, pour l'élève qui a payé sans revenir dans l'appli
+    if (every(5)) {
+      try {
+        const { followSaspay } = await import('./_subscriptionStore.js');
+        const saspay = await followSaspay(db, { nowMs, sweep: cronTurn(nowMs, 360), isLate: late });
+        if (saspay) stats.saspay = saspay;
+      } catch (e) {
+        stats.saspayError = String(e?.message || e).slice(0, 120);
       }
     }
 
