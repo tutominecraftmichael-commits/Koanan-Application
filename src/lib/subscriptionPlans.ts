@@ -160,10 +160,10 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     available: true,
     recommended: true,
     features: [
-      { title: 'Préparation aux devoirs (Seconde, Première, Terminale, Licence 1 et Licence 2 ENTD et SRIT)', detail: 'Séries de 30 questions, sujets de 2 h au format officiel, copie corrigée sur 20.' },
-      { title: 'Mode « Je ne comprends pas »', detail: 'KONE, le meilleur ami de KONAN, devient ton professeur particulier : il t’explique, te fait faire des exercices et vérifie que tu as compris. Toutes les matières, 30 messages par jour.' },
+      { title: 'Préparation aux devoirs (Seconde, Première, Terminale, Licence 1 et Licence 2 ENTD et SRIT)', detail: 'Séries de 30 questions, sujets de 2 h au format officiel, copie corrigée sur 20. 8 sujets et 8 corrections par mois.' },
+      { title: 'Mode « Je ne comprends pas »', detail: 'KONE, le meilleur ami de KONAN, devient ton professeur particulier : il t’explique, te fait faire des exercices et vérifie que tu as compris. Toutes les matières, 150 messages et 30 réponses à voix haute par mois (30 messages par jour au plus).' },
       { title: 'Méthode Feynman à l’oral', detail: 'Explique ta leçon à voix haute après tes mini-leçons, KONE te corrige : 3 vocaux par jour.' },
-      { title: 'Imports d’emploi du temps illimités', detail: 'PDF, photo ou texte, sans limite d’imports.' },
+      { title: 'Change ton emploi du temps quand tu veux', detail: 'PDF, photo ou texte, 8 lectures par jour au plus.' },
     ],
   },
   {
@@ -176,7 +176,7 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     available: true,
     features: [
       { title: 'KONE s’adapte à ton objectif', detail: '12 de moyenne, une mention ou major : sa façon de te parler, son exigence et tes devoirs changent.' },
-      { title: 'KONE presque sans limite', detail: '100 messages et 40 réponses à voix haute par jour.' },
+      { title: 'Deux fois plus de KONE', detail: '300 messages et 60 réponses à voix haute par mois (100 messages par jour au plus).' },
       { title: 'Photo de ton exercice', detail: 'Prends-le en photo : KONE le lit et t’explique la méthode (20 photos par jour).' },
       { title: 'Pose ta question à l’oral', detail: 'Parle à KONE au lieu d’écrire.' },
       { title: 'Corrige n’importe quel devoir en photo', detail: 'L’énoncé de ton professeur + ta copie : note sur 20 et correction détaillée (3 par jour).' },
@@ -205,8 +205,8 @@ export const PAYMENTS_OPEN = true;
 /** Avertissement montré AVANT de payer Pro aux classes qui n'ont pas encore les cours guidés ni les devoirs. */
 export const PRO_NO_COURSES_NOTICE =
   'Ta classe n’a pas encore les cours guidés ni la préparation aux devoirs dans KONAN. '
-  + 'Avec Pro, tu as le mode « Je ne comprends pas » (KONE dans toutes les matières, 30 messages par jour), '
-  + 'la méthode Feynman à l’oral et les imports d’emploi du temps illimités, mais pas encore de cours.';
+  + 'Avec Pro, tu as le mode « Je ne comprends pas » (KONE dans toutes les matières, 150 messages par mois), '
+  + 'la méthode Feynman à l’oral et ton emploi du temps à changer quand tu veux, mais pas encore de cours.';
 
 /** Même avertissement pour l'élève d'un pays dont les cours ne sont pas prêts (fondateur, 2026-12-28 : « on va prévenir l'élève »). */
 export const PRO_OUTSIDE_PROGRAM_NOTICE =

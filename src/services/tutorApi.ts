@@ -50,8 +50,11 @@ export interface TutorStatus {
   paid: boolean;
   limit: number;
   remaining: number;
+  /** Messages et voix restants ce mois-ci (null : ancien serveur) */
+  monthRemaining: number | null;
   voiceLimit: number;
   voiceRemaining: number;
+  voiceMonthRemaining: number | null;
   /** KONAN Plus : photo de l'exercice et question à l'oral */
   plus: boolean;
   photoLimit: number;
@@ -61,11 +64,13 @@ export interface TutorStatus {
 }
 
 export type TutorError =
-  | 'PAID_PRO_REQUIRED' | 'DAILY_LIMIT' | 'TRIES_LIMIT' | 'TUTOR_BUSY' | 'AI_UNAVAILABLE' | 'TUTOR_OFF'
+  | 'PAID_PRO_REQUIRED' | 'DAILY_LIMIT' | 'MONTH_LIMIT' | 'TRIES_LIMIT' | 'TUTOR_BUSY' | 'AI_UNAVAILABLE' | 'TUTOR_OFF'
   | 'UNAUTHORIZED' | 'TOKEN_EXPIRED' | 'EMPTY_MESSAGE' | 'NETWORK' | 'UNKNOWN'
-  | 'VOICE_DAILY_LIMIT' | 'VOICE_UNAVAILABLE'
+  | 'VOICE_DAILY_LIMIT' | 'VOICE_MONTH_LIMIT' | 'VOICE_UNAVAILABLE'
   | 'PLUS_REQUIRED' | 'PHOTO_DAILY_LIMIT' | 'BAD_PIECE' | 'PIECE_TOO_LARGE'
   | 'KONE_ON_STRIKE';
+
+const numberOr = <T,>(v: unknown, other: T): number | T => (typeof v === 'number' ? v : other);
 
 async function call(body: Record<string, unknown>): Promise<{ ok: boolean; json: any }> {
   const user = auth?.currentUser;
@@ -90,8 +95,10 @@ export async function getTutorStatus(): Promise<TutorStatus | null> {
       paid: json.paid === true,
       limit: Number(json.limit) || 0,
       remaining: Number(json.remaining) || 0,
+      monthRemaining: numberOr(json.monthRemaining, null),
       voiceLimit: Number(json.voiceLimit) || 0,
       voiceRemaining: Number(json.voiceRemaining) || 0,
+      voiceMonthRemaining: numberOr(json.voiceMonthRemaining, null),
       plus: json.plus === true,
       photoLimit: Number(json.photoLimit) || 0,
       photoRemaining: Number(json.photoRemaining) || 0,
@@ -141,7 +148,7 @@ export async function sendTutorMessage(
   messages: TutorMessage[],
   context: TutorContext,
   piece?: TutorPiece | null,
-): Promise<{ ok: true; reply: TutorReply; remaining: number; photoRemaining?: number } | { ok: false; error: TutorError; remaining?: number; photoRemaining?: number }> {
+): Promise<{ ok: true; reply: TutorReply; remaining: number; monthRemaining?: number; photoRemaining?: number } | { ok: false; error: TutorError; remaining?: number; monthRemaining?: number; photoRemaining?: number }> {
   try {
     const { ok, json } = await call({
       action: 'tutor',
@@ -151,9 +158,10 @@ export async function sendTutorMessage(
       })),
       ...(piece ? { piece } : {}),
     });
-    const photoRemaining = typeof json?.photoRemaining === 'number' ? json.photoRemaining : undefined;
-    if (!ok) return { ok: false, error: (json?.error as TutorError) || 'UNKNOWN', remaining: typeof json?.remaining === 'number' ? json.remaining : undefined, photoRemaining };
-    return { ok: true, reply: json.reply, remaining: Number(json.remaining) || 0, photoRemaining };
+    const photoRemaining = numberOr(json?.photoRemaining, undefined);
+    const monthRemaining = numberOr(json?.monthRemaining, undefined);
+    if (!ok) return { ok: false, error: (json?.error as TutorError) || 'UNKNOWN', remaining: numberOr(json?.remaining, undefined), monthRemaining, photoRemaining };
+    return { ok: true, reply: json.reply, remaining: Number(json.remaining) || 0, monthRemaining, photoRemaining };
   } catch {
     return { ok: false, error: 'NETWORK' };
   }
@@ -204,14 +212,15 @@ export function splitForVoice(text: string, firstMax = 170): string[] {
 }
 
 /** KONE lit un message à voix haute : renvoie un son (WAV) prêt à jouer. */
-export async function speakTutor(text: string, part = 0): Promise<{ ok: true; src: string; voiceRemaining: number } | { ok: false; error: TutorError; voiceRemaining?: number }> {
+export async function speakTutor(text: string, part = 0): Promise<{ ok: true; src: string; voiceRemaining: number; voiceMonthRemaining?: number } | { ok: false; error: TutorError; voiceRemaining?: number; voiceMonthRemaining?: number }> {
   try {
     // part > 0 : suite d'une réponse déjà comptée (préparée en même temps que le début)
     const { ok, json } = await call({ action: 'tutor_voice', text: text.slice(0, 4000), part });
+    const voiceMonthRemaining = numberOr(json?.voiceMonthRemaining, undefined);
     if (!ok || !json.audio) {
-      return { ok: false, error: (json?.error as TutorError) || 'VOICE_UNAVAILABLE', voiceRemaining: typeof json?.voiceRemaining === 'number' ? json.voiceRemaining : undefined };
+      return { ok: false, error: (json?.error as TutorError) || 'VOICE_UNAVAILABLE', voiceRemaining: numberOr(json?.voiceRemaining, undefined), voiceMonthRemaining };
     }
-    return { ok: true, src: `data:${json.mimeType || 'audio/wav'};base64,${json.audio}`, voiceRemaining: Number(json.voiceRemaining) || 0 };
+    return { ok: true, src: `data:${json.mimeType || 'audio/wav'};base64,${json.audio}`, voiceRemaining: Number(json.voiceRemaining) || 0, voiceMonthRemaining };
   } catch {
     return { ok: false, error: 'NETWORK' };
   }

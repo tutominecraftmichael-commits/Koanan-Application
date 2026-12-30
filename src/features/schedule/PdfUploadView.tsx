@@ -658,7 +658,7 @@ export const PdfUploadView: React.FC<PdfUploadViewProps> = ({
         <div className="rounded-2xl border border-blue-200 bg-blue-50 p-4 dark:border-blue-400/25 dark:bg-blue-500/10" role="alert">
           <p className="m-0 text-[15px] font-bold text-slate-900 dark:text-white">Tes 3 imports gratuits sont utilisés.</p>
           <p className="m-0 mt-1 text-[13.5px] leading-snug text-slate-700 dark:text-slate-300">
-            Tu peux encore écrire ou coller ton emploi du temps dans la case plus bas : c’est gratuit. Avec KONAN Pro, les imports sont illimités.
+            Tu peux encore écrire ou coller ton emploi du temps dans la case plus bas : c’est gratuit. Avec KONAN Pro, tu peux en importer jusqu’à 8 par jour.
           </p>
           {onViewPricing && (
             <button type="button" onClick={onViewPricing} className="k-btn mt-3 !min-h-[46px] !text-[15px]">Voir les formules</button>

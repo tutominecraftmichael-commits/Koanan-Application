@@ -110,7 +110,7 @@ export function checkPdfImportAccess(
 
   return {
     allowed: false,
-    reason: "La formule Gratuite est limitée à 3 imports d'emploi du temps. Passez à KONAN PRO pour un usage illimité.",
+    reason: "La formule Gratuite est limitée à 3 imports d'emploi du temps. Avec KONAN PRO, tu peux en faire jusqu'à 8 par jour.",
     requiredTier: 'pro',
   };
 }

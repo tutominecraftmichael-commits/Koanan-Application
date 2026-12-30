@@ -217,10 +217,79 @@ await group('Base injoignable : on refuse au lieu de payer sans compter', async 
   eq('réponses', [ok(r), calls], [0, 0]);
 });
 
+// --- Plafonds du mois (fondateur, 2026-12-30) ---
+const DEC1 = Date.UTC(2026, 11, 1, 10);
+const PAYE = { 'subscriptions/pro': { tier: 'pro', endsAt: '2027-06-01T00:00:00.000Z' }, 'subscriptions/plus': { tier: 'plus', endsAt: '2027-06-01T00:00:00.000Z' } };
+const avecPaiement = async (fn) => { process.env.KONAN_PAYMENTS = 'on'; try { await fn(); } finally { process.env.KONAN_PAYMENTS = ''; } };
+const statut = (uid) => call('feynman', uid, { action: 'tutor_status' });
+
+await group('KONE par mois : Pro 150 messages, puis plus rien jusqu’au 1er', () => avecPaiement(async () => {
+  start(PAYE, DEC1); answer = KONE;
+  for (let j = 0; j < 4; j++) { mock.timers.setTime(DEC1 + j * DAY); eq(`jour ${j + 1}`, ok(await times(30, (i) => message('pro', i))), 30); }
+  mock.timers.setTime(DEC1 + 10 * DAY);
+  const r = await times(27, (i) => message('pro', i));
+  eq('reste 3 messages du mois : c’est ce qui est affiché', [Math.min(...r.map((x) => x.remaining)), Math.min(...r.map((x) => x.monthRemaining))], [3, 3]);
+  eq('au lendemain aussi (pas 30)', [(mock.timers.setTime(DEC1 + 11 * DAY), await statut('pro'))].map((s) => [s.remaining, s.monthRemaining, s.limit])[0], [3, 3, 30]);
+  const fin = await times(10, (i) => message('pro', i));
+  eq('10 envois en même temps : 3 passent', [ok(fin), err(fin, 'MONTH_LIMIT')], [3, 7]);
+  mock.timers.setTime(DEC1 + 30 * DAY);
+  eq('31 décembre : encore refusé', [(await message('pro')).error, calls], ['MONTH_LIMIT', 150]);
+  mock.timers.setTime(DEC1 + 31 * DAY);
+  const jan = await message('pro');
+  eq('1er janvier : tout est revenu', [jan.status, jan.remaining, jan.monthRemaining], [200, 29, 149]);
+}));
+
+await group('Voix par mois : Pro 30, suites comprises ; une panne n’en mange pas', () => avecPaiement(async () => {
+  start(PAYE, DEC1); answer = son;
+  for (let j = 0; j < 3; j++) { mock.timers.setTime(DEC1 + j * DAY); await times(10, () => voix('pro')); }
+  mock.timers.setTime(DEC1 + 3 * DAY);
+  const r = await voix('pro');
+  eq('quatrième jour', [r.error, r.voiceRemaining, r.voiceMonthRemaining], ['VOICE_MONTH_LIMIT', 0, 0]);
+  start(PAYE, DEC1); answer = PANNE;
+  await times(8, () => voix('pro')); await times(8, (i) => message('pro', i));
+  const s = await statut('pro');
+  eq('après une panne', [s.voiceMonthRemaining, s.monthRemaining, s.voiceRemaining, s.remaining], [30, 150, 10, 30]);
+}));
+
+await group('Plus : 300 messages par mois, et les 100 du jour tiennent toujours', () => avecPaiement(async () => {
+  start(PAYE, DEC1); answer = KONE;
+  for (let j = 0; j < 3; j++) { mock.timers.setTime(DEC1 + j * DAY); eq(`jour ${j + 1}`, ok(await times(110, (i) => message('plus', i))), 100); }
+  mock.timers.setTime(DEC1 + 3 * DAY);
+  eq('quatrième jour', (await message('plus')).error, 'MONTH_LIMIT');
+}));
+
+await group('Devoirs par mois : Pro 8 sujets et 8 corrections ; Plus compté, pas limité', () => avecPaiement(async () => {
+  start(PAYE, DEC1);
+  const jours = { pro: [], plus: [] };
+  for (let j = 0; j < 10; j++) {
+    mock.timers.setTime(DEC1 + j * DAY);
+    for (const u of ['pro', 'plus']) {
+      answer = SUJET; const s = await askSujet(u, { chapitres: [{ titre: `C${j}` }] });
+      answer = COPIE; const c = await askCopie(u, j);
+      jours[u].push([s, c]);
+    }
+  }
+  const bilan = (u, k) => [ok(jours[u].map((x) => x[k])), err(jours[u].map((x) => x[k]), 'MONTH_LIMIT')];
+  eq('Pro', [bilan('pro', 0), bilan('pro', 1)], [[8, 2], [8, 2]]);
+  eq('Plus', [bilan('plus', 0), bilan('plus', 1)], [[10, 0], [10, 0]]);
+  mock.timers.setTime(DEC1 + 10 * DAY); answer = FLOUE;
+  await call('exam-correct', 'plus', { mode: 'photo', classe: 'Tle', sujetImages: [image(1)], copyImages: [image(2)] });
+  eq('un devoir en photo ne remet pas le mois à zéro', db.data('exam_usage/plus').mois?.sujet, 10);
+  mock.timers.setTime(DEC1 + 31 * DAY); answer = SUJET;
+  eq('1er janvier', (await askSujet('pro')).status, 200);
+}));
+
+await group('Réponse perdue à minuit : le mois est rendu quand même', async () => {
+  start({}, Date.UTC(2026, 11, 5, 23, 59, 59));
+  answer = () => { mock.timers.setTime(Date.UTC(2026, 11, 6, 0, 0, 1)); return PANNE(); };
+  await message('awa');
+  eq('mois', db.data('tutor_usage/awa').mois?.count, 0);
+});
+
 await group('Compte administrateur : compté, jamais refusé', async () => {
   start(); answer = COPIE;
-  const r = await times(6, (i) => askCopie('admin', i));
-  eq('corrections', ok(r), 6);
+  const r = await times(12, (i) => askCopie('admin', i));
+  eq('corrections', [ok(r), db.data('exam_usage/admin').mois?.correction], [12, 12]);
 });
 
 console.log(bad ? `${bad} ÉCHEC(S) sur ${checks} contrôles` : `TOUT OK (${checks} contrôles)`);

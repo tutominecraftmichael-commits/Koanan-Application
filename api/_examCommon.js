@@ -10,6 +10,8 @@ import { parseAiJson, protectLatexEscapes, restoreLatexControls } from './_aiTex
 import { WASTED_PER_DAY, giveBack, paidForNothing, takeUsage } from './_aiUsage.js';
 
 export const MODELS = ['gemini-3.5-flash', 'gemini-3.5-flash-lite'];
+/** KONAN Pro : 8 sujets et 8 corrections par mois civil (fondateur, 2026-12-30), écrits sur la page des offres. */
+export const PRO_EXAMS_PER_MONTH = 8;
 
 let initializeApp, getApps, cert, getFirestore;
 export async function getDb() {
@@ -93,10 +95,11 @@ export async function guard(req, res) {
   }
   // Devoirs = KONAN Pro. Quand le paiement est activé, seul un abonnement payé (vérifié par le serveur) y donne accès.
   // Le compte administrateur a toujours accès (isAdminPayload).
+  let tier = 'pro';
   if (paymentsEnabled() && !admin) {
     try {
       const { serverPlanTier } = await import('./_subscriptionStore.js');
-      const tier = await serverPlanTier(await getDb(), uid, null);
+      tier = await serverPlanTier(await getDb(), uid, null);
       if (tier !== 'pro' && tier !== 'plus') {
         send(res, 403, { success: false, error: 'PRO_REQUIRED' });
         return null;
@@ -106,7 +109,7 @@ export async function guard(req, res) {
       return null;
     }
   }
-  return { uid, apiKey, admin };
+  return { uid, apiKey, admin, tier };
 }
 
 /** Empreinte d'une demande : la même, renvoyée après une coupure de réseau, n'est pas comptée deux fois. */
@@ -114,7 +117,7 @@ export const requestKey = (...parts) => createHash('sha256').update(JSON.stringi
 
 /**
  * Prend un sujet ou une correction du jour (Firestore exam_usage/<uid>, écrit par le serveur seulement), AVANT d'appeler
- * l'IA. Administrateur : compté, jamais refusé. Si la limite est atteinte, la réponse est déjà envoyée (null).
+ * l'IA. En Pro, un plafond par mois s'ajoute. Administrateur : compté, jamais refusé. Si la limite est atteinte, la réponse est déjà envoyée (null).
  * @returns {{ remaining, lost(error), unreadable() }} lost et unreadable rendent l'unité et donnent le nouveau reste
  */
 export async function takeExam(res, ctx, kind, limit, key) {
@@ -126,6 +129,7 @@ export async function takeExam(res, ctx, kind, limit, key) {
       ref: db.collection('exam_usage').doc(ctx.uid),
       add: { [kind]: 1 },
       max: ctx.admin ? {} : { [kind]: limit },
+      month: { [kind]: ctx.admin || ctx.tier === 'plus' ? Infinity : PRO_EXAMS_PER_MONTH },
       stop: ctx.admin ? {} : { rates: WASTED_PER_DAY },
       redo: { field: kind, key },
       info: { userId: ctx.uid },
@@ -137,7 +141,7 @@ export async function takeExam(res, ctx, kind, limit, key) {
   const left = (used) => Math.max(0, limit - used);
   const used = Number(ticket.counts[0][kind]) || 0;
   if (!ticket.ok) {
-    send(res, 429, { success: false, error: ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining: left(used) });
+    send(res, 429, { success: false, error: ticket.byMonth ? 'MONTH_LIMIT' : ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining: ticket.byMonth ? 0 : left(used) });
     return null;
   }
   const before = left(ticket.items[0].add[kind] ? used - 1 : used);

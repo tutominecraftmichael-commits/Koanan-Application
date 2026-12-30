@@ -167,6 +167,7 @@ const clockLabel = (ms: number) => { const d = new Date(ms); return `${d.getHour
 
 const ERRORS: Record<string, string> = {
   DAILY_LIMIT: 'Tu as déjà eu ton sujet ou ta correction du jour (1 sujet et 1 correction par jour). Reviens demain !',
+  MONTH_LIMIT: 'Tu as utilisé tes 8 sujets ou tes 8 corrections de ce mois-ci. Ça revient le 1er du mois prochain !',
   TRIES_LIMIT: 'Plusieurs essais n’ont pas abouti aujourd’hui. Réessaie demain. Pour une copie, prends tes photos bien à plat, avec de la lumière.',
   UNAUTHORIZED: 'Connecte-toi à ton compte pour utiliser les sujets de devoir.',
   TOKEN_EXPIRED: 'Ta connexion a expiré : ferme et rouvre KONAN, puis réessaie.',

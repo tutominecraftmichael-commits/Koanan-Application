@@ -197,7 +197,7 @@ export const FeynmanChallenge: React.FC<Props> = ({ notion, reference, classe, m
     const r = await speakTutor([verdict.conseil, verdict.modele ? `Par exemple : ${verdict.modele}` : ''].filter(Boolean).join(' '));
     if (!r.ok) {
       setVoice('idle');
-      setVoiceNote(r.error === 'VOICE_DAILY_LIMIT' ? 'La voix de KONE revient demain.' : 'KONE n’a pas pu parler cette fois. Tu peux lire son conseil.');
+      setVoiceNote(r.error === 'VOICE_MONTH_LIMIT' ? 'La voix de KONE revient le 1er du mois prochain.' : r.error === 'VOICE_DAILY_LIMIT' ? 'La voix de KONE revient demain.' : 'KONE n’a pas pu parler cette fois. Tu peux lire son conseil.');
       return;
     }
     a.src = r.src;
