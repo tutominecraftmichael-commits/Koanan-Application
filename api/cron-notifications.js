@@ -34,7 +34,7 @@ import {
 import { generateKonanMessage, mapWithLimit } from './_konanAI.js';
 import { activeGoalOf, savedGoalOf } from './_studyGoal.js';
 import { rolloverLeague } from './_leagueRollover.js';
-import { leagueCol, candleOf } from './_leagueRules.js';
+import { leagueCol, candleOf, weekStartMs } from './_leagueRules.js';
 import { firstNameOf, nextWeekPourDemain, tomorrowMessage, tomorrowPayload } from './_tomorrowAlert.js';
 import { nextWeekRendezvous, rendezvousMessage, rendezvousPayload, rendezvousTtl } from './_rendezvousAlert.js';
 
@@ -141,28 +141,30 @@ function subscriptionsOf(deviceData) {
   return out;
 }
 
-async function loadUsers(db, userIds) {
+/** `goals: false` : objectifs non lus (messages qui ne parlent pas de l'objectif) ; ou la liste des élèves à regarder. */
+async function loadUsers(db, userIds, { goals: wantGoals = true } = {}) {
   const ids = [...new Set(userIds)].filter(Boolean);
   if (!ids.length) return new Map();
   const userRefs = ids.map((id) => db.collection('users').doc(id));
   const deviceRefs = ids.map((id) => db.collection('push_queue').doc(`device_${id}`));
-  const goalRefs = ids.map((id) => db.collection('study_goals').doc(id));
+  const goalIds = !wantGoals ? [] : wantGoals === true ? ids : ids.filter((id) => wantGoals.has(id));
   const [userSnaps, deviceSnaps, goalSnaps] = await Promise.all([
     db.getAll(...userRefs),
     db.getAll(...deviceRefs),
-    db.getAll(...goalRefs).catch(() => []), // objectifs illisibles : notifications au ton habituel
+    // objectifs illisibles : notifications au ton habituel
+    goalIds.length ? db.getAll(...goalIds.map((id) => db.collection('study_goals').doc(id))).catch(() => []) : [],
   ]);
   // Objectif KONAN Plus (12, 16, major) : seulement si l'élève a encore Plus (abonnement relu pour eux seuls)
-  const goals = await Promise.all(ids.map((id, i) => {
+  const goalOf = new Map(await Promise.all(goalIds.map(async (id, i) => {
     const snap = goalSnaps[i];
-    return activeGoalOf(db, id, savedGoalOf(snap?.exists ? snap.data() : null));
-  }));
+    return [id, await activeGoalOf(db, id, savedGoalOf(snap?.exists ? snap.data() : null))];
+  })));
   const map = new Map();
   ids.forEach((id, i) => {
     map.set(id, {
       user: userSnaps[i].exists ? userSnaps[i].data() : null,
       device: deviceSnaps[i].exists ? deviceSnaps[i].data() : null,
-      goal: goals[i] || '',
+      goal: goalOf.get(id) || '',
     });
   });
   return map;
@@ -431,7 +433,7 @@ async function examReminders(db, nowMs) {
     .get();
   const due = snap.docs.map((d) => ({ ref: d.ref, data: d.data(), plan: dueExamReminder(d.data(), nowMs) })).filter((x) => x.plan);
   if (!due.length) return { sent: 0 };
-  const people = await loadUsers(db, due.map((x) => x.data.uid));
+  const people = await loadUsers(db, due.map((x) => x.data.uid), { goals: false });
   let sent = 0;
   await Promise.all(due.map(async ({ ref, data, plan }) => {
     const subs = subscriptionsOf(people.get(data.uid)?.device);
@@ -485,7 +487,7 @@ async function holidayHeartReminders(db, nowMs) {
     .get();
   const docs = snap.docs.filter((d) => !d.id.includes('__')); // jamais l'état simulé de l'admin
   if (!docs.length) return { sent: 0 };
-  const people = await loadUsers(db, docs.map((d) => d.id));
+  const people = await loadUsers(db, docs.map((d) => d.id), { goals: false });
   let sent = 0;
   await Promise.all(docs.map(async (d) => {
     const person = people.get(d.id) || {};
@@ -598,6 +600,9 @@ async function holidayGreetings(db, nowMs) {
   if (sent) await cursorRef.update({ sent: FieldValue.increment(sent) }).catch(() => {});
   return { day: g.day, batch: docs.length, sent };
 }
+
+/** Est-ce le tour d'une tâche qui passe toutes les `minutes` minutes ? (le cron, lui, passe chaque minute) */
+export const cronTurn = (nowMs, minutes) => Math.floor(nowMs / 60000) % minutes === 0;
 
 /** Fonctions internes exposées pour les tests à blanc (aucun accès réseau). */
 export const __test = { checkEnvelope, subscriptionsOf, planTierOf, nextWeekEnvelope, dueExamReminder, dailyReminderProgress, holidayHeartsPlan, holidayGreetingNow, greetingHourOk, holidayGreetings };
@@ -798,7 +803,9 @@ export default async function handler(req, res) {
       .map((d) => ({ id: d.id, ref: d.ref, data: d.data() }))
       .filter((e) => e.data?.type !== 'device_sub' && !e.id.startsWith('device_'));
 
-    const people = await loadUsers(db, envelopes.map((e) => e.data.userId));
+    // « Pour demain » et les rendez-vous ont leur propre texte : l'objectif n'est pas lu pour eux
+    const withGoal = new Set(envelopes.filter((e) => !e.data.pourDemain && !e.data.rendezvous).map((e) => e.data.userId));
+    const people = await loadUsers(db, envelopes.map((e) => e.data.userId), { goals: withGoal });
     // Rappels « bougie + quête » : on lit l'état réel de la bougie et des quêtes du jour dans la ligue
     const reminderUids = [...new Set(envelopes.filter((e) => e.data?.kind === 'rappel').map((e) => e.data.userId).filter(Boolean))];
     const playerByUid = new Map();
@@ -896,28 +903,38 @@ export default async function handler(req, res) {
     }
     stats.requeued = requeued;
 
+    // Le cron passe chaque minute, mais une recherche dans Firestore compte même quand elle ne trouve rien
+    // (≈ 13 000 lectures par jour pour rien, avant le 2026-12-30) : chaque tâche a son rythme.
+    const every = (minutes) => cronTurn(nowMs, minutes);
+
     // Ligue : fin de semaine (montées et descentes de division), une seule fois par semaine
-    try {
-      const league = await rolloverLeague(db, nowMs);
-      if (league) stats.league = league;
-    } catch (e) {
-      stats.leagueError = String(e?.message || e).slice(0, 120);
+    if (every(5) || nowMs - weekStartMs(nowMs) < 60 * 60000) {
+      try {
+        const league = await rolloverLeague(db, nowMs);
+        if (league) stats.league = league;
+      } catch (e) {
+        stats.leagueError = String(e?.message || e).slice(0, 120);
+      }
     }
 
     // Devoirs de 2 h en cours : rappels à 30 min et 5 min de la fin, puis « Temps écoulé » (même appli fermée)
-    try {
-      const exams = await examReminders(db, nowMs);
-      if (exams.sent) stats.examReminders = exams;
-    } catch (e) {
-      stats.examError = String(e?.message || e).slice(0, 120);
+    if (every(2)) {
+      try {
+        const exams = await examReminders(db, nowMs);
+        if (exams.sent) stats.examReminders = exams;
+      } catch (e) {
+        stats.examError = String(e?.message || e).slice(0, 120);
+      }
     }
 
     // Événement Fêtes : « Tes vies sont rechargées » (une par jour au plus, jamais la nuit)
-    try {
-      const hearts = await holidayHeartReminders(db, nowMs);
-      if (hearts.due) stats.holidayHearts = hearts;
-    } catch (e) {
-      stats.holidayHeartsError = String(e?.message || e).slice(0, 120);
+    if (every(5)) {
+      try {
+        const hearts = await holidayHeartReminders(db, nowMs);
+        if (hearts.due) stats.holidayHearts = hearts;
+      } catch (e) {
+        stats.holidayHeartsError = String(e?.message || e).slice(0, 120);
+      }
     }
 
     // Événement Fêtes : vœux de Noël (25/12) et du Nouvel An (01/01), une fois par élève
@@ -929,30 +946,37 @@ export default async function handler(req, res) {
     }
 
     // Ligue : « … vient de te dépasser ! » (2 par jour au plus, jamais la nuit, abandonnée si place reprise)
-    try {
-      const { runOvertakeAlerts } = await import('./_leagueOvertake.js');
-      const overtakes = await runOvertakeAlerts(db, nowMs, { loadUsers, subscriptionsOf, sendToDevices, removeDeadSubscriptions, mapWithLimit });
-      if (overtakes) stats.leagueOvertakes = overtakes;
-    } catch (e) {
-      stats.leagueOvertakesError = String(e?.message || e).slice(0, 120);
+    if (every(3)) {
+      try {
+        const { runOvertakeAlerts } = await import('./_leagueOvertake.js');
+        const overtakes = await runOvertakeAlerts(db, nowMs, { loadUsers, subscriptionsOf, sendToDevices, removeDeadSubscriptions, mapWithLimit });
+        if (overtakes) stats.leagueOvertakes = overtakes;
+      } catch (e) {
+        stats.leagueOvertakesError = String(e?.message || e).slice(0, 120);
+      }
     }
 
     // Entraide : réactions, commentaires et réponses au quiz sur les posts de l'élève (nuit : attend 7 h)
-    try {
-      const { runCommunityAlerts } = await import('./_communityAlerts.js');
-      const community = await runCommunityAlerts(db, nowMs, { loadUsers, subscriptionsOf, sendToDevices, removeDeadSubscriptions, mapWithLimit });
-      if (community) stats.community = community;
-    } catch (e) {
-      stats.communityError = String(e?.message || e).slice(0, 120);
+    if (every(2)) {
+      try {
+        const { runCommunityAlerts } = await import('./_communityAlerts.js');
+        const community = await runCommunityAlerts(db, nowMs, { loadUsers, subscriptionsOf, sendToDevices, removeDeadSubscriptions, mapWithLimit });
+        if (community) stats.community = community;
+      } catch (e) {
+        stats.communityError = String(e?.message || e).slice(0, 120);
+      }
     }
 
     // Bilan de la semaine aux parents par e-mail (dimanche 18 h, parents qui ont accepté seulement)
-    try {
-      const { runWeeklyReports } = await import('./_parentReport.js');
-      const reports = await runWeeklyReports(db, { nowMs });
-      if (reports.due) stats.parentReports = reports;
-    } catch (e) {
-      stats.parentReportError = String(e?.message || e).slice(0, 120);
+    // (dimanche : toutes les 5 min ; les autres jours, seulement les nouveaux essais après une panne)
+    if (every(now.getUTCDay() === 0 ? 5 : 30)) {
+      try {
+        const { runWeeklyReports } = await import('./_parentReport.js');
+        const reports = await runWeeklyReports(db, { nowMs });
+        if (reports.due) stats.parentReports = reports;
+      } catch (e) {
+        stats.parentReportError = String(e?.message || e).slice(0, 120);
+      }
     }
 
     return res.status(200).json({ success: true, durationMs: Date.now() - nowMs, stats, timestamp: now.toISOString() });

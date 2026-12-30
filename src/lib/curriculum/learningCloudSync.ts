@@ -1,7 +1,9 @@
 /**
  * Synchronisation de la progression des cours guidés avec le compte de l'élève (/api/learning-sync).
  *  - à l'ouverture d'un cours : on récupère la copie du compte et on la fusionne avec ce téléphone ;
- *  - à chaque changement (mini-leçon validée, réponse, marque-page) : envoi groupé quelques secondes après.
+ *  - à chaque changement (mini-leçon validée, réponse, marque-page) : envoi groupé, au plus un toutes les 90 secondes,
+ *    et tout de suite si l'appli passe en arrière-plan ou si l'élève se déconnecte. Avant le 2026-12-30, une leçon
+ *    faisait un envoi par réponse (Firestore gratuit : 20 000 écritures par jour pour tous les élèves).
  * Sans Internet, tout continue sur le téléphone ; l'envoi se refait au changement suivant.
  */
 import { auth } from '../firebase';
@@ -12,7 +14,7 @@ import { setLearningChangeListener } from './learningEvents';
 import { getHomeworkMap, mergeHomeworkMaps, replaceHomeworkMap } from '../homework';
 import { hasRdv, mergeRdv, parseRdv, readRdv, replaceRdv } from '../rendezvousStore';
 
-const PUSH_DELAY_MS = 4000;
+const PUSH_EVERY_MS = 90_000;
 let pushTimer: ReturnType<typeof setTimeout> | null = null;
 /** `account` : compte connecté au moment du changement ; jamais envoyé vers un autre (deux élèves, un seul téléphone). */
 let pending: { userId: string; account?: string } | null = null;
@@ -69,23 +71,22 @@ async function pushNow({ userId, account }: { userId: string; account?: string }
 
 function schedulePush(userId: string, account = auth?.currentUser?.uid): void {
   pending = { userId, account };
-  if (pushTimer) clearTimeout(pushTimer);
-  pushTimer = setTimeout(() => {
-    pushTimer = null;
-    const next = pending;
-    pending = null;
-    if (next) pushNow(next).catch(() => {});
-  }, PUSH_DELAY_MS);
+  // Le compte à rebours ne repart pas à chaque réponse : tout ce qui change d'ici là part dans le même envoi
+  if (!pushTimer) pushTimer = setTimeout(flushPendingPush, PUSH_EVERY_MS);
 }
 
-/** Envoie tout de suite ce qui attend (appli mise en arrière-plan ou fermée). */
+/** Envoie tout de suite ce qui attend (compte à rebours fini, appli mise en arrière-plan ou fermée). */
 function flushPendingPush(): void {
-  if (!pushTimer || !pending) return;
-  clearTimeout(pushTimer);
+  flushLearningPush().catch(() => {});
+}
+
+/** Même chose, en attendant la fin de l'envoi (déconnexion) : 5 secondes au plus. */
+export async function flushLearningPush(): Promise<void> {
+  if (pushTimer) clearTimeout(pushTimer);
   pushTimer = null;
   const next = pending;
   pending = null;
-  pushNow(next).catch(() => {});
+  if (next) await Promise.race([pushNow(next), new Promise<void>((r) => setTimeout(r, 5000))]);
 }
 
 /** Annule l'envoi en attente (suppression du compte : rien ne doit repartir vers le serveur). */

@@ -14,10 +14,23 @@ const wrap = async <T,>(body: Record<string, unknown>): Promise<CommunityResult<
   return r.ok ? { ok: true, data: r.data } : { ok: false, error: r.error };
 };
 
-export const fetchCommunity = () => wrap<{ posts: CommunityPost[]; myClass: string }>({ action: 'community_list' });
+/** Fil gardé en mémoire : revenir sur l'onglet dans les 3 minutes ne relit pas tout (jusqu'à 80 lectures Firestore). */
+const FEED_FRESH_MS = 3 * 60 * 1000;
+let feed: { uid: string; at: number; posts: CommunityPost[] } | null = null;
+export const recentFeed = (uid: string): CommunityPost[] | null => (feed && feed.uid === uid && Date.now() - feed.at < FEED_FRESH_MS ? feed.posts : null);
+/** Réaction, réponse ou suppression faite ici : le fil gardé suit (son heure ne change pas). */
+export const keepFeed = (uid: string, posts: CommunityPost[]) => { if (feed?.uid === uid) feed = { ...feed, posts }; };
 
-export const postCommunityQuestion = (input: { subject: string; chapterTitle: string; questionSnapshot: QuestionSnapshot; answer?: QuestionAnswerKey | null; content: string; authorClass?: string }) =>
-  wrap<{ id: string; answerable?: boolean }>({ action: 'community_question', ...input });
+export async function fetchCommunity(uid: string) {
+  const r = await wrap<{ posts: CommunityPost[]; myClass: string }>({ action: 'community_list' });
+  if (r.ok) feed = { uid, at: Date.now(), posts: r.data.posts };
+  return r;
+}
+
+export const postCommunityQuestion = (input: { subject: string; chapterTitle: string; questionSnapshot: QuestionSnapshot; answer?: QuestionAnswerKey | null; content: string; authorClass?: string }) => {
+  feed = null;
+  return wrap<{ id: string; answerable?: boolean }>({ action: 'community_question', ...input });
+};
 
 /** Répondre à une question partagée (une fois) : le serveur dit si c'est juste et donne la bonne réponse. */
 export const answerCommunity = (id: string, choice: number) =>
@@ -33,6 +46,7 @@ export const deleteCommunityPost = (id: string) => wrap<{ deleted: boolean }>({ 
 /** Publie un check-in partagé (amis ou communauté) ; il est marqué « partagé » sur le téléphone. */
 export async function shareCheckIn(uid: string, entry: CheckInEntry, authorClass?: string): Promise<CommunityResult<{ id: string }>> {
   if (entry.visibility === 'private') return { ok: false, error: 'PRIVATE' };
+  feed = null;
   const r = await wrap<{ id: string }>({
     action: 'community_checkin', entryId: entry.id, mood: entry.mood, content: entry.message, visibility: entry.visibility, authorClass,
   });

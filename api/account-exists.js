@@ -114,7 +114,7 @@ async function handleDelete(req, res) {
   const { deleteAccountData, isRecentLogin } = await import('./_deleteAccount.js');
   if (!isRecentLogin(payload)) return send(res, 403, { success: false, error: 'REAUTH_REQUIRED' });
   try {
-    await deleteAccountData(payload.sub);
+    await deleteAccountData(payload.sub, { email: payload.email });
     return send(res, 200, { success: true });
   } catch (err) {
     console.error('[account-delete]', String(err?.message || err).slice(0, 160));

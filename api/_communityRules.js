@@ -13,6 +13,7 @@ export const COMMUNITY_LIMITS = {
   promptMax: 600,
   optionMax: 160,
   optionsMax: 6,
+  explanationMax: 600,
   questionsPerDay: 5,
   checkinsPerDay: 1,
   repliesPerDay: 30,
@@ -59,6 +60,52 @@ export function checkCommunityText(raw, max = COMMUNITY_LIMITS.contentMax, { all
   const flat = strip(text);
   if (hasBannedWord(text, COURSE_WORDS) || MOCKING.some((re) => re.test(flat))) return { ok: false, reason: 'MOCKING' };
   return { ok: true, text };
+}
+
+// Ce que les vrais cours écrivent et que le filtre prendrait à tort pour un lien, un numéro ou une insulte.
+// Vérifié sur toutes les questions des cours (2026-12-30). Noms de sites d'exemple des cours : liste fermée.
+const COURSE_SITES = /(?:www\.|site:|[\w.-]+@)?\b(?:konan\.ci|nic\.ci|site\.ci|sgci-online-promo\.com|fournisseur\.com|unesco\.org|schema\.org)\b/gi;
+const COURSE_EXCEPTIONS = [
+  /(^|[\s«"'`(])\.ci\b/gi, // l'extension « .ci » seule (droit du numérique)
+  /\(XXX\)/g, // trois chromosomes X
+  /\bPd(?=\s*=)/g, // puissance disponible
+  /pède(?= = pied)/g, // étymologie de « bipède »
+];
+/** Suite de 0 et de 1 (informatique), ou numéro d'exemple plein de zéros (« 0700000001 ») : pas un vrai numéro. */
+const isExampleNumber = (s) => {
+  const d = s.replace(/\D/g, '');
+  return !/[2-9]/.test(d) || (d.match(/0/g) || []).length >= 7;
+};
+
+/**
+ * Texte d'une question de cours partagée (énoncé, propositions, explication, matière, chapitre). L'appli l'envoie,
+ * mais un tricheur pourrait mettre autre chose à la place (audit sécurité 2026-12-30) : mêmes refus que les
+ * messages, avec les exceptions ci-dessus.
+ */
+export function checkCourseText(raw, max = COMMUNITY_LIMITS.promptMax) {
+  const text = String(raw || '').trim().slice(0, max);
+  if (!text) return { ok: true, text: '' };
+  let probe = text.replace(COURSE_SITES, ' ');
+  for (const re of COURSE_EXCEPTIONS) probe = probe.replace(re, ' ');
+  probe = probe.replace(/\d[\d\s.-]{6,}\d/g, (m) => (isExampleNumber(m) ? ' ' : m));
+  const r = checkCommunityText(probe, max * 2, { allowEmpty: true });
+  return r.ok ? { ok: true, text } : { ok: false, reason: r.reason };
+}
+
+/** Tous les textes d'une question partagée. Renvoie la raison du premier refus, ou null si tout est bon. */
+export function sharedQuestionProblem({ snapshot, answerKey, subject, chapterTitle }) {
+  const parts = [
+    [snapshot?.prompt, COMMUNITY_LIMITS.promptMax],
+    ...(snapshot?.options || []).map((o) => [o, COMMUNITY_LIMITS.optionMax]),
+    [answerKey?.explanation, COMMUNITY_LIMITS.explanationMax],
+    [subject, 60],
+    [chapterTitle, 120],
+  ];
+  for (const [text, max] of parts) {
+    const r = checkCourseText(text, max);
+    if (!r.ok) return r.reason;
+  }
+  return null;
 }
 
 /** Message clair pour chaque refus (même texte dans l'appli). */

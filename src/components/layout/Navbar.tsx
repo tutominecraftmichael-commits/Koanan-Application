@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect, Suspense } from 'react';
 import { createPortal } from 'react-dom';
 import {
-  Clock,
   ShieldCheck,
   GraduationCap,
   Bell,
@@ -11,7 +10,7 @@ import {
   X,
   XCircle
 } from 'lucide-react';
-import type { ActiveAppView, UserAccount, PlusInvitationNotification } from '../../types';
+import type { ActiveAppView, UserAccount } from '../../types';
 import type { FriendCard, FriendNotice, FriendQuest, QuestNotice } from '../../services/friendsApi';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { getDisplayAvatar } from '../../lib/avatar';
@@ -30,14 +29,6 @@ import { SideNav, type SideNavItem } from './SideNav';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { ParentEncouragementList, useParentInbox } from '../../features/parent-positivity/ParentRuntime';
 import { markAllParentRead } from '../../features/parent-positivity/parentStore';
-
-export interface OwnerNotificationItem {
-  id: string;
-  type: 'accepted' | 'declined';
-  name: string;
-  konanId?: string;
-  timestamp?: string;
-}
 
 /** Réponse de l'administrateur à un paiement KONAN Pro (Wave / Orange Money). */
 export interface PaymentNotice {
@@ -258,9 +249,6 @@ export interface NavbarProps {
   /** Ouvre la page « Abonnements » (badge PRO / PLUS de l'accueil) */
   onOpenPlans?: () => void;
   onUpgradeToPro?: () => void;
-  pendingInvitations?: PlusInvitationNotification[];
-  acceptedNotifications?: { id: string; name: string; konanId?: string; timestamp?: string }[];
-  ownerNotifications?: OwnerNotificationItem[];
   /** Paiements KONAN Pro acceptés ou refusés par l'administrateur */
   paymentNotices?: PaymentNotice[];
   onOpenPaymentNotice?: () => void;
@@ -281,8 +269,6 @@ export interface NavbarProps {
   onOpenQuest?: () => void;
   /** Actualise immédiatement les notifications (amis + quêtes) à l'ouverture de la cloche */
   onRefreshNotifications?: () => void;
-  onAcceptInvitation?: (invitation: PlusInvitationNotification) => void;
-  onDeclineInvitation?: (invitation: PlusInvitationNotification) => void;
   /** Énergie ⚡ affichée en haut à droite (null : pas d'icône d'exercices pour cet élève) */
   energy?: { value: number; unlimited: boolean } | null;
   onOpenExercises?: () => void;
@@ -345,9 +331,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   onViewPricing,
   onOpenPlans,
   onUpgradeToPro: _onUpgradeToPro,
-  pendingInvitations = [],
-  acceptedNotifications = [],
-  ownerNotifications,
   paymentNotices = [],
   onOpenPaymentNotice,
   friendNotices = [],
@@ -361,8 +344,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   onRespondQuest,
   onOpenQuest,
   onRefreshNotifications,
-  onAcceptInvitation,
-  onDeclineInvitation,
   energy = null,
   onOpenExercises,
   leagueDivision = null,
@@ -396,39 +377,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   // Single source of truth for current active tier in Navbar
   const effectivePlan: 'free' | 'pro' | 'plus' = planTier || userAccount?.planTier || 'free';
-
-  // Notifications strictly disappear after 24 hours (24h TTL)
-  const activePendingInvitations = React.useMemo(() => {
-    const now = Date.now();
-    const TTL_24H = 24 * 60 * 60 * 1000;
-    return pendingInvitations.filter(inv => {
-      const time = inv.updatedAt || inv.acceptedAt || inv.createdAt;
-      if (!time) return true;
-      const t = new Date(time).getTime();
-      return !isNaN(t) && (now - t) <= TTL_24H;
-    });
-  }, [pendingInvitations]);
-
-  // Normalize all owner notifications and strictly purge those older than 24 hours
-  const normalizedOwnerNotifications: OwnerNotificationItem[] = React.useMemo(() => {
-    const raw = (ownerNotifications && ownerNotifications.length > 0)
-      ? ownerNotifications
-      : (acceptedNotifications || []).map(a => ({
-        id: a.id,
-        type: 'accepted' as const,
-        name: a.name,
-        konanId: a.konanId,
-        timestamp: a.timestamp,
-      }));
-
-    const now = Date.now();
-    const TTL_24H = 24 * 60 * 60 * 1000;
-    return raw.filter(item => {
-      if (!item.timestamp) return true;
-      const t = new Date(item.timestamp).getTime();
-      return !isNaN(t) && (now - t) <= TTL_24H;
-    });
-  }, [ownerNotifications, acceptedNotifications]);
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -511,13 +459,12 @@ export const Navbar: React.FC<NavbarProps> = ({
     return () => window.clearTimeout(t);
   }, [isNotificationsOpen, parentUnread]);
 
-  const totalPendingCount = activePendingInvitations.length + incomingQuests.length + incomingFriends.length;
+  const totalPendingCount = incomingQuests.length + incomingFriends.length;
   const hasClearableFriendNotices = effectiveFriendNotices.some((n) => !(n.kind === 'request' && n.from.relation === 'incoming'));
 
-  // Les demandes en attente (amis, quêtes, invitations) gardent toujours le point rouge actif tant qu'elles ne sont pas traitées.
+  // Les demandes en attente (amis, quêtes) gardent toujours le point rouge actif tant qu'elles ne sont pas traitées.
   const hasUnreadNotifications = totalPendingCount > 0
     || parentUnread > 0
-    || normalizedOwnerNotifications.some(notif => notif?.id && !seenNotificationIds.has(notif.id))
     || paymentNotices.some(n => n?.id && !seenNotificationIds.has(n.id))
     || effectiveFriendNotices.some(n => n?.id && !(n.kind === 'request' && n.from.relation === 'incoming') && !seenNotificationIds.has(n.id))
     || effectiveQuestNotices.some(n => n?.id && !n.pending && !seenNotificationIds.has(n.id));
@@ -541,7 +488,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   useEffect(() => {
     if (!isNotificationsOpen) return;
     const toMark: string[] = [];
-    normalizedOwnerNotifications.forEach(notif => notif?.id && !seenNotificationIds.has(notif.id) && toMark.push(notif.id));
     paymentNotices.forEach(n => n?.id && !seenNotificationIds.has(n.id) && toMark.push(n.id));
     effectiveFriendNotices.forEach(n => n?.id && !(n.kind === 'request' && n.from.relation === 'incoming') && !seenNotificationIds.has(n.id) && toMark.push(n.id));
     effectiveQuestNotices.forEach(n => n?.id && !n.pending && !seenNotificationIds.has(n.id) && toMark.push(n.id));
@@ -556,7 +502,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       }
       return next;
     });
-  }, [isNotificationsOpen, seenNotificationIds, normalizedOwnerNotifications, paymentNotices, effectiveFriendNotices, effectiveQuestNotices]);
+  }, [isNotificationsOpen, seenNotificationIds, paymentNotices, effectiveFriendNotices, effectiveQuestNotices]);
 
   // Icône de l'onglet Ligue : affiche le vrai trophée de la division actuelle (Bronze, Argent, Gold, Diamant, Perle)
   const LeagueTabIcon = React.useMemo(() => makeLeagueTabIcon(leagueDivision), [leagueDivision]);
@@ -782,7 +728,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         </div>
 
                         <ParentEncouragementList items={parentInbox.encouragements} />
-                        {parentInbox.encouragements.length === 0 && activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
+                        {parentInbox.encouragements.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
                           <div className="py-6 text-center text-xs text-slate-500 dark:text-slate-400">
                             <Bell className="w-6 h-6 mx-auto text-slate-400 dark:text-slate-600 mb-2 opacity-50" />
                             <p>Aucune notification pour le moment.</p>
@@ -801,114 +747,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                             {paymentNotices.map((n) => (
                               <PaymentNoticeItem key={n.id} notice={n} onOpen={() => { setIsNotificationsOpen(false); onOpenPaymentNotice?.(); }} />
                             ))}
-                            {/* Owner Notifications (Accepted or Declined) */}
-                            {normalizedOwnerNotifications.map((notif) => {
-                              const isAcc = notif.type === 'accepted';
-                              const timeFormatted = formatNotificationTime(notif.timestamp);
-
-                              return (
-                                <div
-                                  key={notif.id}
-                                  className={`p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left animate-in fade-in transition-all ${isAcc
-                                      ? 'bg-emerald-50/80 border-emerald-200 dark:bg-gradient-to-br dark:from-emerald-950/40 dark:via-slate-950 dark:to-slate-950/30 dark:border-emerald-500/30'
-                                      : 'bg-rose-50/80 border-rose-200 dark:bg-gradient-to-br dark:from-rose-950/40 dark:via-slate-950 dark:to-slate-900 dark:border-rose-500/30'
-                                    }`}
-                                >
-                                  <div className={`p-1.5 rounded-lg shrink-0 mt-0.5 ${isAcc ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
-                                    }`}>
-                                    {isAcc ? <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" /> : <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400" />}
-                                  </div>
-                                  <div className="min-w-0 flex-1">
-                                    <div className="flex items-center justify-between gap-1">
-                                      <span className={`text-[9px] font-black uppercase tracking-wider ${isAcc ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'
-                                        }`}>
-                                        {isAcc ? 'Invitation Acceptée' : 'Invitation Refusée'}
-                                      </span>
-                                      <div className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border text-[10px] font-bold shrink-0 shadow-xs ${isAcc ? 'bg-emerald-100 border-emerald-300 text-emerald-800 dark:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-300' : 'bg-rose-100 border-rose-300 text-rose-800 dark:bg-rose-500/20 dark:border-rose-500/40 dark:text-rose-300'
-                                        }`}>
-                                        <Clock className={`w-3 h-3 ${isAcc ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`} />
-                                        <span>{timeFormatted}</span>
-                                      </div>
-                                    </div>
-                                    <p className="text-xs font-bold text-slate-900 dark:text-white leading-snug mt-1">
-                                      L'utilisateur : <span className={`font-bold ${isAcc ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}`}>{notif.name}</span>{' '}
-                                      {notif.konanId && <span className="font-mono text-amber-700 dark:text-amber-300 font-bold">[{notif.konanId}]</span>}{' '}
-                                      {isAcc ? 'a accepté votre invitation' : 'a refusé votre invitation'}
-                                    </p>
-                                    <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                                      {isAcc
-                                        ? 'Ce membre a rejoint votre groupe KONAN PLUS.'
-                                        : 'Cette place est de nouveau libre dans votre groupe d\'étude (4 comptes inclus).'}
-                                    </p>
-                                  </div>
-                                </div>
-                              );
-                            })}
-
-                            {/* Guest Pending Invitations */}
-                            {activePendingInvitations.map((inv) => {
-                              const timeFormatted = formatNotificationTime(inv.createdAt);
-
-                              return (
-                                <div
-                                  key={inv.id}
-                                  className="p-3.5 rounded-xl bg-amber-50/80 border border-amber-300/80 space-y-2.5 shadow-md text-left dark:bg-gradient-to-br dark:from-amber-500/10 dark:via-slate-950 dark:to-slate-950/30 dark:border-amber-500/40"
-                                >
-                                  <div className="flex items-start gap-2.5">
-                                    <div className="p-2 rounded-lg bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300 shrink-0">
-                                      <Crown className="w-4 h-4" />
-                                    </div>
-                                    <div className="min-w-0 flex-1">
-                                      <div className="flex items-center justify-between gap-1">
-                                        <span className="text-[9px] font-black uppercase tracking-wider text-amber-800 dark:text-amber-400">
-                                          Invitation Officielle
-                                        </span>
-                                        <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-800 dark:bg-amber-500/20 dark:border-amber-500/40 dark:text-amber-300 text-[11px] font-bold shrink-0 shadow-xs">
-                                          <Clock className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400 shrink-0" />
-                                          <span>{timeFormatted}</span>
-                                        </div>
-                                      </div>
-                                      <p className="text-xs font-bold text-slate-900 dark:text-white leading-snug mt-1">
-                                        Vous avez reçu une invitation de la part de{' '}
-                                        <span className="text-amber-700 dark:text-amber-300 font-bold">{inv.senderName}</span>.
-                                      </p>
-                                      <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                                        Acceptez pour activer immédiatement votre accès complet et gratuit à KONAN PLUS.
-                                      </p>
-                                    </div>
-                                  </div>
-
-                                  <div className="flex items-center gap-2 pt-1">
-                                    <button
-                                      type="button"
-                                      onClick={(e) => {
-                                        e.stopPropagation();
-                                        e.preventDefault();
-                                        onAcceptInvitation?.(inv);
-                                        setIsNotificationsOpen(false);
-                                      }}
-                                      className="flex-1 py-2 px-3.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md shadow-emerald-950/40 cursor-pointer active:scale-95"
-                                    >
-                                      <Check className="w-3.5 h-3.5" />
-                                      <span>Accepter l'invitation</span>
-                                    </button>
-                                    <button
-                                      type="button"
-                                      onClick={(e) => {
-                                        e.stopPropagation();
-                                        e.preventDefault();
-                                        onDeclineInvitation?.(inv);
-                                        setIsNotificationsOpen(false);
-                                      }}
-                                      className="py-2 px-3.5 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-700 border border-slate-300 hover:border-rose-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-rose-950/50 dark:hover:text-rose-300 dark:border-slate-700 dark:hover:border-rose-500/40 dark:text-slate-300 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer active:scale-95"
-                                    >
-                                      <X className="w-3.5 h-3.5" />
-                                      <span>Refuser</span>
-                                    </button>
-                                  </div>
-                                </div>
-                              );
-                            })}
                           </div>
                         )}
                       </div>
@@ -955,9 +793,9 @@ export const Navbar: React.FC<NavbarProps> = ({
 
                           <h2 className="text-[13px] font-black uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">Pour toi</h2>
                           <ParentEncouragementList items={parentInbox.encouragements} />
-                          {parentInbox.encouragements.length > 0 && activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? null : activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
+                          {parentInbox.encouragements.length > 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? null : paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
                             <div className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-center text-[13px] font-semibold text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-                              Rien de nouveau pour toi : invitations, demandes d’amis et quêtes en duo arrivent ici.
+                              Rien de nouveau pour toi : demandes d’amis et quêtes en duo arrivent ici.
                             </div>
                           ) : (
                             <div className="space-y-2.5">
@@ -973,114 +811,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                               {paymentNotices.map((n) => (
                                 <PaymentNoticeItem key={n.id} notice={n} onOpen={() => { setIsNotificationsOpen(false); onOpenPaymentNotice?.(); }} />
                               ))}
-                              {/* Owner Notifications (Accepted or Declined) */}
-                              {normalizedOwnerNotifications.map((notif) => {
-                                const isAcc = notif.type === 'accepted';
-                                const timeFormatted = formatNotificationTime(notif.timestamp);
-
-                                return (
-                                  <div
-                                    key={`mob-${notif.id}`}
-                                    className={`p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left animate-in fade-in transition-all ${isAcc
-                                        ? 'bg-emerald-50/80 border-emerald-200 dark:bg-gradient-to-br dark:from-emerald-950/40 dark:via-slate-950 dark:to-slate-950/30 dark:border-emerald-500/30'
-                                        : 'bg-rose-50/80 border-rose-200 dark:bg-gradient-to-br dark:from-rose-950/40 dark:via-slate-950 dark:to-slate-900 dark:border-rose-500/30'
-                                      }`}
-                                  >
-                                    <div className={`p-1.5 rounded-lg shrink-0 mt-0.5 ${isAcc ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
-                                      }`}>
-                                      {isAcc ? <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" /> : <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400" />}
-                                    </div>
-                                    <div className="min-w-0 flex-1">
-                                      <div className="flex items-center justify-between gap-1">
-                                        <span className={`text-[9px] font-black uppercase tracking-wider ${isAcc ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'
-                                          }`}>
-                                          {isAcc ? 'Invitation Acceptée' : 'Invitation Refusée'}
-                                        </span>
-                                        <div className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border text-[10px] font-bold shrink-0 shadow-xs ${isAcc ? 'bg-emerald-100 border-emerald-300 text-emerald-800 dark:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-300' : 'bg-rose-100 border-rose-300 text-rose-800 dark:bg-rose-500/20 dark:border-rose-500/40 dark:text-rose-300'
-                                          }`}>
-                                          <Clock className={`w-3 h-3 ${isAcc ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`} />
-                                          <span>{timeFormatted}</span>
-                                        </div>
-                                      </div>
-                                      <p className="text-xs font-bold text-slate-900 dark:text-white leading-snug mt-1">
-                                        L'utilisateur : <span className={`font-bold ${isAcc ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}`}>{notif.name}</span>{' '}
-                                        {notif.konanId && <span className="font-mono text-amber-700 dark:text-amber-300 font-bold">[{notif.konanId}]</span>}{' '}
-                                        {isAcc ? 'a accepté votre invitation' : 'a refusé votre invitation'}
-                                      </p>
-                                      <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                                        {isAcc
-                                          ? 'Ce membre a rejoint votre groupe KONAN PLUS.'
-                                          : 'Cette place est de nouveau libre dans votre groupe d\'étude (4 comptes inclus).'}
-                                      </p>
-                                    </div>
-                                  </div>
-                                );
-                              })}
-
-                              {/* Guest Pending Invitations */}
-                              {activePendingInvitations.map((inv) => {
-                                const timeFormatted = formatNotificationTime(inv.createdAt);
-
-                                return (
-                                  <div
-                                    key={`mob-${inv.id}`}
-                                    className="p-3.5 rounded-xl bg-amber-50/80 border border-amber-300/80 space-y-2.5 shadow-md text-left dark:bg-gradient-to-br dark:from-amber-500/10 dark:via-slate-950 dark:to-slate-950/30 dark:border-amber-500/40"
-                                  >
-                                    <div className="flex items-start gap-2.5">
-                                      <div className="p-2 rounded-lg bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300 shrink-0">
-                                        <Crown className="w-4 h-4" />
-                                      </div>
-                                      <div className="min-w-0 flex-1">
-                                        <div className="flex items-center justify-between gap-1">
-                                          <span className="text-[9px] font-black uppercase tracking-wider text-amber-800 dark:text-amber-400">
-                                            Invitation Officielle
-                                          </span>
-                                          <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-800 dark:bg-amber-500/20 dark:border-amber-500/40 dark:text-amber-300 text-[11px] font-bold shrink-0 shadow-xs">
-                                            <Clock className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400 shrink-0" />
-                                            <span>{timeFormatted}</span>
-                                          </div>
-                                        </div>
-                                        <p className="text-xs font-bold text-slate-900 dark:text-white leading-snug mt-1">
-                                          Vous avez reçu une invitation de la part de{' '}
-                                          <span className="text-amber-700 dark:text-amber-300 font-bold">{inv.senderName}</span>.
-                                        </p>
-                                        <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                                          Acceptez pour activer immédiatement votre accès complet et gratuit à KONAN PLUS.
-                                        </p>
-                                      </div>
-                                    </div>
-
-                                    <div className="flex items-center gap-2 pt-1">
-                                      <button
-                                        type="button"
-                                        onClick={(e) => {
-                                          e.stopPropagation();
-                                          e.preventDefault();
-                                          onAcceptInvitation?.(inv);
-                                          setIsNotificationsOpen(false);
-                                        }}
-                                        className="flex-1 py-2 px-3.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md shadow-emerald-950/40 cursor-pointer active:scale-95"
-                                      >
-                                        <Check className="w-4 h-4" />
-                                        <span>Accepter l'invitation</span>
-                                      </button>
-                                      <button
-                                        type="button"
-                                        onClick={(e) => {
-                                          e.stopPropagation();
-                                          e.preventDefault();
-                                          onDeclineInvitation?.(inv);
-                                          setIsNotificationsOpen(false);
-                                        }}
-                                        className="py-2 px-3.5 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-700 border border-slate-300 hover:border-rose-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-rose-950/50 dark:hover:text-rose-300 dark:border-slate-700 dark:hover:border-rose-500/40 dark:text-slate-300 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer active:scale-95"
-                                      >
-                                        <X className="w-4 h-4" />
-                                        <span>Refuser</span>
-                                      </button>
-                                    </div>
-                                  </div>
-                                );
-                              })}
                             </div>
                           )}
 

@@ -16,6 +16,7 @@ import { FieldValue } from 'firebase-admin/firestore';
 import { ENERGY_COST, ENERGY_MAX, ENERGY_UNIT_MS, leagueCol, publicName, weekIdOf } from './_leagueRules.js';
 import { INITIAL_GOLD } from './_quests.js';
 import { sanitizeAvatarConfig } from './_avatar.js';
+import { safeClassLabel } from './_classLabels.js';
 
 export const DUEL_CELLS = 15;
 export const DUEL_WIN_COINS = 5;
@@ -98,7 +99,7 @@ export async function profileOf(db, uid) {
   const pd = p.exists ? p.data() : {};
   return {
     name: publicName(pd.displayName || ud.studentName || ud.userAccount?.name || '') || 'Élève KONAN',
-    classLabel: String(pd.classLabel || '').slice(0, 20),
+    classLabel: safeClassLabel(pd.classLabel, pd.gradeLevel),
     avatarConfig: sanitizeAvatarConfig(ud.avatarConfig, { owned: ud.unlockedItems || [] }) || pd.avatarConfig || null,
   };
 }
@@ -153,7 +154,7 @@ export function writeResult(tx, db, { uid, won, nowMs, sSnap, uSnap, pSnap, ghos
     tx.set(db.collection('duel_ghosts').doc(ghost.id), {
       uid,
       name: publicName(p.displayName || u.studentName || u.userAccount?.name || '') || 'Élève KONAN',
-      classLabel: String(p.classLabel || '').slice(0, 20),
+      classLabel: safeClassLabel(p.classLabel, p.gradeLevel),
       avatarConfig: sanitizeAvatarConfig(u.avatarConfig, { owned: u.unlockedItems || [] }) || p.avatarConfig || null,
       moves: ghost.moves,
       finishMs: ghost.finishMs,
@@ -180,7 +181,7 @@ export async function startDuel(db, uid, { nowMs = Date.now(), unlimited = false
     if (pool.length) {
       const g = pool[Math.floor(rnd() * pool.length)];
       opponent = {
-        kind: 'ghost', ghostId: g.id, name: g.name || 'Élève KONAN', classLabel: g.classLabel || '', avatarConfig: g.avatarConfig || null,
+        kind: 'ghost', ghostId: g.id, name: g.name || 'Élève KONAN', classLabel: safeClassLabel(g.classLabel), avatarConfig: g.avatarConfig || null,
         playedAt: Number(g.createdAt) || null, moves: g.moves, finishMs: g.finishMs,
       };
     }

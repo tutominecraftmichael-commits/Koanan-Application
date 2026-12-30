@@ -337,7 +337,7 @@ export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel,
     return () => window.clearTimeout(t);
   }, [focused]);
 
-  const load = useCallback(async () => {
+  const load = useCallback(async (fresh = false) => {
     if (preview) {
       // Aperçu : même mise en avant d'un post, sans serveur
       const want = pendingFocusRef.current;
@@ -350,7 +350,9 @@ export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel,
     const m = await import('./communityApi');
     // Check-ins partagés hors connexion : publiés maintenant
     await m.flushPendingCheckIns(userId, classLabel).catch(() => {});
-    const r = await m.fetchCommunity();
+    // Fil lu il y a moins de 3 minutes : gardé (sauf bouton « Actualiser » ou notification touchée)
+    const recent = fresh || pendingFocusRef.current ? null : m.recentFeed(userId);
+    const r = recent ? { ok: true as const, data: { posts: recent } } : await m.fetchCommunity(userId);
     setLoading(false);
     if (!r.ok) { setFailed(true); setPosts((p) => p || []); return; }
     setFailed(false);
@@ -364,6 +366,10 @@ export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel,
   }, [preview, isLoggedIn, userId, classLabel]);
 
   useEffect(() => { void load(); }, [load, reloadTick]);
+  // Ses réactions et ses réponses restent visibles en revenant sur l'onglet
+  useEffect(() => {
+    if (posts && !preview && isLoggedIn) void import('./communityApi').then((m) => m.keepFeed(userId, posts));
+  }, [posts, preview, isLoggedIn, userId]);
 
   const shown = (posts || []).filter((p) => filter === 'all' || (filter === 'class' ? p.sameClass || p.mine : p.type === filter));
   const change = (id: string) => (next: CommunityPost | null) =>
@@ -388,7 +394,7 @@ export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel,
           <p className="mt-0.5 text-[14px] font-medium text-slate-500 dark:text-slate-400">On avance ensemble.</p>
         </div>
         {!preview && isLoggedIn && (
-          <button type="button" onClick={() => void load()} aria-label="Actualiser" className="rounded-full border border-slate-200 bg-white p-2 text-slate-500 dark:border-white/10 dark:bg-white/5 dark:text-slate-300 cursor-pointer">
+          <button type="button" onClick={() => void load(true)} aria-label="Actualiser" className="rounded-full border border-slate-200 bg-white p-2 text-slate-500 dark:border-white/10 dark:bg-white/5 dark:text-slate-300 cursor-pointer">
             <RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />
           </button>
         )}

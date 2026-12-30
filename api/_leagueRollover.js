@@ -1,5 +1,5 @@
 /**
- * LIGUE — fin de semaine (appelée à chaque passage du cron des notifications, chaque minute).
+ * LIGUE — fin de semaine (appelée par le cron des notifications : chaque minute le lundi de 0 h à 1 h, puis toutes les 5 min).
  * Quand une nouvelle semaine commence :
  *  1. chaque groupe de la semaine finie est classé : montées et descentes de division, résultat mémorisé
  *     pour l'élève. Reprise sûre : un groupe déjà traité est marqué « closed » ;
@@ -17,6 +17,11 @@ const PLACING_STALE_MS = 5 * 60 * 1000;
 export async function rolloverLeague(db, nowMs = Date.now()) {
   const current = weekIdOf(nowMs);
   const metaRef = leagueCol(db, 'league_meta').doc('state');
+
+  // Rien à faire (presque toujours) : une seule lecture au lieu de trois
+  const state = await metaRef.get();
+  const m = state.exists ? state.data() : null;
+  if (m && m.lastRolledWeek === current && !(m.closing || []).length && m.placedWeek === current && m.repackedWeek === current) return null;
 
   // 1. Une nouvelle semaine ? (une seule fois, même si deux passages du cron se croisent)
   const closingWeeks = await db.runTransaction(async (tx) => {
@@ -61,6 +66,8 @@ export async function rolloverLeague(db, nowMs = Date.now()) {
         });
       }
       batch.update(g.ref, { closed: true, closedAt: new Date(nowMs).toISOString() });
+      // Classement prêt de la semaine finie (league_boards) : plus utile
+      batch.delete(leagueCol(db, 'league_boards').doc(g.id));
       await batch.commit();
       groupsDone += 1;
       stats.groups += 1;
@@ -146,7 +153,8 @@ export async function repackWeekGroups(db, weekId, nowMs = Date.now(), rand = Ma
     for (const g of list) {
       if (keep.includes(g)) continue;
       batch.update(g.ref, { members: [], size: 0, open: false, mergedInto: keep[0].id, mergedAt: new Date(nowMs).toISOString() });
-      ops += 1;
+      batch.delete(leagueCol(db, 'league_boards').doc(g.id));
+      ops += 2;
       await flush();
     }
     await flush(true);

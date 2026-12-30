@@ -12,7 +12,7 @@ export interface FriendCard {
   avatarConfig?: AvatarConfig | null;
   /** Classe (« Première C »), visible de tous comme dans la ligue */
   classLabel?: string;
-  /** Appli ouverte il y a moins de 5 minutes */
+  /** Appli ouverte il y a moins de 10 minutes */
   online?: boolean;
   relation: 'self' | 'friend' | 'outgoing' | 'incoming' | 'none';
   /** Profil réservé aux amis : seuls le nom, la photo et l'ID sont visibles */
@@ -33,6 +33,8 @@ export interface FriendCard {
 }
 export interface FriendNotice { id: string; kind: 'request' | 'accepted' | 'declined'; at: number; from: FriendCard }
 export interface FriendsState {
+  /** Empreinte de la fiche d'amitié : renvoyée au serveur, qui répond « rien de nouveau » en une seule lecture */
+  sig?: string;
   me: { konanId: string; friendsCount: number; totalXp: number };
   friends: FriendCard[];
   incoming: FriendCard[];
@@ -124,11 +126,21 @@ export async function call<T>(body: Record<string, unknown>): Promise<FriendApiR
   }
 }
 
+/** Demandes, réponses ou messages arrivés depuis l'empreinte `sig` ? null = rien de nouveau. */
+export async function fetchFriendsIfChanged(sig: string): Promise<FriendApiResult<FriendsState | null>> {
+  const r = await call<Partial<FriendsState> & { unchanged?: boolean }>({ action: 'friends', sig });
+  if (!r.ok) return { ok: false, error: r.error || 'UNKNOWN' };
+  return { ok: true, data: r.data?.unchanged ? null : toFriendsState(r.data || {}) };
+}
+
 export async function fetchFriends(): Promise<FriendApiResult<FriendsState>> {
   const r = await call<Partial<FriendsState>>({ action: 'friends' });
-  const localPriv = readLocalFriendPrivacy();
   if (!r.ok) return { ok: false, error: r.error || 'UNKNOWN' };
-  const raw = r.data || {};
+  return { ok: true, data: toFriendsState(r.data || {}) };
+}
+
+function toFriendsState(raw: Partial<FriendsState>): FriendsState {
+  const localPriv = readLocalFriendPrivacy();
   const privacy: FriendsState['privacy'] = raw.privacy && typeof raw.privacy === 'object'
     ? writeLocalFriendPrivacy({
       allowRequests: raw.privacy.allowRequests !== false,
@@ -136,19 +148,17 @@ export async function fetchFriends(): Promise<FriendApiResult<FriendsState>> {
     })
     : localPriv;
   return {
-    ok: true,
-    data: {
-      me: {
-        konanId: raw.me?.konanId || '',
-        friendsCount: Number(raw.me?.friendsCount) || 0,
-        totalXp: Number(raw.me?.totalXp) || 0,
-      },
-      friends: Array.isArray(raw.friends) ? raw.friends : [],
-      incoming: Array.isArray(raw.incoming) ? raw.incoming : [],
-      outgoing: Array.isArray(raw.outgoing) ? raw.outgoing : [],
-      notices: Array.isArray(raw.notices) ? raw.notices : [],
-      privacy,
+    sig: typeof raw.sig === 'string' ? raw.sig : '',
+    me: {
+      konanId: raw.me?.konanId || '',
+      friendsCount: Number(raw.me?.friendsCount) || 0,
+      totalXp: Number(raw.me?.totalXp) || 0,
     },
+    friends: Array.isArray(raw.friends) ? raw.friends : [],
+    incoming: Array.isArray(raw.incoming) ? raw.incoming : [],
+    outgoing: Array.isArray(raw.outgoing) ? raw.outgoing : [],
+    notices: Array.isArray(raw.notices) ? raw.notices : [],
+    privacy,
   };
 }
 

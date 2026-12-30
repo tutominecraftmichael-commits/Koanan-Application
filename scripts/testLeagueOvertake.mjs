@@ -56,6 +56,17 @@ await test('overtakePlan : envoi, puis limites (4 h, 2 par jour, nuit, place rep
   assert.equal(overtakePlan({ ...base, pending: false }, ctx()).action, 'none');
 });
 
+await test('overtakePlan : une alerte qui attend dit quand la relire (fin des 4 h, ou 7 h du matin)', () => {
+  const lastSentAt = T0 - 3600000;
+  assert.equal(overtakePlan({ ...base, lastSentAt }, ctx()).at, lastSentAt + OVERTAKE_MIN_GAP_MS);
+  const night = Date.UTC(2026, 11, 22, 23, 40, 0);
+  assert.equal(overtakePlan({ ...base, lastAt: night }, ctx({ nowMs: night })).at, Date.UTC(2026, 11, 23, 7, 0, 0));
+  const early = Date.UTC(2026, 11, 23, 3, 10, 0);
+  assert.equal(overtakePlan({ ...base, lastAt: early }, ctx({ nowMs: early })).at, Date.UTC(2026, 11, 23, 7, 0, 0));
+  // Paris (UTC+1 en hiver) : 7 h là-bas = 6 h UTC
+  assert.equal(overtakePlan({ ...base, lastAt: early }, ctx({ nowMs: early, tz: 'Europe/Paris' })).at, Date.UTC(2026, 11, 23, 6, 0, 0));
+});
+
 await test('overtakeMessage : prénom, place, XP qui manquent, ton positif', () => {
   const one = overtakeMessage({ me: { weekXp: 120 }, ahead: [{ displayName: 'Aïcha Traoré', weekXp: 127 }], rank: 6, division: 2, seed: 0 });
   assert.equal(one.title, 'Aïcha vient de te dépasser !');
@@ -98,7 +109,7 @@ function fakeDb(seed) {
           return {
             limit() { return this; },
             async get() {
-              const docs = [...store.entries()].filter(([k, d]) => k.startsWith(`${col}/`) && d[field] === val)
+              const docs = [...store.entries()].filter(([k, d]) => k.startsWith(`${col}/`) && (op === '<=' ? typeof d[field] === 'number' && d[field] <= val : d[field] === val))
                 .map(([k, d]) => ({ id: k.slice(col.length + 1), ref: docRef(col, k.slice(col.length + 1)), data: () => d, get: (f) => d[f] }));
               return { docs, empty: !docs.length };
             },
@@ -148,11 +159,22 @@ await test('chaîne complète : dépassement rangé, puis envoyé une seule fois
   assert.equal(sentPayloads.length, 1);
 
   // Awa reprend sa place avant le passage du cron : rien n'est envoyé
-  await db.collection('league_alerts').doc('Awa').update({ pending: true, byUids: ['Koffi'], lastAt: T0 + 5 * 3600000 });
+  await db.collection('league_alerts').doc('Awa').update({ pending: true, dueAt: T0 + 5 * 3600000, byUids: ['Koffi'], lastAt: T0 + 5 * 3600000 });
   await db.collection('league_players').doc('Awa').update({ weekXp: 120, xpReachedAt: T0 + 5 * 3600000 });
   const r3 = await runOvertakeAlerts(db, T0 + 5 * 3600000 + 60000, h);
   assert.equal(r3.dropped, 1);
   assert.equal(sentPayloads.length, 1);
+
+  // La nuit : elle attend 7 h, et le cron ne la relit plus avant (2026-12-30 : moins de lectures Firestore)
+  const night = Date.UTC(2026, 11, 22, 23, 30, 0);
+  const sept = Date.UTC(2026, 11, 23, 7, 0, 0);
+  await db.collection('league_alerts').doc('Awa').update({ pending: true, dueAt: night, byUids: ['Koffi'], lastAt: night });
+  await db.collection('league_players').doc('Koffi').update({ weekXp: 150 });
+  assert.equal((await runOvertakeAlerts(db, night, h)).waiting, 1);
+  assert.equal(db.store.get('league_alerts/Awa').dueAt, sept);
+  assert.equal(await runOvertakeAlerts(db, night + 3 * 60000, h), null);
+  assert.equal((await runOvertakeAlerts(db, sept, h)).sent, 1);
+  assert.equal(sentPayloads.length, 2);
 });
 
 console.log(`\n${ok}/${ok} tests réussis`);

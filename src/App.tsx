@@ -14,12 +14,6 @@ import {
   exportStateToJson,
   importStateFromJson,
   fetchAndMergeCloudState,
-  getPendingInvitationsForUser,
-  getPlusInvitations,
-  updateInvitationStatus,
-  deregisterPlusUser,
-  mergeInvitationsFromCloud,
-  invitationBroadcastChannel
 } from './services/storage';
 
 import { generateOptimizedStudyPlan, mergePreservingCompletedSessions, synchronizeSessionsWithExamCountdowns, setPlannerWorkload, replanFromToday, sanitizePollutedScheduleState, PLANNER_VERSION } from './services/plannerAlgorithm';
@@ -30,7 +24,6 @@ import {
   deleteMyAccountReal,
   setCloudSyncBlocked,
   checkGoogleRedirectResult,
-  fetchCloudInvitationsForUser,
   syncUserStateToCloud,
   loadUserStateFromCloud,
   auth
@@ -49,7 +42,6 @@ import type {
   UserAccount,
   Chronotype,
   AcademicGoal,
-  PlusInvitationNotification,
   PlanTier
 } from './types';
 import { generateId, isNonAcademicSubject } from './lib/utils';
@@ -62,7 +54,7 @@ import { isEtudiantLevel } from '../api/_konanVoice.js';
 import { autoRegisterWebPush, detachDeviceFromAccount } from './services/webPushService';
 
 // Layout
-import { Navbar, type OwnerNotificationItem, type PaymentNotice } from './components/layout/Navbar';
+import { Navbar, type PaymentNotice } from './components/layout/Navbar';
 import { SettingsModal } from './components/layout/SettingsModal';
 import { ProFeatureModal } from './components/common/ProFeatureModal';
 import { WaitlistModal } from './components/common/WaitlistModal';
@@ -78,6 +70,7 @@ import {
   clearFriendNotices,
   fetchAvatarState,
   fetchFriends,
+  fetchFriendsIfChanged,
   fetchQuestState,
   friendErrorMessage,
   questErrorMessage,
@@ -121,8 +114,6 @@ import { BreakSuggestion } from './features/v2/BreakSuggestion';
 const TimetableV2 = lazyView(() => import('./features/v2/TimetableV2').then(m => m.TimetableV2));
 import { recordPlanLesson } from './lib/studyOrganizer';
 import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
-import { KonanPlusActivationModal } from './components/plus/KonanPlusActivationModal';
-import { KonanPlusGroupModal } from './components/plus/KonanPlusGroupModal';
 
 
 // Views
@@ -256,6 +247,10 @@ function takeRendezvousParam(): boolean {
   return true;
 }
 
+const MINUTE_MS = 60 * 1000;
+/** Synchronisation de la ligue redemandée pendant qu'une autre était en cours. */
+const LEAGUE_SYNC_EVENT = 'konan-league-sync-again';
+
 export function App() {
   const [state, setState] = useState<AppState>(() => loadAppState());
 
@@ -353,8 +348,6 @@ export function App() {
   const [isGoogleCalendarModalOpen, setIsGoogleCalendarModalOpen] = useState(false);
   const [googleCalendarReason, setGoogleCalendarReason] = useState<'pro_activated' | 'plan_applied' | null>(null);
   const [isUltimateCelebrationOpen, setIsUltimateCelebrationOpen] = useState(false);
-  const [isPlusActivationModalOpen, setIsPlusActivationModalOpen] = useState(false);
-  const [isPlusGroupModalOpen, setIsPlusGroupModalOpen] = useState(false);
   const [isAcademicGoalModalOpen, setIsAcademicGoalModalOpen] = useState(false);
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
@@ -387,105 +380,7 @@ export function App() {
     requiredTier: 'pro',
   });
   const [toastMessage, setToastMessage] = useState<string | null>(null);
-  const [pendingInvitations, setPendingInvitations] = useState<PlusInvitationNotification[]>([]);
-  const [allInvitations, setAllInvitations] = useState<PlusInvitationNotification[]>(() => getPlusInvitations());
-
-  const knownInvitationIdsRef = useRef<Set<string>>(new Set());
   const pendingProWizardRef = useRef<boolean>(false);
-
-  // 1. Real-time universal synchronization of all invitations (Firestore Cloud + BroadcastChannel + LocalStorage)
-  useEffect(() => {
-    let disposed = false;
-
-    // Updates the bell list; a discreet ping only for invitations never seen before (no pop-up)
-    const refreshPending = () => {
-      if (disposed) return;
-      const myId = state.userAccount?.konanId || state.konanId;
-      const myEmail = state.userAccount?.email;
-      const myPending = getPendingInvitationsForUser(myId, myEmail);
-      const fresh = myPending.filter(inv => !knownInvitationIdsRef.current.has(inv.id));
-      myPending.forEach(inv => knownInvitationIdsRef.current.add(inv.id));
-      setPendingInvitations(myPending);
-      if (fresh.length > 0) {
-        soundFX.playNotificationPing();
-      }
-    };
-
-    const applyCloud = (cloudInvites: any[]) => {
-      if (disposed || !Array.isArray(cloudInvites)) return;
-      if (cloudInvites.length > 0) {
-        mergeInvitationsFromCloud(cloudInvites);
-        setAllInvitations(getPlusInvitations());
-      }
-      refreshPending();
-    };
-
-    // Initial check from local storage (no ping for invitations already known on load)
-    const myId = state.userAccount?.konanId || state.konanId;
-    const myEmail = state.userAccount?.email;
-    const initialInvites = getPendingInvitationsForUser(myId, myEmail);
-    initialInvites.forEach(inv => knownInvitationIdsRef.current.add(inv.id));
-    setPendingInvitations(initialInvites);
-
-    // Targeted cloud synchronization strictly for logged in users (one-shot getDocs fetch, no onSnapshot loops)
-    let pollTimer: number | undefined;
-
-    if (state.userAccount?.isLoggedIn && !state.isDemoMode) {
-      const identifiers = [myId, myEmail].filter(Boolean) as string[];
-      if (identifiers.length > 0) {
-        // Direct initial fetch once upon mount / auth
-        fetchCloudInvitationsForUser(identifiers).then(cloudInvites => {
-          if (Array.isArray(cloudInvites) && cloudInvites.length > 0) {
-            applyCloud(cloudInvites);
-          }
-        }).catch(() => { });
-      }
-    }
-
-    // Cross-tab BroadcastChannel listener
-    const handleBcMessage = (event: MessageEvent) => {
-      if (event.data?.type === 'INVITATION_SAVED' || event.data?.type === 'STATUS_UPDATED') {
-        setAllInvitations(getPlusInvitations());
-        refreshPending();
-      }
-    };
-    invitationBroadcastChannel?.addEventListener('message', handleBcMessage);
-
-    // Storage event (other tab) → local refresh; focus / visibility / reconnect → server pull
-    const handleStorage = () => {
-      setAllInvitations(getPlusInvitations());
-      refreshPending();
-    };
-    const handleWake = () => {
-      if (document.visibilityState === 'visible') {
-        refreshPending();
-        if (state.userAccount?.isLoggedIn && !state.isDemoMode) {
-          const identifiers = [myId, myEmail].filter(Boolean) as string[];
-          if (identifiers.length > 0) {
-            fetchCloudInvitationsForUser(identifiers).then(cloudInvites => {
-              if (Array.isArray(cloudInvites) && cloudInvites.length > 0) {
-                applyCloud(cloudInvites);
-              }
-            }).catch(() => { });
-          }
-        }
-      }
-    };
-    window.addEventListener('storage', handleStorage);
-    window.addEventListener('focus', handleWake);
-    window.addEventListener('online', handleWake);
-    document.addEventListener('visibilitychange', handleWake);
-
-    return () => {
-      disposed = true;
-      if (pollTimer) window.clearInterval(pollTimer);
-      invitationBroadcastChannel?.removeEventListener('message', handleBcMessage);
-      window.removeEventListener('storage', handleStorage);
-      window.removeEventListener('focus', handleWake);
-      window.removeEventListener('online', handleWake);
-      document.removeEventListener('visibilitychange', handleWake);
-    };
-  }, [state.userAccount?.konanId, state.konanId, state.userAccount?.email]);
 
   // Source unique de vérité pour le palier actif (supporte le palier 'pro' et 'free')
   // Abonnement payé : le SERVEUR dit si l'élève est Pro (paiement Wave / Orange Money). Tant que le paiement
@@ -657,139 +552,6 @@ export function App() {
       }
     }
   }, [state.planTier, state.userAccount?.planTier, state.isGroupGuest, state.userAccount?.isGroupGuest, plusNotConfirmed]);
-
-  const isGroupOwner = (effectivePlanTier as string) === 'plus' && !state.isGroupGuest && !state.userAccount?.isGroupGuest;
-  const currentOwnerKonanId = (state.userAccount?.konanId || state.konanId || '').trim().toUpperCase();
-  const currentOwnerEmail = (state.userAccount?.email || '').trim().toLowerCase();
-
-  // Feedback notifications for the owner (strictly purged after 24 hours, with exact timestamps)
-  const ownerFeedbackNotifications = useMemo<OwnerNotificationItem[]>(() => {
-    if (!isGroupOwner) return [];
-    const now = Date.now();
-    const TTL_24H = 24 * 60 * 60 * 1000;
-    return allInvitations
-      .filter(inv => {
-        const sId = (inv.senderKonanId || '').trim().toUpperCase();
-        const sEmail = (inv.senderEmail || '').trim().toLowerCase();
-        const matchesOwner = (currentOwnerKonanId && sId === currentOwnerKonanId) || (currentOwnerEmail && sEmail === currentOwnerEmail);
-        const matchesStatus = matchesOwner && (inv.status === 'accepted' || inv.status === 'declined');
-        if (!matchesStatus) return false;
-
-        // Disappear after 24 hours
-        const time = inv.updatedAt || inv.acceptedAt || inv.createdAt;
-        if (!time) return true;
-        const t = new Date(time).getTime();
-        return !isNaN(t) && (now - t) <= TTL_24H;
-      })
-      .map(inv => {
-        const isAcc = inv.status === 'accepted';
-        const displayName = inv.acceptedByName || inv.targetName || (inv.targetKonanIdOrEmail.startsWith('KN-') ? `Étudiant ${inv.targetKonanIdOrEmail}` : inv.targetKonanIdOrEmail);
-        const displayId = inv.acceptedByKonanId || (inv.targetKonanIdOrEmail.startsWith('KN-') ? inv.targetKonanIdOrEmail : undefined);
-        const time = inv.updatedAt || inv.acceptedAt || inv.createdAt;
-        return {
-          id: `${isAcc ? 'acc' : 'dec'}-${inv.id}`,
-          type: isAcc ? 'accepted' as const : 'declined' as const,
-          name: displayName,
-          konanId: displayId,
-          timestamp: time,
-        };
-      })
-      .sort((a, b) => new Date(b.timestamp || 0).getTime() - new Date(a.timestamp || 0).getTime());
-  }, [allInvitations, isGroupOwner, currentOwnerKonanId, currentOwnerEmail]);
-
-  // When an invitation is declined, automatically clear the target from invitedIds / invitedEmails so the slot is immediately freed
-  useEffect(() => {
-    if (!isGroupOwner) return;
-    const ownerCleanId = currentOwnerKonanId;
-    const declinedInvites = allInvitations.filter(inv => {
-      const sId = (inv.senderKonanId || '').trim().toUpperCase();
-      return sId === ownerCleanId && inv.status === 'declined';
-    });
-
-    if (declinedInvites.length === 0) return;
-
-    const declinedTargets = new Set(
-      declinedInvites.flatMap(inv => [
-        (inv.targetKonanIdOrEmail || '').trim().toLowerCase(),
-        (inv.acceptedByKonanId || '').trim().toLowerCase(),
-      ]).filter(Boolean)
-    );
-
-    const currentInvitedIds = state.userAccount?.invitedIds || state.invitedIds || [];
-    const currentInvitedEmails = state.userAccount?.invitedEmails || state.invitedEmails || [];
-
-    const hasDeclinedId = currentInvitedIds.some(id => declinedTargets.has(id.trim().toLowerCase()));
-    const hasDeclinedEmail = currentInvitedEmails.some(em => declinedTargets.has(em.trim().toLowerCase()));
-
-    if (hasDeclinedId || hasDeclinedEmail) {
-      const nextIds = currentInvitedIds.filter(id => !declinedTargets.has(id.trim().toLowerCase()));
-      const nextEmails = currentInvitedEmails.filter(em => !declinedTargets.has(em.trim().toLowerCase()));
-      setState(prev => ({
-        ...prev,
-        invitedIds: nextIds,
-        invitedEmails: nextEmails,
-        userAccount: prev.userAccount ? {
-          ...prev.userAccount,
-          invitedIds: nextIds,
-          invitedEmails: nextEmails,
-        } : undefined,
-      }));
-    }
-  }, [allInvitations, isGroupOwner, currentOwnerKonanId]);
-
-  const handleAcceptInvitation = (invitation: PlusInvitationNotification) => {
-    const guestName = state.userAccount?.name || state.studentName || 'Étudiant';
-    const guestKonanId = state.userAccount?.konanId || state.konanId || generateKonanId(state.userAccount?.googleId);
-    const guestEmail = state.userAccount?.email || '';
-
-    // 1. Instantly update UI states (0ms lag)
-    setPendingInvitations(prev => prev.filter(i => i.id !== invitation.id));
-    setAllInvitations(prev => prev.map(i => i.id === invitation.id ? {
-      ...i,
-      status: 'accepted' as const,
-      acceptedByName: guestName,
-      acceptedByKonanId: guestKonanId,
-      acceptedAt: new Date().toISOString(),
-      updatedAt: new Date().toISOString(),
-    } : i));
-
-    // 2. Update status to 'accepted' with metadata in Firestore & localStorage
-    updateInvitationStatus(invitation.id, 'accepted', {
-      acceptedByName: guestName,
-      acceptedByKonanId: guestKonanId,
-    });
-
-    // 3. Plus registry désactivé : tout le monde est en Gratuit
-    deregisterPlusUser(guestKonanId);
-    if (guestEmail) deregisterPlusUser(guestEmail);
-
-    soundFX.playCheckmarkPop();
-    setToastMessage(`Invitation acceptée. Note : Les comptes PRO et PLUS sont actuellement désactivés, vous êtes sur le modèle Gratuit.`);
-  };
-
-  const handleDeclineInvitation = (invitation: PlusInvitationNotification) => {
-    const guestName = state.userAccount?.name || state.studentName || 'Étudiant';
-    const guestKonanId = state.userAccount?.konanId || state.konanId || '';
-
-    // 1. Instantly update UI states (0ms lag)
-    setPendingInvitations(prev => prev.filter(i => i.id !== invitation.id));
-    setAllInvitations(prev => prev.map(i => i.id === invitation.id ? {
-      ...i,
-      status: 'declined' as const,
-      acceptedByName: guestName,
-      acceptedByKonanId: guestKonanId,
-      updatedAt: new Date().toISOString(),
-    } : i));
-
-    // 2. Update status to 'declined' with metadata in Firestore & localStorage
-    updateInvitationStatus(invitation.id, 'declined', {
-      acceptedByName: guestName,
-      acceptedByKonanId: guestKonanId,
-    });
-
-    soundFX.playNotificationPing();
-    setToastMessage(`Invitation de ${invitation.senderName} refusée.`);
-  };
 
   /**
    * Automatic Google Calendar & 15-min reminder sync for ALL days of the week:
@@ -1090,13 +852,22 @@ export function App() {
   const candle = useCandle(state.userAccount?.googleId || 'local_student');
 
   const leagueBusy = useRef(false);
+  /** Synchronisation demandée pendant une autre : refaite juste après (un gain d'XP n'attend jamais) */
+  const leagueAgainRef = useRef(false);
+  const leagueSyncAtRef = useRef(0);
+  const leagueSentAsRef = useRef<unknown>(null);
   const leagueGrade = tryResolveGradeLevel(studentGradeRaw);
   // Ligue : Seconde à Terminale, plus LMD et BTS (au chronomètre)
   const gradeIsInLeague = gradeInLeague(leagueGrade);
   const leagueAvatarSrc = getDisplayAvatar(state.userAccount);
+  /** Ce que le classement montre de l'élève : s'il change de nom, de classe ou de photo, on l'envoie tout de suite */
+  const leagueAccountId = state.userAccount?.googleId || '';
+  const leagueIdentity = useMemo(() => [leagueAccountId, effectiveStudentName, leagueGrade, leagueAvatarSrc], [leagueAccountId, effectiveStudentName, leagueGrade, leagueAvatarSrc]);
   const syncLeague = useCallback(async () => {
-    if (!gamificationEnabled || leagueBusy.current || !auth?.currentUser) return;
+    if (!gamificationEnabled || !auth?.currentUser) return;
+    if (leagueBusy.current) { leagueAgainRef.current = true; return; }
     leagueBusy.current = true;
+    leagueSyncAtRef.current = Date.now();
     try {
       const g = gamificationOf(gamificationRef.current);
       const r = await callLeague({
@@ -1110,6 +881,7 @@ export function App() {
       setLeagueOffline(!r.success);
       setLeagueError(r.success ? '' : String(r.error || ''));
       if (!r.success) return;
+      leagueSentAsRef.current = leagueIdentity;
       if (r.board) setLeagueBoard(r.board);
       // Bougie et série comptées par le serveur (KONAN V2)
       if (r.board?.candle) adoptServerCandle(candleUidRef.current, r.board.candle);
@@ -1123,27 +895,42 @@ export function App() {
       if ((r.accepted || []).length > 0) reloadQuestsRef.current();
     } finally {
       leagueBusy.current = false;
+      if (leagueAgainRef.current) {
+        leagueAgainRef.current = false;
+        setTimeout(() => window.dispatchEvent(new Event(LEAGUE_SYNC_EVENT)), 500);
+      }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [gamificationEnabled, effectiveStudentName, effectiveClassLabel, leagueGrade, leagueAvatarSrc]);
+  }, [gamificationEnabled, effectiveClassLabel, leagueIdentity]);
 
-  // À l'ouverture, au retour dans l'appli, toutes les 2 minutes et après chaque nouveau gain d'XP
+  // Synchronisation de la ligue : à l'ouverture, tout de suite après un gain d'XP ou un changement de nom, de classe
+  // ou de photo ; sinon toutes les 8 minutes (2 minutes quand le classement est à l'écran). Chaque synchronisation
+  // lit et écrit dans Firestore : son offre gratuite s'arrête à 50 000 lectures par jour (2026-12-30).
   const pendingCount = state.gamification?.pendingEvents?.length || 0;
+  const onLeagueView = activeView === 'league';
   useEffect(() => {
     if (!gamificationEnabled) return;
     // Gain d'XP juste après une leçon (devoir, chrono) : vite, pour que la montée au classement suive aussitôt
-    const first = setTimeout(syncLeague, pendingCount ? (inSessionView ? 1500 : 300) : 3000);
-    // Seulement appli visible : la ligue montre « en ligne » (point vert) à partir de ces synchronisations
-    const every = setInterval(() => { if (document.visibilityState === 'visible') syncLeague(); }, 2 * 60 * 1000);
-    const onVisible = () => { if (document.visibilityState === 'visible') syncLeague(); };
+    const news = pendingCount > 0 || leagueSentAsRef.current !== leagueIdentity;
+    const first = news ? setTimeout(syncLeague, pendingCount ? (inSessionView ? 1500 : 300) : 3000) : undefined;
+    // Seulement appli visible : la ligue montre « en ligne » (point vert) à partir de ces synchronisations.
+    // Gains pas encore partis (pas de connexion) : nouvel essai toutes les 2 minutes, et dès le retour dans l'appli.
+    const syncIfOlderThan = (ms: number) => {
+      if (document.visibilityState === 'visible' && Date.now() - leagueSyncAtRef.current >= ms) syncLeague();
+    };
+    const pace = pendingCount || onLeagueView ? 2 * MINUTE_MS : 8 * MINUTE_MS;
+    const every = setInterval(() => syncIfOlderThan(pace), MINUTE_MS);
+    const onVisible = () => syncIfOlderThan(pendingCount ? 5000 : pace);
     document.addEventListener('visibilitychange', onVisible);
+    window.addEventListener(LEAGUE_SYNC_EVENT, syncLeague);
     return () => {
       clearTimeout(first);
       clearInterval(every);
       document.removeEventListener('visibilitychange', onVisible);
+      window.removeEventListener(LEAGUE_SYNC_EVENT, syncLeague);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [gamificationEnabled, syncLeague, pendingCount]);
+  }, [gamificationEnabled, syncLeague, pendingCount, onLeagueView]);
 
   // Montée au classement (fondateur, 2026-12-21) : à la fin d'une leçon, si l'élève a dépassé des adversaires,
   // on montre le classement (sa ligne monte au-dessus d'eux) AVANT l'accueil.
@@ -1256,16 +1043,29 @@ export function App() {
 
   // KONAN sérieux (2026-12-12) : l'éditeur de personnage n'est plus ouvert (photo de profil à la place)
 
+  /** Dernière liste d'amis reçue en entier : son empreinte et son heure */
+  const friendsSeenRef = useRef<{ sig: string; at: number }>({ sig: '', at: 0 });
   const reloadFriends = useCallback(async () => {
     if (!subscriptionAccount) return;
     const r = await fetchFriends();
     if (r.ok) {
+      friendsSeenRef.current = { sig: r.data.sig || '', at: Date.now() };
       setFriendsData(r.data);
       setFriendsError('');
     } else if (r.error !== 'UNAUTHORIZED') {
       setFriendsError(friendErrorMessage(r.error));
     }
   }, [subscriptionAccount]);
+  /** Nouvelle demande d'ami ? Une seule lecture s'il n'y a rien ; la liste entière est relue toutes les 20 minutes */
+  const checkFriends = useCallback(async () => {
+    const seen = friendsSeenRef.current;
+    if (!seen.sig || Date.now() - seen.at > 20 * MINUTE_MS) return reloadFriends();
+    const r = await fetchFriendsIfChanged(seen.sig);
+    if (r.ok && r.data) {
+      friendsSeenRef.current = { sig: r.data.sig || '', at: Date.now() };
+      setFriendsData(r.data);
+    }
+  }, [reloadFriends]);
 
   const reloadQuests = useCallback(async () => {
     if (!subscriptionAccount) return;
@@ -1315,6 +1115,7 @@ export function App() {
 
   useEffect(() => {
     if (!subscriptionAccount) {
+      friendsSeenRef.current = { sig: '', at: 0 };
       setFriendsData(null);
       setFriendsError('');
       setQuestState(null);
@@ -1325,42 +1126,40 @@ export function App() {
       setServerAvatarIsPro(null);
       return;
     }
+    // Demandes d'amis et quêtes en duo : à l'ouverture, puis toutes les 5 minutes appli ouverte (avant : toutes les
+    // 45 secondes). Elles arrivent aussi en notification, et toucher la cloche recharge tout de suite.
     let alive = true;
-    const refreshSocial = () => {
-      if (!alive) return;
-      reloadFriends();
+    let lastAt = 0;
+    let avatarAsked = false;
+    const refreshSocial = (olderThanMs: number) => {
+      if (!alive || document.visibilityState !== 'visible' || Date.now() - lastAt < olderThanMs) return;
+      lastAt = Date.now();
+      checkFriends();
       reloadQuests();
     };
+    const start = () => {
+      refreshSocial(MINUTE_MS);
+      if (alive && !avatarAsked) { avatarAsked = true; reloadAvatar(); }
+    };
     // Déclenche dès que la session Firebase est restaurée (corrige les délais réseau au démarrage)
-    const unsubAuth = auth
-      ? auth.onAuthStateChanged((user) => {
-        if (user && alive) {
-          refreshSocial();
-          reloadAvatar();
-        }
-      })
-      : null;
-    const first = setTimeout(() => {
-      refreshSocial();
-      reloadAvatar();
-    }, 800);
-    const every = setInterval(() => {
-      if (document.visibilityState === 'visible') refreshSocial();
-    }, 45 * 1000);
-    const onVisible = () => { if (document.visibilityState === 'visible') refreshSocial(); };
-    window.addEventListener('focus', refreshSocial);
-    window.addEventListener('online', refreshSocial);
-    document.addEventListener('visibilitychange', onVisible);
+    const unsubAuth = auth ? auth.onAuthStateChanged((user) => { if (user) start(); }) : null;
+    const first = setTimeout(() => { if (auth?.currentUser) start(); }, 800);
+    const ifOld = () => refreshSocial(5 * MINUTE_MS);
+    const onOnline = () => refreshSocial(MINUTE_MS);
+    const every = setInterval(ifOld, MINUTE_MS);
+    window.addEventListener('focus', ifOld);
+    window.addEventListener('online', onOnline);
+    document.addEventListener('visibilitychange', ifOld);
     return () => {
       alive = false;
       unsubAuth?.();
       clearTimeout(first);
       clearInterval(every);
-      window.removeEventListener('focus', refreshSocial);
-      window.removeEventListener('online', refreshSocial);
-      document.removeEventListener('visibilitychange', onVisible);
+      window.removeEventListener('focus', ifOld);
+      window.removeEventListener('online', onOnline);
+      document.removeEventListener('visibilitychange', ifOld);
     };
-  }, [subscriptionAccount, reloadFriends, reloadQuests, reloadAvatar]);
+  }, [subscriptionAccount, checkFriends, reloadQuests, reloadAvatar]);
   // Paiement manuel en vérification, ou paiement SasPay commencé : on revérifie souvent
   const subscriptionPending = Boolean(subscriptionInfo?.status?.pending || subscriptionInfo?.status?.saspayPending);
   // Retour de la page de paiement SasPay (return_url « /?paiement=saspay ») : on ouvre la fiche d'abonnement,
@@ -1368,8 +1167,10 @@ export function App() {
   const saspayReturnRef = useRef<boolean>((() => {
     try { return new URLSearchParams(window.location.search).get('paiement') === 'saspay'; } catch { return false; }
   })());
+  const subscriptionAtRef = useRef(0);
   const refreshSubscription = useCallback(async () => {
     if (!subscriptionAccount || !auth?.currentUser) return;
+    subscriptionAtRef.current = Date.now();
     setSubscriptionLoading(true);
     const r = await fetchSubscription();
     setSubscriptionLoading(false);
@@ -1398,17 +1199,21 @@ export function App() {
       setSubscriptionTier(paidTier);
       setIsSubscriptionOpen(true);
     }
-    const first = setTimeout(refreshSubscription, 1500);
+    // Formules ou paiement à l'écran : tout de suite (retour de la page de SasPay) ; sinon au plus toutes les 10 minutes
+    const payingNow = subscriptionPending || isSubscriptionOpen || isPlansOpen;
+    const refreshIfNeeded = () => {
+      if (document.visibilityState === 'visible' && (payingNow || Date.now() - subscriptionAtRef.current > 10 * MINUTE_MS)) refreshSubscription();
+    };
+    const first = setTimeout(refreshIfNeeded, 1500);
     // Paiement en attente : on regarde chaque minute si le paiement a été confirmé (message dans l'onglet notifications)
-    const every = setInterval(refreshSubscription, subscriptionPending ? 60 * 1000 : 10 * 60 * 1000);
-    const onVisible = () => { if (document.visibilityState === 'visible') refreshSubscription(); };
-    document.addEventListener('visibilitychange', onVisible);
+    const every = setInterval(refreshSubscription, subscriptionPending ? MINUTE_MS : 30 * MINUTE_MS);
+    document.addEventListener('visibilitychange', refreshIfNeeded);
     return () => {
       clearTimeout(first);
       clearInterval(every);
-      document.removeEventListener('visibilitychange', onVisible);
+      document.removeEventListener('visibilitychange', refreshIfNeeded);
     };
-  }, [subscriptionAccount, refreshSubscription, subscriptionPending]);
+  }, [subscriptionAccount, refreshSubscription, subscriptionPending, isSubscriptionOpen, isPlansOpen]);
   // Onglet des notifications : réponse de l'administrateur à chaque paiement (accepté ou refusé), 30 jours
   const paymentNotices = useMemo<PaymentNotice[]>(() => {
     const st = subscriptionInfo?.status;
@@ -1803,11 +1608,7 @@ export function App() {
     if (isFirstTimeLogin) {
       localStorage.setItem(firstLoginKey, 'true');
       soundFX.playVictoryCelebration();
-      if (resolvedTier === 'plus') {
-        setIsPlusActivationModalOpen(true);
-      } else if (resolvedTier === 'pro') {
-        setIsSuperProModalOpen(true);
-      }
+      if (resolvedTier === 'pro') setIsSuperProModalOpen(true);
     }
 
     // Déblocage de l'accès à l'application :
@@ -1840,6 +1641,7 @@ export function App() {
 
     // Si l'utilisateur vient de terminer le parcours d'onboarding avec extraction d'EDT, fusionner immédiatement ses cours et matières
     let onboardingPlanTier: 'free' | 'pro' | 'plus' | undefined;
+    let fromOnboarding = false;
     try {
       const rawPendingOnboarding = sessionStorage.getItem('konan_pending_onboarding_payload');
       if (rawPendingOnboarding) {
@@ -1863,6 +1665,7 @@ export function App() {
           userState.completedOnboarding = true;
           userState.pdfImportsCount = Math.max(1, userState.pdfImportsCount || 0);
           onboardingPlanTier = parsedOnboarding.planTier;
+          fromOnboarding = true;
           // Leçon d'essai faite avant l'inscription (2026-12-28) : ses XP comptent dans le nouveau compte
           if (parsedOnboarding.trialAward) userState.gamification = awardMiniLesson(userState.gamification, parsedOnboarding.trialAward).gamification;
         }
@@ -1895,8 +1698,10 @@ export function App() {
     };
     userState.isDemoMode = false;
 
-    // Sauvegarder immédiatement l'état local pour que tout rafraîchissement conserve l'emploi du temps extrait
-    if (userState.completedOnboarding && (userState.subjects.length > 0 || onboardingPlanTier)) {
+    // Fin d'inscription : sauvegarder tout de suite, pour que tout rafraîchissement conserve l'emploi du temps extrait.
+    // Un élève qui revient n'attend rien ici : sans Internet, cet envoi ne finissait jamais et le laissait bloqué sur
+    // l'accueil (2026-12-30). Son enregistrement se fait dans finalizeUserLogin, après la copie du compte.
+    if (fromOnboarding && (userState.subjects.length > 0 || onboardingPlanTier)) {
       await saveUserState(profile.googleId, userState);
     }
 
@@ -2008,96 +1813,6 @@ export function App() {
     if (activeView === 'landing' || activeView === 'auth') {
       setActiveView('dashboard');
     }
-  };
-
-  /**
-   * Konan Plus: Manage invited student IDs
-   */
-  const handleUpdateInvitedIds = (ids: string[]) => {
-    if (effectivePlanTier !== 'plus') {
-      setWaitlistModalInfo({
-        isOpen: true,
-        featureTitle: 'Groupe & Partage (4 comptes inclus)',
-        featureDescription: 'Inviter jusqu\'à 4 camarades avec leurs propres comptes fait partie de l\'expérience KONAN PLUS.',
-        requiredTier: 'plus',
-      });
-      return;
-    }
-
-    setState(prev => {
-      const nextUserAccount: UserAccount = prev.userAccount ? {
-        ...prev.userAccount,
-        invitedIds: ids,
-        lastSyncedAt: new Date().toISOString(),
-      } : {
-        isLoggedIn: false,
-        name: prev.studentName || 'Étudiant',
-        email: '',
-        avatar: '',
-        googleId: '',
-        academicLevel: prev.academicLevel,
-        planTier: 'plus',
-        invitedIds: ids,
-        lastSyncedAt: new Date().toISOString(),
-      };
-
-      const next: AppState = {
-        ...prev,
-        invitedIds: ids,
-        userAccount: nextUserAccount,
-      };
-
-      if (prev.userAccount?.googleId && !prev.isDemoMode) {
-        saveUserState(prev.userAccount.googleId, next);
-      }
-      return next;
-    });
-    showToast(`Groupe KONAN PLUS : ${ids.length}/4 IDs rattachés avec succès.`);
-  };
-
-  /**
-   * Konan Plus: Manage 4 invited accounts (by email or ID)
-   */
-  const handleUpdateInvitedEmails = (emails: string[]) => {
-    if (effectivePlanTier !== 'plus') {
-      setWaitlistModalInfo({
-        isOpen: true,
-        featureTitle: 'Groupe & Partage (4 comptes inclus)',
-        featureDescription: 'Inviter jusqu\'à 4 camarades avec leurs propres comptes fait partie de l\'expérience KONAN PLUS.',
-        requiredTier: 'plus',
-      });
-      return;
-    }
-
-    setState(prev => {
-      const nextUserAccount: UserAccount = prev.userAccount ? {
-        ...prev.userAccount,
-        invitedEmails: emails,
-        lastSyncedAt: new Date().toISOString(),
-      } : {
-        isLoggedIn: false,
-        name: prev.studentName || 'Étudiant',
-        email: '',
-        avatar: '',
-        googleId: '',
-        academicLevel: prev.academicLevel,
-        planTier: 'plus',
-        invitedEmails: emails,
-        lastSyncedAt: new Date().toISOString(),
-      };
-
-      const next: AppState = {
-        ...prev,
-        invitedEmails: emails,
-        userAccount: nextUserAccount,
-      };
-
-      if (prev.userAccount?.googleId && !prev.isDemoMode) {
-        saveUserState(prev.userAccount.googleId, next);
-      }
-      return next;
-    });
-    showToast(`Groupe KONAN PLUS mis à jour (${emails.length}/4 membres actifs).`);
   };
 
   /**
@@ -2325,6 +2040,8 @@ export function App() {
         console.warn('Erreur de synchronisation cloud avant déconnexion:', err);
       }
     }
+    // Dernière mini-leçon : sa copie part avant de quitter le compte
+    await import('./lib/curriculum/learningCloudSync').then((m) => m.flushLearningPush()).catch(() => { });
     // Ce téléphone ne doit plus recevoir les notifications de ce compte
     await detachDeviceFromAccount().catch(() => { });
     await signOutReal();
@@ -3306,12 +3023,8 @@ export function App() {
           leagueDivision={leagueBoard?.division ?? null}
           totalStudySessions={state.studySessions?.length || 0}
           completedSessions={state.studySessions ? state.studySessions.filter(s => s.completed).length : 0}
-          pendingInvitations={pendingInvitations}
-          ownerNotifications={ownerFeedbackNotifications}
           paymentNotices={paymentNotices}
           onOpenPaymentNotice={() => setIsSubscriptionOpen(true)}
-          onAcceptInvitation={handleAcceptInvitation}
-          onDeclineInvitation={handleDeclineInvitation}
         />
       )}
 
@@ -3522,10 +3235,7 @@ export function App() {
                     cycleCompletedDate={state.cycleCompletedDate}
                     onStartNewCycleEarly={handleStartNewCycleEarly}
                     konanId={state.userAccount?.konanId || state.konanId || 'KN-849201'}
-                    invitedIds={state.userAccount?.invitedIds || state.invitedIds || []}
-                    invitedEmails={state.userAccount?.invitedEmails || state.invitedEmails || []}
                     academicGoal={state.userAccount?.academicGoal || 'target_16'}
-                    onOpenGroupModal={() => setIsPlusGroupModalOpen(true)}
                     onOpenGoalModal={() => setIsAcademicGoalModalOpen(true)}
                     isGroupGuest={state.isGroupGuest || state.userAccount?.isGroupGuest}
                     invitedBy={state.invitedBy || state.userAccount?.invitedBy}
@@ -4228,40 +3938,6 @@ export function App() {
         isOpen={isSuperProModalOpen}
         onClose={() => setIsSuperProModalOpen(false)}
         studentName={effectiveStudentName}
-      />
-
-      {/*  Royal Step-by-Step Celebration & Onboarding Modal for KONAN PLUS */}
-      <KonanPlusActivationModal
-        isOpen={isPlusActivationModalOpen}
-        onClose={() => setIsPlusActivationModalOpen(false)}
-        studentName={effectiveStudentName}
-        konanId={state.userAccount?.konanId || state.konanId || 'KN-849201'}
-        invitedIds={state.userAccount?.invitedIds || state.invitedIds || []}
-        invitedEmails={state.userAccount?.invitedEmails || state.invitedEmails || []}
-        onUpdateInvitedIds={handleUpdateInvitedIds}
-        onUpdateInvitedEmails={handleUpdateInvitedEmails}
-        academicGoal={state.userAccount?.academicGoal || 'target_16'}
-        onSelectAcademicGoal={handleSelectAcademicGoal}
-        onOpenGroupModal={() => setIsPlusGroupModalOpen(true)}
-        onOpenGoalModal={() => setIsAcademicGoalModalOpen(true)}
-        isGroupGuest={state.isGroupGuest || state.userAccount?.isGroupGuest}
-        invitedBy={state.invitedBy || state.userAccount?.invitedBy}
-      />
-
-      {/*  KONAN PLUS: 4 COMPTES INVITÉS / GROUPE MODAL */}
-      <KonanPlusGroupModal
-        isOpen={isPlusGroupModalOpen}
-        onClose={() => setIsPlusGroupModalOpen(false)}
-        invitedEmails={state.userAccount?.invitedEmails || state.invitedEmails || []}
-        invitedIds={state.userAccount?.invitedIds || state.invitedIds || []}
-        onUpdateInvitedEmails={handleUpdateInvitedEmails}
-        onUpdateInvitedIds={handleUpdateInvitedIds}
-        ownerKonanId={state.userAccount?.konanId || state.konanId || 'KN-849201'}
-        ownerEmail={state.userAccount?.email}
-        maxAccounts={4}
-        studentName={effectiveStudentName}
-        isGroupGuest={state.isGroupGuest || state.userAccount?.isGroupGuest}
-        invitedBy={state.invitedBy || state.userAccount?.invitedBy}
       />
 
       {/* KONAN Plus : « Mon objectif » (12, mention, major) — KONE adapte son ton */}

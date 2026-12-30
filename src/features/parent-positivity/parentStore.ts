@@ -87,6 +87,8 @@ export async function markAllParentRead() {
 }
 
 let lastSync = 0;
+/** Encouragements relus toutes les 5 minutes appli ouverte (chacun arrive aussi en notification). */
+const REFRESH_EVERY_MS = 5 * 60 * 1000;
 /** Envoie les efforts du jour (si le lien existe et est actif). */
 export async function syncParentEfforts(uid: string, { force = false, energyAlert = false } = {}) {
   const cfg = readCachedConfig(uid);
@@ -125,8 +127,10 @@ export function startParentRuntime(uid: string): () => void {
     } catch { /* stockage indisponible */ }
     return () => {};
   }
+  let refreshedAt = 0;
   const tick = () => {
-    if (document.visibilityState !== 'visible') return;
+    if (document.visibilityState !== 'visible' || Date.now() - refreshedAt < REFRESH_EVERY_MS) return;
+    refreshedAt = Date.now();
     void refreshParent(uid).catch(() => {});
     void syncParentEfforts(uid).catch(() => {});
   };

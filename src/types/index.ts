@@ -284,23 +284,6 @@ export interface UserAccount {
   lastSyncedAt: string;
 }
 
-export interface PlusInvitationNotification {
-  id: string;
-  senderName: string;
-  senderKonanId: string;
-  senderEmail?: string;
-  targetKonanIdOrEmail: string;
-  targetNormalized?: string;
-  targetAlpha?: string;
-  targetName?: string;
-  status: 'pending' | 'accepted' | 'declined';
-  acceptedByName?: string;
-  acceptedByKonanId?: string;
-  acceptedAt?: string;
-  createdAt: string;
-  updatedAt?: string;
-}
-
 /**
  * XP (gamification). Voir src/lib/gamification/gamification.ts pour les règles.
  * La réputation et la ligue gelée ont été supprimées le 2026-11-22.

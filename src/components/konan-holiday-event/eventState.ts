@@ -87,7 +87,13 @@ export function useHolidayEvent(enabled: boolean, allowPreview: boolean, onGold:
   useEffect(() => {
     if (!enabled) { setView(null); return; }
     void refresh();
-    const onVisible = () => { if (document.visibilityState === 'visible') void refresh(); };
+    // Retour dans l'appli : au plus toutes les 5 minutes (ouvrir l'événement ou répondre met tout de suite à jour)
+    let at = Date.now();
+    const onVisible = () => {
+      if (document.visibilityState !== 'visible' || Date.now() - at < 5 * 60_000) return;
+      at = Date.now();
+      void refresh();
+    };
     document.addEventListener('visibilitychange', onVisible);
     return () => document.removeEventListener('visibilitychange', onVisible);
   }, [enabled, refresh]);
