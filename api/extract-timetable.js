@@ -9,7 +9,9 @@
  * - consigne (prompt) fixée par le serveur : impossible de s'en servir pour autre chose ;
  * - appels acceptés seulement depuis le site lui-même (en-tête Origin) ;
  * - types de fichiers et taille limités ;
- * - nombre d'appels limité par adresse IP (au mieux, par instance du serveur).
+ * - nombre d'appels limité par adresse IP (au mieux, par instance du serveur) ;
+ * - 8 lectures par jour et par compte, et un plafond par jour pour toute l'appli (2026-12-30). À l'accueil, l'élève n'a
+ *   pas encore de compte : ces lectures ont leur propre plafond, plus bas. Plafond atteint : le téléphone lit lui-même.
  */
 
 import { loadLocalEnvIfPresent } from './_env.js';
@@ -17,12 +19,22 @@ import { normalizeMime, stripDataUrlPrefix } from './_timetablePrompt.js';
 import { extractTimetable } from './_timetableExtract.js';
 import { realDocumentType } from './_fileCheck.js';
 import { sanitizeDiagnosticInput, writeBurnoutDiagnostic } from './_burnoutDiagnostic.js';
+import { isAdminPayload, verifyFirebaseIdToken } from './_firebaseToken.js';
+import { getDb } from './_examCommon.js';
+import { giveBack, takeUsage } from './_aiUsage.js';
 
 // ~3 Mo de fichier (en base64). Au-delà, Vercel refuse de toute façon les corps de plus de 4,5 Mo.
 const MAX_BASE64_CHARS = 4_200_000;
 const RATE_LIMIT = 8; // appels
 const RATE_WINDOW_MS = 10 * 60 * 1000; // par tranche de 10 minutes
 const recentCalls = new Map();
+export const READINGS_PER_STUDENT = 8; // par jour
+/** Lectures par jour pour toute l'appli (réglable sur Vercel : KONAN_EDT_DAILY_BUDGET), dont 40 % au plus sans compte. */
+export const readingsBudget = (env = process.env) => {
+  const n = Number.parseInt(String(env.KONAN_EDT_DAILY_BUDGET || ''), 10);
+  return Number.isFinite(n) && n >= 0 ? n : 150;
+};
+const DIAGNOSTICS_PER_DAY = 300;
 
 function sendJson(res, status, data) {
   res.statusCode = status;
@@ -75,6 +87,35 @@ function isAllowedOrigin(req) {
   }
 }
 
+/** Compte de l'élève s'il est connecté ; { uid: '' } à l'accueil, avant l'inscription. */
+async function studentOf(req) {
+  const auth = String(req.headers.authorization || '');
+  if (!auth.startsWith('Bearer ')) return { uid: '', admin: false };
+  try {
+    const payload = await verifyFirebaseIdToken(auth.slice(7).trim());
+    return { uid: payload.sub, admin: isAdminPayload(payload) };
+  } catch {
+    return { uid: '', admin: false };
+  }
+}
+
+/** Prend une lecture (compte + toute l'appli) avant d'appeler l'IA : { refund } ou { refused }. */
+async function takeReading(req) {
+  const { uid, admin } = await studentOf(req);
+  const budget = readingsBudget();
+  const db = await getDb();
+  const col = db.collection('ai_usage');
+  const all = { ref: col.doc('_global'), add: uid ? { edt: 1 } : { edt: 1, edtSansCompte: 1 }, max: { edt: budget, edtSansCompte: Math.ceil(budget * 0.4) } };
+  const mine = { ref: col.doc(uid || '_'), add: { edt: 1 }, max: admin ? {} : { edt: READINGS_PER_STUDENT }, info: { userId: uid } };
+  const out = await takeUsage(db, uid ? [mine, all] : [all]);
+  return out.ok ? { refund: () => giveBack(db, out) } : { refused: uid && out.index === 0 ? 'DAY_LIMIT' : 'BUSY' };
+}
+
+const takeDiagnostic = async () => {
+  const db = await getDb();
+  return (await takeUsage(db, [{ ref: db.collection('ai_usage').doc('_global'), add: { diagnostic: 1 }, max: { diagnostic: DIAGNOSTICS_PER_DAY } }])).ok;
+};
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
@@ -110,7 +151,8 @@ export default async function handler(req, res) {
     }
     const facts = sanitizeDiagnosticInput(body.facts);
     if (!facts) return sendJson(res, 400, { error: 'BAD_REQUEST', message: 'Requête invalide.' });
-    const result = await writeBurnoutDiagnostic(facts, { apiKey });
+    // Plafond atteint ou compteur injoignable : l'appli garde ses propres phrases
+    const result = (await takeDiagnostic().catch(() => false)) ? await writeBurnoutDiagnostic(facts, { apiKey }) : { causes: null };
     return result.causes
       ? sendJson(res, 200, { causes: result.causes })
       : sendJson(res, 503, { error: 'DIAGNOSTIC_UNAVAILABLE', message: 'Diagnostic indisponible.' });
@@ -119,7 +161,7 @@ export default async function handler(req, res) {
   if (isRateLimited(clientIp(req))) {
     return sendJson(res, 429, {
       error: 'RATE_LIMITED',
-      message: 'Trop de lectures en peu de temps. Réessayez dans quelques minutes.',
+      message: 'Trop de lectures en peu de temps. Réessaie dans quelques minutes.',
     });
   }
 
@@ -140,9 +182,25 @@ export default async function handler(req, res) {
   const declared = normalizeMime(fileBase64, typeof body?.mimeType === 'string' ? body.mimeType : '');
   const mimeType = declared === realType ? declared : realType;
 
+  // Compteurs injoignables : on refuse, le téléphone lit lui-même
+  const taken = await takeReading(req).catch((e) => {
+    console.warn('[extract-timetable] compteur injoignable :', String(e?.message || e).slice(0, 120));
+    return { refused: 'BUSY' };
+  });
+  if (taken.refused) {
+    return sendJson(res, 429, {
+      error: taken.refused,
+      message: taken.refused === 'DAY_LIMIT'
+        ? `Tu as déjà fait lire ${READINGS_PER_STUDENT} emplois du temps aujourd’hui. Écris tes cours à la main, ou reviens demain.`
+        : 'KONAN a déjà lu beaucoup d’emplois du temps aujourd’hui. Écris tes cours à la main, ou reviens demain.',
+    });
+  }
+
   // Classe de l'élève (ex. « 2nde C ») : sert à choisir la bonne grille quand le document en contient plusieurs
   const classHint = typeof body?.classHint === 'string' ? body.classHint.slice(0, 40) : '';
-  const result = await extractTimetable({ apiKey, data, mimeType, format, classHint });
+  let answered = false;
+  const result = await extractTimetable({ apiKey, data, mimeType, format, classHint, onAnswer: () => { answered = true; } });
+  if (!result?.text && !answered) await taken.refund(); // panne de Google : rien n'a été payé, rien n'est décompté
   if (result && result.text) {
     return sendJson(res, 200, {
       text: result.text,

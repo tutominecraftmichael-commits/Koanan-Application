@@ -45,6 +45,8 @@ function pickMimeType(): string {
 
 const ERRORS: Record<string, string> = {
   DAILY_LIMIT: 'Tu as utilisé tes explications orales d’aujourd’hui. Tu peux écrire ton explication à la place.',
+  DAILY_LIMIT_TEXT: 'Tu as utilisé toutes tes explications d’aujourd’hui. KONE t’attend demain !',
+  TRIES_LIMIT: 'KONE n’a pas réussi à te comprendre plusieurs fois aujourd’hui. Il t’attend demain.',
   AI_UNAVAILABLE: 'KONE n’a pas pu écouter ton explication pour l’instant. Réessaie dans un moment, ou écris-la.',
   UNAUTHORIZED: 'Connecte-toi à ton compte pour utiliser l’explication orale.',
   TOKEN_EXPIRED: 'Ta connexion a expiré, réessaie.',
@@ -126,9 +128,10 @@ export const FeynmanChallenge: React.FC<Props> = ({ notion, reference, classe, m
       });
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json?.success) {
-        setError(ERRORS[json?.error] || 'Une erreur est survenue. Réessaie.');
+        const noMoreText = json?.error === 'DAILY_LIMIT' && json.kind === 'text';
+        setError(ERRORS[noMoreText ? 'DAILY_LIMIT_TEXT' : json?.error] || 'Une erreur est survenue. Réessaie.');
         if (typeof json?.remaining === 'number') setRemaining(json.remaining);
-        setMode(json?.error === 'DAILY_LIMIT' ? 'write' : 'start');
+        setMode(json?.error === 'DAILY_LIMIT' && !noMoreText ? 'write' : 'start');
         return;
       }
       setVerdict(json.verdict);
@@ -194,7 +197,7 @@ export const FeynmanChallenge: React.FC<Props> = ({ notion, reference, classe, m
     const r = await speakTutor([verdict.conseil, verdict.modele ? `Par exemple : ${verdict.modele}` : ''].filter(Boolean).join(' '));
     if (!r.ok) {
       setVoice('idle');
-      setVoiceNote(r.error === 'VOICE_DAILY_LIMIT' ? 'La voix de KONE revient demain.' : 'KONE n’a pas pu parler cette fois. Tu peux lire son conseil.');
+      setVoiceNote(r.error === 'VOICE_MONTH_LIMIT' ? 'La voix de KONE revient le 1er du mois prochain.' : r.error === 'VOICE_DAILY_LIMIT' ? 'La voix de KONE revient demain.' : 'KONE n’a pas pu parler cette fois. Tu peux lire son conseil.');
       return;
     }
     a.src = r.src;

@@ -283,7 +283,7 @@ export const HomeworkPhotoView: React.FC<Props> = ({ userId, classe, country, su
         <Gem className="w-4 h-4" /> Corriger mon devoir
       </button>
       <p className="text-center text-[11.5px] text-slate-500 dark:text-slate-400">
-        {remaining !== null ? `${remaining} correction${remaining > 1 ? 's' : ''} restante${remaining > 1 ? 's' : ''} aujourd’hui` : '3 devoirs corrigés par jour'} · une photo illisible ne compte pas
+        {remaining !== null ? `${remaining} correction${remaining > 1 ? 's' : ''} restante${remaining > 1 ? 's' : ''} aujourd’hui` : '3 devoirs corrigés par jour'} · une photo illisible ne compte pas (5 essais au plus)
       </p>
     </div>
   );

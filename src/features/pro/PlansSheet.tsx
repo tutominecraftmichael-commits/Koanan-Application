@@ -73,15 +73,15 @@ const LOOK: Record<PlanKey, {
 
 const FEATURES: Record<PlanKey, Array<{ icon: React.ElementType; title: string; detail: string }>> = {
   pro: [
-    { icon: ClipboardCheck, title: 'Tes devoirs corrigés sur 20', detail: 'Séries de 30 questions et sujets de 2 h, comme au lycée.' },
-    { icon: MessageCircle, title: 'KONE, ton prof particulier', detail: 'Tu ne comprends pas ? Il t’explique. 30 messages par jour.' },
+    { icon: ClipboardCheck, title: 'Tes devoirs corrigés sur 20', detail: 'Séries de 30 questions, et 8 sujets de 2 h corrigés par mois.' },
+    { icon: MessageCircle, title: 'KONE, ton prof particulier', detail: 'Tu ne comprends pas ? Il t’explique. 150 messages et 30 réponses à voix haute par mois.' },
     { icon: Mic, title: 'Explique ta leçon à voix haute', detail: 'KONE t’écoute et te corrige, 3 fois par jour.' },
-    { icon: CalendarCheck, title: 'Emploi du temps : imports illimités', detail: 'En photo, en PDF ou en texte.' },
+    { icon: CalendarCheck, title: 'Emploi du temps : change-le quand tu veux', detail: 'En photo, en PDF ou en texte. 8 lectures par jour.' },
   ],
   plus: [
     { icon: Camera, title: 'Prends ton exercice en photo', detail: 'KONE le lit et t’explique la méthode. 20 photos par jour.' },
     { icon: FileText, title: 'Fais corriger le devoir de ton prof', detail: 'Photo de l’énoncé et de ta copie : note sur 20. 3 par jour.' },
-    { icon: MessageCircle, title: 'KONE presque sans limite', detail: '100 messages et 40 réponses à voix haute par jour.' },
+    { icon: MessageCircle, title: 'Deux fois plus de KONE', detail: '300 messages et 60 réponses à voix haute par mois.' },
     { icon: Target, title: 'KONE suit ton objectif', detail: '12 de moyenne, une mention ou major : il s’adapte.' },
     { icon: TrendingUp, title: 'Où gagner tes points', detail: 'Matière par matière, à partir de tes moyennes.' },
   ],

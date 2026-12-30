@@ -3637,11 +3637,13 @@ export function App() {
             paid={tutorStatus.paid}
             remaining={tutorStatus.remaining}
             limit={tutorStatus.limit}
+            monthRemaining={tutorStatus.monthRemaining}
             voiceRemaining={tutorStatus.voiceRemaining}
+            voiceMonthRemaining={tutorStatus.voiceMonthRemaining}
             goalLabel={studyGoalInfo(studyGoal)?.short}
             candleLevel={candle.level}
-            onRemainingChange={(n) => setTutorStatus((s) => (s ? { ...s, remaining: n } : s))}
-            onVoiceRemainingChange={(n) => setTutorStatus((s) => (s ? { ...s, voiceRemaining: n } : s))}
+            onRemainingChange={(n, month) => setTutorStatus((s) => (s ? { ...s, remaining: n, monthRemaining: month ?? s.monthRemaining } : s))}
+            onVoiceRemainingChange={(n, month) => setTutorStatus((s) => (s ? { ...s, voiceRemaining: n, voiceMonthRemaining: month ?? s.voiceMonthRemaining } : s))}
             plus={tutorStatus.plus}
             photoRemaining={tutorStatus.plus ? tutorStatus.photoRemaining : null}
             onPhotoRemainingChange={(n) => setTutorStatus((s) => (s ? { ...s, photoRemaining: n } : s))}

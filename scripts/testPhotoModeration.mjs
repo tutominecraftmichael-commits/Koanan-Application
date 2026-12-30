@@ -2,16 +2,10 @@
 // Fausse base en mémoire + IA simulée ; `--live` ajoute UN vrai appel Gemini sur une image anodine (logo KONAN).
 import { readFileSync } from 'node:fs';
 import * as m from '../api/_photoModeration.js';
+import { fakeDb } from './fakeFirestore.mjs';
 
-const store = new Map();
-const clone = (x) => (x === undefined ? undefined : JSON.parse(JSON.stringify(x)));
-const refOf = (col, id) => ({
-  id,
-  get: async () => { const d = store.get(`${col}/${id}`); return { id, exists: d !== undefined, data: () => clone(d), get: (k) => clone(d?.[k]), ref: refOf(col, id) }; },
-  set: async (data, o) => { store.set(`${col}/${id}`, o?.merge ? { ...(store.get(`${col}/${id}`) || {}), ...clone(data) } : clone(data)); },
-  update: async (data) => { if (!store.has(`${col}/${id}`)) throw new Error('NOT_FOUND'); store.set(`${col}/${id}`, { ...store.get(`${col}/${id}`), ...clone(data) }); },
-});
-const db = { collection: (col) => ({ doc: (id) => refOf(col, id) }) };
+const db = fakeDb();
+const { store } = db;
 
 let fail = 0;
 const eq = (name, got, want) => { const ok = JSON.stringify(got) === JSON.stringify(want); if (!ok) fail++; console.log(ok ? 'OK  ' : 'FAIL', name, ok ? '' : `${JSON.stringify(got)} ≠ ${JSON.stringify(want)}`); };
@@ -69,6 +63,22 @@ eq('image bloquée par Google = refusée', await m.moderatePhoto(safe, { generat
 // Limite du jour
 store.set('photo_checks/Z', { day: new Date().toISOString().slice(0, 10), n: m.PHOTO_CHECKS_PER_DAY });
 eq('limite de changements par jour', await m.checkProfilePhoto(db, 'Z', 'data:image/png;base64,QUJD', { generate: ai }), { error: 'DAY_LIMIT' });
+
+// 30 photos différentes envoyées en même temps : jamais plus de 12 appels payés
+const many = Array.from({ length: 30 }, (_, i) => `data:image/png;base64,${'C'.repeat(40)}${String(i).padStart(4, '0')}`);
+let c3 = calls;
+const got = await Promise.all(many.map((p) => m.checkProfilePhoto(db, 'P', p, { generate: ai })));
+eq('30 photos en même temps : 12 vérifiées', [calls - c3, got.filter((r) => r.ok).length, got.filter((r) => r.error === 'DAY_LIMIT').length], [12, 12, 18]);
+
+// Même limite par la synchronisation de la ligue (elle n'en avait aucune) : au-delà, la photo attend, pas montrée
+c3 = calls;
+store.set('league_players/S', { avatar: many[0] });
+for (const p of many) {
+  store.set('league_players/S', { ...store.get('league_players/S'), avatar: p });
+  await m.ensureAvatarChecked(db, 'S', store.get('league_players/S'), { generate: ai });
+}
+eq('synchro de la ligue : 12 vérifications au plus', calls - c3, 12);
+eq('au-delà : en attente, pas montrée', [store.get('league_players/S').avatarCheck.pending, m.approvedAvatar(store.get('league_players/S'))], [true, '']);
 
 if (process.argv.includes('--live')) {
   const { loadLocalEnvIfPresent } = await import('../api/_env.js');

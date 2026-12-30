@@ -39,6 +39,7 @@ export async function readEdtFile(file: File, format: EdtFormat): Promise<EdtRea
   if (problem) throw new EdtReadError(problem);
   const name = (file.name || '').toLowerCase();
   const mimeType = file.type || (name.endsWith('.pdf') ? 'application/pdf' : 'image/jpeg');
+  let limitReached = false;
 
   try {
     const gemini = await import('../../../services/geminiExtractionService');
@@ -50,6 +51,7 @@ export async function readEdtFile(file: File, format: EdtFormat): Promise<EdtRea
     }
   } catch (err) {
     console.warn('[Accueil] Lecture IA impossible, lecture locale :', (err as Error)?.message || err);
+    limitReached = Boolean((err as { limitReached?: boolean })?.limitReached);
   }
 
   try {
@@ -60,6 +62,7 @@ export async function readEdtFile(file: File, format: EdtFormat): Promise<EdtRea
     console.warn('[Accueil] Lecture locale impossible :', (err as Error)?.message || err);
   }
 
+  if (limitReached) throw new EdtReadError('J’ai déjà lu beaucoup d’emplois du temps, je ne peux pas lire le tien maintenant. Donne-moi plutôt tes horaires moyens.');
   throw new EdtReadError('Je n’arrive pas à lire cet emploi du temps. Reprends la photo bien à plat, avec plus de lumière, ou donne-moi tes horaires moyens.');
 }
 

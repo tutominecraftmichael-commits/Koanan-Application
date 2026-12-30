@@ -29,6 +29,8 @@ const MAX_INPUT = 1200;
 const ERRORS: Record<TutorError, string> = {
   PAID_PRO_REQUIRED: 'Le mode « Je ne comprends pas » est réservé aux abonnés KONAN Pro.',
   DAILY_LIMIT: 'Tu as utilisé tous tes messages d’aujourd’hui. KONE t’attend demain pour continuer !',
+  MONTH_LIMIT: 'Tu as utilisé tous tes messages de ce mois-ci. KONE revient le 1er du mois prochain !',
+  TRIES_LIMIT: 'KONE n’a pas réussi à te répondre plusieurs fois aujourd’hui. Il t’attend demain.',
   TUTOR_BUSY: 'KONE a beaucoup d’élèves en ce moment. Réessaie dans quelques minutes.',
   AI_UNAVAILABLE: 'KONE n’a pas pu répondre. Réessaie dans un moment.',
   TUTOR_OFF: 'Le mode « Je ne comprends pas » arrive bientôt.',
@@ -38,6 +40,7 @@ const ERRORS: Record<TutorError, string> = {
   NETWORK: 'La connexion Internet a coupé : KONE n’a pas reçu ton message. Réessaie quand tu es connecté.',
   UNKNOWN: 'Une erreur est survenue. Réessaie.',
   VOICE_DAILY_LIMIT: 'La voix de KONE revient demain.',
+  VOICE_MONTH_LIMIT: 'La voix de KONE revient le 1er du mois prochain.',
   VOICE_UNAVAILABLE: 'KONE n’a pas pu parler cette fois.',
   PLUS_REQUIRED: 'La photo de l’exercice et les questions à l’oral font partie de KONAN Plus.',
   PHOTO_DAILY_LIMIT: 'Tu as envoyé toutes tes photos d’aujourd’hui. Écris l’énoncé à la place, ou reviens demain.',
@@ -146,16 +149,19 @@ export interface TutorChatProps {
   paid: boolean;
   remaining: number | null;
   limit: number;
-  /** Lectures à voix haute restantes aujourd'hui (null : inconnu) */
+  /** Messages restants ce mois-ci (null : inconnu) */
+  monthRemaining?: number | null;
+  /** Lectures à voix haute restantes aujourd'hui, et ce mois-ci (null : inconnu) */
   voiceRemaining?: number | null;
+  voiceMonthRemaining?: number | null;
   /** KONAN Plus : objectif de l'élève (KONE adapte son ton côté serveur) */
   goalLabel?: string;
   /** KONAN Plus : photo de l'exercice et question à l'oral */
   plus?: boolean;
   photoRemaining?: number | null;
   onPhotoRemainingChange?: (n: number) => void;
-  onRemainingChange: (n: number) => void;
-  onVoiceRemainingChange?: (n: number) => void;
+  onRemainingChange: (n: number, month?: number) => void;
+  onVoiceRemainingChange?: (n: number, month?: number) => void;
   /** KONAN V2 : bougie bleue du jour (0 éteinte … 3 grande flamme). Éteinte : KONÉ boude un peu, sans jamais bloquer. */
   candleLevel?: number;
   onSubscribe?: () => void;
@@ -190,7 +196,7 @@ function recentMistakes(uid: string): TutorContext['erreurs'] {
 }
 
 export const TutorChat: React.FC<TutorChatProps> = ({
-  uid, classe, prenom, context, paid, remaining, limit, voiceRemaining = null, goalLabel,
+  uid, classe, prenom, context, paid, remaining, limit, monthRemaining = null, voiceRemaining = null, voiceMonthRemaining = null, goalLabel,
   plus = false, photoRemaining = null, onPhotoRemainingChange, onRemainingChange, onVoiceRemainingChange,
   candleLevel = 0, onSubscribe, onClose,
 }) => {
@@ -320,6 +326,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
 
   type VoicePart = Awaited<ReturnType<typeof speakTutor>>;
   const VOICE_LIMIT_NOTE = 'La voix de KONE revient demain. Tu peux continuer à lire ses messages.';
+  const VOICE_MONTH_NOTE = 'La voix de KONE revient le 1er du mois prochain. Tu peux continuer à lire ses messages.';
 
   /** Demande la voix d'un message : tous ses morceaux EN MÊME TEMPS (le début, court, est prêt le premier). */
   const prepareVoice = (m: TutorMessage): Promise<VoicePart>[] => {
@@ -350,12 +357,12 @@ export const TutorChat: React.FC<TutorChatProps> = ({
       if (i === 0) setVoiceLoadingId(null);
       if (!r.ok) {
         if (i === 0) {
-          if (typeof r.voiceRemaining === 'number') onVoiceRemainingChange?.(r.voiceRemaining);
-          setVoiceNote(r.error === 'VOICE_DAILY_LIMIT' ? VOICE_LIMIT_NOTE : 'KONE n’a pas pu parler cette fois. Tu peux lire son message.');
+          if (typeof r.voiceRemaining === 'number') onVoiceRemainingChange?.(r.voiceRemaining, r.voiceMonthRemaining);
+          setVoiceNote(r.error === 'VOICE_MONTH_LIMIT' ? VOICE_MONTH_NOTE : r.error === 'VOICE_DAILY_LIMIT' ? VOICE_LIMIT_NOTE : 'KONE n’a pas pu parler cette fois. Tu peux lire son message.');
         }
         break;
       }
-      if (i === 0) onVoiceRemainingChange?.(r.voiceRemaining);
+      if (i === 0) onVoiceRemainingChange?.(r.voiceRemaining, r.voiceMonthRemaining);
       srcs.push(r.src);
       setVoiceNote(null);
       const finished = await playOne(id, r.src);
@@ -371,7 +378,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     unlockAudio();
     if (speakingId === m.id || voiceLoadingId === m.id) { stopVoice(); return; }
     stopVoice();
-    if (!audioCache.current.has(m.id) && voiceRemaining !== null && voiceRemaining <= 0) { setVoiceNote(VOICE_LIMIT_NOTE); return; }
+    if (!audioCache.current.has(m.id) && voiceRemaining !== null && voiceRemaining <= 0) { setVoiceNote(voiceMonthRemaining === 0 ? VOICE_MONTH_NOTE : VOICE_LIMIT_NOTE); return; }
     const req = voiceRequest.current;
     setVoiceLoadingId(m.id);
     void playParts(m.id, prepareVoice(m), req);
@@ -405,6 +412,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
   const niveau = lastKonan?.niveau ?? 0;
   const notion = lastKonan?.notion || state.context.notion;
   const outOfMessages = remaining !== null && remaining <= 0;
+  const outOfMonth = outOfMessages && monthRemaining === 0;
   const recording = recSeconds !== null;
   const canWrite = paid && !outOfMessages && !sending && !recording;
   const mood: PlushMood = sending ? 'think' : recording ? 'listen' : flash || (speakingId ? 'talk' : typing && input.trim() ? 'listen' : 'idle');
@@ -448,14 +456,14 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     if (!res.ok) {
       setSending(false);
       setError(ERRORS[res.error] || ERRORS.UNKNOWN);
-      if (typeof res.remaining === 'number') onRemainingChange(res.remaining);
+      if (typeof res.remaining === 'number') onRemainingChange(res.remaining, res.monthRemaining);
       // Le message n'a pas été traité : on le rend à l'élève pour qu'il puisse le renvoyer (photo comprise)
       setState((s) => ({ ...s, messages: s.messages.filter((m) => m.id !== mine.id) }));
       setInput(typed);
       if (piece?.kind === 'image' && thumb && res.error !== 'PHOTO_DAILY_LIMIT') setPendingPhoto({ piece, thumb });
       return;
     }
-    onRemainingChange(res.remaining);
+    onRemainingChange(res.remaining, res.monthRemaining);
     // Ce que KONE a lu sur la photo / entendu : gardé sur le message de l'élève (l'image ne repart jamais)
     if (piece) {
       const heard = String(res.reply.piece || '').trim();
@@ -860,7 +868,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                   onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey && !('ontouchstart' in window)) { e.preventDefault(); void send(input, pendingPhoto?.piece || null, pendingPhoto?.thumb); } }}
                   rows={1}
                   disabled={!canWrite}
-                  placeholder={outOfMessages ? 'Plus de messages aujourd’hui' : pendingPhoto ? 'Ta question (facultatif)' : plus ? 'Écris, photo ou micro…' : 'Écris ce que tu ne comprends pas…'}
+                  placeholder={outOfMonth ? 'Plus de messages ce mois-ci' : outOfMessages ? 'Plus de messages aujourd’hui' : pendingPhoto ? 'Ta question (facultatif)' : plus ? 'Écris, photo ou micro…' : 'Écris ce que tu ne comprends pas…'}
                   className="flex-1 min-w-0 min-h-[46px] max-h-32 resize-none px-4 py-3 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white text-sm placeholder:text-slate-500 dark:placeholder:text-slate-500 focus:outline-none focus:border-sky-400 disabled:opacity-60"
                 />
                 {/* KONAN Plus : rien d'écrit et pas de photo → le bouton devient le micro (comme une messagerie) */}
@@ -877,7 +885,8 @@ export const TutorChat: React.FC<TutorChatProps> = ({
               )}
               {remaining !== null && (
                 <p className="text-[11px] text-center text-slate-500 dark:text-slate-400">
-                  {outOfMessages ? 'Messages du jour utilisés · ça revient demain' : `${remaining}/${limit} messages aujourd’hui`}
+                  {outOfMonth ? 'Messages du mois utilisés · ça revient le 1er' : outOfMessages ? 'Messages du jour utilisés · ça revient demain' : `${remaining}/${limit} messages aujourd’hui`}
+                  {!outOfMonth && monthRemaining !== null && ` · ${monthRemaining} ce mois-ci`}
                   {plus && photoRemaining !== null && ` · ${photoRemaining} photo${photoRemaining > 1 ? 's' : ''}`} · KONE explique, il ne fait pas tes devoirs
                 </p>
               )}

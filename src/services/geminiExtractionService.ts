@@ -4,6 +4,7 @@ import {
   stripDataUrlPrefix,
 } from "../../api/_timetablePrompt.js";
 import type { StructuredTimetableResult } from "../../api/_timetableExtract.js";
+import { auth } from "../lib/firebase";
 
 export type { StructuredTimetableResult };
 
@@ -50,13 +51,28 @@ const MAX_BASE64_CHARS = 4_200_000;
 
 type ExtractFormat = "lmd" | "tpcm" | "scolaire";
 
+/** Lecture refusée à cause d'une limite (compte ou toute l'appli) : le message peut être montré tel quel à l'élève. */
+export class ReadingLimitError extends Error {
+  readonly limitReached = true;
+}
+
+/** Compte de l'élève s'il est connecté (à l'accueil, il n'en a pas encore) : ses lectures sont comptées par compte. */
+async function accountHeader(): Promise<Record<string, string>> {
+  try {
+    const token = await auth?.currentUser?.getIdToken();
+    return token ? { Authorization: `Bearer ${token}` } : {};
+  } catch {
+    return {};
+  }
+}
+
 /** Lecture via le serveur Konan (clé Gemini secrète côté serveur). */
 async function extractViaServer(fileBase64: string, mimeType: string, format?: ExtractFormat, classHint?: string): Promise<StructuredTimetableResult> {
   let res: Response;
   try {
     res = await fetch("/api/extract-timetable", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", ...(await accountHeader()) },
       body: JSON.stringify({ fileBase64, mimeType, format, classHint }),
     });
   } catch {
@@ -69,6 +85,7 @@ async function extractViaServer(fileBase64: string, mimeType: string, format?: E
     // réponse non JSON (ex. refus de Vercel pour un fichier trop lourd)
   }
   if (res.status === 413) throw new Error("Fichier trop lourd (3 Mo maximum). Prenez une photo plus légère ou découpez le PDF.");
+  if (res.status === 429) throw new ReadingLimitError(data.message || "Trop de lectures en peu de temps. Réessaie dans quelques minutes.");
   if (!res.ok || !data.text) {
     throw new Error(data.message || "L'IA n'a pas pu lire ce document. Réessayez ou saisissez vos cours à la main.");
   }

@@ -31,7 +31,7 @@ const db = fakeDb({
   'feed/f_moi': { uid: 'moi', name: NAME, comments: [] },
   'parent_share/moi': { uid: 'moi', firstName: NAME, report: { email: PARENT } },
   'holiday_event_2026/moi': { name: NAME }, 'holiday_event_2026/moi__apercu': { name: NAME },
-  'learning/moi': { progress: '{}' }, 'study_goals/moi': { goal: '16' }, 'tutor_memory/moi': { note: NAME }, 'exam_timers/t1': { uid: 'moi' },
+  'learning/moi': { progress: '{}' }, 'study_goals/moi': { goal: '16' }, 'tutor_memory/moi': { note: NAME }, 'exam_timers/t1': { uid: 'moi' }, 'ai_usage/moi': { userId: 'moi', edt: 2 },
   'push_queue/device_moi': { userId: 'moi', email: MAIL }, 'push_queue/moi_1': { userId: 'moi' }, 'quest_inbox/moi': { notices: [] },
   'waitlist_pro/w1': { email: MAIL }, 'plus_invitations/i1': { senderUid: 'moi', senderEmail: MAIL }, 'plus_invitations/i2': { senderUid: 'x', targetNormalized: MAIL },
   'course_requests/c1': { contact: MAIL },
