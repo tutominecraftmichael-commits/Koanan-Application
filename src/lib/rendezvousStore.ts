@@ -1,6 +1,6 @@
 /**
  * Rendez-vous avec KONAN : gardés sur le téléphone et copiés dans le compte (api/learning-sync, champ `rendezvous`).
- * La séance en cours, elle, reste sur le téléphone. Essai sur le compte administrateur seulement.
+ * La séance en cours, elle, reste sur le téléphone.
  * Notifications : services/rendezvousAlerts.ts.
  */
 import type { StemSubCategory } from './curriculum/types';
@@ -45,13 +45,22 @@ export const RDV_EVENT = 'konan-rdv-changed';
 export const RDV_OPEN_EVENT = 'konan-rdv-open';
 export type RdvOpen = 'reglage' | 'seance';
 
+/** L'élève a-t-il déjà ouvert la feuille des rendez-vous ? Sinon, un point sur le bouton de la barre du bas. */
+const SEEN_KEY = (uid: string) => `konan_rdv_vu_v1_${uid}`;
+export function hasSeenRdv(uid: string): boolean {
+  try { return localStorage.getItem(SEEN_KEY(uid)) === '1'; } catch { return true; }
+}
+export function markRdvSeen(uid: string): void {
+  try { localStorage.setItem(SEEN_KEY(uid), '1'); } catch { /* stockage plein */ }
+}
+
 const EMPTY: RdvData = { plan: null, extras: [], done: [], skipped: [], places: {} };
 
 function signal(): void {
   try { window.dispatchEvent(new Event(RDV_EVENT)); } catch { /* pas de fenêtre (tests) */ }
 }
 
-/** Interrupteur des rendez-vous (compte administrateur), lu par le dépôt des notifications. */
+/** Allumé dès que l'élève est connecté ; lu par le dépôt des notifications. */
 let mode = false;
 export function setRendezvousMode(on: boolean): void {
   if (mode === on) return;

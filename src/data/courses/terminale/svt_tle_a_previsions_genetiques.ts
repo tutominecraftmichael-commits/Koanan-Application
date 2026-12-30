@@ -961,7 +961,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Les deux maladies liées au chromosome Y"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la partie I, qui oppose les deux modes de transmission."
+            "explanation": "Le gène de la drépanocytose est sur un autosome et ses deux allèles s’expriment ; celui de l’hémophilie est sur le chromosome X et son allèle est récessif."
           }
         },
         {
@@ -1078,7 +1078,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Les deux maladies liées au chromosome Y"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la partie I, qui oppose les deux modes de transmission."
+          "explanation": "Le gène de la drépanocytose est sur un autosome et ses deux allèles s’expriment ; celui de l’hémophilie est sur le chromosome X et son allèle est récessif."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q6",

@@ -20,7 +20,7 @@ const limb = (pts: [number, number][], color: string, w = 9) =>
 // ---------------------------------------------------------------------------
 type Body = 'chemise' | 'robe' | 'toge' | 'manteau' | 'blouse' | 'boubou';
 type Head = 'couronne' | 'laurier' | 'nemes' | 'casque_colonial' | 'chapeau_paille' | 'kufi' | 'foulard' | 'turban' | 'haut_de_forme'
-  | 'casque_chantier' | 'chapeau_explorateur' | 'tricorne' | 'perruque' | 'aucun';
+  | 'casque_chantier' | 'chapeau_explorateur' | 'tricorne' | 'perruque' | 'casque_soldat' | 'chechia' | 'chapeau_conique' | 'aucun';
 interface Look {
   body: Body; top: string; bottom?: string; head?: Head; headColor?: string; hair?: 'court' | 'touffe' | 'chauve' | 'long';
   beard?: boolean; glasses?: boolean; tie?: string; jabot?: boolean; sash?: string; stetho?: boolean; pattern?: string;
@@ -60,6 +60,15 @@ const LOOKS: Record<CostumeId, Look> = {
   explorateur: { body: 'chemise', top: '#C2A878', bottom: '#78716C', head: 'chapeau_explorateur', headColor: '#A8956B', skin: 'tres_clair' },
   religieux: { body: 'robe', top: '#F8FAFC', head: 'kufi', headColor: '#F8FAFC', beard: true, skin: 'brun' },
   medecin_traditionnel: { body: 'boubou', top: '#78350F', head: 'kufi', headColor: '#DC2626', skin: 'fonce', pattern: '#FCD34D', held: 'baton' },
+  soldat_francais: { body: 'manteau', top: '#7F97BC', bottom: '#7F97BC', head: 'casque_soldat', headColor: '#5F7699', skin: 'tres_clair', held: 'fusil' },
+  soldat_allemand: { body: 'manteau', top: '#76806A', bottom: '#5F6856', head: 'casque_soldat', headColor: '#4B5546', skin: 'tres_clair', held: 'fusil' },
+  soldat_americain: { body: 'chemise', top: '#8B8451', bottom: '#6E6A41', head: 'casque_soldat', headColor: '#555C33', skin: 'clair', held: 'fusil' },
+  soldat_sovietique: { body: 'chemise', top: '#A08B57', bottom: '#7C6B42', head: 'casque_soldat', headColor: '#6B6238', skin: 'tres_clair', held: 'fusil' },
+  tirailleur: { body: 'chemise', top: '#C2A566', bottom: '#A88C52', head: 'chechia', headColor: '#C81E1E', skin: 'fonce', held: 'fusil' },
+  combattant: { body: 'chemise', top: '#4D7C0F', bottom: '#57534E', hair: 'court', skin: 'moyen', held: 'fusil' },
+  combattant_asie: { body: 'chemise', top: '#1F2937', bottom: '#1F2937', head: 'chapeau_conique', headColor: '#E3C77B', skin: 'clair', held: 'fusil' },
+  homme_prehistorique: { body: 'toge', top: '#8B5E34', hair: 'touffe', beard: true, skin: 'brun', held: 'lance' },
+  cavalier: { body: 'boubou', top: '#1D4ED8', head: 'turban', headColor: '#F8FAFC', skin: 'fonce', held: 'lance' },
 };
 
 // ---------------------------------------------------------------------------
@@ -98,6 +107,7 @@ function heldItem(item: HeldId, hx: number, hy: number): string {
     case 'houe': return `<line x1="${hx}" y1="${hy - 20}" x2="${hx}" y2="${hy + 40}" stroke="#78350F" stroke-width="3.5" stroke-linecap="round"/><path d="M${hx - 2},${hy + 38} L${hx + 14},${hy + 44} L${hx + 12},${hy + 50} L${hx - 2},${hy + 44} Z" fill="#64748B"/>`;
     case 'loupe': return `<line x1="${hx}" y1="${hy}" x2="${hx + 8}" y2="${hy - 10}" stroke="#78350F" stroke-width="3" stroke-linecap="round"/><circle cx="${hx + 13}" cy="${hy - 16}" r="8" fill="#BAE6FD" fill-opacity="0.7" stroke="#334155" stroke-width="2.5"/>`;
     case 'eprouvette': return `<rect x="${hx - 2}" y="${hy - 22}" width="7" height="22" rx="3.5" fill="#E0F2FE" stroke="#64748B" stroke-width="1.5"/><rect x="${hx - 1}" y="${hy - 10}" width="5" height="9" rx="2.5" fill="#22C55E"/>`;
+    case 'fusil': return `<path d="M${hx - 7},${hy + 26} L${hx - 1},${hy + 27} L${hx + 4},${hy - 8} L${hx},${hy - 9} Z" fill="#78350F"/><line x1="${hx + 2}" y1="${hy - 4}" x2="${hx + 8}" y2="${hy - 52}" stroke="#1F2937" stroke-width="3.4" stroke-linecap="round"/>`;
     case 'micro': return `<rect x="${hx - 1.5}" y="${hy - 10}" width="3" height="12" fill="#334155"/><circle cx="${hx}" cy="${hy - 13}" r="4.5" fill="#1F2937"/>`;
     default: return '';
   }
@@ -116,6 +126,9 @@ function headwear(head: Head, color: string): string {
     case 'haut_de_forme': return `<rect x="-22" y="-120" width="44" height="6" rx="3" fill="${color}"/><rect x="-13" y="-144" width="26" height="26" rx="4" fill="${color}"/>`;
     case 'casque_chantier': return `<path d="M-17,-114 Q-16,-134 0,-134 Q16,-134 17,-114 Z" fill="${color}"/><rect x="-21" y="-116" width="42" height="5" rx="2.5" fill="${color}"/>`;
     case 'chapeau_explorateur': return `<ellipse cx="0" cy="-118" rx="25" ry="5" fill="${color}"/><path d="M-14,-118 Q-13,-136 0,-136 Q13,-136 14,-118 Z" fill="${color}"/><rect x="-14" y="-123" width="28" height="4" fill="#57534E"/>`;
+    case 'casque_soldat': return `<path d="M-18,-112 Q-18,-134 0,-134 Q18,-134 18,-112 Z" fill="${color}"/><rect x="-21" y="-115" width="42" height="5" rx="2.5" fill="${color}"/>`;
+    case 'chechia': return `<path d="M-14,-117 L-11,-138 L11,-138 L14,-117 Z" fill="${color}"/><path d="M-8,-137 Q-20,-134 -18,-120" stroke="#1F2937" stroke-width="2.4" fill="none"/>`;
+    case 'chapeau_conique': return `<path d="M-30,-113 L0,-140 L30,-113 Z" fill="${color}"/><path d="M-15,-126 L15,-126 M-23,-119 L23,-119" stroke="#B99B4E" stroke-width="1.4"/>`;
     case 'tricorne': return `<path d="M-24,-116 Q0,-128 24,-116 Q14,-140 0,-138 Q-14,-140 -24,-116 Z" fill="${color}"/>`;
     // Perruque poudrée (partie arrière, dessinée avant la tête) : boucles sur les côtés
     case 'perruque': return `<ellipse cx="-2" cy="-110" rx="22" ry="21" fill="#F1F5F9"/>${[[-20, -98], [-21, -108], [17, -98], [19, -107], [-16, -90], [14, -90]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="6.5" fill="#E2E8F0"/>`).join('')}`;
@@ -232,7 +245,7 @@ export function drawCharacter(c: SceneCharacter, x: number, y: number, face: 1 |
   // Visage
   const mood = c.mood;
   parts.push(`<circle cx="3" cy="-110" r="2.3" fill="${INK}"/><circle cx="11" cy="-110" r="2.3" fill="${INK}"/>`);
-  const brow = mood === 'triste' ? 'M0,-117 L5,-115 M9,-115 L14,-117' : mood === 'determine' ? 'M0,-116 L6,-114 M8,-114 L14,-116' : 'M0,-116 Q3,-118 6,-116 M8,-116 Q11,-118 14,-116';
+  const brow = mood === 'triste' ? 'M0,-114.5 L5,-117 M9,-117 L14,-114.5' : mood === 'determine' ? 'M0,-116 L6,-114 M8,-114 L14,-116' : 'M0,-116 Q3,-118 6,-116 M8,-116 Q11,-118 14,-116';
   parts.push(`<path d="${brow}" stroke="${INK}" stroke-width="1.8" fill="none" stroke-linecap="round"/>`);
   if (look.glasses) parts.push(`<circle cx="3" cy="-110" r="4.6" fill="none" stroke="${INK}" stroke-width="1.5"/><circle cx="12" cy="-110" r="4.6" fill="none" stroke="${INK}" stroke-width="1.5"/><path d="M7.6,-110 L7.4,-110" stroke="${INK}" stroke-width="1.5"/>`);
   parts.push(MOUTHS[mood]);
@@ -322,7 +335,7 @@ function decor(setting: SettingId, time: 'jour' | 'soir' | 'nuit'): Decor {
 // ---------------------------------------------------------------------------
 const pastille = (inner: string) => `<circle cx="0" cy="0" r="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="3"/>${inner}`;
 
-function propSvg(kind: PropId): { svg: string; floating?: boolean; sky?: boolean } {
+export function propSvg(kind: PropId): { svg: string; floating?: boolean; sky?: boolean } {
   switch (kind) {
     // Livre ouvert posé sur un petit pupitre (jamais par terre)
     case 'livre_ouvert': return { svg: `<rect x="-6" y="-46" width="12" height="46" fill="#92400E"/><rect x="-22" y="-4" width="44" height="6" rx="3" fill="#78350F"/><path d="M-34,-48 L34,-48 L30,-40 L-30,-40 Z" fill="#B45309"/><path d="M-30,-50 L0,-56 L30,-50 L30,-78 L0,-84 L-30,-78 Z" fill="#F8FAFC" stroke="#B91C1C" stroke-width="3"/><line x1="0" y1="-84" x2="0" y2="-56" stroke="#CBD5E1" stroke-width="2"/><path d="M-24,-74 L-6,-77 M-24,-66 L-6,-69 M6,-77 L24,-74 M6,-69 L24,-66" stroke="#94A3B8" stroke-width="1.6"/>` };

@@ -1,0 +1,25 @@
+/** Mini-leçons d'histoire-géo animées : id dans le cours → scénario, chargé à l'ouverture. */
+import type { HistoryLesson } from './types';
+
+export const HISTORY_LESSONS: Record<string, () => Promise<{ default: HistoryLesson }>> = {
+  // Seconde
+  seconde_a_hg_histoire_t2_l05_traites_des_noirs_p04: () => import('./lessons/commerceTriangulaire'),
+  seconde_a_hg_histoire_t3_l02_peuples_ci_p04: () => import('./lessons/migrationsCi'),
+  // Première
+  premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04: () => import('./lessons/berlinResolutions'),
+  premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05: () => import('./lessons/berlinConsequences'),
+  premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02: () => import('./lessons/samory'),
+  premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05: () => import('./lessons/sarajevo'),
+  premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03: () => import('./lessons/espaceVital'),
+  premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06: () => import('./lessons/pologne1939'),
+  premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03: () => import('./lessons/pyramideAges'),
+  // Terminale
+  terminale_hg_histoire_t1_l02_bipolarisation_p01: () => import('./lessons/rupture1947'),
+  terminale_hg_histoire_t1_l02_bipolarisation_p02: () => import('./lessons/deuxBlocs'),
+  terminale_hg_histoire_t1_l02_bipolarisation_p03: () => import('./lessons/berlinCuba'),
+  terminale_hg_histoire_t1_l02_bipolarisation_p04: () => import('./lessons/detente'),
+  terminale_hg_histoire_t1_l02_bipolarisation_p05: () => import('./lessons/vietnam'),
+  terminale_hg_histoire_t1_l02_bipolarisation_p06: () => import('./lessons/finUrss'),
+  terminale_hg_histoire_t2_l02_accession_ci_independance_p06: () => import('./lessons/independanceCi'),
+  terminale_hg_histoire_t2_l03_algerie_independance_p05: () => import('./lessons/algerie'),
+};

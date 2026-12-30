@@ -4,6 +4,7 @@
  * L'explication EST la mini-leçon (fondateur, 2026-12-23) : à la fin, la mini-leçon est validée ; les révisions,
  * elles, restent des questions.
  */
+import { HISTORY_LESSONS } from './history/list';
 import type { ExplainerDef } from './types';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -71,11 +72,12 @@ const LOADERS: Record<string, Loader> = {
 };
 
 export function hasExplainer(pointId: string | undefined): boolean {
-  return !!pointId && pointId in LOADERS;
+  return !!pointId && (pointId in LOADERS || pointId in HISTORY_LESSONS);
 }
 
 export function loadExplainer(pointId: string): Promise<ExplainerDef<unknown>> | null {
-  const load = LOADERS[pointId];
+  const story = HISTORY_LESSONS[pointId];
+  const load: Loader | undefined = story ? () => import('./history/build').then((m) => m.loadHistory(pointId, story)) : LOADERS[pointId];
   return load ? load() : null;
 }
 

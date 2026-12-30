@@ -399,7 +399,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
               "Font barrière ou empêchent la nidation sans hormones"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Conclusion de la partie I-B : la planification se fait par des méthodes mécaniques."
+            "explanation": "La planification se fait par des méthodes mécaniques."
           }
         },
         {
@@ -516,7 +516,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "Font barrière ou empêchent la nidation sans hormones"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Conclusion de la partie I-B : la planification se fait par des méthodes mécaniques."
+          "explanation": "La planification se fait par des méthodes mécaniques."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p02_q6",

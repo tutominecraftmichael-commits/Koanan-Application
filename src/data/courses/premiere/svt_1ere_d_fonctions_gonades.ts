@@ -841,7 +841,7 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "stepTitle": "Conclusion sur le testicule",
           "stepTheme": "Conclusion sur le testicule",
           "stepBadge": "Conclusion sur le testicule",
-          "paragraphText": "Conclusion de la partie : les testicules produisent des gamètes mâles chez les mammifères, grâce à leurs structures spécifiques.\nCes structures sont les tubes séminifères et leurs cellules associées.",
+          "paragraphText": "Les testicules produisent des gamètes mâles chez les mammifères, grâce à leurs structures spécifiques.\nCes structures sont les tubes séminifères et leurs cellules associées.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p04_q5",
             "type": "mcq",

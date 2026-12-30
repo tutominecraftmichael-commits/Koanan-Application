@@ -1463,7 +1463,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Codon et anticodon"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la partie III."
+            "explanation": "La transcription copie le gène en ARN messager dans le noyau ; la traduction fabrique la protéine dans le cytoplasme."
           }
         },
         {
@@ -1596,7 +1596,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Codon et anticodon"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la partie III."
+          "explanation": "La transcription copie le gène en ARN messager dans le noyau ; la traduction fabrique la protéine dans le cytoplasme."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_q4",

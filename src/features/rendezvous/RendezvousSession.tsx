@@ -1,19 +1,20 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   BatteryLow, BookX, CalendarCheck, CalendarClock, Check, FileWarning, Frown, HeartHandshake,
-  Meh, MessageCircleOff, Play, Smile, ThumbsUp,
+  Meh, MessageCircleOff, Play, RotateCcw, Smile, ThumbsUp,
 } from 'lucide-react';
 import type { ClassSlot, Subject } from '../../types';
-import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
+import type { CurriculumGradeLevel, CurriculumPoint } from '../../lib/curriculum/types';
 import type { PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { MathRenderer } from '../../components/common/MathRenderer';
 import { getVoletChapters } from '../../lib/curriculum/studentProgressService';
-import { courseOfQuestion, notebookPage } from '../../lib/curriculum/rendezvousCourse';
+import { courseIdeas, courseOfQuestion, notebookPage } from '../../lib/curriculum/rendezvousCourse';
+import type { CourseIdea } from '../../lib/curriculum/rendezvousCourse';
 import { subjectWeight } from '../../lib/burnout/weekPlan';
 import { followsIvorianProgram } from '../../lib/country';
 import { classDaysByCard } from '../../lib/dailyQuests';
 import { greetingAt } from '../../lib/dayPhase';
-import { buildRevisionPlan, HOMEWORK_KIND_LABEL, homeworkPhrase, listHomework, READY_SCORE, saveHomework, type HomeworkItem } from '../../lib/homework';
+import { buildRevisionPlan, daysUntil, HOMEWORK_KIND_LABEL, homeworkPhrase, listHomework, READY_SCORE, saveHomework, type HomeworkItem } from '../../lib/homework';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { holidayOn } from '../../lib/schoolCalendar';
 import { getMinutesBySubject } from '../../lib/studyChrono';
@@ -21,8 +22,8 @@ import { soundFX } from '../../lib/audioEffects';
 import { drawExercises, drawTest, missedPoints, recordRdvAnswer, type QuestionScope, type RdvQuestion } from '../../lib/curriculum/rendezvousQuestions';
 import {
   applyExercises, applyLesson, applyTest, buildProgramme, currentLesson, dayLabel, exerciseSize, homeworkDays, hourLabel,
-  loadOfDay, maxLessons, newTask, nextRendezvous, nowOf, occurrences, placeTask, planExtras, programmeSpeech, startMore,
-  stopReason, subjectBudget, suggestedStart, summarize, TEST_QUESTIONS, upcomingHomework, weekdayOf, type RdvTask,
+  lessonLevel, loadOfDay, maxLessons, newTask, nextRendezvous, nowOf, occurrences, placeTask, planExtras, programmeSpeech, startMore,
+  scoreByLesson, stopReason, subjectBudget, suggestedStart, summarize, TEST_QUESTIONS, upcomingHomework, weekdayOf, type LessonLevel, type RdvTask,
 } from '../../lib/rendezvous';
 import { closedDays, placeKey, readRdv, readSession, writeRdv, writeSession, type RdvSession } from '../../lib/rendezvousStore';
 import { hasExplainer } from '../explainer/registry';
@@ -31,10 +32,12 @@ import type { LaunchLessonArgs } from '../v2/MatieresV2';
 import { SubjectTile } from '../v2/SubjectGlyph';
 import { dismissCheckIn } from '../checkin/checkInLogic';
 import { CourseBoard } from './CourseBoard';
+import { withoutTrapWord } from './ideaWords';
 import { Exercises } from './Exercises';
 import { HomeworkForm, type HomeworkDraft } from './HomeworkForm';
+import { HomeworkCountdown, LessonWall, TonightList, WallLegend, type Brick } from './LevelBoard';
 import { exactName, schoolName } from './names';
-import { Fluo, Paper, PaperFormula, Prose } from '../../components/notebook/Paper';
+import { Fluo, Paper, PaperExtras, PaperFormula, PaperText, PaperTitle, Prose } from '../../components/notebook/Paper';
 import { Choice, PlacePicker, RdvScene, SubjectGrid, TextButton, type Phase } from './parts';
 import { chapterName, guessPlace, openChapters, openUpTo, type Place } from './place';
 
@@ -328,7 +331,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
           pose="watch"
           onClose={() => setLeaving(false)}
           say="On s’arrête là ?"
-          detail="Ta séance t’attend jusqu’à ce soir. Tu la reprends sur l’accueil, au même endroit."
+          detail="Ta séance t’attend jusqu’à ce soir. Pour la reprendre au même endroit, touche ma tête dans le menu."
           footer={<><button type="button" onClick={() => setLeaving(false)} className="k-btn">Continuer</button><TextButton onClick={onClose}>Quitter</TextButton></>}
         />
       )}
@@ -510,16 +513,18 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
   };
   const onQuizDone = (r: { correct: number; total: number; seconds: number }) => {
     if (!quiz) return;
+    const answers = quiz.questions.flatMap((q, i) => (results.current[i] === undefined ? [] : [{ pointId: q.pointId, correct: results.current[i] }]));
     const missed = quiz.questions.filter((_, i) => results.current[i] === false).map((q) => q.key);
     const patch = { asked: [...session.asked, ...quiz.questions.map((q) => q.key)], missed: [...(session.missed || []), ...missed], page: 0 };
     if (quiz.kind === 'test') {
-      setTask(applyTest(task, r, missedPoints(scope, quiz.questions, results.current), {
+      const after = applyTest(task, r, missedPoints(scope, quiz.questions, results.current), {
         max: maxLessons(alone, session.short, budget),
         weakest: weakest([]) || undefined,
-      }), patch);
+      });
+      setTask({ ...after, before: scoreByLesson(answers), point: after.stage === 'lesson' }, patch);
     } else {
       const more = !session.short && task.lessons.length < (alone ? 6 : 3) ? weakest(task.lessons.map((l) => l.pointId)) : null;
-      setTask(applyExercises(task, r, left, more), patch);
+      setTask({ ...applyExercises(task, r, left, more), after: scoreByLesson(answers, task.after) }, patch);
       if (r.total >= 5) onRevisionDone({ subjectKey: card.key, chapterId: quiz.questions[0].chapterId, ...r });
     }
     setQuiz(null);
@@ -542,6 +547,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         kind={quiz.kind}
         questions={quiz.questions}
         courseFor={(q) => { const c = contentOf(q.pointId); return c ? courseOfQuestion(c.point, q.exercise.id) : null; }}
+        titleFor={(q) => points.get(q.pointId)?.title || 'En simple'}
         name={name.name}
         chapterTitle={contentOf(quiz.questions[0].pointId)?.chapter.title || name.name}
         subjectKey={card.key}
@@ -628,6 +634,60 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
     );
   }
 
+  // ---------------------------------------------------------- Le point : ce que KONAN a vu, puis ce qu'on fait
+  if (task.stage === 'lesson' && task.point) {
+    const plan = readRdv(userId);
+    const planned = new Set(task.lessons.map((l) => l.pointId));
+    const walls = card.tracks.flatMap((t) => t.chapters).filter((c) => task.chapterIds.includes(c.id)).slice(0, 3).map((c) => {
+      const here = task.pointId ? c.points.findIndex((p) => p.id === task.pointId) : -1;
+      return {
+        chapter: c,
+        bricks: c.points.map((p, i): Brick => ({ id: p.id, title: p.title, level: lessonLevel(p.score ?? (p.status === 'done' ? 100 : null), task.before?.[p.id]), tonight: planned.has(p.id), later: here >= 0 && i > here && !planned.has(p.id) })),
+      };
+    });
+    const seen = walls.flatMap((w) => w.bricks).filter((b) => !b.later);
+    const holes = seen.filter((b) => b.level === 'revoir').length;
+    const empty = seen.filter((b) => b.level === 'vide').length;
+    const n = hw ? daysUntil(hw.date, today) : 0;
+    const why = (id: string) => {
+      const s = task.before?.[id];
+      if (s && s.correct < s.total) return s.total > 1 && s.correct > 0 ? 'Tu as hésité sur une question tout à l’heure.' : 'La question d’avant a coincé.';
+      if (id === task.pointId) return 'C’est la leçon où en est ta classe.';
+      return 'C’est la moins solide pour l’instant.';
+    };
+    return withQuit(
+      <RdvScene
+        id={`point-${session.index}`}
+        pose={holes ? 'explain' : 'encourage'}
+        compact
+        steps={steps}
+        phases={phasesFor('Questions')}
+        onClose={close}
+        say={holes ? 'Je vois où ça bloque.' : empty > 1 ? 'Je vois ce qu’il reste à poser.' : 'Jusqu’ici, ton mur tient bien.'}
+        detail="Un chapitre, c’est un mur : chaque leçon tient sur celles d’en dessous."
+        footer={<button type="button" onClick={() => setTask({ ...task, point: false }, { page: 0 })} className="k-btn">On commence le cours</button>}
+      >
+        {walls.map((w) => (
+          <section key={w.chapter.id} className="k-card p-4">
+            <p className="mb-3 text-center text-[15px] font-bold leading-snug text-slate-900 dark:text-white"><MathRenderer text={chapterName(w.chapter)} /></p>
+            <LessonWall bricks={w.bricks} />
+            <WallLegend empty={w.bricks.some((b) => b.level === 'vide' || b.later)} tonight={w.bricks.some((b) => b.tonight)} />
+          </section>
+        ))}
+        <p className="px-1 pt-1 font-display text-[17px] font-black text-slate-900 dark:text-white">Aujourd’hui, on travaille&nbsp;:</p>
+        <TonightList items={task.lessons.map((l) => ({ id: l.pointId, title: points.get(l.pointId)?.title || 'La leçon', why: why(l.pointId) }))} />
+        {hw && n > 0 && (
+          <HomeworkCountdown
+            days={n}
+            meetings={plan.plan ? occurrences(plan.plan, plan.extras, today, Math.max(0, n - 1)).map((o) => daysUntil(o.ymd, today)) : []}
+            dateLabel={cap(dayLabel(hw.date, today))}
+            title={cap(homeworkPhrase(hw, card.title))}
+          />
+        )}
+      </RdvScene>,
+    );
+  }
+
   const lesson = task.stage === 'lesson' ? currentLesson(task) : undefined;
   if (task.stage === 'lesson' && lesson) {
     const content = contentOf(lesson.pointId);
@@ -681,6 +741,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         explain={lesson.state !== 'seen'}
         intro={intro}
         subjectKey={card.key}
+        userId={userId}
         steps={steps}
         phasesFor={phasesFor}
         page={session.page || 0}
@@ -748,6 +809,32 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
     );
   }
 
+  // Devoir : les pièges du chapitre, juste avant d'écrire dans le cahier
+  const traps = hw && !task.traps ? trapsOf(task, (id) => contentOf(id)?.point, card.tracks.flatMap((t) => t.chapters).filter((c) => task.chapterIds.includes(c.id)).flatMap((c) => c.points.map((p) => p.id))) : [];
+  if (hw && traps.length) {
+    return withQuit(
+      <RdvScene
+        id={`pieges-${session.index}`}
+        pose="whoa"
+        compact
+        steps={steps}
+        phases={phasesFor('Exercices')}
+        onClose={close}
+        say="Le jour du devoir, fais attention à ça."
+        detail="Ce sont les erreurs qui coûtent des points sur ces leçons."
+        footer={<button type="button" onClick={() => setTask({ ...task, traps: true })} className="k-btn">Je ne tomberai pas dedans</button>}
+      >
+        {traps.map((t) => (
+          <Paper key={t.title}>
+            <PaperTitle kind="piege" title={t.title} />
+            <PaperText text={t.text} />
+            <PaperExtras figure={t.figure} />
+          </Paper>
+        ))}
+      </RdvScene>,
+    );
+  }
+
   // Le cahier : ce qu'il faut garder de la matière
   const studied = task.lessons.filter((l) => l.state === 'done').map((l) => contentOf(l.pointId)).filter((c) => c !== null);
   const wrong = (task.test ? task.test.total - task.test.correct : 0) + (task.revision ? task.revision.total - task.revision.correct : 0);
@@ -781,6 +868,21 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
   );
 };
 
+/** Les pièges des leçons du devoir : celles ratées aujourd'hui d'abord ; un par leçon, quatre au plus. */
+function trapsOf(task: RdvTask, pointOf: (id: string) => CurriculumPoint | undefined, all: string[]): CourseIdea[] {
+  const missed = (id: string) => { const a = task.before?.[id], b = task.after?.[id]; return (a ? a.total - a.correct : 0) + (b ? b.total - b.correct : 0); };
+  const done = new Set(task.lessons.map((l) => l.pointId));
+  const ids = [...all].sort((a, b) => missed(b) - missed(a) || Number(done.has(b)) - Number(done.has(a)));
+  const out: CourseIdea[] = [];
+  for (const id of ids) {
+    const point = pointOf(id);
+    const trap = point && courseIdeas(point).find((i) => i.kind === 'piege' && i.text.length <= 420);
+    if (trap && !out.some((t) => t.title === trap.title)) out.push({ ...trap, text: withoutTrapWord(trap.text) });
+    if (out.length === 4) break;
+  }
+  return out;
+}
+
 const workedOn = (t: RdvTask): boolean => Boolean(t.test || t.revision || t.lessons.some((l) => l.state === 'done'));
 
 /** Heure du premier cours de chaque jour, par matière. */
@@ -808,12 +910,24 @@ function nextDay(ymd: string): string {
   return localYmd(new Date(y, m - 1, d + 1));
 }
 
+/** La leçon qui coinçait au début et que l'élève sait maintenant : un fait, d'après ses exercices. */
+const Repaired: React.FC = () => (
+  <span className="mt-1 flex flex-wrap items-center gap-1.5 text-[12.5px] font-bold">
+    <span className="rounded-full bg-slate-200 px-2.5 py-0.5 text-slate-600 line-through dark:bg-white/10 dark:text-slate-400">À revoir</span>
+    <span aria-hidden="true" className="text-slate-500">→</span>
+    <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-emerald-800 dark:bg-emerald-500/20 dark:text-emerald-200">C’est compris</span>
+  </span>
+);
+
 /** Une matière travaillée : les leçons du cours et les exercices faits (pas de note). */
 const TaskLine: React.FC<{ task: RdvTask; card: SubjectCardModel }> = ({ task, card }) => {
   const titles = new Map(card.tracks.flatMap((t) => t.chapters.flatMap((c) => c.points.map((p) => [p.id, p.title] as const))));
   const lessons = task.lessons.filter((l) => l.state === 'done');
   const count = (task.test?.total || 0) + (task.revision?.total || 0);
   const { school, name } = exactName(card, task.volet);
+  // Une erreur sur les exercices de la leçon n'efface pas le reste : deux bonnes réponses sur trois suffisent
+  const levelNow = (id: string): LessonLevel | null => { const a = task.after?.[id]; return a?.total ? (a.correct * 3 >= a.total * 2 ? 'solide' : 'revoir') : null; };
+  const again = lessons.some((l) => levelNow(l.pointId) === 'revoir');
   return (
     <div className="k-card flex items-start gap-3.5 p-4">
       <SubjectTile glyph={card.glyph} color={card.color} size={52} />
@@ -821,13 +935,23 @@ const TaskLine: React.FC<{ task: RdvTask; card: SubjectCardModel }> = ({ task, c
         {school && <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400">{school}</p>}
         <p className="font-display text-[18px] font-black leading-tight text-slate-900 dark:text-white">{name}</p>
         <ul className="mt-1.5 space-y-1 text-[14.5px] leading-snug text-slate-700 dark:text-slate-300">
-          {[...lessons.map((l) => titles.get(l.pointId) || 'Leçon'), ...(count ? [plural(count, 'question faite', 'questions faites')] : [])].map((line) => (
-            <li key={line} className="flex items-start gap-1.5">
-              <Check className="mt-[3px] h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" strokeWidth={3} aria-hidden="true" />
-              <span className="min-w-0"><MathRenderer text={line} /></span>
-            </li>
-          ))}
+          {[...lessons.map((l) => ({ id: l.pointId, line: titles.get(l.pointId) || 'Leçon' })), ...(count ? [{ id: '', line: plural(count, 'question faite', 'questions faites') }] : [])].map(({ id, line }) => {
+            const level = levelNow(id);
+            const b = task.before?.[id];
+            return (
+              <li key={line} className="flex items-start gap-1.5">
+                {level === 'revoir'
+                  ? <RotateCcw className="mt-[3px] h-3.5 w-3.5 shrink-0 text-orange-600 dark:text-orange-400" strokeWidth={3} aria-label="À reprendre" />
+                  : <Check className="mt-[3px] h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" strokeWidth={3} aria-hidden="true" />}
+                <span className="min-w-0">
+                  <MathRenderer text={line} />
+                  {level === 'solide' && b && lessonLevel(null, b) === 'revoir' && <Repaired />}
+                </span>
+              </li>
+            );
+          })}
         </ul>
+        {again && <p className="mt-2 text-[13.5px] font-bold leading-snug text-orange-800 dark:text-orange-300">En orange : on les reprendra ensemble.</p>}
       </div>
     </div>
   );

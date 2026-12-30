@@ -44,40 +44,6 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "stepTheme": "La décolonisation",
           "stepBadge": "La décolonisation",
           "paragraphText": "• Décolonisation : processus par lequel une colonie obtient son indépendance.\nAprès la Seconde Guerre mondiale (1939-1945), elle devient irréversible en Afrique.\nEn Côte d'Ivoire, elle est marquée par la personnalité de Félix Houphouët-Boigny.",
-          "oralStory": {
-            "title": "L'accession de la Côte d'Ivoire à l'indépendance",
-            "era": "Côte d'Ivoire · 1944 – 1960",
-            "beats": [
-              {
-                "id": "ci_indep_b1",
-                "sceneKey": "colonial_treaty",
-                "heading": "1. La phase de l'espoir (1944 – 1947)",
-                "narration": "En 1944, le général de Gaulle réunit les gouverneurs français à Brazzaville : aucun Africain n'est invité, mais la conférence annonce la fin prochaine du travail forcé.",
-                "caption": "Conférence de Brazzaville (1944) : réformes sans indépendance",
-                "imageSrc": "/course-images/hist-ci-independance/scene-1-brazzaville-1944.webp",
-                "imageAlt": "Le général de Gaulle s'adresse aux gouverneurs coloniaux lors de la conférence de Brazzaville en 1944."
-              },
-              {
-                "id": "ci_indep_b2",
-                "sceneKey": "village_chief",
-                "heading": "2. La phase de la lutte (1947 – 1950)",
-                "narration": "Entre 1947 et 1950, les Ivoiriens se mobilisent autour de Félix Houphouët-Boigny et du PDCI-RDA pour défendre leurs droits et affronter une répression sévère.",
-                "caption": "1947-1950 : mobilisation populaire en Côte d'Ivoire",
-                "imageSrc": "/course-images/hist-ci-independance/scene-2-lutte-ci-1947.webp",
-                "imageAlt": "Un dirigeant politique ivoirien s'adresse à la foule des planteurs et citoyens réunis."
-              },
-              {
-                "id": "ci_indep_b3",
-                "sceneKey": "indirect_council",
-                "heading": "3. Collaboration et indépendance (1950 – 1960)",
-                "narration": "Après la collaboration politique des années 1950 et les étapes de la loi-cadre, la Côte d'Ivoire accède finalement à l'indépendance le 7 août 1960.",
-                "caption": "7 août 1960 : indépendance de la Côte d'Ivoire",
-                "imageSrc": "/course-images/hist-ci-independance/scene-3-independance-1960.webp",
-                "imageAlt": "Célébration de l'indépendance à Abidjan en 1960 sous les drapeaux orange, blanc et vert."
-              }
-            ],
-            "konanPrompt": "Maintenant que tu connais les grandes étapes, réponds juste en dessous : que désigne la décolonisation ?"
-          },
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q1",
             "type": "mcq",
@@ -141,6 +107,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "stepTheme": "Une conférence sans Africains",
           "stepBadge": "Une conférence sans Africains",
           "paragraphText": "La conférence se tient du 30 janvier au 8 février 1944 à Brazzaville (Congo).\nElle réunit des gouverneurs et des responsables de l'administration coloniale.\nAucune élite africaine n'y est invitée.",
+          "visualSchema": {
+            "type": "custom_svg",
+            "title": "La conférence de Brazzaville",
+            "caption": "Autour de la table : des gouverneurs et des officiers français, aucun Africain.",
+            "imageSrc": "/course-images/hist-ci-independance/scene-1-brazzaville-1944.webp",
+            "imageAlt": "Un général s’adresse aux gouverneurs coloniaux français assis autour d’une longue table."
+          },
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q4",
             "type": "mcq",
@@ -771,10 +744,10 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "Erreur dans le PDF : le secrétaire général du RDA",
-          "stepTheme": "Erreur dans le PDF : le secrétaire général du RDA",
-          "stepBadge": "Erreur dans le PDF : le secrétaire général du RDA",
-          "paragraphText": "Le PDF donne Fily Dabo Sissoko comme secrétaire général du RDA.\nEn réalité, Fily Dabo Sissoko n'a pas rejoint le RDA ; le secrétaire général était Gabriel d'Arboussier.\nRetiens surtout : président du RDA, Houphouët-Boigny.",
+          "stepTitle": "Les dirigeants du RDA",
+          "stepTheme": "Les dirigeants du RDA",
+          "stepBadge": "Les dirigeants du RDA",
+          "paragraphText": "Le président du RDA est Félix Houphouët-Boigny.\nSon secrétaire général est Gabriel d'Arboussier.\nFily Dabo Sissoko, du Soudan français, n'a pas rejoint le RDA.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_q6",
             "type": "true_false",
@@ -991,6 +964,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "stepTheme": "Les formes de la lutte",
           "stepBadge": "Les formes de la lutte",
           "paragraphText": "Le PDCI-RDA résiste par :\n• des journaux et des meetings ;\n• des marches de protestation ;\n• le boycott du travail chez les colons ;\n• le boycott des magasins des colons.",
+          "visualSchema": {
+            "type": "custom_svg",
+            "title": "Un meeting du PDCI-RDA",
+            "caption": "La population se rassemble pour écouter les dirigeants du parti.",
+            "imageSrc": "/course-images/hist-ci-independance/scene-2-lutte-ci-1947.webp",
+            "imageAlt": "Un dirigeant politique ivoirien parle à une foule de planteurs et d’habitants."
+          },
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q3",
             "type": "mcq",
@@ -1055,7 +1035,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q6",
             "type": "mcq",
-            "prompt": "Combien de morts fait la répression de 1949-1950 selon le cours ?",
+            "prompt": "Combien de morts fait la répression de 1949-1950 ?",
             "options": [
               "5",
               "520",
@@ -1063,7 +1043,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
               "3 000"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le cours retient 52 morts ; le PDF parle aussi d'environ 3 000 blessés (d'autres sources parlent de 3 000 arrestations)."
+            "explanation": "La répression fait 52 morts, et des milliers de personnes sont blessées ou arrêtées."
           }
         },
         {
@@ -1166,7 +1146,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q6",
           "type": "mcq",
-          "prompt": "Combien de morts fait la répression de 1949-1950 selon le cours ?",
+          "prompt": "Combien de morts fait la répression de 1949-1950 ?",
           "options": [
             "5",
             "520",
@@ -1174,7 +1154,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
             "3 000"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le cours retient 52 morts ; le PDF parle aussi d'environ 3 000 blessés (d'autres sources parlent de 3 000 arrestations)."
+          "explanation": "La répression fait 52 morts, et des milliers de personnes sont blessées ou arrêtées."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_relier",
@@ -1506,7 +1486,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "stepTitle": "La loi-cadre",
           "stepTheme": "La loi-cadre",
           "stepBadge": "La loi-cadre",
-          "paragraphText": "• Loi-cadre (23 juin 1956) : loi préparée par Gaston Defferre, ministre de la France d'outre-mer, qui donne aux colonies une autonomie politique et administrative.\n(Le PDF le présente à tort comme « ministre de l'administration territoriale ».)",
+          "paragraphText": "• Loi-cadre (23 juin 1956) : loi préparée par Gaston Defferre, ministre de la France d'outre-mer, qui donne aux colonies une autonomie politique et administrative.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q1",
             "type": "fill_words",
@@ -1569,7 +1549,7 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "stepTitle": "La Guinée : le 28 septembre ou le 2 octobre ?",
           "stepTheme": "La Guinée : le 28 septembre ou le 2 octobre ?",
           "stepBadge": "La Guinée : le 28 septembre ou le 2 octobre ?",
-          "paragraphText": "Au référendum du 28 septembre 1958, toutes les colonies disent oui, sauf la Guinée de Sékou Touré.\nLe PDF écrit que la Guinée devient indépendante le 28 septembre : c'est la date du référendum.\nL'indépendance de la Guinée est proclamée le 2 octobre 1958 ; la France lui coupe toute aide.",
+          "paragraphText": "Au référendum du 28 septembre 1958, toutes les colonies disent oui, sauf la Guinée de Sékou Touré.\nLa Guinée proclame son indépendance le 2 octobre 1958. La France lui coupe aussitôt toute aide.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q4",
             "type": "true_false",
@@ -1610,6 +1590,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "stepTheme": "Le 7 août 1960",
           "stepBadge": "Le 7 août 1960",
           "paragraphText": "Entre janvier et août 1960, les colonies françaises deviennent indépendantes.\nLa Côte d'Ivoire proclame son indépendance le 7 août 1960.\nFélix Houphouët-Boigny, Premier ministre depuis 1959, devient le premier président.",
+          "visualSchema": {
+            "type": "custom_svg",
+            "title": "La fête de l’indépendance",
+            "caption": "Le 7 août 1960 : les drapeaux orange, blanc et vert.",
+            "imageSrc": "/course-images/hist-ci-independance/scene-3-independance-1960.webp",
+            "imageAlt": "Une foule en fête agite des drapeaux orange, blanc et vert à Abidjan."
+          },
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q6",
             "type": "fill_words",

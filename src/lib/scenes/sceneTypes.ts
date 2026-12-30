@@ -15,12 +15,14 @@ export const COSTUMES = [
   'roi_africain', 'reine_africaine', 'chef_traditionnel', 'griot', 'pharaon', 'citoyen_grec', 'soldat_colonial',
   'colon_europeen', 'marin_europeen', 'marchand_arabe', 'captif', 'juge', 'homme_politique', 'femme_politique',
   'explorateur', 'religieux', 'medecin_traditionnel',
+  // Explications animées d'histoire
+  'soldat_francais', 'soldat_allemand', 'soldat_americain', 'soldat_sovietique', 'tirailleur', 'combattant', 'combattant_asie', 'homme_prehistorique', 'cavalier',
 ] as const;
 
 export const POSES = ['debout', 'marche', 'court', 'joie', 'triste', 'montre', 'reflechit', 'lit', 'parle', 'ecrit', 'salue'] as const;
 export const MOODS = ['content', 'triste', 'neutre', 'determine', 'surpris'] as const;
 export const SKINS = ['fonce', 'brun', 'moyen', 'clair', 'tres_clair'] as const;
-export const HELD = ['livre', 'parchemin', 'baton', 'lance', 'plume', 'torche', 'drapeau', 'houe', 'loupe', 'eprouvette', 'micro'] as const;
+export const HELD = ['livre', 'parchemin', 'baton', 'lance', 'plume', 'torche', 'drapeau', 'houe', 'loupe', 'eprouvette', 'micro', 'fusil'] as const;
 
 export const PROPS = [
   'livre_ouvert', 'globe', 'microscope', 'plante', 'arbre', 'palmier', 'case', 'pyramide', 'colonnes', 'navire', 'pirogue',

@@ -582,7 +582,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "Le gène n'est donc pas porté par un chromosome sexuel, mais par un autosome.",
           "Ce gène possède trois allèles différents : il est polyallélique."
         ],
-        "conclusion": "Conclusion de la partie I : la transmission se fait par les deux parents grâce à un gène porté par un autosome."
+        "conclusion": "La transmission se fait par les deux parents grâce à un gène porté par un autosome."
       },
       "structuredSteps": [
         {
@@ -663,7 +663,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Par aucun des parents"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Conclusion de la partie I : transmission par les deux parents."
+            "explanation": "Le gène est porté par un autosome : les deux parents le transmettent."
           }
         },
         {
@@ -788,7 +788,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Par aucun des parents"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Conclusion de la partie I : transmission par les deux parents."
+          "explanation": "Le gène est porté par un autosome : les deux parents le transmettent."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p03_q5",

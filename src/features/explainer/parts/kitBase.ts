@@ -32,7 +32,8 @@ export const sub = (i: number) => String.fromCharCode(0x2080 + i);
 export const ramp = (e: number, a: number, b: number) => Math.min(1, Math.max(0, (e - a) / (b - a)));
 
 /**
- * Horloge de la scène : e = secondes depuis le début de la scène en cours (figée à STILL_E en aperçu).
+ * Horloge de la scène : e = secondes depuis le début de la scène en cours (figée à STILL_E en aperçu) ; now = depuis
+ * le début de l'explication (pour ce qui continue d'une scène à l'autre).
  * markDone() : vrai la première fois seulement dans la scène (pour n'appeler onInteractiveDone qu'une fois).
  */
 export function useSceneClock(still: boolean | undefined, sceneIndex: number) {
@@ -55,5 +56,5 @@ export function useSceneClock(still: boolean | undefined, sceneIndex: number) {
   }, []);
   if (start.scene !== sceneIndex) setStart({ scene: sceneIndex, t: now });
   const e = still ? STILL_E : start.scene === sceneIndex ? now - start.t : 0;
-  return { e, markDone };
+  return { e, now: still ? STILL_E : now, markDone };
 }

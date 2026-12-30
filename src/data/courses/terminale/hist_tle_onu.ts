@@ -127,7 +127,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "stepTitle": "Yalta, Potsdam et le droit de véto",
           "stepTheme": "Yalta, Potsdam et le droit de véto",
           "stepBadge": "Yalta, Potsdam et le droit de véto",
-          "paragraphText": "• Yalta (4 au 11 février 1945) et Potsdam (juillet-août 1945) : on y résout la question du droit de véto et on prend des décisions concernant l'Allemagne.\n• Piège d'examen : ne pas confondre les deux dates de 1945 — la Charte de l'ONU est signée le 26 juin 1945 à San Francisco, mais l'ONU ne commence à fonctionner officiellement que le 24 octobre 1945.\n• Les signataires de Yalta et de Potsdam sont Truman (qui remplace Roosevelt, mort en avril 1945), Churchill et Staline.",
+          "paragraphText": "• En février 1945 à Yalta, puis en juillet-août à Potsdam, les vainqueurs règlent la question du droit de véto et le sort de l’Allemagne.\n• Piège d’examen : la Charte est signée le 26 juin 1945 à San Francisco, mais l’ONU commence à fonctionner le 24 octobre 1945.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p01_q5",
             "type": "true_false",
@@ -408,7 +408,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "stepTitle": "Ne pas confondre objectifs et principes",
           "stepTheme": "Ne pas confondre objectifs et principes",
           "stepBadge": "Ne pas confondre objectifs et principes",
-          "paragraphText": "• Piège classique à l'examen : l'égalité souveraine et la non-ingérence sont des principes, pas des objectifs.\n• Autre piège : le règlement pacifique des différends est un principe, alors que la promotion de la coopération internationale est un objectif.\n• Astuce : un objectif dit ce que l'ONU veut atteindre (la paix, les droits de l'homme, la coopération) ; un principe dit comment les États doivent se comporter (égalité, bonne foi, non-ingérence).",
+          "paragraphText": "• Un objectif dit ce que l’ONU veut atteindre : la paix, les droits de l’homme, la coopération.\n• Un principe dit comment les États doivent se conduire : égalité souveraine, bonne foi, règlement pacifique des différends, non-ingérence.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p02_q5",
             "type": "true_false",
@@ -708,7 +708,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "stepTitle": "Le Secrétariat général et ses secrétaires",
           "stepTheme": "Le Secrétariat général et ses secrétaires",
           "stepBadge": "Le Secrétariat général et ses secrétaires",
-          "paragraphText": "• Le Secrétariat général est l'organe administratif de l'ONU.\n• Il est dirigé par un secrétaire général élu par l'Assemblée générale sur recommandation du Conseil de sécurité, pour un mandat de cinq ans renouvelable.\n• Il assure l'administration générale de l'ONU, convoque les Assemblées générales et attire l'attention de l'Assemblée générale et du Conseil de sécurité sur les situations qui nécessitent l'intervention de l'ONU.\n• Exemples de secrétaires généraux : Kofi Annan (Ghana, 1997-2006), Ban Ki-moon (Corée du Sud, 2007-2016), Antonio Guterres (Portugal, depuis janvier 2017).",
+          "paragraphText": "• Le Secrétariat général administre l’ONU et alerte sur les situations dangereuses.\n• Son chef, le secrétaire général, est élu par l’Assemblée générale pour cinq ans renouvelables.\n• Exemples : Kofi Annan (Ghana), Ban Ki-moon (Corée du Sud), Antonio Guterres (Portugal, depuis 2017).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p03_q6",
             "type": "fill_words",
@@ -1250,7 +1250,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "stepTitle": "Succès ou échec ? Le piège du classement",
           "stepTheme": "Succès ou échec ? Le piège du classement",
           "stepBadge": "Succès ou échec ? Le piège du classement",
-          "paragraphText": "• Piège d'examen : tout ce qui commence par « persistance » est un échec (persistance de la pauvreté, persistance de la faim), alors que les aides concrètes sont des succès.\n• Succès : la diffusion du droit international humanitaire, l'octroi de subventions aux pays touchés par la pandémie de Covid-19, le soutien aux réfugiés, l'appui aux cantines scolaires (PAM) en Côte d'Ivoire.\n• Échec : l'utilisation abusive du droit de véto, qui paralyse le Conseil de sécurité.",
+          "paragraphText": "• Succès : l’aide aux pays touchés par la pandémie de Covid-19, le soutien aux réfugiés, les cantines scolaires du PAM.\n• Échecs : la pauvreté et la faim qui persistent, l’abus du droit de véto.\n• Astuce : « persistance » annonce toujours un échec.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p05_q5",
             "type": "mcq",
@@ -1271,7 +1271,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "stepTitle": "Le prix Nobel de la paix 1988",
           "stepTheme": "Le prix Nobel de la paix 1988",
           "stepBadge": "Le prix Nobel de la paix 1988",
-          "paragraphText": "• En 1988, l'ONU obtient le prix Nobel de la paix pour son action en faveur du maintien de la paix.\n• C'est la reconnaissance internationale de ses succès dans le règlement des conflits.\n• Autres succès à retenir : la lutte contre la pauvreté et le sous-développement (FMI, Banque mondiale, PNUD, ONUDI), l'éducation et la culture (UNICEF, UNESCO), la santé (OMS), la lutte contre le réchauffement climatique (conférence de Rio en 1992) et l'action humanitaire en cas de guerre, de catastrophe naturelle ou de famine.",
+          "paragraphText": "• En 1988, l’ONU reçoit le prix Nobel de la paix pour son action de maintien de la paix.\n• Autres succès : l’éducation (UNICEF, UNESCO), la santé (OMS), le climat (conférence de Rio en 1992), l’aide en cas de guerre ou de famine.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p05_q6",
             "type": "true_false",
@@ -1452,7 +1452,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p06_q1",
             "type": "mcq",
-            "prompt": "Quels exemples le cours donne-t-il du non-respect des décisions de l'ONU ?",
+            "prompt": "Quels sont des exemples du non-respect des décisions de l'ONU ?",
             "options": [
               "La Corée, l'Égypte et le Congo",
               "L'Irak, la Côte d'Ivoire et le Kosovo",
@@ -1460,7 +1460,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
               "La Somalie, l'Afghanistan et l'Ouest-africain"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le cours cite l'Irak, la Côte d'Ivoire et le Kosovo comme exemples d'attaques contre l'ONU et de contestation de ses résolutions."
+            "explanation": "On peut citer l'Irak, la Côte d'Ivoire et le Kosovo comme exemples d'attaques contre l'ONU et de contestation de ses résolutions."
           }
         },
         {
@@ -1502,7 +1502,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
               "Islande"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite la Somalie et la crise israélo-palestinienne comme des échecs des casques bleus. La Corée, l'Égypte, le Koweït et le Congo sont au contraire des exemples d'interventions réussies."
+            "explanation": "On peut citer la Somalie et la crise israélo-palestinienne comme des échecs des casques bleus. La Corée, l'Égypte, le Koweït et le Congo sont au contraire des exemples d'interventions réussies."
           }
         },
         {
@@ -1523,7 +1523,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
               "La crise de Cuba et la crise de Suez"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite la guerre israélo-palestinienne, l'Afghanistan et l'Ouest-africain comme des conflits qui persistent malgré l'action de l'ONU."
+            "explanation": "On peut citer la guerre israélo-palestinienne, l'Afghanistan et l'Ouest-africain comme des conflits qui persistent malgré l'action de l'ONU."
           }
         },
         {
@@ -1603,7 +1603,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p06_q1",
           "type": "mcq",
-          "prompt": "Quels exemples le cours donne-t-il du non-respect des décisions de l'ONU ?",
+          "prompt": "Quels sont des exemples du non-respect des décisions de l'ONU ?",
           "options": [
             "La Corée, l'Égypte et le Congo",
             "L'Irak, la Côte d'Ivoire et le Kosovo",
@@ -1611,7 +1611,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "La Somalie, l'Afghanistan et l'Ouest-africain"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le cours cite l'Irak, la Côte d'Ivoire et le Kosovo comme exemples d'attaques contre l'ONU et de contestation de ses résolutions."
+          "explanation": "On peut citer l'Irak, la Côte d'Ivoire et le Kosovo comme exemples d'attaques contre l'ONU et de contestation de ses résolutions."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p06_q2",
@@ -1637,7 +1637,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "Islande"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite la Somalie et la crise israélo-palestinienne comme des échecs des casques bleus. La Corée, l'Égypte, le Koweït et le Congo sont au contraire des exemples d'interventions réussies."
+          "explanation": "On peut citer la Somalie et la crise israélo-palestinienne comme des échecs des casques bleus. La Corée, l'Égypte, le Koweït et le Congo sont au contraire des exemples d'interventions réussies."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p06_q4",
@@ -1650,7 +1650,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "La crise de Cuba et la crise de Suez"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite la guerre israélo-palestinienne, l'Afghanistan et l'Ouest-africain comme des conflits qui persistent malgré l'action de l'ONU."
+          "explanation": "On peut citer la guerre israélo-palestinienne, l'Afghanistan et l'Ouest-africain comme des conflits qui persistent malgré l'action de l'ONU."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p06_q5",
@@ -1812,7 +1812,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "stepTitle": "« L'ONU devrait disparaître » : le piège",
           "stepTheme": "« L'ONU devrait disparaître » : le piège",
           "stepBadge": "« L'ONU devrait disparaître » : le piège",
-          "paragraphText": "• Piège d'examen : face aux limites de l'ONU, certains disent qu'elle « aurait suffisamment montré ses limites et devait disparaître ».\n• La position du cours n'est pas la disparition : malgré ses limites, l'ONU a des succès réels (maintien de la paix, droits de l'homme, aide humanitaire) et doit être réformée, pas supprimée.\n• Pour argumenter : cite les succès (casques bleus, DUDH 1948, Nobel de la paix 1988, aide humanitaire) puis les limites (véto, Rwanda 1994, pauvreté persistante) et conclus par la réforme.",
+          "paragraphText": "• Certains disent que l’ONU a montré ses limites et devrait disparaître.\n• Mais elle a de vrais succès : la paix, les droits de l’homme, l’aide humanitaire. Il faut donc la réformer, pas la supprimer.\n• Au devoir : cite les succès, puis les limites, et conclus par la réforme.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p07_q5",
             "type": "true_false",
@@ -1831,7 +1831,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "stepTitle": "« Elle ne reflète plus la réalité du moment »",
           "stepTheme": "« Elle ne reflète plus la réalité du moment »",
           "stepBadge": "« Elle ne reflète plus la réalité du moment »",
-          "paragraphText": "• Lors du 74e anniversaire de l'ONU, un officiel déclare : « L'ONU est née de la volonté des vainqueurs de la seconde guerre mondiale. Après environ 75 ans d'existence, il faut avoir le courage de l'avouer, elle ne reflète plus la réalité du moment. »\n• Pourquoi ? Parce que les cinq membres permanents avec droit de véto sont les grandes puissances de 1945, alors que le monde a changé : de nouveaux pays (Inde, Brésil, Nigeria…) et l'Afrique demandent une place.\n• Le bilan reste mitigé et de nombreux défis restent à relever.",
+          "paragraphText": "• Les cinq membres permanents, avec leur droit de véto, sont les grandes puissances de 1945.\n• Depuis, le monde a changé : l’Inde, le Brésil, le Nigeria et toute l’Afrique demandent une place.\n• Voilà pourquoi on dit que l’ONU « ne reflète plus la réalité du moment ».",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p07_q6",
             "type": "mcq",

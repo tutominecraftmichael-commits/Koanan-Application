@@ -17,11 +17,6 @@ import { ThemeProvider } from './context/ThemeContext'
 import { OfflineBanner } from './components/common/OfflineBanner'
 import { RootErrorBoundary } from './components/common/RootErrorBoundary'
 
-const Stage2PreviewPage = React.lazy(() => import('./features/tutor/Stage2PreviewPage'));
-const isStage2Preview =
-  typeof window !== 'undefined' &&
-  new URLSearchParams(window.location.search).get('preview') === 'etape2';
-
 // « La Positivité » (étape 3, 2026-12-15) : page du parent, sans compte ni application (/encourager/<lien>)
 const ParentPage = React.lazy(() => import('./features/parent-positivity/ParentPage'));
 const parentToken =
@@ -46,10 +41,6 @@ createRoot(document.getElementById('root')!).render(
         ) : reportToken ? (
           <React.Suspense fallback={<div className="min-h-screen bg-slate-50 dark:bg-[#0F172A]" />}>
             <ParentReportPage token={reportToken} />
-          </React.Suspense>
-        ) : isStage2Preview ? (
-          <React.Suspense fallback={<div className="min-h-screen bg-[#090D16]" />}>
-            <Stage2PreviewPage />
           </React.Suspense>
         ) : (
           <>

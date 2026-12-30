@@ -104,10 +104,10 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "piege",
-          "stepTitle": "Erreur dans le PDF : le président libérien",
-          "stepTheme": "Erreur dans le PDF : le président libérien",
-          "stepBadge": "Erreur dans le PDF : le président libérien",
-          "paragraphText": "Le PDF attribue l'idée, en 1968, au « président du Liberia William Tolbert ».\nEn 1968, le président du Liberia était William Tubman ; Tolbert ne le devient qu'en 1971.\nRetiens surtout que l'idée vient du Liberia et qu'elle aboutit en 1975.",
+          "stepTitle": "Le Liberia, à l’origine de l’idée",
+          "stepTheme": "Le Liberia, à l’origine de l’idée",
+          "stepBadge": "Le Liberia, à l’origine de l’idée",
+          "paragraphText": "L'idée d'une union de l'Afrique de l'Ouest vient du Liberia.\nEn 1968, son président est William Tubman ; William Tolbert lui succède en 1971.\nL'idée aboutit en 1975, avec la création de la CEDEAO.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q4",
             "type": "true_false",
@@ -130,7 +130,7 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q5",
             "type": "mcq",
-            "prompt": "Combien de pays anglophones la CEDEAO compte-t-elle selon le cours ?",
+            "prompt": "Combien de pays anglophones la CEDEAO compte-t-elle ?",
             "options": [
               "8",
               "5",
@@ -205,7 +205,7 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
                 "right": "28 mai 1975, à Lagos"
               },
               {
-                "left": "Pays francophones (selon le cours)",
+                "left": "Pays francophones",
                 "right": "8"
               },
               {
@@ -271,7 +271,7 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q5",
           "type": "mcq",
-          "prompt": "Combien de pays anglophones la CEDEAO compte-t-elle selon le cours ?",
+          "prompt": "Combien de pays anglophones la CEDEAO compte-t-elle ?",
           "options": [
             "8",
             "5",
@@ -321,7 +321,7 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
               "right": "28 mai 1975, à Lagos"
             },
             {
-              "left": "Pays francophones (selon le cours)",
+              "left": "Pays francophones",
               "right": "8"
             },
             {
@@ -774,7 +774,7 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "stepTitle": "Les agences techniques",
           "stepTheme": "Les agences techniques",
           "stepBadge": "Les agences techniques",
-          "paragraphText": "Des agences s'occupent de domaines précis :\n• l'Organisation ouest-africaine de la santé ;\n• le Système d'échanges d'énergie électrique ouest-africain (le PDF écrit « électronique » par erreur) ;\n• l'Unité de coordination des ressources en eau ;\n• l'Agence monétaire de l'Afrique de l'Ouest.",
+          "paragraphText": "Des agences s'occupent de domaines précis :\n• l'Organisation ouest-africaine de la santé ;\n• le Système d'échanges d'énergie électrique ouest-africain ;\n• l'Unité de coordination des ressources en eau ;\n• l'Agence monétaire de l'Afrique de l'Ouest.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p03_q6",
             "type": "mcq",
@@ -1380,7 +1380,7 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "stepTitle": "BOAD ou BIDC ?",
           "stepTheme": "BOAD ou BIDC ?",
           "stepBadge": "BOAD ou BIDC ?",
-          "paragraphText": "Le PDF présente la BOAD comme une banque de la CEDEAO.\nAttention : la BOAD (Banque ouest-africaine de développement) est la banque de l'UEMOA, l'union des pays du franc CFA.\nLa banque de la CEDEAO est la BIDC.",
+          "paragraphText": "Ne confonds pas deux banques.\nLa BOAD (Banque ouest-africaine de développement) est la banque de l'UEMOA, l'union des pays du franc CFA.\nLa banque de la CEDEAO est la BIDC.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p05_q5",
             "type": "mcq",
@@ -1621,7 +1621,7 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
               "Plus de 500"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite plus de 25 tentatives de coup d'État en trente ans."
+            "explanation": "Il y a eu plus de 25 tentatives de coup d'État en trente ans."
           }
         },
         {
@@ -1793,7 +1793,7 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
             "Plus de 500"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite plus de 25 tentatives de coup d'État en trente ans."
+          "explanation": "Il y a eu plus de 25 tentatives de coup d'État en trente ans."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p06_q2",

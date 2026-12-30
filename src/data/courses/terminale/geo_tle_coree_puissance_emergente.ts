@@ -24,7 +24,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
       "order": 1,
       "title": "Définir un pays émergent et identifier les secteurs d'activités",
       "summary": "Ce qu'est un pays émergent, ses caractéristiques et ses secteurs d'activités économiques.",
-      "conceptExplanation": "Un pays émergent est un pays qui connaît une croissance économique rapide et dont le niveau de vie ainsi que les structures économiques et sociales convergent vers ceux des pays développés.\nPour caractériser un pays émergent, on identifie ses secteurs d'activités économiques. Le secteur primaire regroupe l'agriculture, l'élevage et la pêche.\nLe livre d'exercices de la leçon présente la Corée du Sud comme un modèle de développement pour le tiers-monde (le livre écrit « développent »). Pourtant dépourvue de ressources naturelles, la Corée du Sud a fait le choix d'optimiser son capital humain : l'éducation est au centre du modèle coréen.\nLes habiletés visées par la leçon sont : définir un pays émergent ; identifier les secteurs d'activités économiques ; recueillir des données économiques sur la Corée du Sud ; analyser l'évolution de ses indicateurs économiques ; caractériser un pays émergent ; justifier l'impact de son émergence ; identifier les facteurs de son émergence et les limites de son économie.",
+      "conceptExplanation": "Un pays émergent est un pays qui connaît une croissance économique rapide et dont le niveau de vie ainsi que les structures économiques et sociales convergent vers ceux des pays développés.\nPour caractériser un pays émergent, on identifie ses secteurs d'activités économiques. Le secteur primaire regroupe l'agriculture, l'élevage et la pêche.\nLa Corée du Sud est souvent présentée comme un modèle de développement pour le tiers-monde. Pourtant dépourvue de ressources naturelles, la Corée du Sud a fait le choix d'optimiser son capital humain : l'éducation est au centre du modèle coréen.",
       "keyRule": "Un pays émergent = croissance économique rapide + niveau de vie et structures qui convergent vers ceux des pays développés.",
       "formulas": [],
       "workedExample": {
@@ -77,7 +77,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "Des dettes importantes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le livre cite la croissance économique rapide parmi les caractéristiques d'un pays émergent, avec l'industrialisation et l'intégration au marché mondial."
+            "explanation": "On peut citer la croissance économique rapide parmi les caractéristiques d'un pays émergent, avec l'industrialisation et l'intégration au marché mondial."
           }
         },
         {
@@ -221,7 +221,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "Des dettes importantes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le livre cite la croissance économique rapide parmi les caractéristiques d'un pays émergent, avec l'industrialisation et l'intégration au marché mondial."
+          "explanation": "On peut citer la croissance économique rapide parmi les caractéristiques d'un pays émergent, avec l'industrialisation et l'intégration au marché mondial."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q3",
@@ -357,7 +357,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "40 %"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre donne 35,9 % du PIB pour l'industrie (24,8 % est la part de la population active qu'elle emploie)."
+            "explanation": "On retient 35,9 % du PIB pour l'industrie (24,8 % est la part de la population active qu'elle emploie)."
           }
         },
         {
@@ -419,7 +419,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "16 000"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre donne 66 000 points de connexion Wifi disponibles fin 2010."
+            "explanation": "On retient 66 000 points de connexion Wifi disponibles fin 2010."
           }
         },
         {
@@ -502,7 +502,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "40 %"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre donne 35,9 % du PIB pour l'industrie (24,8 % est la part de la population active qu'elle emploie)."
+          "explanation": "On retient 35,9 % du PIB pour l'industrie (24,8 % est la part de la population active qu'elle emploie)."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q3",
@@ -539,7 +539,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "16 000"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre donne 66 000 points de connexion Wifi disponibles fin 2010."
+          "explanation": "On retient 66 000 points de connexion Wifi disponibles fin 2010."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q6",
@@ -617,7 +617,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "De 16 % par an"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre donne une croissance moyenne de plus de 3 % par an au-dessus de la moyenne des pays de l'OCDE (3,4 % est le taux de chômage)."
+            "explanation": "On retient une croissance moyenne de plus de 3 % par an au-dessus de la moyenne des pays de l'OCDE (3,4 % est le taux de chômage)."
           }
         },
         {
@@ -638,7 +638,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "35,9"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre donne un taux de chômage structurellement faible, d'environ 3,4 %."
+            "explanation": "On retient un taux de chômage structurellement faible, d'environ 3,4 %."
           }
         },
         {
@@ -659,7 +659,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "1 000"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre donne 100 USD en 1963 et 30 000 USD aujourd'hui."
+            "explanation": "On retient 100 USD en 1963 et 30 000 USD aujourd'hui."
           }
         },
         {
@@ -680,7 +680,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "35,9 %"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre donne 40 % des commandes mondiales en 2007 pour le premier constructeur naval mondial."
+            "explanation": "On retient 40 % des commandes mondiales en 2007 pour le premier constructeur naval mondial."
           }
         },
         {
@@ -701,7 +701,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "Le textile"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le livre donne la sidérurgie comme principale branche industrielle de la Corée du Sud."
+            "explanation": "On retient la sidérurgie comme principale branche industrielle de la Corée du Sud."
           }
         },
         {
@@ -768,7 +768,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "De 16 % par an"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre donne une croissance moyenne de plus de 3 % par an au-dessus de la moyenne des pays de l'OCDE (3,4 % est le taux de chômage)."
+          "explanation": "On retient une croissance moyenne de plus de 3 % par an au-dessus de la moyenne des pays de l'OCDE (3,4 % est le taux de chômage)."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q2",
@@ -781,7 +781,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "35,9"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre donne un taux de chômage structurellement faible, d'environ 3,4 %."
+          "explanation": "On retient un taux de chômage structurellement faible, d'environ 3,4 %."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q3",
@@ -794,7 +794,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "1 000"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre donne 100 USD en 1963 et 30 000 USD aujourd'hui."
+          "explanation": "On retient 100 USD en 1963 et 30 000 USD aujourd'hui."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q4",
@@ -807,7 +807,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "35,9 %"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre donne 40 % des commandes mondiales en 2007 pour le premier constructeur naval mondial."
+          "explanation": "On retient 40 % des commandes mondiales en 2007 pour le premier constructeur naval mondial."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q5",
@@ -820,7 +820,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "Le textile"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le livre donne la sidérurgie comme principale branche industrielle de la Corée du Sud."
+          "explanation": "On retient la sidérurgie comme principale branche industrielle de la Corée du Sud."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q6",
@@ -864,7 +864,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
       "order": 4,
       "title": "Politiques pour résoudre les problèmes de développement",
       "summary": "Un changement de cap s'impose : les PME deviennent le fer de lance de l'innovation face aux limites du modèle sud-coréen.",
-      "conceptExplanation": "L'analyse du modèle sud-coréen montre une résilience économique, mais un changement de cap s'impose en matière de développement économique. Jusqu'ici, la politique économique régionale a privilégié les grandes entreprises et l'expansion par les pôles de croissance.\nParmi les problèmes de développement sud-coréen, le livre cite le faible taux de participation des femmes dans l'économie et la guerre commerciale entre les États-Unis et la Chine.\nPlus de 80 % des PME font état de pénurie de main-d'œuvre. Le taux de pauvreté parmi les personnes âgées est le plus élevé de l'OCDE. La concentration du pouvoir et de la richesse dans les grands conglomérats a généré de la corruption.\nFace à ces problèmes, le gouvernement entend faire des PME le fer de lance de l'innovation. On se montre de plus en plus sensible au rôle majeur des PME dans la création d'emplois et de richesses : une série de dispositifs d'aide aux petites entreprises a été mise en place dans les domaines de la gestion, du développement technologique, du marketing, de la formation et de l'exportation, sous l'égide d'agences pour les PME comme l'Administration pour les petites entreprises (APE) ou la Corporation pour les petites et moyennes industries (CPMI).",
+      "conceptExplanation": "L'analyse du modèle sud-coréen montre une résilience économique, mais un changement de cap s'impose en matière de développement économique. Jusqu'ici, la politique économique régionale a privilégié les grandes entreprises et l'expansion par les pôles de croissance.\nParmi les problèmes de développement sud-coréen, on peut citer le faible taux de participation des femmes dans l'économie et la guerre commerciale entre les États-Unis et la Chine.\nPlus de 80 % des PME font état de pénurie de main-d'œuvre. Le taux de pauvreté parmi les personnes âgées est le plus élevé de l'OCDE. La concentration du pouvoir et de la richesse dans les grands conglomérats a généré de la corruption.\nFace à ces problèmes, le gouvernement entend faire des PME le fer de lance de l'innovation. On se montre de plus en plus sensible au rôle majeur des PME dans la création d'emplois et de richesses : une série de dispositifs d'aide aux petites entreprises a été mise en place dans les domaines de la gestion, du développement technologique, du marketing, de la formation et de l'exportation, sous l'égide d'agences pour les PME comme l'Administration pour les petites entreprises (APE) ou la Corporation pour les petites et moyennes industries (CPMI).",
       "keyRule": "Face aux problèmes du modèle coréen (pénurie de main-d'œuvre, pauvreté des personnes âgées, conglomérats), le changement de cap passe par les PME, fer de lance de l'innovation.",
       "formulas": [],
       "workedExample": {
@@ -884,7 +884,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "stepTitle": "Les problèmes de développement sud-coréen",
           "stepTheme": "Les problèmes de développement sud-coréen",
           "stepBadge": "Les problèmes de développement sud-coréen",
-          "paragraphText": "• Parmi les problèmes de développement sud-coréen, le livre cite le faible taux de participation des femmes dans l'économie.\n• Il cite aussi la guerre commerciale entre les États-Unis et la Chine.\n• En revanche, la politique budgétaire plus expansionniste et la revalorisation des pensions sont des politiques, pas des problèmes.",
+          "paragraphText": "• Parmi les problèmes de développement sud-coréen, on peut citer le faible taux de participation des femmes dans l'économie.\n• Il y a aussi la guerre commerciale entre les États-Unis et la Chine.\n• En revanche, la politique budgétaire plus expansionniste et la revalorisation des pensions sont des politiques, pas des problèmes.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q1",
             "type": "mcq",
@@ -896,7 +896,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "La revalorisation des pensions"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre cite le faible taux de participation des femmes dans l'économie parmi les problèmes de développement sud-coréen ; les autres propositions sont des politiques ou ne figurent pas parmi les problèmes cités."
+            "explanation": "On peut citer le faible taux de participation des femmes dans l'économie parmi les problèmes de développement sud-coréen ; les autres propositions sont des politiques ou ne figurent pas parmi les problèmes cités."
           }
         },
         {
@@ -917,7 +917,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "10"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre donne plus de 80 % des PME en pénurie de main-d'œuvre."
+            "explanation": "On retient plus de 80 % des PME en pénurie de main-d'œuvre."
           }
         },
         {
@@ -968,11 +968,11 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "stepTitle": "Les PME, fer de lance de l'innovation",
           "stepTheme": "Les PME, fer de lance de l'innovation",
           "stepBadge": "Les PME, fer de lance de l'innovation",
-          "paragraphText": "• Le gouvernement entend faire des PME le fer de lance de l'innovation.\n• On se montre de plus en plus sensible au rôle majeur des PME dans la création d'emplois et de richesses.\n• Une série de dispositifs d'aide aux petites entreprises a été mise en place (gestion, développement technologique, marketing, formation, exportation), sous l'égide d'agences pour les PME comme l'Administration pour les petites entreprises (APE) ou la Corporation pour les petites et moyennes industries (CPMI).",
+          "paragraphText": "• La Corée du Sud compte sur ses petites et moyennes entreprises (PME) pour innover et créer des emplois.\n• L’État les aide : gestion, technologie, formation, exportation. Deux agences s’en occupent, dont l’Administration pour les petites entreprises (APE).",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q5",
             "type": "mcq",
-            "prompt": "Quelle agence est citée comme encadrant les dispositifs d'aide aux PME ?",
+            "prompt": "Quelle agence sud-coréenne aide les petites entreprises (PME) ?",
             "options": [
               "L'Administration pour les petites entreprises (APE)",
               "L'Organisation de coopération et de développement économiques (OCDE)",
@@ -980,7 +980,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "La Banque mondiale"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre cite l'Administration pour les petites entreprises (APE) et la Corporation pour les petites et moyennes industries (CPMI) parmi les agences pour les PME."
+            "explanation": "L'Administration pour les petites entreprises (APE) et la Corporation pour les petites et moyennes industries (CPMI) aident les PME sud-coréennes."
           }
         },
         {
@@ -1047,7 +1047,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "La revalorisation des pensions"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre cite le faible taux de participation des femmes dans l'économie parmi les problèmes de développement sud-coréen ; les autres propositions sont des politiques ou ne figurent pas parmi les problèmes cités."
+          "explanation": "On peut citer le faible taux de participation des femmes dans l'économie parmi les problèmes de développement sud-coréen ; les autres propositions sont des politiques ou ne figurent pas parmi les problèmes cités."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q2",
@@ -1060,7 +1060,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "10"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre donne plus de 80 % des PME en pénurie de main-d'œuvre."
+          "explanation": "On retient plus de 80 % des PME en pénurie de main-d'œuvre."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q3",
@@ -1091,7 +1091,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q5",
           "type": "mcq",
-          "prompt": "Quelle agence est citée comme encadrant les dispositifs d'aide aux PME ?",
+          "prompt": "Quelle agence sud-coréenne aide les petites entreprises (PME) ?",
           "options": [
             "L'Administration pour les petites entreprises (APE)",
             "L'Organisation de coopération et de développement économiques (OCDE)",
@@ -1099,7 +1099,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "La Banque mondiale"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre cite l'Administration pour les petites entreprises (APE) et la Corporation pour les petites et moyennes industries (CPMI) parmi les agences pour les PME."
+          "explanation": "L'Administration pour les petites entreprises (APE) et la Corporation pour les petites et moyennes industries (CPMI) aident les PME sud-coréennes."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q6",

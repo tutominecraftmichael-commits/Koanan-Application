@@ -881,7 +881,7 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "stepTitle": "Le Conseil de paix et de sécurité",
           "stepTheme": "Le Conseil de paix et de sécurité",
           "stepBadge": "Le Conseil de paix et de sécurité",
-          "paragraphText": "• CPS (Conseil de paix et de sécurité) : organe permanent de 15 membres, chargé de prévenir, gérer et régler les conflits en Afrique.\nIl s'appuie sur un Groupe des sages (le PDF parle de 9 membres ; le Groupe des sages en compte 5).",
+          "paragraphText": "• CPS (Conseil de paix et de sécurité) : organe permanent de 15 membres, chargé de prévenir, gérer et régler les conflits en Afrique.\nIl s'appuie sur un Groupe des sages de 5 membres.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_q1",
             "type": "mcq",
@@ -1480,7 +1480,7 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "stepTitle": "Une dépendance financière",
           "stepTheme": "Une dépendance financière",
           "stepBadge": "Une dépendance financière",
-          "paragraphText": "Une grande partie du budget de l'UA vient de l'extérieur du continent.\nLe PDF donne deux chiffres différents (95 % dans le cours, 80 % dans un exercice) : retiens que la dépendance est très forte.\nExemple : le siège de l'UA à Addis-Abeba a été construit et offert par la Chine.",
+          "paragraphText": "Une grande partie du budget de l'UA vient de l'extérieur du continent.\nLa dépendance est très forte : de 80 à 95 % selon les années.\nExemple : le siège de l'UA à Addis-Abeba a été construit et offert par la Chine.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_q3",
             "type": "fill_words",

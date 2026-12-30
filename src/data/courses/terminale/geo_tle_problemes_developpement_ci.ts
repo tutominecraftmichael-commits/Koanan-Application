@@ -1004,7 +1004,7 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "stepTitle": "Combien reste-t-il de forêt ?",
           "stepTheme": "Combien reste-t-il de forêt ?",
           "stepBadge": "Combien reste-t-il de forêt ?",
-          "paragraphText": "Le couvert forestier est passé de plus de 16 millions d'hectares en 1960 à moins de 3 millions aujourd'hui.\nLe PDF donne aussi « moins de 2 millions » dans le cours : les chiffres varient selon les sources.\nRetiens l'ordre de grandeur : plus des quatre cinquièmes de la forêt ont disparu.",
+          "paragraphText": "Le couvert forestier est passé de plus de 16 millions d'hectares en 1960 à moins de 3 millions aujourd'hui.\nRetiens l'ordre de grandeur : plus des quatre cinquièmes de la forêt ont disparu.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q2",
             "type": "fill_words",
@@ -1691,7 +1691,7 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "stepTitle": "Le nom exact du CEPICI",
           "stepTheme": "Le nom exact du CEPICI",
           "stepBadge": "Le nom exact du CEPICI",
-          "paragraphText": "Le PDF écrit « Centre pour la Promotion et l'Investissement en Côte-Ivoire ».\nLe nom officiel est : Centre de Promotion des Investissements en Côte d'Ivoire.\nSon rôle : attirer les investisseurs et faciliter la création d'entreprises.",
+          "paragraphText": "Le CEPICI est le Centre de Promotion des Investissements en Côte d'Ivoire.\nSon rôle : attirer les investisseurs et faciliter la création d'entreprises.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_q5",
             "type": "true_false",

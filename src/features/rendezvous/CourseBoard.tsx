@@ -6,8 +6,15 @@ import type { CurriculumPoint, StepKind } from '../../lib/curriculum/types';
 import { courseIdeas, workedCase } from '../../lib/curriculum/rendezvousCourse';
 import { soundFX } from '../../lib/audioEffects';
 import { startStudyActivity } from '../../lib/studyChrono';
-import { Fluo, Paper, PaperExtras, PaperLabel, PaperText, PaperTitle, Prose } from '../../components/notebook/Paper';
+import { simpleOf } from '../../data/rdvSimple';
+import { hasExplainer, markExplainerSeen } from '../explainer/registry';
+import { PlayButton } from '../explainer/PlayButton';
+import { VideoPoster } from '../explainer/VideoPoster';
+import { Paper, PaperExtras, PaperLabel, PaperText, PaperTitle, Prose } from '../../components/notebook/Paper';
+import { CourseMap, IdeaText } from './CourseMap';
 import { RdvScene, TextButton, type Phase } from './parts';
+
+const LessonExplainer = React.lazy(() => import('../explainer/LessonExplainer'));
 
 const sfx = (fn: () => void) => { try { fn(); } catch { /* son indisponible */ } };
 
@@ -23,7 +30,7 @@ const SAY: Record<StepKind | 'autre', string[]> = {
 const POSE: Partial<Record<StepKind, KonanMascotPose>> = { piege: 'whoa', exemple: 'encourage' };
 const STEP_SAY = ['On commence comme ça.', 'Ensuite, on fait ça.', 'On continue.', 'Encore une étape.'];
 
-type Page = { k: 'intro' } | { k: 'rappel' } | { k: 'idee'; i: number } | { k: 'recite' } | { k: 'exemple' };
+type Page = { k: 'intro' } | { k: 'film' } | { k: 'simple' } | { k: 'rappel' } | { k: 'idee'; i: number } | { k: 'recite' } | { k: 'exemple' };
 
 export interface CourseBoardProps {
   point: CurriculumPoint;
@@ -35,6 +42,7 @@ export interface CourseBoardProps {
   /** Ce que dit KONAN avant de commencer le cours. */
   intro: string;
   subjectKey: string;
+  userId: string;
   steps: React.ComponentProps<typeof RdvScene>['steps'];
   phasesFor: (now: 'Cours' | 'Exemple') => Phase[];
   /** Page gardée si l'appli se ferme. */
@@ -49,14 +57,17 @@ export interface CourseBoardProps {
  * KONAN fait le cours sur le cahier : ce qu'il faut déjà savoir, les idées une par une, puis l'élève récite à voix
  * haute, et ils font un exemple ensemble, une étape à la fois. Aucune note ici.
  */
-export const CourseBoard: React.FC<CourseBoardProps> = ({ point, chapterTitle, before, explain, intro, subjectKey, steps, phasesFor, page, onPage, onDone, onClose }) => {
+export const CourseBoard: React.FC<CourseBoardProps> = ({ point, chapterTitle, before, explain, intro, subjectKey, userId, steps, phasesFor, page, onPage, onDone, onClose }) => {
   const ideas = useMemo(() => courseIdeas(point), [point]);
   const example = useMemo(() => workedCase(point), [point]);
+  const film = hasExplainer(point.id);
+  const simple = simpleOf(point.id);
   const pages = useMemo<Page[]>(() => [
-    ...(explain ? [{ k: 'intro' as const }, ...(before.length ? [{ k: 'rappel' as const }] : []), ...ideas.map((_, i) => ({ k: 'idee' as const, i }))] : []),
+    ...(explain ? [{ k: 'intro' as const }, ...(before.length ? [{ k: 'rappel' as const }] : []), ...(film ? [{ k: 'film' as const }] : []), ...(simple ? [{ k: 'simple' as const }] : []), ...ideas.map((_, i) => ({ k: 'idee' as const, i }))] : []),
     ...(ideas.length ? [{ k: 'recite' as const }] : []),
     ...(example ? [{ k: 'exemple' as const }] : []),
-  ], [explain, before.length, ideas, example]);
+  ], [explain, before.length, film, simple, ideas, example]);
+  const [playing, setPlaying] = useState(false);
   const [unclear, setUnclear] = useState<string[]>([]);
   /** Idée dont l'exemple est montré. */
   const [shown, setShown] = useState<string | null>(null);
@@ -97,16 +108,7 @@ export const CourseBoard: React.FC<CourseBoardProps> = ({ point, chapterTitle, b
       >
         <Paper>
           <p className="text-[13px] font-bold leading-snug text-slate-600 dark:text-slate-400"><Prose text={chapterTitle} /></p>
-          <h2 className="mt-1 font-display text-[21px] font-black leading-[1.3] text-slate-900 dark:text-white"><Fluo><Prose text={point.title} /></Fluo></h2>
-          <p className="mt-4 text-[14px] font-bold text-slate-700 dark:text-slate-300">Ce qu’on va voir&nbsp;:</p>
-          <ol className="mt-2 space-y-2">
-            {ideas.map((idea, i) => (
-              <li key={idea.id} className="flex items-start gap-2.5 text-[15.5px] leading-snug text-slate-900 dark:text-slate-100">
-                <span className="mt-px flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-full bg-blue-100 text-[12.5px] font-black text-blue-800 dark:bg-blue-500/25 dark:text-blue-100">{i + 1}</span>
-                <span className="min-w-0"><Prose text={idea.title} /></span>
-              </li>
-            ))}
-          </ol>
+          <div className="mt-2.5"><CourseMap title={point.title} ideas={ideas} /></div>
         </Paper>
       </RdvScene>
     );
@@ -139,6 +141,53 @@ export const CourseBoard: React.FC<CourseBoardProps> = ({ point, chapterTitle, b
     );
   }
 
+  if (now.k === 'film') {
+    const play = () => { sfx(() => soundFX.playClick()); setPlaying(true); };
+    return (
+      <>
+        <RdvScene
+          id="cours-film"
+          pose="watch"
+          compact
+          steps={steps}
+          phases={phasesFor('Cours')}
+          onClose={onClose}
+          say="Regarde d’abord ce qui se passe."
+          detail="Quand on l’a vu, le cours est plus facile."
+          footer={<><PlayButton onClick={play} /><TextButton onClick={() => next()}>Je l’ai déjà regardée</TextButton></>}
+        >
+          <VideoPoster pointId={point.id} onPlay={play} />
+        </RdvScene>
+        {playing && (
+          <React.Suspense fallback={null}>
+            <LessonExplainer pointId={point.id} onFinish={(r) => { setPlaying(false); if (r) markExplainerSeen(userId, point.id); next(); }} />
+          </React.Suspense>
+        )}
+      </>
+    );
+  }
+
+  if (now.k === 'simple' && simple) {
+    return (
+      <RdvScene
+        id="cours-simple"
+        pose="explain"
+        compact
+        steps={steps}
+        phases={phasesFor('Cours')}
+        onClose={onClose}
+        say="Avant les grands mots, je t’explique simplement."
+        footer={<button type="button" onClick={() => next()} className="k-btn">Je vois l’idée</button>}
+      >
+        <Paper>
+          <PaperTitle tag="En simple" title={point.title} />
+          <PaperText text={simple.text} />
+          <PaperExtras figure={simple.figure} />
+        </Paper>
+      </RdvScene>
+    );
+  }
+
   if (now.k === 'idee') {
     const idea = ideas[now.i];
     const kind = idea.kind || 'autre';
@@ -166,7 +215,7 @@ export const CourseBoard: React.FC<CourseBoardProps> = ({ point, chapterTitle, b
       >
         <Paper count={`${now.i + 1}/${ideas.length}`}>
           <PaperTitle kind={idea.kind} tag={idea.kind ? undefined : 'Le cours'} title={idea.title} />
-          <PaperText text={idea.text} />
+          <IdeaText text={idea.text} kind={idea.kind} />
           <PaperExtras formula={idea.formula} rule={idea.rule} tip={idea.tip} figure={idea.figure} />
         </Paper>
         {showing && (

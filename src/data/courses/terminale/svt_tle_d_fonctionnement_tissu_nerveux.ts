@@ -131,7 +131,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Le vaisseau sanguin"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Conclusion de la partie A : le neurone représente l’unité fonctionnelle du tissu nerveux."
+            "explanation": "Le neurone représente l’unité fonctionnelle du tissu nerveux."
           }
         },
         {
@@ -248,7 +248,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Le vaisseau sanguin"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Conclusion de la partie A : le neurone représente l’unité fonctionnelle du tissu nerveux."
+          "explanation": "Le neurone représente l’unité fonctionnelle du tissu nerveux."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q6",
@@ -1210,7 +1210,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Ne dépend pas de la pompe sodium-potassium"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la partie C : la réponse croît au fur et à mesure de la restauration ionique."
+            "explanation": "La réponse croît au fur et à mesure de la restauration ionique."
           }
         },
         {
@@ -1252,7 +1252,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "70 millivolts"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse de la partie B : au-delà de la quatrième intensité, la réponse du nerf est constante et maximale à 30 millivolts."
+            "explanation": "Au-delà de la quatrième intensité, la réponse du nerf est constante et maximale à 30 millivolts."
           }
         },
         {
@@ -1335,7 +1335,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Ne dépend pas de la pompe sodium-potassium"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la partie C : la réponse croît au fur et à mesure de la restauration ionique."
+          "explanation": "La réponse croît au fur et à mesure de la restauration ionique."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q5",
@@ -1361,7 +1361,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "70 millivolts"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse de la partie B : au-delà de la quatrième intensité, la réponse du nerf est constante et maximale à 30 millivolts."
+          "explanation": "Au-delà de la quatrième intensité, la réponse du nerf est constante et maximale à 30 millivolts."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_relier",
@@ -1426,7 +1426,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Dans les deux sens indifféremment"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la partie D pour la fibre dans l’organisme."
+            "explanation": "Dans l’organisme, l’influx entre par les dendrites, passe par le corps cellulaire et ressort par l’axone : la synapse ne le laisse passer que dans ce sens."
           }
         },
         {
@@ -1527,7 +1527,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "La distance totale multipliée par le temps total"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Formule donnée dans la partie E, avec la différence des distances au numérateur et la différence des temps au dénominateur."
+            "explanation": "Une vitesse est une distance divisée par un temps : la différence des distances va en haut, la différence des temps en bas."
           }
         },
         {
@@ -1575,7 +1575,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Dans les deux sens indifféremment"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la partie D pour la fibre dans l’organisme."
+          "explanation": "Dans l’organisme, l’influx entre par les dendrites, passe par le corps cellulaire et ressort par l’axone : la synapse ne le laisse passer que dans ce sens."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q2",
@@ -1636,7 +1636,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "La distance totale multipliée par le temps total"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Formule donnée dans la partie E, avec la différence des distances au numérateur et la différence des temps au dénominateur."
+          "explanation": "Une vitesse est une distance divisée par un temps : la différence des distances va en haut, la différence des temps en bas."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_relier",

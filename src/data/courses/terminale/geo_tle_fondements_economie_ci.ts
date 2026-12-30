@@ -1850,7 +1850,7 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
               "La fermeture du marché aux produits étrangers"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le cours cite trois apports : les capitaux étrangers, la main-d'œuvre qualifiée étrangère et l'exportation des produits ivoiriens sur les meilleurs marchés mondiaux."
+            "explanation": "On peut citer trois apports : les capitaux étrangers, la main-d'œuvre qualifiée étrangère et l'exportation des produits ivoiriens sur les meilleurs marchés mondiaux."
           }
         },
         {
@@ -1992,7 +1992,7 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "La fermeture du marché aux produits étrangers"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le cours cite trois apports : les capitaux étrangers, la main-d'œuvre qualifiée étrangère et l'exportation des produits ivoiriens sur les meilleurs marchés mondiaux."
+          "explanation": "On peut citer trois apports : les capitaux étrangers, la main-d'œuvre qualifiée étrangère et l'exportation des produits ivoiriens sur les meilleurs marchés mondiaux."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_q6",
@@ -2136,7 +2136,7 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "stepTheme": "L'État devient arbitre",
           "stepBadge": "L'État devient arbitre",
           "paragraphText": "Désormais, l'État ne produit plus : il fixe les règles du jeu.\n• Il organise l'espace économique et garantit la libre concurrence.\n• Il mobilise des capitaux par le Trésor public (emprunt obligataire).\n• Il attire les investisseurs grâce au CEPICI (Centre de Promotion des Investissements en Côte d'Ivoire).",
-          "konanTip": "Le PDF développe mal le sigle. La bonne forme est : Centre de Promotion des Investissements en Côte d'Ivoire.",
+          "konanTip": "Retiens bien ce sigle : Centre de Promotion des Investissements en Côte d'Ivoire.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_q4",
             "type": "mcq",
