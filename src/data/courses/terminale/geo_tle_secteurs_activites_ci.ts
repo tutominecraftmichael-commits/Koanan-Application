@@ -669,7 +669,7 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "stepTitle": "Le cacao, première richesse",
           "stepTheme": "Le cacao, première richesse",
           "stepBadge": "Le cacao, première richesse",
-          "paragraphText": "La Côte d'Ivoire est le 1er producteur mondial de cacao.\nLe PDF donne 1 400 000 tonnes, soit environ 40 % de la production mondiale.",
+          "paragraphText": "La Côte d'Ivoire est le 1er producteur mondial de cacao.\nSa récolte approche 1 400 000 tonnes, soit environ 40 % de la production mondiale.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q1",
             "type": "fill_words",
@@ -708,10 +708,10 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "piege",
-          "stepTitle": "Erreur dans le PDF : le café",
-          "stepTheme": "Erreur dans le PDF : le café",
-          "stepBadge": "Erreur dans le PDF : le café",
-          "paragraphText": "Le PDF indique 1 230 000 t de café pour un 15e rang mondial.\nC'est une erreur d'unité : la production ivoirienne de café tourne autour de 100 000 à 130 000 t par an.\nRetiens surtout que le café a beaucoup reculé face au cacao.",
+          "stepTitle": "Le café, loin derrière le cacao",
+          "stepTheme": "Le café, loin derrière le cacao",
+          "stepBadge": "Le café, loin derrière le cacao",
+          "paragraphText": "La Côte d'Ivoire produit environ 100 000 à 130 000 tonnes de café par an.\nElle occupe à peu près le 15e rang mondial.\nLe café a beaucoup reculé face au cacao.",
           "konanTip": "Un 15e producteur mondial ne peut pas produire presque autant de café que de cacao.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q3",
@@ -1064,7 +1064,7 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "stepTitle": "Chiffres de la pêche : attention",
           "stepTheme": "Chiffres de la pêche : attention",
           "stepBadge": "Chiffres de la pêche : attention",
-          "paragraphText": "Le cours donne 101 000 t pêchées en 2019 (59 590 t artisanales et 41 410 t industrielles).\nD'autres sources avancent 52 000 t pour la même année : les chiffres varient selon les sources.\nRetiens l'idée sûre : la pêche ne couvre qu'une petite partie de la consommation et le pays importe massivement du poisson.",
+          "paragraphText": "En 2019, la pêche rapporte 101 000 t (59 590 t artisanales et 41 410 t industrielles).\nD'autres sources avancent 52 000 t pour la même année : les chiffres varient selon les sources.\nRetiens l'idée sûre : la pêche ne couvre qu'une petite partie de la consommation et le pays importe massivement du poisson.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q5",
             "type": "mcq",

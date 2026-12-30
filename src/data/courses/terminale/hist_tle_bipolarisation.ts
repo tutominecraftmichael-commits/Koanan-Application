@@ -63,7 +63,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La question polonaise et allemande",
           "stepTheme": "La question polonaise et allemande",
           "stepBadge": "La question polonaise et allemande",
-          "paragraphText": "• Les frontières de la Pologne et son régime posent problème : le glissement de la frontière polonaise vers l'ouest (la ligne Oder-Neisse) désigne la Pologne comme cible d'une Allemagne qui voudrait reconquérir ses territoires.\n• À la suite d'irrégularités pendant les élections, le pouvoir passe aux mains des prosoviétiques qui ont évincé les modérés.\n• En Allemagne, les Occidentaux mettent fin au démantèlement des industries et à la dénazification, tandis que les Soviétiques déménagent les usines de leur zone et instaurent un début de collectivisation : la coupure de l'Allemagne est déjà un fait accompli.",
+          "paragraphText": "• La Pologne divise les vainqueurs : sa frontière avance vers l’ouest (la ligne Oder-Neisse) et les prosoviétiques prennent le pouvoir après des élections irrégulières.\n• L’Allemagne aussi est déjà coupée : à l’Ouest on relance les usines, à l’Est les Soviétiques les démontent.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q2",
             "type": "mcq",
@@ -75,7 +75,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
               "La religion des Polonais"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite la question polonaise : la frontière (ligne Oder-Neisse) et le régime, les prosoviétiques ayant pris le pouvoir après des élections irrégulières."
+            "explanation": "La Pologne divise les vainqueurs : sa frontière (ligne Oder-Neisse) et le régime, les prosoviétiques ayant pris le pouvoir après des élections irrégulières."
           }
         },
         {
@@ -84,8 +84,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les démocraties populaires",
           "stepTheme": "Les démocraties populaires",
           "stepBadge": "Les démocraties populaires",
-          "paragraphText": "• Le terme de démocratie populaire désigne les nouveaux pays communistes après la Deuxième Guerre mondiale en Europe puis en Asie.\n• En Europe orientale et balkanique, dans les pays libérés et contrôlés par l'Armée rouge, l'URSS installe des régimes totalement à sa solde : les communistes accaparent les ministères clés, noyautent l'armée et l'administration, absorbent les partis socialistes et éliminent les autres partis.\n• C'est ainsi que la Bulgarie, la Tchécoslovaquie, la Roumanie, la Pologne, la Hongrie et l'Allemagne de l'Est deviennent entre 1947 et 1949 des démocraties populaires alignées sur l'URSS.\n• C'est donc à juste titre que Winston Churchill dénonce dans son discours de Fulton (États-Unis) la naissance du « rideau de fer descendu à travers le continent ».",
-          "konanTip": "Le cours écrit « Wilson Churchill » : il s'agit de Winston Churchill, Premier ministre britannique.",
+          "paragraphText": "• Une démocratie populaire est un nouveau pays communiste, en Europe puis en Asie, après la Deuxième Guerre mondiale.\n• Entre 1947 et 1949, la Pologne, la Hongrie, la Roumanie, la Bulgarie, la Tchécoslovaquie et l’Allemagne de l’Est s’alignent sur l’URSS.\n• Churchill parle d’un « rideau de fer » qui coupe l’Europe.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q3",
             "type": "mcq",
@@ -97,7 +96,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
               "Les pays africains devenus indépendants en 1960"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours définit la démocratie populaire comme les nouveaux pays communistes après la Deuxième Guerre mondiale en Europe puis en Asie."
+            "explanation": "On appelle démocraties populaires les nouveaux pays communistes après la Deuxième Guerre mondiale en Europe puis en Asie."
           }
         },
         {
@@ -106,7 +105,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La doctrine Truman (12 mars 1947)",
           "stepTheme": "La doctrine Truman (12 mars 1947)",
           "stepBadge": "La doctrine Truman (12 mars 1947)",
-          "paragraphText": "• Harry Truman, président des États-Unis depuis 1945, veut aider les peuples « libres » pour arrêter l'expansion du communisme.\n• La doctrine Truman est énoncée le 12 mars 1947 : par une politique de fermeté, empêcher les Soviétiques de s'étendre au-delà de la zone déjà contrôlée par eux en 1947, en accordant une aide économique, financière et militaire à tout peuple qui résiste à des tentatives d'asservissement.\n• Elle est appliquée à la Grèce et à la Turquie, confrontées à une guerre civile entre monarchistes et communistes, qui se solde par l'écrasement des communistes.",
+          "paragraphText": "• Le 12 mars 1947, le président américain Harry Truman promet une aide économique, financière et militaire à tout peuple qui résiste au communisme.\n• Les premiers aidés : la Grèce et la Turquie.\n• But : empêcher l’URSS de s’étendre davantage.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q4",
             "type": "fill_words",
@@ -127,7 +126,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Le plan Marshall (5 juin 1947)",
           "stepTheme": "Le plan Marshall (5 juin 1947)",
           "stepBadge": "Le plan Marshall (5 juin 1947)",
-          "paragraphText": "• Le 5 juin 1947, dans un discours prononcé à l'université Harvard de Cambridge (Massachusetts), le secrétaire d'État George C. Marshall propose un plan d'aide économique et financière à tous les pays d'Europe et à l'URSS, conditionné par une coopération européenne plus étroite.\n• Son but est d'« endiguer » l'essor du communisme, estimé lié aux problèmes économiques et à la pauvreté.\n• Staline refuse le plan Marshall et oblige les pays occupés par l'Armée rouge à le suivre. Mais 16 pays acceptent l'aide américaine, et l'Organisation européenne de coopération économique (OECE), créée le 16 avril 1948 pour répartir cette aide, marque la naissance de l'Europe occidentale.\n• Piège d'examen : ne pas confondre la doctrine Truman (12 mars 1947, aide aux peuples libres) et le plan Marshall (5 juin 1947, aide économique à l'Europe).",
+          "paragraphText": "• Le 5 juin 1947, à l’université Harvard, George C. Marshall propose une aide économique à toute l’Europe. But : la pauvreté nourrit le communisme, il faut donc la combattre.\n• Staline refuse. 16 pays acceptent.\n• Piège d’examen : Truman = 12 mars, Marshall = 5 juin.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q5",
             "type": "fill_words",
@@ -148,7 +147,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La doctrine Jdanov (septembre 1947)",
           "stepTheme": "La doctrine Jdanov (septembre 1947)",
           "stepBadge": "La doctrine Jdanov (septembre 1947)",
-          "paragraphText": "• Andreï Jdanov est l'idéologue et le troisième secrétaire du Parti communiste de l'Union soviétique (PCUS), le bras droit de Staline.\n• La doctrine Jdanov est présentée par Andreï Jdanov aux délégués de 9 partis communistes réunis du 22 au 27 septembre 1947 à Szklarska Poreba (Pologne).\n• Selon lui, la division du monde en deux camps est un fait irréversible : il préconise la mobilisation de tous les pays anti-impérialistes derrière l'URSS et invite tous les partis communistes frères d'Europe à s'emparer du pouvoir dans leur pays.",
+          "paragraphText": "• En septembre 1947, le Soviétique Andreï Jdanov, bras droit de Staline, répond aux Américains.\n• Pour lui, le monde est coupé en deux camps. Il appelle les partis communistes d’Europe à se ranger derrière l’URSS et à prendre le pouvoir chez eux.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q6",
             "type": "true_false",
@@ -219,7 +218,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "La religion des Polonais"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite la question polonaise : la frontière (ligne Oder-Neisse) et le régime, les prosoviétiques ayant pris le pouvoir après des élections irrégulières."
+          "explanation": "La Pologne divise les vainqueurs : sa frontière (ligne Oder-Neisse) et le régime, les prosoviétiques ayant pris le pouvoir après des élections irrégulières."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q3",
@@ -232,7 +231,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "Les pays africains devenus indépendants en 1960"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours définit la démocratie populaire comme les nouveaux pays communistes après la Deuxième Guerre mondiale en Europe puis en Asie."
+          "explanation": "On appelle démocraties populaires les nouveaux pays communistes après la Deuxième Guerre mondiale en Europe puis en Asie."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q4",
@@ -344,8 +343,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les membres de l'OTAN",
           "stepTheme": "Les membres de l'OTAN",
           "stepBadge": "Les membres de l'OTAN",
-          "paragraphText": "• Le cours annonce 13 pays occidentaux fondateurs et en nomme neuf : les États-Unis, le Canada, la France, le Royaume-Uni, le Luxembourg, l'Islande, l'Italie, la Norvège et le Portugal.\n• D'autres pays se joignent ensuite à l'alliance : la Grèce et la Turquie en 1952, l'Allemagne de l'Ouest en 1955 et l'Espagne en 1982.\n• En plus de l'OTAN, les États-Unis suscitent la création d'autres organisations politico-militaires dans le monde (OTASE, CENTO, ANZUS) et une série de bases militaires destinées à encercler le bloc oriental.",
-          "konanTip": "Le cours annonce 13 pays fondateurs de l'OTAN mais n'en nomme que neuf : coquille du cours, reproduite telle quelle.",
+          "paragraphText": "• Parmi les fondateurs de l’OTAN : les États-Unis, le Canada, la France, le Royaume-Uni et l’Italie.\n• D’autres arrivent ensuite : la Grèce et la Turquie en 1952, l’Allemagne de l’Ouest en 1955, l’Espagne en 1982.\n• Des bases militaires américaines encerclent le bloc de l’Est.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q2",
             "type": "true_false",
@@ -364,7 +362,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "L'OCDE (1961)",
           "stepTheme": "L'OCDE (1961)",
           "stepBadge": "L'OCDE (1961)",
-          "paragraphText": "• L'Organisation de coopération et de développement économiques (OCDE) est créée en 1961, à Paris, en remplacement de l'OECE.\n• Sa mission est de soutenir la croissance économique, développer l'emploi, élever le niveau de vie, maintenir la stabilité financière, aider les autres pays à développer leur économie et contribuer à la croissance du commerce mondial.\n• L'OCDE n'a pas de pouvoir décisionnel : c'est un laboratoire d'idées, favorable au libéralisme et au libre-échange.",
+          "paragraphText": "• L’OCDE est créée en 1961, à Paris. Elle remplace l’OECE.\n• Elle aide ses membres à développer leur économie, l’emploi et le commerce.\n• Elle ne décide pas : c’est un laboratoire d’idées, favorable au libre-échange.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q3",
             "type": "mcq",
@@ -385,7 +383,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Le Pacte de Varsovie (14 mai 1955)",
           "stepTheme": "Le Pacte de Varsovie (14 mai 1955)",
           "stepBadge": "Le Pacte de Varsovie (14 mai 1955)",
-          "paragraphText": "• Le Pacte de Varsovie est conclu le 14 mai 1955, à Varsovie (Pologne).\n• Il est signé par l'URSS, l'Albanie (jusqu'en 1968), la Bulgarie, la Roumanie, la Pologne, la Hongrie, la RDA et la République tchécoslovaque. La RDA n'était pas présente lors de la signature mais rejoint le pacte en 1956.\n• C'est un traité d'amitié, de coopération et d'assistance mutuelle sur le plan militaire, signé initialement pour vingt ans. Il répond aux accords de Paris qui ont permis l'adhésion de la RFA à l'OTAN. Le commandement du Pacte de Varsovie est confié à l'URSS.\n• Le 25 février 1991, l'alliance militaire issue du Pacte de Varsovie est officiellement dissoute, avant son démantèlement politique le 1er juillet de la même année.",
+          "paragraphText": "• Le Pacte de Varsovie est conclu le 14 mai 1955. C’est l’alliance militaire de l’URSS et des démocraties populaires, sous commandement soviétique.\n• Il répond à l’entrée de l’Allemagne de l’Ouest dans l’OTAN.\n• Il disparaît en 1991.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q4",
             "type": "mcq",
@@ -406,7 +404,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Le CAEM / COMECON (25 janvier 1949)",
           "stepTheme": "Le CAEM / COMECON (25 janvier 1949)",
           "stepBadge": "Le CAEM / COMECON (25 janvier 1949)",
-          "paragraphText": "• Le Conseil d'Aide Économique Mutuelle (CAEM), plus connu sous sa désignation anglaise de COMECON, est créé le 25 janvier 1949, à la suite d'une conférence économique tenue à Moscou entre des représentants de l'URSS, de la Pologne, de la Hongrie, de la Tchécoslovaquie, de la Bulgarie et de la Roumanie.\n• Sa création peut être vue comme une réaction au plan Marshall : elle provoque une dépendance économique accrue des pays satellites d'Europe de l'Est envers l'Union soviétique, entre autres par l'obligation de l'usage du « rouble transférable » dans les transactions inter-États.\n• Piège d'examen : ne pas confondre le CAEM (organisation économique du bloc de l'Est) et l'OTAN (organisation militaire du bloc de l'Ouest).",
+          "paragraphText": "• Le CAEM, ou COMECON, est créé le 25 janvier 1949 à Moscou. C’est la réponse de l’Est au plan Marshall.\n• Il rend les pays de l’Est dépendants de l’économie soviétique.\n• Piège d’examen : le CAEM est économique, l’OTAN est militaire.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q5",
             "type": "fill_words",
@@ -603,7 +601,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La première crise de Berlin (1948-1949)",
           "stepTheme": "La première crise de Berlin (1948-1949)",
           "stepBadge": "La première crise de Berlin (1948-1949)",
-          "paragraphText": "• L'Allemagne vaincue est divisée, ainsi que sa capitale Berlin, en quatre zones occupées par les États-Unis, la Grande-Bretagne, la France à l'Ouest et l'URSS à l'Est.\n• Les trois Occidentaux se réunissent à Londres en février 1948 et décident de fusionner leurs zones et de les doter d'une nouvelle monnaie commune, le Deutschemark.\n• Pour Staline, ces résolutions sont une provocation et une violation des accords de Yalta et de Potsdam : les Soviétiques ripostent par le blocus de Berlin.",
+          "paragraphText": "• L’Allemagne vaincue et sa capitale Berlin sont divisées en quatre zones : américaine, britannique, française et soviétique.\n• En 1948, les trois Occidentaux réunissent leurs zones et créent une monnaie, le Deutschemark. Staline y voit une provocation : il bloque Berlin-Ouest. Il ne reste que le ciel pour ravitailler la ville.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q1",
             "type": "fill_words",
@@ -624,7 +622,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Le blocus de Berlin et le pont aérien",
           "stepTheme": "Le blocus de Berlin et le pont aérien",
           "stepBadge": "Le blocus de Berlin et le pont aérien",
-          "paragraphText": "• Le 23 juin 1948, Staline fait couper toutes les communications routières et ferroviaires reliant les trois secteurs occidentaux de Berlin-Ouest et interrompt l'approvisionnement en électricité : c'est le blocus de Berlin.\n• Les États-Unis relèvent le défi en ravitaillant la ville grâce à un gigantesque pont aérien : 2 323 000 tonnes de vivres et de non-vivres sont transportées par une centaine d'avions en 275 000 vols pendant 318 jours.\n• Le 12 mai 1949, Staline prend acte de son échec et lève le blocus.",
+          "paragraphText": "• Le 23 juin 1948, Staline coupe les routes, les voies ferrées et l’électricité de Berlin-Ouest.\n• Les Américains répondent par un pont aérien : 2 323 000 tonnes de marchandises en 275 000 vols, pendant 318 jours.\n• Le 12 mai 1949, Staline lève le blocus : il a échoué.",
           "konanTip": "Le titre du cours date le blocus « du 25 juin au 12 mai 1949 » alors que le texte dit que Staline coupe les communications le 23 juin 1948 : les deux dates sont reproduites telles qu'écrites.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q2",
@@ -646,7 +644,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Deux États allemands",
           "stepTheme": "Deux États allemands",
           "stepBadge": "Deux États allemands",
-          "paragraphText": "• Le 23 mai 1949 naît la République fédérale d'Allemagne (RFA), regroupant les trois anciennes zones d'occupation occidentales, avec Konrad Adenauer comme premier chancelier. Sa capitale est Bonn.\n• Le 7 octobre 1949, les Soviétiques créent à leur tour la République démocratique allemande (RDA), avec Otto Grotewohl comme président du conseil des ministres. Sa capitale est Pankow (Berlin-Est) et sa monnaie est l'Ostmark.\n• Cette crise installe définitivement la rupture entre les alliés d'hier et accentue la rivalité Est-Ouest.",
+          "paragraphText": "• Le 23 mai 1949 naît la RFA, à l’Ouest. Capitale : Bonn. Chancelier : Konrad Adenauer.\n• Le 7 octobre 1949 naît la RDA, à l’Est, créée par les Soviétiques. Capitale : Berlin-Est.\n• Les alliés d’hier sont désormais rivaux.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q3",
             "type": "mcq",
@@ -667,8 +665,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La deuxième crise de Berlin (1958-1961)",
           "stepTheme": "La deuxième crise de Berlin (1958-1961)",
           "stepBadge": "La deuxième crise de Berlin (1958-1961)",
-          "paragraphText": "• Cette deuxième crise prend ses racines dans le statut de Berlin-Ouest et dans l'émigration des Allemands de la RDA vers la RFA : de 1952 à 1961 inclus, 2 245 000 réfugiés en âge de travailler quittent la RDA.\n• Le 10 novembre 1958, à Moscou, Khrouchtchev prend position pour la thèse est-allemande : il est temps de mettre fin au système d'occupation de Berlin.\n• Le 27 novembre 1959, Khrouchtchev précise ses intentions en proposant la transformation de Berlin-Ouest en une « unité politique indépendante », démilitarisée et neutralisée, placée sous le contrôle de l'ONU.",
-          "konanTip": "Le cours date l'ultimatum de Khrouchtchev du 27 novembre 1959, alors que les événements qui l'entourent sont datés de 1958 : coquille probable du cours, reproduite telle quelle.",
+          "paragraphText": "• De 1952 à 1961, 2 245 000 habitants de l’Allemagne de l’Est fuient vers l’Ouest. Beaucoup passent par Berlin.\n• En novembre 1958, Khrouchtchev veut donc changer le statut de Berlin-Ouest : en faire une ville indépendante, sans armée, contrôlée par l’ONU.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q4",
             "type": "mcq",
@@ -689,7 +686,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "L'incident de l'U-2 et le mur de Berlin",
           "stepTheme": "L'incident de l'U-2 et le mur de Berlin",
           "stepBadge": "L'incident de l'U-2 et le mur de Berlin",
-          "paragraphText": "• La conférence de Paris est prévue pour le 16 mai 1960, mais un incident intervient le 1er mai 1960 : un avion espion américain U-2 est abattu dans l'espace aérien soviétique et son pilote est retenu prisonnier. Khrouchtchev exige des excuses publiques et les quatre Grands se séparent sans accord.\n• Dans la nuit du 12 au 13 août 1961, un mur est construit en plein Berlin, séparant physiquement la ville en Berlin-Est et Berlin-Ouest pendant plus de vingt-huit ans.\n• « Mur de la honte » pour les Allemands de l'Ouest et officiellement appelé par le gouvernement est-allemand « mur de protection antifasciste », son objectif est de mettre fin à l'exode des habitants de la RDA vers la RFA.\n• Piège d'examen : le mur de Berlin n'est pas la conséquence de la première crise de Berlin, mais de la deuxième.",
+          "paragraphText": "• Le 1er mai 1960, un avion espion américain U-2 est abattu au-dessus de l’URSS. Les discussions s’arrêtent.\n• Dans la nuit du 12 au 13 août 1961, un mur coupe Berlin en deux pour stopper la fuite des Allemands de l’Est.\n• Piège d’examen : le mur vient de la deuxième crise de Berlin.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q5",
             "type": "true_false",
@@ -708,7 +705,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La crise des fusées à Cuba (1962)",
           "stepTheme": "La crise des fusées à Cuba (1962)",
           "stepBadge": "La crise des fusées à Cuba (1962)",
-          "paragraphText": "• Après avoir renversé la dictature du colonel Fulgencio Batista, Fidel Castro prend le pouvoir le 1er janvier 1959. Il entreprend une réforme agraire et nationalise les entreprises, puis se rapproche de l'URSS.\n• Le 17 avril 1961, le débarquement de 1 500 exilés cubains anti-castristes, soutenus par les États-Unis via la CIA, dans la Baie des Cochons est un fiasco total.\n• Le 22 octobre 1962, après avoir fourni les preuves de l'installation de missiles offensifs sur l'île de Cuba, le président Kennedy décrète un embargo rigoureux sur tout équipement militaire offensif acheminé vers Cuba : c'est le blocus américain de Cuba.\n• Le 28 octobre, Khrouchtchev ordonne le démantèlement des 42 rampes de lancement de fusées déjà construites à Cuba. Dans cette crise, le secrétaire général de l'ONU, U Thant, a joué un rôle efficace en tant que médiateur.",
+          "paragraphText": "• Fidel Castro prend le pouvoir à Cuba en 1959 et se rapproche de l’URSS.\n• Le 22 octobre 1962, le président Kennedy découvre des missiles soviétiques sur l’île et impose un blocus.\n• Le 28 octobre, Khrouchtchev les retire. Le secrétaire général de l’ONU, U Thant, a servi de médiateur.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q6",
             "type": "fill_words",
@@ -720,7 +717,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
               "UNESCO"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours indique que le secrétaire général de l'ONU, U Thant, a joué un rôle efficace de médiateur dans la crise de Cuba."
+            "explanation": "Le secrétaire général de l'ONU, U Thant, a joué un rôle efficace de médiateur dans la crise de Cuba."
           }
         },
         {
@@ -831,7 +828,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "UNESCO"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours indique que le secrétaire général de l'ONU, U Thant, a joué un rôle efficace de médiateur dans la crise de Cuba."
+          "explanation": "Le secrétaire général de l'ONU, U Thant, a joué un rôle efficace de médiateur dans la crise de Cuba."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_relier",
@@ -906,8 +903,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les facteurs : hommes nouveaux et équilibre de la terreur",
           "stepTheme": "Les facteurs : hommes nouveaux et équilibre de la terreur",
           "stepBadge": "Les facteurs : hommes nouveaux et équilibre de la terreur",
-          "paragraphText": "• La mort de Staline permet un incontestable assouplissement des positions soviétiques sous l'impulsion de Nikita Khrouchtchev. (Le cours écrit que Staline est mort le 5 mars 1955.)\n• Khrouchtchev et Kennedy, puis Brejnev et Nixon, Carter, Gorbatchev et Reagan, continuent chacun à leur manière cette politique de coexistence pacifique.\n• Pendant la crise des fusées de Cuba, les deux Grands sont conscients d'avoir frôlé le pire. Le rapprochement est favorisé surtout par l'équilibre de la terreur, c'est-à-dire la course aux armements : le lancement du premier missile intercontinental soviétique en août 1957 puis du premier Spoutnik en octobre 1957 montrent que l'URSS a pris un avantage technologique sur les États-Unis.",
-          "konanTip": "Le cours date la mort de Staline du 5 mars 1955 ; la date habituellement retenue est le 5 mars 1953.",
+          "paragraphText": "• Après la mort de Staline, en 1953, Khrouchtchev assouplit la politique soviétique.\n• Chaque Grand possède assez d’armes nucléaires pour détruire l’autre : c’est l’équilibre de la terreur. Personne n’ose attaquer.\n• À Cuba, en 1962, les deux ont compris qu’ils avaient frôlé le pire.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q2",
             "type": "mcq",
@@ -928,7 +924,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les fissures dans les blocs",
           "stepTheme": "Les fissures dans les blocs",
           "stepBadge": "Les fissures dans les blocs",
-          "paragraphText": "• Dans le camp occidental, c'est la volonté française d'« indépendance nationale » qui ébranle la cohésion de l'alliance atlantique : De Gaulle refuse l'adhésion du Royaume-Uni au Marché commun (qu'il considère comme le « cheval de Troie » des Américains), condamne l'intervention américaine au Vietnam à Phnom-Penh en septembre 1966, reconnaît la Chine populaire en 1964, voyage en URSS en été 1966, quitte l'OTAN et développe une « force de frappe » autonome.\n• Dans le camp socialiste, l'hégémonie de l'URSS est contestée : schisme sino-soviétique (la Chine obtient sa propre arme atomique en 1964), l'Albanie quitte le Pacte de Varsovie en 1968, révolte hongroise de 1956, crise tchécoslovaque de 1968 (Alexandre Dubček tente le « socialisme à visage humain », le Printemps de Prague, arrêté par l'intervention des troupes du Pacte de Varsovie en août 1968).",
+          "paragraphText": "• À l’Ouest, la France du général de Gaulle veut son indépendance : elle reconnaît la Chine populaire et quitte le commandement de l’OTAN.\n• À l’Est, la Chine se fâche avec l’URSS. À Prague, en 1968, Alexandre Dubček tente un « socialisme à visage humain » : les chars du Pacte de Varsovie l’écrasent en août.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q3",
             "type": "true_false",
@@ -947,7 +943,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La politique du désarmement",
           "stepTheme": "La politique du désarmement",
           "stepBadge": "La politique du désarmement",
-          "paragraphText": "• Les raisons économiques : la course aux armements est budgétivore ; au début des années 1980, elle coûte un million de dollars toutes les secondes, au détriment du niveau de vie des populations.\n• Les raisons militaires et sécuritaires : chacun des deux Grands possède un arsenal nucléaire capable d'anéantir plusieurs fois toute la planète.\n• Les leçons de la crise des fusées de Cuba : sans un minimum d'accord sur l'armement nucléaire, le monde peut facilement basculer dans une guerre nucléaire irréparable.",
+          "paragraphText": "• La course aux armements ruine les deux Grands : au début des années 1980, elle coûte un million de dollars par seconde.\n• Elle est dangereuse : chacun peut détruire plusieurs fois la planète.\n• Cuba l’a montré : sans accord, le monde peut basculer.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q4",
             "type": "mcq",
@@ -959,7 +955,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
               "Parce que la guerre froide est terminée"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne des raisons économiques (la course aux armements coûte un million de dollars toutes les secondes) et sécuritaires (chaque Grand peut anéantir plusieurs fois la planète)."
+            "explanation": "Il y a des raisons économiques (la course aux armements coûte un million de dollars toutes les secondes) et sécuritaires (chaque Grand peut anéantir plusieurs fois la planète)."
           }
         },
         {
@@ -968,7 +964,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les accords de désarmement",
           "stepTheme": "Les accords de désarmement",
           "stepBadge": "Les accords de désarmement",
-          "paragraphText": "• Le traité de Moscou (août 1963), signé par les deux Grands et la Grande-Bretagne, interdit les essais nucléaires dans l'atmosphère et dans les fonds marins.\n• Le traité de non-prolifération nucléaire (juillet 1968) : 115 nations s'engagent à ne pas chercher à fabriquer et à acquérir la bombe atomique.\n• Les accords SALT 1 (1972) limitent les missiles intercontinentaux (ICBM), les missiles antimissiles (ABM) et les sous-marins nucléaires lanceurs d'engins. Les accords SALT 2 sont signés le 18 juin 1979 à Vienne entre Brejnev et Jimmy Carter, mais le Sénat américain refuse de les ratifier après l'invasion de l'Afghanistan par les Soviétiques.\n• Le traité de Washington (7 septembre 1987) entre Reagan et Gorbatchev porte pour la première fois sur la destruction de tous les missiles nucléaires de courte et moyenne portée installés en Europe. Le traité FCE est signé le 19 novembre 1990 et les accords START le 31 juillet 1991 entre Bush et Gorbatchev.",
+          "paragraphText": "• Août 1963, traité de Moscou : plus d’essais nucléaires dans l’atmosphère ni sous la mer.\n• 1968 : traité de non-prolifération. 1972 : accords SALT 1, qui limitent les missiles.\n• Décembre 1987 : Reagan et Gorbatchev décident de détruire les missiles installés en Europe.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q5",
             "type": "mcq",
@@ -989,8 +985,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La détente en Asie",
           "stepTheme": "La détente en Asie",
           "stepBadge": "La détente en Asie",
-          "paragraphText": "• Les Américains cherchent à abandonner la guerre du Vietnam, ruineuse et très contestée. Le président Nixon inaugure une politique de concession réciproque et de « diplomatie triangulaire », jouant sur la rivalité entre Pékin et Moscou.\n• Les États-Unis favorisent l'admission de la Chine au Conseil de sécurité de l'ONU en octobre 1969 (tel qu'écrit dans le cours), puis Nixon se rend à Pékin en février 1972.\n• Inquiète du rapprochement américano-chinois, l'URSS accepte la signature des accords de Paris qui mettent fin à la guerre du Vietnam, le 27 janvier 1973.\n• Les autres accords entre les deux Grands : le téléphone rouge (installé entre la Maison blanche et le Kremlin après la crise de Cuba) et les accords commerciaux (visite du président Nixon à Moscou en 1969, tel qu'écrit dans le cours).",
-          "konanTip": "Le cours écrit que la Chine est admise au Conseil de sécurité de l'ONU en octobre 1969 et que Nixon est à Moscou en 1969 : les dates habituellement retenues sont octobre 1971 pour la Chine et mai 1972 pour la visite de Nixon à Moscou.",
+          "paragraphText": "• Le président Nixon joue sur la rivalité entre la Chine et l’URSS : c’est la diplomatie triangulaire.\n• La Chine populaire entre à l’ONU en 1971. En février 1972, Nixon se rend à Pékin.\n• Un « téléphone rouge » relie déjà Washington et Moscou depuis la crise de Cuba.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q6",
             "type": "fill_words",
@@ -1087,7 +1082,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "Parce que la guerre froide est terminée"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne des raisons économiques (la course aux armements coûte un million de dollars toutes les secondes) et sécuritaires (chaque Grand peut anéantir plusieurs fois la planète)."
+          "explanation": "Il y a des raisons économiques (la course aux armements coûte un million de dollars toutes les secondes) et sécuritaires (chaque Grand peut anéantir plusieurs fois la planète)."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q5",
@@ -1146,7 +1141,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
       "order": 5,
       "title": "La deuxième guerre du Vietnam (détente contrariée)",
       "summary": "De Genève 1954 à la chute de Saïgon en 1975 : origines, escalade américaine, vietnamisation et accords de Paris.",
-      "conceptExplanation": "La deuxième guerre du Vietnam est la détente contrariée : alors que les deux Grands se rapprochent, un conflit localisé oppose les États-Unis aux communistes vietnamiens.\nSes origines remontent aux accords de Genève du 21 juillet 1954, qui coupent provisoirement le pays en deux parties de part et d'autre du 17e parallèle : le Nord sous la tutelle du Viêtminh et le Sud sous celle de l'empereur Bao Daï, jusqu'à une réunification par des élections libres dans un délai de deux ans, en 1955 — élections qui n'auront jamais lieu.\nAu Sud, Ngô Dinh Diem dépose l'empereur Bao Daï en octobre 1955 et se proclame président. Il refuse d'organiser les élections prévues par les accords de Genève. Le Front National de Libération (FNL) est créé en décembre 1960. Après l'incident du golfe du Tonkin (août 1964), les États-Unis s'engagent massivement : les effectifs américains passent de 23 000 hommes en 1965 à 545 000 en 1969.\nNixon « vietnamise » la guerre (retrait progressif des soldats américains) et le conflit s'étend au Laos et au Cambodge. Les accords de Paris mettent fin à la guerre : le cessez-le-feu intervient le 28 janvier 1973. Le 30 avril 1975, les troupes nord-vietnamiennes s'emparent de Saïgon et le Vietnam est réunifié en 1976.",
+      "conceptExplanation": "La deuxième guerre du Vietnam est la détente contrariée : alors que les deux Grands se rapprochent, un conflit localisé oppose les États-Unis aux communistes vietnamiens.\nSes origines remontent aux accords de Genève du 21 juillet 1954, qui coupent provisoirement le pays en deux parties de part et d'autre du 17e parallèle : le Nord sous la tutelle du Viêtminh et le Sud sous celle de l'empereur Bao Daï, jusqu'à une réunification par des élections libres prévues pour 1956, qui n'auront jamais lieu.\nAu Sud, Ngô Dinh Diem dépose l'empereur Bao Daï en octobre 1955 et se proclame président. Il refuse d'organiser les élections prévues par les accords de Genève. Le Front National de Libération (FNL) est créé en décembre 1960. Après l'incident du golfe du Tonkin (août 1964), les États-Unis s'engagent massivement : les effectifs américains passent de 23 000 hommes en 1965 à 545 000 en 1969.\nNixon « vietnamise » la guerre (retrait progressif des soldats américains) et le conflit s'étend au Laos et au Cambodge. Les accords de Paris mettent fin à la guerre : le cessez-le-feu intervient le 28 janvier 1973. Le 30 avril 1975, les troupes nord-vietnamiennes s'emparent de Saïgon et le Vietnam est réunifié en 1976.",
       "keyRule": "Genève 1954 (17e parallèle) → FNL 1960 → Tonkin 1964 → Têt 1968 → vietnamisation 1969 → Paris 1973 → Saïgon 1975.",
       "formulas": [],
       "workedExample": {
@@ -1169,7 +1164,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les origines : les accords de Genève (21 juillet 1954)",
           "stepTheme": "Les origines : les accords de Genève (21 juillet 1954)",
           "stepBadge": "Les origines : les accords de Genève (21 juillet 1954)",
-          "paragraphText": "• L'Indochine est composée du Laos, du Cambodge et du Vietnam (Tonkin, Annam, Cochinchine). Après 8 ans de guerre, l'armée française subit le désastre de Dien Bien Phu en 1954.\n• Le 21 juillet 1954, les accords de Genève mettent fin à la guerre : ils décident la reconnaissance de l'indépendance totale du Vietnam, la coupure provisoire du pays en deux parties de part et d'autre du 17e parallèle (le Nord sous la tutelle du Viêtminh, le Sud sous celle de l'empereur Bao Daï) jusqu'à une réunification par des élections libres dans un délai de 2 ans, soit en 1955 — élections qui n'auront jamais lieu.\n• Le Laos et le Cambodge obtiennent leur pleine indépendance.",
+          "paragraphText": "• En 1954, après 8 ans de guerre, l’armée française est battue à Dien Bien Phu.\n• Le 21 juillet 1954, les accords de Genève rendent le Vietnam indépendant, mais le coupent en deux au 17e parallèle : le Nord communiste, le Sud soutenu par l’Ouest.\n• Les élections promises pour 1956 n’auront jamais lieu.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q1",
             "type": "fill_words",
@@ -1181,7 +1176,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
               "12e"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les accords de Genève coupent provisoirement le Vietnam en deux au 17e parallèle, en attendant des élections libres en 1955 qui n'auront jamais lieu."
+            "explanation": "Les accords de Genève coupent provisoirement le Vietnam en deux au 17e parallèle, en attendant des élections libres, prévues pour 1956, qui n'auront jamais lieu."
           }
         },
         {
@@ -1190,7 +1185,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Ngô Dinh Diem et la dégradation",
           "stepTheme": "Ngô Dinh Diem et la dégradation",
           "stepBadge": "Ngô Dinh Diem et la dégradation",
-          "paragraphText": "• Au Nord, Hô Chi Minh établit un régime communiste ; au Sud, les Américains amènent Bao Daï à nommer Ngô Dinh Diem, un catholique anticommuniste, Premier ministre.\n• En octobre 1955, Ngô Dinh Diem dépose l'empereur Bao Daï et se proclame président de la République.\n• En 1956, avec le soutien des Américains, il refuse d'organiser les élections prévues par les accords de Genève. Il instaure un régime dictatorial renforcé par la corruption et le népotisme. La dictature et la misère entraînent la constitution d'un mouvement d'opposition clandestin, le Front National de Libération (FNL), en décembre 1960.",
+          "paragraphText": "• Au Nord, Hô Chi Minh installe un régime communiste.\n• Au Sud, Ngô Dinh Diem prend le pouvoir en 1955, soutenu par les Américains. Il refuse les élections et dirige en dictateur.\n• En décembre 1960, ses opposants créent le Front national de libération (FNL).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q2",
             "type": "mcq",
@@ -1211,7 +1206,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "L'escalade américaine",
           "stepTheme": "L'escalade américaine",
           "stepBadge": "L'escalade américaine",
-          "paragraphText": "• Malgré l'augmentation du nombre de conseillers (de 1 500 en 1961 à 17 000 en 1963), le FNL gagne du terrain. Diem, devenu trop impopulaire, est renversé et assassiné en novembre 1963.\n• En août 1964, un incident se produit dans le golfe du Tonkin entre un destroyer américain et une vedette nord-vietnamienne : c'est le prétexte saisi par les États-Unis pour s'engager massivement.\n• Le Congrès autorise le président Lyndon Baines Johnson à intervenir directement. Les effectifs américains passent de 23 000 hommes en 1965 à 545 000 en 1969 et les raids aériens sur le Nord Vietnam se multiplient.\n• L'offensive du Têt (le 31 janvier 1968), attaque simultanée de toutes les grandes villes du Sud Vietnam, a un impact profond sur l'opinion publique américaine.",
+          "paragraphText": "• En août 1964, un incident naval dans le golfe du Tonkin sert de prétexte aux États-Unis pour entrer en guerre.\n• Leurs soldats passent de 23 000 en 1965 à 545 000 en 1969.\n• En janvier 1968, l’offensive du Têt frappe toutes les grandes villes du Sud et choque l’opinion américaine.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q3",
             "type": "mcq",
@@ -1232,7 +1227,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La vietnamisation et l'extension du conflit",
           "stepTheme": "La vietnamisation et l'extension du conflit",
           "stepBadge": "La vietnamisation et l'extension du conflit",
-          "paragraphText": "• Conformément à sa promesse de campagne électorale (discours de Guam, juillet 1969) et face à l'enlisement du conflit, Richard Nixon permet les négociations qui l'amènent à « vietnamiser » la guerre : le retrait progressif des soldats américains, qui passent de 543 000 combattants en avril 1969 à 325 000 en mai 1971 et à 69 000 au 1er mai 1972.\n• Au Laos, à partir de 1963, le parti communiste (Pathet Lao) est en lutte contre le gouvernement de tendance pro-américaine ; l'aviation américaine y intervient pour bombarder la « piste Hô Chi Minh ».\n• Au Cambodge, Norodom Sihanouk accepte en 1966 que son pays devienne une voie d'approvisionnement des forces communistes ; en mai 1970, les troupes américaines interviennent au Cambodge, ce qui favorise le renversement de Sihanouk par le général Lon Nol et le déclenchement d'une guerre par les Khmers Rouges.",
+          "paragraphText": "• « Vietnamiser » la guerre, c’est laisser l’armée du Sud-Vietnam se battre et retirer les soldats américains peu à peu. C’est la politique de Nixon.\n• Ils sont 543 000 en avril 1969 et 69 000 en mai 1972.\n• Mais la guerre s’étend au Laos et au Cambodge.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q4",
             "type": "true_false",
@@ -1251,7 +1246,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les accords de Paris",
           "stepTheme": "Les accords de Paris",
           "stepBadge": "Les accords de Paris",
-          "paragraphText": "• Après 5 ans de négociation (1968-1973), les accords de Paris sont signés. Ils permettent aux États-Unis de se retirer dans « l'honneur », mais ce retrait est un aveu d'échec.\n• Les accords prévoient : l'évacuation de toutes les troupes américaines et le démantèlement des bases militaires dans les 60 jours après le cessez-le-feu devant intervenir le 28 janvier 1973 ; la libération de 200 000 détenus civils et prisonniers de guerre des deux camps ; la mise en place d'un Conseil National de Réconciliation ; des élections libres pour l'autodétermination au Sud-Vietnam ; le retour de la paix au Laos et au Cambodge.\n• Piège d'examen : le cours écrit la signature des accords de Paris « le 23 juin 1973 » à un endroit et « le 27 janvier 1973 » à un autre — la date retenue ici est le 27 janvier 1973, cohérente avec le cessez-le-feu du 28 janvier 1973.",
+          "paragraphText": "• Après 5 ans de négociations, les accords de Paris sont signés le 27 janvier 1973.\n• Les troupes américaines partent dans les 60 jours après le cessez-le-feu du 28 janvier, et les prisonniers sont libérés.\n• Les États-Unis parlent d’« honneur », mais c’est un échec.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q5",
             "type": "mcq",
@@ -1272,7 +1267,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les conséquences de la guerre du Vietnam",
           "stepTheme": "Les conséquences de la guerre du Vietnam",
           "stepBadge": "Les conséquences de la guerre du Vietnam",
-          "paragraphText": "• La guerre s'est terminée par la victoire des communistes et la réunification du pays : le 30 avril 1975, les troupes nord-vietnamiennes s'emparent de Saïgon ; en 1976, une assemblée nationale unique adopte une nouvelle constitution et ratifie la réunification. Le communisme s'instaure aussi au Cambodge et au Laos.\n• Sur le plan humain, la guerre a été une hécatombe : 250 000 morts vietnamiens contre 56 000 morts du côté américain.\n• Sur le plan économique, le pays est ruiné : 7 millions de bombes larguées sur le Vietnam, sols et eaux minés, milieux naturels pollués par 75 millions de litres d'herbicide et de défoliant.\n• Pour les États-Unis, la guerre a été coûteuse (coût direct et indirect respectivement de 140 et 900 milliards de dollars) et a provoqué la crise morale la plus grave de son histoire.",
+          "paragraphText": "• Le 30 avril 1975, les troupes du Nord prennent Saïgon. Le pays est réunifié en 1976 sous un régime communiste.\n• La guerre a tué des centaines de milliers de Vietnamiens et environ 56 000 Américains.\n• Le Vietnam est ruiné ; les États-Unis vivent une grave crise morale.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q6",
             "type": "fill_words",
@@ -1332,7 +1327,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "12e"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les accords de Genève coupent provisoirement le Vietnam en deux au 17e parallèle, en attendant des élections libres en 1955 qui n'auront jamais lieu."
+          "explanation": "Les accords de Genève coupent provisoirement le Vietnam en deux au 17e parallèle, en attendant des élections libres, prévues pour 1956, qui n'auront jamais lieu."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q2",
@@ -1471,7 +1466,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La glasnost",
           "stepTheme": "La glasnost",
           "stepBadge": "La glasnost",
-          "paragraphText": "• La perestroïka s'accompagne de la glasnost, ou transparence.\n• La glasnost est destinée à lutter contre les blocages du système politique. Elle implique la suppression de la censure, le rétablissement de la vérité historique, la démocratisation de la vie politique et une réforme des institutions.\n• Cette politique appliquée à l'intérieur de l'URSS aura aussi une influence sur les pays communistes de l'Europe, qui connaîtront des bouleversements.",
+          "paragraphText": "• La perestroïka s’accompagne de la glasnost, la transparence.\n• Elle met fin à la censure, dit la vérité sur l’histoire et rend la vie politique plus démocratique.\n• Les pays communistes d’Europe vont en profiter pour changer eux aussi.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q2",
             "type": "fill_words",
@@ -1513,7 +1508,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "L'effondrement du rideau de fer",
           "stepTheme": "L'effondrement du rideau de fer",
           "stepBadge": "L'effondrement du rideau de fer",
-          "paragraphText": "• L'Armée rouge assiste sans sortir de ses casernes aux grands bouleversements socio-politiques de l'Europe de l'Est : abandon du système économique du bloc de l'Est au profit du libéralisme, abolition du rôle dirigeant du Parti communiste, introduction du pluralisme politique.\n• La Pologne, la Tchécoslovaquie, la Roumanie, la Hongrie et la République démocratique allemande cessent d'être, les unes après les autres, des démocraties populaires.\n• Le 9 novembre 1989, le mur de Berlin est démantelé et la réunification de la RDA et de la RFA est faite en octobre 1990. Ainsi, un demi-siècle après sa constitution, le rideau de fer s'effondre.",
+          "paragraphText": "• En Europe de l’Est, les partis communistes perdent le pouvoir les uns après les autres. L’Armée rouge n’intervient pas.\n• Le 9 novembre 1989, le mur de Berlin tombe.\n• En octobre 1990, l’Allemagne est réunifiée : le rideau de fer n’existe plus.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q4",
             "type": "fill_words",
@@ -1525,7 +1520,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
               "1961"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le mur de Berlin est démantelé le 9 novembre 1989 (le livre d'exercices écrit par erreur « le 9 novembre 1991 ») ; la réunification est faite en octobre 1990."
+            "explanation": "Le mur de Berlin est démantelé le 9 novembre 1989 ; la réunification est faite en octobre 1990."
           }
         },
         {
@@ -1534,7 +1529,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Le putsch des conservateurs (18-23 août 1991)",
           "stepTheme": "Le putsch des conservateurs (18-23 août 1991)",
           "stepBadge": "Le putsch des conservateurs (18-23 août 1991)",
-          "paragraphText": "• Du 18 au 23 août 1991, pendant que Gorbatchev est en vacances en Crimée, les conservateurs tentent un putsch qui se solde par un échec grâce à la grande mobilisation de la population sous la houlette de Boris Eltsine, président de la Fédération de Russie.\n• Boris Eltsine profite de l'occasion pour interdire le PCUS et reconnaît l'indépendance des républiques baltes.\n• Piège d'examen : les réformes de Gorbatchev n'avaient pas pour objectif l'éclatement de l'URSS — elles visaient à sauver le pays et à vivifier le communisme.",
+          "paragraphText": "• En août 1991, des communistes conservateurs tentent un putsch contre Gorbatchev. Il échoue : la population se mobilise derrière Boris Eltsine.\n• Piège d’examen : Gorbatchev ne voulait pas détruire l’URSS. Ses réformes visaient à sauver le pays et à vivifier le communisme.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q5",
             "type": "true_false",
@@ -1553,8 +1548,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "La fin de l'URSS",
           "stepTheme": "La fin de l'URSS",
           "stepBadge": "La fin de l'URSS",
-          "paragraphText": "• Les États qui constituent l'URSS proclament leur indépendance les uns après les autres au cours de l'année 1991 : la Géorgie (9 août), la Lituanie et l'Estonie (20 août), la Lettonie, le Turkménistan, le Tadjikistan et le Kazakhstan (21 août), la Biélorussie (25 août), la Moldavie (25 août), l'Azerbaïdjan (30 août), l'Ouzbékistan et le Kirghizistan (31 août), l'Arménie (23 septembre 1991).\n• Boris Eltsine crée, au détriment de l'URSS, la Communauté des États Indépendants (CEI) regroupant 11 des anciennes républiques soviétiques, le 21 décembre 1991.\n• L'URSS ayant disparu, Gorbatchev démissionne le 25 décembre 1991.",
-          "konanTip": "Le cours écrit que Gorbatchev démissionne le « 25 août 1911 » : coquille du cours, la date retenue ici est le 25 décembre 1991, cohérente avec le reste de la leçon et avec le livre d'exercices.",
+          "paragraphText": "• En 1991, les républiques de l’URSS proclament leur indépendance l’une après l’autre.\n• Le 21 décembre 1991, Boris Eltsine crée la Communauté des États indépendants (CEI), avec 11 anciennes républiques.\n• Le 25 décembre, Gorbatchev démissionne : l’URSS a disparu.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q6",
             "type": "mcq",
@@ -1653,7 +1647,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "1961"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le mur de Berlin est démantelé le 9 novembre 1989 (le livre d'exercices écrit par erreur « le 9 novembre 1991 ») ; la réunification est faite en octobre 1990."
+          "explanation": "Le mur de Berlin est démantelé le 9 novembre 1989 ; la réunification est faite en octobre 1990."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q5",
@@ -1710,7 +1704,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
       "order": 7,
       "title": "Un monde unipolaire dominé par les États-Unis",
       "summary": "La fin de la guerre froide en 1991 et l'avènement de l'hyperpuissance américaine, gendarme du monde.",
-      "conceptExplanation": "Après l'éclatement et la disparition de l'URSS, le monde devient unipolaire. La disparition de l'URSS consacre l'avènement d'une « hyperpuissance » : les États-Unis. Ces derniers se considèrent désormais comme les « gendarmes du monde » et tentent d'imposer leur paix au reste du monde.\nOn assiste donc à de nouvelles guerres, telles que les deux guerres du Golfe ou d'Irak en 1991 et en 2002 (tel qu'écrit dans le cours), les interventions des États-Unis en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001.\nLa guerre froide, commencée en 1947, prend fin en 1991 avec l'effondrement du bloc oriental. La désagrégation de l'URSS marque la fin du monde bipolaire et consacre la naissance d'un monde unipolaire dominé par les États-Unis. Cependant, cette domination américaine est de plus en plus contestée moins de deux décennies après la dislocation du bloc de l'Est.",
+      "conceptExplanation": "Après l'éclatement et la disparition de l'URSS, le monde devient unipolaire. La disparition de l'URSS consacre l'avènement d'une « hyperpuissance » : les États-Unis. Ces derniers se considèrent désormais comme les « gendarmes du monde » et tentent d'imposer leur paix au reste du monde.\nOn assiste donc à de nouvelles guerres, telles que les deux guerres du Golfe ou d'Irak en 1991 et en 2003, les interventions des États-Unis en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001.\nLa guerre froide, commencée en 1947, prend fin en 1991 avec l'effondrement du bloc oriental. La désagrégation de l'URSS marque la fin du monde bipolaire et consacre la naissance d'un monde unipolaire dominé par les États-Unis. Cependant, cette domination américaine est de plus en plus contestée moins de deux décennies après la dislocation du bloc de l'Est.",
       "keyRule": "1991 : fin de la guerre froide (1947-1991) et naissance d'un monde unipolaire dominé par les États-Unis.",
       "formulas": [],
       "workedExample": {
@@ -1756,7 +1750,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q2",
             "type": "mcq",
-            "prompt": "En quelle année les États-Unis interviennent-ils en Somalie, selon le cours ?",
+            "prompt": "En quelle année les États-Unis interviennent-ils en Somalie ?",
             "options": [
               "En 1992",
               "En 1991",
@@ -1764,7 +1758,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
               "En 2001"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite les interventions américaines en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001."
+            "explanation": "Les États-Unis interviennent en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001."
           }
         },
         {
@@ -1777,7 +1771,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q3",
             "type": "fill_words",
-            "prompt": "Selon le cours, la guerre froide prend fin en ___, avec l'effondrement du bloc oriental.",
+            "prompt": "La guerre froide prend fin en ___, avec l'effondrement du bloc oriental.",
             "options": [
               "1991",
               "1989",
@@ -1794,7 +1788,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Vérifier une affirmation : perestroïka et glasnost",
           "stepTheme": "Vérifier une affirmation : perestroïka et glasnost",
           "stepBadge": "Vérifier une affirmation : perestroïka et glasnost",
-          "paragraphText": "• Parmi ces affirmations sur la fin de la guerre froide, trois sont justes : « Après l'éclatement et la disparition de l'URSS le monde devient unipolaire », « La guerre froide commencée en 1947 prend fin en 1991 avec l'effondrement du bloc oriental » et « Le 9 novembre 1989, le mur de Berlin est démantelé et la réunification de la RDA et de la RFA est faite en octobre 1990 ».\n• En revanche, « La glasnost est une politique de restructuration économique » est fausse : la restructuration économique, c'est la perestroïka.\n• De même, « La perestroïka ou transparence est destinée à lutter contre les blocages du système politique » est fausse : la transparence, c'est la glasnost ; la perestroïka lutte contre les blocages du système économique.",
+          "paragraphText": "• Perestroïka : on restructure l’économie.\n• Glasnost : la transparence, on libère la parole et la vie politique.\n• Au devoir, relis bien la définition donnée : l’erreur la plus fréquente est d’échanger les deux mots.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q4",
             "type": "true_false",
@@ -1813,7 +1807,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Le « vent de l'Est »",
           "stepTheme": "Le « vent de l'Est »",
           "stepBadge": "Le « vent de l'Est »",
-          "paragraphText": "• Le livre d'exercices propose l'affirmation suivante : « Le vent de l'Est est l'ensemble des conséquences des changements climatiques qui ont perturbé l'Europe de l'Est. »\n• Cette affirmation est fausse : dans le cours, le « vent de l'Est » renvoie aux bouleversements politiques de l'Europe de l'Est — abandon du système économique du bloc de l'Est, abolition du rôle dirigeant du Parti communiste, pluralisme politique, effondrement du rideau de fer — et non au climat.\n• Piège d'examen : ne pas confondre un changement politique et un changement climatique.",
+          "paragraphText": "• Le « vent de l’Est » est une image. Il désigne les bouleversements politiques de l’Europe de l’Est : fin du rôle dirigeant du parti communiste, plusieurs partis autorisés, chute du rideau de fer.\n• Piège d’examen : il ne s’agit pas du climat.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q5",
             "type": "mcq",
@@ -1834,7 +1828,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les quatre États nucléaires de la CEI",
           "stepTheme": "Les quatre États nucléaires de la CEI",
           "stepBadge": "Les quatre États nucléaires de la CEI",
-          "paragraphText": "• Après la disparition de l'URSS, les quatre États de la CEI (Communauté des États Indépendants) détenant des armements nucléaires — la Russie, l'Ukraine, le Kazakhstan et le Belarus (Biélorussie) — adhèrent en mai 1992 au traité START.\n• Les accords START (Strategic Arms Reduction Talks), signés le 31 juillet 1991 entre Bush et Gorbatchev, réduisent d'un tiers les missiles stratégiques des deux Grands.\n• Avec toutes les armes que possèdent encore les États-Unis et la Russie, héritière de l'URSS, en dépit des accords sur le désarmement, la terre n'est pas plus en sécurité de nos jours qu'à l'époque de la guerre froide.",
+          "paragraphText": "• Quand l’URSS disparaît, ses armes nucléaires se trouvent dans quatre États : la Russie, l’Ukraine, le Kazakhstan et le Belarus (Biélorussie).\n• En mai 1992, ils adhèrent au traité START, signé en 1991, qui réduit d’un tiers les missiles stratégiques.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q6",
             "type": "mcq",
@@ -1899,7 +1893,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q2",
           "type": "mcq",
-          "prompt": "En quelle année les États-Unis interviennent-ils en Somalie, selon le cours ?",
+          "prompt": "En quelle année les États-Unis interviennent-ils en Somalie ?",
           "options": [
             "En 1992",
             "En 1991",
@@ -1907,12 +1901,12 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "En 2001"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite les interventions américaines en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001."
+          "explanation": "Les États-Unis interviennent en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q3",
           "type": "fill_words",
-          "prompt": "Selon le cours, la guerre froide prend fin en ___, avec l'effondrement du bloc oriental.",
+          "prompt": "La guerre froide prend fin en ___, avec l'effondrement du bloc oriental.",
           "options": [
             "1991",
             "1989",

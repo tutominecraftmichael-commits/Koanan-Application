@@ -1513,7 +1513,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
               "Aucun système de régulation"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Conclusion de la partie sur l'intégration : action conjuguée des deux systèmes."
+            "explanation": "L’intégration est l’action conjuguée des deux systèmes, nerveux et hormonal."
           }
         },
         {
@@ -1630,7 +1630,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "Aucun système de régulation"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Conclusion de la partie sur l'intégration : action conjuguée des deux systèmes."
+          "explanation": "L’intégration est l’action conjuguée des deux systèmes, nerveux et hormonal."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q6",

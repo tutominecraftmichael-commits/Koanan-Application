@@ -8,7 +8,6 @@ import {
   ArrowRight,
   Check,
   Brain,
-  BookOpen,
 
   RefreshCw,
   Zap,
@@ -54,12 +53,10 @@ import {
   readResumeBookmark,
   getVoletChapters
 } from '../../lib/curriculum/studentProgressService';
-import type { ResumeBookmark, OralStorySpec, InteractiveLabSpec } from '../../lib/curriculum/types';
+import type { ResumeBookmark, InteractiveLabSpec } from '../../lib/curriculum/types';
 import { isLyceeGrade } from '../../lib/curriculum/types';
-import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
-import { getOralStoryForPoint, hasHeardStory, markStoryHeard } from './storyBuilder';
-import { hasExplainer, markExplainerSeen } from '../explainer/registry';
+import { hasExplainer, hasVoice, markExplainerSeen } from '../explainer/registry';
 import { PlayButton } from '../explainer/PlayButton';
 import { VideoPoster } from '../explainer/VideoPoster';
 
@@ -153,7 +150,6 @@ type LessonPhase =
   | 'time_up' // Pomodoro : temps de travail écoulé → pause, puis matière suivante
   | 'warmup' // Révision du jour : questions dues (révision espacée), de mémoire, avant la leçon
   | 'intro' // Écran d'introduction animé de la mini-leçon (Présentation, Enjeu Bac/BEPC, Objectifs)
-  | 'story' // Histoire-Géo (toutes classes) : récit oral d'abord, puis questions seules sans paragraphes
   | 'explainer' // Explication animée plein écran (voix, dessins, manipulations, questions), au premier passage
   | 'learning' // Défilement continu : Cours progressif + Test de compréhension immédiat
   | 'catchup' // Boucle de rattrapage (Rappel du cours ciblé + Question manquée) pour atteindre 100%
@@ -172,7 +168,6 @@ interface ProgressiveCourseSlice {
   konanTip?: string;
   keyRule?: string;
   visualSchema?: PointVisualSchema;
-  oralStory?: OralStorySpec;
   interactiveLab?: InteractiveLabSpec;
   stepKind?: StepKind;
 }
@@ -185,6 +180,9 @@ const STEP_KIND_LABEL: Record<StepKind, string> = {
   piege: "Piège d'examen",
   exemple: 'Exemple',
 };
+/** « Propriété / formule » seulement quand la fiche en contient une ; en histoire ou en français : « À savoir ». */
+const stepLabel = (slice: ProgressiveCourseSlice): string => (!slice.stepKind ? 'Cours'
+  : slice.stepKind === 'propriete' && !slice.formula && !/\$/.test(slice.paragraphText || '') ? 'À savoir' : STEP_KIND_LABEL[slice.stepKind]);
 
 /**
  * Composant de paragraphe pédagogique :
@@ -318,7 +316,6 @@ function buildProgressiveCourseSlice(
       // Figure dédiée à la question de cette étape en priorité, sinon celle de l'étape,
       // sinon la figure de la mini-leçon (tableau, schéma) sur la 2e carte si aucune étape n'a la sienne
       visualSchema: exercise?.courseVisualSchema ?? step.visualSchema ?? pointLevelVisual(point, stepIndex),
-      oralStory: step.oralStory,
       interactiveLab: step.interactiveLab,
     };
   }
@@ -381,7 +378,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   focusSubCategory,
   trial = false,
 }) => {
-  const isHistoireGeo = stemSubjectId === 'histoire_geo';
   // Feynman à la demande (Pro) : mini-leçons déjà expliquées à KONAN pendant cette séance
   const [explainedPointIds, setExplainedPointIds] = useState<Set<string>>(() => new Set());
   // Rappel actif : se tester de mémoire (question avant la fiche, rappel en fin de mini-leçon)
@@ -702,11 +698,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         setPhase('explainer');
         return;
       }
-      if (isHistoireGeo && !isReviewItem && bm.exerciseIndex === 0 && !hasHeardStory(userId, point.id)) {
-        setExerciseIndex(0);
-        setPhase('story');
-        return;
-      }
       setExerciseIndex(Math.min(bm.exerciseIndex, Math.max(0, total - 1)));
       setPhase('learning');
       return;
@@ -715,10 +706,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     // Mini-leçon qui a son explication animée : c'est elle, la leçon (les révisions, elles, restent des questions).
     if (point && !isReviewItem && fallbackIndex === 0 && hasExplainer(point.id)) {
       setPhase('explainer');
-      return;
-    }
-    if (isHistoireGeo && point && !isReviewItem && !hasHeardStory(userId, point.id)) {
-      setPhase('story');
       return;
     }
     setPhase('learning');
@@ -875,8 +862,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    */
   const retrievalMode = phase === 'warmup'
     || (isActiveRecall && (phase === 'catchup' || Boolean(currentItem?.isReview)));
-  // Histoire-Géo (toutes classes) : fini les paragraphes de cours classiques ; l'histoire est racontée avant, puis questions seules.
-  const showCourseCard = isHistoireGeo ? false : (!retrievalMode || (isAnswerChecked && !isAnswerCorrect));
+  // Histoire-Géo comme les autres cours (fondateur, 2026-12-30) : un petit résumé en haut, puis la question ; plus de récit.
+  const showCourseCard = !retrievalMode || (isAnswerChecked && !isAnswerCorrect);
 
   // Petits messages selon le comportement de l'élève pendant les questions
   const questionPhase = phase === 'learning' || phase === 'catchup' || phase === 'warmup';
@@ -1270,7 +1257,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // =========================================================================
   // POMODORO : chrono de VRAI travail, fin de séance, pause
   // =========================================================================
-  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'story' || phase === 'explainer' || phase === 'learning' || phase === 'catchup' || phase === 'point_celebration' || phase === 'chapter_transition' || phase === 'feynman';
+  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'explainer' || phase === 'learning' || phase === 'catchup' || phase === 'point_celebration' || phase === 'chapter_transition' || phase === 'feynman';
   const { isIdle: coachIdle } = coach;
   useEffect(() => {
     if (!workLimitSec || !timedPhase || !timerStarted || overtime || shortBreakEndsAt !== null) return;
@@ -2165,11 +2152,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
       })();
     };
+    const isHistoryGeo = currentPoint.id.includes('_hg_');
     const objectives = [
-      `Comprendre le contexte réel et la définition simple de : ${currentPoint.title}`,
+      isHistoryGeo ? `Comprendre : ${currentPoint.title}` : `Comprendre le contexte réel et la définition simple de : ${currentPoint.title}`,
       currentPoint.formulas && currentPoint.formulas.length > 0
         ? `Manipuler la formule clé : ${currentPoint.formulas[0].name}`
-        : `Identifier les principes d’application et la démarche rigoureuse`,
+        : isHistoryGeo ? 'Retenir les dates, les noms et les faits importants' : 'Savoir l’expliquer avec tes propres mots',
       // Jamais la règle elle-même ici (fondateur 2026-12-29) : l'élève doit d'abord chercher
       `Éviter les erreurs classiques et pièges fréquents signalés aux examens`,
       isVideo
@@ -2189,7 +2177,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         {currentItem.isReview
           ? 'Petit défi : réponds de mémoire. La fiche revient si tu te trompes.'
           : isVideo
-            ? 'Une explication animée, avec la voix, et des questions au fil de l’histoire. Mets le son !'
+            ? hasVoice(currentPoint.id)
+              ? 'Une explication animée, avec la voix, et des questions au fil de l’histoire. Mets le son !'
+              : 'Regarde ce qui s’est passé, puis réponds aux questions au fil de l’histoire.'
             : activeItemIndex === 0
               ? 'Étape par étape : tu lis la fiche, puis tu réponds à la question. En cas d’erreur, tu as une deuxième chance à la fin.'
               : 'On continue sur ta lancée : une fiche, une question.'}
@@ -2361,43 +2351,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     );
   }
 
-  if (phase === 'story') {
-    const storySpec = getOralStoryForPoint(currentPoint, currentItem.chapterTitle);
-    return (
-      <div className="max-w-3xl mx-auto py-4 sm:py-6 px-3 sm:px-6 space-y-4">
-        <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
-        {kickPrompt}
-        {pomodoroBreakOverlay}
-        {quitConfirm}
-        <header className="flex items-center gap-3 pb-3 border-b border-slate-200 dark:border-slate-800">
-          {quitButton}
-          <div className="min-w-0 flex-1">
-            <p className="text-[12px] text-slate-600 dark:text-slate-400 break-words">
-              {subjectCrumb(subjectTitle, subCategoryLabel)} · {chapterCrumb(currentItem.chapterOrder, currentItem.chapterTitle)}
-            </p>
-            <p className="mt-0.5 text-[15px] font-semibold text-slate-900 dark:text-white break-words">
-              Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter} : <MathRenderer text={currentPoint.title} />
-            </p>
-          </div>
-          {pomodoroPill}
-        </header>
-        <OralStoryCard
-          key={`story-${currentPoint.id}`}
-          story={storySpec}
-          finishLabel="J’ai lu le récit · Passer aux questions"
-          onFinishStory={() => {
-            markStoryHeard(userId, currentPoint.id);
-            setPhase('learning');
-          }}
-        />
-      </div>
-    );
-  }
-
   // Ordinateur et téléphone couché (fondateur 2026-12-28) : deux colonnes. Avec la fiche : la fiche à gauche, la
-  // question et ses réponses à droite. Sans fiche (de mémoire, Histoire-Géo) : la question à gauche, les réponses à
-  // droite ; la fiche qui revient après une erreur se met alors sous la question, rien ne change de place.
-  const sideBySide = retrievalMode || isHistoireGeo;
+  // question et ses réponses à droite. Sans fiche (de mémoire) : la question à gauche, les réponses à droite ; la fiche
+  // qui revient après une erreur se met alors sous la question, rien ne change de place.
+  const sideBySide = retrievalMode;
 
   return (
     <div className={`max-w-2xl mx-auto py-3 sm:py-6 px-4 sm:px-6 space-y-4 flat:space-y-2 flat:py-2 flat:pl-[max(3.2rem,calc(env(safe-area-inset-left)+2.2rem))] flat:pr-[max(1rem,env(safe-area-inset-right))] ${questionPhase ? 'duo:max-w-6xl' : 'flat:max-w-none'}`}>
@@ -2475,23 +2432,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             </div>
           ))}
 
-          {/* Histoire-Géo : bouton discret pour réécouter l'histoire à tout moment (zéro paragraphe de cours classique) */}
-          {isHistoireGeo && (phase === 'learning' || phase === 'catchup') && (
-            <div className="flex justify-end">
-              <button
-                type="button"
-                onClick={() => {
-                  try { soundFX.playClick(); } catch {}
-                  setPhase('story');
-                }}
-                className="inline-flex items-center gap-1.5 min-h-[40px] px-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 text-[13px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
-              >
-                <BookOpen className="w-4 h-4" aria-hidden="true" />
-                <span>Relire le récit</span>
-              </button>
-            </div>
-          )}
-
           </div>
 
           <div className={`space-y-4 empty:hidden duo:col-start-1 ${sideBySide ? 'duo:row-start-3' : 'duo:row-start-2'}`}>
@@ -2501,7 +2441,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {activeCourseSlice.stepTitle ? (
               <PaperTitle
                 kind={activeCourseSlice.stepKind}
-                tag={retrievalMode ? 'Rappel du cours' : activeCourseSlice.stepKind ? STEP_KIND_LABEL[activeCourseSlice.stepKind] : 'Cours'}
+                tag={retrievalMode ? 'Rappel du cours' : stepLabel(activeCourseSlice)}
                 title={activeCourseSlice.stepTitle}
               />
             ) : (

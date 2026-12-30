@@ -620,7 +620,7 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "stepTitle": "1689 ou 1690 ?",
           "stepTheme": "1689 ou 1690 ?",
           "stepBadge": "1689 ou 1690 ?",
-          "paragraphText": "Le PDF parle d'une « déclaration des droits de 1690 (John Locke) ».\nPrécision : la Déclaration des droits (Bill of Rights) date de 1689 ; c'est le Traité du gouvernement civil de John Locke qui paraît en 1690.\nPour Locke, la souveraineté appartient au peuple, pas au roi.",
+          "paragraphText": "En 1689, l'Angleterre adopte la Déclaration des droits (Bill of Rights).\nEn 1690, John Locke publie le Traité du gouvernement civil.\nPour Locke, la souveraineté appartient au peuple, pas au roi.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_q2",
             "type": "fill_words",

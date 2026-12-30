@@ -85,7 +85,7 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "stepTitle": "27 membres depuis quand ?",
           "stepTheme": "27 membres depuis quand ?",
           "stepBadge": "27 membres depuis quand ?",
-          "paragraphText": "Le PDF écrit « 27 États membres depuis décembre 2019 ».\nEn réalité, le Royaume-Uni est sorti de l'UE le 31 janvier 2020 (Brexit).\nL'UE compte donc 27 membres depuis le 1er février 2020.",
+          "paragraphText": "L'Union européenne a longtemps compté 28 pays.\nLe Royaume-Uni en est sorti le 31 janvier 2020 : c'est le Brexit.\nL'UE compte donc 27 membres depuis le 1er février 2020.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_q3",
             "type": "true_false",
@@ -407,7 +407,7 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "stepTitle": "Des ressources minières et énergétiques",
           "stepTheme": "Des ressources minières et énergétiques",
           "stepBadge": "Des ressources minières et énergétiques",
-          "paragraphText": "• Minerais : or, diamant, bauxite, uranium, fer, manganèse, phosphate (environ 21 % des réserves mondiales selon le PDF).\n• Pétrole : environ 10 % de la production mondiale, surtout au Nigeria.\n• Gaz naturel, notamment au Nigeria.",
+          "paragraphText": "• Minerais : or, diamant, bauxite, uranium, fer, manganèse, phosphate (environ 21 % des réserves mondiales).\n• Pétrole : environ 10 % de la production mondiale, surtout au Nigeria.\n• Gaz naturel, notamment au Nigeria.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_q5",
             "type": "mcq",
@@ -987,7 +987,7 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "stepTitle": "La BEI n'est pas née à Yaoundé",
           "stepTheme": "La BEI n'est pas née à Yaoundé",
           "stepBadge": "La BEI n'est pas née à Yaoundé",
-          "paragraphText": "Le PDF écrit que Yaoundé I « crée la BEI » (Banque européenne d'investissement).\nEn réalité, la BEI a été créée en 1958 par le traité de Rome.\nYaoundé I a étendu ses prêts aux pays associés.",
+          "paragraphText": "La BEI (Banque européenne d'investissement) a été créée en 1958 par le traité de Rome.\nYaoundé I a étendu ses prêts aux pays associés.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_q3",
             "type": "mcq",
@@ -1638,10 +1638,10 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "Erreur dans un exercice du PDF",
-          "stepTheme": "Erreur dans un exercice du PDF",
-          "stepBadge": "Erreur dans un exercice du PDF",
-          "paragraphText": "Un exercice du PDF écrit que le traité de Rome a été signé « le 25 mars 1975 ».\nLa bonne date est le 25 mars 1957 : c'est lui qui crée la CEE et ouvre la coopération avec les pays associés.\n1975 est l'année de Lomé I et de la création du groupe ACP.",
+          "stepTitle": "Traité de Rome : la bonne date",
+          "stepTheme": "Traité de Rome : la bonne date",
+          "stepBadge": "Traité de Rome : la bonne date",
+          "paragraphText": "Le traité de Rome est signé le 25 mars 1957 : c'est lui qui crée la CEE et ouvre la coopération avec les pays associés.\nNe confonds pas avec 1975, l'année de Lomé I et de la création du groupe ACP.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_q6",
             "type": "fill_words",

@@ -758,7 +758,7 @@ export function sanitizeFormulaForKatex(raw: string): string {
   s = s.replace(/(?<!\\frac\{)\\Delta\s*([a-zA-Z])\s*\/\s*\\Delta\s*([a-zA-Z])/g, '\\frac{\\Delta $1}{\\Delta $2}');
   s = s.replace(/(?<!\\frac\{)\bd\s*([a-zA-Z])\s*\/\s*dt/g, '\\frac{d$1}{dt}');
   s = s.replace(/(?<!\\frac\{)\b1\s*\/\s*V\b/g, '\\frac{1}{V}');
-  s = s.replace(/(?<!t_\{)(?<!\\frac\{)\b1\s*\/\s*2\b/g, '\\frac{1}{2}');
+  s = s.replace(/(?<!t_\{)(?<!\\frac\{)(?<!\}\{)\b1\s*\/\s*2\b/g, '\\frac{1}{2}');
 
   // 10.3 Grandeurs cinétiques sur nombre : x_max / 2, [A]_0 / 2, etc.
   s = s.replace(/(?<!\\frac\{)x_max\s*\/\s*2/g, '\\frac{x_{\\max}}{2}');
@@ -767,14 +767,15 @@ export function sanitizeFormulaForKatex(raw: string): string {
 
   // 10.4 Quotients de variables simples : n / V, m / V, m / M, V / V_m, etc.
   // Un « terme » = lettres/chiffres suivis d'indices ou d'exposants bien formés (a, n_A, 10^{-14}, a^{n})
-  // (jamais à l'intérieur d'un \text{…} : « m/s », « Appuyer / Confirmer » restent du texte)
+  // (jamais à l'intérieur d'un \text{…} : « m/s », « Appuyer / Confirmer » restent du texte ;
+  // ni dans P(A/B) : la barre y veut dire « sachant », ce n'est pas une division)
   s = s
     .split(/(\\text\{(?:[^{}]|\{[^{}]*\})*\})/)
     .map((part, idx) =>
       idx % 2 === 1
         ? part
         : part.replace(
-            /(?<![\\a-zA-Z0-9_{}^])([a-zA-Z0-9]+(?:[_^](?:\{[^{}]*\}|[a-zA-Z0-9]))*)\s*\/\s*([a-zA-Z0-9]+(?:[_^](?:\{[^{}]*\}|[a-zA-Z0-9]))*)(?![a-zA-Z0-9_{^])/g,
+            /(?<![\\a-zA-Z0-9_{}^])(?<![Pp]\()([a-zA-Z0-9]+(?:[_^](?:\{[^{}]*\}|[a-zA-Z0-9]))*)\s*\/\s*([a-zA-Z0-9]+(?:[_^](?:\{[^{}]*\}|[a-zA-Z0-9]))*)(?![a-zA-Z0-9_{^])/g,
             '\\frac{$1}{$2}',
           ),
     )
@@ -1231,8 +1232,8 @@ export const VisualSchemaRenderer: React.FC<VisualSchemaProps> = ({ schema, clas
     <div className={`p-4 rounded-2xl bg-white dark:bg-slate-900 border-2 border-indigo-200/80 dark:border-indigo-500/30 shadow-xs space-y-2.5 my-3 ${className}`}>
       {schema.title && (
         <div className="flex items-center justify-between text-xs font-black uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
-          <span>{isScene ? 'Illustration' : 'Figure / Support Visuel'} : <MathRenderer text={schema.title} /></span>
-          <span className="text-[10px] px-2 py-0.5 rounded-md bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
+          <span className="min-w-0"><MathRenderer text={schema.title} /></span>
+          <span className="ml-2 shrink-0 text-[10px] px-2 py-0.5 rounded-md bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
             {isScene
               ? 'Dessin'
               : schema.type === 'geometry_svg'

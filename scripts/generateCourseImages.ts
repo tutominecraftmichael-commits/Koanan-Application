@@ -168,8 +168,6 @@ for (const raw of getAuthoredChaptersRaw() as any[]) {
     if (n >= PER_CHAPTER) break;
     n++;
     if (done.has(`${ch.id}/${point.id}`) && args.redo !== 'true') { console.log(` · ${point.title} : déjà illustrée`); continue; }
-    const hasStudioStory = point.structuredSteps?.some((s: any) => s.oralStory?.beats?.some((bt: any) => Boolean(bt.imageSrc)));
-    if (hasStudioStory && args.redo !== 'true') { console.log(` · ${point.title} : récit studio déjà illustré`); continue; }
     const steps = point.structuredSteps?.length ? point.structuredSteps : (point.exercises || []).map((e: any) => ({ exercise: e, paragraphText: point.conceptExplanation, stepTitle: point.title }));
     const isHg = ch.subjectId === 'histoire_geo';
     const step = isHg

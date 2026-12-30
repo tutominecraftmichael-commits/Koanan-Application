@@ -1372,30 +1372,6 @@ export interface PointWorkedExample {
 /** Nature pédagogique d'une étape : donne la couleur de la carte de cours (code couleur Konan). */
 export type StepKind = 'definition' | 'propriete' | 'methode' | 'piege' | 'exemple';
 
-export type OralStorySceneKey = 'village_chief' | 'colonial_treaty' | 'indirect_council';
-
-export interface OralStoryBeat {
-  id: string;
-  sceneKey: OralStorySceneKey;
-  heading: string;
-  narration: string;
-  caption: string;
-  /** Illustration dédiée de qualité studio (sans texte dans l'image). */
-  imageSrc?: string;
-  imageAlt?: string;
-  /** Sans image : la scène dessinée ou le schéma de l'étape, montré pendant le récit (2026-12-10). */
-  visualSchema?: PointVisualSchema;
-  /** Fichier audio dédié optionnel (prioritaire sur la synthèse serveur/navigateur). */
-  audioSrc?: string;
-}
-
-export interface OralStorySpec {
-  title: string;
-  era?: string;
-  beats: OralStoryBeat[];
-  konanPrompt: string;
-}
-
 export interface InteractiveLabSpec {
   labKind: 'acid_base_titration';
   title: string;
@@ -1419,7 +1395,6 @@ export interface StructuredLessonStep {
   keyRule?: string;
   konanTip?: string;
   visualSchema?: PointVisualSchema;
-  oralStory?: OralStorySpec;
   interactiveLab?: InteractiveLabSpec;
   /** Question posée avant de montrer la fiche (l'élève essaie d'abord). */
   tryFirst?: StepTryFirst;

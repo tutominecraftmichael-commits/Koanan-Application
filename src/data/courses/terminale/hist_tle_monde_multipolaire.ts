@@ -72,7 +72,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "milliers"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne un budget du Pentagone de 740 milliards de dollars en 2021."
+            "explanation": "On retient un budget du Pentagone de 740 milliards de dollars en 2021."
           }
         },
         {
@@ -93,7 +93,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "rouble"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne la suprématie du dollar dans l'économie mondiale."
+            "explanation": "On retient la suprématie du dollar dans l'économie mondiale."
           }
         },
         {
@@ -106,7 +106,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q4",
             "type": "mcq",
-            "prompt": "Que propage la culture américaine, selon le cours ?",
+            "prompt": "Que propage la culture américaine ?",
             "options": [
               "L'American way of life (Hollywood, Coca-Cola, McDonald's)",
               "Le modèle soviétique",
@@ -114,7 +114,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "Le panafricanisme"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite Hollywood, l'American way of life, Coca-Cola, McDonald's et Pepsi Cola comme vecteurs de la puissance culturelle américaine."
+            "explanation": "On peut citer Hollywood, l'American way of life, Coca-Cola, McDonald's et Pepsi Cola comme vecteurs de la puissance culturelle américaine."
           }
         },
         {
@@ -144,7 +144,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "stepTitle": "Classer les caractéristiques de l'hyperpuissance",
           "stepTheme": "Classer les caractéristiques de l'hyperpuissance",
           "stepBadge": "Classer les caractéristiques de l'hyperpuissance",
-          "paragraphText": "• Puissance économique : la suprématie du dollar dans l'économie mondiale, la puissance des places boursières (Wall Street), la domination des firmes multinationales du monde numérique.\n• Puissance militaire : l'armée la mieux équipée au monde, le budget du Pentagone (740 milliards de dollars en 2021), la présence militaire, maritime et terrestre mondiale.\n• Puissance politique : la suprématie dans la diplomatie internationale, la conduite et l'orientation de la politique internationale selon leurs intérêts, le siège de membre permanent du Conseil de sécurité de l'ONU.",
+          "paragraphText": "• Puissance économique : le dollar, la bourse de Wall Street, les géants du numérique.\n• Puissance militaire : l’armée la mieux équipée et le budget du Pentagone (740 milliards de dollars en 2021).\n• Puissance politique : le siège permanent au Conseil de sécurité de l’ONU.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q6",
             "type": "mcq",
@@ -214,7 +214,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "milliers"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne un budget du Pentagone de 740 milliards de dollars en 2021."
+          "explanation": "On retient un budget du Pentagone de 740 milliards de dollars en 2021."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q3",
@@ -227,12 +227,12 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "rouble"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne la suprématie du dollar dans l'économie mondiale."
+          "explanation": "On retient la suprématie du dollar dans l'économie mondiale."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q4",
           "type": "mcq",
-          "prompt": "Que propage la culture américaine, selon le cours ?",
+          "prompt": "Que propage la culture américaine ?",
           "options": [
             "L'American way of life (Hollywood, Coca-Cola, McDonald's)",
             "Le modèle soviétique",
@@ -240,7 +240,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "Le panafricanisme"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite Hollywood, l'American way of life, Coca-Cola, McDonald's et Pepsi Cola comme vecteurs de la puissance culturelle américaine."
+          "explanation": "On peut citer Hollywood, l'American way of life, Coca-Cola, McDonald's et Pepsi Cola comme vecteurs de la puissance culturelle américaine."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q5",
@@ -333,7 +333,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "Les États-Unis ont renoncé à leur puissance militaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours définit le rôle de gendarme du monde : les États-Unis règlent les problèmes du monde en s'appuyant sur leur hyperpuissance."
+            "explanation": "On définit le rôle de gendarme du monde : les États-Unis règlent les problèmes du monde en s'appuyant sur leur hyperpuissance."
           }
         },
         {
@@ -436,7 +436,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "africains"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours indique que le sentiment anti-américain grandit surtout dans les États arabes du Proche et du Moyen-Orient."
+            "explanation": "Le sentiment anti-américain grandit surtout dans les États arabes du Proche et du Moyen-Orient."
           }
         },
         {
@@ -484,7 +484,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "Les États-Unis ont renoncé à leur puissance militaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours définit le rôle de gendarme du monde : les États-Unis règlent les problèmes du monde en s'appuyant sur leur hyperpuissance."
+          "explanation": "On définit le rôle de gendarme du monde : les États-Unis règlent les problèmes du monde en s'appuyant sur leur hyperpuissance."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q2",
@@ -547,7 +547,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "africains"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours indique que le sentiment anti-américain grandit surtout dans les États arabes du Proche et du Moyen-Orient."
+          "explanation": "Le sentiment anti-américain grandit surtout dans les États arabes du Proche et du Moyen-Orient."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_relier",
@@ -601,7 +601,6 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "stepTheme": "Les attentats du 11 septembre 2001",
           "stepBadge": "Les attentats du 11 septembre 2001",
           "paragraphText": "• Les attentats du 11 septembre 2001 sont menés par Oussama Ben Laden et Al-Qaïda.\n• Deux avions détournés frappent le World Trade Center, faisant plus de 3 000 morts ; un avion frappe le Pentagone ; un quatrième avion s'écrase dans une forêt de Pennsylvanie.\n• Ces attentats marquent le début de l'affaiblissement du leadership américain.",
-          "konanTip": "Le cours écrit « le 11 septembre 2011 » dans un exercice : coquille, la date retenue ici est le 11 septembre 2001.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q1",
             "type": "fill_words",
@@ -622,11 +621,11 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "stepTitle": "La riposte américaine",
           "stepTheme": "La riposte américaine",
           "stepBadge": "La riposte américaine",
-          "paragraphText": "• En représailles, les États-Unis redéfinissent leur politique internationale : nation-building, lutte contre « l'Axe du Mal » et guerre contre le terrorisme international.\n• Ils interviennent militairement et massivement en 2001 contre le régime taliban en Afghanistan, sans approbation de l'ONU.\n• Ils lancent une « croisade » pour répandre la démocratie contre les « États voyous » (Rogue States) formant « l'axe du mal » : l'Iran, l'Irak, la Syrie et la Corée du Nord, soupçonnés de soutenir le terrorisme international.",
+          "paragraphText": "• En 2001, les États-Unis attaquent le régime taliban en Afghanistan : c’est la guerre contre le terrorisme.\n• Ils appellent « axe du mal » les États accusés de soutenir le terrorisme : l’Iran, l’Irak, la Syrie et la Corée du Nord.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q2",
             "type": "mcq",
-            "prompt": "Quels pays forment « l'axe du mal », selon le cours ?",
+            "prompt": "Quels pays forment « l'axe du mal » ?",
             "options": [
               "L'Iran, l'Irak, la Syrie et la Corée du Nord",
               "La Russie, la Chine et l'Inde",
@@ -634,7 +633,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "La France, l'Allemagne et le Royaume-Uni"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite l'Iran, l'Irak, la Syrie et la Corée du Nord comme les « États voyous » formant « l'axe du mal »."
+            "explanation": "Les États-Unis accusent l'Iran, l'Irak, la Syrie et la Corée du Nord de soutenir le terrorisme : ils les appellent « l'axe du mal »."
           }
         },
         {
@@ -676,7 +675,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "Libye"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite l'enlisement des guerres en Afghanistan et en Irak parmi les signes de l'affaiblissement du leadership américain après 2001."
+            "explanation": "On peut citer l'enlisement des guerres en Afghanistan et en Irak parmi les signes de l'affaiblissement du leadership américain après 2001."
           }
         },
         {
@@ -716,7 +715,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "Un concept qui décrit la division de Berlin en quatre zones d'occupation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre définit le monde multipolaire comme une situation où plusieurs centres de pouvoirs influent et se concurrencent dans les relations internationales."
+            "explanation": "On définit le monde multipolaire comme une situation où plusieurs centres de pouvoirs influent et se concurrencent dans les relations internationales."
           }
         },
         {
@@ -769,7 +768,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q2",
           "type": "mcq",
-          "prompt": "Quels pays forment « l'axe du mal », selon le cours ?",
+          "prompt": "Quels pays forment « l'axe du mal » ?",
           "options": [
             "L'Iran, l'Irak, la Syrie et la Corée du Nord",
             "La Russie, la Chine et l'Inde",
@@ -777,7 +776,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "La France, l'Allemagne et le Royaume-Uni"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite l'Iran, l'Irak, la Syrie et la Corée du Nord comme les « États voyous » formant « l'axe du mal »."
+          "explanation": "Les États-Unis accusent l'Iran, l'Irak, la Syrie et la Corée du Nord de soutenir le terrorisme : ils les appellent « l'axe du mal »."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q3",
@@ -803,7 +802,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "Libye"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite l'enlisement des guerres en Afghanistan et en Irak parmi les signes de l'affaiblissement du leadership américain après 2001."
+          "explanation": "On peut citer l'enlisement des guerres en Afghanistan et en Irak parmi les signes de l'affaiblissement du leadership américain après 2001."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q5",
@@ -827,7 +826,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "Un concept qui décrit la division de Berlin en quatre zones d'occupation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre définit le monde multipolaire comme une situation où plusieurs centres de pouvoirs influent et se concurrencent dans les relations internationales."
+          "explanation": "On définit le monde multipolaire comme une situation où plusieurs centres de pouvoirs influent et se concurrencent dans les relations internationales."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_relier",
@@ -886,7 +885,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q1",
             "type": "mcq",
-            "prompt": "Combien d'États compte l'Union européenne, selon le cours ?",
+            "prompt": "Combien d'États compte l'Union européenne ?",
             "options": [
               "27 États (le Royaume-Uni en est sorti en 2020)",
               "28 États, Royaume-Uni compris",
@@ -894,7 +893,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "6 États fondateurs"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne 27 États pour l'Union européenne, le Royaume-Uni en étant sorti en 2020."
+            "explanation": "On retient 27 États pour l'Union européenne, le Royaume-Uni en étant sorti en 2020."
           }
         },
         {
@@ -957,7 +956,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "2006"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne le Mercosur créé en 1991 (l'Union européenne est de 1992, l'ASEAN Plus Trois de 1997, les BRICS de 2006)."
+            "explanation": "On retient le Mercosur créé en 1991 (l'Union européenne est de 1992, l'ASEAN Plus Trois de 1997, les BRICS de 2006)."
           }
         },
         {
@@ -985,7 +984,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "stepTitle": "Les pôles d'influence depuis 2001",
           "stepTheme": "Les pôles d'influence depuis 2001",
           "stepBadge": "Les pôles d'influence depuis 2001",
-          "paragraphText": "• L'Union européenne, un regroupement de 27 pays.\n• La Triade : les États-Unis, l'Union européenne et le Japon.\n• Les dragons d'Asie : la Corée du Sud, Taïwan, Singapour et Hong Kong.\n• Les tigres d'Asie : la Thaïlande, la Malaisie, l'Indonésie, le Vietnam et les Philippines.\n• Les puissances du Moyen-Orient : la Turquie, l'Iran, l'Arabie Saoudite et Israël.\n• Les BRICS, créés en 2006, regroupent le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud.",
+          "paragraphText": "• Dragons d’Asie : la Corée du Sud, Taïwan, Singapour et Hong Kong.\n• Tigres d’Asie : la Thaïlande, la Malaisie, l’Indonésie, le Vietnam et les Philippines.\n• BRICS : le Brésil, la Russie, l’Inde, la Chine et l’Afrique du Sud.\n• Triade : les États-Unis, l’Union européenne et le Japon.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q6",
             "type": "mcq",
@@ -1037,7 +1036,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q1",
           "type": "mcq",
-          "prompt": "Combien d'États compte l'Union européenne, selon le cours ?",
+          "prompt": "Combien d'États compte l'Union européenne ?",
           "options": [
             "27 États (le Royaume-Uni en est sorti en 2020)",
             "28 États, Royaume-Uni compris",
@@ -1045,7 +1044,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "6 États fondateurs"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne 27 États pour l'Union européenne, le Royaume-Uni en étant sorti en 2020."
+          "explanation": "On retient 27 États pour l'Union européenne, le Royaume-Uni en étant sorti en 2020."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q2",
@@ -1084,7 +1083,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "2006"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne le Mercosur créé en 1991 (l'Union européenne est de 1992, l'ASEAN Plus Trois de 1997, les BRICS de 2006)."
+          "explanation": "On retient le Mercosur créé en 1991 (l'Union européenne est de 1992, l'ASEAN Plus Trois de 1997, les BRICS de 2006)."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q5",
@@ -1205,7 +1204,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q3",
             "type": "mcq",
-            "prompt": "Comment la Chine montre-t-elle sa puissance, selon le cours ?",
+            "prompt": "Comment la Chine montre-t-elle sa puissance ?",
             "options": [
               "Par le contrôle stratégique des mers proches et des nouveaux marchés, notamment en Afrique",
               "Par des interventions militaires à l'étranger",
@@ -1276,7 +1275,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "Corée du Sud"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne la Chine et la Russie comme les deux principaux rivaux des États-Unis dans le monde multipolaire."
+            "explanation": "On retient la Chine et la Russie comme les deux principaux rivaux des États-Unis dans le monde multipolaire."
           }
         },
         {
@@ -1340,7 +1339,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q3",
           "type": "mcq",
-          "prompt": "Comment la Chine montre-t-elle sa puissance, selon le cours ?",
+          "prompt": "Comment la Chine montre-t-elle sa puissance ?",
           "options": [
             "Par le contrôle stratégique des mers proches et des nouveaux marchés, notamment en Afrique",
             "Par des interventions militaires à l'étranger",
@@ -1387,7 +1386,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "Corée du Sud"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne la Chine et la Russie comme les deux principaux rivaux des États-Unis dans le monde multipolaire."
+          "explanation": "On retient la Chine et la Russie comme les deux principaux rivaux des États-Unis dans le monde multipolaire."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_relier",
@@ -1444,7 +1443,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q1",
             "type": "mcq",
-            "prompt": "Qu'est-ce qui fait de l'Inde une puissance émergente, selon le cours ?",
+            "prompt": "Qu'est-ce qui fait de l'Inde une puissance émergente ?",
             "options": [
               "Sa taille démographique, son dynamisme économique et technologique et ses investissements militaires et spatiaux",
               "Ses réserves de pétrole",
@@ -1452,7 +1451,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "Sa monnaie, la roupie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite la taille démographique, le dynamisme économique et technologique et les investissements militaires et spatiaux croissants de l'Inde."
+            "explanation": "On peut citer la taille démographique, le dynamisme économique et technologique et les investissements militaires et spatiaux croissants de l'Inde."
           }
         },
         {
@@ -1482,11 +1481,11 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "stepTitle": "Les puissances du Moyen-Orient",
           "stepTheme": "Les puissances du Moyen-Orient",
           "stepBadge": "Les puissances du Moyen-Orient",
-          "paragraphText": "• Les puissances émergentes du Moyen-Orient sont Israël, l'Iran, la Turquie et l'Arabie Saoudite.\n• Leurs oppositions religieuses structurent la région : Israël (judaïsme et christianisme), la Palestine (islamisme), l'Iran (islam chiite), l'Arabie Saoudite (islam sunnite).\n• La montée du fondamentalisme religieux et les enjeux territoriaux, sécuritaires et pétroliers font du Moyen-Orient la région la plus instable et la « poudrière de la planète ».",
+          "paragraphText": "• Quatre puissances émergent au Moyen-Orient : Israël, l’Iran, la Turquie et l’Arabie Saoudite.\n• Religion, territoires et pétrole les opposent.\n• C’est la région la plus instable du monde : on l’appelle la « poudrière de la planète ».",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q3",
             "type": "fill_words",
-            "prompt": "Parmi les puissances émergentes du Moyen-Orient, le cours cite Israël, l'Iran, l'Arabie Saoudite et la ___.",
+            "prompt": "Quatre puissances émergent au Moyen-Orient : Israël, l'Iran, l'Arabie Saoudite et la ___.",
             "options": [
               "Turquie",
               "Syrie",
@@ -1494,7 +1493,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "Jordanie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite Israël, l'Iran, la Turquie et l'Arabie Saoudite comme puissances émergentes du Moyen-Orient."
+            "explanation": "Israël, l'Iran, la Turquie et l'Arabie Saoudite sont les puissances émergentes du Moyen-Orient."
           }
         },
         {
@@ -1522,7 +1521,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "stepTitle": "Les forces et les faiblesses des pôles",
           "stepTheme": "Les forces et les faiblesses des pôles",
           "stepBadge": "Les forces et les faiblesses des pôles",
-          "paragraphText": "• L'Union européenne est la première puissance commerciale du monde et les États-Unis sont la première puissance militaire du monde : ces deux affirmations sont justes.\n• Les hydrocarbures constituent une force géopolitique et économique pour les pétrodollars : cette affirmation est juste.\n• En revanche, « Les BRICS ont les mêmes niveaux de développement » est faux : les BRICS ont des niveaux de développement différents.\n• De même, « L'immensité des ressources naturelles constitue un handicap pour les BRICS » est faux : c'est une force, pas un handicap.",
+          "paragraphText": "• L’Union européenne est la première puissance commerciale, les États-Unis la première puissance militaire.\n• Les pays du pétrole tirent leur force des hydrocarbures.\n• Les BRICS sont riches en ressources naturelles, mais leurs niveaux de développement sont différents.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q5",
             "type": "mcq",
@@ -1595,7 +1594,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q1",
           "type": "mcq",
-          "prompt": "Qu'est-ce qui fait de l'Inde une puissance émergente, selon le cours ?",
+          "prompt": "Qu'est-ce qui fait de l'Inde une puissance émergente ?",
           "options": [
             "Sa taille démographique, son dynamisme économique et technologique et ses investissements militaires et spatiaux",
             "Ses réserves de pétrole",
@@ -1603,7 +1602,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "Sa monnaie, la roupie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite la taille démographique, le dynamisme économique et technologique et les investissements militaires et spatiaux croissants de l'Inde."
+          "explanation": "On peut citer la taille démographique, le dynamisme économique et technologique et les investissements militaires et spatiaux croissants de l'Inde."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q2",
@@ -1621,7 +1620,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q3",
           "type": "fill_words",
-          "prompt": "Parmi les puissances émergentes du Moyen-Orient, le cours cite Israël, l'Iran, l'Arabie Saoudite et la ___.",
+          "prompt": "Quatre puissances émergent au Moyen-Orient : Israël, l'Iran, l'Arabie Saoudite et la ___.",
           "options": [
             "Turquie",
             "Syrie",
@@ -1629,7 +1628,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "Jordanie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite Israël, l'Iran, la Turquie et l'Arabie Saoudite comme puissances émergentes du Moyen-Orient."
+          "explanation": "Israël, l'Iran, la Turquie et l'Arabie Saoudite sont les puissances émergentes du Moyen-Orient."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q4",

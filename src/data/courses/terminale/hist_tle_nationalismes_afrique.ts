@@ -55,7 +55,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
               "La création des empires coloniaux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours définit les mouvements nationalistes comme la manifestation de la prise de conscience des peuples colonisés contre la domination des puissances impérialistes européennes."
+            "explanation": "On définit les mouvements nationalistes comme la manifestation de la prise de conscience des peuples colonisés contre la domination des puissances impérialistes européennes."
           }
         },
         {
@@ -118,7 +118,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
               "L'absence de partis politiques"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre cite le travail forcé et le portage parmi les origines du nationalisme africain, avec la lutte pour une condition de vie meilleure et la prise de conscience du mépris des valeurs africaines."
+            "explanation": "On peut citer le travail forcé et le portage parmi les origines du nationalisme africain, avec la lutte pour une condition de vie meilleure et la prise de conscience du mépris des valeurs africaines."
           }
         },
         {
@@ -158,7 +158,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
               "mission"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre indique que le nationalisme africain est animé par les intellectuels de la diaspora avant le second conflit mondial."
+            "explanation": "Le nationalisme africain est animé par les intellectuels de la diaspora avant le second conflit mondial."
           }
         },
         {
@@ -206,7 +206,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "La création des empires coloniaux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours définit les mouvements nationalistes comme la manifestation de la prise de conscience des peuples colonisés contre la domination des puissances impérialistes européennes."
+          "explanation": "On définit les mouvements nationalistes comme la manifestation de la prise de conscience des peuples colonisés contre la domination des puissances impérialistes européennes."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_q2",
@@ -245,7 +245,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "L'absence de partis politiques"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre cite le travail forcé et le portage parmi les origines du nationalisme africain, avec la lutte pour une condition de vie meilleure et la prise de conscience du mépris des valeurs africaines."
+          "explanation": "On peut citer le travail forcé et le portage parmi les origines du nationalisme africain, avec la lutte pour une condition de vie meilleure et la prise de conscience du mépris des valeurs africaines."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_q5",
@@ -269,7 +269,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "mission"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre indique que le nationalisme africain est animé par les intellectuels de la diaspora avant le second conflit mondial."
+          "explanation": "Le nationalisme africain est animé par les intellectuels de la diaspora avant le second conflit mondial."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_relier",
@@ -328,7 +328,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q1",
             "type": "mcq",
-            "prompt": "Pourquoi les États-Unis sont-ils anticolonialistes, selon le cours ?",
+            "prompt": "Pourquoi les États-Unis sont-ils anticolonialistes ?",
             "options": [
               "À cause de leur passé de colonisation et de leur constitution de 1787 qui prône la liberté",
               "À cause de leur volonté de coloniser l'Afrique",
@@ -479,7 +479,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q1",
           "type": "mcq",
-          "prompt": "Pourquoi les États-Unis sont-ils anticolonialistes, selon le cours ?",
+          "prompt": "Pourquoi les États-Unis sont-ils anticolonialistes ?",
           "options": [
             "À cause de leur passé de colonisation et de leur constitution de 1787 qui prône la liberté",
             "À cause de leur volonté de coloniser l'Afrique",
@@ -635,7 +635,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
               "maïs"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite les cultures d'exportation, café et cacao, qui font naître une bourgeoisie locale."
+            "explanation": "On peut citer les cultures d'exportation, café et cacao, qui font naître une bourgeoisie locale."
           }
         },
         {
@@ -778,7 +778,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "maïs"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite les cultures d'exportation, café et cacao, qui font naître une bourgeoisie locale."
+          "explanation": "On peut citer les cultures d'exportation, café et cacao, qui font naître une bourgeoisie locale."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_q3",
@@ -1143,7 +1143,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
       "order": 5,
       "title": "Les mouvements religieux et culturels",
       "summary": "Le harrisme et le kimbanguisme, la négritude et les cadres d'action culturels.",
-      "conceptExplanation": "Les mouvements à caractère religieux sont le harrisme (William Wade Harris, Liberia, tel qu'écrit dans le cours) et le kimbanguisme (Simon Kimbangu, Congo belge). Les messianismes utilisent la Bible et introduisent des pratiques africaines dans les cultes. Les églises africaines s'appuient sur des idéologies autochtones et celles inspirées du christianisme.\nLes mouvements à caractère culturel sont portés par les écrivains Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire : c'est la négritude, la valorisation de la culture et de l'homme noir. Présence Africaine, l'UEAO et la FEANF agissent par des meetings, des réunions, des expositions, des conférences, des formations et des productions littéraires.\nLes actions des mouvements culturels ont porté sur les actions de valorisation de l'homme noir et sur la production littéraire.",
+      "conceptExplanation": "Les mouvements à caractère religieux sont le harrisme (William Wade Harris, Liberia) et le kimbanguisme (Simon Kimbangu, Congo belge). Les messianismes utilisent la Bible et introduisent des pratiques africaines dans les cultes. Les églises africaines s'appuient sur des idéologies autochtones et celles inspirées du christianisme.\nLes mouvements à caractère culturel sont portés par les écrivains Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire : c'est la négritude, la valorisation de la culture et de l'homme noir. Présence Africaine, l'UEAO et la FEANF agissent par des meetings, des réunions, des expositions, des conférences, des formations et des productions littéraires.\nLes actions des mouvements culturels ont porté sur les actions de valorisation de l'homme noir et sur la production littéraire.",
       "keyRule": "Religieux : harrisme (Harris) et kimbanguisme (Kimbangu) ; culturel : négritude (Damas, Senghor, Césaire).",
       "formulas": [],
       "workedExample": {
@@ -1165,7 +1165,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "stepTitle": "Le harrisme",
           "stepTheme": "Le harrisme",
           "stepBadge": "Le harrisme",
-          "paragraphText": "• Le harrisme est un mouvement religieux fondé par William Wade Harris (Liberia, tel qu'écrit dans le cours).\n• Il fait partie des mouvements messianiques qui utilisent la Bible et introduisent des pratiques africaines dans les cultes.\n• Les mouvements messianiques sensibilisent les populations lors des cultes.",
+          "paragraphText": "• Le harrisme est un mouvement religieux fondé par William Wade Harris, venu du Liberia.\n• Il fait partie des mouvements messianiques qui utilisent la Bible et introduisent des pratiques africaines dans les cultes.\n• Les mouvements messianiques sensibilisent les populations lors des cultes.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q1",
             "type": "mcq",
@@ -1219,7 +1219,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
               "Résistance"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire comme les écrivains de la négritude."
+            "explanation": "On peut citer Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire comme les écrivains de la négritude."
           }
         },
         {
@@ -1261,7 +1261,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
               "Des idéologies coloniales européennes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre donne les idéologies autochtones et celles inspirées du christianisme comme appuis des églises africaines."
+            "explanation": "On retient les idéologies autochtones et celles inspirées du christianisme comme appuis des églises africaines."
           }
         },
         {
@@ -1354,7 +1354,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "Résistance"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire comme les écrivains de la négritude."
+          "explanation": "On peut citer Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire comme les écrivains de la négritude."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q4",
@@ -1380,7 +1380,7 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "Des idéologies coloniales européennes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre donne les idéologies autochtones et celles inspirées du christianisme comme appuis des églises africaines."
+          "explanation": "On retient les idéologies autochtones et celles inspirées du christianisme comme appuis des églises africaines."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q6",

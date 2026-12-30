@@ -43,39 +43,12 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "stepTheme": "Définir l'indirect rule",
           "stepBadge": "Définir l'indirect rule",
           "paragraphText": "• Indirect rule ou self-government : système d'administration indirecte appliqué par les Anglais.\nIl consiste à gérer la colonie en s'appuyant sur les autorités traditionnelles, qui participent à la gestion des affaires aux côtés des Britanniques.",
-          "oralStory": {
-            "title": "L'administration indirecte (Indirect Rule)",
-            "era": "Afrique de l'Ouest · Début XXe siècle",
-            "beats": [
-              {
-                "id": "indirect_b1",
-                "sceneKey": "village_chief",
-                "heading": "1. Avant l'administration britannique : les chefs locaux",
-                "narration": "En Afrique de l'Ouest, les sociétés possèdent déjà leurs propres autorités : émirs, rois et chefs de village rendent la justice et organisent la vie de la communauté.",
-                "caption": "Autorités et institutions traditionnelles déjà en place",
-                "imageSrc": "/course-images/hist-indirect-rule/scene-1-village-chief.webp",
-                "imageAlt": "Un chef traditionnel africain tenant son bâton de commandement parle devant les notables et villageois sous l'arbre à palabres."
-              },
-              {
-                "id": "indirect_b2",
-                "sceneKey": "colonial_treaty",
-                "heading": "2. La méthode imaginée par Lord Lugard",
-                "narration": "À partir de 1900 au Nigeria du Nord puis en Gold Coast, le Britannique Lord Frédéric Lugard choisit de ne pas supprimer ces chefferies pour administrer d'immenses territoires.",
-                "caption": "Lord Lugard : Nigeria du Nord (1900) et Gold Coast",
-                "imageSrc": "/course-images/hist-indirect-rule/scene-2-lugard-treaty.webp",
-                "imageAlt": "Lord Frédéric Lugard présente un accord sur parchemin à un émir ouest-africain devant la carte de la région."
-              },
-              {
-                "id": "indirect_b3",
-                "sceneKey": "indirect_council",
-                "heading": "3. Gouverner ensemble : l'Indirect Rule",
-                "narration": "Les autorités traditionnelles restent en poste, collectent l'impôt et rendent la justice locale aux côtés de l'administration britannique : c'est la politique d'association.",
-                "caption": "Politique d'association : chefs traditionnels + Britanniques",
-                "imageSrc": "/course-images/hist-indirect-rule/scene-3-indirect-council.webp",
-                "imageAlt": "Conseil d'association réunissant l'administrateur britannique devant le registre d'impôts, le chef traditionnel et la balance de justice face à un habitant."
-              }
-            ],
-            "konanPrompt": "Maintenant que tu as vécu le récit, réponds juste en dessous : en quoi consiste l'administration indirecte anglaise ?"
+          "visualSchema": {
+            "type": "custom_svg",
+            "title": "Les chefs restent en place",
+            "caption": "Le chef du village rend la justice sous l’arbre à palabres, comme avant.",
+            "imageSrc": "/course-images/hist-indirect-rule/scene-1-village-chief.webp",
+            "imageAlt": "Un chef traditionnel africain tenant son bâton de commandement parle devant les notables et villageois sous l’arbre à palabres."
           },
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q1",
@@ -98,6 +71,13 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "stepTheme": "Lord Frédéric Lugard, inventeur du système",
           "stepBadge": "Lord Frédéric Lugard, inventeur du système",
           "paragraphText": "Le système d'administration indirecte est mis au point par Lord Frédéric Lugard.\nEn 1900, il commandait le Nigeria du Nord, où il s'entendit avec les émirs peuls ; il fut ensuite gouverneur du Nigeria de 1912 à 1919.",
+          "visualSchema": {
+            "type": "custom_svg",
+            "title": "Un accord avec l’émir",
+            "caption": "Lugard s’entend avec un émir du Nigeria du Nord.",
+            "imageSrc": "/course-images/hist-indirect-rule/scene-2-lugard-treaty.webp",
+            "imageAlt": "Un officier britannique présente un accord écrit à un émir d’Afrique de l’Ouest devant une carte de la région."
+          },
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q2",
             "type": "fill_words",
@@ -119,6 +99,13 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "stepTheme": "La politique d'association",
           "stepBadge": "La politique d'association",
           "paragraphText": "Les Anglais respectaient les institutions déjà existantes.\nIls prenaient en compte la collaboration avec les chefs traditionnels dans les prises de décision : c'est la politique d'association.",
+          "visualSchema": {
+            "type": "custom_svg",
+            "title": "On décide ensemble",
+            "caption": "L’administrateur britannique et le chef traditionnel gouvernent côte à côte.",
+            "imageSrc": "/course-images/hist-indirect-rule/scene-3-indirect-council.webp",
+            "imageAlt": "L’administrateur britannique écrit dans le registre des impôts à côté du chef traditionnel, avec la balance de la justice, face à un habitant."
+          },
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q3",
             "type": "mcq",

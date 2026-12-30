@@ -159,7 +159,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
               "Ils n'y sont pas représentés du tout"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours indique que les autochtones algériens sont mal représentés au Conseil de Gouvernement."
+            "explanation": "Les autochtones algériens sont mal représentés au Conseil de Gouvernement."
           }
         },
         {
@@ -270,7 +270,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "Ils n'y sont pas représentés du tout"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours indique que les autochtones algériens sont mal représentés au Conseil de Gouvernement."
+          "explanation": "Les autochtones algériens sont mal représentés au Conseil de Gouvernement."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_relier",
@@ -336,7 +336,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
               "deux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne plus de huit millions de musulmans autochtones en Algérie."
+            "explanation": "On retient plus de huit millions de musulmans autochtones en Algérie."
           }
         },
         {
@@ -487,7 +487,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "deux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne plus de huit millions de musulmans autochtones en Algérie."
+          "explanation": "On retient plus de huit millions de musulmans autochtones en Algérie."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_q2",
@@ -1195,7 +1195,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
               "douze"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne une durée de près de huit ans pour la guerre d'Algérie (1954-1962)."
+            "explanation": "On retient une durée de près de huit ans pour la guerre d'Algérie (1954-1962)."
           }
         },
         {
@@ -1338,7 +1338,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "douze"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne une durée de près de huit ans pour la guerre d'Algérie (1954-1962)."
+          "explanation": "On retient une durée de près de huit ans pour la guerre d'Algérie (1954-1962)."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_q3",
@@ -1735,7 +1735,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
               "milliard"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne environ un million de morts algériens pour la guerre d'Algérie."
+            "explanation": "On retient environ un million de morts algériens pour la guerre d'Algérie."
           }
         },
         {
@@ -1885,7 +1885,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "milliard"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne environ un million de morts algériens pour la guerre d'Algérie."
+          "explanation": "On retient environ un million de morts algériens pour la guerre d'Algérie."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q2",
