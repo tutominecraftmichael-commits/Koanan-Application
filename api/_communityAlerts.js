@@ -5,7 +5,7 @@
  *
  * 1. _community.js range chaque nouveauté dans community_alerts/{uid de celui qui doit être prévenu} (transaction) :
  *    post par post, ce qui est nouveau (réactions, commentaires, réponses au quiz) et le total du post.
- * 2. Le cron (api/cron-notifications.js, chaque minute) l'envoie : UNE notification qui dit tout ce qui est nouveau
+ * 2. Le cron (api/cron-notifications.js, toutes les 2 minutes) l'envoie : UNE notification qui dit tout ce qui est nouveau
  *    (« Tu as reçu 5 encouragements : 5 personnes ont réagi à ta journée »). Plusieurs réactions dans la même minute
  *    = une seule notification qui les compte toutes. Au moins 2 min entre deux notifications d'Entraide (ce qui
  *    arrive entre-temps part dans la suivante). La nuit (22 h – 7 h, heure du téléphone), tout attend 7 h.
@@ -207,7 +207,7 @@ export async function runCommunityAlerts(db, nowMs, h) {
   const snap = await alertsCol(db).where('dueAt', '<=', nowMs).limit(150).get();
   const docs = snap.docs.filter((d) => !d.id.includes('__'));
   if (!docs.length) return null;
-  const people = await h.loadUsers(db, docs.map((d) => d.id));
+  const people = await h.loadUsers(db, docs.map((d) => d.id), { goals: false });
   const stats = { due: docs.length, sent: 0, waiting: 0, noDevice: 0 };
   await h.mapWithLimit(docs, 8, async (d) => {
     const person = people.get(d.id) || {};

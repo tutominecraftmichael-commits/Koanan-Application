@@ -4,18 +4,18 @@
  *
  * 1. Quand un élève gagne des XP (api/league.js, syncPlayer), le serveur repère les élèves de SON groupe qu'il vient
  *    de dépasser et leur range une alerte : league_alerts/{uid} (qui l'a dépassé, sa nouvelle place).
- * 2. Le cron (api/cron-notifications.js, chaque minute) l'envoie, avec ce qu'il faut pour repasser devant (« Il te
+ * 2. Le cron (api/cron-notifications.js, toutes les 3 minutes) l'envoie, avec ce qu'il faut pour repasser devant (« Il te
  *    manque 8 XP »). Jamais en double, pas plus de 2 par jour et 4 h d'écart au moins, jamais la nuit (22 h – 7 h,
  *    heure du téléphone : elle attend le matin), abandonnée si l'élève a déjà repris sa place, s'il a l'appli
  *    ouverte à ce moment-là (il le voit déjà), ou si elle a plus de 14 h.
+ *    Une alerte qui attend note l'heure où la regarder (dueAt) : elle n'est plus relue chaque minute (2026-12-30).
  */
 import { DEFAULT_TIMEZONE, hourIn, ymdIn } from './_konanVoice.js';
-import { DIVISIONS, PROMOTE_COUNT, leagueCol, weekIdOf } from './_leagueRules.js';
+import { DIVISIONS, ONLINE_WINDOW_MS, PROMOTE_COUNT, leagueCol, weekIdOf } from './_leagueRules.js';
 
 export const OVERTAKE_MIN_GAP_MS = 4 * 60 * 60 * 1000;
 export const OVERTAKE_MAX_PER_DAY = 2;
 export const OVERTAKE_STALE_MS = 14 * 60 * 60 * 1000;
-const ONLINE_WINDOW_MS = 5 * 60 * 1000;
 const NIGHT_START = 22;
 const NIGHT_END = 7;
 
@@ -44,7 +44,7 @@ export function overtakenBy(prev, next, ranked, weekId) {
 }
 
 /**
- * Ce qu'il faut faire d'une alerte maintenant : 'send' (avec le jour et le compte du jour), 'wait' (plus tard), 'drop'.
+ * Ce qu'il faut faire d'une alerte maintenant : 'send' (avec le jour et le compte du jour), 'wait' (plus tard, à `at`), 'drop'.
  * ctx = { nowMs, tz, weekId, ahead: élèves encore devant parmi ceux qui l'ont dépassé, online }
  */
 export function overtakePlan(alert, ctx) {
@@ -57,9 +57,14 @@ export function overtakePlan(alert, ctx) {
   const day = ymdIn(now, ctx.tz);
   const sentToday = alert.sentDay === day ? Number(alert.sentCount) || 0 : 0;
   if (sentToday >= OVERTAKE_MAX_PER_DAY) return { action: 'drop', reason: 'déjà 2 aujourd’hui' };
-  if (ctx.nowMs - (Number(alert.lastSentAt) || 0) < OVERTAKE_MIN_GAP_MS) return { action: 'wait', reason: 'moins de 4 h depuis la dernière' };
+  const nextAt = (Number(alert.lastSentAt) || 0) + OVERTAKE_MIN_GAP_MS;
+  if (ctx.nowMs < nextAt) return { action: 'wait', at: nextAt, reason: 'moins de 4 h depuis la dernière' };
   const hour = hourIn(now, ctx.tz);
-  if (hour >= NIGHT_START || hour < NIGHT_END) return { action: 'wait', reason: 'nuit' };
+  if (hour >= NIGHT_START || hour < NIGHT_END) {
+    // À 7 h pile, heure du téléphone (fuseaux à l'heure pleine : Afrique de l'Ouest, Europe)
+    const hoursLeft = (NIGHT_END - hour + 24) % 24;
+    return { action: 'wait', at: ctx.nowMs + hoursLeft * 3600000 - now.getUTCMinutes() * 60000, reason: 'nuit' };
+  }
   return { action: 'send', day, count: sentToday + 1 };
 }
 
@@ -115,6 +120,7 @@ export async function recordOvertakes(db, FieldValue, { prev, next, ranked, nowM
       uid: v.uid,
       weekId,
       pending: true,
+      dueAt: nowMs,
       lastAt: nowMs,
       lastBy: next.uid,
       byUids: FieldValue.arrayUnion(next.uid),
@@ -143,7 +149,7 @@ export function overtakePayload(msg) {
  * removeDeadSubscriptions, mapWithLimit).
  */
 export async function runOvertakeAlerts(db, nowMs, h) {
-  const snap = await leagueCol(db, 'league_alerts').where('pending', '==', true).limit(120).get();
+  const snap = await leagueCol(db, 'league_alerts').where('dueAt', '<=', nowMs).limit(120).get();
   const docs = snap.docs.filter((d) => !d.id.includes('__'));
   if (!docs.length) return null;
   const weekId = weekIdOf(nowMs);
@@ -159,12 +165,12 @@ export async function runOvertakeAlerts(db, nowMs, h) {
     const snaps = await db.getAll(...part.map((id) => leagueCol(db, 'league_players').doc(id)));
     snaps.forEach((s, j) => { if (s.exists) players.set(part[j], s.data()); });
   }
-  const people = await h.loadUsers(db, docs.map((d) => d.id));
+  const people = await h.loadUsers(db, docs.map((d) => d.id), { goals: false });
   const stats = { due: docs.length, sent: 0, waiting: 0, dropped: 0 };
   await h.mapWithLimit(docs, 8, async (d) => {
     const alert = d.data();
     const me = players.get(d.id);
-    const clear = { pending: false, byUids: [] };
+    const clear = { pending: false, dueAt: null, byUids: [] };
     if (!me || me.weekId !== weekId) { stats.dropped += 1; await d.ref.update(clear); return; }
     const ahead = (alert.byUids || [])
       .map((u) => players.get(u))
@@ -173,7 +179,7 @@ export async function runOvertakeAlerts(db, nowMs, h) {
     const tz = person.device?.timezone || DEFAULT_TIMEZONE;
     const online = nowMs - (Date.parse(me.updatedAt || '') || 0) < ONLINE_WINDOW_MS;
     const plan = overtakePlan(alert, { nowMs, tz, weekId, ahead, online });
-    if (plan.action === 'wait') { stats.waiting += 1; return; }
+    if (plan.action === 'wait') { stats.waiting += 1; await d.ref.update({ dueAt: plan.at }); return; }
     if (plan.action !== 'send') { stats.dropped += 1; await d.ref.update(clear); return; }
     // Marquée d'abord : deux passages du cron qui se croisent n'envoient jamais deux fois
     await d.ref.update({ ...clear, lastSentAt: nowMs, sentDay: plan.day, sentCount: plan.count });

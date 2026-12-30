@@ -7,11 +7,13 @@
  * - confidentialité : recevoir ou non des demandes, profil visible par tous ou par mes amis seulement.
  * Données : friendships/{uid} (écrites par le serveur seulement ; les règles Firestore refusent tout accès direct).
  */
-import { leagueCol, publicName, cleanAvatar, DIVISIONS, clampDivision, candleOf } from './_leagueRules.js';
+import { createHash } from 'node:crypto';
+import { leagueCol, publicName, cleanAvatar, DIVISIONS, ONLINE_WINDOW_MS, clampDivision, candleOf } from './_leagueRules.js';
 import { sendPushToUser } from './_pushSend.js';
 import { sanitizeAvatarConfig } from './_avatar.js';
 import { approvedAvatar } from './_photoModeration.js';
 import { BACKGROUNDS, FRAMES, TITLES } from './_holidayRules.js';
+import { safeClassLabel } from './_classLabels.js';
 
 /** Récompenses de profil portées (recopiées par le serveur dans la fiche de ligue) : seulement des valeurs connues. */
 const known = (list, v) => (typeof v === 'string' && list.includes(v) ? v : null);
@@ -75,19 +77,24 @@ export async function publicCards(db, uids) {
   const ids = [...new Set(uids.filter(Boolean))].slice(0, 300);
   const out = new Map();
   if (!ids.length) return out;
-  const [league, users, friendDocs] = await Promise.all([
-    db.getAll(...ids.map((u) => leagueCol(db, 'league_players').doc(u))),
-    db.getAll(...ids.map((u) => db.collection('users').doc(u)), { fieldMask: ['konanId', 'studentName', 'planTier', 'isPro', 'plan', 'avatarConfig', 'unlockedItems', 'userAccount.konanId', 'userAccount.name', 'userAccount.avatar', 'userAccount.customAvatar', 'userAccount.planTier'] }),
+  // La fiche de ligue suffit presque toujours (nom, ID, formule) : la fiche du compte n'est lue que s'il manque
+  // quelque chose (élève jamais passé par la ligue) — une lecture de moins par ami (2026-12-30)
+  const league = await db.getAll(...ids.map((u) => leagueCol(db, 'league_players').doc(u)));
+  const missing = ids.filter((_u, i) => !league[i].exists || !league[i].get('displayName') || !normalizeKonanId(league[i].get('konanId')));
+  const [userList, friendDocs] = await Promise.all([
+    !missing.length ? [] : db.getAll(...missing.map((u) => db.collection('users').doc(u)), { fieldMask: ['konanId', 'studentName', 'planTier', 'isPro', 'plan', 'avatarConfig', 'unlockedItems', 'userAccount.konanId', 'userAccount.name', 'userAccount.avatar', 'userAccount.customAvatar', 'userAccount.planTier'] }),
     db.getAll(...ids.map((u) => fsCol(db).doc(u))),
   ]);
+  const users = new Map(missing.map((u, i) => [u, userList[i]]));
   ids.forEach((uid, i) => {
     const lp = league[i].exists ? league[i].data() : {};
-    const us = users[i].exists ? users[i].data() : {};
+    const account = users.get(uid);
+    const us = account?.exists ? account.data() : {};
     const fr = friendDocs[i].exists ? friendDocs[i].data() : {};
     const tierRaw = String(lp.planTier || us.planTier || us.userAccount?.planTier || 'free').toLowerCase();
     const isPro = tierRaw === 'pro' || tierRaw === 'plus' || us.isPro === true || String(us.plan || '').toLowerCase() === 'pro';
     const resolvedId = normalizeKonanId(us.konanId || us.userAccount?.konanId || lp.konanId) || konanIdFromUid(uid);
-    if (users[i].exists && !us.konanId && resolvedId) {
+    if (account?.exists && !us.konanId && resolvedId) {
       db.collection('users').doc(uid).set({ konanId: resolvedId }, { merge: true }).catch(() => {});
     }
     out.set(uid, {
@@ -99,11 +106,12 @@ export async function publicCards(db, uids) {
       publicAvatar: approvedAvatar(lp),
       // Les skins payants non achetés ne sont jamais montrés aux autres (anti-triche)
       avatarConfig: sanitizeAvatarConfig(us.avatarConfig, { isPro, owned: us.unlockedItems || [] })
-        || sanitizeAvatarConfig(lp.avatarConfig, { isPro, owned: us.unlockedItems || [] }) || null,
+        // (déjà nettoyée par le serveur dans la fiche de ligue : achats connus à ce moment-là)
+        || sanitizeAvatarConfig(lp.avatarConfig, { isPro, owned: account ? us.unlockedItems || [] : undefined }) || null,
       tier: tierRaw === 'pro' || tierRaw === 'plus' ? tierRaw : 'free',
-      // Classe (déjà visible de tous dans la ligue) et « en ligne » (appli ouverte il y a moins de 5 min)
-      classLabel: String(lp.classLabel || '').slice(0, 40),
-      online: Date.now() - (Date.parse(lp.updatedAt || '') || 0) < 5 * 60 * 1000,
+      // Classe (déjà visible de tous dans la ligue) et « en ligne » (appli ouverte il y a moins de 10 min)
+      classLabel: safeClassLabel(lp.classLabel, lp.gradeLevel),
+      online: Date.now() - (Date.parse(lp.updatedAt || '') || 0) < ONLINE_WINDOW_MS,
       totalXp: Number(lp.totalXp) || 0,
       // Événement Fêtes : cadre, titre et fond de profil portés (gardés à vie)
       frame: known(FRAMES, lp.frame),
@@ -136,9 +144,19 @@ const relationOf = (me, otherUid) => (me.uid === otherUid ? 'self'
     : me.outgoing.some((o) => o.to === otherUid) ? 'outgoing'
       : me.incoming.some((o) => o.from === otherUid) ? 'incoming' : 'none');
 
-/** Tout l'état « amis » de l'élève : amis, demandes reçues et envoyées, messages, réglages. */
-export async function friendsState(db, uid) {
+/** Empreinte de la fiche d'amitié : change dès qu'il y a une demande, une réponse, un message ou un réglage. */
+const signatureOf = (me) => createHash('sha256')
+  .update(JSON.stringify([me.friends, me.incoming, me.outgoing, me.notices, me.allowRequests !== false, me.profileVisibility]))
+  .digest('base64url').slice(0, 20);
+
+/**
+ * Tout l'état « amis » de l'élève : amis, demandes reçues et envoyées, messages, réglages.
+ * `knownSig` = empreinte que l'appli a déjà : si rien n'a changé, réponse courte (1 lecture au lieu de 2 par ami).
+ */
+export async function friendsState(db, uid, knownSig = '') {
   const me = await readDoc(null, db, uid);
+  const sig = signatureOf(me);
+  if (knownSig && knownSig === sig) return { unchanged: true, sig };
   const cards = await publicCards(db, [uid, ...me.friends, ...me.incoming.map((x) => x.from), ...me.outgoing.map((x) => x.to), ...me.notices.map((n) => n.from)]);
   const card = (u, relation) => (cards.get(u) ? cardFor(cards.get(u), relation) : null);
   const notices = me.notices.map((n) => ({ id: n.id, kind: n.kind, at: n.at, from: card(n.from, relationOf(me, n.from)) })).filter((n) => n.from);
@@ -151,6 +169,7 @@ export async function friendsState(db, uid) {
     }
   }
   return {
+    sig,
     me: { konanId: cards.get(uid)?.konanId || '', friendsCount: me.friends.length, totalXp: cards.get(uid)?.totalXp || 0 },
     friends: me.friends.map((u) => card(u, 'friend')).filter(Boolean),
     incoming: me.incoming.map((x) => ({ ...card(x.from, 'incoming'), at: x.at })).filter((x) => x.konanId),

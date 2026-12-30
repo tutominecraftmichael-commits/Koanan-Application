@@ -8,8 +8,9 @@
  *   RÉPONDRE comme à un petit quiz (fondateur, 2026-12-15) : chacun voit seulement son résultat (coche verte ou
  *   croix + bonne réponse), l'auteur voit seulement le nombre d'élèves qui ont répondu.
  *   Les check-ins peuvent recevoir des réponses bienveillantes.
- * - Protection des élèves : prénom, photo vérifiée et classe seulement (jamais l'école ni la ville). Textes vérifiés
- *   (insultes, moqueries, liens, numéros) avec les mêmes règles que l'appli (_communityRules.js).
+ * - Protection des élèves : prénom, photo vérifiée et classe seulement (jamais l'école ni la ville). TOUS les textes
+ *   sont vérifiés (insultes, moqueries, liens, numéros), ceux de la question compris (énoncé, propositions,
+ *   explication, matière, chapitre), et la classe vient d'une liste fixe (_classLabels.js).
  * - Limites par jour (questions, check-ins, réponses) tenues par le serveur.
  * - Notifications (2026-12-26) : chaque première réaction, chaque commentaire et chaque réponse au quiz prévient
  *   l'auteur du post (voir _communityAlerts.js ; le cron envoie).
@@ -19,7 +20,8 @@ import { FieldPath, FieldValue } from 'firebase-admin/firestore';
 import { leagueCol } from './_leagueRules.js';
 import { firstNameOf } from './_feed.js';
 import { approvedAvatar } from './_photoModeration.js';
-import { COMMUNITY_LIMITS as L, COMMUNITY_REACTIONS, checkCommunityText, classKey, cleanQuestionSnapshot } from './_communityRules.js';
+import { COMMUNITY_LIMITS as L, COMMUNITY_REACTIONS, checkCommunityText, classKey, cleanQuestionSnapshot, sharedQuestionProblem } from './_communityRules.js';
+import { safeClassLabel } from './_classLabels.js';
 import { recordCommunityEvent } from './_communityAlerts.js';
 
 /**
@@ -37,18 +39,18 @@ async function notifyLater(db, targetUid, ev, nowMs) {
 const postsCol = (db) => leagueCol(db, 'community');
 const quotaCol = (db) => leagueCol(db, 'community_quota');
 const friendsCol = (db) => leagueCol(db, 'friendships');
-const PAGE = 80;
+const PAGE = 40;
 const MOODS = ['great', 'ok', 'tired', 'hard'];
 const dayKeyOf = (ms) => new Date(ms).toISOString().slice(0, 10);
 const newId = (nowMs) => `${nowMs.toString(36)}${Math.random().toString(36).slice(2, 8)}`;
 
-/** Auteur vu par les autres : prénom et classe (la photo est lue à chaque affichage, voir communityList). */
+/** Auteur vu par les autres : prénom et classe de la liste (la photo est lue à chaque affichage, voir communityList). */
 async function authorOf(db, uid, fallbackClass = '') {
   const lp = await leagueCol(db, 'league_players').doc(uid).get().catch(() => null);
   const d = lp?.exists ? lp.data() : {};
   return {
     authorName: firstNameOf(d.displayName),
-    authorClass: String(d.classLabel || fallbackClass || '').slice(0, 24),
+    authorClass: safeClassLabel(d.classLabel, d.gradeLevel) || safeClassLabel(fallbackClass),
     konanId: String(d.konanId || ''),
   };
 }
@@ -59,21 +61,35 @@ function cleanAnswerKey(raw, snapshot) {
   if (!raw || typeof raw !== 'object' || n < 2 || !ANSWERABLE.includes(snapshot.exerciseType)) return null;
   const index = Number(raw.index);
   if (!Number.isInteger(index) || index < 0 || index >= n) return null;
-  return { index, explanation: String(raw.explanation || '').trim().slice(0, 600) };
+  return { index, explanation: String(raw.explanation || '').trim().slice(0, L.explanationMax) };
 }
 /** Questions auxquelles les autres peuvent répondre : une seule bonne proposition à toucher. */
 const ANSWERABLE = ['mcq', 'qcm', 'true_false', 'fill_words'];
 const MAX_ANSWERS = 2000;
 
-/** Photos vérifiées des auteurs (une lecture groupée) ; sa propre photo toujours. */
-async function authorPhotos(db, uid, uids) {
-  const ids = [...new Set(uids.filter(Boolean))].slice(0, 100);
+/** Photos vérifiées gardées 10 min en mémoire du serveur : elles changent rarement et coûtaient la moitié du fil. */
+const PHOTO_TTL_MS = 10 * 60 * 1000;
+const PHOTO_CACHE_MAX = 500;
+const photoCaches = new WeakMap();
+
+/** Photos vérifiées des auteurs (une lecture groupée pour celles qui manquent) ; sa propre photo toujours, lue sur sa fiche. */
+async function authorPhotos(db, uid, uids, me, nowMs) {
   const out = new Map();
-  if (!ids.length) return out;
-  const snaps = await db.getAll(...ids.map((u) => leagueCol(db, 'league_players').doc(u))).catch(() => []);
+  if (me?.exists) out.set(uid, String(me.get('avatar') || ''));
+  let cache = photoCaches.get(db);
+  if (!cache || cache.size > PHOTO_CACHE_MAX) photoCaches.set(db, (cache = new Map()));
+  const missing = [];
+  for (const u of new Set(uids.filter((x) => x && x !== uid))) {
+    const hit = cache.get(u);
+    if (hit && nowMs - hit.at < PHOTO_TTL_MS) out.set(u, hit.photo);
+    else missing.push(u);
+  }
+  if (!missing.length) return out;
+  const snaps = await db.getAll(...missing.slice(0, 100).map((u) => leagueCol(db, 'league_players').doc(u))).catch(() => []);
   snaps.forEach((s) => {
-    if (!s?.exists) return;
-    out.set(s.id, s.id === uid ? String(s.get('avatar') || '') : approvedAvatar(s.data()));
+    const photo = s?.exists ? approvedAvatar(s.data()) : '';
+    if (s) cache.set(s.id, { photo, at: nowMs });
+    if (photo) out.set(s.id, photo);
   });
   return out;
 }
@@ -108,7 +124,7 @@ function view(doc, uid, { friends, myClass, photos }) {
     id: doc.id,
     type: x.type,
     authorName: x.authorName || 'Un élève',
-    authorClass: x.authorClass || '',
+    authorClass: safeClassLabel(x.authorClass),
     avatar: photos?.get(x.uid) || '',
     konanId: x.konanId || '',
     // Petit quiz (fondateur, 2026-12-15) : les autres répondent, chacun voit SON résultat ;
@@ -126,31 +142,32 @@ function view(doc, uid, { friends, myClass, photos }) {
     reactions: reactionCounts(x.reactionsBy),
     myReaction: (x.reactionsBy || {})[uid] || null,
     replies: (Array.isArray(x.replies) ? x.replies : []).map((r) => ({
-      id: r.id, authorName: r.authorName, authorClass: r.authorClass || '', text: r.text, createdAt: r.createdAt,
+      id: r.id, authorName: r.authorName, authorClass: safeClassLabel(r.authorClass), text: r.text, createdAt: r.createdAt,
       isAcceptedAnswer: Boolean(r.isAcceptedAnswer), mine: r.uid === uid,
     })),
     mine,
     relation: mine ? 'me' : friends.has(x.uid) ? 'friend' : 'world',
-    sameClass: Boolean(myClass) && classKey(x.authorClass) === myClass,
+    sameClass: Boolean(myClass) && classKey(safeClassLabel(x.authorClass)) === myClass,
   };
 }
 
 /** Le fil : posts récents ; les check-ins « amis » ne sont montrés qu'aux amis de l'auteur (et à lui). */
-export async function communityList(db, uid) {
+export async function communityList(db, uid, nowMs = Date.now()) {
   const [snap, frSnap, me] = await Promise.all([
     postsCol(db).orderBy('at', 'desc').limit(PAGE).get(),
     friendsCol(db).doc(uid).get(),
     leagueCol(db, 'league_players').doc(uid).get().catch(() => null),
   ]);
   const friends = new Set(frSnap.exists && Array.isArray(frSnap.data()?.friends) ? frSnap.data().friends : []);
-  const myClass = classKey(me?.exists ? me.get('classLabel') : '');
+  const myLabel = me?.exists ? safeClassLabel(me.get('classLabel'), me.get('gradeLevel')) : '';
+  const myClass = classKey(myLabel);
   const docs = snap.docs.filter((d) => {
     const x = d.data();
     return x.visibility !== 'friends' || x.uid === uid || friends.has(x.uid);
   });
-  const photos = await authorPhotos(db, uid, docs.map((d) => d.get('uid')));
+  const photos = await authorPhotos(db, uid, docs.map((d) => d.get('uid')), me, nowMs);
   const posts = docs.map((d) => view(d, uid, { friends, myClass, photos }));
-  return { posts, myClass: me?.exists ? String(me.get('classLabel') || '') : '' };
+  return { posts, myClass: myLabel };
 }
 
 /** Question de cours partagée depuis une mini-leçon (énoncé + propositions, jamais la réponse). */
@@ -159,14 +176,19 @@ export async function postQuestion(db, uid, body, nowMs = Date.now()) {
   if (!snapshot) return { error: 'EMPTY' };
   const note = checkCommunityText(body.content, L.contentMax, { allowEmpty: true });
   if (!note.ok) return { error: note.reason };
+  // L'énoncé, les propositions, l'explication, la matière et le chapitre viennent de l'appli : vérifiés aussi
+  const answerKey = cleanAnswerKey(body.answer, snapshot);
+  const subject = String(body.subject || '').trim().slice(0, 60);
+  const chapterTitle = String(body.chapterTitle || '').trim().slice(0, 120);
+  const problem = sharedQuestionProblem({ snapshot, answerKey, subject, chapterTitle });
+  if (problem) return { error: problem };
   if (!(await takeQuota(db, uid, 'questions', L.questionsPerDay, nowMs))) return { error: 'DAY_LIMIT' };
   const author = await authorOf(db, uid, body.authorClass);
   const ref = postsCol(db).doc(`q_${newId(nowMs)}`);
-  const answerKey = cleanAnswerKey(body.answer, snapshot);
   await ref.create({
     uid, type: 'question', ...author,
-    subject: String(body.subject || '').slice(0, 60),
-    chapterTitle: String(body.chapterTitle || '').slice(0, 120),
+    subject,
+    chapterTitle,
     questionSnapshot: snapshot,
     content: note.text,
     visibility: 'public',
@@ -292,7 +314,8 @@ export async function replyPost(db, uid, id, rawText, nowMs = Date.now()) {
       id: `r_${newId(nowMs)}`, uid, authorName: author.authorName, authorClass: author.authorClass,
       text: t.text, createdAt: new Date(nowMs).toISOString(), isAcceptedAnswer: false,
     };
-    tx.update(ref, { replies: [...replies, reply] });
+    // replyUids : retrouve les réponses d'un élève qui supprime son compte (_deleteAccount.js)
+    tx.update(ref, { replies: [...replies, reply], replyUids: [...new Set([...replies.map((x) => x?.uid).filter(Boolean), uid])] });
     const { uid: _u, ...pub } = reply;
     return { reply: { ...pub, mine: true }, postUid: snap.get('uid'), postType: snap.get('type'), earlier: replies.map((x) => x?.uid) };
   });

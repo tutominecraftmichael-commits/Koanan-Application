@@ -49,10 +49,7 @@ export interface DashboardOverviewProps {
   onStartNewCycleEarly?: () => void;
   // KONAN PLUS callbacks & state
   konanId?: string;
-  invitedIds?: string[];
-  invitedEmails?: string[];
   academicGoal?: AcademicGoal;
-  onOpenGroupModal?: () => void;
   onOpenGoalModal?: () => void;
   isGroupGuest?: boolean;
   invitedBy?: { name: string; konanId: string; email?: string };
@@ -98,10 +95,7 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
   cycleCompletedDate,
   onStartNewCycleEarly: _onStartNewCycleEarly,
   konanId: _konanId = 'KN-849201',
-  invitedIds: _invitedIds = [],
-  invitedEmails: _invitedEmails = [],
   academicGoal: _academicGoal = 'target_16',
-  onOpenGroupModal: _onOpenGroupModal,
   onOpenGoalModal: _onOpenGoalModal,
   isGroupGuest: _isGroupGuest = false,
   invitedBy: _invitedBy,

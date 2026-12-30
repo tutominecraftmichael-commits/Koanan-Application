@@ -100,8 +100,14 @@ const PLAN_CACHE_PREFIX = 'konan_push_plan_v4_';
 const PLAN_DAYS = 14;
 /** Dernier planning complet envoyé au serveur par CET appareil (empreinte + heure). */
 const ACTIVE_PLAN_PREFIX = 'konan_push_active_v4_';
-/** Un appareil ouvert reprend la main sur les alertes au moins toutes les 30 minutes. */
-const REPLACE_EVERY_MS = 30 * MINUTE;
+/**
+ * Un appareil ouvert reprend la main sur les alertes toutes les 12 heures : le serveur relit alors toutes celles de
+ * l'élève (≈ 40 lectures Firestore) et efface celles d'un autre appareil. Entre-temps, il n'écrit que les différences.
+ */
+const REPLACE_EVERY_MS = 12 * 60 * MINUTE;
+/** Alerte lointaine : si seul le détail de la quête a changé, elle est réécrite au plus toutes les 6 heures. */
+const FAR_MS = 36 * 60 * MINUTE;
+const FAR_REWRITE_MS = 6 * 60 * MINUTE;
 const STARTED_PREFIX = 'konan_started_sessions_';
 
 function atLocal(ymd: string, hhmm: string): number {
@@ -377,7 +383,8 @@ export function planAlerts(
 // ---------------------------------------------------------------------------
 // Synchronisation avec Firestore
 // ---------------------------------------------------------------------------
-type PlanCache = { docs: Record<string, { h: string; sendAt: number }> };
+/** h = empreinte du contenu, s = la même sans le détail de la quête, at = heure du dernier envoi au serveur. */
+type PlanCache = { docs: Record<string, { h: string; sendAt: number; s?: string; at?: number }> };
 
 function readCache(uid: string): PlanCache {
   try {
@@ -401,6 +408,12 @@ function hashOf(text: string): string {
   let h = 5381;
   for (let i = 0; i < text.length; i++) h = ((h * 33) ^ text.charCodeAt(i)) >>> 0;
   return h.toString(36);
+}
+
+/** Empreinte d'une alerte sans les nombres ni les matières de « Pour demain » (mais avec les devoirs et l'heure). */
+function frameHash(data: ReturnType<typeof envelopeOf>): string {
+  const p = data.pourDemain;
+  return hashOf(JSON.stringify({ ...data, pourDemain: p ? [p.pour, p.items.filter((i) => i.devoir).map((i) => [i.key, i.devoir])] : null }));
 }
 
 function envelopeOf(uid: string, a: PlannedAlert) {
@@ -463,16 +476,22 @@ export async function syncPushPlan(uid: string, input: AlertPlanInput, now: Date
     const cache = readCache(uid);
     const nextDocs: PlanCache['docs'] = {};
     const toWrite: Array<{ id: string; data: ReturnType<typeof envelopeOf> }> = [];
+    const nowMs = now.getTime();
 
     for (const a of alerts) {
       const data = envelopeOf(uid, a);
       const h = hashOf(JSON.stringify(data));
-      nextDocs[a.id] = { h, sendAt: a.sendAt };
-      if (cache.docs[a.id]?.h !== h) toWrite.push({ id: a.id, data });
+      const s = frameHash(data);
+      const before = cache.docs[a.id];
+      if (before && (before.h === h || (before.s === s && a.sendAt - nowMs > FAR_MS && nowMs - (before.at || 0) < FAR_REWRITE_MS))) {
+        nextDocs[a.id] = before;
+        continue;
+      }
+      nextDocs[a.id] = { h, s, sendAt: a.sendAt, at: nowMs };
+      toWrite.push({ id: a.id, data });
     }
 
     // Enveloppes encore à venir qui ne correspondent plus au planning : on les retire
-    const nowMs = now.getTime();
     const toDelete = Object.entries(cache.docs)
       .filter(([id, info]) => !nextDocs[id] && info.sendAt > nowMs)
       .map(([id]) => id);
@@ -481,7 +500,7 @@ export async function syncPushPlan(uid: string, input: AlertPlanInput, now: Date
     const planHash = hashOf(alerts.map((a) => `${a.id}:${nextDocs[a.id].h}`).join('|'));
     const active = readActivePlan(uid);
     const needReplace = Object.keys(cache.docs).length === 0
-      || !active || active.hash !== planHash || nowMs - active.at > REPLACE_EVERY_MS;
+      || !active || nowMs - active.at > REPLACE_EVERY_MS;
 
     if (!toWrite.length && !toDelete.length && !needReplace) return { written: 0, deleted: 0 };
 
@@ -500,7 +519,7 @@ export async function syncPushPlan(uid: string, input: AlertPlanInput, now: Date
 
     // Ce planning devient la référence : le serveur efface toute autre alerte future de l'élève
     let replaced = 0;
-    if (needReplace || toWrite.length || toDelete.length) {
+    if (needReplace) {
       const result = await callPushSync({ action: 'plan', writes: [], deletes: [], replaceFuture: true, keep: alerts.map((a) => a.id) });
       if (!result.success) {
         console.warn('[KONAN alertes] Nettoyage refusé :', result.error);

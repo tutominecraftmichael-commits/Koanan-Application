@@ -1,6 +1,6 @@
 /**
  * Fil de la communauté (fondateur, 2026-12-09, comme Duolingo) : les réussites des élèves du monde entier,
- * dans la cloche. Tout le monde peut féliciter (« J'aime ») ; on ne commente que les réussites de ses amis.
+ * dans la cloche. Tout le monde peut féliciter (réactions). Les commentaires libres ont été fermés le 2026-12-30.
  *
  * Protection des élèves (souvent mineurs) : seulement le PRÉNOM et l'avatar, jamais l'école, la ville ni la
  * classe ; réglage « Ne pas montrer mes réussites » (fiche d'amitié : shareFeed === false) qui efface aussi
@@ -39,8 +39,6 @@ export function reactionSummary(doc, uid) {
   const mine = FEED_REACTIONS.includes(map[uid]) ? map[uid] : likes.includes(uid) ? 'bravo' : null;
   return { counts, mine };
 }
-const MAX_COMMENTS = 30;
-const COMMENT_MAX_LEN = 140;
 
 const SUBJECT_LABELS = {
   maths: 'Maths',
@@ -162,9 +160,9 @@ export async function feedList(db, uid) {
       at: x.at,
       likeCount: Number(x.likeCount) || 0,
       liked: Array.isArray(x.likes) && x.likes.includes(uid),
-      // Commentaires visibles et possibles seulement entre amis (et sur ses propres réussites)
-      comments: mine || friend ? (Array.isArray(x.comments) ? x.comments : []).map((c) => ({ name: c.name, text: c.text, at: c.at, mine: c.uid === uid })) : [],
-      canComment: mine || friend,
+      // Commentaires fermés (2026-12-30) : les anciens ne sont plus montrés
+      comments: [],
+      canComment: false,
       relation: mine ? 'me' : friend ? 'friend' : groupMates.has(x.uid) ? 'league' : 'world',
     };
   });
@@ -211,27 +209,6 @@ export async function feedReact(db, uid, id, reaction) {
     if (r === null) delete nextMap[uid]; else nextMap[uid] = r;
     const summary = reactionSummary({ reactions: nextMap, likes: likes.filter((u) => u !== uid) }, uid);
     return { reactions: summary.counts, myReaction: summary.mine };
-  });
-}
-
-/** Commentaire : seulement sur la réussite d'un ami (ou la sienne). Texte court, sans lien ni numéro. */
-export async function feedComment(db, uid, id, rawText, { name } = {}, nowMs = Date.now()) {
-  const text = String(rawText || '').replace(/\s+/g, ' ').trim().slice(0, COMMENT_MAX_LEN);
-  if (text.length < 1) return { error: 'EMPTY' };
-  if (/(https?:\/\/|www\.|\.com\b|@)/i.test(text) || /\d[\d\s.-]{7,}\d/.test(text)) return { error: 'NOT_ALLOWED' };
-  const ref = feedCol(db).doc(String(id || '').slice(0, 140));
-  const fr = await friendsCol(db).doc(uid).get();
-  const friends = new Set(fr.exists && Array.isArray(fr.data()?.friends) ? fr.data().friends : []);
-  return db.runTransaction(async (tx) => {
-    const snap = await tx.get(ref);
-    if (!snap.exists) return { error: 'NOT_FOUND' };
-    const owner = snap.data().uid;
-    if (owner !== uid && !friends.has(owner)) return { error: 'FRIENDS_ONLY' };
-    const comments = Array.isArray(snap.data().comments) ? snap.data().comments : [];
-    if (comments.length >= MAX_COMMENTS) return { error: 'TOO_MANY' };
-    const comment = { uid, name: firstNameOf(name), text, at: nowMs };
-    tx.update(ref, { comments: [...comments, comment] });
-    return { comment: { name: comment.name, text, at: nowMs, mine: true } };
   });
 }
 

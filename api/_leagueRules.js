@@ -27,6 +27,11 @@ export const GROUP_SIZE = 17;
 export const EXCELLENCE_COUNT = 5;
 export const PROMOTE_COUNT = 10;
 export const DEMOTE_COUNT = 5;
+/**
+ * Point vert « en ligne » : fiche de ligue mise à jour il y a moins de 10 minutes. L'appli ouverte se synchronise
+ * toutes les 8 minutes (2026-12-30 : moins de lectures Firestore ; avant, toutes les 2 minutes).
+ */
+export const ONLINE_WINDOW_MS = 10 * 60 * 1000;
 
 // Mêmes valeurs que src/lib/gamification/gamification.ts
 export const LESSON_XP = [35, 50, 90, 140];

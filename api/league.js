@@ -12,13 +12,14 @@
  * Classement : photo, nom de l'élève (vérifié, changeable une fois tous les 3 mois), classe, XP ;
  * nom jaune pour Pro, multicolore pour Plus. Réservé aux classes qui ont des cours (pas LMD ni BTS).
  */
+import { isDeepStrictEqual } from 'node:util';
 import { getDb, send, readBody, isAllowedOrigin, str } from './_examCommon.js';
 import { loadLocalEnvIfPresent } from './_env.js';
 import { isAdminPayload, verifyFirebaseIdToken } from './_firebaseToken.js';
 import { nextNameChangeAt } from './_nameRules.js';
 import { serverPlanTier } from './_subscriptionStore.js';
 import { paymentsEnabled } from './_subscriptionRules.js';
-import { feedComment, feedEventsFromSync, feedLike, feedList, feedReact, postFeedItems, setShareFeed } from './_feed.js';
+import { feedEventsFromSync, feedLike, feedList, feedReact, postFeedItems, setShareFeed } from './_feed.js';
 import { clearFriendNotices, friendsState, konanIdFromUid, normalizeKonanId, publicProfile, removeFriend, respondFriendRequest, savePrivacy, sendFriendRequest } from './_friends.js';
 import {
   cancelFriendQuest, claimQuestReward, ensureUserGold, getQuestState, nudgeQuestPartner, proposeFriendQuest, recordQuestXp, respondFriendQuest,
@@ -27,14 +28,17 @@ import { buyAvatarItem, getAvatarState, sanitizeAvatarConfig, saveAvatarConfig }
 import { approvedAvatar, checkProfilePhoto, ensureAvatarChecked } from './_photoModeration.js';
 import { BACKGROUNDS, FRAMES, TITLES } from './_holidayRules.js';
 import { recordOvertakes } from './_leagueOvertake.js';
+import { safeClassLabel } from './_classLabels.js';
 import {
-  DIVISIONS, GROUP_SIZE, PROMOTE_COUNT, DEMOTE_COUNT, applyXpEvents, candleOf, clampDivision, cleanAvatar, gradeInLeague,
+  DIVISIONS, GROUP_SIZE, ONLINE_WINDOW_MS, PROMOTE_COUNT, DEMOTE_COUNT, applyXpEvents, candleOf, clampDivision, cleanAvatar, gradeInLeague,
   isParticipant, leagueCol, publicName, rankPlayers, weekEndMs, weekIdOf,
 } from './_leagueRules.js';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-/** Point vert « en ligne » dans le classement : synchronisé il y a moins de 5 minutes. */
-const ONLINE_WINDOW_MS = 5 * 60 * 1000;
+/** Classement prêt d'un groupe (league_boards) : relu en entier au plus une fois par heure. */
+const BOARD_FULL_MS = 60 * 60 * 1000;
+/** Ligne d'un élève inchangée : réécrite au plus toutes les 4 minutes (elle sert au point vert « en ligne »). */
+const BOARD_ROW_MS = 4 * 60 * 1000;
 const isContention = (e) => e?.code === 10 || /ABORTED|contention|too much contention/i.test(String(e?.message || ''));
 
 /**
@@ -79,11 +83,85 @@ async function assignGroup(db, uid, weekId, division) {
   }
 }
 
+/** Ce qu'il faut d'une fiche d'élève pour sa ligne du classement ; { skip: true } s'il n'est plus dans ce groupe. */
+function boardRow(p, weekId, groupId) {
+  // Seulement les membres vraiment rattachés à CE groupe (jamais un élève compté dans deux classements)
+  if (!p || p.weekId !== weekId || !isParticipant(p) || (p.groupId && p.groupId !== groupId)) return { skip: true };
+  const tier = ['pro', 'plus'].includes(p.planTier) ? p.planTier : 'free';
+  return {
+    weekXp: Number(p.weekXp) || 0,
+    xpReachedAt: Number(p.xpReachedAt) || 0,
+    name: p.displayName || '',
+    classLabel: safeClassLabel(p.classLabel, p.gradeLevel),
+    // Photo vue par les autres : seulement si elle a été vérifiée (fondateur, 2026-12-15)
+    avatar: approvedAvatar(p) || '',
+    avatarConfig: sanitizeAvatarConfig(p.avatarConfig, { isPro: tier === 'pro' || tier === 'plus' }) || null,
+    tier,
+    konanId: p.konanId || konanIdFromUid(p.uid),
+    // Événement Fêtes : fond (et cadre, titre) portés, écrits par le serveur seulement → vus par tous
+    frame: FRAMES.includes(p.frame) ? p.frame : null,
+    title: TITLES.includes(p.title) ? p.title : null,
+    background: BACKGROUNDS.includes(p.background) ? p.background : null,
+    // En ligne : dernière synchronisation de l'appli
+    at: Date.parse(p.updatedAt || '') || 0,
+  };
+}
+
+const sameRow = (a, b) => isDeepStrictEqual({ ...a, at: 0 }, { ...b, at: 0 });
+
+/**
+ * Lignes du groupe, par uid. Le serveur garde le classement tout prêt dans league_boards/{groupe} (2026-12-30) :
+ * une seule lecture au lieu d'une par élève (17). Chaque élève met à jour SA ligne à sa synchronisation ; le tout est
+ * relu dans les fiches une fois par heure, ou dès qu'il manque quelqu'un.
+ */
+async function groupRows(db, player, group, nowMs) {
+  const weekId = weekIdOf(nowMs);
+  const members = group.get('members') || [];
+  const mine = boardRow(player, weekId, group.id);
+  const ref = leagueCol(db, 'league_boards').doc(group.id);
+  const playersCol = leagueCol(db, 'league_players');
+
+  const snap = await ref.get();
+  const board = snap.exists ? snap.data() : null;
+  const rows = board?.rows || {};
+  const ready = board && board.weekId === weekId && nowMs - (Number(board.refreshedAt) || 0) < BOARD_FULL_MS
+    && members.every((uid) => uid === player.uid || rows[uid]);
+  if (ready) {
+    const before = rows[player.uid];
+    if (!before || !sameRow(before, mine) || mine.at - (Number(before.at) || 0) >= BOARD_ROW_MS) {
+      const { FieldPath } = await import('firebase-admin/firestore');
+      // Classement supprimé entre-temps (fin de semaine) : il sera refait à la prochaine synchronisation
+      await ref.update(new FieldPath('rows', player.uid), mine).catch((e) => console.warn('[league/board]', e?.message || e));
+    }
+    return { ...rows, [player.uid]: mine };
+  }
+
+  const fromSnaps = (snaps) => Object.fromEntries([
+    ...snaps.map((s, i) => [members[i], boardRow(s.exists ? { ...s.data(), uid: members[i] } : null, weekId, group.id)]),
+    [player.uid, mine],
+  ]);
+  const refs = members.map((uid) => playersCol.doc(uid));
+  try {
+    // Transaction : la ligne qu'un autre élève écrit au même instant n'est jamais perdue
+    return await db.runTransaction(async (tx) => {
+      await tx.get(ref);
+      const fresh = fromSnaps(refs.length ? await tx.getAll(...refs) : []);
+      tx.set(ref, { weekId, groupId: group.id, refreshedAt: nowMs, rows: fresh });
+      return fresh;
+    });
+  } catch (e) {
+    if (!isContention(e)) throw e;
+    // Trop d'élèves au même instant : on lit sans enregistrer, le classement s'affiche quand même
+    return fromSnaps(refs.length ? await db.getAll(...refs) : []);
+  }
+}
+
 /**
  * Classement du groupe de l'élève (photo, nom, classe, XP de la semaine).
- * `out.ranked` (facultatif) reçoit le classement avec les uid (pour les alertes « … vient de te dépasser »).
+ * `out.ranked` (facultatif) reçoit le classement avec les uid (pour les alertes « … vient de te dépasser ») ;
+ * `knownGroup` : le groupe déjà lu par l'appelant.
  */
-async function buildBoard(db, player, nowMs, out = null) {
+async function buildBoard(db, player, nowMs, out = null, knownGroup = null) {
   const division = clampDivision(player.division);
   const base = {
     eligible: isParticipant(player),
@@ -105,37 +183,16 @@ async function buildBoard(db, player, nowMs, out = null) {
     rows: [],
   };
   if (!base.eligible || !player.groupId) return base;
-  const group = await leagueCol(db, 'league_groups').doc(player.groupId).get();
+  const group = knownGroup?.id === player.groupId ? knownGroup : await leagueCol(db, 'league_groups').doc(player.groupId).get();
   const members = group.exists ? (group.get('members') || []) : [];
-  const snaps = members.length ? await db.getAll(...members.map((uid) => leagueCol(db, 'league_players').doc(uid))) : [];
-  const weekId = base.weekId;
-  const players = snaps
-    // Seulement les membres vraiment rattachés à CE groupe (jamais un élève compté dans deux classements)
-    .filter((s) => s.exists && s.get('weekId') === weekId && isParticipant(s.data()) && (!s.get('groupId') || s.get('groupId') === player.groupId))
-    .map((s) => {
-      const tier = ['pro', 'plus'].includes(s.get('planTier')) ? s.get('planTier') : 'free';
-      return {
-        uid: s.id, weekXp: Number(s.get('weekXp')) || 0, xpReachedAt: Number(s.get('xpReachedAt')) || 0,
-        name: s.get('displayName'), classLabel: s.get('classLabel'),
-        // Sa propre photo toujours ; celle des autres seulement si elle a été vérifiée (fondateur, 2026-12-15)
-        avatar: s.id === player.uid ? (s.get('avatar') || '') : approvedAvatar(s.data()),
-        avatarConfig: sanitizeAvatarConfig(s.get('avatarConfig'), { isPro: tier === 'pro' || tier === 'plus' }),
-        tier,
-        konanId: s.get('konanId') || konanIdFromUid(s.id),
-        // En ligne : l'appli ouverte se synchronise toutes les 2 minutes (updatedAt)
-        online: nowMs - (Date.parse(s.get('updatedAt') || '') || 0) < ONLINE_WINDOW_MS,
-        // Événement Fêtes : fond (et cadre, titre) portés, écrits par le serveur seulement → vus par tous
-        frame: FRAMES.includes(s.get('frame')) ? s.get('frame') : null,
-        title: TITLES.includes(s.get('title')) ? s.get('title') : null,
-        background: BACKGROUNDS.includes(s.get('background')) ? s.get('background') : null,
-      };
-    });
-  const ranked = rankPlayers(players);
+  const rows = members.length ? await groupRows(db, player, group, nowMs) : {};
+  const ranked = rankPlayers(members.filter((uid) => rows[uid] && !rows[uid].skip).map((uid) => ({ ...rows[uid], uid })));
   if (out) out.ranked = ranked.map((p) => ({ uid: p.uid, weekXp: p.weekXp, xpReachedAt: p.xpReachedAt }));
   base.rows = ranked.map((p, i) => ({
     // Photo de profil vue par tous, une fois vérifiée (fondateur, 2026-12-15) ; sinon les initiales
-    rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.avatar, avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
-    online: p.uid === player.uid || p.online,
+    // (sa propre photo, l'élève la voit toujours)
+    rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.uid === player.uid ? (player.avatar || '') : p.avatar, avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
+    online: p.uid === player.uid || nowMs - p.at < ONLINE_WINDOW_MS,
     frame: p.frame, title: p.title, background: p.background,
   }));
   return base;
@@ -181,7 +238,8 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
       avatarConfig: sanitizeAvatarConfig(user?.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus', owned: user?.unlockedItems || [] })
         || sanitizeAvatarConfig(prev.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus', owned: user?.unlockedItems || [] })
         || null,
-      classLabel: str(body.classLabel, 20),
+      // Jamais le texte envoyé par l'appli : la classe vient d'une liste fixe (audit sécurité 2026-12-30)
+      classLabel: safeClassLabel(grade, grade),
       gradeLevel: grade,
       // ID KONAN (public) : toucher un élève dans le classement ouvre sa fiche
       konanId: normalizeKonanId(user?.konanId || user?.userAccount?.konanId) || prev.konanId || konanIdFromUid(uid),
@@ -214,12 +272,14 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
 
   // Place dans un groupe : toute classe admise dans la ligue
   let player = result.next;
+  let group = null;
   // Groupe vidé par le regroupement de la semaine (ou élève absent de sa liste) : on le replace
   if (isParticipant(player) && player.groupId) {
-    const g = await leagueCol(db, 'league_groups').doc(player.groupId).get();
-    if (!g.exists || g.get('mergedInto') || !(g.get('members') || []).includes(uid)) {
+    group = await leagueCol(db, 'league_groups').doc(player.groupId).get();
+    if (!group.exists || group.get('mergedInto') || !(group.get('members') || []).includes(uid)) {
       await playerRef.update({ groupId: null });
       player = { ...player, groupId: null };
+      group = null;
     }
   }
   if (isParticipant(player) && !player.groupId) {
@@ -233,8 +293,11 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
   }
   const rankOut = {};
   const [board, gold] = await Promise.all([
-    buildBoard(db, player, nowMs, rankOut),
-    ensureUserGold(db, uid).catch(() => 100),
+    buildBoard(db, player, nowMs, rankOut, group),
+    // Pièces déjà dans la fiche lue par l'appelant : pas de deuxième lecture
+    typeof user?.gold === 'number' && Number.isFinite(user.gold)
+      ? Math.max(0, Math.floor(user.gold))
+      : ensureUserGold(db, uid).catch(() => 100),
   ]);
   // « … vient de te dépasser ! » : alerte rangée pour chaque élève du groupe que ces XP font passer derrière
   if (rankOut.ranked?.length && (Number(player.weekXp) || 0) > (result.prev?.weekId === weekId ? Number(result.prev.weekXp) || 0 : 0)) {
@@ -247,7 +310,7 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
 }
 
 /** Fonctions internes exposées pour les tests (base simulée ou collections de test). */
-export const __test = { assignGroup, buildBoard };
+export const __test = { assignGroup, buildBoard, boardRow };
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
@@ -317,7 +380,7 @@ export default async function handler(req, res) {
       const db = await getDb();
       const id = str(String(body.konanId || ''), 20);
       let out;
-      if (body.action === 'friends') out = await friendsState(db, uid);
+      if (body.action === 'friends') out = await friendsState(db, uid, str(String(body.sig || ''), 40));
       else if (body.action === 'profile') out = await publicProfile(db, uid, id);
       else if (body.action === 'friend_request') out = await sendFriendRequest(db, uid, id);
       else if (body.action === 'friend_respond') out = await respondFriendRequest(db, uid, id, body.accept === true);
@@ -415,8 +478,9 @@ export default async function handler(req, res) {
     }
   }
 
-  // Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime » pour tous, commentaires entre amis
-  const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_react', 'feed_comment', 'feed_share'];
+  // Fil de la communauté (2026-12-09) : réussites du monde entier et réactions. Les commentaires libres sont FERMÉS
+  // (audit sécurité 2026-12-30) : aucun écran ne les montrait plus, mais la porte du serveur restait ouverte.
+  const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_react', 'feed_share'];
   if (FEED_ACTIONS.includes(body?.action)) {
     try {
       const db = await getDb();
@@ -425,11 +489,7 @@ export default async function handler(req, res) {
       if (body.action === 'feed_list') out = await feedList(db, uid);
       else if (body.action === 'feed_like') out = await feedLike(db, uid, id, body.like !== false);
       else if (body.action === 'feed_react') out = await feedReact(db, uid, id, body.reaction ?? null);
-      else if (body.action === 'feed_share') out = await setShareFeed(db, uid, body.share === true);
-      else {
-        const lp = await leagueCol(db, 'league_players').doc(uid).get();
-        out = await feedComment(db, uid, id, body.text, { name: lp.exists ? lp.get('displayName') : '' });
-      }
+      else out = await setShareFeed(db, uid, body.share === true);
       if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
       return send(res, 200, { success: true, ...out });
     } catch (err) {
@@ -583,6 +643,9 @@ export default async function handler(req, res) {
       return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
     }
   }
+
+  // Action inconnue (ou fermée) : refusée, jamais prise pour une synchronisation de la ligue
+  if (body?.action) return send(res, 400, { success: false, error: 'UNKNOWN_ACTION' });
 
   try {
     const db = await getDb();

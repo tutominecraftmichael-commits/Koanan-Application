@@ -1,4 +1,4 @@
-import type { Subject, ClassSlot, StudyPreferences, StudySession, StudyLog, UserAccount, UserStreak, PlanTier, AcademicGoal, PlusInvitationNotification, WeeklySummary, GamificationState } from '../types';
+import type { Subject, ClassSlot, StudyPreferences, StudySession, StudyLog, UserAccount, UserStreak, PlanTier, AcademicGoal, WeeklySummary, GamificationState } from '../types';
 import type { AvatarConfig } from '../lib/avatar/avatarCatalog';
 import { mergeGamification } from '../lib/gamification/gamification';
 import { KONE_BATTERY_DEFAULT, clampKoneBattery, mergeKoneBatteryState, toLocalYmd } from '../lib/gamification/koneBattery';
@@ -392,12 +392,9 @@ export function loadUserState(uid: string, fallbackUser?: UserAccount): AppState
   return baseEmptyState;
 }
 
-import { 
-  syncUserStateToCloud, 
-  loadUserStateFromCloud, 
-  syncCloudPlusInvitation, 
-  updateCloudInvitationStatus,
-  deleteCloudPlusInvitation,
+import {
+  syncUserStateToCloud,
+  loadUserStateFromCloud,
   isCloudSyncBlocked
 } from '../lib/firebase';
 
@@ -1081,15 +1078,6 @@ export function deregisterPlusUser(identifier?: string): void {
 }
 
 /**
- * Checks whether an ID or email ALREADY has KONAN PLUS active.
- * RÈGLE ABSOLUE : Mode PRO et Mode PLUS désactivés.
- * TOUS les comptes sans aucune exception sont en Gratuit ('free').
- */
-export function isTargetAlreadyPlus(_identifier: string): boolean {
-  return false;
-}
-
-/**
  * Migration d'assainissement :
  * Seul le palier PLUS (réservé aux groupes et en attente des passerelles mobiles Wave / OM) est suspendu.
  * Les anciens comptes Plus ou invités de groupe retombent sur Gratuit.
@@ -1100,6 +1088,8 @@ export function enforcePlusAccountsMigration(): void {
   try {
     // 1. Purger l'ancien registre Plus
     localStorage.removeItem(PLUS_REGISTRY_KEY);
+    // Anciennes invitations de groupe Plus (fermées le 2026-12-30) : effacées du téléphone
+    localStorage.removeItem(INVITATIONS_STORAGE_KEY);
 
     // 2. Parcourir et assainir uniquement les comptes 'plus' résiduels
     for (let i = 0; i < localStorage.length; i++) {
@@ -1151,212 +1141,3 @@ export const enforceAllAccountsFreeMigration = enforcePlusAccountsMigration;
 
 // Exécution immédiate au démarrage
 enforcePlusAccountsMigration();
-
-export const invitationBroadcastChannel = typeof window !== 'undefined' && typeof BroadcastChannel !== 'undefined'
-  ? new BroadcastChannel('konan_plus_invitations_channel')
-  : null;
-
-/**
- * Notifications and invitations strictly expire and disappear after 24 hours.
- */
-export const NOTIFICATION_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours
-
-export function isInvitationExpired(inv: { createdAt: string; updatedAt?: string; acceptedAt?: string }): boolean {
-  const timestamp = inv.updatedAt || inv.acceptedAt || inv.createdAt;
-  if (!timestamp) return false;
-  const time = new Date(timestamp).getTime();
-  if (isNaN(time)) return false;
-  return (Date.now() - time) > NOTIFICATION_TTL_MS;
-}
-
-/**
- * Loads all invitations from storage and automatically purges items older than 24 hours.
- */
-export function getPlusInvitations(): PlusInvitationNotification[] {
-  try {
-    const raw = localStorage.getItem(INVITATIONS_STORAGE_KEY);
-    if (!raw) return [];
-    const list: PlusInvitationNotification[] = JSON.parse(raw);
-    if (!Array.isArray(list)) return [];
-    
-    // Automatically purge notifications older than 24 hours
-    const fresh = list.filter(inv => !isInvitationExpired(inv));
-    if (fresh.length !== list.length) {
-      localStorage.setItem(INVITATIONS_STORAGE_KEY, JSON.stringify(fresh));
-    }
-    return fresh;
-  } catch {
-    return [];
-  }
-}
-
-/**
- * Merges cloud invitations from Firestore with local invitations, ignoring expired ones.
- */
-export function mergeInvitationsFromCloud(cloudInvitations: PlusInvitationNotification[]): PlusInvitationNotification[] {
-  if (!Array.isArray(cloudInvitations) || cloudInvitations.length === 0) return getPlusInvitations();
-  try {
-    const local = getPlusInvitations();
-    const map = new Map<string, PlusInvitationNotification>();
-    local.forEach(inv => map.set(inv.id, inv));
-    cloudInvitations.forEach(inv => {
-      // Discard invitations older than 24 hours
-      if (isInvitationExpired(inv)) return;
-
-      const existing = map.get(inv.id);
-      if (existing) {
-        // Prevent stale cloud 'pending' status from reverting an already 'accepted' or 'declined' invitation
-        if ((existing.status === 'accepted' || existing.status === 'declined') && inv.status === 'pending') {
-          map.set(inv.id, {
-            ...inv,
-            status: existing.status,
-            acceptedByName: existing.acceptedByName || inv.acceptedByName,
-            acceptedByKonanId: existing.acceptedByKonanId || inv.acceptedByKonanId,
-            acceptedAt: existing.acceptedAt || inv.acceptedAt,
-            updatedAt: existing.updatedAt || inv.updatedAt,
-          });
-          return;
-        }
-      }
-      map.set(inv.id, { ...(existing || {}), ...inv });
-    });
-    const merged = Array.from(map.values()).filter(inv => !isInvitationExpired(inv));
-    localStorage.setItem(INVITATIONS_STORAGE_KEY, JSON.stringify(merged));
-    return merged;
-  } catch {
-    return getPlusInvitations();
-  }
-}
-
-/**
- * Saves a new invitation to storage and immediately syncs to Cloud Firestore and BroadcastChannel.
- */
-export function savePlusInvitation(invitation: PlusInvitationNotification): void {
-  try {
-    const existing = getPlusInvitations();
-    // Replace if already exists with same id or target
-    const filtered = existing.filter(i => i.id !== invitation.id);
-    filtered.push(invitation);
-    localStorage.setItem(INVITATIONS_STORAGE_KEY, JSON.stringify(filtered));
-    
-    // Broadcast across tabs in the same browser
-    invitationBroadcastChannel?.postMessage({ type: 'INVITATION_SAVED', invitation });
-  } catch (err) {
-    console.error('Failed to save invitation:', err);
-  }
-
-  // Cross-device synchronization via Cloud Firestore
-  syncCloudPlusInvitation(invitation).catch((err) => {
-    console.warn('Cloud invitation sync error:', err);
-  });
-}
-
-/**
- * Gets all pending invitations for a specific user (by konanId or email) strictly within 24 hours.
- */
-export function getPendingInvitationsForUser(konanId?: string, email?: string): PlusInvitationNotification[] {
-  const invitations = getPlusInvitations();
-  const cleanId = (konanId || '').trim().toLowerCase();
-  const cleanIdAlpha = cleanId.replace(/[^a-z0-9]/g, '');
-  const cleanEmail = (email || '').trim().toLowerCase();
-
-  return invitations.filter(inv => {
-    if (inv.status !== 'pending') return false;
-    if (isInvitationExpired(inv)) return false;
-    const target = (inv.targetKonanIdOrEmail || '').trim().toLowerCase();
-    const targetAlpha = target.replace(/[^a-z0-9]/g, '');
-
-    if (cleanId && (target === cleanId || (cleanIdAlpha && targetAlpha === cleanIdAlpha))) return true;
-    if (cleanEmail && target === cleanEmail) return true;
-    return false;
-  });
-}
-
-/**
- * Updates status of an invitation ('accepted' or 'declined') locally and in Cloud Firestore.
- * Carries the accepted user's name and ID so the owner is notified with full credentials.
- */
-export function updateInvitationStatus(
-  id: string, 
-  status: 'accepted' | 'declined',
-  metadata?: { acceptedByName?: string; acceptedByKonanId?: string }
-): void {
-  try {
-    const existing = getPlusInvitations();
-    const updated = existing.map(inv => inv.id === id ? { 
-      ...inv, 
-      status,
-      ...(metadata?.acceptedByName ? { acceptedByName: metadata.acceptedByName } : {}),
-      ...(metadata?.acceptedByKonanId ? { acceptedByKonanId: metadata.acceptedByKonanId } : {}),
-      acceptedAt: status === 'accepted' ? (inv.acceptedAt || new Date().toISOString()) : inv.acceptedAt,
-      updatedAt: new Date().toISOString()
-    } : inv);
-    localStorage.setItem(INVITATIONS_STORAGE_KEY, JSON.stringify(updated));
-
-    // Broadcast across tabs in the same browser
-    invitationBroadcastChannel?.postMessage({ 
-      type: 'STATUS_UPDATED', 
-      id, 
-      status,
-      metadata 
-    });
-  } catch (err) {
-    console.error('Failed to update invitation status:', err);
-  }
-
-  // Cross-device update via Cloud Firestore
-  updateCloudInvitationStatus(id, status, metadata).catch((err) => {
-    console.warn('Cloud invitation status update error:', err);
-  });
-}
-
-/**
- * Removes an invitation completely from local storage and Cloud Firestore,
- * revokes access, and frees up the slot for a new member.
- */
-export function removePlusInvitation(targetIdOrEmail: string, ownerKonanId?: string): void {
-  try {
-    const existing = getPlusInvitations();
-    const cleanTarget = (targetIdOrEmail || '').trim().toLowerCase().replace(/[^a-z0-9@.]/g, '');
-    const cleanOwnerId = (ownerKonanId || '').trim().toUpperCase();
-
-    const toRemove: PlusInvitationNotification[] = [];
-    const remaining = existing.filter(inv => {
-      const invTarget = (inv.targetKonanIdOrEmail || '').trim().toLowerCase().replace(/[^a-z0-9@.]/g, '');
-      const invAcceptedId = (inv.acceptedByKonanId || '').trim().toLowerCase().replace(/[^a-z0-9@.]/g, '');
-      const invSenderId = (inv.senderKonanId || '').trim().toUpperCase();
-
-      const matchesTarget = invTarget === cleanTarget || (invAcceptedId && invAcceptedId === cleanTarget);
-      const matchesOwner = !cleanOwnerId || invSenderId === cleanOwnerId;
-
-      if (matchesTarget && matchesOwner) {
-        toRemove.push(inv);
-        return false;
-      }
-      return true;
-    });
-
-    localStorage.setItem(INVITATIONS_STORAGE_KEY, JSON.stringify(remaining));
-
-    // Deregister from Plus registry
-    deregisterPlusUser(targetIdOrEmail);
-
-    // Broadcast across tabs in the same browser
-    invitationBroadcastChannel?.postMessage({ 
-      type: 'STATUS_UPDATED', 
-      targetIdOrEmail,
-      removed: true 
-    });
-
-    // Delete or revoke in Cloud Firestore
-    toRemove.forEach(inv => {
-      deleteCloudPlusInvitation(inv.id).catch((err) => {
-        console.warn('Cloud invitation deletion warning:', err);
-      });
-    });
-  } catch (err) {
-    console.error('Failed to remove invitation:', err);
-  }
-}
-
-

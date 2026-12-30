@@ -71,26 +71,11 @@ import {
   doc,
   getDoc, 
   setDoc, 
-  updateDoc, 
-  deleteDoc, 
   collection, 
   query, 
   where, 
-  getDocs, 
-  getDocsFromServer, 
-  type QuerySnapshot, 
-  type DocumentData 
+  getDocs
 } from 'firebase/firestore';
-
-/** Normalizes an identifier (Konan ID or email) for invitation matching. */
-function normalizeInviteTarget(value: string | undefined | null): string {
-  return (value || '').trim().toLowerCase();
-}
-
-/** Alphanumeric-only variant (tolerates dashes/spaces typed in Konan IDs). */
-function alphaInviteTarget(value: string | undefined | null): string {
-  return normalizeInviteTarget(value).replace(/[^a-z0-9@.]/g, '');
-}
 
 /**
  * Initializes or retrieves the Firebase app instance safely without throwing unhandled top-level errors.
@@ -781,6 +766,21 @@ export function isCloudSyncBlocked(): boolean {
   return cloudSyncBlocked;
 }
 
+/**
+ * Attend un enregistrement 6 secondes au plus. Sans Internet (ou quota gratuit dépassé), Firestore le garde en file et
+ * sa promesse ne finit jamais : la connexion et la déconnexion restaient bloquées. Il part tout seul au retour du réseau.
+ */
+const WRITE_WAIT_MS = 6000;
+async function writeOrQueue(write: Promise<void>): Promise<boolean> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const late = new Promise<false>((resolve) => { timer = setTimeout(() => resolve(false), WRITE_WAIT_MS); });
+  try {
+    return await Promise.race([write.then(() => true as const), late]);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 export async function syncUserStateToCloud(uid: string, data: any): Promise<{ success: boolean; error?: string }> {
   if (cloudSyncBlocked) return { success: false, error: 'ACCOUNT_DELETION' };
   if (!db || !uid || isFirestoreQuotaBlocked()) return { success: false, error: 'Database or UID missing or quota protected' };
@@ -839,7 +839,7 @@ export async function syncUserStateToCloud(uid: string, data: any): Promise<{ su
             if (Array.isArray(sanitized.konePenalizedKeys)) patch.konePenalizedKeys = sanitized.konePenalizedKeys;
             if (sanitized.koneBaselineDate) patch.koneBaselineDate = sanitized.koneBaselineDate;
           }
-          await setDoc(userRef, patch, { merge: true });
+          await writeOrQueue(setDoc(userRef, patch, { merge: true }));
         }
         return { success: false, error: 'BLOCKED_OVERWRITE_PROTECTION' };
       }
@@ -848,7 +848,9 @@ export async function syncUserStateToCloud(uid: string, data: any): Promise<{ su
     // Guard 2: Prevent unhydrated payloads without exam dates from wiping out existing cloud homework/exam dates
     if (Array.isArray(sanitized.subjects) && sanitized.subjects.length > 0) {
       const incomingHasExams = sanitized.subjects.some((s: any) => Boolean(s.examDate));
-      if (!incomingHasExams) {
+      // Copie du compte relue il y a moins de 10 minutes et sans aucune date : inutile de la relire
+      const checkedAt = noCloudExamsAt[uid] || 0;
+      if (!incomingHasExams && Date.now() - checkedAt > 10 * 60 * 1000) {
         const existing = await loadUserStateFromCloud(uid);
         if (existing && Array.isArray(existing.subjects) && existing.subjects.some((s: any) => Boolean(s.examDate))) {
           sanitized.subjects = sanitized.subjects.map((sub: any) => {
@@ -874,10 +876,11 @@ export async function syncUserStateToCloud(uid: string, data: any): Promise<{ su
       return { success: true };
     }
 
-    await setDoc(userRef, {
+    const sent = await writeOrQueue(setDoc(userRef, {
       ...sanitized,
       lastSyncedAt: new Date().toISOString()
-    }, { merge: true });
+    }, { merge: true }));
+    if (!sent) return { success: false, error: 'QUEUED_OFFLINE' };
 
     // CRITICAL FIX: Only update hash after successful setDoc to allow retries on temporary failures
     lastSyncedHashByUid[uid] = currentHash;
@@ -892,6 +895,7 @@ export async function syncUserStateToCloud(uid: string, data: any): Promise<{ su
 /**
  * Loads the user state from Cloud Firestore with a resilient timeout.
  */
+const noCloudExamsAt: Record<string, number> = {};
 export async function loadUserStateFromCloud(uid: string): Promise<any | null> {
   if (!db || !uid || isFirestoreQuotaBlocked()) return null;
   try {
@@ -901,7 +905,10 @@ export async function loadUserStateFromCloud(uid: string): Promise<any | null> {
     const timeoutPromise = new Promise<null>((resolve) => setTimeout(() => resolve(null), 8000));
     const snap: any = await Promise.race([snapPromise, timeoutPromise]);
     if (snap && typeof snap.exists === 'function' && snap.exists()) {
-      return snap.data();
+      const data = snap.data();
+      const hasExams = Array.isArray(data?.subjects) && data.subjects.some((s: any) => Boolean(s?.examDate));
+      noCloudExamsAt[uid] = hasExams ? 0 : Date.now();
+      return data;
     }
   } catch (err) {
     reportFirestoreError(err);
@@ -925,217 +932,6 @@ export function listenToUserCloudState(
     if (onError) onError(err);
   });
   return () => {};
-}
-
-/**
- * Persists an invitation to Cloud Firestore for cross-device real-time sync.
- */
-export async function syncCloudPlusInvitation(invitation: any): Promise<boolean> {
-  if (!db || !invitation?.id) return false;
-  try {
-    const currentUid = auth?.currentUser?.uid || '';
-    const currentEmail = auth?.currentUser?.email || '';
-    const invRef = doc(db, 'plus_invitations', invitation.id);
-    await setDoc(invRef, {
-      ...invitation,
-      id: invitation.id,
-      senderUid: invitation.senderUid || currentUid,
-      senderEmail: invitation.senderEmail || currentEmail,
-      targetNormalized: normalizeInviteTarget(invitation.targetKonanIdOrEmail),
-      targetAlpha: alphaInviteTarget(invitation.targetKonanIdOrEmail),
-      targetUpper: (invitation.targetKonanIdOrEmail || '').trim().toUpperCase(),
-      updatedAt: new Date().toISOString()
-    }, { merge: true });
-    return true;
-  } catch (err) {
-    console.warn('Failed to sync invitation to Cloud Firestore:', err);
-    return false;
-  }
-}
-
-/**
- * Updates status of an invitation in Cloud Firestore.
- */
-export async function updateCloudInvitationStatus(
-  id: string, 
-  status: 'accepted' | 'declined',
-  metadata?: { acceptedByName?: string; acceptedByKonanId?: string }
-): Promise<boolean> {
-  if (!db || !id) return false;
-  try {
-    const invRef = doc(db, 'plus_invitations', id);
-    const payload: any = {
-      status,
-      updatedAt: new Date().toISOString()
-    };
-    if (metadata?.acceptedByName) payload.acceptedByName = metadata.acceptedByName;
-    if (metadata?.acceptedByKonanId) payload.acceptedByKonanId = metadata.acceptedByKonanId;
-
-    try {
-      await updateDoc(invRef, payload);
-      return true;
-    } catch {
-      try {
-        await setDoc(invRef, payload, { merge: true });
-        return true;
-      } catch (detailErr) {
-        // Safe fallback: if security rules only allow status + updatedAt, perform minimal update
-        console.warn('Detailed cloud status update failed, falling back to minimal status:', detailErr);
-        await updateDoc(invRef, {
-          status,
-          updatedAt: new Date().toISOString()
-        }).catch(async () => {
-          await setDoc(invRef, {
-            status,
-            updatedAt: new Date().toISOString()
-          }, { merge: true });
-        });
-        return true;
-      }
-    }
-  } catch (err) {
-    console.warn('Failed to update invitation status in Cloud Firestore:', err);
-    return false;
-  }
-}
-
-/**
- * Deletes or revokes an invitation from Cloud Firestore so removed members lose access.
- */
-export async function deleteCloudPlusInvitation(id: string): Promise<boolean> {
-  if (!db || !id) return false;
-  try {
-    const invRef = doc(db, 'plus_invitations', id);
-    // 1. First set status to 'declined' so any real-time listener immediately knows they are removed
-    await setDoc(invRef, {
-      status: 'declined',
-      updatedAt: new Date().toISOString()
-    }, { merge: true });
-
-    // 2. Also try deleteDoc
-    try {
-      await deleteDoc(invRef);
-    } catch {
-      // If Firestore rules only permit status update, status: declined is already active
-    }
-    return true;
-  } catch (err) {
-    console.warn('Failed to delete invitation in Cloud Firestore:', err);
-    return false;
-  }
-}
-
-/**
- * Builds server-side filtered queries matching a student's Konan ID / email.
- * Legacy docs (no targetAlpha) are still matched through targetNormalized.
- */
-function buildInvitationQueries(identifiers: string[]) {
-  if (!db) return [];
-  const cleanIds = Array.from(new Set(identifiers.map(normalizeInviteTarget).filter(Boolean))).slice(0, 30);
-  const alphaIds = Array.from(new Set(identifiers.map(alphaInviteTarget).filter(Boolean))).slice(0, 30);
-  if (cleanIds.length === 0) return [];
-  const colRef = collection(db, 'plus_invitations');
-  // Server-side filtering: only this student's invitations travel over the network.
-  return [
-    query(colRef, where('targetNormalized', 'in', cleanIds)),
-    ...(alphaIds.length > 0 ? [query(colRef, where('targetAlpha', 'in', alphaIds))] : []),
-  ];
-}
-
-function collectSnapshotDocs(snapshot: QuerySnapshot<DocumentData>, into: Map<string, any>) {
-  snapshot.forEach(docSnap => {
-    const data = docSnap.data();
-    into.set(data.id || docSnap.id, { ...data, id: data.id || docSnap.id });
-  });
-}
-
-/**
- * Listens in real-time to Cloud Firestore for invitations matching this student's IDs or email.
- * One-shot fetch of cloud invitations for user (replaces continuous onSnapshot listener).
- */
-export function listenToCloudInvitationsForUser(
-  identifiers: string[], 
-  onUpdate: (invitations: any[]) => void
-): () => void {
-  if (isFirestoreQuotaBlocked()) return () => {};
-  fetchCloudInvitationsForUser(identifiers).then(invites => {
-    if (Array.isArray(invites) && invites.length > 0) {
-      onUpdate(invites);
-    }
-  }).catch(() => {});
-  return () => {};
-}
-
-/**
- * One-shot fetch straight from the server (bypasses local cache).
- * Safety net when the real-time channel is stalled (VPN, sleeping tab, mobile network).
- */
-export async function fetchCloudInvitationsForUser(identifiers: string[]): Promise<any[]> {
-  if (isFirestoreQuotaBlocked()) return [];
-  const queries = buildInvitationQueries(identifiers);
-  if (queries.length === 0) return [];
-  const merged = new Map<string, any>();
-  try {
-    const results = await Promise.allSettled(queries.map(q => getDocsFromServer(q)));
-    results.forEach(r => {
-      if (r.status === 'fulfilled') collectSnapshotDocs(r.value, merged);
-      else if (r.status === 'rejected') reportFirestoreError(r.reason);
-    });
-  } catch (err) {
-    reportFirestoreError(err);
-  }
-  return Array.from(merged.values());
-}
-
-/**
- * One-shot fetch of owner invitations (replaces continuous onSnapshot listener).
- */
-export function listenToOwnerCloudInvitations(
-  _ownerKonanIdOrUid: string, 
-  onUpdate: (invitations: any[]) => void
-): () => void {
-  fetchAllCloudInvitations().then(all => {
-    if (Array.isArray(all) && all.length > 0) {
-      onUpdate(all);
-    }
-  }).catch(() => {});
-  return () => {};
-}
-
-/**
- * Backward compatibility wrapper : délègue vers la requête protégée par utilisateur.
- */
-export function listenToAllCloudInvitations(onUpdate: (invitations: any[]) => void): () => void {
-  const currentUid = auth?.currentUser?.uid || '';
-  if (!currentUid) return () => {};
-  return listenToOwnerCloudInvitations(currentUid, onUpdate);
-}
-
-/**
- * Direct fast fetch of invitations from Cloud Firestore restricted to the current authenticated user.
- */
-export async function fetchAllCloudInvitations(): Promise<any[]> {
-  const currentUid = auth?.currentUser?.uid;
-  if (!db || isFirestoreQuotaBlocked() || !currentUid) return [];
-  try {
-    const colRef = collection(db, 'plus_invitations');
-    const q = query(colRef, where('senderUid', '==', currentUid));
-    const fetchPromise = getDocs(q);
-    const timeoutPromise = new Promise<null>((resolve) => setTimeout(() => resolve(null), 3500));
-    const snap: any = await Promise.race([fetchPromise, timeoutPromise]);
-    if (!snap) return [];
-
-    const all: any[] = [];
-    snap.forEach((docSnap: any) => {
-      const data = docSnap.data();
-      all.push({ ...data, id: data.id || docSnap.id });
-    });
-    return all;
-  } catch (err) {
-    reportFirestoreError(err);
-    console.warn('fetchAllCloudInvitations error:', err);
-    return [];
-  }
 }
 
 /**

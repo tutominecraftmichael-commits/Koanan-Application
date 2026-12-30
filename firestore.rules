@@ -77,58 +77,21 @@ service cloud.firestore {
     // 3. COLLECTION LISTE D'ATTENTE MOBILE MONEY (WAVE & ORANGE MONEY)
     // =========================================================================
 
-    // STRICTEMENT CONFIDENTIEL : AUCUNE LECTURE PUBLIQUE NI CLIENT.
-    // Ni les emails, ni les numéros, ni les demandes ne peuvent être listés ou consultés depuis le frontend.
-    // Seul l'administrateur / backend sécurisé a accès en lecture via Firebase Admin SDK.
-    // L'ajout (create) est soumis à une validation stricte du schéma pour prévenir le spam ou les injections.
+    // FERMÉE (audit sécurité 2026-12-30) : plus aucun écran n'écrit ici (les abonnements sont en vente), mais
+    // n'importe qui, même sans compte, pouvait encore remplir la base. Le serveur (Admin SDK) garde l'accès.
     match /waitlist_pro/{entryId} {
-      allow create: if request.resource.data.email is string
-        && request.resource.data.email.size() >= 3
-        && request.resource.data.email.size() <= 120
-        && request.resource.data.email.matches('.*@.*')
-        && request.resource.data.requestedTier in ['pro', 'plus']
-        && request.resource.data.createdAt is string
-        && (!('phoneNumber' in request.resource.data) || request.resource.data.phoneNumber is string)
-        && request.resource.data.keys().hasOnly(['userId', 'email', 'phoneNumber', 'requestedTier', 'featureName', 'source', 'createdAt']);
-
-      // Interdiction absolue de lecture, modification ou suppression depuis le client
-      allow read, update, delete: if false;
+      allow read, write: if false;
     }
 
     // =========================================================================
-    // 4. INVITATIONS KONAN PLUS : STRICTEMENT PRIVÉES (SENDER & RECIPIENT UNIQUEMENT)
+    // 4. INVITATIONS KONAN PLUS (GROUPE DE 4) : FERMÉES
     // =========================================================================
 
-    // Les invitations de groupe ne sont JAMAIS exposées publiquement.
-    // Seuls l'expéditeur propriétaire et le destinataire ciblé peuvent interagir avec leur document.
+    // FERMÉES (audit sécurité 2026-12-30) : l'offre de groupe n'existe pas, mais un élève pouvait encore envoyer une
+    // fausse invitation, avec le texte de son choix, à n'importe quelle adresse e-mail (elle s'affichait dans la
+    // cloche de l'autre). L'appli ne lit plus cette collection.
     match /plus_invitations/{invitationId} {
-      // Lecture : uniquement l'expéditeur authentifié OU le destinataire ciblé (par email ou ID)
-      allow read: if isAuthenticated() && (
-        (resource.data.senderUid == request.auth.uid) ||
-        (request.auth.token.email != null && resource.data.senderEmail == request.auth.token.email) ||
-        (request.auth.token.email != null && resource.data.targetNormalized == request.auth.token.email.lower()) ||
-        (resource.data.targetNormalized == request.auth.uid)
-      );
-
-      // Création : utilisateur authentifié émetteur uniquement
-      allow create: if isAuthenticated()
-        && request.resource.data.targetNormalized is string
-        && request.resource.data.targetNormalized.size() > 0
-        && (!('senderUid' in request.resource.data) || request.resource.data.senderUid == request.auth.uid);
-
-      // Mise à jour : le destinataire peut accepter/refuser, ou l'émetteur peut annuler
-      allow update: if isAuthenticated() && (
-        (resource.data.senderUid == request.auth.uid) ||
-        (request.auth.token.email != null && resource.data.senderEmail == request.auth.token.email) ||
-        (request.auth.token.email != null && resource.data.targetNormalized == request.auth.token.email.lower()) ||
-        (resource.data.targetNormalized == request.auth.uid)
-      );
-
-      // Suppression : uniquement l'expéditeur propriétaire de l'invitation
-      allow delete: if isAuthenticated() && (
-        resource.data.senderUid == request.auth.uid ||
-        (request.auth.token.email != null && resource.data.senderEmail == request.auth.token.email)
-      );
+      allow read, write: if false;
     }
 
     // =========================================================================
