@@ -1265,8 +1265,8 @@ export function App() {
   // « Pour demain » (2026-12-25) : essai sur le compte administrateur (et sur l'ordinateur de développement)
   // avant de l'allumer pour tout le monde
   useEffect(() => { setTomorrowPlanMode(isAdminAccount || import.meta.env.DEV); }, [isAdminAccount]);
-  // Rendez-vous avec KONAN (étape 1, 2026-12-29) : même essai, sur le compte administrateur seulement
-  const rendezvousOn = (isAdminAccount || import.meta.env.DEV) && Boolean(state.userAccount?.isLoggedIn || state.isDemoMode);
+  // Rendez-vous avec KONAN : ouverts à tous les élèves (fondateur, 2026-12-30 : « ouvrir ça à tout le monde »)
+  const rendezvousOn = Boolean(state.userAccount?.isLoggedIn || state.isDemoMode);
   useEffect(() => { setRendezvousMode(rendezvousOn); }, [rendezvousOn]);
   // Notification d'un rendez-vous touchée : l'accueil, puis la séance si elle peut commencer (jamais en pleine leçon)
   useEffect(() => {

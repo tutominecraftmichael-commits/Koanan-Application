@@ -21,7 +21,7 @@
 import type { ClassSlot } from '../types';
 import type { StemSubCategory } from './curriculum/types';
 import type { HomeworkItem } from './homework';
-import { addDays, dateLabel, daysUntil, homeworkPhrase } from './homework';
+import { addDays, dateLabel, daysUntil, homeworkPhrase, READY_SCORE } from './homework';
 import { deLabel } from './frenchText';
 
 // ---------------------------------------------------------------- Heures
@@ -538,9 +538,34 @@ export interface RdvTask extends ProgrammeItem {
   next?: string;
   test?: Score;
   revision?: Score;
+  /** Réponses leçon par leçon : avant le cours, puis pendant les exercices. */
+  before?: Record<string, Score>;
+  after?: Record<string, Score>;
+  /** « Le point » (le niveau de l'élève) reste à montrer, avant le cours. */
+  point?: boolean;
+  /** Devoir : les pièges ont été montrés. */
+  traps?: boolean;
 }
 
 export const TEST_QUESTIONS = 5;
+/** Ce que l'élève sait d'une leçon : un fait (ses réponses du jour, sinon ce qu'il a déjà fait), jamais une note. */
+export type LessonLevel = 'solide' | 'revoir' | 'vide';
+export function lessonLevel(score: number | null, today?: Score): LessonLevel {
+  if (today?.total) return today.correct === today.total ? 'solide' : 'revoir';
+  if (score === null) return 'vide';
+  return score >= READY_SCORE ? 'solide' : 'revoir';
+}
+
+/** Les réponses d'une série, comptées leçon par leçon (ajoutées à celles d'avant). */
+export function scoreByLesson(answers: { pointId: string; correct: boolean }[], base: Record<string, Score> = {}): Record<string, Score> {
+  const out = { ...base };
+  for (const a of answers) {
+    const s = out[a.pointId] || { correct: 0, total: 0 };
+    out[a.pointId] = { correct: s.correct + (a.correct ? 1 : 0), total: s.total + 1 };
+  }
+  return out;
+}
+
 /** Il reste au moins ce temps : KONAN reprend une autre leçon (8 min quand une a déjà été ajoutée). */
 export const MORE_LEFT_SECONDS = 6 * 60;
 
