@@ -14,6 +14,7 @@ import { randomBytes } from 'node:crypto';
 import { leagueCol } from './_leagueRules.js';
 import { firstNameOf } from './_feed.js';
 import { cleanEmail, maskEmail, sendMail } from './_mail.js';
+import { takeOnce, unchanged } from './_once.js';
 
 const col = (db) => leagueCol(db, 'parent_share');
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -279,16 +280,18 @@ export async function runWeeklyReports(db, { nowMs = Date.now(), send = sendMail
       continue;
     }
     const mail = weeklyReportEmail(d, e, { base: baseUrl(r), nowMs });
+    // Marqué d'abord : un passage du cron coupé ou croisé n'envoie jamais deux fois le même bilan
+    const mark = { 'report.nextAt': next, 'report.lastSentAt': nowMs, 'report.tries': 0 };
+    if (!(await takeOnce(() => doc.ref.update(mark, ...unchanged(doc))).catch(() => false))) continue;
     const res = await send({ to: r.email, subject: mail.subject, html: mail.html, text: mail.text, unsubscribeUrl: mail.stopUrl });
     if (res.error) {
       out.failed += 1;
       // Service d'e-mail en panne : nouvel essai dans 1 h (au plus 6 fois), sinon dimanche prochain
       const tries = (Number(r.tries) || 0) + 1;
-      await doc.ref.update({ 'report.nextAt': tries < 6 ? nowMs + 60 * 60 * 1000 : next, 'report.tries': tries < 6 ? tries : 0 }).catch(() => {});
+      await doc.ref.update({ 'report.nextAt': tries < 6 ? nowMs + 60 * 60 * 1000 : next, 'report.lastSentAt': r.lastSentAt || null, 'report.tries': tries < 6 ? tries : 0 }).catch(() => {});
       continue;
     }
     out.sent += 1;
-    await doc.ref.update({ 'report.nextAt': next, 'report.lastSentAt': nowMs, 'report.tries': 0 }).catch(() => {});
   }
   return out;
 }

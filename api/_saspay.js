@@ -4,7 +4,8 @@
  * Parcours (aucune livraison sans preuve) :
  *  1. L'élève choisit sa formule → le serveur crée une session SasPay (POST /checkout-sessions/)
  *     et renvoie `checkout_url` : l'élève paie sur la page de SasPay.
- *  2. À son retour (ou à la prochaine ouverture de l'appli), le serveur demande à SasPay l'état de la
+ *  2. À son retour (ou à la prochaine ouverture de l'appli), et toutes seules par le cron même s'il ne revient pas
+ *     (nextSaspayCheck), le serveur demande à SasPay l'état de la
  *     session (GET /checkout-sessions/{id}/status/) puis vérifie le paiement lui-même
  *     (GET /payments/{transaction_id}/verify/). SEUL le statut « SUCCESS » active Pro, une seule fois
  *     (identifiant du paiement = identifiant de la transaction SasPay, créé une seule fois dans la base).
@@ -20,8 +21,26 @@ export const SASPAY_SANDBOX_BASE = 'https://sandbox-api.saspay.me/api/v1';
 
 /** Une session de paiement non payée expire après ce délai (l'élève en recrée une s'il le faut). */
 export const SASPAY_SESSION_TTL_MS = 60 * 60 * 1000;
-/** On vérifie encore une session « en cours » jusqu'à 48 h après sa création (paiement lent, retour tardif). */
+/** L'élève voit « Paiement commencé » pendant 48 h au plus. */
 export const SASPAY_CHECK_WINDOW_MS = 48 * 3600 * 1000;
+/** Une session jamais conclue est encore vérifiée pendant 30 jours (avant le 2026-12-30 : 48 h, puis l'argent était perdu). */
+export const SASPAY_FOLLOW_MS = 30 * 24 * 3600 * 1000;
+
+/**
+ * Prochaine vérification par le cron (en millisecondes), ou null quand tout est dit (fonction pure).
+ * - en cours : toutes les 10 min pendant 2 h, toutes les 2 h pendant 2 jours, puis une fois par jour jusqu'à 30 jours ;
+ * - expirée ou annulée : encore 3 h et 26 h après sa création, car un paiement Mobile Money peut être confirmé
+ *   après la fermeture de la page.
+ */
+export function nextSaspayCheck(createdMs, outcome, nowMs) {
+  const HOUR = 3600 * 1000;
+  if (outcome === 'paid' || outcome === 'failed') return null;
+  if (outcome === 'closed') return [3, 26].map((h) => createdMs + h * HOUR).find((at) => at > nowMs) ?? null;
+  const age = nowMs - createdMs;
+  if (age < 2 * HOUR) return nowMs + 10 * 60 * 1000;
+  if (age < 48 * HOUR) return nowMs + 2 * HOUR;
+  return age < SASPAY_FOLLOW_MS ? nowMs + 24 * HOUR : null;
+}
 /** Garde-fou : 8 sessions de paiement au plus par élève et par 24 h. */
 export const SASPAY_MAX_SESSIONS_PER_DAY = 8;
 
