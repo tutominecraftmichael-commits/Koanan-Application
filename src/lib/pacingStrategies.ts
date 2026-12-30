@@ -100,14 +100,10 @@ export const PACING_STRATEGIES: PacingStrategyInfo[] = [
   },
 ];
 
-import { FREE_METHODS, PRO_METHODS, isMethodAllowedForTier } from './subscriptionPlans';
+import { FREE_METHODS, PRO_METHODS } from './subscriptionPlans';
 
 export const FREE_PACING_IDS = FREE_METHODS;
 export const PRO_PACING_IDS = PRO_METHODS;
-
-export function isPacingAllowedForPlan(id: StudyPacing | string, planTier: 'free' | 'pro' | 'plus' = 'free'): boolean {
-  return isMethodAllowedForTier(id, planTier);
-}
 
 export function getPacingStrategy(id: StudyPacing | string): PacingStrategyInfo {
   // Normalize legacy values

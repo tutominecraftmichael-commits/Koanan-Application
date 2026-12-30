@@ -275,11 +275,6 @@ export async function loadCurriculumFor(gradeLevel?: string | null, subjects?: r
   await Promise.all(packKeysFor(gradeLevel, subjects).map(loadPack));
 }
 
-/** Les cours de cette classe (et de ces matières) sont-ils déjà en mémoire ? */
-export function isCurriculumLoadedFor(gradeLevel?: string | null, subjects?: readonly StemSubjectId[]): boolean {
-  return packKeysFor(gradeLevel, subjects).every((k) => loadedPacks.has(k));
-}
-
 /** Paquet où est rangé un chapitre chargé (contrôle des dessins). */
 export function packKeyOf(chapter: CurriculumChapter): string | undefined {
   return ALL_PACK_ORDER.find((k) => loadedPacks.get(k)?.includes(chapter));

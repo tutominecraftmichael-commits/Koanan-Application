@@ -307,11 +307,6 @@ export async function fetchDailyQuestState(): Promise<{ chests: Record<string, D
 // ---------------------------------------------------------------------------
 export interface FeedComment { name: string; text: string; at: number; mine: boolean }
 export type FeedReaction = 'bravo' | 'clap' | 'fire' | 'strong' | 'wow';
-/** Réagir (ou retirer sa réaction avec null). */
-export async function reactFeedItem(id: string, reaction: FeedReaction | null): Promise<{ reactions?: Record<string, number>; myReaction?: FeedReaction | null; error?: string }> {
-  const r = await call<{ reactions?: Record<string, number>; myReaction?: FeedReaction | null }>({ action: 'feed_react', id, reaction });
-  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
-}
 /**
  * Photo de profil (fondateur, 2026-12-15) : vérifiée par le serveur avant d'être montrée aux autres.
  * 'ok' acceptée · 'refused' inappropriée · 'pending' vérification impossible pour l'instant (refaite plus tard).
@@ -344,24 +339,6 @@ export interface FeedItem {
   relation: 'me' | 'friend' | 'league' | 'world';
 }
 
-export async function fetchFeed(): Promise<{ items: FeedItem[]; shareFeed: boolean } | null> {
-  const r = await call<{ items?: FeedItem[]; shareFeed?: boolean }>({ action: 'feed_list' });
-  if (!r.ok || !r.data) return null;
-  return { items: Array.isArray(r.data.items) ? r.data.items : [], shareFeed: r.data.shareFeed !== false };
-}
-export async function likeFeedItem(id: string, like: boolean): Promise<{ liked?: boolean; likeCount?: number; error?: string }> {
-  const r = await call<{ liked?: boolean; likeCount?: number }>({ action: 'feed_like', id, like });
-  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
-}
-export async function commentFeedItem(id: string, text: string): Promise<{ comment?: FeedComment; error?: string }> {
-  const r = await call<{ comment?: FeedComment }>({ action: 'feed_comment', id, text });
-  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
-}
-export async function setFeedSharing(share: boolean): Promise<boolean> {
-  const r = await call<{ shareFeed?: boolean }>({ action: 'feed_share', share });
-  return r.ok;
-}
-
 export async function fetchQuestState(): Promise<FriendApiResult<QuestState>> {
   const r = await call<Partial<QuestState>>({ action: 'quest_state' });
   if (!r.ok) return { ok: false, error: r.error || 'UNKNOWN' };
@@ -389,12 +366,6 @@ export const respondFriendQuest = (questId: string, accept: boolean) =>
 
 export const cancelFriendQuest = (questId: string) =>
   call<{ status: string }>({ action: 'quest_cancel', questId });
-
-export const claimFriendQuestReward = (questId: string) =>
-  call<{ gold: number; rewardGold: number; quest?: FriendQuest }>({ action: 'quest_claim', questId });
-
-export const nudgeFriendQuestPartner = (questId: string) =>
-  call<{ status: string; message: string; lastNudgeAt: number }>({ action: 'quest_nudge', questId });
 
 // ============================================================================
 // AVATARS ANIMÉS PERSONNALISABLES & BOUTIQUE DE SKINS (PIÈCES D'OR)
@@ -434,8 +405,6 @@ export interface DuelFinishResult {
 export interface DuelProfile { name: string; classLabel: string; avatarConfig: AvatarConfig | null }
 export interface DuelInvite { inviteId: string; from: DuelProfile; createdAt: number }
 export interface DuelStatsResult { rewardedToday: number; dailyCap: number; totalWins: number; bestRun: number; invites?: DuelInvite[] }
-export const duelStatsApi = () => call<DuelStatsResult>({ action: 'duel_stats' });
-
 /* Le direct (étape 2) */
 export interface DuelLiveRewards { xp: number; coins: number; rewardedToday: number; dailyCap: number; totalWins: number; bestRun: number; gold: number | null }
 export interface DuelLiveView {
@@ -443,19 +412,6 @@ export interface DuelLiveView {
   pos: [number, number]; status: 'live' | 'done'; winner: number | null; reason: string;
   reaction: { i: number; text: string; at: number } | null; movesCount: number; rewards: DuelLiveRewards | null;
 }
-export const duelSearchApi = () => call<{ waiting?: boolean; matched?: boolean; matchId?: string }>({ action: 'duel_search' });
-export const duelSearchCancelApi = () => call<{ cancelled?: boolean; matched?: boolean; matchId?: string }>({ action: 'duel_search_cancel' });
-export const duelLiveStateApi = (matchId: string) => call<DuelLiveView>({ action: 'duel_live_state', matchId });
-export const duelPlayApi = (matchId: string, move: 'move' | 'forfeit' | 'claim', delta = 0) => call<DuelLiveView>({ action: 'duel_play', matchId, move, delta });
-export const duelReactApi = (matchId: string, text: string) => call<{ ok: boolean }>({ action: 'duel_react', matchId, text });
-export const duelInviteApi = (konanId: string) => call<{ inviteId: string }>({ action: 'duel_invite', konanId });
-export const duelInviteStatusApi = (inviteId: string) => call<{ status: 'pending' | 'accepted' | 'declined' | 'cancelled' | 'expired'; matchId: string | null }>({ action: 'duel_invite_status', inviteId });
-export const duelInviteCancelApi = (inviteId: string) => call<{ cancelled?: boolean; matchId?: string | null }>({ action: 'duel_invite_cancel', inviteId });
-export const duelInviteRespondApi = (inviteId: string, accept: boolean) => call<{ matchId?: string; declined?: boolean }>({ action: 'duel_invite_respond', inviteId, accept });
-export const duelStartApi = () => call<DuelStartResult>({ action: 'duel_start' });
-export const duelFinishApi = (matchId: string, moves: [number, number][], abandoned = false) =>
-  call<DuelFinishResult>({ action: 'duel_finish', matchId, moves, abandoned });
-
 export const avatarErrorMessage = (code?: string) =>
   AVATAR_ERRORS[code || ''] || 'Impossible d’enregistrer ton personnage pour le moment. Réessaie dans un instant.';
 

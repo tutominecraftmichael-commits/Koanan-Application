@@ -2339,37 +2339,6 @@ export async function parsePdfScheduleFile(file: File): Promise<ExtractedPdfSche
   return parseTimetableText(rawText, file.name, file.size, spatialItems, pageCount);
 }
 
-/**
- * Formats a list of timetable slots into the canonical Source of Truth structured format:
- * Example:
- * Lundi : 08:00–10:00 Mathématiques ; 10:15–12:00 Physique
- * Mardi : 08:00–10:00 Français ; 14:00–16:00 Informatique
- * Mercredi : 10:00–12:00 Anglais
- */
-export function formatStructuredScheduleTruth(
-  slots: { dayOfWeek: DayOfWeek; startTime: string; endTime: string; subjectName?: string; rawSubject?: string }[]
-): string {
-  const dayNames = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
-  const lines: string[] = [];
-
-  for (let day = 0; day <= 6; day++) {
-    const daySlots = slots
-      .filter(s => s.dayOfWeek === day)
-      .sort((a, b) => parseTimeToMinutes(a.startTime) - parseTimeToMinutes(b.startTime));
-
-    if (daySlots.length === 0) continue;
-
-    const formattedCourses = daySlots.map(s => {
-      const name = (s.subjectName || s.rawSubject || 'Cours').trim();
-      return `${s.startTime}–${s.endTime} ${name}`;
-    }).join(' ; ');
-
-    lines.push(`${dayNames[day]} : ${formattedCourses}`);
-  }
-
-  return lines.join('\n');
-}
-
 export type ScheduleFormatType = 'lmd' | 'tpcm' | 'scolaire';
 
 /**

@@ -274,8 +274,6 @@ export interface NavbarProps {
   /** Énergie ⚡ affichée en haut à droite (null : pas d'icône d'exercices pour cet élève) */
   energy?: { value: number; unlimited: boolean } | null;
   onOpenExercises?: () => void;
-  /** Sac à dos des matières, affiché à côté de l'avatar (KONAN V2, 2026-12-09) */
-  subjectBackpack?: React.ReactNode;
   /** Ordinateur : ce qui se place à gauche de la barre du haut (bandeau de l'événement), à la place du titre */
   topSlot?: React.ReactNode;
   /** KONÉ (Pro / Plus) : bouton en bas du menu de gauche, sur ordinateur */
