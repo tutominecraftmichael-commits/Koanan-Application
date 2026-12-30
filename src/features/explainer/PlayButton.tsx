@@ -1,12 +1,8 @@
 /**
- * Bouton « Jouer » des cours animés (fondateur, 2026-12-28 : « il ne faut pas mettre le bouton continuer, il faut
- * mettre le bouton jouer… montrer que c'est une vidéo ») : rouge, avec le triangle blanc que tout le monde connaît.
- * Il sert partout où l'on lance ou relance une explication animée, et nulle part ailleurs : bleu = leçon à lire,
- * rouge avec le triangle = vidéo.
+ * Bouton « Lire » des cours animés : le bouton bleu de l'appli, avec un triangle de lecture.
+ * Fondateur, 2026-12-30 : plus de rouge ni de petit badge vidéo (« ça fait YouTube »), et « Lire » à la place de « Jouer ».
  */
-import React from 'react';
-
-/** Le triangle, seul (à poser sur un fond rouge). */
+/** Le triangle de lecture, seul (il prend la couleur du texte). */
 export function PlayTriangle({ size = 18, className = '' }: { size?: number; className?: string }) {
   return (
     <svg viewBox="0 0 24 24" width={size} height={size} className={`shrink-0 ${className}`} aria-hidden="true">
@@ -15,36 +11,17 @@ export function PlayTriangle({ size = 18, className = '' }: { size?: number; cla
   );
 }
 
-/** Petite touche de lecture : rectangle rouge arrondi, triangle blanc (listes, affiche de la vidéo). */
-export function PlayBadge({ width = 34, className = '' }: { width?: number; className?: string }) {
-  return (
-    <span
-      aria-hidden="true"
-      className={`inline-flex shrink-0 items-center justify-center bg-[#E11D2E] text-white ${className}`}
-      style={{ width, height: Math.round(width * 0.7), borderRadius: Math.round(width * 0.2) }}
-    >
-      <PlayTriangle size={Math.round(width * 0.44)} />
-    </span>
-  );
-}
-
 export function PlayButton({
   onClick,
-  label = 'Jouer',
   className = '',
-  children,
 }: {
   onClick: () => void;
-  label?: string;
   className?: string;
-  /** Décor posé sur le bouton (neige de l'événement). */
-  children?: React.ReactNode;
 }) {
   return (
-    <button type="button" onClick={onClick} className={`k-btn k-btn-play ${className}`}>
-      {children}
-      <PlayTriangle size={22} />
-      <span>{label}</span>
+    <button type="button" onClick={onClick} className={`k-btn ${className}`}>
+      <PlayTriangle size={20} />
+      <span>Lire</span>
     </button>
   );
 }

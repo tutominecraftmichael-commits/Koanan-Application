@@ -5,9 +5,9 @@
  * - téléphone en hauteur : le dessin en haut, les sous-titres dessous ; en largeur (et sur ordinateur) : le dessin
  *   remplit l'écran et les sous-titres passent par-dessus, comme au cinéma ;
  * - sous-titres qui s'écrivent pendant que la voix parle, mots importants en couleur avec particules bleues ;
- * - pas de barre de progression, pas de pause ni d'avance : à la fin de chaque partie, un grand bouton rouge
- *   ▶ « Jouer », comme une vidéo (fondateur 2026-12-28 ; avant « Continuer ») ; un bouton « Revenir » rejoue la partie (ou la précédente) si l'élève n'a pas compris ;
- * - une question monte du bas de l'écran ; après la réponse, « Jouer » la fait redescendre ;
+ * - pas de barre de progression, pas de pause ni d'avance : à la fin de chaque partie, un grand bouton bleu
+ *   « Lire » avec un triangle (fondateur 2026-12-30 ; avant « Jouer », en rouge) ; un bouton « Revenir » rejoue la partie (ou la précédente) si l'élève n'a pas compris ;
+ * - une question monte du bas de l'écran ; après la réponse, « Lire » la fait redescendre ;
  * - la voix parle seulement pendant le cours, jamais pendant les questions ;
  * - la calculatrice KONAN (languette à gauche, ou glisser vers la droite), comme dans la mini-leçon, pour faire
  *   les calculs (fondateur 2026-12-27 : « la calculatrice n'est pas disponible dans le mode animation »).
@@ -457,7 +457,7 @@ export function ExplainerPlayer<S>({ def, voice = true, stillScene, startAt, aut
         {/* léger assombrissement des bords, comme une image de film */}
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,transparent_55%,rgba(2,6,23,0.45)_100%)]" />
 
-        {/* Bas de l'écran : manipulation, sous-titres, grand bouton « Jouer » */}
+        {/* Bas de l'écran : manipulation, sous-titres, grand bouton « Lire » */}
         <div className="relative z-10 px-4 pb-[calc(env(safe-area-inset-bottom)_+_16px)] pt-2 landscape:absolute landscape:inset-x-0 landscape:bottom-0 landscape:bg-gradient-to-t landscape:from-slate-950/85 landscape:via-slate-950/45 landscape:to-transparent landscape:pt-14">
           {/* Téléphone debout : un voile sombre derrière les sous-titres blancs (illisibles sur un décor clair) */}
           <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-10 bottom-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/75 via-70% to-transparent landscape:hidden" />

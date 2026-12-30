@@ -2180,11 +2180,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // =========================================================================
   if (phase === 'intro' && currentItem && currentPoint) {
     const numQuestions = pointExercises.length || currentPoint.structuredSteps?.length || 8;
-    // Cours animé : présenté comme une vidéo (affiche + bouton rouge ▶ « Jouer »). Pas pour une révision, ni pour une
+    // Cours animé : présenté comme une vidéo (affiche + bouton « Lire »). Pas pour une révision, ni pour une
     // leçon commencée en questions avant que son animation existe (elle reprend dans ses questions).
     const isVideo = hasExplainer(currentPoint.id) && !currentItem.isReview
       && !(resumeRef.current?.pointId === currentPoint.id && resumeRef.current.exerciseIndex > 0);
-    const startLabel = isVideo ? 'Jouer' : 'Commencer la leçon';
+    const startLabel = isVideo ? 'Lire' : 'Commencer la leçon';
     const startLesson = () => {
       try { soundFX.playCheckmarkPop(); } catch {}
       // La lumière traverse le bouton, puis la leçon commence

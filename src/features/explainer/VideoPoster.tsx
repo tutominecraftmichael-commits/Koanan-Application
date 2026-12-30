@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import { loadExplainer } from './registry';
 import type { ExplainerDef } from './types';
-import { PlayBadge } from './PlayButton';
+import { PlayTriangle } from './PlayButton';
 
 const noop = () => {};
 
@@ -30,7 +30,7 @@ export function VideoPoster({ pointId, onPlay, className = '' }: { pointId: stri
     <button
       type="button"
       onClick={onPlay}
-      aria-label="Jouer la vidéo de la leçon"
+      aria-label="Lire la leçon animée"
       className={`keep-dark group relative block aspect-[16/10] w-full cursor-pointer overflow-hidden rounded-2xl bg-[#10284A] text-left shadow-[0_6px_20px_rgba(2,6,23,0.18)] ring-1 ring-slate-900/10 ${className}`}
     >
       {def && (
@@ -40,9 +40,11 @@ export function VideoPoster({ pointId, onPlay, className = '' }: { pointId: stri
       )}
       <span className="absolute inset-0 bg-slate-950/25 transition-colors group-hover:bg-slate-950/15" />
       <span className="absolute inset-0 flex items-center justify-center">
-        <PlayBadge width={84} className="shadow-[0_8px_24px_rgba(2,6,23,0.45)] ring-[3px] ring-white/90 transition-transform group-active:scale-95" />
+        {/* Rond bleu de l'appli (fondateur 2026-12-30 : ni rouge, ni rectangle, ni badge « Vidéo ») */}
+        <span className="flex h-[72px] w-[72px] items-center justify-center rounded-full bg-[#2563EB] text-white shadow-[0_8px_24px_rgba(2,6,23,0.45)] ring-[3px] ring-white/90 transition-transform group-active:scale-95" aria-hidden="true">
+          <PlayTriangle size={34} />
+        </span>
       </span>
-      <span className="absolute bottom-2.5 left-2.5 rounded-lg bg-slate-950/80 px-2.5 py-1 text-[12.5px] font-bold text-white">Vidéo animée</span>
     </button>
   );
 }

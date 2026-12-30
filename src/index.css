@@ -2535,10 +2535,6 @@ button.k-card:active, a.k-card:active { transform: scale(0.98); }
 .k-btn.k-btn-orange { background: #EA580C; box-shadow: 0 4px 0 #C2410C; }
 .k-btn.k-btn-orange:hover { background: #C2410C; }
 .k-btn.k-btn-orange:active { box-shadow: 0 1px 0 #C2410C; }
-/* « Jouer » : cours animé (rouge + triangle blanc, comme une vidéo). Seulement pour les explications animées */
-.k-btn.k-btn-play { background: #E11D2E; box-shadow: 0 4px 0 #A31220; font-size: 18px; }
-.k-btn.k-btn-play:hover { background: #C81827; }
-.k-btn.k-btn-play:active { box-shadow: 0 1px 0 #A31220; }
 
 /* Bandeau de correction qui monte depuis le bas ; l'icône rebondit une fois */
 .k-sheet-up { animation: k-sheet-up 280ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }

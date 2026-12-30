@@ -1,6 +1,6 @@
 /**
  * Question posée au fil de l'explication animée : QCM, vrai/faux, texte à trous (banque d'étiquettes) ou « relier ».
- * Réponse → correction tout de suite (bonne réponse en vert, explication courte) ; le lecteur affiche ensuite « Jouer ».
+ * Réponse → correction tout de suite (bonne réponse en vert, explication courte) ; le lecteur affiche ensuite « Lire ».
  * Après une ERREUR (fondateur, 2026-12-23) : la bonne réponse est écrite en clair, puis « Voir plus de détails »
  * déroule une explication pas à pas (quiz.details), et la question revient en rattrapage plus tard.
  */
