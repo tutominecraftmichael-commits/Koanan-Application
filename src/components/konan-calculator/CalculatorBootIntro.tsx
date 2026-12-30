@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
-import koneSeriousImg from '../../assets/kone-calculator-serious.png';
+import koneSeriousImg from '../../assets/kone-calculator-serious.webp';
 import { calcSound } from './soundEngine';
 
 export interface CalculatorBootIntroProps {

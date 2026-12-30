@@ -1,6 +1,7 @@
 import React, { StrictMode, Component, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { GraduationCap } from 'lucide-react'
+import './fonts.css'
 import './index.css'
 import App from './App.tsx'
 import { initPwaAutoUpdate } from './services/pwaUpdateService'

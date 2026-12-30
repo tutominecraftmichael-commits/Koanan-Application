@@ -562,7 +562,7 @@ export const StreakPage: React.FC<{ uid: string; onClose: () => void; onStartLes
 
         {/* Le mot de KONAN */}
         <section className="flex items-start gap-3 rounded-3xl border border-sky-200/90 bg-sky-50/80 p-4 dark:border-[#38BDF8]/25 dark:bg-[#38BDF8]/10">
-          <img src="/konan-logo.png" alt="" className="h-10 w-10 shrink-0 rounded-full bg-[#091427] object-contain" />
+          <img src="/konan-logo.webp" alt="" className="h-10 w-10 shrink-0 rounded-full bg-[#091427] object-contain" />
           <div className="min-w-0">
             <p className="konan-kicker">Le mot de KONAN</p>
             <p className="mt-1 text-[13.5px] font-semibold leading-snug text-slate-800 dark:text-slate-100">

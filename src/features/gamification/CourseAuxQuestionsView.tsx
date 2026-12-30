@@ -31,7 +31,7 @@ import {
 } from '../../lib/sound/raceSounds';
 
 const CELLS = 15;
-const THUMB = '/mini-games/course-aux-questions.jpg';
+const THUMB = '/mini-games/course-aux-questions.webp';
 
 export interface CourseAuxQuestionsViewProps {
   userId: string;

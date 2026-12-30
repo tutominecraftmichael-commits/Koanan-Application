@@ -60,7 +60,7 @@ export const ParentReportPage: React.FC<Props> = ({ token, preview }) => {
     <main className="min-h-[100dvh] bg-slate-50 text-slate-900 dark:bg-[#0F172A] dark:text-white">
       <div className="mx-auto w-full max-w-md px-4 pb-10 pt-[max(1.25rem,env(safe-area-inset-top))]">
         <header className="flex items-center gap-3">
-          <img src="/icons/konan-logo-devoir.png" alt="KONAN" className="h-11 w-11 rounded-xl object-contain" />
+          <img src="/icons/konan-logo-devoir.webp" alt="KONAN" className="h-11 w-11 rounded-xl object-contain" />
           <div>
             <p className="text-[12px] font-bold uppercase tracking-[0.1em] text-[#2563EB] dark:text-blue-400">Espace parents</p>
             <h1 className="font-display text-[20px] font-bold leading-tight">Bilan de la semaine</h1>

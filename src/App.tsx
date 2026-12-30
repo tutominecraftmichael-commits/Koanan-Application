@@ -13,6 +13,7 @@ import {
   setActiveSession,
   exportStateToJson,
   importStateFromJson,
+  hasKnownAccount,
   fetchAndMergeCloudState,
 } from './services/storage';
 
@@ -55,14 +56,11 @@ import { autoRegisterWebPush, detachDeviceFromAccount } from './services/webPush
 
 // Layout
 import { Navbar, type PaymentNotice } from './components/layout/Navbar';
-import { SettingsModal } from './components/layout/SettingsModal';
 import { ProFeatureModal } from './components/common/ProFeatureModal';
 import { WaitlistModal } from './components/common/WaitlistModal';
-import { GoogleCalendarSyncModal } from './components/common/GoogleCalendarSyncModal';
 import { PrivacyPolicyModal } from './components/common/PrivacyPolicyModal';
 import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal';
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
-import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
 import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, clearPendingEvents, gamificationOf, lessonXp, miniLessonXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
@@ -81,14 +79,12 @@ import {
 } from './services/friendsApi';
 import type { AvatarConfig } from './lib/avatar/avatarCatalog';
 import type { EditorTab } from './features/avatar/AvatarEditorModal';
-import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
 import { useHolidayEvent } from './components/konan-holiday-event/eventState';
 import { holidayTheme as holidayThemeOf } from './components/konan-holiday-event/eventDateTheme';
 import { HolidayEventBanner } from './components/konan-holiday-event/HolidayEventBanner';
 const HolidayEventOverlay = lazyView(() => import('./components/konan-holiday-event/HolidayEventOverlay').then((m) => m.HolidayEventOverlay));
 const GalleryPage = lazyView(() => import('./components/konan-holiday-event/GalleryPage').then((m) => m.GalleryPage));
 const HolidayAmbientMusic = lazyView(() => import('./components/konan-holiday-event/HolidayAmbientMusic').then((m) => m.HolidayAmbientMusic));
-import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
 import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
 import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, setAdminTier, subscriptionErrorText, type PaidTier, type StudyGoal, type SubscriptionInfo } from './services/subscriptionApi';
@@ -113,17 +109,14 @@ import { BreakSuggestion } from './features/v2/BreakSuggestion';
 // Onglet EDT (refonte 2026-12-09) : grille de la semaine, import photo, révisions dans les heures libres
 const TimetableV2 = lazyView(() => import('./features/v2/TimetableV2').then(m => m.TimetableV2));
 import { recordPlanLesson } from './lib/studyOrganizer';
-import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
 
 
 // Views
 // Le tableau de bord est chargé tout de suite ; les autres pages se chargent à la demande
 // (l'appli démarre ainsi avec ~1 Mo au lieu de ~10 Mo de code). Les cours guidés (≈ 7 Mo)
 // ne sont téléchargés qu'à l'ouverture d'une séance.
-import { DashboardOverview } from './features/dashboard/DashboardOverview';
-// Accueil anti-burnout (2026-12-12) : premier écran de tous, chargé tout de suite (remplace l'ancien accueil)
-import { BurnoutOnboarding } from './features/onboarding/burnout/BurnoutOnboarding';
 import { ViewLoader, ViewErrorBoundary, lazyView, prefetchViews } from './components/common/ViewLoader';
+import { lazyOverlay } from './components/common/lazyOverlay';
 import { tryResolveGradeLevel, canonicalGradeLevel, shouldLaunchInteractiveTutor, matchSubjectToStemCurriculum, studentClassLabel } from './lib/curriculum/curriculumMatcher';
 import { isExamPrepOpenFor } from './lib/featureFlags';
 import { followsIvorianProgram, normalizeCountry } from './lib/country';
@@ -133,6 +126,22 @@ import { gradeInLeague } from './lib/gamification/leagueGrades';
 import { clearAdminSession } from './lib/adminAuth';
 import { isLocalAdminEnvironment } from './lib/adminAccess';
 
+// Accueil anti-burnout (2026-12-12) : premier écran d'un visiteur. À part depuis le 2026-12-30 : un élève déjà
+// connecté ne le voit jamais ; un visiteur le reçoit dès l'ouverture (voir « Visiteur » plus bas).
+const loadOnboarding = () => import('./features/onboarding/burnout/BurnoutOnboarding').then(m => m.BurnoutOnboarding);
+const BurnoutOnboarding = lazyView(loadOnboarding);
+const DashboardOverview = lazyView(() => import('./features/dashboard/DashboardOverview').then(m => m.DashboardOverview));
+// Pages et fenêtres posées par-dessus l'appli : elles ne retardent plus son ouverture
+const loadProfilePage = () => import('./features/profile/ProfilePage').then(m => m.ProfilePage);
+const loadSettingsModal = () => import('./components/layout/SettingsModal').then(m => m.SettingsModal);
+const loadParentLinkCard = () => import('./features/parent-positivity/ParentLinkCard').then(m => m.ParentLinkCard);
+const ProfilePage = lazyOverlay(loadProfilePage, <div className="fixed inset-y-0 right-0 left-[var(--k-side)] z-[80] flex items-center justify-center bg-slate-50 dark:bg-[#0B1120]"><ViewLoader /></div>);
+const PublicProfileSheet = lazyOverlay(() => import('./features/profile/ProfilePage').then(m => m.PublicProfileSheet));
+const ParentLinkCard = lazyOverlay(loadParentLinkCard);
+const SettingsModal = lazyOverlay(loadSettingsModal);
+const GoogleCalendarSyncModal = lazyOverlay(() => import('./components/common/GoogleCalendarSyncModal').then(m => m.GoogleCalendarSyncModal));
+const UltimateCompletionCelebrationModal = lazyOverlay(() => import('./components/celebration/UltimateCompletionCelebrationModal').then(m => m.UltimateCompletionCelebrationModal));
+const SuperProActivationModal = lazyOverlay(() => import('./components/pro/SuperProActivationModal').then(m => m.SuperProActivationModal));
 const loadAuthPage = () => import('./features/auth/AuthPage').then(m => m.AuthPage);
 const loadPdfUploadView = () => import('./features/schedule/PdfUploadView').then(m => m.PdfUploadView);
 const loadSubjectManager = () => import('./features/subjects/SubjectManager').then(m => m.SubjectManager);
@@ -245,6 +254,12 @@ function takeRendezvousParam(): boolean {
     window.history.replaceState(window.history.state, '', `${u.pathname}${u.search}${u.hash}`);
   } catch { /* adresse laissée telle quelle */ }
   return true;
+}
+
+/** Retire l'écran d'ouverture « KONAN » une fois l'écran voisin réellement affiché (jamais une attente entre les deux). */
+function SplashOff() {
+  useEffect(() => { (window as Window & { __konanHideSplash?: () => void }).__konanHideSplash?.(); }, []);
+  return null;
 }
 
 const MINUTE_MS = 60 * 1000;
@@ -1351,9 +1366,12 @@ export function App() {
 
   // Fluidité : dès l'ouverture, on précharge en silence toutes les pages courantes (≈ 300 Ko au total),
   // pour qu'elles s'ouvrent instantanément. Seuls les cours guidés (trop lourds) attendent la séance.
+  // Le premier écran passe AVANT tout (2026-12-30) : sur un réseau lent, ces pages lui prenaient sa place.
   useEffect(() => {
-    prefetchViews([
+    const firstScreen: () => Promise<unknown> = hasKnownAccount() ? loadHomeV2 : loadOnboarding;
+    firstScreen().catch(() => {}).finally(() => prefetchViews([
       loadAuthPage,
+      loadProfilePage, loadSettingsModal, loadParentLinkCard,
       loadSubjectManager, loadFocusMode, loadStatsPageV2, loadPdfUploadView,
       loadHomeV2, loadMatieresV2,
       // 2026-12-10 (« les sections durent à charger ») : onglets de la barre du bas et la leçon elle-même
@@ -1362,7 +1380,7 @@ export function App() {
       () => import('./features/v2/StreakPage'),
       () => import('./features/tutor/InteractiveTutorView'),
       () => import('./lib/curriculum/mastery'),
-    ]);
+    ]));
   }, []);
 
   // Dépôt immédiat des alertes de la semaine (après activation des notifications par l'élève)
@@ -1486,11 +1504,11 @@ export function App() {
     return () => clearTimeout(t);
   }, [sessionRouting, activeView]);
 
-  // Écran d'ouverture « KONAN » (index.html) : retiré dès que l'accueil ou le tableau de bord est prêt
-  // (pas pendant le passage direct d'un élève connecté vers son espace)
+  // Écran d'ouverture « KONAN » (index.html) : retiré dès que le tableau de bord est prêt. L'accueil des visiteurs
+  // le retire lui-même (SplashOff), une fois affiché.
   useEffect(() => {
-    if ((!authPending && !sessionRouting) || activeView !== 'landing') (window as Window & { __konanHideSplash?: () => void }).__konanHideSplash?.();
-  }, [authPending, sessionRouting, activeView]);
+    if (activeView !== 'landing') (window as Window & { __konanHideSplash?: () => void }).__konanHideSplash?.();
+  }, [activeView]);
 
   const showToast = (msg: string, duration = 5000) => {
     // Purge absolue de tous les émojis pour une interface sobre, élégante et professionnelle
@@ -3061,11 +3079,14 @@ export function App() {
             {/* Accueil anti-burnout : emploi du temps, 5 questions, verdict, négociation, classe, semaine, inscription */}
             {activeView === 'landing' && (authPending || sessionRouting) && <ViewLoader />}
             {activeView === 'landing' && !authPending && !sessionRouting && (
-              <BurnoutOnboarding
-                onOpenLogin={() => setActiveView('auth')}
-                onLoginSuccess={(user) => { handleLoginSuccess(user); }}
-                onComplete={(payload) => { handleApplyExtractedSchedule(payload); }}
-              />
+              <>
+                <BurnoutOnboarding
+                  onOpenLogin={() => setActiveView('auth')}
+                  onLoginSuccess={(user) => { handleLoginSuccess(user); }}
+                  onComplete={(payload) => { handleApplyExtractedSchedule(payload); }}
+                />
+                <SplashOff />
+              </>
             )}
 
             {/* Dedicated Google Auth Page */}
@@ -3668,6 +3689,7 @@ export function App() {
       {/* Page Profil façon Duolingo (avatar animé, XP, amis, boutique de skins, mode jour/nuit, confidentialité, paramètres) */}
       {profileScreen && (
         <ProfilePage
+          onUnavailable={() => { setProfileScreen(null); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.'); }}
           initialScreen={profileScreen}
           onClose={() => setProfileScreen(null)}
           name={effectiveStudentName}
@@ -3697,7 +3719,7 @@ export function App() {
           onOpenSubjectSettings={() => { setProfileScreen(null); setActiveView('subjects'); }}
           onOpenGallery={state.userAccount?.isLoggedIn && !state.isDemoMode ? () => setGalleryOpen(true) : undefined}
           parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
-            <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
+            <ParentLinkCard onUnavailable={() => { /* la carte manque simplement, le profil reste utilisable */ }} uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
           ) : undefined}
           ownedCosmetics={holiday.view?.frames.owned || []}
           equippedFrame={holiday.view?.frames.equipped || null}
@@ -3792,6 +3814,7 @@ export function App() {
       {/* Fiche publique d'un élève (ouverte en cliquant sur un joueur dans la Ligue) */}
       {playerCardId && (
         <PublicProfileSheet
+          onUnavailable={() => { setPlayerCardId(null); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.'); }}
           konanId={playerCardId}
           onClose={() => setPlayerCardId(null)}
           onChanged={reloadFriends}
@@ -3799,7 +3822,8 @@ export function App() {
       )}
 
       {/* User Settings & Profile Modal */}
-      <SettingsModal
+      {isSettingsOpen && <SettingsModal
+        onUnavailable={() => { setIsSettingsOpen(false); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.'); }}
         isOpen={isSettingsOpen}
         onClose={() => setIsSettingsOpen(false)}
         userAccount={state.userAccount}
@@ -3843,7 +3867,7 @@ export function App() {
           setIsAcademicGoalModalOpen(true);
         }}
         onOpenPrivacyModal={() => setIsPrivacyModalOpen(true)}
-      />
+      />}
 
       {/* Fiche des formules (Paramètres → « Voir les formules ») */}
       {isPlansOpen && (
@@ -3936,11 +3960,12 @@ export function App() {
       />
 
       {/* Duolingo Super-style Celebration Modal for KONAN PRO */}
-      <SuperProActivationModal
+      {isSuperProModalOpen && <SuperProActivationModal
+        onUnavailable={() => setIsSuperProModalOpen(false)}
         isOpen={isSuperProModalOpen}
         onClose={() => setIsSuperProModalOpen(false)}
         studentName={effectiveStudentName}
-      />
+      />}
 
       {/* KONAN Plus : « Mon objectif » (12, mention, major) — KONE adapte son ton */}
       {isAcademicGoalModalOpen && plusAccess && (
@@ -3956,7 +3981,8 @@ export function App() {
       )}
 
       {/* Google Calendar Sync Modal (ALL DAYS) */}
-      <GoogleCalendarSyncModal
+      {isGoogleCalendarModalOpen && <GoogleCalendarSyncModal
+        onUnavailable={() => { setIsGoogleCalendarModalOpen(false); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.'); }}
         isOpen={isGoogleCalendarModalOpen}
         onClose={() => setIsGoogleCalendarModalOpen(false)}
         sessions={state.studySessions}
@@ -3966,17 +3992,18 @@ export function App() {
         autoOpenedReason={googleCalendarReason}
         onUpgradeToPro={() => handleSelectPlan('pro')}
         onViewPricing={handleViewPricing}
-      />
+      />}
 
       {/* Ultimate 100% Completion Celebration Modal */}
-      <UltimateCompletionCelebrationModal
+      {isUltimateCelebrationOpen && <UltimateCompletionCelebrationModal
+        onUnavailable={handleContinueNewCycle}
         isOpen={isUltimateCelebrationOpen}
         onClose={handleContinueNewCycle}
         onContinue={handleContinueNewCycle}
         studentName={effectiveStudentName}
         totalPlannedMinutes={state.studySessions.reduce((acc, s) => acc + s.durationMinutes, 0)}
         totalSessionsCount={state.studySessions.length}
-      />
+      />}
 
 
 

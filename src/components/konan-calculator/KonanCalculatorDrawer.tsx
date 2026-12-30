@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Calculator, Check, ChevronRight, Copy, History, Volume2, VolumeX } from 'lucide-react';
-import koneSeriousImg from '../../assets/kone-calculator-serious.png';
+import koneSeriousImg from '../../assets/kone-calculator-serious.webp';
 import { CalculatorBootIntro } from './CalculatorBootIntro';
 import { CalculatorDisplay } from './CalculatorDisplay';
 import { CalculatorHistorySheet, type CalcHistoryItem } from './CalculatorHistorySheet';

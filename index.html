@@ -71,12 +71,10 @@
         }
       }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <!-- Police arrondie : écran d'ouverture (KONAN) et titres de l'appli (design « aube », 2026-12-14) -->
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+    <!-- Les polices de l'appli sont dans src/fonts.css. Ici, seulement les 4 lettres du mot KONAN (Nunito 900, 1 Ko) :
+         l'écran d'ouverture s'affiche dès les premiers octets, sans attendre aucun fichier. -->
     <style>
+      @font-face { font-family: 'KONAN Ouverture'; font-weight: 900; src: url(data:font/woff2;base64,d09GMgABAAAAAAPMABAAAAAAB0gAAANyAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgRgcLgZgP1NUQVREAEQRCAqDLIJqCwwAATYCJAMUBCAFg3wHIAwHG+YFyB4HjuvA8ZZIVLpJP4N46i+r1/2HEdcRfrKQbiFuiyOAmd2TpROEPrLLuf8PWJk8aPewF0gtWLkWiiZV0oZoctcHhGkC2hq6pv6tQQaWuAFGiU+sLLGyQSc4sGyQURS1DnCiA92wbdBW5bg+/xYECAQAFIJgIQjgJUMGc5eymhZwmWGaBC5bTRC4sAAYgwDSn9YQ2AICCBYKN4IbRQMWoIcsFiwAMO8BQLeZ5+b1zGJ8mBaW+DQKvSasLYbaQwewLsBsS53SE3GA8qkiAHrjVqQCfCoBg1Pg/Sx5J/BJR/X95f9SsJqKHQc1F0CequNAHDOyRxVEulBSyhCWIxTw4SaCEoTIXeiUxM8BZBeIR08EQAEaiGRGgEgWGgDc40Z2VK3+TQjV/aw5Zvaa3QgAAIIYQwgADgC8gBOYBGwGAKwbPpmq5UyKCw/O33y+9O7f+hPgv5xVPv/80d53JK4t37Gw5e61vyguyC7J3/wWx7ijDv7DQEDp7YsUfx7RIcXX86/2/fyiuryMPVaPeHfvj6S9uqHIqpMzASrwH/T93ZFxdw3SAP/t24y9JSvwJ+wy7o7XR0Yz9naVu96iw/+fMdGdExISU/wRZoLfL2KlTdPRXZMWlTUitxOT+8UzwOVo8AeJ5Mhtf7RrZP+3s95nP1CfAxLXeEf1Siv8RO+ruyh3LSLIN/klVL22rzHbnXEwOtA+EhLQvLSN30fI2BhlxaWMTEjoU5IzPbN55kaY6e1/0VV0JeckTeqrXEpq6H/eWXyJBKhqhfr5qZUNU8s7DbfL9Sm9GqSWdQ6vjgAABNAL6szkoJ3+kDbf3Fq/BHgYs/oX4Emj1angbL6p3+oS4EQBIPCWZDq1BkNgEwRjO4d8pVH+EKzO0SHf6dCpxKEAB0kjlDDmBeBDI5YHWMG1GC8keMArglmG17TA1Vv1eAc11eGcJIiJEAgkDgJBRuI9ePGC+HeBHJhsEFJEMmiYqBIxSMIb1o7GY3GIOgaER2CxSo0jNINqFMo2NI2O/xwJkCxOmgRJCnm2OvXqlFY6GmhSsYx1NWpt6QfkFsMUE7Rc+wBJEiRKEaAFQHSxMbo10GAC2jBSFDJ8FQfvQxUgAncnFLos8eKx/bpzDEPiDMPkkm9jGEtCY2AIoYuHZjJFMmNwM9uoLXifmEnbLDMA) format('woff2'); }
       /* Écran d'ouverture : après le visage (écran du téléphone), « KONAN » sur le même bleu ciel */
       #konan-splash {
         position: fixed; inset: 0; z-index: 2147483000;
@@ -93,7 +91,7 @@
       /* Le téléphone colore sa barre du bas avec le fond de la page : bleu ciel tant que l'écran est là */
       html.konan-splash-on, html.konan-splash-on body { background: #90D8F8 !important; }
       #konan-splash-word {
-        font-family: 'Nunito', 'Arial Rounded MT Bold', 'Arial Black', sans-serif;
+        font-family: 'KONAN Ouverture', 'Nunito', 'Arial Rounded MT Bold', 'Arial Black', sans-serif;
         font-weight: 900;
         font-size: clamp(44px, 14vw, 84px);
         letter-spacing: 0.04em;

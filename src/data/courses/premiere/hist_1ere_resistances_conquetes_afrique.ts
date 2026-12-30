@@ -52,7 +52,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
                 "heading": "1. Défendre la souveraineté et la liberté",
                 "narration": "Face aux postes de douane et aux convocations cavalières des officiers français, les rois et chefs locaux défendent d'abord l'intégrité et la liberté de leurs États.",
                 "caption": "Cause politique : défendre la souveraineté et la dignité",
-                "imageSrc": "/course-images/hist-resistances-ci/scene-1-souverainete.jpg",
+                "imageSrc": "/course-images/hist-resistances-ci/scene-1-souverainete.webp",
                 "imageAlt": "Un chef traditionnel ivoirien accompagné de notables et guerriers fait face à deux officiers coloniaux à l'entrée d'un village."
               },
               {
@@ -61,7 +61,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
                 "heading": "2. Protéger les échanges sur la lagune",
                 "narration": "Sur la côte, les peuples Alladian et Abouré refusent de perdre leur rôle d'intermédiaires commerciaux et leurs taxes lorsque les Français traitent directement avec l'intérieur.",
                 "caption": "Cause économique : rôle d'intermédiaires des peuples côtiers",
-                "imageSrc": "/course-images/hist-resistances-ci/scene-2-commerce-lagune.jpg",
+                "imageSrc": "/course-images/hist-resistances-ci/scene-2-commerce-lagune.webp",
                 "imageAlt": "Commerçants côtiers ivoiriens déchargeant des jarres d'huile de palme et paniers depuis des pirogues sur la lagune Ébrié."
               },
               {
@@ -70,7 +70,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
                 "heading": "3. Préserver les sociétés et traditions islamiques",
                 "narration": "Dans le Nord, les peuples islamisés s'opposent à la conquête coloniale, perçue comme une menace pour leurs sociétés, leurs mosquées et leurs traditions religieuses.",
                 "caption": "Cause religieuse : protection des sociétés islamiques (ex. Kong)",
-                "imageSrc": "/course-images/hist-resistances-ci/scene-3-kong-traditions.jpg",
+                "imageSrc": "/course-images/hist-resistances-ci/scene-3-kong-traditions.webp",
                 "imageAlt": "Notables et lettrés réunis devant une mosquée traditionnelle en banco de style Kong en Côte d'Ivoire."
               }
             ],

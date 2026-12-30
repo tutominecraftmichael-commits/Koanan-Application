@@ -11,7 +11,7 @@
 // est gardé au moment où il est chargé. Un cours ouvert une fois reste donc disponible sans Internet.
 // Les fichiers /assets/ ne changent jamais de contenu : ils sont gardés d'une version à l'autre.
 
-const SW_VERSION = 'v-2026-12-29-01';
+const SW_VERSION = 'v-2026-12-30-01';
 const SHELL_CACHE = 'konan-shell-v1';   // page d'accueil, icônes, petits fichiers fixes (rafraîchis à chaque version)
 const ASSETS_CACHE = 'konan-assets-v1'; // morceaux de l'application et cours (nom unique par contenu)
 // Voix des explications animées (2026-12-25) : nom unique par texte dit, donc jamais périmées ;
@@ -23,8 +23,10 @@ const MAX_ASSETS = 400; // au-delà, les plus anciens morceaux sont oubliés
 const MAX_VOICE_FILES = 1200;
 const SHELL_FILES = [
   '/', '/manifest.json', '/konan-splash.js', '/favicon.svg', '/favicon.png',
-  '/icons/konan-icon-192.png', '/icons/konan-icon-512.png', '/icons/apple-touch-icon.png',
+  '/icons/konan-icon-192.png', '/icons/apple-touch-icon.png',
 ];
+// Réseau très lent (2026-12-30) : au-delà de ce délai, la page gardée s'ouvre, au lieu d'un écran bleu qui dure
+const NAVIGATION_WAIT_MS = 2500;
 // Même clé publique que l'application (src/services/webPushService.ts)
 const VAPID_PUBLIC_KEY = 'BFMUUoknQ9de4CCl1wew4j3SGHtMDBRpk9DhE1vAH3OewLXF8m43FhO26yq1X5eeOZ97jNvbScN_41u10gxy4PY';
 
@@ -60,7 +62,7 @@ function cacheable(response, expectHtml = false) {
   return expectHtml ? type.includes('text/html') : !type.includes('text/html');
 }
 
-/** Interface de base : la page d'accueil, ses fichiers de démarrage (JS et CSS) et les icônes. */
+/** Interface de base : la page d'accueil, ses fichiers de démarrage (JS, CSS, polices) et les icônes. */
 async function precacheShell() {
   const shell = await caches.open(SHELL_CACHE);
   const assets = await caches.open(ASSETS_CACHE);
@@ -72,12 +74,19 @@ async function precacheShell() {
         // Les fichiers de démarrage cités par la page d'accueil (noms uniques /assets/…)
         const html = await res.text();
         const files = [...new Set(html.match(/\/assets\/[^"'\s)]+\.(?:js|css)/g) || [])];
-        await Promise.all(files.map(async (file) => {
+        const keep = async (file) => {
           try {
             const r = await fetch(file);
-            if (cacheable(r)) await assets.put(file, r);
+            if (!cacheable(r)) return;
+            await assets.put(file, r.clone());
+            // Les deux polices de l'appli (texte et titres, alphabet latin), citées par la feuille de style
+            if (file.endsWith('.css')) {
+              const css = await r.text();
+              await Promise.all([...new Set(css.match(/\/assets\/(?:nunito|ibm-plex-sans)-latin-[\w-]{8}\.woff2/g) || [])].map(keep));
+            }
           } catch { /* sera gardé à sa première utilisation */ }
-        }));
+        };
+        await Promise.all(files.map(keep));
       }
     } catch { /* hors ligne pendant l'installation : gardé plus tard */ }
   }));
@@ -217,11 +226,32 @@ self.addEventListener('notificationclick', (event) => {
   );
 });
 
-// Règles : la page → réseau d'abord (copie gardée pour le hors ligne) ; /assets/ (application, cours,
-// QCM) → copie gardée d'abord, sinon réseau puis gardée ; /api/ (KONE, serveur) jamais intercepté ;
-// les autres sites (polices Google, Firebase) jamais interceptés : la politique de sécurité du site
-// (connect-src) interdirait au Service Worker de télécharger les polices. Hors ligne, le téléphone
-// affiche simplement sa police système.
+/**
+ * La page de l'application : réseau d'abord. Sans réponse après NAVIGATION_WAIT_MS, la page gardée s'ouvre.
+ * La réponse arrivée trop tard n'est PAS gardée : la page gardée doit rester celle dont les fichiers /assets/
+ * sont sur le téléphone (sinon, hors ligne, l'appli ne s'ouvrirait plus). La nouvelle version arrive par
+ * version.json (pwaUpdateService), qui vide la page gardée puis recharge.
+ */
+async function navigationResponse(request, isCoursePage) {
+  const network = fetch(request, { cache: 'no-cache' });
+  const saved = await caches.match('/index.html', { ignoreVary: true });
+  if (saved && !isCoursePage) {
+    let timer;
+    const late = new Promise((resolve) => { timer = setTimeout(() => resolve(null), NAVIGATION_WAIT_MS); });
+    const first = await Promise.race([network, late]).finally(() => clearTimeout(timer));
+    if (!first) {
+      network.catch(() => {});
+      return saved;
+    }
+    return first;
+  }
+  return network;
+}
+
+// Règles : la page → réseau d'abord (copie gardée pour le hors ligne ou un réseau très lent) ; /assets/
+// (application, cours, QCM, polices) → copie gardée d'abord, sinon réseau puis gardée ; images → copie gardée
+// affichée tout de suite, puis rafraîchie en silence ; /api/ (KONE, serveur) jamais intercepté ; les autres
+// sites (Firebase) jamais interceptés.
 self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET') return;
@@ -238,9 +268,10 @@ self.addEventListener('fetch', (event) => {
   if (request.mode === 'navigate') {
     event.respondWith((async () => {
       try {
-        const res = await fetch(request, { cache: 'no-cache' });
         // Les pages publiques des cours (/cours/…, pour Google) ne sont PAS l'appli : jamais gardées comme coquille
-        if (cacheable(res, true) && !url.pathname.startsWith('/cours')) {
+        const isCoursePage = url.pathname.startsWith('/cours');
+        const res = await navigationResponse(request, isCoursePage);
+        if (cacheable(res, true) && !isCoursePage) {
           const copy = res.clone();
           caches.open(SHELL_CACHE).then((c) => c.put('/index.html', copy)).catch(() => {});
         }
@@ -278,7 +309,24 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Autres fichiers du site (icônes, images, sons) : réseau d'abord, copie gardée pour le hors ligne
+  // Images et icônes : la copie gardée d'abord (aucune attente), rafraîchie en silence pour la fois suivante
+  // (et le petit fichier de l'écran d'ouverture, qui ne doit jamais faire attendre l'appli)
+  if (/\.(?:png|jpe?g|webp|svg|gif|ico)$/i.test(url.pathname) || url.pathname === '/konan-splash.js') {
+    event.respondWith((async () => {
+      const cache = await caches.open(SHELL_CACHE);
+      const cached = await cache.match(request, { ignoreVary: true });
+      const fresh = fetch(request).then((res) => {
+        if (cacheable(res)) event.waitUntil(cache.put(request, res.clone()).catch(() => {}));
+        return res;
+      });
+      if (!cached) return fresh.catch(() => Response.error());
+      event.waitUntil(fresh.catch(() => {}));
+      return cached;
+    })());
+    return;
+  }
+
+  // Autres fichiers du site (sons, réglages) : réseau d'abord, copie gardée pour le hors ligne
   event.respondWith((async () => {
     try {
       const res = await fetch(request);

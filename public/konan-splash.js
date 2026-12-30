@@ -10,6 +10,23 @@
     el.addEventListener('dragstart', block);
   }
 
+  // Le premier écran est demandé tout de suite, en même temps que l'application, au lieu d'attendre qu'elle ait
+  // démarré : l'accueil pour un visiteur, l'espace de l'élève s'il a déjà un compte sur ce téléphone.
+  // Les noms des fichiers sont écrits sur #konan-splash à la construction du site (vite.config.ts).
+  try {
+    var known = false;
+    for (var i = 0; i < localStorage.length && !known; i++) known = /^konan_ai_user_(?!guest)/.test(localStorage.key(i) || '');
+    var files = (el && el.getAttribute(known ? 'data-eleve' : 'data-visiteur')) || '';
+    files.split(' ').forEach(function (href) {
+      if (!href) return;
+      var link = document.createElement('link');
+      link.rel = 'modulepreload';
+      link.crossOrigin = '';
+      link.href = href;
+      document.head.appendChild(link);
+    });
+  } catch { /* stockage bloqué : l'application le demandera elle-même */ }
+
   var MIN_MS = 450; // juste le temps de voir « KONAN », puis l'appli
   var done = false;
   window.__konanHideSplash = function () {

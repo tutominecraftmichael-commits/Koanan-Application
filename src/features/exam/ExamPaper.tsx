@@ -205,7 +205,7 @@ export const ExamPaper: React.FC<ExamPaperProps> = ({
     >
       <header className="kp-head">
         <div className="kp-logo">
-          <img src="/icons/konan-logo-devoir.png" alt="" />
+          <img src="/icons/konan-logo-devoir.webp" alt="" />
           <span>KONAN</span>
         </div>
         <div className="kp-center">

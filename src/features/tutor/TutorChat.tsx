@@ -203,7 +203,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
   // Humeur de la peluche : en forme si la bougie brille, un peu boudeur sinon (jamais bloqué)
   const candleLit = candleLevel > 0;
   const batteryPct = candleLit ? 100 : 40;
-  const faceSrc = candleLit ? '/konan-plush/face.webp' : '/konan-plush/moods/annoyed.png';
+  const faceSrc = candleLit ? '/konan-plush/face.webp' : '/konan-plush/moods/annoyed.webp';
   const [state, setState] = useState<Stored>(() => {
     const stored = readStored(uid);
     // Venu d'une autre leçon : nouvelle discussion sur cette notion

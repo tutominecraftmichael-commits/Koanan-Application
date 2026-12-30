@@ -809,6 +809,15 @@ export function setActiveSession(session: ActiveSession | null): void {
 /**
  * Backward compatibility functions
  */
+/** Un élève s'est-il déjà connecté sur ce téléphone ? (sert seulement à choisir l'écran préparé en premier) */
+export function hasKnownAccount(): boolean {
+  try {
+    return Object.keys(localStorage).some((k) => k.startsWith(USER_STORAGE_PREFIX) && k !== `${USER_STORAGE_PREFIX}guest`);
+  } catch {
+    return false;
+  }
+}
+
 export function loadAppState(): AppState {
   try {
     // Purger toute session résiduelle au démarrage : à l'entrée dans l'application,

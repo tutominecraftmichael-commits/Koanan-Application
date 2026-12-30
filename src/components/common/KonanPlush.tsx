@@ -3,9 +3,9 @@
  *
  * Vraie animation image par image (stop-motion) + rendus 3D studio officiels selon la batterie (`battery`, 0 à 100) :
  *   - 50 % à 100 % (happy)   : Bleu / En forme (souriant, `public/konan-plush/anim/*.webp`)
- *   - 6 % à 49 %  (annoyed) : Orange / Agacé (`public/konan-plush/moods/annoyed.png`)
- *   - 1 % à 5 %   (angry)   : Rouge / Très fâché (`public/konan-plush/moods/angry.png`)
- *   - 0 %         (strike)  : Rouge foncé / En grève, tourne le dos (`public/konan-plush/moods/strike.png` + cadenas)
+ *   - 6 % à 49 %  (annoyed) : Orange / Agacé (`public/konan-plush/moods/annoyed.webp`)
+ *   - 1 % à 5 %   (angry)   : Rouge / Très fâché (`public/konan-plush/moods/angry.webp`)
+ *   - 0 %         (strike)  : Rouge foncé / En grève, tourne le dos (`public/konan-plush/moods/strike.webp` + cadenas)
  */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Lock } from 'lucide-react';
@@ -28,9 +28,9 @@ type Frame = typeof FRAMES[number];
 const src = (f: Frame) => `/konan-plush/anim/${f}.webp`;
 
 const STUDIO_MOOD_SRC: Record<Exclude<KoneMoodTier, 'happy'>, string> = {
-  annoyed: '/konan-plush/moods/annoyed.png',
-  angry: '/konan-plush/moods/angry.png',
-  strike: '/konan-plush/moods/strike.png',
+  annoyed: '/konan-plush/moods/annoyed.webp',
+  angry: '/konan-plush/moods/angry.webp',
+  strike: '/konan-plush/moods/strike.webp',
 };
 
 interface Step { f: Frame; ms: number }
