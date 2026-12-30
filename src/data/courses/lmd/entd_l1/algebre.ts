@@ -3111,7 +3111,7 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
           },
           {
             name: 'Sommes trigonométriques par série géométrique',
-            formula: '\\sum_{k=0}^{n} e^{ik\\theta} = \\begin{cases} n + 1 & \\text{si } \\theta \\equiv 0 \\pmod{2\\pi} \\\\ \\dfrac{1 - e^{i(n+1)\\theta}}{1 - e^{i\\theta}} = e^{i\\frac{n\\theta}{2}} \\dfrac{\\sin\\frac{(n+1)\\theta}{2}}{\\sin\\frac{\\theta}{2}} & \\text{sinon} \\end{cases}',
+            formula: '\\text{Si } \\theta \\equiv 0 \\pmod{2\\pi} : \\sum_{k=0}^{n} e^{ik\\theta} = n + 1 ; \\text{Sinon : } \\sum_{k=0}^{n} e^{ik\\theta} = \\dfrac{1 - e^{i(n+1)\\theta}}{1 - e^{i\\theta}} = e^{i\\frac{n\\theta}{2}} \\dfrac{\\sin\\frac{(n+1)\\theta}{2}}{\\sin\\frac{\\theta}{2}}',
             note: 'En prenant Re(...) et Im(...), on obtient d’un seul coup ∑ cos(kθ) et ∑ sin(kθ) !',
           },
         ],

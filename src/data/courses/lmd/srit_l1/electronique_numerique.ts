@@ -366,7 +366,7 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               "La conversion entre le binaire naturel $B = (b_{n-1}b_{n-2}\\dots b_0)_2$ et le code de Gray $G = (g_{n-1}g_{n-2}\\dots g_0)_{\\text{Gray}}$ se réalise matériellement à l'aide de portes OU-Exclusif (XOR, noté $\\oplus$). Pour passer du Binaire au Gray, on conserve le bit de poids fort ($g_{n-1} = b_{n-1}$) puis chaque bit $g_i$ est le XOR entre le bit binaire de rang supérieur $b_{i+1}$ et le bit binaire de même rang $b_i$. Inversement, pour passer du Gray au Binaire, on conserve $b_{n-1} = g_{n-1}$ puis on calcule de gauche à droite $b_i = b_{i+1} \\oplus g_i$.",
             formula: {
               name: 'Équations de conversion Binaire ↔ Gray',
-              formula: '\\begin{cases} g_{n-1} = b_{n-1}, & g_i = b_{i+1} \\oplus b_i \\\\ b_{n-1} = g_{n-1}, & b_i = b_{i+1} \\oplus g_i = \\bigoplus_{k=i}^{n-1} g_k \\end{cases} \\quad (0 \\le i \\le n-2)',
+              formula: 'g_{n-1} = b_{n-1}, \\; g_i = b_{i+1} \\oplus b_i ; b_{n-1} = g_{n-1}, \\; b_i = b_{i+1} \\oplus g_i = \\bigoplus_{k=i}^{n-1} g_k ; \\text{avec } 0 \\le i \\le n-2',
               note: 'Rappel XOR : 0 ⊕ 0 = 0, 0 ⊕ 1 = 1, 1 ⊕ 0 = 1, 1 ⊕ 1 = 0.',
             },
             keyRule:
@@ -874,7 +874,7 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               "Trois théorèmes remarquables permettent d'éliminer les termes ou littéraux redondants sans passer par une table de vérité : 1) le théorème d'absorption ($A + A\\cdot B = A$ et sa forme duale $A\\cdot(A + B) = A$), où le terme le plus court absorbe le terme qui le contient ; 2) le théorème d'allègement ou d'absorption du complément ($A + \\bar{A}\\cdot B = A + B$ et $A\\cdot(\\bar{A} + B) = A\\cdot B$) ; 3) le théorème de consensus ($A\\cdot B + \\bar{A}\\cdot C + B\\cdot C = A\\cdot B + \\bar{A}\\cdot C$), où le terme de consensus $B\\cdot C$ formé à partir des deux termes contenant $A$ et $\\bar{A}$ est totalement redondant et se supprime.",
             formula: {
               name: 'Théorèmes fondamentaux de simplification algébrique',
-              formula: '\\begin{aligned} &\\text{Absorption : } A + A\\cdot B = A \\\\ &\\text{Allègement : } A + \\bar{A}\\cdot B = A + B \\\\ &\\text{Consensus : } A\\cdot B + \\bar{A}\\cdot C + B\\cdot C = A\\cdot B + \\bar{A}\\cdot C \\end{aligned}',
+              formula: '\\text{Absorption : } A + A\\cdot B = A ; \\text{Allègement : } A + \\bar{A}\\cdot B = A + B ; \\text{Consensus : } A\\cdot B + \\bar{A}\\cdot C + B\\cdot C = A\\cdot B + \\bar{A}\\cdot C',
               note: 'Preuve du consensus : BC = BC(A + Ā) = ABC + ĀBC, absorbés respectivement par AB et ĀC.',
             },
             keyRule:
@@ -1969,7 +1969,7 @@ export const ELECTRONIQUE_NUMERIQUE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               "En plus de leurs entrées synchrones ($D$, $J, K$, $T$) qui attendent le front actif de l'horloge $CLK$, les bascules intégrées industrielles comportent deux entrées de forçage ASYNCHRONES prioritaires : Preset (notée $PR$ ou $SD$ pour Set Direct) qui force immédiatement la sortie à $Q = 1$, et Clear (notée $CLR$ ou $RD$ pour Reset Direct) qui force immédiatement la sortie à $Q = 0$, indépendamment de l'horloge et des entrées synchrones. Ces entrées sont le plus souvent actives à l'état BAS ($\\overline{PR}$ et $\\overline{CLR}$, repérées par une bulle d'inversion) : pour que la bascule fonctionne normalement en mode synchrone avec l'horloge, il faut donc maintenir en permanence $\\overline{PR} = 1$ et $\\overline{CLR} = 1$.",
             formula: {
               name: 'Priorité des entrées asynchrones actives à l’état bas (PR̄, CLR̄)',
-              formula: '\\begin{cases} \\overline{PR} = 0,\\; \\overline{CLR} = 1 \\implies Q = 1 \\text{ immédiatement (sans attendre } CLK\\text{)} \\\\ \\overline{PR} = 1,\\; \\overline{CLR} = 0 \\implies Q = 0 \\text{ immédiatement (sans attendre } CLK\\text{)} \\\\ \\overline{PR} = 1,\\; \\overline{CLR} = 1 \\implies \\text{Fonctionnement synchrone normal sur front de } CLK \\end{cases}',
+              formula: '\\overline{PR} = 0,\\; \\overline{CLR} = 1 \\implies Q = 1 \\text{ immédiatement (sans attendre } CLK\\text{)} ; \\overline{PR} = 1,\\; \\overline{CLR} = 0 \\implies Q = 0 \\text{ immédiatement (sans attendre } CLK\\text{)} ; \\overline{PR} = 1,\\; \\overline{CLR} = 1 \\implies \\text{Fonctionnement synchrone normal sur front de } CLK',
               note: 'La combinaison PR̄ = 0 et CLR̄ = 0 simultanément est interdite.',
             },
             keyRule:

@@ -3073,7 +3073,7 @@ export const MODELE_DEV_ECO_NUM_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
         formulas: [
           {
             name: 'Double axe de la régulation des plateformes',
-            formula: '\\text{Régulation} = \\underbrace{\\text{Concurrence, Fiscalité, Travail, PME}}_{\\text{Enjeux économiques}} + \\underbrace{\\text{Données, Algorithmes, Modération, Souveraineté}}_{\\text{Enjeux numériques}}',
+            formula: '\\text{Régulation} = \\text{enjeux économiques} + \\text{enjeux numériques} ; \\text{Enjeux économiques : concurrence, fiscalité, travail, PME} ; \\text{Enjeux numériques : données, algorithmes, modération, souveraineté}',
             note: 'Complémentarité entre droit de la concurrence, droit fiscal, droit social et protection des données.',
           },
         ],

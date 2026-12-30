@@ -1996,7 +1996,7 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               'Un élément $\\alpha \\in K$ est une **racine d’ordre de multiplicité $m \\in \\mathbb{N}^*$** de $P \\in K[X]$ si $(X - \\alpha)^m$ divise $P(X)$ mais $(X - \\alpha)^{m+1}$ ne divise pas $P(X)$, autrement dit $P(X) = (X - \\alpha)^m Q(X)$ avec $Q(\\alpha) \\neq 0$. En caractéristique $0$ ($K = \\mathbb{Q}, \\mathbb{R}, \\mathbb{C}$), la formule de Taylor fournit la caractérisation pratique fondamentale : $\\alpha$ est racine d’ordre $m$ de $P$ si et seulement si $P(\\alpha) = P\'(\\alpha) = \\cdots = P^{(m-1)}(\\alpha) = 0$ et $P^{(m)}(\\alpha) \\neq 0$.',
             formula: {
               name: 'Racine simple, double, triple',
-              formula: '\\begin{cases} \\text{Racine simple } (m=1) : P(\\alpha) = 0 \\text{ et } P\'(\\alpha) \\neq 0 \\\\ \\text{Racine double } (m=2) : P(\\alpha) = P\'(\\alpha) = 0 \\text{ et } P\'\'(\\alpha) \\neq 0 \\end{cases}',
+              formula: '\\text{Racine simple } (m=1) : P(\\alpha) = 0 \\text{ et } P\'(\\alpha) \\neq 0 ; \\text{Racine double } (m=2) : P(\\alpha) = P\'(\\alpha) = 0 \\text{ et } P\'\'(\\alpha) \\neq 0',
               note: 'Un polynôme P ∈ C[X] est à racines simples si et seulement si PGCD(P, P\') = 1.',
             },
             keyRule:
