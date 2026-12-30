@@ -9,8 +9,6 @@ import { hasExplainer } from '../explainer/registry';
 import type { ResumeTarget } from './resumeTarget';
 import { SubjectTile } from './SubjectGlyph';
 
-const QUIET = 'k-tile mt-5 flex min-h-[50px] w-full items-center justify-center gap-2 rounded-2xl px-4 font-display text-[16px] font-extrabold !text-blue-700 dark:!text-blue-200 flat:mt-3.5 flat:min-h-[46px] cursor-pointer';
-
 /**
  * « À reprendre » (fondateur 2026-12-26) : en haut de l'accueil et de « Mes matières », un seul gros bouton qui
  * lance tout de suite la prochaine mini-leçon (« où est-ce que je clique en 1 seconde ? »).
@@ -32,11 +30,7 @@ export const ResumeCard: React.FC<{
   footer?: React.ReactNode;
   /** Une seule ligne (« Mes matières » sur ordinateur, au-dessus de la grille des matières) */
   compact?: boolean;
-  /** Sous un rendez-vous avec KONAN : pas une deuxième mascotte. */
-  noMascot?: boolean;
-  /** Le jour d'un rendez-vous, cette leçon est en plus : bouton clair, le bleu reste au rendez-vous. */
-  quiet?: boolean;
-}> = ({ target, onLaunch, onAskProf, label = 'À reprendre', ctaLabel, buttonDecor, footer, compact = false, noMascot = false, quiet = false }) => {
+}> = ({ target, onLaunch, onAskProf, label = 'À reprendre', ctaLabel, buttonDecor, footer, compact = false }) => {
   const { card, track, chapter, point } = target;
   const { ref: mascotRef, hop: mascotHop } = useMascotCheer<HTMLButtonElement>();
   // Volet (« Numérique ») sur la ligne du chapitre : « Mathématiques · Numérique » se coupait en deux lignes
@@ -56,7 +50,7 @@ export const ResumeCard: React.FC<{
             {ready ? <MathRenderer text={point.title} /> : card.title}
           </p>
           <p className="mt-0.5 line-clamp-1 text-[13px] text-slate-600 dark:text-slate-400">
-            {ready ? <>{isVideo && 'Vidéo animée · '}{card.title} · Leçon {point.index + 1} sur {chapter.points.length}</> : 'Ton prof en est à quel chapitre ?'}
+            {ready ? <>{card.title} · Leçon {point.index + 1} sur {chapter.points.length}</> : 'Ton prof en est à quel chapitre ?'}
           </p>
         </div>
         <button type="button" onClick={() => (ready ? onLaunch(point.id) : onAskProf())} className="k-btn !w-auto shrink-0 !px-6">
@@ -77,9 +71,9 @@ export const ResumeCard: React.FC<{
           <p className="mt-0.5 line-clamp-2 break-words font-display text-[19px] font-black leading-tight text-slate-900 dark:text-white">{card.title}</p>
         </div>
         {/* KONAN sourit ; il saute si on le touche */}
-        {!noMascot && <button type="button" ref={mascotRef} onClick={mascotHop} aria-label="KONAN" className="-my-2 -mr-1 shrink-0 cursor-pointer">
+        <button type="button" ref={mascotRef} onClick={mascotHop} aria-label="KONAN" className="-my-2 -mr-1 shrink-0 cursor-pointer">
           <KonanMascot pose="wave" size={58} still />
-        </button>}
+        </button>
       </div>
       {track.positioned && chapter ? (
         <>
@@ -112,8 +106,8 @@ export const ResumeCard: React.FC<{
             <span className="shrink-0 font-display text-[15px] font-black tabular-nums dark:brightness-150" style={{ color: card.color }}>{chapter.percent} %</span>
           </div>
           {point && (
-            <button type="button" onClick={() => onLaunch(point.id)} className={quiet ? QUIET : 'k-btn relative mt-5 flat:mt-3.5 flat:!min-h-[46px]'}>
-              {!quiet && buttonDecor}
+            <button type="button" onClick={() => onLaunch(point.id)} className="k-btn relative mt-5 flat:mt-3.5 flat:!min-h-[46px]">
+              {buttonDecor}
               <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />
               {cta}
             </button>
@@ -123,9 +117,9 @@ export const ResumeCard: React.FC<{
       ) : (
         <>
           <p className="mt-4 text-[14.5px] leading-relaxed text-slate-700 dark:text-slate-300">
-            Ton prof en est à quel chapitre ? Réponds une fois : KONAN ouvre les chapitres déjà vus en classe.
+            Ton prof en est à quel chapitre{'\u00a0'}? Réponds une fois{'\u00a0'}: KONAN ouvre les chapitres déjà vus en classe.
           </p>
-          <button type="button" onClick={onAskProf} className={quiet ? QUIET : 'k-btn mt-5'}>
+          <button type="button" onClick={onAskProf} className="k-btn mt-5">
             Répondre
           </button>
         </>

@@ -13,7 +13,7 @@ type Props = Omit<RendezvousSessionProps, 'grade' | 'cards' | 'refresh' | 'onClo
   onOpenChange: (open: boolean) => void;
 };
 
-/** Les écrans des rendez-vous avec KONAN, ouverts depuis la carte de l'accueil ou une notification (RDV_OPEN_EVENT). */
+/** Les écrans des rendez-vous avec KONAN, ouverts depuis la barre du bas ou une notification (RDV_OPEN_EVENT). */
 export const RendezvousHost: React.FC<Props> = ({ grade, inLesson, onOpenChange, ...rest }) => {
   const { cards, refresh } = useSubjectCards(rest.userId, grade);
   const [open, setOpen] = useState<RdvOpen | null>(waitingOpen);

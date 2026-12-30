@@ -10,7 +10,7 @@ import {
   X,
   XCircle
 } from 'lucide-react';
-import type { ActiveAppView, UserAccount } from '../../types';
+import type { ActiveAppView, ClassSlot, UserAccount } from '../../types';
 import type { FriendCard, FriendNotice, FriendQuest, QuestNotice } from '../../services/friendsApi';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { getDisplayAvatar } from '../../lib/avatar';
@@ -26,6 +26,8 @@ import { BarChart3, BookOpen, CalendarDays, Home, Infinity as InfinityIcon, User
 import { CandleIcon } from '../../features/v2/CandleIcon';
 import { useScreenShape } from '../../lib/useScreenShape';
 import { SideNav, type SideNavItem } from './SideNav';
+import { lazyOverlay } from '../common/lazyOverlay';
+import { RendezvousTabButton } from '../../features/rendezvous/RendezvousTabButton';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { ParentEncouragementList, useParentInbox } from '../../features/parent-positivity/ParentRuntime';
 import { markAllParentRead } from '../../features/parent-positivity/parentStore';
@@ -282,6 +284,8 @@ export interface NavbarProps {
   profileOpen?: boolean;
   /** Division actuelle de l'élève dans la Ligue (1=Bronze, 2=Argent, 3=Gold, 4=Diamant, 5=Perle) */
   leagueDivision?: number | null;
+  /** Rendez-vous avec KONAN : la tête-cube dans la barre du bas (absent : pas de rendez-vous pour ce compte) */
+  rendezvous?: { userId: string; classSlots: ClassSlot[] } | null;
 }
 
 const LEAGUE_BADGE_BY_DIVISION: Record<number, string> = {
@@ -308,6 +312,9 @@ const makeLeagueTabIcon = (division?: number | null): React.FC<{ isActive?: bool
 };
 
 const SEEN_NOTIFICATIONS_KEY = 'konan_seen_notification_ids';
+// La tête-cube est là tout de suite, à sa place ; ses horaires arrivent ensuite (sans réseau, elle reste en image)
+const RendezvousTab = lazyOverlay(() => import('../../features/rendezvous/RendezvousTab').then((m) => m.RendezvousTab), <RendezvousTabButton />);
+const noop = () => {};
 const StreakPage = React.lazy(() => import('../../features/v2/StreakPage').then((m) => ({ default: m.StreakPage })));
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -350,6 +357,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   topSlot,
   onAskKone,
   profileOpen = false,
+  rendezvous = null,
 }) => {
   const shape = useScreenShape();
   // KONAN de l'en-tête : il fait la fête quand une leçon vient d'être validée (fondateur 2026-12-26)
@@ -515,6 +523,8 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'community', label: 'Entraide', icon: Users },
     { id: 'schedule', label: 'EDT', icon: CalendarDays },
   ];
+  // Six onglets avec les rendez-vous : mots un peu plus petits pour tenir sur un téléphone de 320 px
+  const labelSize = rendezvous ? 'text-[11px] max-[350px]:text-[10px]' : 'text-[11.5px]';
   const goTo = (view: ActiveAppView) => {
     soundFX.playCheckmarkPop();
     setIsNotificationsOpen(false);
@@ -563,6 +573,8 @@ export const Navbar: React.FC<NavbarProps> = ({
       (onOpenProfile || onOpenSettings)?.();
     },
   });
+  const meetingTab = rendezvous ? <RendezvousTab userId={rendezvous.userId} classSlots={rendezvous.classSlots} onUnavailable={noop} /> : null;
+  if (meetingTab) sideItems.splice(2, 0, { id: 'rendezvous', label: 'Rendez-vous', icon: CalendarDays, active: false, onSelect: noop, node: meetingTab });
   const pageTitle: Partial<Record<ActiveAppView, string>> = {
     dashboard: 'Accueil', matieres: 'Mes matières', league: 'Ligue', community: 'Entraide', schedule: 'Emploi du temps',
     analytics: 'Statistiques', subjects: 'Réglages des matières',
@@ -946,14 +958,15 @@ export const Navbar: React.FC<NavbarProps> = ({
         >
           {/* KONAN sérieux (fondateur, 2026-12-12) : Accueil · Matières · EDT · Profil. La ligue, les statistiques
             et les réglages sont dans Profil ; les notifications sous la cloche, en haut.
-            Design « aube » (2026-12-14) : barre flottante arrondie, l'onglet actif dans une pastille bleue. */}
-          <div className="pointer-events-auto grid grid-cols-5 items-center max-w-md mx-auto h-[66px] px-1.5 rounded-[24px] border border-slate-200/90 bg-white/90 shadow-[0_14px_34px_-14px_rgba(30,64,175,0.35)] backdrop-blur-xl dark:border-white/10 dark:bg-[#0E1830]/90 dark:shadow-[0_14px_34px_-12px_rgba(0,0,0,0.85)]">
+            Design « aube » (2026-12-14) : barre flottante arrondie, l'onglet actif dans une pastille bleue.
+            La tête-cube de KONAN (2026-12-30) : le rendez-vous, après Matières. */}
+          <div className={`pointer-events-auto grid ${meetingTab ? 'grid-cols-6' : 'grid-cols-5'} items-center max-w-md mx-auto h-[66px] px-1.5 rounded-[24px] border border-slate-200/90 bg-white/90 shadow-[0_14px_34px_-14px_rgba(30,64,175,0.35)] backdrop-blur-xl dark:border-white/10 dark:bg-[#0E1830]/90 dark:shadow-[0_14px_34px_-12px_rgba(0,0,0,0.85)]`}>
             {mobileItems.map((item) => {
               const Icon = item.icon;
               const isActive = activeView === item.id && !isNotificationsOpen;
               return (
+                <React.Fragment key={`bottom-${item.id}`}>
                 <button
-                  key={`bottom-${item.id}`}
                   type="button"
                   aria-current={isActive ? 'page' : undefined}
                   onClick={() => {
@@ -964,12 +977,14 @@ export const Navbar: React.FC<NavbarProps> = ({
                   className={`relative flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors active:scale-95 ${isActive ? 'text-blue-600 dark:text-blue-300' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
                     }`}
                 >
-                  <span className="relative flex h-8 w-14 items-center justify-center">
+                  <span className={`relative flex h-8 items-center justify-center ${meetingTab ? 'w-12' : 'w-14'}`}>
                     {isActive && <span className="k-tab-pill absolute inset-0 rounded-full bg-blue-100 dark:bg-blue-500/20" aria-hidden="true" />}
                     <Icon className="relative w-[22px] h-[22px]" strokeWidth={isActive ? 2.4 : 1.9} />
                   </span>
-                  <span className={`font-display text-[11.5px] leading-none ${isActive ? 'font-black' : 'font-bold'}`}>{item.label}</span>
+                  <span className={`font-display leading-none ${labelSize} ${isActive ? 'font-black' : 'font-bold'}`}>{item.label}</span>
                 </button>
+                {item.id === 'matieres' && meetingTab}
+                </React.Fragment>
               );
             })}
             <button
@@ -981,10 +996,10 @@ export const Navbar: React.FC<NavbarProps> = ({
               }}
               className="flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors active:scale-95 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
             >
-              <span className="flex h-8 w-14 items-center justify-center">
+              <span className={`flex h-8 items-center justify-center ${meetingTab ? 'w-12' : 'w-14'}`}>
                 <UserRound className="w-[22px] h-[22px]" strokeWidth={1.9} />
               </span>
-              <span className="font-display text-[11.5px] font-bold leading-none">Profil</span>
+              <span className={`font-display font-bold leading-none ${labelSize}`}>Profil</span>
             </button>
           </div>
         </nav>

@@ -13,13 +13,13 @@ export interface RendezvousToday {
   running: boolean;
   /** Une séance a été faite aujourd'hui. */
   doneToday: boolean;
-  /** Jour de rendez-vous (à venir, en cours, fait ou reporté), ou trop tard pour travailler : le reste de l'accueil est « en plus ». */
+  /** Jour de rendez-vous (à venir, en cours, fait ou reporté), ou trop tard pour travailler : pas de programme du jour en plus sur l'accueil. */
   dayTaken: boolean;
   /** Devoir pour lequel le prochain rendez-vous a été avancé ou ajouté. */
   forHomework: HomeworkItem | null;
 }
 
-/** L'état des rendez-vous pour l'accueil : mis à jour chaque minute, au retour dans l'appli et à chaque devoir noté. */
+/** L'état des rendez-vous (barre du bas, accueil) : mis à jour chaque minute, au retour dans l'appli et à chaque devoir noté. */
 export function useRendezvous(userId: string, classSlots: ClassSlot[], on: boolean): RendezvousToday | null {
   const [tick, setTick] = useState(0);
   useEffect(() => {
