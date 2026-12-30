@@ -12,7 +12,8 @@ export default lesson({
         { id: 'b', who: 'homme_politique', x: 282, skin: 'tres_clair', pose: 'ecrit', face: -1 },
       ] },
     }),
-    say('C’est l’**OTAN** : si l’un est attaqué, tous le défendent. L’arme nucléaire américaine les couvre comme un **parapluie**.', {
+    say('Cette alliance, c’est l’**OTAN**. Si l’un est attaqué, tous le défendent. L’arme nucléaire américaine les couvre comme un **parapluie**.', {
+      voix: 'Cette alliance, c’est l’o-tan. Si l’un est attaqué, tous le défendent. L’arme nucléaire américaine les couvre comme un parapluie.',
       top: 'L’OTAN, alliance militaire de l’Ouest',
       map: { id: 'atlantique', view: 'auto', fill: { bleu: `USA CAN ${OTAN_EUROPE}` }, pins: [['washington', 'Washington', 'bleu', 'etoile']], names: [[[4, 46.5], 'Europe de l’Ouest', 'bleu']], routes: [{ via: ['washington', 'londres'], tone: 'bleu', by: 'avion', cargo: ['blason'], bend: 0.14 }] },
     }),
@@ -25,7 +26,7 @@ export default lesson({
       map: { view: 'auto', clear: true, areas: [[RDA, 'rouge']], pins: [[[8.4, 49.6], 'base', 'bleu', 'avion'], [[14.4, 40.8], 'base', 'bleu', 'navire'], [[35.4, 37], 'base', 'bleu', 'avion'], [[0.3, 52.3], 'base', 'bleu', 'avion']] },
     }),
     q(1),
-    say('En face, l’Est s’organise. Le **14 mai 1955**, juste après l’entrée de l’Allemagne de l’Ouest dans l’OTAN, naît le **Pacte de Varsovie**.', {
+    say('En face, le bloc de l’Est s’organise. Le **14 mai 1955**, juste après l’entrée de l’Allemagne de l’Ouest dans l’OTAN, naît le **Pacte de Varsovie**.', {
       date: '14 mai 1955', top: 'L’alliance militaire de l’Est',
       map: { view: 'auto', clear: true, areas: [[RDA, 'rouge']], lines: [[LIMITE_RDA, 'nuit']], pins: [['varsovie', 'Varsovie', 'rouge', 'etoile'], ['moscou', 'Moscou', 'rouge']], routes: [{ via: ['moscou', 'varsovie'], tone: 'rouge', by: 'char' }, { via: ['moscou', 'budapest'], tone: 'rouge', by: 'soldats' }] },
     }),

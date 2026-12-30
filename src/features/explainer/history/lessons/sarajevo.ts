@@ -6,7 +6,7 @@ export default lesson({
   title: 'L’attentat de Sarajevo',
   question: 'Comment un attentat a-t-il mis l’Europe en guerre ?',
   beats: [
-    say('En 1914, l’Europe est comme une **poudrière** : deux camps se surveillent et s’arment.', {
+    say('En 1914, l’Europe est comme une **poudrière** : deux alliances se surveillent et s’arment.', {
       date: '1914', top: 'L’Europe en deux camps',
       map: {
         id: 'europe', view: [[12, 50], 1.15], note: NOTE,

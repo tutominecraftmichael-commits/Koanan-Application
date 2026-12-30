@@ -57,6 +57,7 @@ export default lesson({
       map: { id: 'monde', view: [[62, 50], 2.3], clear: 'tout', fill: { rouge: 'RUS', jaune: 'UKR UZB', vert: 'KAZ EST', violet: 'BLR TKM', bleu: 'LTU KGZ AZE', orange: 'LVA GEO', rose: 'MDA TJK ARM' }, names: [[[92, 62], 'Russie', 'rouge'], [[67, 48], 'Kazakhstan', 'vert'], [[31, 48.6], 'Ukraine', 'jaune']] },
     }),
     say('Le **21 décembre 1991**, Eltsine et 11 anciennes républiques créent la **CEI**. Le 25, Gorbatchev démissionne : l’URSS n’existe plus.', {
+      voix: 'Le vingt et un décembre mille neuf cent quatre-vingt-onze, Eltsine et onze anciennes républiques créent la Communauté des États indépendants. Le vingt-cinq, Gorbatchef démissionne : l’u-ère-esse-esse n’existe plus.',
       date: 'Décembre 1991', top: 'La fin',
       scene: { decor: 'bureau', time: 'nuit', props: [['drapeau:RUS', 320], ['table', 206], ['micros', 224, 0.8, -34]], actors: [{ id: 'g', who: 'homme_politique', x: 134, skin: 'tres_clair', pose: 'lit', mood: 'triste', face: 1, say: 'Je mets fin à mes fonctions.' }] },
     }),

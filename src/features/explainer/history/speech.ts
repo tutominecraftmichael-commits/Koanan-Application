@@ -57,14 +57,16 @@ const PHRASES: [string, string][] = [
   ['Ngô Dinh Diem', 'Ngo Dine Dième'],
 ];
 
-/** Un mot : les sigles lettre par lettre, et les noms que le français ferait mal lire. */
+/** Un mot : les sigles lettre par lettre (E s'écrit « eux » : « eu » se lit « u »), et les noms que le français ferait mal lire. */
 const WORDS: Record<string, string> = {
-  URSS: 'u-ère-esse-esse', OTAN: 'otan', ONU: 'onu', OCDE: 'o-cé-dé-eu', OECE: 'o-eu-cé-eu', CAEM: 'cé-a-eu-ème', RFA: 'ère-èfe-a', RDA: 'ère-dé-a',
-  FNL: 'èfe-ène-èle', FLN: 'èfe-èle-ène', ALN: 'a-èle-ène', CEI: 'cé-eu-i', AOF: 'a-o-èfe',
-  Khrouchtchev: 'Kroutchef', Gorbatchev: 'Gorbatchef', Brejnev: 'Bréjnef', Jdanov: 'Jdanof', 'Dubček': 'Doubtchek', Truman: 'Troumane', Churchill: 'Tcheurtchil',
-  'Oder-Neisse': 'Odère-Naïsse', Marshall: 'Marchal', Sarajevo: 'Sarayévo', Princip: 'Printsip', Anschluss: 'Annchlousse', Hitler: 'Hitlère', Mussolini: 'Moussolini',
+  URSS: 'u-ère-esse-esse', OTAN: 'otan', ONU: 'onu', OCDE: 'o cé dé eux', OECE: 'o eux cé eux', CAEM: 'cé a eux aime', RFA: 'ère-èfe-a', RDA: 'ère-dé-a',
+  FNL: 'èfe-ène-èle', FLN: 'èfe-èle-ène', ALN: 'a-èle-ène', CEI: 'cé eux i', AOF: 'a-o-èfe',
+  Khrouchtchev: 'Kroutchef', Gorbatchev: 'Gorbatchef', Brejnev: 'Bréjnef', Jdanov: 'Jdanof', Truman: 'Troumane', Churchill: 'Tcheurtchil',
+  'Oder-Neisse': 'Odère Nèsse', Marshall: 'Marchal', Sarajevo: 'Sarayévo', Princip: 'Printsip', Anschluss: 'Annchlousse', Hitler: 'Hitlère', Mussolini: 'Moussolini',
   scramble: 'scrammbeul', hinterland: 'innterlande', glasnost: 'glassnoste', putsch: 'poutche', 'Têt': 'Tète',
-  'Houphouët-Boigny': 'Oufouète Boigni', Senghor: 'Singor', Defferre: 'Defère', Gbeli: 'Gbéli', Cavally: 'Cavali', Ouidah: 'Ouida', almamy: 'almami',
+  'Houphouët-Boigny': 'Oufouète Boigni', Senghor: 'Singor', Defferre: 'Defère', Gbeli: 'Gbéli', Cavally: 'Cavali', Ouidah: 'Ouida', almamy: 'almami', Jacqueville: 'Jackville',
+  // « -ent » d'un verbe lu « an »
+  oppriment: 'opprime',
 };
 
 /** Le texte dit par la voix. */

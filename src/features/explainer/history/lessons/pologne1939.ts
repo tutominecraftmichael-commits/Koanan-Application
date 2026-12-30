@@ -43,7 +43,7 @@ export default lesson({
       date: '1er septembre 1939', top: 'L’invasion de la Pologne',
       map: { view: { see: [[11.5, 55.4], [27.6, 48]] }, clear: 'tout', note: NOTE, fill: { gris: 'DEU AUT CZE' }, areas: [[ALLEMAGNE_EST, 'gris'], [PRUSSE_ORIENTALE, 'gris'], [POLOGNE_1939, 'orange']], pins: [['varsovie', 'Varsovie', 'orange']], boom: ['varsovie', 'dantzig'], routes: [{ via: ['berlin', [17, 52.5], 'varsovie'], tone: 'gris', by: 'char' }, { via: [[20.6, 54.5], 'varsovie'], tone: 'gris', by: 'avion' }, { via: ['prague', [18, 50.4], 'varsovie'], tone: 'gris', by: 'char' }] },
     }),
-    say('En quelques jours, des villes entières fuient sur les routes. La **Deuxième Guerre mondiale** a commencé.', {
+    say('En quelques jours, des familles entières s’enfuient sur les routes. La **Deuxième Guerre mondiale** a commencé.', {
       scene: { decor: 'champ', time: 'soir', props: [['char', 340, 0.9, -18], ['feu', 296, 0.8, -16]], actors: [
         { id: 'a', who: 'villageoise', x: 200, from: 270, skin: 'tres_clair', pose: 'marche', mood: 'triste', face: -1 },
         { id: 'e', who: 'enfant', x: 164, from: 234, skin: 'tres_clair', pose: 'marche', mood: 'triste', face: -1 },
@@ -56,7 +56,7 @@ export default lesson({
       map: { id: 'europe', view: 'auto', clear: 'tout', note: 'Frontières d’aujourd’hui', fill: { bleu: 'FRA GBR', gris: 'DEU AUT CZE' }, pins: [['paris', 'Paris', 'bleu'], ['londres', 'Londres', 'bleu'], ['berlin', 'Berlin', 'nuit']], routes: [{ via: ['paris', 'berlin'], tone: 'bleu', by: 'blason', n: 1, dash: true }, { via: ['londres', 'berlin'], tone: 'bleu', by: 'blason', n: 1, dash: true }] },
     }),
     q(3),
-    say('La guerre devient **mondiale** : les **États-Unis** y entrent en 1941, et l’**Afrique** envoie ses soldats.', {
+    say('La guerre devient **mondiale** : les **États-Unis** y entrent en 1941. L’**Afrique** envoie aussi ses soldats.', {
       date: '1939-1945', top: 'Le monde entier en guerre',
       map: { id: 'monde', view: [[-18, 34], 1.7], clear: 'tout', fill: { bleu: 'USA GBR FRA', orange: `${AOF} ${AEF} DZA MAR TUN`, gris: 'DEU AUT CZE ITA', rouge: 'JPN' }, routes: [{ via: ['newYork', 'londres'], tone: 'bleu', by: 'navire', bend: 0.14 }, { via: ['dakar', [-20, 24], [-11, 35], [-2, 36], 'marseille'], tone: 'orange', by: 'navire', cargo: ['soldats'] }] },
     }),

@@ -55,7 +55,7 @@ export default lesson({
       ] },
     }),
     q(5),
-    say('En Afrique, personne n’accepte en silence. Partout, de grands chefs organisent la **résistance**.', {
+    say('Mais les Africains ne se laissent pas faire. Partout, des chefs courageux organisent la **résistance**.', {
       date: '1885-1914', top: 'Les grands résistants',
       map: { id: 'afrique', view: { see: TOUTE_AFRIQUE }, clear: 'tout', note: TODAY, pins: [['bissandougou', 'Samory Touré', 'rouge', 'epee'], [[2, 7.2], 'Béhanzin', 'rouge', 'epee'], ['adoua', 'Ménélik II', 'rouge', 'epee'], [[37, -9], 'Maji-Maji', 'rouge', 'epee']] },
     }),

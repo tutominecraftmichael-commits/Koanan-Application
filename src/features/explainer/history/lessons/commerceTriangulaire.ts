@@ -48,7 +48,7 @@ export default lesson({
     }),
     tap('Touche **Gorée**, le comptoir du Sénégal.', ['goree', 'Gorée'], [['ouidah', 'Ouidah'], ['lisbonne', 'Lisbonne'], ['antilles', 'les Antilles']], { map: { clear: true, view: 'auto' } }),
     q(5),
-    say('La traversée de l’Atlantique dure **plusieurs semaines**. Dans la cale, les captifs sont enchaînés et entassés.', {
+    say('La traversée de l’Atlantique dure **plusieurs semaines**. Les captifs sont enchaînés et entassés dans la cale.', {
       top: 'La traversée',
       scene: { decor: 'mer', time: 'nuit', props: [], actors: [
         { id: 'c1', who: 'captif', x: 150, n: 5, gap: 38, bound: true, mood: 'triste', pose: 'triste', face: 1, y: 14 },
