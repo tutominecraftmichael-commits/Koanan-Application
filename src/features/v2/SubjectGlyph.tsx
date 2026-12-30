@@ -39,8 +39,9 @@ export const SubjectTile: React.FC<{ glyph: Glyph; color: string; size?: number 
   const Icon = ICONS[glyph] || GraduationCap;
   return (
     <span
-      className="relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-2xl text-white"
-      style={{ width: size, height: size * 0.82, backgroundColor: color, boxShadow: `inset 0 -${Math.round(size / 14)}px 0 rgba(0,0,0,0.18)` }}
+      className="relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-2xl"
+      // Blanc écrit ici : en mode jour, le filet d'index.css fonce « text-white » et le dessin devenait noir sur la couleur
+      style={{ width: size, height: size * 0.82, backgroundColor: color, color: '#FFFFFF', boxShadow: `inset 0 -${Math.round(size / 14)}px 0 rgba(0,0,0,0.18)` }}
       aria-hidden="true"
     >
       <span className="absolute -left-3 -top-4 h-12 w-12 rounded-full bg-white/15" />

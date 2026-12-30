@@ -1,6 +1,5 @@
 import React, { useMemo, useState } from 'react';
 import { AlertTriangle, CheckCircle2, Clock, Copy, Loader2, RefreshCw, X } from 'lucide-react';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import {
   PERIOD_LABEL, checkSaspayPayment, declarePayment, startSaspayPayment, subscriptionErrorText,
   type PaidPeriod, type PaidTier, type PaymentProvider, type SubscriptionInfo,
@@ -148,7 +147,6 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
         {/* En-tête */}
         <div className="sticky top-0 z-10 flex items-center justify-between gap-3 px-4 sm:px-5 py-3.5 bg-white/95 dark:bg-slate-900/95 border-b border-slate-200 dark:border-slate-800">
           <div className="flex items-center gap-2.5">
-            <KonanMascot pose={tier === 'plus' ? 'jump' : 'done'} size={52} still className="shrink-0" />
             <div>
               <h2 className="font-display text-[19px] font-black text-slate-900 dark:text-white leading-tight">KONAN {name}</h2>
               <p className="text-[12.5px] text-slate-600 dark:text-slate-400">{useSaspay ? 'Wave, Orange Money, MTN, Moov ou Djamo' : 'Paiement par Wave ou Orange Money'}</p>

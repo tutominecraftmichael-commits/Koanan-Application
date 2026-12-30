@@ -12,7 +12,6 @@ import type { StructuredTimetableResult } from '../../../services/geminiExtracti
 import { formatClock, formatHours, schoolDayLoads, type SchoolDayLoad } from '../../../lib/burnout/burnoutScore';
 import { demoEdt, EdtReadError, parseEdtText, readEdtFile, type EdtReadResult } from './edtExtract';
 import { DAY_NAMES, type EdtFormat, type SchoolWeek } from './model';
-import { KonanMascot } from '../../../components/common/KonanMascot';
 import { KB_BG, KB_CARD, KB_PRIMARY } from './ui';
 
 type Screen = 'import' | 'analysis' | 'review' | 'manual';
@@ -77,8 +76,7 @@ const ImportScreen: React.FC<{
         )}
       />
       <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
-        <div className="flex justify-center"><span className="kb-mascot-in inline-flex"><KonanMascot pose="wave" size={104} /></span></div>
-        <h1 className="m-0 mt-2 text-[28px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Montre-moi ta semaine</h1>
+        <h1 className="m-0 mt-1 text-[28px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Montre-moi ta semaine</h1>
         <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Une photo de ton emploi du temps suffit. Je lis tes cours pour voir tes journées les plus lourdes.</p>
 
         <div className={`mt-6 rounded-3xl p-4 ${KB_CARD}`}>

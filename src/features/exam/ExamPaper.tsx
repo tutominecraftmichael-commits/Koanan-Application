@@ -7,11 +7,10 @@
  * - ExamTimerPill : le chrono en petite pastille, en haut de l'écran, tant que l'épreuve n'est pas rendue.
  */
 import React, { useEffect, useState } from 'react';
-import { Clock } from 'lucide-react';
+import { Clock, FileCheck2 } from 'lucide-react';
 import type { Sujet } from './ExamSujetView';
 import { SujetText } from './sujetText';
 import { SujetChart } from './SujetChart';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import './examPaper.css';
 
 type Exercice = Sujet['exercices'][number];
@@ -266,7 +265,7 @@ export const ExamPaper: React.FC<ExamPaperProps> = ({
 };
 
 /**
- * « J'ai fini ! » : KONAN annonce que le sujet est prêt, résume l'épreuve, et l'élève ouvre la fiche.
+ * « J'ai fini ! » : le sujet est prêt, l'épreuve est résumée, et l'élève ouvre la fiche.
  * Le chrono ne démarre qu'au bouton (comme au vrai devoir : on retourne la feuille au signal).
  */
 export const SujetReady: React.FC<{
@@ -275,7 +274,9 @@ export const SujetReady: React.FC<{
   relu?: boolean;
 }> = ({ kindLabel, matiere, exercices, dureeLabel, onStart, onLater, relu = true }) => (
   <div className="mx-auto max-w-md px-4 py-10 text-center">
-    <div className="flex justify-center"><KonanMascot pose="done" size={132} /></div>
+    <span aria-hidden="true" className="kb-mascot-in mx-auto flex h-20 w-20 items-center justify-center rounded-[24px] bg-blue-100 text-blue-600 dark:bg-blue-500/20 dark:text-blue-300">
+      <FileCheck2 className="h-10 w-10" strokeWidth={2.2} />
+    </span>
     <p className="mt-4 font-display text-[24px] font-black leading-tight text-slate-900 dark:text-white">J’ai fini ton sujet !</p>
     <p className="mt-1.5 text-[14.5px] leading-snug text-slate-600 dark:text-slate-300">
       {kindLabel} de {matiere} : {exercices} exercice{exercices > 1 ? 's' : ''}, noté sur 20.{relu ? ' Je l’ai relu et vérifié.' : ''}

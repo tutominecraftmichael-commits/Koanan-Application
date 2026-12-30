@@ -16,7 +16,6 @@
  */
 import React, { useEffect, useRef } from 'react';
 import { Bell, Gamepad2, MessageCircle, Moon, PlayCircle, Check, ChevronRight, ArrowRight } from 'lucide-react';
-import { KonanMascot } from '../../../components/common/KonanMascot';
 import { TONES, type Tone } from '../../onboarding/burnout/ui';
 import { FilmFeatures } from './FilmFeatures';
 
@@ -518,8 +517,7 @@ const SceneExam: React.FC = () => (
 // ---------------------------------------------------------------------------
 const FinalCredits: React.FC<LandingFilmProps> = ({ onStart, onLogin }) => (
   <section id="kf-fin" aria-label="Commencer avec KONAN" style={{ position: 'relative', minHeight: '100svh', background: 'linear-gradient(180deg, #FFF7ED 0%, #DCEBFF 30%, #F1F7FF 70%, #FFFFFF 100%)', color: INK, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '12vh 6vw 8vh', textAlign: 'center' }}>
-    <KonanMascot pose="jump" size={150} />
-    <h1 style={{ margin: '18px 0 0', fontSize: 'clamp(2.3rem, 8.5vw, 5.4rem)', fontWeight: 900, letterSpacing: '-0.035em', lineHeight: 1.02, maxWidth: 900 }}>
+    <h1 style={{ margin: 0, fontSize: 'clamp(2.3rem, 8.5vw, 5.4rem)', fontWeight: 900, letterSpacing: '-0.035em', lineHeight: 1.02, maxWidth: 900 }}>
       Révise comme <span style={{ color: '#2563EB' }}>les meilleurs.</span>
     </h1>
     <p style={{ margin: '18px auto 0', maxWidth: 560, fontSize: 'clamp(1rem, 3.6vw, 1.2rem)', lineHeight: 1.55, color: '#475569', fontWeight: 500 }}>

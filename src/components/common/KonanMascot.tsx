@@ -3,6 +3,8 @@ import { playMascotReaction, type MascotReaction } from '../../lib/mascotMotion'
 
 /**
  * KONAN, le personnage principal : le cube bleu aux deux K, avec ses gants blancs, ses baskets et sa montre.
+ * SEULEMENT dans le rendez-vous (fondateur 2026-12-30 : « elle n'a plus sa place là-bas… uniquement dans la partie
+ * rendez-vous ») : ne le remettre sur aucun autre écran.
  * Dessin du fondateur (2026-12-14), poses générées par Gemini à partir de ce dessin, comme pour la peluche KONÉ
  * (scripts/generateKonanFrames.mjs → public/konan-char/*.webp, toutes dans le même cadre : il ne saute pas d'une pose à l'autre).
  *

@@ -5,7 +5,6 @@
 import React, { useMemo } from 'react';
 import { ArrowLeft, BookOpen, Gauge, Moon, Target, Timer } from 'lucide-react';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY } from './ui';
-import { KonanMascot } from '../../../components/common/KonanMascot';
 import { ZONE_STYLE, formatClock, formatHours, zoneOf } from '../../../lib/burnout/burnoutScore';
 import { windowLabel } from '../../../lib/burnout/negotiation';
 import { previewWeek, sessionSegments as segments } from '../../../lib/burnout/weekPlan';
@@ -117,12 +116,9 @@ export const PlanPreview: React.FC<{
           <span>Week-end : on reprend tes questions ratées de la semaine, sans dépasser ton heure de coucher.</span>
         </div>
 
-        <div className="mt-5 flex items-center gap-3">
-          <span className="kb-mascot-in inline-flex" style={{ animationDelay: '500ms' }}><KonanMascot pose="cta" size={64} /></span>
-          <p className={`m-0 flex-1 rounded-tl-sm px-3.5 py-2.5 text-[14.5px] font-semibold text-[#0F172A] ${KB_CARD}`}>
-            {!asked ? 'Voilà ta semaine. On la garde ?' : 'On commence doucement. Si tu tiens cette semaine, on avancera encore un peu.'}
-          </p>
-        </div>
+        <p className="m-0 mt-5 text-balance text-center text-[16px] font-bold leading-snug text-[#0F172A]">
+          {!asked ? 'Voilà ta semaine. On la garde ?' : 'On commence doucement. Si tu tiens cette semaine, on avancera encore un peu.'}
+        </p>
       </div>
 
       <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">

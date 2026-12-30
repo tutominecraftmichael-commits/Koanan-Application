@@ -4,7 +4,6 @@ import { HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI } from '../../data/courses
 import { CHIMIE_TLE_CD_L11_DOSAGE } from '../../data/courses/terminale/chimie_tle_cd_dosage';
 import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import { useTheme } from '../../context/ThemeContext';
 import type { InteractiveExercise } from '../../lib/curriculum/types';
 import { soundFX } from '../../lib/audioEffects';
@@ -17,16 +16,8 @@ function MiniQuestionCheck({ exercise }: { exercise: InteractiveExercise }) {
 
   return (
     <div className="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900/90 p-4 space-y-3">
-      <div className="flex items-end gap-2.5">
-        <div className="shrink-0">
-          <KonanMascot
-            pose={checked ? (isCorrect ? 'jump' : 'encourage') : selected !== null ? 'notes' : 'idle'}
-            size={50}
-          />
-        </div>
-        <div className="flex-1 px-3.5 py-2.5 rounded-2xl rounded-bl-xs bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-white/10 text-sm font-bold text-slate-900 dark:text-white">
-          {exercise.prompt}
-        </div>
+      <div className="px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-white/10 text-sm font-bold text-slate-900 dark:text-white">
+        {exercise.prompt}
       </div>
 
       <div className="grid gap-2">

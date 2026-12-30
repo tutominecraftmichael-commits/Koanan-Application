@@ -10,14 +10,13 @@
  * Les photos ne sont gardées nulle part : envoyées une fois pour la correction, puis oubliées.
  */
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, Camera, Clock, FileText, Trash2, ChevronDown, ChevronUp, Check, X, Minus, AlertTriangle, Target, PenLine } from 'lucide-react';
+import { ArrowLeft, Camera, Clock, FileText, Trash2, ChevronDown, ChevronUp, Check, X, Minus, AlertTriangle, Target, PenLine, MessageCircle } from 'lucide-react';
 import { studyGoalInfo } from '../../lib/studyGoals';
 import type { StudySession } from '../../types';
 import type { CurriculumGradeLevel, StemSubjectId } from '../../lib/curriculum/types';
 import { GRADE_LEVELS } from '../../lib/curriculum/types';
 import { canonicalGradeLevel, studentClassLabel } from '../../lib/curriculum/curriculumMatcher';
 import { PlainTextContext, SujetText } from './sujetText';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import { KonanPlush, type PlushMood } from '../../components/common/KonanPlush';
 import type { TutorContext } from '../../services/tutorApi';
 import { HelpCircle } from 'lucide-react';
@@ -442,7 +441,7 @@ const ExamSujetViewInner: React.FC<ExamSujetViewProps> = ({ userId: _userId, ses
           </>
         ) : (
           <>
-            <KonanMascot pose="sad" size={120} />
+            <AlertTriangle className="mx-auto h-12 w-12 text-amber-500" aria-hidden="true" />
             <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">{error}</p>
             <div className="grid gap-2">
               <button type="button" onClick={generate} className="w-full py-3 rounded-2xl bg-blue-600 text-white font-black uppercase shadow-[0_4px_0_#1D4ED8] cursor-pointer">Réessayer</button>
@@ -793,7 +792,7 @@ export const CorrectionReport: React.FC<{ correction: Correction; sujet: Sujet; 
 
       {/* 3. Le mot de KONAN */}
       <div className="flex gap-3 p-3.5 rounded-2xl bg-blue-50 border-2 border-blue-200 dark:bg-blue-500/10 dark:border-blue-500/30">
-        <KonanMascot pose="encourage" size={44} className="shrink-0" />
+        <MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-blue-600 dark:text-blue-300" aria-hidden="true" />
         <p className="min-w-0 text-sm leading-relaxed text-blue-900 dark:text-blue-100">{correction.appreciation}</p>
       </div>
 

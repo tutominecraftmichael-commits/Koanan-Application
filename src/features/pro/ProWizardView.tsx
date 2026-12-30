@@ -33,7 +33,6 @@ import {
   ChevronUp
 } from 'lucide-react';
 import { Button } from '../../components/ui/Button';
-import { KonanCube } from '../../components/common/KonanCube';
 
 const WordByWordBubble: React.FC<{ text: string; speedMs?: number }> = ({ text, speedMs = 38 }) => {
   const words = useMemo(() => text.split(' '), [text]);
@@ -508,23 +507,20 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
         </div>
 
         {/* =========================================================================
-            BULLE INTERACTIVE KONAN (MOT PAR MOT, SANS "GUIDE PAS-À-PAS")
+            CONSEIL DE L'ÉTAPE (MOT PAR MOT, SANS "GUIDE PAS-À-PAS")
             ========================================================================= */}
         <div className="flex items-center gap-3.5 sm:gap-4 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-slate-900/90 border-2 border-blue-400/30 dark:border-blue-400/40 shadow-md shadow-blue-400/5">
-          <div className="shrink-0">
-            <KonanCube size={52} showStars={false} glow={true} />
-          </div>
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-2 mb-1">
               <span className="text-[10px] font-black uppercase tracking-widest px-2 py-0.5 rounded-full bg-blue-400/15 text-blue-700 dark:text-blue-400 border border-blue-400/30">
-                Konan
+                Conseil
               </span>
               <span className="text-[11px] font-bold text-slate-400 dark:text-slate-500">
                 Étape {currentStep}/3
               </span>
             </div>
             <p className="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 leading-relaxed">
-              « <WordByWordBubble text={konanStepGuideText} speedMs={32} /> »
+              <WordByWordBubble text={konanStepGuideText} speedMs={32} />
             </p>
           </div>
         </div>

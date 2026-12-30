@@ -1,6 +1,5 @@
 import React from 'react';
 import { X } from 'lucide-react';
-import { KonanMascot } from './KonanMascot';
 import { DISPLAY_PLANS, formatFcfa } from '../../lib/subscriptionPlans';
 import type { PlanTier } from '../../types';
 
@@ -33,8 +32,7 @@ export const WaitlistModal: React.FC<WaitlistModalProps> = ({
         <button type="button" onClick={onClose} aria-label="Fermer" className="absolute right-3 top-3 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-slate-500 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/10">
           <X className="h-5 w-5" />
         </button>
-        <KonanMascot pose="explain" size={92} still className="mx-auto flat:hidden" />
-        <h3 className="m-0 mt-2 font-display text-[20px] font-black leading-tight text-slate-900 dark:text-white flat:px-9">{featureTitle}</h3>
+        <h3 className="m-0 text-balance px-9 pt-1 font-display text-[20px] font-black leading-tight text-slate-900 dark:text-white">{featureTitle}</h3>
         {featureDescription && <p className="m-0 mt-2 text-[14px] leading-snug text-slate-700 dark:text-slate-300">{featureDescription}</p>}
         <p className="m-0 mt-3 rounded-xl bg-slate-100 px-3 py-2.5 text-[14px] font-bold text-slate-900 dark:bg-white/[0.07] dark:text-white">
           Avec {name} : {formatFcfa(plan.prices.monthly)} F par mois

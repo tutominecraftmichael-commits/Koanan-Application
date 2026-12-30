@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import {
   CalendarCheck, Camera, Check, ClipboardCheck, FileText, HeartHandshake, MessageCircle, Mic, ShieldCheck, Target, TrendingUp, Users, X,
 } from 'lucide-react';
-import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
 import { DISPLAY_PLANS, FAMILY_PLAN, PAYMENTS_OPEN, PLUS_VISIBLE, SEMESTER_MONTHS, formatFcfa } from '../../lib/subscriptionPlans';
 
 /**
@@ -47,24 +46,24 @@ const PLUS = DISPLAY_PLANS.find((p) => p.id === 'plus')!;
 const FREE_MONTHS = SEMESTER_MONTHS - PRO.prices.semester / PRO.prices.monthly;
 
 const LOOK: Record<PlanKey, {
-  name: string; pitch: string; intro: string; pose: KonanMascotPose;
+  name: string; pitch: string; intro: string;
   /** Tuile choisie, pastille des avantages, bouton */
   tile: string; dot: string; button: string; shadow: string; text: string;
 }> = {
   pro: {
-    name: 'Pro', pitch: 'Pour préparer tes devoirs', intro: 'Tout le Gratuit, et en plus :', pose: 'done',
+    name: 'Pro', pitch: 'Pour préparer tes devoirs', intro: 'Tout le Gratuit, et en plus :',
     tile: 'border-blue-600 bg-blue-50 dark:border-blue-400 dark:bg-blue-500/15',
     dot: 'bg-blue-100 text-blue-700 dark:bg-blue-500/20 dark:text-blue-300',
     button: '#2563EB', shadow: '#1E40AF', text: 'text-blue-700 dark:text-blue-300',
   },
   plus: {
-    name: 'Plus', pitch: 'KONE t’aide encore plus', intro: 'Tout Pro, et en plus :', pose: 'jump',
+    name: 'Plus', pitch: 'KONE t’aide encore plus', intro: 'Tout Pro, et en plus :',
     tile: 'border-orange-500 bg-orange-50 dark:border-orange-400 dark:bg-orange-500/15',
     dot: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-300',
     button: '#C2410C', shadow: '#7C2D12', text: 'text-orange-700 dark:text-orange-300',
   },
   famille: {
-    name: 'Famille', pitch: `KONAN Plus pour ${FAMILY_PLAN.seats} élèves`, intro: 'Tout Plus pour chacun, et :', pose: 'wave',
+    name: 'Famille', pitch: `KONAN Plus pour ${FAMILY_PLAN.seats} élèves`, intro: 'Tout Plus pour chacun, et :',
     tile: 'border-emerald-600 bg-emerald-50 dark:border-emerald-400 dark:bg-emerald-500/15',
     dot: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300',
     button: '#047857', shadow: '#064E3B', text: 'text-emerald-700 dark:text-emerald-300',
@@ -137,12 +136,9 @@ export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, 
         <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain duo:grid duo:grid-cols-[minmax(0,330px)_minmax(0,1fr)]">
           {/* Haut (à gauche sur ordinateur et téléphone couché) : titre, durée, les trois prix */}
           <div className="bg-gradient-to-b from-[#DCEBFF] to-[#F1F7FF] px-4 pb-4 pt-4 dark:from-[#14264D] dark:to-[#0F1B36] flat:px-3 flat:pb-3 flat:pt-3 lg:px-5 lg:py-6">
-            <div className="flex items-center gap-3 pr-11 duo:pr-0 lg:flex-col lg:items-start">
-              <KonanMascot pose={look.pose} size={84} still className="shrink-0 flat:hidden" />
-              <div className="min-w-0">
-                <h2 className="m-0 font-display text-[23px] font-black leading-tight text-slate-900 dark:text-white flat:text-[19px]">Choisis ta formule</h2>
-                <p className="m-0 mt-0.5 text-[13.5px] leading-snug text-slate-700 dark:text-slate-300 flat:text-[12.5px]">Tu paies une fois, rien n’est prélevé après.</p>
-              </div>
+            <div className="pr-11 duo:pr-0">
+              <h2 className="m-0 font-display text-[23px] font-black leading-tight text-slate-900 dark:text-white flat:text-[19px]">Choisis ta formule</h2>
+              <p className="m-0 mt-0.5 text-[13.5px] leading-snug text-slate-700 dark:text-slate-300 flat:text-[12.5px]">Tu paies une fois, rien n’est prélevé après.</p>
             </div>
 
             <div className="mt-3 grid grid-cols-2 gap-1 rounded-2xl border border-[#C7DBF7] k-keep-white bg-white p-1 dark:border-white/10 dark:bg-white/[0.07]" role="group" aria-label="Durée">
