@@ -118,7 +118,7 @@ function spanScenes(states: HistoryState[]): void {
   const close = () => {
     const xs = group.flatMap((g) => [
       ...g.actors.flatMap((a) => { const half = (((a.n ?? 1) - 1) * (a.gap ?? 30)) / 2 + 24 * (a.k ?? 1); return [a.x - half, a.x + half]; }),
-      ...g.props.flatMap(([, x, k = 1]) => [x - 30 * k, x + 30 * k]),
+      ...g.props.flatMap(([kind, x, k = 1]) => [x - 30 * k, x + (kind.startsWith('drapeau:') ? 50 : 30) * k]),
     ]);
     const span: [number, number] = xs.length ? [Math.max(0, Math.min(...xs)), Math.min(400, Math.max(...xs))] : [0, 400];
     for (const g of group) g.span = span;

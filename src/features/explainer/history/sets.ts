@@ -25,6 +25,13 @@ export const POLOGNE_1939: Spot[] = [[17.9, 54.8], [18.6, 54.7], [18.95, 54.1], 
 export const PRUSSE_ORIENTALE: Spot[] = [[19.4, 54.3], [20, 54.9], [21.1, 55.2], [22.5, 55], [22.8, 54.4], [22.6, 53.95], [21.4, 53.5], [19.8, 53.3], [19.1, 53.7]];
 export const ALLEMAGNE_EST: Spot[] = [[14.2, 53.9], [16, 54.3], [17.7, 54.8], [17.2, 54.2], [17.1, 53.4], [15.8, 52.9], [15.9, 51.9], [17.3, 51.3], [18.7, 50.6], [18.2, 50], [17, 50.2], [15.4, 50.8], [14.8, 51], [14.6, 52.2], [14.3, 53.2]];
 
+/** L'Europe de 1914, avec les pays d'aujourd'hui. */
+export const AUTRICHE_HONGRIE = 'AUT HUN CZE SVK SVN HRV BIH';
+export const RUSSIE_1914 = 'RUS UKR BLR LTU LVA EST FIN POL';
+/** Allemagne de 1871 à 1918. */
+export const ALSACE_LORRAINE: Spot[] = [[5.9, 49.5], [6.4, 49.45], [7, 49.15], [8.1, 48.95], [7.75, 48.4], [7.55, 47.6], [7.1, 47.5], [7, 48.2], [7, 48.5], [6.5, 48.75], [6, 49]];
+export const RHENANIE: Spot[] = [[6.1, 51.8], [7.3, 51.8], [7.7, 51], [8.3, 50.3], [8.6, 49.6], [8.3, 48.7], [7.9, 47.8], [7.65, 48.3], [8.1, 48.9], [7, 49.25], [6.4, 49.7], [6.15, 50.2], [6, 51]];
+
 export const AOF = 'SEN MLI BFA CIV GIN BEN NER MRT';
 export const AEF = 'TCD CAF GAB COG';
 /** L'Afrique partagée, vers 1914. */

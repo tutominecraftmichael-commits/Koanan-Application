@@ -12,7 +12,7 @@ export const PLACES = {
   // Reste de l'Afrique
   alger: [3.06, 36.75], oran: [-0.63, 35.7], constantine: [6.61, 36.37], setif: [5.41, 36.19], tunis: [10.17, 36.8], tripoli: [13.19, 32.88], leCaire: [31.24, 30.04],
   alexandrie: [29.92, 31.2], memphis: [31.25, 29.85], thebes: [32.64, 25.7], assouan: [32.9, 24.09], abouSimbel: [31.63, 22.34], suez: [32.55, 29.97],
-  rabat: [-6.84, 34.02], casablanca: [-7.59, 33.57], tanger: [-5.81, 35.77], sijilmassa: [-4.28, 31.28], fes: [-5, 34.03], marrakech: [-7.99, 31.63],
+  rabat: [-6.84, 34.02], casablanca: [-7.59, 33.57], tanger: [-5.81, 35.77], sijilmassa: [-4.28, 31.28], fes: [-5, 34.03], marrakech: [-7.99, 31.63], agadir: [-9.6, 30.42], gibraltar: [-5.35, 36.14],
   khartoum: [32.53, 15.6], fachoda: [32.12, 9.89], addisAbeba: [38.75, 9.02], adoua: [38.9, 14.16], nairobi: [36.82, -1.29], zanzibar: [39.2, -6.16],
   leopoldville: [15.31, -4.32], brazzaville: [15.27, -4.27], luanda: [13.23, -8.84], maputo: [32.57, -25.97], leCap: [18.42, -33.92], pretoria: [28.19, -25.75],
   johannesburg: [28.05, -26.2], harare: [31.05, -17.83], yaounde: [11.52, 3.87], douala: [9.7, 4.05], omo: [36, 4.8], hadar: [40.6, 11.1], olduvai: [35.35, -2.99], turkana: [36, 3.6],
@@ -20,6 +20,7 @@ export const PLACES = {
   // Europe
   paris: [2.35, 48.86], londres: [-0.13, 51.51], berlin: [13.4, 52.52], bonn: [7.1, 50.73], munich: [11.58, 48.14], vienne: [16.37, 48.21], rome: [12.5, 41.9],
   madrid: [-3.7, 40.42], lisbonne: [-9.14, 38.72], bruxelles: [4.35, 50.85], amsterdam: [4.9, 52.37], varsovie: [21.01, 52.23], dantzig: [18.65, 54.35], prague: [14.42, 50.09],
+  petrograd: [30.32, 59.94], sedan: [4.94, 49.7], hambourg: [9.99, 53.55], odessa: [30.72, 46.48], bosphore: [29.05, 41.15], dardanelles: [26.4, 40.2], cologne: [6.96, 50.94],
   budapest: [19.04, 47.5], belgrade: [20.46, 44.79], sarajevo: [18.41, 43.86], athenes: [23.73, 37.98], istanbul: [28.98, 41.01], moscou: [37.62, 55.75],
   leningrad: [30.32, 59.94], kiev: [30.52, 50.45], stalingrad: [44.5, 48.71], yalta: [34.17, 44.5], geneve: [6.14, 46.2], evian: [6.59, 46.4], strasbourg: [7.75, 48.57], verdun: [5.38, 49.16],
   versailles: [2.13, 48.8], vichy: [3.43, 46.13], normandie: [-0.6, 49.35], nantes: [-1.55, 47.22], bordeaux: [-0.58, 44.84], liverpool: [-2.98, 53.41], marseille: [5.37, 43.3],
