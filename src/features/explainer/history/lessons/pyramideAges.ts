@@ -48,6 +48,7 @@ export default lesson({
     say('Tout en haut, le **sommet** est **effilé**, comme la pointe d’un crayon : il y a peu de personnes âgées.', { top: 'Le sommet effilé', chart: pyramide([13, 15]) }),
     q(3),
     say('L’**espérance de vie** est courte : 51 ans pour les femmes, 48 ans pour les hommes, selon le PNUD en 2013.', {
+      voix: 'L’espérance de vie est courte : cinquante et un ans pour les femmes, quarante-huit ans pour les hommes, selon les Nations unies en deux mille treize.',
       top: 'Peu de personnes âgées',
       chart: { kind: 'barres', title: 'Espérance de vie en 2013', unit: 'ans', data: [['Femmes', 51, 'rose'], ['Hommes', 48, 'bleu']], max: 60, decimals: 0 },
     }),

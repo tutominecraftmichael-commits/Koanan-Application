@@ -56,7 +56,7 @@ import {
 import type { ResumeBookmark, InteractiveLabSpec } from '../../lib/curriculum/types';
 import { isLyceeGrade } from '../../lib/curriculum/types';
 import { InteractiveLabCard } from './InteractiveLabCard';
-import { hasExplainer, hasVoice, markExplainerSeen } from '../explainer/registry';
+import { hasExplainer, markExplainerSeen } from '../explainer/registry';
 import { PlayButton } from '../explainer/PlayButton';
 import { VideoPoster } from '../explainer/VideoPoster';
 
@@ -2177,9 +2177,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         {currentItem.isReview
           ? 'Petit défi : réponds de mémoire. La fiche revient si tu te trompes.'
           : isVideo
-            ? hasVoice(currentPoint.id)
-              ? 'Une explication animée, avec la voix, et des questions au fil de l’histoire. Mets le son !'
-              : 'Regarde ce qui s’est passé, puis réponds aux questions au fil de l’histoire.'
+            ? 'Une explication animée, avec la voix, et des questions au fil de l’histoire. Mets le son !'
             : activeItemIndex === 0
               ? 'Étape par étape : tu lis la fiche, puis tu réponds à la question. En cas d’erreur, tu as une deuxième chance à la fin.'
               : 'On continue sur ta lancée : une fiche, une question.'}

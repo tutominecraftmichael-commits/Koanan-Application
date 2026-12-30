@@ -6,7 +6,7 @@
  */
 import { useEffect, useState } from 'react';
 import { ExplainerPlayer, type ExplainerCalcSubject, type ExplainerResult } from './ExplainerPlayer';
-import { hasVoice, loadExplainer } from './registry';
+import { loadExplainer } from './registry';
 import type { ExplainerDef } from './types';
 
 export default function LessonExplainer({
@@ -43,5 +43,5 @@ export default function LessonExplainer({
       </div>
     );
   }
-  return <ExplainerPlayer def={def} voice={hasVoice(pointId)} autoStart onDone={onFinish} calculator={calculator} />;
+  return <ExplainerPlayer def={def} autoStart onDone={onFinish} calculator={calculator} />;
 }

@@ -75,11 +75,6 @@ export function hasExplainer(pointId: string | undefined): boolean {
   return !!pointId && (pointId in LOADERS || pointId in HISTORY_LESSONS);
 }
 
-/** Les explications d'histoire-géo se regardent et se lisent : pas de voix (fondateur, 2026-12-30). */
-export function hasVoice(pointId: string | undefined): boolean {
-  return !!pointId && !pointId.includes('_hg_');
-}
-
 export function loadExplainer(pointId: string): Promise<ExplainerDef<unknown>> | null {
   const story = HISTORY_LESSONS[pointId];
   const load: Loader | undefined = story ? () => import('./history/build').then((m) => m.loadHistory(pointId, story)) : LOADERS[pointId];

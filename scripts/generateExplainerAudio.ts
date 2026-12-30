@@ -21,10 +21,11 @@
  */
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs';
+import { registerHooks } from 'node:module';
 import { tmpdir } from 'node:os';
 import { join, relative, sep } from 'node:path';
 import { EXPLAINERS } from '../src/features/explainer/lessons/index';
-import { allLines, audioPath } from '../src/features/explainer/audio';
+import { allLines, audioPath, type SpokenLine } from '../src/features/explainer/audio';
 // @ts-expect-error module JS du serveur
 import { readPcm, synthesizeSpeech, timeStretch, wavFromPcm } from '../api/_tutorVoice.js';
 
@@ -47,6 +48,21 @@ function apiKey(): string {
   return m[1].trim();
 }
 
+/** Les explications d'histoire-géo sont des scénarios : les questions (muettes) n'ont pas besoin du cours ici. */
+async function historyLessons(): Promise<{ id: string; lines: SpokenLine[] }[]> {
+  registerHooks({ load(url, context, next) { return url.endsWith('.css') ? { format: 'module', source: '', shortCircuit: true } : next(url, context); } });
+  const { HISTORY_LESSONS } = await import('../src/features/explainer/history/list');
+  const { buildHistory, mapsOf } = await import('../src/features/explainer/history/build');
+  const { loadMap } = await import('../src/features/explainer/history/maps');
+  const out: { id: string; lines: SpokenLine[] }[] = [];
+  for (const [id, load] of Object.entries(HISTORY_LESSONS)) {
+    const l = (await load()).default;
+    await Promise.all(mapsOf(l).map(loadMap));
+    out.push({ id, lines: allLines(buildHistory(id, l, undefined)) });
+  }
+  return out;
+}
+
 interface Job {
   lesson: string;
   key: string;
@@ -66,13 +82,13 @@ async function main() {
   const jobs: Job[] = [];
   const expectedByDir = new Map<string, Set<string>>();
 
-  for (const def of EXPLAINERS) {
+  for (const def of [...EXPLAINERS.map((d) => ({ id: d.id, lines: allLines(d) })), ...(await historyLessons())]) {
     if (only && def.id !== only) continue;
     const dir = join(ROOT, 'public', 'explainer-audio', def.id);
     mkdirSync(dir, { recursive: true });
     const expected = new Set<string>();
     expectedByDir.set(dir, expected);
-    for (const line of allLines(def)) {
+    for (const line of def.lines) {
       const rel = audioPath(def.id, line);
       const file = join(ROOT, 'public', rel);
       const name = rel.split('/').pop()!;
@@ -90,7 +106,11 @@ async function main() {
     const pack = join(tmp, 'colab-paquet');
     rmSync(pack, { recursive: true, force: true });
     mkdirSync(pack, { recursive: true });
-    const travaux = jobs.map((j) => ({ text: j.text, out: relative(ROOT, j.file).split(sep).join('/') }));
+    // Une phrase qui revient dans plusieurs leçons n'est fabriquée qu'une fois ; « copies » dit où la recopier au retour.
+    const travaux = [...new Set(jobs.map((j) => j.text))].map((text) => {
+      const [out, ...copies] = jobs.filter((j) => j.text === text).map((j) => relative(ROOT, j.file).split(sep).join('/'));
+      return copies.length ? { text, out, copies } : { text, out };
+    });
     writeFileSync(join(pack, 'travaux.json'), JSON.stringify(travaux, null, 1), 'utf8');
     copyFileSync(join(ROOT, 'scripts', 'voices', 'grand-frere.wav'), join(pack, 'grand-frere.wav'));
     for (const f of ['fabrique.py', 'moments.py']) copyFileSync(join(ROOT, 'scripts', 'colab', f), join(pack, f));
@@ -99,7 +119,7 @@ async function main() {
     rmSync(zip, { force: true });
     execFileSync('powershell', ['-NoProfile', '-Command', `Compress-Archive -Path '${join(pack, '*')}' -DestinationPath '${zip}'`], { stdio: 'inherit' });
     copyFileSync(join(ROOT, 'scripts', 'colab', 'konan_voix.ipynb'), join(exportDir, 'konan_voix.ipynb'));
-    console.log(`${jobs.length} phrase(s) dans ${zip} (+ konan_voix.ipynb).`);
+    console.log(`${travaux.length} phrase(s) dans ${zip} (+ konan_voix.ipynb), pour ${jobs.length} voix.`);
     return;
   }
 

@@ -135,6 +135,8 @@ export interface YearsPatch {
 
 /** Ce que montre une phrase du récit. Rien d'indiqué : l'image d'avant reste. */
 export interface BeatPatch {
+  /** Ce que dit la voix, s'il faut autre chose que la lecture du texte (voir speech.ts). */
+  voix?: string;
   date?: string | null;
   /** Quelques mots en haut de l'image. */
   top?: string | null;

@@ -19,7 +19,7 @@ export default lesson({
     }),
     say('Travail individuel, entreprises plus autonomes, terres louées 50 ans, sociétés avec l’étranger : c’est plus de **liberté économique**.'),
     q(0),
-    say('Deuxième outil : la **glasnost**, la **transparence**. Plus de censure : on peut lire, critiquer et dire la vérité.', {
+    say('Deuxième outil : la **glasnost**, la **transparence**. Finie la censure : on peut lire, critiquer et dire la vérité.', {
       top: 'La glasnost', quote: { kind: 'journal', text: 'Fin de la censure : on peut enfin tout dire' },
     }),
     q(1),

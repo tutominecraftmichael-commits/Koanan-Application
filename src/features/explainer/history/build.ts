@@ -9,6 +9,7 @@ import { nbsp } from './frame';
 import { HistoryStage } from './HistoryStage';
 import { camOf, fitCam, type Cam } from './mapGeometry';
 import { loadMap, type MapId } from './maps';
+import { spoken } from './speech';
 import type { Actor, BeatPatch, BoxesPatch, ChartPatch, HistoryLesson, MapPatch, MapArea, MapLine, Pin, PropSpec, QuotePatch, Route, ScenePatch, Spot, TapSpec, Tone, VersusPatch, YearsPatch } from './types';
 
 export type ViewKind = 'map' | 'scene' | 'chart' | 'boxes' | 'versus' | 'quote' | 'years' | 'keep';
@@ -201,8 +202,9 @@ export function buildHistory(id: string, l: HistoryLesson, point: CurriculumPoin
       return;
     }
     s = apply(s, b.patch, b.kind === 'tap' ? b.tap : undefined);
-    if (b.kind === 'tap') scenes.push({ id: `t${i}`, text: nbsp(b.text), state: { ...s, tap: b.tap }, interactive: true });
-    else scenes.push({ id: `s${i}`, text: nbsp(b.text), state: s, minMs: minMs(s) });
+    const say = b.patch.voix ?? spoken(b.text);
+    if (b.kind === 'tap') scenes.push({ id: `t${i}`, text: nbsp(b.text), say, state: { ...s, tap: b.tap }, interactive: true });
+    else scenes.push({ id: `s${i}`, text: nbsp(b.text), say, state: s, minMs: minMs(s) });
   });
   spanScenes(scenes.map((x) => x.state));
   scenes.push({ id: 'keep', text: 'Voilà ce qu’il faut **garder en tête**.', state: { ...EMPTY, view: 'keep', keep: l.keep }, minMs: 3500 });

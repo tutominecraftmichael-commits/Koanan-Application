@@ -46,7 +46,7 @@ export default lesson({
       boxes: { rows: [[['1 million de dollars', 'dépensé chaque seconde pour les armes', 'rouge']], [['Ruineux', 'pour les deux Grands', 'orange'], ['Dangereux', 'pour toute la planète', 'violet']]] },
     }),
     q(3),
-    say('Alors ils **signent**. 1963 : plus d’essais nucléaires dans l’air ni sous la mer. 1972 : moins de missiles. 1987 : on en détruit.', {
+    say('Alors ils **signent**. 1963 : on arrête les essais nucléaires dans l’air et sous la mer. 1972 : moins de missiles. 1987 : on en détruit.', {
       date: '1963-1987', top: 'Les accords de désarmement',
       years: { marks: [['1963', 'Traité de Moscou : essais interdits dans l’air et la mer', 'bleu'], ['1968', 'Traité de non-prolifération', 'violet'], ['1972', 'SALT 1 : missiles limités', 'orange'], ['1987', 'Reagan et Gorbatchev détruisent des missiles', 'vert']] },
     }),

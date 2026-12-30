@@ -2,9 +2,11 @@
  * Explications animées d'histoire-géo : chaque scénario est-il complet et dessinable ?
  *   npm run check:cours le lance avec les autres contrôles (ou : npx tsx scripts/checkHistoire.ts [bout d'id])
  * Vérifie : mini-leçon présente dans le cours, questions du cours toutes posées, pays présents sur la carte, lieux dans
- * l'image, drapeaux connus, phrases courtes, réponse d'une question pas écrite dans son image, dessin de chaque scène.
+ * l'image, drapeaux connus, phrases courtes, phrases dites sans chiffre ni sigle, réponse d'une question pas écrite dans son image, dessin de chaque scène.
  */
+import { existsSync } from 'node:fs';
 import { registerHooks } from 'node:module';
+import { join } from 'node:path';
 
 registerHooks({ load(url, context, next) { return url.endsWith('.css') ? { format: 'module', source: '', shortCircuit: true } : next(url, context); } });
 (globalThis as { localStorage?: unknown }).localStorage ??= { getItem: () => null, setItem() {}, removeItem() {} };
@@ -13,6 +15,8 @@ const { createElement } = await import('react');
 const { renderToStaticMarkup } = await import('react-dom/server');
 const { HISTORY_LESSONS } = await import('../src/features/explainer/history/list');
 const { buildHistory, mapsOf } = await import('../src/features/explainer/history/build');
+const { unspoken } = await import('../src/features/explainer/history/speech');
+const { allLines, audioPath } = await import('../src/features/explainer/audio');
 const { loadMap, mapOf } = await import('../src/features/explainer/history/maps');
 const { camIn, pointsOf, see } = await import('../src/features/explainer/history/mapGeometry');
 const { loadAllCurriculum, getAuthoredChaptersRaw } = await import('../src/lib/curriculum/curriculumRegistry');
@@ -22,7 +26,7 @@ const problems: string[] = [];
 const notes: string[] = [];
 await loadAllCurriculum();
 const points = new Map(getAuthoredChaptersRaw().flatMap((c) => c.points).map((p) => [p.id, p]));
-let scenes = 0, questions = 0, lessons = 0;
+let scenes = 0, questions = 0, lessons = 0, voices = 0, missing = 0;
 
 for (const [id, load] of Object.entries(HISTORY_LESSONS)) {
   if (!id.includes(only)) continue;
@@ -46,6 +50,12 @@ for (const [id, load] of Object.entries(HISTORY_LESSONS)) {
   });
   if (l.keep.length < 3 || l.keep.length > 6) bad('fiche « À retenir » : 3 à 6 lignes');
   const def = buildHistory(id, l, point);
+  for (const line of allLines(def)) {
+    voices++;
+    const hard = unspoken(line.text);
+    if (hard) bad(`scène ${line.key} : la voix lirait mal « ${hard} » : ${line.text}`);
+    if (!existsSync(join(import.meta.dirname, '..', 'public', audioPath(id, line)))) missing++;
+  }
   def.scenes.forEach((sc, i) => {
     scenes++;
     if (sc.quiz) questions++;
@@ -78,4 +88,4 @@ for (const [id, load] of Object.entries(HISTORY_LESSONS)) {
 }
 if (notes.length && process.argv.includes('--tout')) console.log(notes.join('\n'));
 if (problems.length) { console.error(problems.join('\n')); console.error(`\nHistoire-géo animée : ${problems.length} problème(s).`); process.exit(1); }
-console.log(`Histoire-géo animée : ${lessons} mini-leçons, ${scenes} scènes, ${questions} questions, 0 problème.`);
+console.log(`Histoire-géo animée : ${lessons} mini-leçons, ${scenes} scènes, ${questions} questions, ${missing ? `${missing} voix à fabriquer sur ${voices}` : `${voices} voix`}, 0 problème.`);
