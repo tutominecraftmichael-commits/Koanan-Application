@@ -67,7 +67,7 @@ export interface PlanDetails {
  */
 export const PLAN_PRICES = {
   pro: { monthly: 3300, semester: 16500 },
-  plus: { monthly: 5700, semester: 28500 },
+  plus: { monthly: 7500, semester: 37500 },
 } as const;
 
 const paidTagline = (p: { monthly: number; semester: number }) => `${formatFcfa(p.monthly)} F CFA / mois • ${formatFcfa(p.semester)} F CFA / semestre • Paiement Wave ou Orange Money`;
@@ -225,10 +225,10 @@ export const PRO_OUTSIDE_PROGRAM_NOTICE =
   + 'Beaucoup de notions de maths et de physique-chimie sont les mêmes, mais pas toutes.';
 
 /**
- * KONAN Famille : 4 places KONAN Plus, 12 000 F par mois (prix fixé par le fondateur, 2026-12-31).
+ * KONAN Famille : 4 places KONAN Plus au prix de 2, 15 000 F par mois (fondateur, 2026-12-31 ; 3 élèves peuvent la prendre).
  * PAS en vente : le serveur ne connaît pas cette formule tant que le suivi des parents sur WhatsApp n'existe pas.
  */
-export const FAMILY_PLAN = { monthly: 12_000, seats: 4 } as const;
+export const FAMILY_PLAN = { monthly: 15_000, seats: 4 } as const;
 
 /** « 1 200 » : séparateur des milliers à la française. */
 export function formatFcfa(amount: number): string {

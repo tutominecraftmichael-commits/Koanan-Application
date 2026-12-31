@@ -16,7 +16,7 @@
 export const PRICES = {
   // Fixés par le fondateur le 2026-12-31 (avant : 2 500 et 5 000 F). 6 mois = le prix de 5 mois.
   pro: { mois: 3300, semestre: 16500 },
-  plus: { mois: 5700, semestre: 28500 },
+  plus: { mois: 7500, semestre: 37500 },
 };
 
 /** Durée de chaque formule en jours. */

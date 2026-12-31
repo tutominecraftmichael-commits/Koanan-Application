@@ -30,7 +30,7 @@ export const PLUS_TUTOR_LIMITS = { count: 100, voice: 40, photo: 20 };
 /**
  * Plafonds du mois civil (fondateur, 2026-12-30), affichés sur la page des offres (src/lib/subscriptionPlans.ts et
  * PlansSheet.tsx : garder les mêmes nombres). Estimation du 2026-12-30 : un message ≈ 8 F, une réponse lue ≈ 11 F à
- * partir du 1er janvier 2027 (Google double le prix de la voix) ; au maximum, KONE coûte ≈ 60 % de l'abonnement.
+ * partir du 1er janvier 2027 (Google double le prix de la voix) ; au maximum, KONE coûte ≈ la moitié de l'abonnement.
  */
 export const TUTOR_MONTH_LIMITS = { pro: { count: 150, voice: 30 }, plus: { count: 300, voice: 60 } };
 export const TUTOR_DEFAULT_BUDGET = 500;
