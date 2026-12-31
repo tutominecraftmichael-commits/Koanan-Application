@@ -3642,6 +3642,7 @@ export function App() {
           <TutorChat
             uid={subscriptionAccount}
             classe={effectiveClassLabel || ''}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
             prenom={String(effectiveStudentName || '').trim().split(/\s+/)[0] === 'Étudiant' ? undefined : String(effectiveStudentName || '').trim().split(/\s+/)[0]}
             context={tutorOpen.context}
             paid={tutorStatus.paid}
