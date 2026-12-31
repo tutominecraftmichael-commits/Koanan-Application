@@ -75,7 +75,7 @@ const WORDS: Record<string, string> = {
   // Supérieur
   TVA: 'té-vé-a', PUE: 'pé-u-eux', IA: 'i-a', UEMOA: 'uémoa', PageRank: 'Péje Rannk',
   TCP: 'té-cé-pé', UDP: 'u-dé-pé', IP: 'i-pé', SYN: 'sine', 'SYN-ACK': 'sine aque', ACK: 'aque', LISTEN: 'lissène',
-  NULL: 'nulle', GIE: 'gé-i-eux', INTCON: 'intconne', EEPROM: 'eux-eux promme', PIC: 'pic', STATUS: 'statusse', W: 'double-vé', swapf: 'souape-èfe', movf: 'mouve-èfe', retfie: 'rette-fi', goto: 'gotou', call: 'cole',
+  NULL: 'nulle', GIE: 'gé-i-eux', INTCON: 'innte conne', EEPROM: 'double eux prome', PIC: 'pic', STATUS: 'statusse', W: 'double-vé', swapf: 'souape-èfe', movf: 'mouve-èfe', retfie: 'rettefi', goto: 'gotou', call: 'cole',
   UAL: 'u-a-èle', RAM: 'rame', ROM: 'romme', Ko: 'kilo-octets', CPI: 'cé-pé-i', MIPS: 'mipse', RISC: 'risque', CISC: 'sisque', PC: 'pé-cé',
   // « -ent » d'un verbe lu « an »
   oppriment: 'opprime',

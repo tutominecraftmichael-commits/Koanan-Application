@@ -67,7 +67,7 @@ export default lesson({
       flow: { out: ['e'], nodes: [{ id: 'r', x: 0, y: 50, sub: '', dim: false, tone: 'bleu' }, { id: 'o', x: 50, y: 50, sub: '', tone: 'bleu' }, { id: 'd', x: 100, y: 50, sub: '', tone: 'bleu' }] },
     }),
     q(4),
-    say('Dernier piège : un kilo-octet vaut **1 024** octets, pas 1 000. Et un **mot** mémoire peut occuper **plusieurs** octets.', {
+    say('Dernier piège : un kilo-octet vaut **1 024** octets, et non 1 000. Et un **mot** mémoire peut occuper **plusieurs** octets.', {
       top: 'Compter en puissances de 2',
       boxes: { rows: [[['1 octet', '8 bits', 'gris'], ['1 Ko', '1 024 octets', 'bleu']], [['1 Mo', '1 024 Ko', 'violet'], ['1 mot de 16 bits', '2 octets', 'orange']]] },
     }),

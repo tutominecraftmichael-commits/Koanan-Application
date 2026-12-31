@@ -73,7 +73,7 @@ export default lesson({
       top: 'Une porte ouverte',
       flow: { clear: true, nodes: [{ id: 's', x: 50, y: 100, icon: 'serveur', label: 'Port 443 : LISTEN', sub: 'le site attend', tone: 'vert', k: 1.4 }, { id: 'a', x: 0, y: 0, icon: 'telephone', label: 'Visiteur' }, { id: 'b', x: 50, y: 0, icon: 'ordinateur', label: 'Visiteur' }, { id: 'c', x: 100, y: 0, icon: 'telephone', label: 'Visiteur' }], links: [{ from: 'a', to: 's', dash: true, by: 'question', n: 1 }, { from: 'b', to: 's', dash: true, by: 'question', n: 1 }, { from: 'c', to: 's', dash: true, by: 'question', n: 1 }] },
     }),
-    say('Et un port **inconnu** qui attend ? C’est peut-être la porte d’un pirate. On n’ouvre donc que les ports **nécessaires**.', {
+    say('Et un port **inconnu** qui attend ? C’est peut-être la porte d’un pirate. On laisse donc ouverts seulement les ports **nécessaires**.', {
       top: 'La porte de trop',
       flow: { clear: true, nodes: [{ id: 'p', x: 0, y: 50, icon: 'inconnu', label: 'Un pirate', tone: 'rouge', k: 1.2 }, { id: 'v', x: 50, y: 0, icon: 'question', label: 'Port 4444', sub: 'inconnu', tone: 'rouge' }, { id: 'w', x: 50, y: 100, icon: 'verrou', label: 'Port fermé', tone: 'vert' }, { id: 's', x: 100, y: 50, icon: 'serveur', label: 'Le serveur', tone: 'vert', k: 1.3 }], links: [{ from: 'p', to: 'v', tone: 'rouge', by: 'inconnu', n: 1 }, { from: 'v', to: 's', tone: 'rouge', by: 'inconnu', n: 1 }, { from: 'p', to: 'w', cut: true, by: 'inconnu', n: 1 }] },
     }),

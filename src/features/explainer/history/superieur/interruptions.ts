@@ -32,7 +32,7 @@ export default lesson({
       top: 'L’interrupteur général : GIE',
       flow: { clear: true, nodes: [{ id: 's', x: 0, y: 50, icon: 'horloge', label: 'Timer0', sub: 'autorisé', tone: 'orange' }, { id: 'g', x: 50, y: 50, txt: 'GIE', label: 'GIE = 0', tone: 'rouge', k: 1.2 }, { id: 'p', x: 100, y: 50, icon: 'puce', label: 'Le PIC', sub: 'n’entend rien', tone: 'gris', k: 1.1 }], links: [{ from: 's', to: 'g', tone: 'orange', by: 'sonnette', n: 1 }, { from: 'g', to: 'p', cut: true, by: 'sonnette', n: 1 }] },
     }),
-    say('Tous ces boutons sont les bits du registre **INTCON**. Pour autoriser seulement le **Timer0**, deux bits passent à 1 : son bouton **et** l’interrupteur général.', {
+    say('Tous ces boutons forment le registre **INTCON**. Pour autoriser seulement le **Timer0**, on en met deux à 1 : son bouton **et** l’interrupteur général.', {
       top: 'Le registre INTCON',
       table: { tables: [[{ id: 'r', head: ['GIE', 'EEIE', 'T0IE', 'INTE', 'RBIE', 'T0IF', 'INTF', 'RBIF'], rows: [['1', '0', '1', '0', '0', '0', '0', '0']], mark: { '0,0': 'vert', '0,2': 'vert' } }]], note: '1010 0000 en binaire = A0h' },
     }),

@@ -8,7 +8,7 @@ export default lesson({
       top: 'Une question, des pages classées',
       flow: { clear: true, nodes: [{ id: 'toi', x: 0, y: 50, icon: 'toi', label: 'Toi' }, { id: 'm', x: 48, y: 50, icon: 'loupe', label: 'Moteur', k: 1.25 }, { id: 'p1', x: 100, y: 0, icon: 'page', val: '1', tone: 'vert' }, { id: 'p2', x: 100, y: 50, icon: 'page', val: '2' }, { id: 'p3', x: 100, y: 100, icon: 'page', val: '3', tone: 'gris' }], links: [{ from: 'toi', to: 'm', by: 'question', n: 1 }, { from: 'm', to: 'p1', tone: 'vert' }, { from: 'm', to: 'p2' }, { from: 'm', to: 'p3', tone: 'gris' }] },
     }),
-    say('Avant de classer, le moteur **range** ce qu’il a trouvé. Il analyse le texte et le titre de chaque page : c’est l’**indexation**.', {
+    say('Avant de classer, le moteur **range** ce qu’il a trouvé. C’est l’**indexation** : il analyse le texte et le titre de chaque page.', {
       top: 'D’abord, ranger : l’indexation',
       flow: { clear: true, nodes: [{ id: 'a', x: 0, y: 0, icon: 'page', label: 'Page A' }, { id: 'b', x: 0, y: 50, icon: 'page', label: 'Page B' }, { id: 'c', x: 0, y: 100, icon: 'page', label: 'Page C' }, { id: 'r', x: 48, y: 50, icon: 'robot', label: 'Le moteur lit', k: 1.2 }, { id: 'i', x: 100, y: 50, icon: 'livre', label: 'L’index', sub: 'toutes les pages rangées', tone: 'violet', k: 1.25 }], links: [{ from: 'a', to: 'r', by: 'papier', n: 1 }, { from: 'b', to: 'r', by: 'papier', n: 1 }, { from: 'c', to: 'r', by: 'papier', n: 1 }, { from: 'r', to: 'i', tone: 'violet', by: 'papier' }] },
     }),
@@ -59,6 +59,7 @@ export default lesson({
       flow: { calc: ['Somme : 0,5 + 1 = 1,5', 'PR = (1 − 0,85) + 0,85 × somme'] },
     }),
     say('On obtient 0,15 plus 0,85 fois 1,5. Le PageRank de ta page est d’environ **1,43**.', {
+      voix: 'On obtient zéro virgule quinze, plus zéro virgule quatre-vingt-cinq multiplié par un virgule cinq. Le Péje Rannk de ta page est d’environ un virgule quarante-trois.',
       top: 'Le PageRank de ta page',
       flow: { nodes: [{ id: 't', val: '1,43', k: 1.4 }], calc: ['Somme : 0,5 + 1 = 1,5', 'PR = (1 − 0,85) + 0,85 × somme', 'PR = 0,15 + 0,85 × 1,5 ≈ 1,43'] },
     }),
