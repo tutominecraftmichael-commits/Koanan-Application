@@ -6,6 +6,8 @@
  * - préparer = REVOIR la dernière leçon faite en classe (le chapitre où en est le prof), pas prendre de l'avance ;
  * - 1 à 3 mini-leçons par matière, selon le coefficient de la matière dans la série et la journée qu'il vient
  *   d'avoir (finie tard, beaucoup d'heures, ou jour noté « chargé » à l'accueil : tout descend à 1) ;
+ *   Dans cette fourchette (2026-12-31) : une mini-leçon de plus si la matière est en difficulté (erreurs pas réglées,
+ *   leçons mal sues), une de moins si tout ce que la classe a vu est solide ;
  * - un plafond pour la soirée : 6 mini-leçons un jour léger, 3 un jour chargé ; les petits coefficients sont
  *   ramenés à 1 en premier ;
  * - une seule exception à « seulement demain » : un devoir dans les 7 jours reste dans la quête (en premier) ;
@@ -19,6 +21,7 @@ import type { ClassSlot } from '../types';
 import type { SubjectCardModel } from './curriculum/mastery';
 import type { DailyQuest, QuestDay } from './dailyQuests';
 import type { HomeworkKind } from './homework';
+import { isSolid, isWeak, needScore, type SubjectNeed } from './studyNeed';
 
 export const LIGHT_DAY_CAP = 6;
 export const HEAVY_DAY_CAP = 3;
@@ -39,7 +42,9 @@ export interface TomorrowInput {
   /** Priorité de la matière dans la série (0 = jamais au programme, ex. EPS). */
   weights: Record<string, number>;
   /** Devoirs de J-7 à J-1, le plus proche d'abord, avec la préparation de leurs chapitres (%). */
-  homework: { id: string; subjectKey: string; kind: HomeworkKind; date: string; readiness: number }[];
+  homework: { id: string; subjectKey: string; kind: HomeworkKind; date: string; readiness: number; /** Mini-leçons encore à travailler */ pending?: number }[];
+  /** Ce dont chaque matière a besoin (studyNeed.ts). */
+  needs?: Record<string, SubjectNeed>;
   /** Minutes travaillées par carte sur 14 jours (sans emploi du temps seulement). */
   minutes14: Record<string, number>;
   /** Le prochain jour de classe tombe pendant les vacances. */
@@ -129,20 +134,28 @@ interface Item {
   homework?: TomorrowInput['homework'][number];
 }
 
-/** Mini-leçons d'une matière de demain : grosse matière de la série → 2, sinon 1 (jour chargé : 1). */
-function courseTarget(weight: number, heavy: boolean): number {
-  return heavy ? 1 : weight >= 4 ? 2 : 1;
+/** Mini-leçons d'une matière de demain : grosse matière de la série → 2, sinon 1 ; ± 1 selon le besoin (jour chargé : 1). */
+function courseTarget(weight: number, heavy: boolean, need?: SubjectNeed): number {
+  if (heavy) return 1;
+  return Math.max(1, Math.min(MAX_PER_SUBJECT, (weight >= 4 ? 2 : 1) + (isWeak(need) ? 1 : 0) - (isSolid(need) ? 1 : 0)));
 }
 
-/** Mini-leçons d'un devoir : 3 s'il est dans 2 jours au plus ou peu préparé, sinon 2 (jour chargé : 2 au plus). */
+/**
+ * Mini-leçons d'un devoir : ce qui reste à travailler, réparti sur les soirs avant le devoir (1 à 3 ; jour chargé : 2 au plus).
+ * Sans cette mesure : 3 s'il est dans 2 jours au plus ou peu préparé, sinon 2.
+ */
 function homeworkTarget(hw: TomorrowInput['homework'][number], today: string, heavy: boolean): number {
+  if (hw.pending !== undefined) {
+    const each = Math.ceil(hw.pending / Math.max(1, daysBetween(today, hw.date)));
+    return Math.max(1, Math.min(heavy ? 2 : MAX_PER_SUBJECT, each));
+  }
   const t = daysBetween(today, hw.date) <= 2 || hw.date <= preparedYmd(today) || hw.readiness < 50 ? 3 : 2;
   return heavy ? Math.min(2, t) : t;
 }
 
 /**
  * Ramène le total sous le plafond, dans cet ordre :
- * 1. une matière de cours à plus d'1 mini-leçon, la plus petite priorité d'abord ;
+ * 1. une matière de cours à plus d'1 mini-leçon (celles à 3 avant celles à 2), la plus petite priorité d'abord ;
  * 2. un devoir LOINTAIN (dans 3 jours ou plus) à plus d'1 mini-leçon, le plus lointain d'abord ;
  * 3. on retire une matière de cours, la plus petite priorité d'abord ;
  * 4. un devoir proche (dans 2 jours au plus) à plus d'1 mini-leçon ;
@@ -157,7 +170,7 @@ export function fitToCap(items: Item[], cap: number, today: string): Item[] {
   const near = (i: Item) => Boolean(i.homework && (daysBetween(today, i.homework.date) <= 2 || i.homework.date <= preparedYmd(today)));
   let guard = 0;
   while (total() > cap && guard++ < 100) {
-    const c = courses().find((i) => i.target > 1);
+    const c = courses().find((i) => i.target > 2) || courses().find((i) => i.target > 1);
     if (c) { c.target--; continue; }
     const far = devoirs().find((i) => i.target > 1 && !near(i));
     if (far) { far.target--; continue; }
@@ -175,6 +188,9 @@ export function fitToCap(items: Item[], cap: number, today: string): Item[] {
 export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
   const { today, classDays, heavy, weights } = input;
   const weightOf = (key: string) => weights[key] ?? 1;
+  const need = (key: string) => input.needs?.[key];
+  /** Importance dans la série + besoin : l'ordre des matières, et celles qu'on garde quand la soirée est pleine. */
+  const priority = (key: string) => weightOf(key) + needScore(need(key));
   const hasTimetable = Object.keys(classDays).length > 0;
   const cards = (hasTimetable ? input.cards.filter((c) => classDays[c.key]?.length) : input.cards).filter((c) => weightOf(c.key) > 0);
   const items: Item[] = [];
@@ -184,7 +200,7 @@ export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
   for (const hw of input.homework) {
     const card = cards.find((c) => c.key === hw.subjectKey);
     if (!card || taken(card.key)) continue;
-    items.push({ card, reason: 'devoir', target: homeworkTarget(hw, today, heavy), weight: weightOf(card.key), homework: hw });
+    items.push({ card, reason: 'devoir', target: homeworkTarget(hw, today, heavy), weight: priority(card.key), homework: hw });
   }
 
   // 2. Matières du prochain jour de cours, la plus importante d'abord
@@ -193,11 +209,11 @@ export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
     const tie = (key: string) => hash(`${input.seed}|${today}|${key}`);
     const tomorrow = cards
       .filter((c) => classDays[c.key]?.includes(day) && !taken(c.key))
-      .sort((a, b) => weightOf(b.key) - weightOf(a.key) || tie(a.key) - tie(b.key));
+      .sort((a, b) => priority(b.key) - priority(a.key) || tie(a.key) - tie(b.key));
     // Un seul cours au tableau pour deux cartes (Physique-Chimie, Histoire-Géographie) : 1 mini-leçon chacune
     const shared = (c: (typeof tomorrow)[number]) => Boolean(c.subjectId) && tomorrow.some((o) => o !== c && o.subjectId === c.subjectId);
     for (const card of tomorrow) {
-      items.push({ card, reason: 'cours', target: shared(card) ? 1 : courseTarget(weightOf(card.key), heavy), weight: weightOf(card.key) });
+      items.push({ card, reason: 'cours', target: shared(card) ? 1 : courseTarget(weightOf(card.key), heavy, need(card.key)), weight: priority(card.key) });
     }
   }
 
@@ -207,7 +223,8 @@ export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
     const wanted = input.holiday ? Math.max(0, 2 - items.length) : hasTimetable ? 1 : 2;
     let pool = cards
       .filter((c) => !taken(c.key))
-      .sort((a, b) => (input.minutes14[a.key] || 0) - (input.minutes14[b.key] || 0) || weightOf(b.key) - weightOf(a.key));
+      // Par tranches de 30 min : à peu près autant travaillées, c'est le besoin qui décide
+      .sort((a, b) => Math.floor((input.minutes14[a.key] || 0) / 30) - Math.floor((input.minutes14[b.key] || 0) / 30) || priority(b.key) - priority(a.key));
     if (input.holiday) {
       // Deux semaines sans cours : on tourne parmi les moins travaillées, sinon ce serait les 2 mêmes chaque jour
       pool = pool.slice(0, Math.max(4, Math.ceil(pool.length / 2)));
@@ -215,7 +232,7 @@ export function buildTomorrowPlan(input: TomorrowInput): QuestDay {
       pool = [...pool.slice(shift), ...pool.slice(0, shift)];
     }
     for (const card of pool.slice(0, wanted)) {
-      items.push({ card, reason: 'peu_travaille', target: courseTarget(weightOf(card.key), heavy), weight: weightOf(card.key) });
+      items.push({ card, reason: 'peu_travaille', target: courseTarget(weightOf(card.key), heavy, need(card.key)), weight: priority(card.key) });
     }
   }
 

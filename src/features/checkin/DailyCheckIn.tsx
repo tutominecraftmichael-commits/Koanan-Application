@@ -3,6 +3,7 @@ import { Globe2, Heart, Lock, Users } from 'lucide-react';
 import type { ClassSlot } from '../../types';
 import { HOMEWORK_EVENT, listHomework } from '../../lib/homework';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
+import { QUEST_EVENT } from '../../lib/questTime';
 import { checkCommunityText, communityErrorMessage } from '../../../api/_communityRules.js';
 import { PARENT_OPEN_EVENT, readCachedConfig } from '../parent-positivity/parentStore';
 import {
@@ -123,6 +124,7 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, classLabel, 
       if (!check.ok) { setError(communityErrorMessage(check.reason)); return; }
     }
     const entry = saveCheckIn(userId, { mood, message, visibility, dayLoadHours: load.hours });
+    window.dispatchEvent(new Event(QUEST_EVENT)); // « Fatigué » : le programme du soir se raccourcit tout de suite
     if (entry.visibility !== 'private') {
       // Publication dans la Communauté en arrière-plan ; hors connexion, elle partira à l'ouverture du fil
       void import('../community/communityApi').then((m) => m.shareCheckIn(userId, entry, classLabel)).catch(() => {});

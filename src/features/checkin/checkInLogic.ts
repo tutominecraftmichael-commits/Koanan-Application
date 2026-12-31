@@ -89,6 +89,14 @@ function write(uid: string, h: CheckInHistory) {
   try { localStorage.setItem(key(uid), JSON.stringify({ ...h, entries: h.entries.slice(0, MAX_ENTRIES) })); } catch { /* stockage plein : sans gravité */ }
 }
 
+/** L'élève a répondu « Fatigué » ou « Difficile » ce jour-là : son programme du soir est raccourci (dailyQuests.ts). */
+export function tiredOn(uid: string, ymd: string): boolean {
+  const last = readCheckInHistory(uid).entries[0];
+  if (!last || (last.mood !== 'tired' && last.mood !== 'hard')) return false;
+  const d = new Date(last.createdAt);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` === ymd;
+}
+
 /** « Plus tard » ou fermeture : la question ne revient pas avant 48 h. */
 export function dismissCheckIn(uid: string, now = Date.now()) {
   write(uid, { ...readCheckInHistory(uid), lastCheckInPromptAt: now });

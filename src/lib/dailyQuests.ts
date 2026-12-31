@@ -8,7 +8,10 @@
  *   travaillées ces 14 derniers jours (l'élève ne choisit pas), plus une quête « Importe ton emploi du temps ».
  * - La progression est automatique : chaque mini-leçon terminée dans la matière compte (questTime).
  *   L'élève n'a rien à lancer.
- * - Les quêtes du jour sont figées à leur premier calcul : elles ne changent pas dans la journée.
+ * - Les quêtes du jour sont figées à leur premier calcul : elles ne changent pas dans la journée, sauf pour se
+ *   raccourcir le soir quand il est tard ou que l'élève s'est dit fatigué (lightEvening.ts, 2026-12-31).
+ * - 2026-12-31 : à travail à peu près égal, la matière qui en a le plus besoin passe d'abord (niveau réel sur ce que la
+ *   classe a vu, erreurs pas réglées : studyNeed.ts) ; le créneau se remplit au vrai rythme de l'élève (studyPace.ts).
  * - Récompense : un coffre par quête finie, tiré et donné par le serveur.
  */
 import type { BurnoutPlan, ClassSlot, Subject } from '../types';
@@ -20,7 +23,11 @@ import { matchSubjectToStemCurriculum } from './curriculum/curriculumMatcher';
 import { localYmd } from './curriculum/reviewMemory';
 import { getMinutesBySubject } from './studyChrono';
 import { GOLD_EVENT, QUEST_EVENT, questLessons, tomorrowPlanMode } from './questTime';
-import { buildRevisionPlan, pruneHomeworkOutsideTimetable, questHomework, type HomeworkKind } from './homework';
+import { buildRevisionPlan, daysUntil, pruneHomeworkOutsideTimetable, questHomework, type HomeworkKind } from './homework';
+import { needScore, readNeeds, seenLevel, type SubjectNeed } from './studyNeed';
+import { lessonMinutes } from './studyPace';
+import { DEFAULT_EVENING_END, lateStep, lightenQuests, type LightStep } from './lightEvening';
+import { tiredOn } from '../features/checkin/checkInLogic';
 import { buildTomorrowPlan, classLoad, DEFAULT_ALERT_TIME, isHeavyDay, preparedYmd, tomorrowAlertTime, type TomorrowInput } from './tomorrowPlan';
 import { holidayOn, type SchoolHoliday } from './schoolCalendar';
 
@@ -83,6 +90,9 @@ export interface QuestDay {
   fromTimetable: boolean;
   /** Classe + matières + emploi du temps au moment du calcul : s'ils changent, les quêtes sont recalculées. */
   context?: string;
+  /** Programme raccourci ce soir : étapes déjà appliquées, et la raison à dire si des mini-leçons ont été retirées. */
+  light?: LightStep[];
+  shortened?: 'fatigue' | 'tard';
 }
 
 export interface QuestProgress extends DailyQuest {
@@ -143,13 +153,17 @@ export interface QuestInput {
   /** Graine (identifiant de l'élève) : deux élèves n'ont pas le même tirage à égalité. */
   seed: string;
   /** Devoirs de J-7 à J-1 (le plus proche d'abord), avec la préparation des chapitres du devoir en %. */
-  homework?: { id: string; subjectKey: string; kind: HomeworkKind; date: string; readiness: number }[];
+  homework?: { id: string; subjectKey: string; kind: HomeworkKind; date: string; readiness: number; /** Mini-leçons du devoir encore à travailler */ pending?: number }[];
+  /** Ce dont chaque matière a besoin (niveau sur ce que la classe a vu, erreurs, questions à revoir). */
+  needs?: Record<string, SubjectNeed>;
+  /** Journée de cours chargée, sans rythme validé : les quêtes de révision restent au minimum. */
+  heavy?: boolean;
   /** Priorité de la matière dans la série (C : maths/physique…), par carte : départage à travail égal, comme l'aperçu de l'accueil. */
   weights?: Record<string, number>;
   /** Vacances : pas de cours à préparer, seulement les matières les moins travaillées (et les devoirs). */
   holiday?: boolean;
   /** Soir de semaine avec le rythme validé à l'accueil : temps de travail du créneau et rattrapage du soir. */
-  session?: { workMinutes: number; catchUpMinutes: number } | null;
+  session?: { workMinutes: number; catchUpMinutes: number; /** Minutes par mini-leçon de cet élève */ pace?: number } | null;
 }
 
 /**
@@ -173,6 +187,12 @@ export function fitToSession(quests: DailyQuest[], capacity: number, extraLesson
   return quests.map((q, i) => (t[i] === q.target ? q : { ...q, target: t[i] }));
 }
 
+/** Mini-leçons d'un devoir ce soir : ce qui reste à travailler, réparti sur les soirs avant le devoir (pas tout la veille). */
+function homeworkLessons(hw: NonNullable<QuestInput['homework']>[number], today: string): number {
+  if (hw.pending === undefined) return questTarget(hw.readiness);
+  return Math.max(QUEST_MIN_LESSONS, Math.min(QUEST_MAX_LESSONS, Math.ceil(hw.pending / Math.max(1, daysUntil(hw.date, today)))));
+}
+
 /** Quête d'un devoir : 4 à 7 mini-leçons selon la préparation de SES chapitres. */
 function homeworkQuest(card: QuestInput['cards'][number], hw: NonNullable<QuestInput['homework']>[number], today: string): DailyQuest {
   return {
@@ -181,7 +201,7 @@ function homeworkQuest(card: QuestInput['cards'][number], hw: NonNullable<QuestI
     title: card.title,
     color: card.color,
     glyph: card.glyph,
-    target: questTarget(hw.readiness),
+    target: homeworkLessons(hw, today),
     reason: 'devoir',
     homework: { id: hw.id, kind: hw.kind, date: hw.date },
   };
@@ -192,7 +212,8 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
   const { today, classDays, seed } = input;
   // Soir de semaine avec un rythme validé : 2 lignes seulement si le créneau en contient au moins 2 × 4 mini-leçons
   const session = !isWeekend(today) && input.session ? input.session : null;
-  const capacity = session ? lessonsCapacity(session.workMinutes + session.catchUpMinutes) : Infinity;
+  const pace = session?.pace ?? SESSION_MINUTES_PER_LESSON;
+  const capacity = session ? lessonsCapacity(session.workMinutes + session.catchUpMinutes, pace) : Infinity;
   const count = isWeekend(today) ? WEEKEND_QUEST_COUNT : capacity < 2 * QUEST_MIN_LESSONS ? 1 : QUEST_COUNT;
   const weights = input.weights || {};
   // Avec un emploi du temps : SEULEMENT ses matières (fondateur, 2026-12-10 : « Algorithmique » n'est pas dans
@@ -203,8 +224,11 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
   const open = cards.filter((c) => c.percent < 100);
   const pool = open.length >= count ? open : cards;
   const tie = (key: string) => hash(`${seed}|${today}|${key}`);
+  // La moins travaillée d'abord, par tranches de 30 min : 40 ou 45 min, c'est pareil, et c'est le besoin qui décide
+  const half = (n: number | undefined) => Math.floor((n || 0) / 30);
+  const rank = (key: string) => (weights[key] ?? 1) + needScore(input.needs?.[key]);
   const leastWorked = (minutes: Record<string, number>) => (a: { key: string }, b: { key: string }) =>
-    (minutes[a.key] || 0) - (minutes[b.key] || 0) || (weights[b.key] ?? 1) - (weights[a.key] ?? 1) || tie(a.key) - tie(b.key);
+    half(minutes[a.key]) - half(minutes[b.key]) || rank(b.key) - rank(a.key) || tie(a.key) - tie(b.key);
 
   // Devoirs proches d'abord : ils PRENNENT la place de quêtes de révision (il reste toujours au moins une révision)
   const hwQuests: DailyQuest[] = [];
@@ -245,13 +269,14 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
       title: card.title,
       color: card.color,
       glyph: card.glyph,
-      target: revisionTarget(card.percent, weekMinutes, hash(`size|${seed}|${today}|${card.key}`)),
+      // Niveau sur ce que la classe a vu ; sans mesure, la maîtrise de toute la matière comme avant
+      target: input.heavy ? QUEST_MIN_LESSONS : revisionTarget(seenLevel(input.needs?.[card.key]) ?? card.percent, weekMinutes, hash(`size|${seed}|${today}|${card.key}`)),
       reason,
     }))];
   return {
     ymd: today,
     fromTimetable: hasTimetable,
-    quests: session ? fitToSession(quests, capacity, Math.round(session.catchUpMinutes / SESSION_MINUTES_PER_LESSON)) : quests,
+    quests: session ? fitToSession(quests, capacity, Math.round(session.catchUpMinutes / pace)) : quests,
   };
 }
 
@@ -298,7 +323,37 @@ function sessionInput(uid: string, rhythm: BurnoutPlan | null | undefined, ymd: 
   const evening = eveningSession(rhythm, weekdayOf(ymd));
   if (!evening) return null;
   const catchUp = (readRebalance(uid)?.plan || []).find((c) => c.ymd === ymd)?.minutes || 0;
-  return { workMinutes: evening.workMinutes, catchUpMinutes: catchUp };
+  return { workMinutes: evening.workMinutes, catchUpMinutes: catchUp, pace: lessonMinutes(uid) };
+}
+
+/** Journée chargée sans créneau validé : personne d'autre ne limite la soirée. */
+function heavyWithoutSession(timetable: QuestTimetable, session: QuestInput['session'], ymd: string): boolean {
+  return !session && !holidayOn(ymd) && isHeavyDay(classLoad(timetable.classSlots, ymd), timetable.rhythm?.heavyDays, ymd);
+}
+
+/** Heure de fin de la soirée de travail : le créneau validé (rattrapage compris), sinon le coucher, sinon 22 h 30. */
+function eveningEnd(rhythm: BurnoutPlan | null | undefined, session: QuestInput['session'], ymd: string): number {
+  const evening = rhythm ? eveningSession(rhythm, weekdayOf(ymd)) : null;
+  if (evening) return evening.end + (session?.catchUpMinutes || 0);
+  return rhythm ? Math.min(23 * 60, rhythm.bedtime) : DEFAULT_EVENING_END;
+}
+
+/** Programme raccourci s'il est tard, ou si l'élève s'est dit fatigué aujourd'hui. Chaque étape ne compte qu'une fois. */
+function lightenDay(uid: string, day: QuestDay, timetable: QuestTimetable, today: string, now: Date): QuestDay {
+  const steps: { step: LightStep; lessons: number }[] = [];
+  if (tiredOn(uid, today)) steps.push({ step: 'fatigue', lessons: tomorrowPlanMode() ? 2 : QUEST_MIN_LESSONS });
+  const late = lateStep(now.getHours() * 60 + now.getMinutes(), eveningEnd(timetable.rhythm, sessionInput(uid, timetable.rhythm, today), today));
+  if (late) steps.push({ step: late.step, lessons: Math.floor(late.left / lessonMinutes(uid)) });
+  const todo = steps.filter((s) => !day.light?.includes(s.step));
+  if (!todo.length) return day;
+  let next = day;
+  for (const { step, lessons } of todo) {
+    const quests = lightenQuests(next.quests, (q) => questLessons(uid, q.subjectKey, today), lessons);
+    const changed = quests.length !== next.quests.length || quests.some((q, i) => q !== next.quests[i]);
+    next = { ...next, quests, light: [...(next.light || []), step], ...(changed ? { shortened: step === 'fatigue' ? 'fatigue' as const : 'tard' as const } : {}) };
+  }
+  writeJson(DAY_KEY(uid), next);
+  return next;
 }
 
 // « Travail ce soir X / Y min » (tonightWorkMinutes) supprimé le 2026-12-26 (fondateur) : le soir ne se compte plus en minutes.
@@ -320,26 +375,38 @@ export function predictEveningQuests(uid: string, cards: SubjectCardModel[], tim
     const homework = homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, ymd);
     return buildTomorrowPlan(tomorrowInput(uid, cards, timetable, ymd, classDays, homework, now)).quests;
   }
+  const session = sessionInput(uid, timetable.rhythm, ymd);
   return buildDailyQuests({
     today: ymd,
     cards,
     classDays,
+    needs: readNeeds(uid, cards, timetable.grade, now),
+    heavy: heavyWithoutSession(timetable, session, ymd),
     minutes7: getMinutesBySubject(uid, 7, now),
     minutes14: getMinutesBySubject(uid, 14, now),
     seed: uid,
     homework: homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, ymd),
     weights: weightsOf(cards, timetable.grade),
     holiday: Boolean(holidayEvening(ymd)),
-    session: sessionInput(uid, timetable.rhythm, ymd),
+    session,
   }).quests;
 }
 
+/** Le programme du jour, raccourci s'il est tard ou si la journée a été difficile. */
 export function getDailyQuests(
   uid: string,
   cards: SubjectCardModel[],
   timetable: QuestTimetable,
   today: string = localYmd(),
+  now: Date = new Date(),
 ): QuestDay | null {
+  // La nuit (avant 5 h), un programme d'une seule mini-leçon ; il est recalculé en entier le matin
+  const night = now.getHours() < 5;
+  const day = computeDailyQuests(uid, cards, timetable, today, night);
+  return day && day.quests.length ? lightenDay(uid, day, timetable, today, now) : day;
+}
+
+function computeDailyQuests(uid: string, cards: SubjectCardModel[], timetable: QuestTimetable, today: string, night: boolean): QuestDay | null {
   const classDays = classDaysByCard(cards, timetable.subjects, timetable.classSlots, timetable.grade);
   // Devoirs : seulement ceux d'une matière de l'emploi du temps (s'il y en a un) ; les autres sont retirés
   // (après le rendu : retirer un devoir prévient les autres écrans)
@@ -348,11 +415,12 @@ export function getDailyQuests(
     setTimeout(() => pruneHomeworkOutsideTimetable(uid, keep), 0);
   }
   const homework = homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, today);
-  if (tomorrowPlanMode()) return getTomorrowQuests(uid, cards, timetable, today, classDays, homework);
+  if (tomorrowPlanMode()) return getTomorrowQuests(uid, cards, timetable, today, classDays, homework, night);
   const session = sessionInput(uid, timetable.rhythm, today);
   // Rythme modifié ou rattrapage ajouté : le programme du soir est recalculé
   const holiday = Boolean(holidayEvening(today));
-  const context = `${questContext(cards, classDays, timetable.grade)}|${rhythmContext(timetable.rhythm, session)}${holiday ? '|vacances' : ''}`;
+  const heavy = heavyWithoutSession(timetable, session, today);
+  const context = `${questContext(cards, classDays, timetable.grade)}|${rhythmContext(timetable.rhythm, session)}${holiday ? '|vacances' : ''}${heavy ? '|lourd' : ''}${night ? '|nuit' : ''}`;
   const saved = readJson<QuestDay>(DAY_KEY(uid));
   const savedToday = saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length ? saved : null;
   // Fondateur, 2026-12-12 : nouvel emploi du temps, matière ajoutée ou retirée, autre classe (lycée → LMD) :
@@ -374,6 +442,8 @@ export function getDailyQuests(
       seed: uid,
       homework,
       weights: weightsOf(cards, timetable.grade),
+      needs: readNeeds(uid, cards, timetable.grade, today),
+      heavy,
       holiday,
       session,
     }),
@@ -415,7 +485,7 @@ export function tomorrowAlertDays(uid: string, cards: SubjectCardModel[], timeta
   if (!tomorrowPlanMode()) return out;
   for (let d = 0; d < days; d++) {
     const ymd = localYmd(new Date(now.getFullYear(), now.getMonth(), now.getDate() + d));
-    const quests = !cards.length ? [] : d === 0 ? getDailyQuests(uid, cards, timetable, ymd)?.quests || [] : predictEveningQuests(uid, cards, timetable, ymd);
+    const quests = !cards.length ? [] : d === 0 && now.getHours() >= 5 ? getDailyQuests(uid, cards, timetable, ymd, now)?.quests || [] : predictEveningQuests(uid, cards, timetable, ymd);
     out.push({
       ymd,
       time: holidayOn(ymd) ? DEFAULT_ALERT_TIME : tomorrowAlertTime(timetable.classSlots, ymd),
@@ -450,6 +520,7 @@ function tomorrowInput(
     weights: weightsOf(cards, timetable.grade),
     homework,
     minutes14: getMinutesBySubject(uid, 14, now),
+    needs: readNeeds(uid, cards, timetable.grade, now),
     seed: uid,
   };
 }
@@ -466,9 +537,10 @@ function getTomorrowQuests(
   today: string,
   classDays: Record<string, number[]>,
   homework: NonNullable<QuestInput['homework']>,
+  night: boolean,
 ): QuestDay | null {
   const input = tomorrowInput(uid, cards, timetable, today, classDays, homework, today);
-  const context = `${questContext(cards, classDays, timetable.grade)}|${input.heavy ? 'lourd' : 'leger'}${input.holiday ? '-vacances' : ''}|${homework.map((h) => `${h.id}@${h.date}`).join(',')}`;
+  const context = `${questContext(cards, classDays, timetable.grade)}|${input.heavy ? 'lourd' : 'leger'}${input.holiday ? '-vacances' : ''}|${homework.map((h) => `${h.id}@${h.date}`).join(',')}${night ? '|nuit' : ''}`;
   const saved = readJson<QuestDay>(DAY_KEY(uid));
   const savedToday = saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length ? saved : null;
   if (savedToday && (savedToday.context === context || !cards.length)) return savedToday;
@@ -497,7 +569,8 @@ function homeworkInput(uid: string, cards: SubjectCardModel[], today: string): N
     return questHomework(uid, today).flatMap((h) => {
       const card = cards.find((c) => c.key === h.subjectKey);
       if (!card) return [];
-      return [{ id: h.id, subjectKey: h.subjectKey, kind: h.kind, date: h.date, readiness: buildRevisionPlan(uid, card, h, today).readiness }];
+      const plan = buildRevisionPlan(uid, card, h, today);
+      return [{ id: h.id, subjectKey: h.subjectKey, kind: h.kind, date: h.date, readiness: plan.readiness, pending: plan.today.length + plan.laterCount }];
     });
   } catch {
     return [];
@@ -536,7 +609,8 @@ function withNewHomework(uid: string, day: QuestDay, cards: SubjectCardModel[], 
     quests = [...quests.filter((_, i) => i !== replace), next].sort((a, b) => (a.reason === 'devoir' ? 0 : 1) - (b.reason === 'devoir' ? 0 : 1));
     changed = true;
   }
-  return changed ? { ...day, quests } : day;
+  // Devoir noté tard : le programme est raccourci de nouveau
+  return changed ? { ...day, quests, light: [] } : day;
 }
 
 /** Quêtes du jour déjà calculées (sans les cartes des matières), ou null. */

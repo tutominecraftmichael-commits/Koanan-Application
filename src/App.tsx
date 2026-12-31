@@ -181,6 +181,7 @@ const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
 import { addQuestLesson, GOLD_EVENT, QUEST_EVENT, setTomorrowPlanMode } from './lib/questTime';
+import { noteLessonPace } from './lib/studyPace';
 import { canStartNow, noteLessonDone, openRendezvous, RDV_EVENT, setRendezvousMode } from './lib/rendezvousStore';
 import { schoolCalendarFor, setSchoolCalendar } from './lib/schoolCalendar';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
@@ -3405,6 +3406,7 @@ export function App() {
                   const firstTimeToday = markPointDoneToday(uid, pointId);
                   recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
                   noteLessonDone(uid, pointId, stats.seconds, localYmdOf()); // leçon ouverte par un rendez-vous avec KONAN
+                  noteLessonPace(uid, stats.seconds); // son vrai rythme : la taille du programme du soir
                   if (stats.total <= 0) return undefined;
                   // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
                   if (stats.total >= 2) addQuestLesson(uid, key);
