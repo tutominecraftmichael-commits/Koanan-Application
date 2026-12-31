@@ -4,12 +4,13 @@ import { raceSfx, unlockRaceAudio } from '../../lib/sound/raceSounds';
 import { QUEST_LABELS, type HolidayView } from './eventConfig';
 import { CoinBurst, CoinIcon } from './HolidayDecor';
 import { holidayErrorText, type HolidayApi } from './eventState';
+import type { NoticeTone } from '../../lib/notice';
 
 /**
  * Quêtes du jour (remises à neuf chaque jour). Une erreur ne fait jamais reculer une quête.
  * Les quêtes Maths / Physique-Chimie n'apparaissent que si l'élève a des leçons vues dans ces matières.
  */
-export const HolidayQuestsPanel: React.FC<{ view: HolidayView; api: HolidayApi; hasCategory: (c: 'maths' | 'pc') => boolean; onToast?: (m: string) => void }> = ({
+export const HolidayQuestsPanel: React.FC<{ view: HolidayView; api: HolidayApi; hasCategory: (c: 'maths' | 'pc') => boolean; onToast?: (m: string, tone?: NoticeTone) => void }> = ({
   view, api, hasCategory, onToast,
 }) => {
   const [burst, setBurst] = useState<{ id: string; amount: number } | null>(null);
@@ -27,7 +28,7 @@ export const HolidayQuestsPanel: React.FC<{ view: HolidayView; api: HolidayApi; 
       setTimeout(() => raceSfx.coin(), 200);
       setBurst({ id, amount: r.coinsAwarded });
       setTimeout(() => setBurst(null), 1500);
-    } else if (!r.ok) onToast?.(holidayErrorText(r.error || ''));
+    } else if (!r.ok) onToast?.(holidayErrorText(r.error || ''), 'info');
   };
 
   return (

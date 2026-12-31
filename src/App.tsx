@@ -46,8 +46,10 @@ import type {
   PlanTier
 } from './types';
 import { generateId, isNonAcademicSubject } from './lib/utils';
-import { Sparkles, X, ShieldCheck, Maximize2 } from 'lucide-react';
+import { ShieldCheck, Maximize2 } from 'lucide-react';
 import { soundFX } from './lib/audioEffects';
+import { showNotice as showToast } from './lib/notice';
+import { TopNotice } from './components/common/TopNotice';
 import { KonanVoiceTestPanel } from './features/notifications/KonanReminderBanner';
 import { NotificationActivationCard } from './features/notifications/NotificationActivationCard';
 import { syncPushPlan, cancelSessionAlerts, markSessionStarted } from './services/pushQueueService';
@@ -183,7 +185,7 @@ import { canStartNow, noteLessonDone, openRendezvous, RDV_EVENT, setRendezvousMo
 import { schoolCalendarFor, setSchoolCalendar } from './lib/schoolCalendar';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
-import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
+import { EXAM_PREP_DURATIONS, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 // Petit module (pas le sujet entier) : la pastille du chrono d'une épreuve en cours, visible partout
 import { RunningExamPill } from './features/exam/runningExam';
 import { consumeFreeMock, daysUntil, freeMockAvailable, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
@@ -396,7 +398,6 @@ export function App() {
     featureTitle: '',
     requiredTier: 'pro',
   });
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
   const pendingProWizardRef = useRef<boolean>(false);
 
   // Source unique de vérité pour le palier actif (supporte le palier 'pro' et 'free')
@@ -521,7 +522,7 @@ export function App() {
           });
           // Ancien planning refait en silence ; matière terminée : on prévient l'élève
           const names = justFinished.map((id) => st.subjects.find((s) => s.id === id)?.name).filter(Boolean);
-          if (names.length) showToast(`Bravo, tu as terminé les mini-leçons de ${names.join(', ')} ! J’ai réorganisé ta semaine : place aux révisions espacées.`, 7000);
+          if (names.length) showToast(`Bravo, tu as terminé les mini-leçons de ${names.join(', ')} ! J’ai réorganisé ta semaine : place aux révisions espacées.`);
         }
       } catch (err) {
         console.warn('Progression pour le planning indisponible :', err);
@@ -590,7 +591,6 @@ export function App() {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const lastRescheduledSignature = useRef<string>('');
   const hasGreetedAuthRef = useRef<string>('');
-  const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Plein écran pour TOUTES les séances (2026-12-01, demande du fondateur : 5 min comme 45 min, pour la
   // concentration). Demandé à l'ouverture de la séance (juste après le toucher « Prêt » ou « Commencer »),
@@ -1112,7 +1112,7 @@ export function App() {
       await reloadQuests();
       showToast(accept ? 'C’est parti ! Ta quête avec ton ami est lancée pour 6 jours.' : 'Invitation de quête refusée sans pénalité.');
     } else {
-      showToast(questErrorMessage(r.error));
+      showToast(questErrorMessage(r.error), 'info');
     }
   }, [reloadQuests]);
 
@@ -1122,7 +1122,7 @@ export function App() {
       await reloadFriends();
       showToast(accept ? 'Demande acceptée : vous êtes maintenant amis !' : 'Demande d’ami refusée.');
     } else {
-      showToast(friendErrorMessage(r.error));
+      showToast(friendErrorMessage(r.error), 'info');
     }
   }, [reloadFriends]);
 
@@ -1307,7 +1307,7 @@ export function App() {
   const handleSetAdminTier = async (tier: 'pro' | 'plus') => {
     const r = await setAdminTier(tier);
     if (!r.success) {
-      showToast('error' in r && r.error === 'GOOGLE_REQUIRED' ? 'Reconnecte-toi avec ton compte Google administrateur, puis réessaie.' : 'Le changement de mode n’a pas marché. Réessaie dans un instant.');
+      showToast('error' in r && r.error === 'GOOGLE_REQUIRED' ? 'Reconnecte-toi avec ton compte Google administrateur, puis réessaie.' : 'Le changement de mode n’a pas marché. Réessaie dans un instant.', 'info');
       return;
     }
     await refreshSubscription();
@@ -1354,7 +1354,7 @@ export function App() {
       const rejected = subscriptionInfo?.status?.lastRejected;
       showToast(rejected && subscriptionInfo?.status?.history[0]?.id === rejected.id
         ? 'Ton paiement n’a pas été validé : KONAN Pro est retiré de ton compte.'
-        : `KONAN Pro n’est plus actif sur ton compte (fin de l’offre gratuite ou de ton abonnement). Abonne-toi (${formatFcfa(PLAN_PRICES.pro.monthly)} F par mois) pour retrouver tes avantages Pro.`);
+        : `KONAN Pro n’est plus actif sur ton compte (fin de l’offre gratuite ou de ton abonnement). Abonne-toi (${formatFcfa(PLAN_PRICES.pro.monthly)} F par mois) pour retrouver tes avantages Pro.`, 'info');
     } else {
       // Déjà appliqué, ou passage à Pro : simple mise à jour de la formule, sans recalcul du planning
       setState((prev) => {
@@ -1436,7 +1436,7 @@ export function App() {
         console.warn('Vérification redirection Google mobile:', err?.code || err);
         // Compte Google inexistant (connexion) ou déjà inscrit (inscription) : on l'explique à l'élève
         if (err?.code === 'auth/user-not-found' || err?.code === 'auth/email-already-in-use') {
-          showToast(err.message, 8000);
+          showToast(err.message, 'info');
         }
       }
     };
@@ -1518,21 +1518,6 @@ export function App() {
     if (activeView !== 'landing') (window as Window & { __konanHideSplash?: () => void }).__konanHideSplash?.();
   }, [activeView]);
 
-  const showToast = (msg: string, duration = 5000) => {
-    // Purge absolue de tous les émojis pour une interface sobre, élégante et professionnelle
-    const cleanMsg = msg
-      .replace(/[\u{1F300}-\u{1F9FF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{1FA00}-\u{1FAFF}\u{1F000}-\u{1F02F}\u{1F0A0}-\u{1F0FF}]/gu, '')
-      .replace(/\s{2,}/g, ' ')
-      .trim();
-    setToastMessage(cleanMsg);
-    if (toastTimeoutRef.current) {
-      clearTimeout(toastTimeoutRef.current);
-    }
-    toastTimeoutRef.current = setTimeout(() => {
-      setToastMessage(null);
-    }, duration);
-  };
-
   /**
    * Safe Navigation with Strict Auth Gate:
    * Non-connected users cannot access working views or import without authenticating!
@@ -1545,14 +1530,14 @@ export function App() {
     }
 
     if (state.isDemoMode && view === 'upload-schedule') {
-      showToast('En mode démo, l’importation d’emploi du temps est désactivée : votre EDT est déjà prédéfini à l’avance. Connectez-vous pour importer le vôtre (jusqu’à 3 imports gratuits).');
+      showToast('En mode démo, l’emploi du temps est déjà prêt. Connecte-toi pour importer le tien.', 'info');
       return;
     }
 
     // Formule KONAN PRO : Connexion impérative obligatoire (aucun accès anonyme ou démo non authentifié)
     if (view === 'pro-wizard') {
       if (!state.userAccount?.isLoggedIn || state.isDemoMode) {
-        showToast('Connexion requise : Vous devez impérativement être connecté avec votre compte Google pour passer à KONAN PRO.');
+        showToast('Connecte-toi d’abord pour passer à KONAN Pro.', 'info');
         setActiveView('auth');
         return;
       }
@@ -1560,7 +1545,7 @@ export function App() {
 
     const isAuthenticated = Boolean(state.userAccount?.isLoggedIn || state.isDemoMode);
     if (!isAuthenticated && view !== 'landing' && view !== 'auth') {
-      showToast('Connexion requise : Veuillez vous connecter avec Google pour accéder à l’application.');
+      showToast('Connecte-toi pour ouvrir cette page.', 'info');
       setActiveView('auth');
       return;
     }
@@ -1577,8 +1562,7 @@ export function App() {
     profile: UserAccount,
     userState: AppState,
     effectivePlan: 'free' | 'pro' | 'plus',
-    finalName: string,
-    studentKonanId: string
+    finalName: string
   ) => {
     setActiveSession({
       uid: profile.googleId,
@@ -1617,16 +1601,9 @@ export function App() {
     // 2. Enregistrement sécurisé local et dans la base de données Firestore avec l'état fusionné
     await saveUserState(profile.googleId, finalUserState);
 
-    // Message de bienvenue avec Code Konan permanent
+    // Aucun message à la connexion (fondateur, 2026-12-31) : le code KONAN se lit et se copie dans le profil
     hasGreetedAuthRef.current = profile.googleId;
     const resolvedTier = finalUserState.planTier || effectivePlan;
-    if (resolvedTier === 'pro') {
-      showToast(`Bonne Arrivée ! ${finalName} — Code Konan : ${studentKonanId} (KONAN PRO actif)`);
-    } else if (resolvedTier === 'plus') {
-      showToast(`Bonne Arrivée ! ${finalName} — Code Konan : ${studentKonanId} (KONAN PLUS actif)`);
-    } else {
-      showToast(`Bonne Arrivée ! ${finalName} — Votre Code Konan : ${studentKonanId}`);
-    }
 
     // Célébration lors de la toute première connexion
     const firstLoginKey = `konan_welcomed_v1_${profile.googleId}`;
@@ -1766,7 +1743,7 @@ export function App() {
     }
 
     // UTILISATEUR AYANT DÉJÀ ACCEPTÉ (reconnexion) : Accès direct et synchronisation
-    await finalizeUserLogin(profile, userState, effectivePlan, finalName, studentKonanId);
+    await finalizeUserLogin(profile, userState, effectivePlan, finalName);
   };
 
   /**
@@ -1779,7 +1756,7 @@ export function App() {
     // Formule KONAN PRO ou KONAN PLUS : Ouverture du Guide EDT Pro pas à pas avec Konan
     if (planId === 'pro' || planId === 'plus') {
       if (!state.userAccount?.isLoggedIn || state.isDemoMode) {
-        showToast('Connexion requise : Vous devez impérativement être connecté avec votre compte pour configurer votre EDT Pro avec Konan.');
+        showToast('Connecte-toi d’abord pour choisir ta formule.', 'info');
         setActiveView('auth');
         return;
       }
@@ -1791,20 +1768,20 @@ export function App() {
           return;
         }
         if (serverTier !== 'pro' && serverTier !== 'plus') {
-          if (!proSellableForClass) { showToast(PRO_NOT_FOR_CLASS_TEXT); return; }
+          if (!proSellableForClass) { showToast(PRO_NOT_FOR_CLASS_TEXT, 'info'); return; }
           setSubscriptionTier('pro');
           setIsSubscriptionOpen(true);
           return;
         }
         // KONAN V2 : plus de guide « EDT Pro », retour à l'accueil
-        showToast(planId === 'plus' ? 'Tu es déjà sur KONAN Plus.' : 'Tu es déjà sur KONAN Pro.');
+        showToast(planId === 'plus' ? 'Tu es déjà sur KONAN Plus.' : 'Tu es déjà sur KONAN Pro.', 'info');
         setActiveView('dashboard');
         return;
       }
       // Paiement ouvert dans l'appli mais réponse du serveur pas encore là (ou KONAN_PAYMENTS pas encore
       // allumé) : on n'offre plus Pro gratuitement, on ouvre la fiche de paiement (chargement / « bientôt »)
       if (PAYMENTS_OPEN) {
-        if (planId === 'pro' && !proSellableForClass) { showToast(PRO_NOT_FOR_CLASS_TEXT); return; }
+        if (planId === 'pro' && !proSellableForClass) { showToast(PRO_NOT_FOR_CLASS_TEXT, 'info'); return; }
         setSubscriptionTier(planId);
         setIsSubscriptionOpen(true);
         return;
@@ -1835,7 +1812,7 @@ export function App() {
     }
     setState(nextState);
 
-    showToast(`Modèle KONAN Gratuit actif pour votre compte.`);
+    showToast('Ton compte est en formule gratuite.');
     if (activeView === 'landing' || activeView === 'auth') {
       setActiveView('dashboard');
     }
@@ -1879,7 +1856,6 @@ export function App() {
     if (pendingAuth) {
       const { profile, initialState } = pendingAuth;
       const finalName = initialState.studentName || profile.name || 'Étudiant';
-      const studentKonanId = initialState.konanId || profile.konanId || generateKonanId(profile.googleId || profile.email);
       const effectivePlan = initialState.planTier || profile.planTier || 'free';
 
       const acceptedUserState: AppState = {
@@ -1903,9 +1879,8 @@ export function App() {
       setPendingAuth(null);
 
       // Enregistre en base de données et ouvre l'accès à l'application
-      await finalizeUserLogin(profile, acceptedUserState, effectivePlan, finalName, studentKonanId);
+      await finalizeUserLogin(profile, acceptedUserState, effectivePlan, finalName);
       soundFX.playVictoryCelebration();
-      showToast(` Bienvenue sur KONAN AI ! Votre compte Google est maintenant enregistré et sécurisé.`);
       return;
     }
 
@@ -1937,7 +1912,7 @@ export function App() {
 
     setIsPrivacyModalOpen(false);
     soundFX.playVictoryCelebration();
-    showToast(` Vos préférences de confidentialité ont été mises à jour.`);
+    showToast('Tes choix de confidentialité sont enregistrés.', 'done');
   };
 
   /**
@@ -1987,7 +1962,7 @@ export function App() {
       konanId: deviceStudentId,
       isDemoMode: false,
     });
-    showToast("ℹ️ L'acceptation de la politique de confidentialité est requise pour créer votre compte et accéder à l'application.", 6000);
+    showToast('Pour créer ton compte, il faut accepter la politique de confidentialité.', 'info');
     setActiveView('landing');
   };
 
@@ -2030,7 +2005,7 @@ export function App() {
     });
 
     setState(demo);
-    showToast(` Mode Démo activé (${demo.academicLevel}). Modèle Gratuit (Free) actif.`);
+    showToast(`Mode démo ouvert (${demo.academicLevel}).`);
     setActiveView('dashboard');
   };
 
@@ -2079,7 +2054,7 @@ export function App() {
     await detachDeviceFromAccount().catch(() => { });
     await signOutReal();
     setActiveSession(null);
-    resetToGuestState('Session terminée.');
+    resetToGuestState('Ta session est terminée. À bientôt !');
   };
 
   /**
@@ -2163,7 +2138,7 @@ export function App() {
     launchProWizard?: boolean;
   }) => {
     if (state.isDemoMode) {
-      showToast('️ En mode démo, l’emploi du temps est prédéfini à l’avance et ne peut pas pas être modifié par importation.');
+      showToast('En mode démo, l’emploi du temps est déjà prêt. Connecte-toi pour importer le tien.', 'info');
       return;
     }
 
@@ -2282,12 +2257,13 @@ export function App() {
     // Envoyé depuis « Mes séances » (onglet EDT) : on y revient, le plan tient compte des cours
     if (returnToEdtRef.current) {
       returnToEdtRef.current = false;
-      showToast(cleanPayload.classSlots.length > 0 ? 'Emploi du temps enregistré : ton plan tient compte de tes cours.' : 'Aucun cours trouvé dans ce document.');
+      if (cleanPayload.classSlots.length > 0) showToast('Emploi du temps enregistré : ton plan tient compte de tes cours.');
+      else showToast('Aucun cours trouvé dans ce document.', 'info');
       setActiveView('schedule');
       return;
     }
     showToast(cleanPayload.classSlots.length > 0
-      ? 'Emploi du temps synchronisé & planning d’étude optimisé généré !'
+      ? 'Emploi du temps enregistré. Ton planning est prêt !'
       : 'Bienvenue sur KONAN ! Choisis une matière et commence ta première mini-leçon.');
     setActiveView('dashboard');
   };
@@ -2402,7 +2378,7 @@ export function App() {
     const blockedUntil = nameChanged ? nextNameChangeAt(state.nameChangedAt) : null;
     if (blockedUntil) {
       safeData.name = currentName;
-      showToast(`Tu as déjà changé ton nom récemment. Prochain changement possible le ${new Date(blockedUntil).toLocaleDateString('fr-FR')}.`, 6000);
+      showToast(`Tu as déjà changé ton nom récemment. Prochain changement possible le ${new Date(blockedUntil).toLocaleDateString('fr-FR')}.`, 'info');
     }
 
     const resolvedProfileGrade = tryResolveGradeLevel(safeData.academicLevel);
@@ -2455,7 +2431,7 @@ export function App() {
       return next;
     });
 
-    if (!blockedUntil) showToast(`Nom et filière enregistrés : ${safeData.name} (${updated.academicLevel})`);
+    if (!blockedUntil) showToast('Modifications enregistrées.');
   };
 
   const handleToggleSessionComplete = (sessionId: string, bypassDayCheck: boolean = false, mistakes?: number, noXp?: boolean) => {
@@ -2463,21 +2439,20 @@ export function App() {
     if (!target) return;
 
     const currentDayIndex = (new Date().getDay() + 6) % 7;
-    const dayNames = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
-    const currentDayName = dayNames[currentDayIndex];
-    const targetDayName = dayNames[target.dayOfWeek] || 'ce jour';
+    const dayNames = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+    const targetDayName = dayNames[target.dayOfWeek] || 'un autre jour';
 
     // Anti-cheat verification: Only allow validating today's study sessions or rescheduled sessions
     if (!bypassDayCheck && !target.isRescheduledToday && target.dayOfWeek !== currentDayIndex) {
       soundFX.playNotificationPing();
-      showToast(`Anti-triche : Vous pouvez uniquement valider les révisions prévues pour aujourd'hui (${currentDayName}). Cette séance est prévue pour ${targetDayName}.`, 5000);
+      showToast(`Cette séance est prévue ${targetDayName} : tu pourras la valider ce jour-là.`, 'info');
       return;
     }
 
     // Règle stricte : Une séance validée ne peut JAMAIS être annulée
     if (target.completed) {
       soundFX.playNotificationPing();
-      showToast('Cette séance d\'étude est déjà validée et enregistrée.', 4000);
+      showToast('Cette séance est déjà validée.', 'info');
       return;
     }
 
@@ -2524,13 +2499,13 @@ export function App() {
 
       if (willAllBeCompleted) {
         setIsUltimateCelebrationOpen(true);
-        showToast(`Félicitations ! Tu as validé 100% de tes objectifs et l'ensemble de tes heures de révision !`, 6000);
       } else if (isDayFullyComplete) {
         soundFX.playCelebrationFanfare();
-        showToast(`Félicitations ! Toutes les révisions prévues pour aujourd'hui sont validées avec succès !`, 6000);
+        showToast('Toutes tes révisions du jour sont faites. Bravo !', 'done');
       } else {
         soundFX.playCelebrationFanfare();
-        showToast(`Félicitations ! Tu as validé la leçon "${target.title}" avec succès !`, 5000);
+        // Connecté : la carte « +XP » annonce déjà la séance terminée
+        if (!gamificationEnabled) showToast('Séance validée. Bravo !', 'done');
       }
     }
 
@@ -2560,14 +2535,13 @@ export function App() {
    */
   const handleStartFocusSession = async (session: StudySession) => {
     const currentDayIndex = (new Date().getDay() + 6) % 7;
-    const dayNames = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
-    const currentDayName = dayNames[currentDayIndex];
-    const targetDayName = dayNames[session.dayOfWeek] || 'ce jour';
+    const dayNames = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+    const targetDayName = dayNames[session.dayOfWeek] || 'un autre jour';
 
     // Anti-cheat verification: Only allow launching today's study sessions (or rescheduled sessions)
     if (!session.isRescheduledToday && session.dayOfWeek !== currentDayIndex) {
       soundFX.playNotificationPing();
-      showToast(`Anti-triche : Vous pouvez uniquement lancer le chronomètre pour les révisions d'aujourd'hui (${currentDayName}). Cette séance est prévue pour ${targetDayName}.`, 5000);
+      showToast(`Cette séance est prévue ${targetDayName} : tu pourras la lancer ce jour-là.`, 'info');
       return;
     }
 
@@ -2597,7 +2571,7 @@ export function App() {
         isTerminaleExamGrade(resolvedGrade)
           ? 'Les séries de 30 QCM sont gratuites en Terminale. Les sujets complets de 2 h avec correction IA font partie de KONAN Pro.'
           : 'La préparation aux devoirs fait partie de KONAN Pro.',
-        5500,
+        'info',
       );
       setIsPlansOpen(true);
       return;
@@ -2621,13 +2595,13 @@ export function App() {
         // Avant : bascule SILENCIEUSE sur le chronomètre, l'élève ne comprenait pas pourquoi il n'avait pas son sujet
         const examLabel = sub?.examType === 'devoir' ? 'devoir' : 'examen';
         if (resolvedGrade && examKey && !chapterIds?.length) {
-          showToast(`Choisis les chapitres de ton ${examLabel} ${deLabel(subjectName)} (bouton « Modifier » de la matière) : KONAN pourra alors préparer ton sujet et tes questions.`, 9000);
+          showToast(`Choisis les chapitres de ton ${examLabel} ${deLabel(subjectName)} (bouton « Modifier » de la matière) : KONAN pourra alors préparer ton sujet et tes questions.`, 'info');
           setActiveView('subjects');
           return;
         }
         showToast(!resolvedGrade
           ? 'Indique ta classe exacte avec sa série (ex : 1ère D) en réimportant ton emploi du temps pour recevoir tes sujets de devoir. En attendant : révision chronométrée.'
-          : `KONAN ne reconnaît pas la matière « ${subjectName} » parmi ses cours. En attendant : révision chronométrée.`, 9000);
+          : `KONAN ne reconnaît pas la matière « ${subjectName} » parmi ses cours. En attendant : révision chronométrée.`, 'info');
       }
       // Révision sur le cahier, chronométrée 75 min
       setFocusSession({ ...examSession, durationMinutes: 75 });
@@ -2645,7 +2619,7 @@ export function App() {
         await loadCurriculumFor(resolvedGrade, [stemMatchForTutor.stemSubjectId!]); // seulement cette matière, à ce niveau
         hasChapters = hasCurriculumChapters(stemMatchForTutor.stemSubjectId!, resolvedGrade!);
       } catch {
-        showToast('Connexion trop faible pour charger le cours guidé. Séance lancée en mode chronomètre.', 6000);
+        showToast('Connexion trop faible pour charger le cours guidé. Séance lancée en mode chronomètre.', 'info');
         setFocusSession(session);
         setActiveView('focus');
         return;
@@ -2653,9 +2627,9 @@ export function App() {
     }
 
     if (stemMatchForTutor.isStemSubject && !resolvedGrade) {
-      showToast("Indique ta classe exacte avec sa série (ex : Tle D, 1ère A1) en réimportant ton emploi du temps pour débloquer les cours guidés. Séance lancée en mode chronomètre.", 7000);
+      showToast("Indique ta classe exacte avec sa série (ex : Tle D, 1ère A1) en réimportant ton emploi du temps pour débloquer les cours guidés. Séance lancée en mode chronomètre.", 'info');
     } else if (wantsTutor && !hasChapters) {
-      showToast(`${subjectName} : ${EMPTY_SUBJECT_KONAN_MESSAGE}`, 7000);
+      showToast(`${subjectName} : ${EMPTY_SUBJECT_KONAN_MESSAGE}`, 'info');
     } else if (resolvedGrade && shouldLaunchInteractiveTutor(subjectName, resolvedGrade)) {
       const stemMatch = stemMatchForTutor;
       if (stemMatch.isStemSubject && stemMatch.stemSubjectId) {
@@ -2692,7 +2666,7 @@ export function App() {
   const openMapLesson = ({ card, volet, pointId }: LaunchLessonArgs) => {
     const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
     if (!grade) {
-      showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil pour ouvrir tes cours.', 6000);
+      showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil pour ouvrir tes cours.', 'info');
       return;
     }
     // L'accueil restera sur ce volet (Géométrie, Histoire…) après la leçon
@@ -2742,19 +2716,19 @@ export function App() {
   const handleLaunchHomeworkMock = ({ card, hw, mode }: { card: SubjectCardModel; hw: HomeworkItem; mode: MockMode }) => {
     const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
     if (!grade) {
-      showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil.', 6000);
+      showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil.', 'info');
       return;
     }
     const access = mockAccessFor(mode, grade);
     if (access === 'pro') {
       showToast(mode === 'sujet2h'
         ? 'Le sujet complet, chronométré et corrigé par KONAN, fait partie de KONAN Pro.'
-        : 'Tu as déjà fait ton devoir blanc offert ce mois-ci. Les suivants sont dans KONAN Pro.', 5500);
+        : 'Tu as déjà fait ton devoir blanc offert ce mois-ci. Les suivants sont dans KONAN Pro.', 'info');
       setIsPlansOpen(true);
       return;
     }
     const freeMock = access === 'gift';
-    if (freeMock) showToast('Ton devoir blanc offert du mois. Les suivants sont dans KONAN Pro.', 4500);
+    if (freeMock) showToast('Ton devoir blanc offert du mois. Les suivants sont dans KONAN Pro.', 'info');
     const today = localYmdOf(new Date());
     const label = homeworkTitle(hw.kind, card.title);
     const session = {
@@ -2795,25 +2769,25 @@ export function App() {
     if (completed) {
       markMockDone(state.userAccount?.googleId || 'local_student', exam.homework.id, exam.mode);
       if (exam.freeMock) consumeFreeMock(state.userAccount?.googleId || 'local_student');
-      showToast(exam.mode === 'qcm30' ? 'Devoir blanc terminé. Revois tes erreurs : KONAN te les reposera.' : 'Devoir blanc corrigé. Bravo pour l’effort !', 5000);
+      showToast(exam.mode === 'qcm30' ? 'Devoir blanc terminé. Revois tes erreurs : KONAN te les reposera.' : 'Devoir blanc corrigé. Bravo pour l’effort !');
     }
     setActiveExamSession(null);
     openHomeworkPage(exam.homework.subjectKey, exam.homework.id);
     return true;
   };
 
-  const handleCompleteTutorSession = (studySessionId?: string, durationSec?: number, mistakes?: number, noXp?: boolean) => {
+  const handleCompleteTutorSession = (studySessionId?: string, mistakes?: number, noXp?: boolean) => {
     if (studySessionId) {
       handleToggleSessionComplete(studySessionId, true, mistakes, noXp);
     }
     setActiveTutorSession(null);
     setActiveView('dashboard');
     if (noXp) {
-      showToast('Devoir validé. Rendu hors temps : pas de XP cette fois. Garde un œil sur le chrono la prochaine fois !', 7000);
+      showToast('Devoir validé. Rendu hors temps : pas de XP cette fois. Garde un œil sur le chrono la prochaine fois !', 'info');
       return;
     }
-    const timeInfo = durationSec ? ` en exactement ${formatExactDurationFrench(durationSec)}` : '';
-    showToast(`Félicitations ! Séance validée avec succès${timeInfo} dans ton tuteur interactif KONAN !`, 7000);
+    // Séance du planning : handleToggleSessionComplete et la carte « +XP » l'ont déjà annoncée
+    if (!studySessionId) showToast('Séance validée. Bravo !');
   };
 
   /**
@@ -2844,11 +2818,10 @@ export function App() {
 
     if (willAllBeCompleted) {
       setIsUltimateCelebrationOpen(true);
-      showToast(`Félicitations ! Tu as validé 100% de tes objectifs et l'ensemble de tes heures de révision !`, 6000);
     } else if (isDayFullyComplete) {
-      showToast(`Félicitations ! Toutes les révisions prévues pour aujourd'hui sont validées avec succès !`, 6000);
-    } else {
-      showToast(`Félicitations ! Séance "${target.title}" validée avec succès dans le chronomètre Focus !`, 5000);
+      showToast('Toutes tes révisions du jour sont faites. Bravo !', 'done');
+    } else if (!gamificationEnabled) {
+      showToast('Séance validée. Bravo !', 'done');
     }
 
     setState(prev => {
@@ -2903,7 +2876,7 @@ export function App() {
     });
 
     setIsUltimateCelebrationOpen(false);
-    showToast(`Félicitations ! Toutes les barres de progression sont à zéro. Reposez-vous bien, à demain !`, 6000);
+    showToast('Un nouveau programme t’attend. Repose-toi bien, à demain !');
   };
 
   const handleStartNewCycleEarly = () => {
@@ -2925,12 +2898,12 @@ export function App() {
    */
   const handleSelectPreset = (presetId: string) => {
     if (!state.isDemoMode) {
-      showToast('Le changement de filière prédéfinie est réservé au mode démo.');
+      showToast('Le changement de filière prédéfinie est réservé au mode démo.', 'info');
       return;
     }
     const freshState = createInitialStateFromPreset(presetId);
     setState(freshState);
-    showToast(`Modèle "${freshState.academicLevel}" chargé avec succès !`);
+    showToast(`Filière chargée : ${freshState.academicLevel}.`);
   };
 
   const handleExportData = () => {
@@ -3178,7 +3151,7 @@ export function App() {
                 studentName={effectiveStudentName}
                 onLaunchLesson={handleLaunchMapLesson}
                 onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
-                onToast={(m) => showToast(m, 4000)}
+                onToast={showToast}
                 subjects={state.subjects}
                 classSlots={state.classSlots}
                 onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
@@ -3223,7 +3196,7 @@ export function App() {
                 }}
                 subjects={state.subjects}
                 classSlots={state.classSlots}
-                onToast={(m) => showToast(m, 4000)}
+                onToast={showToast}
               />
             )}
 
@@ -3313,7 +3286,7 @@ export function App() {
                   onOpenSubject={(key) => { rememberLastSubject(key); setActiveView('dashboard'); }}
                   onSaveTimetable={handleSaveTimetable}
                   onOpenHomework={openHomeworkPage}
-                  onToast={(m) => showToast(m, 5000)}
+                  onToast={showToast}
                   canExplain={effectivePlanTier === 'pro' || effectivePlanTier === 'plus'}
                   rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
                 />
@@ -3415,7 +3388,7 @@ export function App() {
                     setActiveView(back);
                     return;
                   }
-                  handleCompleteTutorSession(sessionId, undefined, stats?.mistakes);
+                  handleCompleteTutorSession(sessionId, stats?.mistakes);
                 }}
                 // KONAN Pro : « Explique à KONAN » (Feynman) après chaque mini-leçon ; il faut un compte connecté (serveur)
                 canExplain={(effectivePlanTier === 'pro' || effectivePlanTier === 'plus') && Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
@@ -3466,10 +3439,10 @@ export function App() {
                     setActiveExamSession(null);
                     setActiveView('dashboard');
                   }}
-                  onComplete={(sessionId, durationSec, mistakes) => {
+                  onComplete={(sessionId, _durationSec, mistakes) => {
                     if (finishHomeworkMock(activeExamSession, true)) return;
                     setActiveExamSession(null);
-                    handleCompleteTutorSession(sessionId, durationSec, mistakes);
+                    handleCompleteTutorSession(sessionId, mistakes);
                   }}
                   onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
                 />
@@ -3492,7 +3465,7 @@ export function App() {
                   onComplete={(sessionId: string, opts?: { noXp?: boolean }) => {
                     if (finishHomeworkMock(activeExamSession, true)) return;
                     setActiveExamSession(null);
-                    handleCompleteTutorSession(sessionId, undefined, undefined, opts?.noXp);
+                    handleCompleteTutorSession(sessionId, undefined, opts?.noXp);
                   }}
                   // « Je ne comprends pas mon erreur » : KONAN explique la question ratée du devoir
                   onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
@@ -3623,7 +3596,7 @@ export function App() {
           <EveningPracticeHost
             userId={state.userAccount?.googleId || 'local_student'}
             grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-            onToast={(m) => showToast(m, 4000)}
+            onToast={showToast}
           />
           {rendezvousOn && (
             <RendezvousHost
@@ -3705,7 +3678,7 @@ export function App() {
       {/* Page Profil façon Duolingo (avatar animé, XP, amis, boutique de skins, mode jour/nuit, confidentialité, paramètres) */}
       {profileScreen && (
         <ProfilePage
-          onUnavailable={() => { setProfileScreen(null); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.'); }}
+          onUnavailable={() => { setProfileScreen(null); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.', 'info'); }}
           initialScreen={profileScreen}
           onClose={() => setProfileScreen(null)}
           name={effectiveStudentName}
@@ -3743,7 +3716,7 @@ export function App() {
           equippedBackground={holiday.view?.frames.background || null}
           onEquipCosmetic={(slot, id) => {
             const what = slot === 'equipped' ? 'Cadre' : slot === 'title' ? 'Titre' : 'Fond';
-            void holiday.equipCosmetic(slot, id).then((r) => showToast(r.ok ? (id ? `${what} porté sur ton profil.` : `${what} retiré.`) : 'Action impossible pour le moment.', 3000));
+            void holiday.equipCosmetic(slot, id).then((r) => showToast(r.ok ? (id ? `${what} porté sur ton profil.` : `${what} retiré.`) : 'Action impossible pour le moment.', r.ok ? 'ok' : 'info'));
           }}
         />
       )}
@@ -3767,7 +3740,7 @@ export function App() {
             studentName={effectiveStudentName}
             photoSrc={leagueAvatarSrc}
             allowDatePreview={isAdminAccount || import.meta.env.DEV}
-            onToast={(m) => showToast(m, 4000)}
+            onToast={showToast}
           />
         </Suspense>
       )}
@@ -3775,7 +3748,7 @@ export function App() {
       {/* « Ma galerie » (page Profil) : cadres, titres et fonds de profil */}
       {galleryOpen && (
         <Suspense fallback={null}>
-          <GalleryPage api={holiday} studentName={effectiveStudentName} photoSrc={leagueAvatarSrc} onClose={() => setGalleryOpen(false)} onToast={(m) => showToast(m, 3000)} />
+          <GalleryPage api={holiday} studentName={effectiveStudentName} photoSrc={leagueAvatarSrc} onClose={() => setGalleryOpen(false)} onToast={showToast} />
         </Suspense>
       )}
 
@@ -3830,7 +3803,7 @@ export function App() {
       {/* Fiche publique d'un élève (ouverte en cliquant sur un joueur dans la Ligue) */}
       {playerCardId && (
         <PublicProfileSheet
-          onUnavailable={() => { setPlayerCardId(null); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.'); }}
+          onUnavailable={() => { setPlayerCardId(null); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.', 'info'); }}
           konanId={playerCardId}
           onClose={() => setPlayerCardId(null)}
           onChanged={reloadFriends}
@@ -3839,7 +3812,7 @@ export function App() {
 
       {/* User Settings & Profile Modal */}
       {isSettingsOpen && <SettingsModal
-        onUnavailable={() => { setIsSettingsOpen(false); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.'); }}
+        onUnavailable={() => { setIsSettingsOpen(false); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.', 'info'); }}
         isOpen={isSettingsOpen}
         onClose={() => setIsSettingsOpen(false)}
         userAccount={state.userAccount}
@@ -4027,7 +4000,7 @@ export function App() {
 
       {/* Google Calendar Sync Modal (ALL DAYS) */}
       {isGoogleCalendarModalOpen && <GoogleCalendarSyncModal
-        onUnavailable={() => { setIsGoogleCalendarModalOpen(false); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.'); }}
+        onUnavailable={() => { setIsGoogleCalendarModalOpen(false); showToast('Cette page n’a pas pu s’ouvrir. Vérifie ta connexion, puis réessaie.', 'info'); }}
         isOpen={isGoogleCalendarModalOpen}
         onClose={() => setIsGoogleCalendarModalOpen(false)}
         sessions={state.studySessions}
@@ -4075,30 +4048,8 @@ export function App() {
       {/* Célébration des XP gagnés à la fin d'une séance */}
       {xpBurst && <XpBurst amount={xpBurst.amount} burstId={xpBurst.id} onDone={closeXpBurst} />}
 
-      {/* Floating Notification Toast (Full multi-line sentence, zero truncation, crystal clear in light and dark mode) */}
-      {toastMessage && (
-        <div
-          role="status"
-          aria-live="polite"
-          className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] sm:bottom-6 right-3 sm:right-6 z-[120] bg-white dark:bg-slate-900 border-2 border-blue-200 dark:border-blue-400/50 text-slate-900 dark:text-white px-4 py-3 rounded-2xl shadow-xl shadow-slate-950/15 dark:shadow-2xl dark:shadow-slate-950/70 text-xs sm:text-sm font-semibold flex items-start gap-3 animate-in slide-in-from-bottom-5 duration-200 max-w-[94vw] sm:max-w-md w-auto backdrop-blur-md"
-        >
-          <div className="p-1.5 rounded-xl bg-blue-50 dark:bg-blue-500/20 text-blue-700 dark:text-blue-300 shrink-0 mt-0.5 border border-blue-200 dark:border-blue-500/30">
-            <Sparkles className="w-4 h-4 text-blue-700 dark:text-blue-300" />
-          </div>
-          <div className="flex-1 min-w-0 pr-1">
-            <p className="text-slate-900 dark:text-white text-xs sm:text-sm font-bold leading-relaxed break-words whitespace-normal">
-              {toastMessage}
-            </p>
-          </div>
-          <button
-            onClick={() => setToastMessage(null)}
-            className="text-slate-400 hover:text-slate-800 dark:hover:text-white p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors shrink-0 -mr-1 -mt-1 cursor-pointer"
-            aria-label="Fermer"
-          >
-            <X className="w-4 h-4" />
-          </button>
-        </div>
-      )}
+      {/* Notification du haut de l'écran : « enregistré », « déconnecté »… (envoyée par showToast) */}
+      <TopNotice />
 
       {/* Pied de page de la première page : affiché par l'accueil anti-burnout lui-même (écran « Montre-moi ta semaine ») */}
 

@@ -1,6 +1,9 @@
 import React, { useState, useEffect } from 'react';
-import { Download, Share, PlusSquare, X, CheckCircle2, Smartphone, Apple } from 'lucide-react';
+import { Download, Share, PlusSquare, X, Smartphone, Apple } from 'lucide-react';
 import { Button } from '../ui/Button';
+import { showNotice } from '../../lib/notice';
+
+const INSTALLED_TEXT = 'KONAN est installé : tu le trouveras sur ton écran d’accueil.';
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
@@ -14,7 +17,6 @@ export const PwaInstallPromptModal: React.FC = () => {
   const [isAndroid, setIsAndroid] = useState(false);
   const [showIosGuide, setShowIosGuide] = useState(false);
   const [isBannerDismissed, setIsBannerDismissed] = useState(false);
-  const [isInstalledSuccess, setIsInstalledSuccess] = useState(false);
 
   useEffect(() => {
     // 1. Détecte si l'application est déjà installée en mode standalone
@@ -52,8 +54,7 @@ export const PwaInstallPromptModal: React.FC = () => {
     const handleAppInstalled = () => {
       setDeferredPrompt(null);
       setIsStandalone(true);
-      setIsInstalledSuccess(true);
-      setTimeout(() => setIsInstalledSuccess(false), 4000);
+      showNotice(INSTALLED_TEXT);
     };
 
     window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
@@ -77,7 +78,7 @@ export const PwaInstallPromptModal: React.FC = () => {
         await deferredPrompt.prompt();
         const choice = await deferredPrompt.userChoice;
         if (choice.outcome === 'accepted') {
-          setIsInstalledSuccess(true);
+          showNotice(INSTALLED_TEXT);
         }
         setDeferredPrompt(null);
       } catch (err) {
@@ -103,17 +104,6 @@ export const PwaInstallPromptModal: React.FC = () => {
 
   return (
     <>
-      {/* Toast de succès d'installation */}
-      {isInstalledSuccess && (
-        <div className="fixed bottom-6 right-6 z-50 p-4 rounded-2xl bg-emerald-950/90 border border-emerald-500/40 text-emerald-200 shadow-2xl flex items-center gap-3 animate-in fade-in slide-in-from-bottom duration-300">
-          <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />
-          <div className="text-xs">
-            <p className="font-bold">KONAN a été installé avec succès !</p>
-            <p className="text-[11px] text-emerald-300/80">Tu trouveras KONAN sur ton écran d'accueil.</p>
-          </div>
-        </div>
-      )}
-
       {/* Bannière discrète d'installation sur mobile / desktop */}
       {!isBannerDismissed && (
         <div className="flat:hidden fixed bottom-3 left-3 right-3 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-md z-40 p-3.5 sm:p-4 rounded-2xl bg-slate-900/95 dark:bg-slate-900/95 backdrop-blur-md border border-blue-400/30 shadow-2xl animate-in fade-in slide-in-from-bottom duration-300">

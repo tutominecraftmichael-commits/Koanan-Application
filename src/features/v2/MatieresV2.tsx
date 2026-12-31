@@ -55,7 +55,7 @@ interface Props {
   onHomeworkMock?: (args: { card: SubjectCardModel; hw: HomeworkItem; mode: MockMode }) => void;
   /** Petit mot sur le bouton du devoir blanc (« Offert ce mois-ci », « Pro »), ou null. */
   mockBadge?: (mode: MockMode) => string | null;
-  onToast?: (message: string) => void;
+  onToast?: (message: string, tone?: import('../../lib/notice').NoticeTone) => void;
   /** XP gagnés par matière, au total et jour par jour (statistiques en XP). */
   xpBySubject?: Record<string, number>;
   xpDays?: XpDays;
@@ -101,7 +101,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
     if (!grade) return;
     const test = buildUnlockTest(userId, card.subjectId, grade, volet, chapter.id);
     if (!test) {
-      onToast?.('Pas encore assez de questions pour ce test : termine le chapitre précédent ou réponds à « Où en est mon prof ? ».');
+      onToast?.('Pas encore assez de questions pour ce test : termine le chapitre précédent ou réponds à « Où en est mon prof ? ».', 'info');
       return;
     }
     unlockDone.current = false;
@@ -372,7 +372,7 @@ const SubjectMap: React.FC<{
   onBack: () => void;
   onAskProf: () => void;
   onLaunch: (volet: StemSubCategory, point: PointNode) => void;
-  onToast?: (message: string) => void;
+  onToast?: (message: string, tone?: import('../../lib/notice').NoticeTone) => void;
   onUnlockTest: (volet: StemSubCategory, chapter: ChapterNode) => void;
   onHomework?: () => void;
   onStats: () => void;
@@ -534,7 +534,7 @@ const SubjectMap: React.FC<{
                     points={c.points}
                     color={card.color}
                     onOpen={(p) => onLaunch(track.volet, p)}
-                    onLocked={() => onToast?.('Termine d’abord la leçon précédente.')}
+                    onLocked={() => onToast?.('Termine d’abord la leçon précédente.', 'info')}
                   />
                 )}
               </li>

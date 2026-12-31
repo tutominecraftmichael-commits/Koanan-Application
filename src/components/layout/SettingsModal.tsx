@@ -213,7 +213,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
     setNameError('');
     const finalFiliere = editFiliere.trim() || academicLevel || userAccount?.academicLevel || 'Licence Universitaire';
     onUpdateProfile({ name: finalName, academicLevel: finalFiliere, country: editCountry });
-    soundFX.playCheckmarkPop();
     setSaveSuccess(true);
     setTimeout(() => setSaveSuccess(false), 3500);
   };

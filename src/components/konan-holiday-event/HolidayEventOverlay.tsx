@@ -17,6 +17,7 @@ import { HolidayLoginRewards } from './HolidayLoginRewards';
 import { HolidayQuestsPanel } from './HolidayQuestsPanel';
 import { HolidayQuizSession, type HolidayPoolItem } from './HolidayQuizSession';
 import { HolidayShopPanel } from './HolidayShopPanel';
+import type { NoticeTone } from '../../lib/notice';
 
 export interface HolidayEventOverlayProps {
   isOpen: boolean;
@@ -28,7 +29,7 @@ export interface HolidayEventOverlayProps {
   photoSrc?: string;
   /** Sélecteur de date simulée (admin seulement ; le serveur le refuse aux autres comptes). */
   allowDatePreview?: boolean;
-  onToast?: (msg: string) => void;
+  onToast?: (msg: string, tone?: NoticeTone) => void;
   /** Aperçu local seulement (voir HolidayQuizSession). */
   previewQuestions?: () => Promise<HolidayPoolItem[]>;
 }
@@ -40,7 +41,7 @@ function daysLeft(day: string): number {
 }
 
 /** Chemin des lanternes : chaque « Défi du jour » réussi allume une lanterne ; au bout, le cadre Noël animé et le titre « Lumière des Fêtes ». */
-const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: string; photoSrc?: string; onToast?: (m: string) => void }> = ({
+const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: string; photoSrc?: string; onToast?: (m: string, tone?: NoticeTone) => void }> = ({
   view, api, studentName, photoSrc, onToast,
 }) => {
   const [burst, setBurst] = useState(false);
@@ -52,8 +53,8 @@ const LanternPath: React.FC<{ view: HolidayView; api: HolidayApi; studentName: s
   const claim = async () => {
     unlockRaceAudio();
     const r = await api.claimPath();
-    if (r.ok) { raceSfx.win(); setBurst(true); setTimeout(() => setBurst(false), 1600); onToast?.('Cadre « Noël animé » et titre « Lumière des Fêtes » gagnés et portés sur ton profil !'); }
-    else onToast?.(holidayErrorText(r.error || ''));
+    if (r.ok) { raceSfx.win(); setBurst(true); setTimeout(() => setBurst(false), 1600); onToast?.('Cadre « Noël animé » et titre « Lumière des Fêtes » gagnés et portés sur ton profil !', 'done'); }
+    else onToast?.(holidayErrorText(r.error || ''), 'info');
   };
 
   return (
