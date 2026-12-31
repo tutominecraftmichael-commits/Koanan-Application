@@ -22,7 +22,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "order": 1,
       "title": "Le rejet du traité de Versailles et le réarmement allemand",
       "summary": "Expliquer pourquoi l’Allemagne d’Hitler rejette le traité de Versailles et reconstitue sa puissance militaire.",
-      "conceptExplanation": "La première cause du conflit, selon la leçon, est la non-acceptation par l’Allemagne du traité de Versailles, qu’elle considère comme un diktat. Le traité a également permis le morcellement de la carte de l’Europe, et de nombreuses nations en étaient également insatisfaites.\nL’Allemagne d’Hitler est alors animée par une volonté expansionniste. Hitler boycotte la conférence de désarmement de 1933 et rétablit le service militaire obligatoire à deux ans. La leçon précise que, dès 8 ans, les petits garçons sont recrutés et reçoivent une formation militaire à 14 ans. Il reconstitue une aviation militaire, avec plus de 4000 avions en 1936 et 6600 en 1938, renforce son effectif militaire et crée une puissante marine de guerre.\nHitler procède à la remilitarisation de la Rhénanie le 7 mars 1936 et quitte la SDN.",
+      "conceptExplanation": "La première cause du conflit, selon la leçon, est la non-acceptation par l’Allemagne du traité de Versailles, qu’elle considère comme un diktat. Le traité a également permis le morcellement de la carte de l’Europe, et de nombreuses nations en étaient également insatisfaites.\nL’Allemagne d’Hitler est alors animée par une volonté expansionniste. Hitler boycotte la conférence de désarmement de 1933 et rétablit le service militaire obligatoire à deux ans. Dès 10 ans, les petits garçons sont recrutés et reçoivent une formation militaire à 14 ans. Il reconstitue une aviation militaire, avec plus de 4000 avions en 1936 et 6600 en 1938, renforce son effectif militaire et crée une puissante marine de guerre.\nHitler procède à la remilitarisation de la Rhénanie le 7 mars 1936 et quitte la SDN.",
       "keyRule": "Le rejet du diktat de Versailles se traduit concrètement par le réarmement : service militaire, aviation, marine et remilitarisation de la Rhénanie.",
       "formulas": [],
       "workedExample": {
@@ -146,7 +146,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "stepTitle": "Le service militaire obligatoire rétabli",
           "stepTheme": "Le service militaire obligatoire rétabli",
           "stepBadge": "Le service militaire obligatoire rétabli",
-          "paragraphText": "Exemple de réarmement : Hitler rétablit le service militaire obligatoire à deux ans.\nLa leçon ajoute que, dès 8 ans, les petits garçons sont recrutés et reçoivent une formation militaire à 14 ans.",
+          "paragraphText": "Exemple de réarmement : Hitler rétablit le service militaire obligatoire à deux ans.\nDès 10 ans, les petits garçons sont recrutés et reçoivent une formation militaire à 14 ans.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q6",
             "type": "fill_words",
