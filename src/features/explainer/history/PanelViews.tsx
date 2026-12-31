@@ -102,7 +102,7 @@ const Curve: React.FC<{ c: Extract<ChartPatch, { kind: 'courbe' }>; a: Area; y0:
           <g key={c.data[i][0]}>
             {on && <circle cx={x} cy={y} r={4.4} fill={color} stroke="#FFFFFF" strokeWidth={2} />}
             {on && lab && <Txt x={Math.max(X0 + 6, Math.min(X1 - 2, x))} y={y - 9} t={num(c.data[i][1], c.decimals) + (c.unit ? ` ${c.unit}` : '')} fs={11.5} w={900} hide={hide} />}
-            {(pts.length <= 7 || i % 2 === 0 || i === pts.length - 1) && <Txt x={x} y={Y1 + 14} t={c.data[i][0]} fs={11} c={MUTED} />}
+            {(pts.length <= 7 || i % 2 === 0 || i === pts.length - 1) && <Txt x={Math.max(-a.w / 2 + 8 + textW(c.data[i][0], 11) / 2, Math.min(a.w / 2 - 8 - textW(c.data[i][0], 11) / 2, x))} y={Y1 + 14} t={c.data[i][0]} fs={11} c={MUTED} />}
           </g>
         );
       })}

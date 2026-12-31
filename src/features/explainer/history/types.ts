@@ -59,7 +59,7 @@ export interface MapPatch {
 
 export type DecorId =
   | 'savane' | 'village' | 'desert' | 'foret' | 'cote' | 'mer' | 'plantation' | 'champ' | 'ville' | 'usine' | 'salle' | 'assemblee'
-  | 'mur' | 'front' | 'camp' | 'ecole' | 'marche' | 'nil' | 'agora' | 'bureau' | 'rue' | 'port' | 'grotte' | 'chantier' | 'fleuve' | 'quai';
+  | 'mur' | 'front' | 'camp' | 'ecole' | 'marche' | 'nil' | 'agora' | 'bureau' | 'rue' | 'port' | 'grotte' | 'chantier' | 'fleuve' | 'quai' | 'ruines' | 'large';
 
 export interface Actor {
   id: string;
@@ -85,7 +85,8 @@ export interface Actor {
   n?: number;
   gap?: number;
 }
-export type StageProp = 'table' | 'tribune' | 'canon' | 'char' | 'barbeles' | 'caisses' | 'mur' | 'grandnavire' | 'journal' | 'radio' | 'presse' | 'locomotive' | 'derrick' | 'immeuble' | 'sacs' | 'mausolee' | 'micros';
+export type StageProp = 'table' | 'tribune' | 'canon' | 'char' | 'barbeles' | 'caisses' | 'mur' | 'grandnavire' | 'journal' | 'radio' | 'presse' | 'locomotive' | 'derrick' | 'immeuble' | 'sacs' | 'mausolee' | 'micros'
+  | 'cuirasse' | 'avion' | 'tombes' | 'marmite' | 'chaise' | 'monument';
 /** [objet, place 0-400, taille, décalage vertical : plus bas = devant] ; « drapeau:FRA » plante un drapeau. */
 export type PropSpec = [kind: PropId | StageProp | `drapeau:${string}`, x: number, k?: number, y?: number];
 

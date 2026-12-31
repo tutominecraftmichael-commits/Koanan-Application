@@ -55,14 +55,18 @@ const PHRASES: [string, string][] = [
   ['Dien Bien Phu', 'Diène Biène Fou'],
   ['Hô Chi Minh', 'Ho Chi Mine'],
   ['Ngô Dinh Diem', 'Ngo Dine Dième'],
+  ['New York', 'Niou Yorque'],
+  ['San Francisco', 'Sane Francisco'],
 ];
 
 /** Un mot : les sigles lettre par lettre (E s'écrit « eux » : « eu » se lit « u »), et les noms que le français ferait mal lire. */
 const WORDS: Record<string, string> = {
   URSS: 'u-ère-esse-esse', OTAN: 'otan', ONU: 'onu', OCDE: 'o cé dé eux', OECE: 'o eux cé eux', CAEM: 'cé a eux aime', RFA: 'ère-èfe-a', RDA: 'ère-dé-a',
-  FNL: 'èfe-ène-èle', FLN: 'èfe-èle-ène', ALN: 'a-èle-ène', CEI: 'cé eux i', AOF: 'a-o-èfe',
+  SDN: 'esse-dé-ène', FNL: 'èfe-ène-èle', FLN: 'èfe-èle-ène', ALN: 'a-èle-ène', CEI: 'cé eux i', AOF: 'a-o-èfe',
   Khrouchtchev: 'Kroutchef', Gorbatchev: 'Gorbatchef', Brejnev: 'Bréjnef', Jdanov: 'Jdanof', Truman: 'Troumane', Churchill: 'Tcheurtchil',
   'Oder-Neisse': 'Odère Nèsse', Marshall: 'Marchal', Sarajevo: 'Sarayévo', Princip: 'Printsip', Anschluss: 'Annchlousse', Hitler: 'Hitlère', Mussolini: 'Moussolini',
+  weltpolitik: 'veltpolitique', diktat: 'dictate', Wilson: 'Ouilsonne', Roosevelt: 'Rozevelte', Hirohito: 'Hiro-hito', 'Anti-Komintern': 'Anti-Cominnterne', Nuremberg: 'Nurembergue',
+  Auschwitz: 'Aouchvitss', crash: 'crache', Munich: 'Munique', Istrie: 'Istri', 'marks-or': 'marques-or', Triplice: 'Triplisse',
   scramble: 'scrammbeul', hinterland: 'innterlande', glasnost: 'glassnoste', putsch: 'poutche', 'Têt': 'Tète',
   'Houphouët-Boigny': 'Oufouète Boigni', Senghor: 'Singor', Defferre: 'Defère', Gbeli: 'Gbéli', Cavally: 'Cavali', Ouidah: 'Ouida', almamy: 'almami', Jacqueville: 'Jackville',
   // « -ent » d'un verbe lu « an »
