@@ -8,6 +8,7 @@ import { figureAlt, figureToPlot, type TutorFigureData } from '../src/features/t
 import { layoutGeometry } from '../src/features/tutor/geometryLayout';
 import { buildLessonIndex, findLessons, indexSubject, lessonText } from '../src/features/tutor/findLesson';
 import { homeworkLines, programmeLines } from '../src/features/tutor/knowledge';
+import { smallTalkReply } from '../src/features/tutor/smallTalk';
 import { loadCurriculumFor } from '../src/lib/curriculum/curriculumRegistry';
 import { getVoletChapters } from '../src/lib/curriculum/studentProgressService';
 import { getSubjectCardDefs, type SubjectCardModel } from '../src/lib/curriculum/mastery';
@@ -168,6 +169,28 @@ await test('réflexion : approfondie quand une erreur coûte cher, courte sinon'
   assert.equal(tutorEffort({}, talk('a', 'Quelle réponse ?', 'B')), 'medium');
   assert.equal(tutorEffort({}, talk('a', 'Voilà la règle.', 'Je ne comprends toujours pas')), 'medium');
   assert.equal(tutorEffort({ piece: 'image' }, talk('Bonjour')), 'medium');
+});
+
+// ---------------------------------------------------------------- « Bonjour » et « merci » sans IA
+await test('« bonjour », « merci », « au revoir » : réponse toute prête, jamais comptée', () => {
+  for (const t of ['Bonjour', 'bonjour !', 'BONJOUR KONÉ', 'Bjr', 'slt', 'Salut, ça va ?', 'Bonsoir Koné 😊', 'coucou', 'Ça va ?', 'Bonjour madame', 'Merci', 'merci beaucoup !!', 'Ok merci', 'D’accord merci', 'Merci pour ton aide', 'Merci et bonne nuit', 'Au revoir', 'à demain', '👋 Salut']) assert.ok(smallTalkReply(t, { prenom: 'Awa' }), t);
+  assert.equal(smallTalkReply('Bonsoir', { prenom: 'Awa' }), 'Bonsoir Awa ! Dis-moi la matière et ce qui te bloque, et on commence.');
+  assert.equal(smallTalkReply('Salut ça va ?'), 'Salut ! Je vais bien, merci ! Dis-moi la matière et ce qui te bloque, et on commence.');
+  assert.match(smallTalkReply('bonjour', { notion: 'Les vecteurs' })!, /« Les vecteurs »/);
+});
+await test('vraie question, réponse ou doute : le message part à l’IA', () => {
+  for (const t of ['Bonjour, je ne comprends pas les vecteurs', 'Merci, j’ai compris', 'Oui merci', 'Non merci', 'ok', 'oui', 'Ça va', 'B', '12', 'bonjour 2', 'Koné', '👍', '?', 'Merci de m’expliquer la photosynthèse', 'salutations', 'et', 'hi = bonjour', 'La merci de Dieu']) assert.equal(smallTalkReply(t, { prenom: 'Awa' }), null, t);
+  const last = (text: string, more = {}) => ({ id: '1', role: 'konan' as const, text, ...more });
+  assert.equal(smallTalkReply('hello', { last: last('Comment dit-on « bonjour » en anglais ?') }), null);
+  assert.equal(smallTalkReply('hello', { matiere: 'Anglais', last: last('Et maintenant ?') }), null);
+  assert.equal(smallTalkReply('merci', { last: last('Complète avec le mot « merci » ou « pardon ».') }), null);
+});
+await test('question de KONE en attente : rappelée, jamais perdue', () => {
+  const last = { id: '1', role: 'konan' as const, text: 'Salut Awa ! On cherche le sommet.\n\nCombien vaut $f(1)$ ?', etape: 'verification' as const, notion: 'Sommet' };
+  assert.equal(smallTalkReply('merci', { prenom: 'Awa', last }), 'Avec plaisir Awa ! Ma question t’attend plus haut : réponds-y quand tu veux.');
+  assert.match(smallTalkReply('Bonjour', { last })!, /ma question t’attend plus haut/);
+  assert.equal(smallTalkReply('merci', { last: { ...last, text: '**À retenir :** le sommet est en 1.', etape: 'conclusion' } }), 'Avec plaisir ! Si autre chose te bloque, écris-moi.');
+  assert.match(smallTalkReply('bonne nuit', { last })!, /^Bonne nuit ! Repose-toi bien\. Tu retrouveras/);
 });
 
 // ---------------------------------------------------------------- Secours

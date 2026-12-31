@@ -27,6 +27,8 @@ export interface TutorMessage {
   autoText?: boolean;
   /** Question à l'oral pas encore transcrite */
   pending?: boolean;
+  /** « Bonjour », « merci » et la phrase toute prête de KONE (smallTalk.ts) : affichés, jamais envoyés à l'IA */
+  free?: boolean;
 }
 
 /** Pièce jointe envoyée UNE fois avec un message (KONAN Plus). */
@@ -161,7 +163,7 @@ export async function sendTutorMessage(
     const { ok, json } = await call({
       action: 'tutor',
       context,
-      messages: messages.slice(-24).map(({ role, text, niveau, etape, notion, figure, pieceKind, pieceText }) => ({
+      messages: messages.filter((m) => !m.free).slice(-24).map(({ role, text, niveau, etape, notion, figure, pieceKind, pieceText }) => ({
         role, text, niveau, etape, notion, ...(figure ? { figure } : {}), ...(pieceKind && pieceText ? { pieceKind, pieceText } : {}),
       })),
       ...(piece ? { piece } : {}),

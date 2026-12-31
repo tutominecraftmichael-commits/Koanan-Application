@@ -18,6 +18,7 @@ import { claimHolidayMusic, releaseHolidayMusic } from '../../lib/sound/raceSoun
 import { TutorFigure } from './TutorFigure';
 import { findLessons, type FoundLesson } from './findLesson';
 import { prepareKnowledge, type TutorKnowledge } from './knowledge';
+import { smallTalkReply } from './smallTalk';
 
 /** KONE réfléchit sur le serveur : sans Internet, il ne peut pas répondre (les cours, eux, restent disponibles). */
 const OFFLINE_TEXT = 'Pas d’Internet : KONE a besoin d’une connexion pour te répondre. Ton message n’a pas été envoyé. Tes cours déjà ouverts restent disponibles hors ligne.';
@@ -93,9 +94,12 @@ function writeStored(uid: string, s: Stored | null) {
 
 const newId = () => `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`;
 
+/** « ? », « ! », « : » restent collés au mot d'avant (jamais seuls sur une ligne). Les formules $…$ ne bougent pas. */
+const glue = (text: string) => text.split('$').map((part, i) => (i % 2 ? part : part.replace(/ ([?!:;»])/g, '\u00A0$1').replace(/« /g, '«\u00A0'))).join('$');
+
 /** Texte de KONE : paragraphes, listes « - », gras ** et formules $…$. */
 const RichText: React.FC<{ text: string }> = ({ text }) => {
-  const blocks = useMemo(() => text.split(/\n{2,}/).map((b) => b.split('\n')), [text]);
+  const blocks = useMemo(() => glue(text).split(/\n{2,}/).map((b) => b.split('\n')), [text]);
   return (
     <div className="space-y-2">
       {blocks.map((lines, i) => {
@@ -205,7 +209,7 @@ function recentMistakes(uid: string, lesson?: FoundLesson): TutorContext['erreur
 /** Leçons qui parlent de sa question : son dernier message d'abord, sinon le sujet de la discussion. */
 function lessonsAbout(known: TutorKnowledge, messages: TutorMessage[], context: TutorContext): FoundLesson[] {
   if (!known.index) return [];
-  const mine = messages.filter((m) => m.role === 'eleve').map((m) => `${m.autoText ? '' : m.text} ${m.pieceText || ''}`);
+  const mine = messages.filter((m) => m.role === 'eleve' && !m.free).map((m) => `${m.autoText ? '' : m.text} ${m.pieceText || ''}`);
   const notion = [...messages].reverse().find((m) => m.role === 'konan' && m.notion)?.notion || '';
   const from = { matiere: context.matiere, skipTitle: context.notion };
   const now = findLessons(known.index, mine[mine.length - 1] || '', from);
@@ -435,7 +439,8 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     return () => releaseHolidayMusic('kone');
   }, []);
 
-  const lastKonan = [...state.messages].reverse().find((m) => m.role === 'konan');
+  const lastKonan = [...state.messages].reverse().find((m) => m.role === 'konan' && !m.free);
+  const started = state.messages.some((m) => !m.free);
   const niveau = lastKonan?.niveau ?? 0;
   const notion = lastKonan?.notion || state.context.notion;
   const outOfMessages = remaining !== null && remaining <= 0;
@@ -453,6 +458,15 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     if ((!typed && !piece) || !canWrite) return;
     // Hors ligne : on ne fait pas semblant d'envoyer, le message reste dans la zone de saisie
     if (!isOnline()) { setError(OFFLINE_TEXT); return; }
+    // « Bonjour », « merci » : KONE répond tout de suite, sans IA et sans compter de message
+    const hello = piece ? null : smallTalkReply(typed, { prenom, matiere: state.context.matiere, notion: state.context.notion, last: lastKonan });
+    if (hello) {
+      stopVoice();
+      setState((s) => ({ ...s, messages: [...s.messages, { id: newId(), role: 'eleve', text: typed, free: true }, { id: newId(), role: 'konan', text: hello, free: true }], updatedAt: Date.now() }));
+      setInput('');
+      setError(null);
+      return;
+    }
     unlockAudio();
     stopVoice();
     const isAudio = piece?.kind === 'audio';
@@ -687,7 +701,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
               <X className="w-5 h-5" />
             </button>
           </div>
-          {paid && state.messages.length > 0 && <Gauge niveau={niveau} notion={notion} />}
+          {paid && started && <Gauge niveau={niveau} notion={notion} />}
         </div>
 
         {/* Discussion */}
@@ -750,7 +764,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                   m.etape === 'conclusion' ? 'bg-emerald-50 dark:bg-emerald-500/10 border border-emerald-200 dark:border-emerald-500/30' : 'bg-slate-100 dark:bg-slate-800/80'
                 } ${speakingId === m.id ? 'ring-2 ring-blue-400/70' : ''}`}>
                   <RichText text={m.text} />
-                  {paid && (
+                  {paid && !m.free && (
                     <button
                       type="button"
                       onClick={() => void speak(m)}
@@ -811,7 +825,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
             </div>
           ) : (
             <>
-              {state.messages.length === 0 && !sending && !pendingPhoto && !recording && (
+              {!started && !sending && !pendingPhoto && !recording && (
                 <div className="flex flex-wrap gap-2">
                   {starters.map((s) => (
                     <button key={s} type="button" onClick={() => send(s)} disabled={!canWrite} className="px-3 py-2 rounded-full border-2 border-blue-200 dark:border-blue-400/40 text-blue-800 dark:text-blue-200 text-xs font-bold hover:bg-blue-50 dark:hover:bg-blue-400/10 disabled:opacity-50 cursor-pointer text-left">
