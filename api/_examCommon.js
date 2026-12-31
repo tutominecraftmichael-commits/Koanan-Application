@@ -10,8 +10,12 @@ import { parseAiJson, protectLatexEscapes, restoreLatexControls } from './_aiTex
 import { WASTED_PER_DAY, giveBack, paidForNothing, takeUsage } from './_aiUsage.js';
 
 export const MODELS = ['gemini-3.5-flash', 'gemini-3.5-flash-lite'];
-/** KONAN Pro : 8 sujets et 8 corrections par mois civil (fondateur, 2026-12-30), écrits sur la page des offres. */
-export const PRO_EXAMS_PER_MONTH = 8;
+/**
+ * Par mois civil et pour chaque sorte (sujets, corrections, devoirs du professeur en photo), écrits sur la page des
+ * offres : Pro 8 (fondateur, 2026-12-30), Plus 12 (fondateur, 2026-12-31 : sans plafond, un élève pouvait coûter
+ * plusieurs fois son abonnement). Mêmes nombres dans src/lib/subscriptionPlans.ts, PlansSheet.tsx et HomeworkPhotoView.tsx.
+ */
+export const EXAMS_PER_MONTH = { pro: 8, plus: 12 };
 
 let initializeApp, getApps, cert, getFirestore;
 export async function getDb() {
@@ -117,19 +121,20 @@ export const requestKey = (...parts) => createHash('sha256').update(JSON.stringi
 
 /**
  * Prend un sujet ou une correction du jour (Firestore exam_usage/<uid>, écrit par le serveur seulement), AVANT d'appeler
- * l'IA. En Pro, un plafond par mois s'ajoute. Administrateur : compté, jamais refusé. Si la limite est atteinte, la réponse est déjà envoyée (null).
+ * l'IA. Un plafond par mois s'ajoute (EXAMS_PER_MONTH). Administrateur : compté, jamais refusé. Si la limite est atteinte, la réponse est déjà envoyée (null).
  * @returns {{ remaining, lost(error), unreadable() }} lost et unreadable rendent l'unité et donnent le nouveau reste
  */
 export async function takeExam(res, ctx, kind, limit, key) {
   let db;
   let ticket;
+  const perMonth = ctx.admin ? Infinity : EXAMS_PER_MONTH[ctx.tier] ?? EXAMS_PER_MONTH.pro;
   try {
     db = await getDb();
     ticket = await takeUsage(db, [{
       ref: db.collection('exam_usage').doc(ctx.uid),
       add: { [kind]: 1 },
       max: ctx.admin ? {} : { [kind]: limit },
-      month: { [kind]: ctx.admin || ctx.tier === 'plus' ? Infinity : PRO_EXAMS_PER_MONTH },
+      month: { [kind]: perMonth },
       stop: ctx.admin ? {} : { rates: WASTED_PER_DAY },
       redo: { field: kind, key },
       info: { userId: ctx.uid },
@@ -138,15 +143,17 @@ export async function takeExam(res, ctx, kind, limit, key) {
     send(res, 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
     return null;
   }
-  const left = (used) => Math.max(0, limit - used);
+  // Ce qui reste aujourd'hui, jamais plus que le reste du mois ; `back` = unités rendues à l'élève
   const used = Number(ticket.counts[0][kind]) || 0;
+  const usedMonth = Number(ticket.counts[0].mois?.[kind]) || 0;
+  const left = (back = 0) => Math.max(0, Math.min(limit - used, perMonth - usedMonth) + back);
   if (!ticket.ok) {
-    send(res, 429, { success: false, error: ticket.byMonth ? 'MONTH_LIMIT' : ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining: ticket.byMonth ? 0 : left(used) });
+    send(res, 429, { success: false, error: ticket.byMonth ? 'MONTH_LIMIT' : ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining: left() });
     return null;
   }
-  const before = left(ticket.items[0].add[kind] ? used - 1 : used);
+  const before = left(ticket.items[0].add[kind] ? 1 : 0);
   const back = async (wasted) => { await giveBack(db, ticket, { wasted }); return before; };
-  return { remaining: left(used), lost: (e) => back(paidForNothing(e) ? 'rates' : ''), unreadable: () => back('rates') };
+  return { remaining: left(), lost: (e) => back(paidForNothing(e) ? 'rates' : ''), unreadable: () => back('rates') };
 }
 
 /**

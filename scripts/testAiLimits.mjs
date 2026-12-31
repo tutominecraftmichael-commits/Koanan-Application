@@ -85,6 +85,11 @@ const COPIE = () => JSON.stringify({ lisible: true, appreciation: 'Bon travail.'
 const FLOUE = () => JSON.stringify({ lisible: false, appreciation: 'Je n’arrive pas à lire.' });
 const askSujet = (uid, more = {}) => call('exam-sujet', uid, { subjectKey, gradeId: 'seconde_c', classe: 'Seconde C', chapitres: [{ titre: 'Chapitre 1' }], ...more });
 const askCopie = (uid, i = 0, sessionId = '') => call('exam-correct', uid, { sessionId, classe: 'Seconde C', matiere: 'Maths', images: [image(i)], sujet: { exercices: [{ numero: 1, points: 20, questions: [{ numero: '1', texte: 'Calcule.', points: 20 }] }], corrige: [{ exercice: 1, question: '1', reponse: '12', points: 20 }] } });
+/** Devoir du professeur en photo (KONAN Plus) : 1er passage = l'énoncé lu, 2e passage = la copie corrigée. */
+const DEVOIR = (req) => (JSON.stringify(req.contents).includes('PHOTOS DE L’ÉNONCÉ')
+  ? JSON.stringify({ lisible: true, titre: 'Devoir', matiere: 'Maths', baremeLu: true, illisibles: [], exercices: [{ numero: 1, points: 20, questions: [{ numero: '1', texte: 'Calcule.', points: 20 }] }], corrige: [{ exercice: 1, question: '1', etapes: ['On additionne.'], resultat: '12', points: 20 }] })
+  : COPIE());
+const askPhoto = (uid, i = 0) => call('exam-correct', uid, { mode: 'photo', classe: 'Tle', sujetImages: [image(i)], copyImages: [image(i + 500)] });
 const message = (uid, i = 0, piece = null) => call('feynman', uid, { action: 'tutor', messages: [{ role: 'eleve', text: `Je ne comprends pas la dérivée ${i}` }], context: { notion: 'Dérivée', matiere: 'Maths' }, ...(piece ? { piece } : {}) });
 const voix = (uid, part = 0) => call('feynman', uid, { action: 'tutor_voice', text: 'Bonjour, on reprend la leçon.', part });
 const explique = (uid) => call('feynman', uid, { notion: 'Dérivée', reference: 'Pente de la tangente.', classe: 'Terminale D', text: 'La dérivée, c’est la pente de la tangente à la courbe.' });
@@ -258,10 +263,10 @@ await group('Plus : 300 messages par mois, et les 100 du jour tiennent toujours'
   eq('quatrième jour', (await message('plus')).error, 'MONTH_LIMIT');
 }));
 
-await group('Devoirs par mois : Pro 8 sujets et 8 corrections ; Plus compté, pas limité', () => avecPaiement(async () => {
+await group('Devoirs par mois : Pro 8 sujets et 8 corrections, Plus 12 et 12', () => avecPaiement(async () => {
   start(PAYE, DEC1);
   const jours = { pro: [], plus: [] };
-  for (let j = 0; j < 10; j++) {
+  for (let j = 0; j < 14; j++) {
     mock.timers.setTime(DEC1 + j * DAY);
     for (const u of ['pro', 'plus']) {
       answer = SUJET; const s = await askSujet(u, { chapitres: [{ titre: `C${j}` }] });
@@ -270,13 +275,32 @@ await group('Devoirs par mois : Pro 8 sujets et 8 corrections ; Plus compté, pa
     }
   }
   const bilan = (u, k) => [ok(jours[u].map((x) => x[k])), err(jours[u].map((x) => x[k]), 'MONTH_LIMIT')];
-  eq('Pro', [bilan('pro', 0), bilan('pro', 1)], [[8, 2], [8, 2]]);
-  eq('Plus', [bilan('plus', 0), bilan('plus', 1)], [[10, 0], [10, 0]]);
-  mock.timers.setTime(DEC1 + 10 * DAY); answer = FLOUE;
-  await call('exam-correct', 'plus', { mode: 'photo', classe: 'Tle', sujetImages: [image(1)], copyImages: [image(2)] });
-  eq('un devoir en photo ne remet pas le mois à zéro', db.data('exam_usage/plus').mois?.sujet, 10);
+  eq('Pro', [bilan('pro', 0), bilan('pro', 1)], [[8, 6], [8, 6]]);
+  eq('Plus', [bilan('plus', 0), bilan('plus', 1)], [[12, 2], [12, 2]]);
+  mock.timers.setTime(DEC1 + 14 * DAY); answer = FLOUE;
+  await askPhoto('plus');
+  eq('un devoir en photo ne remet pas le mois à zéro', db.data('exam_usage/plus').mois?.sujet, 12);
   mock.timers.setTime(DEC1 + 31 * DAY); answer = SUJET;
-  eq('1er janvier', (await askSujet('pro')).status, 200);
+  eq('1er janvier', [(await askSujet('pro')).status, (await askSujet('plus')).status], [200, 200]);
+}));
+
+await group('Devoirs du professeur en photo : Plus 3 par jour et 12 par mois, Pro refusé', () => avecPaiement(async () => {
+  start(PAYE, DEC1); answer = DEVOIR;
+  eq('Pro', (await askPhoto('pro')).error, 'PLUS_REQUIRED');
+  const jour = async (j, n) => { mock.timers.setTime(DEC1 + j * DAY); const r = []; for (let i = 0; i < n; i++) r.push(await askPhoto('plus', j * 10 + i)); return r; };
+  const un = await jour(0, 4);
+  eq('jour 1', [ok(un), un[3].error, un.map((x) => x.remaining)], [3, 'DAILY_LIMIT', [2, 1, 0, 0]]);
+  await jour(1, 3); await jour(2, 3); await jour(3, 1);
+  const cinq = await jour(4, 1);
+  eq('reste 1 ce mois-ci : affiché 1, pas 2', [cinq[0].status, cinq[0].remaining], [200, 1]);
+  answer = FLOUE; const flou = await askPhoto('plus', 90);
+  eq('photo illisible : rendue', [flou.status, flou.remaining], [200, 1]);
+  answer = PANNE; await askPhoto('plus', 91);
+  answer = DEVOIR; const fin = await times(5, (i) => askPhoto('plus', 92 + i));
+  eq('5 envois en même temps : 1 passe', [ok(fin), err(fin, 'MONTH_LIMIT')], [1, 4]);
+  mock.timers.setTime(DEC1 + 31 * DAY);
+  const jan = await askPhoto('plus', 99);
+  eq('1er janvier', [jan.status, jan.remaining], [200, 2]);
 }));
 
 await group('Réponse perdue à minuit : le mois est rendu quand même', async () => {

@@ -190,7 +190,8 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
       { title: 'Deux fois plus de KONE', detail: '300 messages et 60 réponses à voix haute par mois (100 messages par jour au plus).' },
       { title: 'Photo de ton exercice', detail: 'Prends-le en photo : KONE le lit et t’explique la méthode (20 photos par jour).' },
       { title: 'Pose ta question à l’oral', detail: 'Parle à KONE au lieu d’écrire.' },
-      { title: 'Corrige n’importe quel devoir en photo', detail: 'L’énoncé de ton professeur + ta copie : note sur 20 et correction détaillée (3 par jour).' },
+      { title: 'Corrige n’importe quel devoir en photo', detail: 'L’énoncé de ton professeur + ta copie : note sur 20 et correction détaillée (12 par mois, 3 par jour au plus).' },
+      { title: 'Plus de devoirs corrigés', detail: '12 sujets et 12 corrections par mois, au lieu de 8.' },
       { title: 'Planning réglé sur ton objectif', detail: 'Tes moyennes → où gagner tes points, matière par matière, et plus de séances là où ça rapporte.' },
       // « Pack groupe » retiré le 2026-11-24 : pas encore construit, on ne vend pas ce qui ne marche pas
     ],
