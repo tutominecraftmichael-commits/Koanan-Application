@@ -303,6 +303,51 @@ await group('Devoirs du professeur en photo : Plus 3 par jour et 12 par mois, Pr
   eq('1er janvier', [jan.status, jan.remaining], [200, 2]);
 }));
 
+// --- KONAN Famille : une réserve commune pour 4 élèves (fondateur, 2026-12-31) ---
+const FAM = ['f1', 'f2', 'f3', 'f4'];
+const FAMILLE = { ...PAYE, ...Object.fromEntries(FAM.map((u) => [`subscriptions/${u}`, { tier: 'free', endsAt: null, famille: { id: 'f1', endsAt: '2027-06-01T00:00:00.000Z' } }])) };
+const reserve = () => db.data('family_usage/f1')?.mois || {};
+
+await group('Famille : 20 sujets à partager, 12 au plus par élève', () => avecPaiement(async () => {
+  start(FAMILLE, DEC1); answer = SUJET;
+  const r = { f1: [], f2: [], f3: [] };
+  for (let j = 0; j < 14; j++) { mock.timers.setTime(DEC1 + j * DAY); r.f1.push(await askSujet('f1', { chapitres: [{ titre: `C${j}` }] })); }
+  eq('un élève seul garde ses 12', [ok(r.f1), r.f1[13].error, reserve().sujet], [12, 'MONTH_LIMIT', 12]);
+  for (let j = 14; j < 20; j++) { mock.timers.setTime(DEC1 + j * DAY); r.f2.push(await askSujet('f2')); r.f3.push(await askSujet('f3')); }
+  // Un sujet = 2 appels à l'IA (l'écrire, puis le vérifier) : 40 pour 20 sujets, aucun pour les refusés
+  eq('puis 8 pour les autres', [ok(r.f2), ok(r.f3), r.f2[4].error, reserve().sujet, calls], [4, 4, 'FAMILY_LIMIT', 20, 40]);
+  eq('un abonné Plus à côté n’est pas touché', (await askSujet('plus')).status, 200);
+  mock.timers.setTime(DEC1 + 31 * DAY);
+  eq('1er janvier', [(await askSujet('f2')).status, reserve().sujet], [200, 1]);
+}));
+
+await group('Famille : demande renvoyée gratuite, photo illisible et panne rendues à la réserve', () => avecPaiement(async () => {
+  start(FAMILLE, DEC1); answer = SUJET;
+  eq('deux frères, même sujet : deux', [(await askSujet('f1')).status, (await askSujet('f2')).status, reserve().sujet], [200, 200, 2]);
+  eq('renvoyée : rien de plus', [(await askSujet('f1')).status, reserve().sujet], [200, 2]);
+  answer = FLOUE; await askCopie('f1', 0); eq('copie illisible', reserve().correction, 0);
+  answer = PANNE; await askCopie('f1', 1); await message('f1'); await explique('f1');
+  eq('panne', [reserve().correction, reserve().count, reserve().feynman], [0, 0, 0]);
+  answer = DEVOIR; eq('devoir du professeur en photo : ouvert, et compté', [(await askPhoto('f1')).status, reserve().photoCorrection], [200, 1]);
+  answer = VERDICT; eq('explication à KONE', [(await explique('f3')).status, reserve().feynman], [200, 1]);
+}));
+
+await group('Famille : 600 messages et 120 voix à partager, même envoyés en même temps', () => avecPaiement(async () => {
+  start({ ...FAMILLE, 'family_usage/f1': { date: '2026-12-01', mois: { id: '2026-12', count: 590, voice: 119 } } }, DEC1); answer = KONE;
+  eq('affiché avant : 10, pas 100', await statut('f2').then((s) => [s.remaining, s.monthRemaining, s.voiceRemaining, s.plus]), [10, 10, 1, true]);
+  const r = await Promise.all(FAM.map((u) => times(5, (i) => message(u, i)))).then((x) => x.flat());
+  eq('20 envois : 10 passent', [ok(r), err(r, 'FAMILY_LIMIT'), calls, reserve().count], [10, 10, 10, 600]);
+  answer = son; const v = await times(4, (i) => voix(FAM[i]));
+  eq('voix : 1 passe', [ok(v), err(v, 'VOICE_MONTH_LIMIT')], [1, 3]);
+  start({ ...FAMILLE, 'family_usage/f1': { date: '2026-12-01', mois: { id: '2026-12', feynman: 120 } } }, DEC1); answer = VERDICT;
+  eq('explications épuisées', (await explique('f1')).error, 'FAMILY_LIMIT');
+}));
+
+await group('Famille finie : plus aucun accès payé', () => avecPaiement(async () => {
+  start(FAMILLE, Date.UTC(2027, 5, 2, 10)); answer = KONE;
+  eq('réponses', [(await message('f1')).error, (await askSujet('f2')).error, (await explique('f3')).error, calls], ['PAID_PRO_REQUIRED', 'PRO_REQUIRED', 'PRO_REQUIRED', 0]);
+}));
+
 await group('Réponse perdue à minuit : le mois est rendu quand même', async () => {
   start({}, Date.UTC(2026, 11, 5, 23, 59, 59));
   answer = () => { mock.timers.setTime(Date.UTC(2026, 11, 6, 0, 0, 1)); return PANNE(); };

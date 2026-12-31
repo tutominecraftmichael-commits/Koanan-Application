@@ -87,7 +87,7 @@ const GalleryPage = lazyView(() => import('./components/konan-holiday-event/Gall
 const HolidayAmbientMusic = lazyView(() => import('./components/konan-holiday-event/HolidayAmbientMusic').then((m) => m.HolidayAmbientMusic));
 import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
 import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
-import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, setAdminTier, subscriptionErrorText, type PaidTier, type StudyGoal, type SubscriptionInfo } from './services/subscriptionApi';
+import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, setAdminTier, subscriptionErrorText, type PurchaseTier, type StudyGoal, type SubscriptionInfo } from './services/subscriptionApi';
 import { studyGoalInfo } from './lib/studyGoals';
 import { useScreenShape } from './lib/useScreenShape';
 import { enterSessionFullscreen, exitSessionFullscreen, isFullscreenSupported, isInFullscreen } from './lib/fullscreen';
@@ -121,7 +121,8 @@ import { tryResolveGradeLevel, canonicalGradeLevel, shouldLaunchInteractiveTutor
 import { isExamPrepOpenFor } from './lib/featureFlags';
 import { followsIvorianProgram, normalizeCountry } from './lib/country';
 import { setCurriculumCountry } from './lib/curriculum/subjectVisibility';
-import { PAYMENTS_OPEN, PLAN_PRICES, PRO_NO_COURSES_NOTICE, PRO_OUTSIDE_PROGRAM_NOTICE, formatFcfa } from './lib/subscriptionPlans';
+import { forgetFamilyCode, takeFamilyParam } from './lib/familyLink';
+import { FAMILY_OPEN, PAYMENTS_OPEN, PLAN_PRICES, PRO_NO_COURSES_NOTICE, PRO_OUTSIDE_PROGRAM_NOTICE, formatFcfa } from './lib/subscriptionPlans';
 import { gradeInLeague } from './lib/gamification/leagueGrades';
 import { clearAdminSession } from './lib/adminAuth';
 import { isLocalAdminEnvironment } from './lib/adminAccess';
@@ -150,6 +151,7 @@ const loadFocusMode = () => import('./features/focus/FocusMode').then(m => m.Foc
 const AvatarEditorModal = lazyView(() => import('./features/avatar/AvatarEditorModal').then((m) => m.AvatarEditorModal));
 const SubscriptionView = lazyView(() => import('./features/pro/SubscriptionView').then((m) => m.SubscriptionView));
 const TutorChat = lazyView(() => import('./features/tutor/TutorChat').then((m) => m.TutorChat));
+const FamilySheet = lazyView(() => import('./features/pro/FamilySheet').then((m) => m.FamilySheet));
 const PlansSheet = lazyView(() => import('./features/pro/PlansSheet').then((m) => m.PlansSheet));
 const GoalPlanView = lazyView(() => import('./features/plus/GoalPlanView').then((m) => m.GoalPlanView));
 const CommunityView = lazyView(() => import('./features/community/CommunityView').then((m) => m.CommunityView));
@@ -983,7 +985,10 @@ export function App() {
   const [isPlansOpen, setIsPlansOpen] = useState(false);
   const [subscriptionPeriod, setSubscriptionPeriod] = useState<'mois' | 'semestre'>('mois');
   // Formule vendue dans la fiche de paiement : KONAN Pro ou KONAN Plus (bouton séparé dans les Paramètres)
-  const [subscriptionTier, setSubscriptionTier] = useState<PaidTier>('pro');
+  const [subscriptionTier, setSubscriptionTier] = useState<PurchaseTier>('pro');
+  // « Ma famille » (KONAN Famille) ; un code reçu par lien ouvre la page dès que l'élève est connecté
+  const [isFamilyOpen, setIsFamilyOpen] = useState(false);
+  const [familyCode, setFamilyCode] = useState<string | null>(() => takeFamilyParam());
   const subscriptionAccount = state.userAccount?.isLoggedIn && !state.isDemoMode
     ? (state.userAccount.googleId || auth?.currentUser?.uid || '')
     : '';
@@ -1209,8 +1214,11 @@ export function App() {
         window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
       } catch { /* adresse laissée telle quelle */ }
       // Formule payée sur SasPay (retenue avant de partir sur la page de paiement) : Pro ou Plus
-      let paidTier: PaidTier = 'pro';
-      try { if (localStorage.getItem('konan_saspay_tier') === 'plus') paidTier = 'plus'; } catch { /* Pro par défaut */ }
+      let paidTier: PurchaseTier = 'pro';
+      try {
+        const kept = localStorage.getItem('konan_saspay_tier');
+        if (kept === 'plus' || kept === 'famille') paidTier = kept;
+      } catch { /* Pro par défaut */ }
       setSubscriptionTier(paidTier);
       setIsSubscriptionOpen(true);
     }
@@ -1983,6 +1991,13 @@ export function App() {
     setActiveView('landing');
   };
 
+
+  /** Fiche de paiement de KONAN Famille (un mois, 4 places). */
+  const payFamily = () => {
+    setSubscriptionPeriod('mois');
+    setSubscriptionTier('famille');
+    setIsSubscriptionOpen(true);
+  };
 
   /** Ouvre la page des formules (Pro, Plus, Famille). */
   const handleViewPricing = () => {
@@ -3848,6 +3863,7 @@ export function App() {
         onImportData={() => fileInputRef.current?.click()}
         onResetData={() => { setProfileScreen(null); handleResetData(); }}
         onOpenPlans={() => setIsPlansOpen(true)}
+        onOpenFamily={paidMode && (FAMILY_OPEN || subscriptionInfo?.status?.family) ? () => setIsFamilyOpen(true) : undefined}
         adminTier={adminStatusTier === 'plus' ? 'plus' : 'pro'}
         onSetAdminTier={isAdminAccount ? (t) => { void handleSetAdminTier(t); } : undefined}
         onOpenAdmin={isAdminAccount ? () => { setProfileScreen(null); setIsSettingsOpen(false); setActiveView('admin'); } : undefined}
@@ -3896,6 +3912,25 @@ export function App() {
               if (paidMode) { setSubscriptionTier('plus'); setIsSubscriptionOpen(true); }
               else handleSelectPlan('plus');
             }}
+            family={paidMode ? subscriptionInfo?.status?.family : undefined}
+            onOpenFamily={() => { setIsPlansOpen(false); setIsFamilyOpen(true); }}
+            onChooseFamily={() => { setIsPlansOpen(false); payFamily(); }}
+          />
+        </Suspense>
+      )}
+
+      {/* KONAN Famille : les 4 places, le code, la réserve du mois ; ou la page pour taper un code */}
+      {subscriptionAccount && !isSubscriptionOpen && (isFamilyOpen || (familyCode && activeView === 'dashboard')) && (
+        <Suspense fallback={null}>
+          <FamilySheet
+            initialCode={familyCode || undefined}
+            onClose={() => { setIsFamilyOpen(false); setFamilyCode(null); forgetFamilyCode(); }}
+            onChanged={(joined) => {
+              forgetFamilyCode();
+              void refreshSubscription();
+              if (joined) showToast('Bienvenue dans la famille : tu as KONAN Plus !');
+            }}
+            onRenew={FAMILY_OPEN ? () => { setIsFamilyOpen(false); payFamily(); } : undefined}
           />
         </Suspense>
       )}
@@ -3917,7 +3952,16 @@ export function App() {
             onRefresh={refreshSubscription}
             onUpdated={(info) => {
               const previousTier = subscriptionInfo?.status?.tier;
+              const previousEnd = subscriptionInfo?.status?.endsAt;
               setSubscriptionInfo(info);
+              if (subscriptionTier === 'famille' && info.status?.family?.active && info.status.family.owner && info.status.endsAt !== previousEnd) {
+                // Famille payée (ou prolongée) : on lui montre tout de suite le code à donner
+                setIsSubscriptionOpen(false);
+                try { localStorage.removeItem('konan_saspay_tier'); } catch { /* sans effet */ }
+                setIsFamilyOpen(true);
+                showToast('Paiement confirmé : ta famille a KONAN Plus !');
+                return;
+              }
               if (subscriptionTier === 'plus' && info.status?.tier === 'plus' && previousTier !== 'plus') {
                 // Nouvel abonné Plus (ou Pro passé à Plus) : bienvenue
                 setIsSubscriptionOpen(false);

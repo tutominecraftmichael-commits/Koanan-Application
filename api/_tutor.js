@@ -17,7 +17,7 @@
  * y seraient abîmés (\f = saut de page).
  */
 import { isProductionRuntime } from './_env.js';
-import { paymentsEnabled } from './_subscriptionRules.js';
+import { paidPlan, paymentsEnabled } from './_subscriptionRules.js';
 import { isOutsideCI, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
 import { isRealAudio, isRealImage } from './_fileCheck.js';
@@ -450,13 +450,15 @@ export async function askTutor(apiKey, ctx, contents, { totalMs = 55_000, memory
  * Paiement éteint (ordinateur) : 'plus', pour tout essayer.
  */
 export async function tutorPaidTier(db, uid, nowMs = Date.now(), env = process.env) {
-  if (!paymentsEnabled(env)) return 'pro'; // paiement éteint : Pro ouvert à tous, mais jamais Plus sans l'avoir payé
+  return (await tutorPaidPlan(db, uid, nowMs, env)).tier;
+}
+
+/** La même, avec la famille dont vient KONAN Plus ('' sinon). */
+async function tutorPaidPlan(db, uid, nowMs, env) {
+  if (!paymentsEnabled(env)) return { tier: 'pro', family: '' }; // paiement éteint : Pro ouvert à tous, mais jamais Plus sans l'avoir payé
   const { payCol } = await import('./_subscriptionStore.js');
   const snap = await payCol(db, 'subscriptions', env).doc(uid).get();
-  const sub = snap.exists ? snap.data() : null;
-  const endsAt = Date.parse(sub?.endsAt || '');
-  if (!(Number.isFinite(endsAt) && endsAt > nowMs)) return 'free';
-  return sub?.tier === 'plus' ? 'plus' : sub?.tier === 'pro' ? 'pro' : 'free';
+  return paidPlan(snap.exists ? snap.data() : null, nowMs);
 }
 
 /** Abonnement Pro ou Plus PAYÉ (vérifié par le serveur). L'offre de lancement gratuite ne compte pas ici. */
@@ -529,13 +531,14 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   }
 
   let tier;
+  let family = '';
   try {
     // Compte administrateur : sans abonnement, en Pro ou en Plus selon le mode choisi dans les Paramètres
     if (admin) {
       const { readAdminTier } = await import('./_adminMode.js');
       tier = await readAdminTier(db, uid);
     } else {
-      tier = await tutorPaidTier(db, uid, nowMs, env);
+      ({ tier, family } = await tutorPaidPlan(db, uid, nowMs, env));
     }
   } catch {
     return { status: 503, data: { success: false, error: 'SUBSCRIPTION_UNAVAILABLE' } };
@@ -543,6 +546,8 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   const paid = tier !== 'free';
   const plus = tier === 'plus';
   const limits = tutorLimits(tier);
+  // KONAN Famille : la réserve du mois, commune aux 4 élèves, s'ajoute aux limites de chacun
+  const { familyLeft, familyPool, readFamilyUsage } = await import('./_family.js');
 
   const usageRef = db.collection('tutor_usage').doc(uid);
   const globalRef = db.collection('tutor_usage').doc('_global');
@@ -555,16 +560,19 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
     const p = await playerRef.get().catch(() => null);
     return p?.exists && candleOf(p.data(), nowMs).litToday ? 100 : 40;
   };
-  // Ce qui reste ce mois-ci, puis aujourd'hui (jamais plus que le reste du mois) ; `s` = compteurs de l'élève.
-  // Compte administrateur : pas de limite (les compteurs restent tenus, rien n'est bloqué)
-  const monthLeft = (field, s) => (admin ? limits.month[field] : Math.max(0, limits.month[field] - (Number(s.mois?.[field]) || 0)));
-  const left = (field, s) => (admin ? limits[field] : Math.max(0, Math.min(limits[field] - (Number(s[field]) || 0), field in limits.month ? monthLeft(field, s) : Infinity)));
+  // Ce qui reste ce mois-ci, puis aujourd'hui (jamais plus que le reste du mois) ; `s` = compteurs de l'élève,
+  // `fam` = compteur de sa famille. Compte administrateur : pas de limite (les compteurs restent tenus, rien n'est bloqué)
+  const monthLeft = (field, s, fam) => (admin ? limits.month[field]
+    : Math.max(0, Math.min(limits.month[field] - (Number(s.mois?.[field]) || 0), family ? familyLeft(field, fam, nowMs) : Infinity)));
+  const left = (field, s, fam) => (admin ? limits[field] : Math.max(0, Math.min(limits[field] - (Number(s[field]) || 0), field in limits.month ? monthLeft(field, s, fam) : Infinity)));
 
   if (body.action === 'tutor_status') {
     let mine;
+    let fam;
     let koneBattery;
     try {
-      const [a, battery] = await Promise.all([usageRef.get(), serverKoneBattery()]);
+      const [a, battery, usage] = await Promise.all([usageRef.get(), serverKoneBattery(), readFamilyUsage(db, family, env)]);
+      fam = usage;
       mine = dayCounts(a.exists ? a.data() : null, day);
       koneBattery = battery;
     } catch {
@@ -573,8 +581,8 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
     return {
       status: 200,
       data: {
-        success: true, enabled: true, paid, plus, limit: limits.count, remaining: left('count', mine), monthRemaining: monthLeft('count', mine),
-        voiceLimit: limits.voice, voiceRemaining: left('voice', mine), voiceMonthRemaining: monthLeft('voice', mine),
+        success: true, enabled: true, paid, plus, limit: limits.count, remaining: left('count', mine, fam), monthRemaining: monthLeft('count', mine, fam),
+        voiceLimit: limits.voice, voiceRemaining: left('voice', mine, fam), voiceMonthRemaining: monthLeft('voice', mine, fam),
         photoLimit: limits.photo, photoRemaining: left('photo', mine),
         koneBattery,
       },
@@ -587,9 +595,11 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
 
   // Compteurs de l'élève et de toute l'appli, pris ensemble AVANT l'appel à l'IA (rendus si KONE n'a pas pu répondre)
   // `month` : plafonds du mois ; pour l'administrateur, compté sans jamais refuser
-  const take = (add, max, month, globalAdd, globalMax, stop) => takeUsage(db, [
+  // `shared` : ce que cette demande prend dans la réserve de la famille (3e compteur, seulement si elle existe)
+  const take = (add, max, month, globalAdd, globalMax, stop, shared) => takeUsage(db, [
     { ref: usageRef, add, max: admin ? {} : max, month: admin ? Object.fromEntries(Object.keys(month).map((f) => [f, Infinity])) : month, stop: admin ? {} : stop, info: { userId: uid, updatedAt: new Date(nowMs).toISOString() } },
     { ref: globalRef, add: globalAdd, max: globalMax },
+    ...familyPool(db, family, shared, env),
   ], nowMs).catch(() => null);
   const unavailable = { status: 503, data: { success: false, error: 'SERVER_UNAVAILABLE' } };
 
@@ -606,10 +616,11 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
       { voice: limits.voice, voiceSuite: limits.voice * VOICE_PARTS_PER_READING },
       { voice: limits.month.voice, voiceSuite: limits.month.voice * VOICE_PARTS_PER_READING },
       { voice: 1 }, { voice: tutorVoiceBudget(env) }, { ratesVoix: TUTOR_WASTED_PER_DAY },
+      part === 0 ? { voice: 1 } : { voiceSuite: 1 },
     );
     if (!ticket) return unavailable;
-    const voiceRemaining = left('voice', ticket.counts[0]);
-    const voiceMonthRemaining = monthLeft('voice', ticket.counts[0]);
+    const voiceRemaining = left('voice', ticket.counts[0], ticket.counts[2]);
+    const voiceMonthRemaining = monthLeft('voice', ticket.counts[0], ticket.counts[2]);
     if (!ticket.ok && ticket.index === 1) return { status: 503, data: { success: false, error: 'TUTOR_BUSY' } };
     if (!ticket.ok) return { status: 429, data: { success: false, error: ticket.byMonth ? 'VOICE_MONTH_LIMIT' : 'VOICE_DAILY_LIMIT', voiceRemaining, voiceMonthRemaining } };
     let audio;
@@ -652,14 +663,15 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
 
   // Une photo compte comme un message ET une photo ; une question à l'oral compte comme un message
   const add = piece?.kind === 'image' ? { count: 1, photo: 1 } : { count: 1 };
-  const ticket = await take(add, { count: limits.count, photo: limits.photo }, { count: limits.month.count }, add, { count: tutorBudget(env) }, { rates: TUTOR_WASTED_PER_DAY });
+  const ticket = await take(add, { count: limits.count, photo: limits.photo }, { count: limits.month.count }, add, { count: tutorBudget(env) }, { rates: TUTOR_WASTED_PER_DAY }, { count: 1 });
   if (!ticket) return unavailable;
   const used = ticket.counts[0];
+  const usedByFamily = ticket.counts[2];
   if (!ticket.ok && ticket.index === 1) return { status: 503, data: { success: false, error: 'TUTOR_BUSY' } };
   if (!ticket.ok && ticket.field === 'photo') return { status: 429, data: { success: false, error: 'PHOTO_DAILY_LIMIT', photoRemaining: 0 } };
   if (!ticket.ok) {
-    const error = ticket.byMonth ? 'MONTH_LIMIT' : ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT';
-    return { status: 429, data: { success: false, error, limit: limits.count, remaining: left('count', used), monthRemaining: monthLeft('count', used) } };
+    const error = ticket.index === 2 ? 'FAMILY_LIMIT' : ticket.byMonth ? 'MONTH_LIMIT' : ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT';
+    return { status: 429, data: { success: false, error, limit: limits.count, remaining: left('count', used, usedByFamily), monthRemaining: monthLeft('count', used, usedByFamily) } };
   }
 
   let reply;
@@ -685,7 +697,7 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   return {
     status: 200,
     data: {
-      success: true, reply: clean, limit: limits.count, remaining: left('count', used), monthRemaining: monthLeft('count', used),
+      success: true, reply: clean, limit: limits.count, remaining: left('count', used, usedByFamily), monthRemaining: monthLeft('count', used, usedByFamily),
       photoRemaining: left('photo', { photo: (used.photo || 0) - (photoUnread ? 1 : 0) }),
     },
   };

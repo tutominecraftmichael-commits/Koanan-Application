@@ -100,10 +100,11 @@ export async function guard(req, res) {
   // Devoirs = KONAN Pro. Quand le paiement est activé, seul un abonnement payé (vérifié par le serveur) y donne accès.
   // Le compte administrateur a toujours accès (isAdminPayload).
   let tier = 'pro';
+  let family = ''; // KONAN Plus reçu par sa famille : la réserve commune est comptée aussi
   if (paymentsEnabled() && !admin) {
     try {
-      const { serverPlanTier } = await import('./_subscriptionStore.js');
-      tier = await serverPlanTier(await getDb(), uid, null);
+      const { serverPlan } = await import('./_subscriptionStore.js');
+      ({ tier, family } = await serverPlan(await getDb(), uid));
       if (tier !== 'pro' && tier !== 'plus') {
         send(res, 403, { success: false, error: 'PRO_REQUIRED' });
         return null;
@@ -113,7 +114,7 @@ export async function guard(req, res) {
       return null;
     }
   }
-  return { uid, apiKey, admin, tier };
+  return { uid, apiKey, admin, tier, family };
 }
 
 /** Empreinte d'une demande : la même, renvoyée après une coupure de réseau, n'est pas comptée deux fois. */
@@ -127,9 +128,11 @@ export const requestKey = (...parts) => createHash('sha256').update(JSON.stringi
 export async function takeExam(res, ctx, kind, limit, key) {
   let db;
   let ticket;
+  let pool;
   const perMonth = ctx.admin ? Infinity : EXAMS_PER_MONTH[ctx.tier] ?? EXAMS_PER_MONTH.pro;
   try {
     db = await getDb();
+    pool = ctx.family ? await import('./_family.js') : null;
     ticket = await takeUsage(db, [{
       ref: db.collection('exam_usage').doc(ctx.uid),
       add: { [kind]: 1 },
@@ -138,7 +141,7 @@ export async function takeExam(res, ctx, kind, limit, key) {
       stop: ctx.admin ? {} : { rates: WASTED_PER_DAY },
       redo: { field: kind, key },
       info: { userId: ctx.uid },
-    }]);
+    }, ...(pool ? pool.familyPool(db, ctx.family, { [kind]: 1 }) : [])]);
   } catch (e) {
     send(res, 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
     return null;
@@ -146,9 +149,10 @@ export async function takeExam(res, ctx, kind, limit, key) {
   // Ce qui reste aujourd'hui, jamais plus que le reste du mois ; `back` = unités rendues à l'élève
   const used = Number(ticket.counts[0][kind]) || 0;
   const usedMonth = Number(ticket.counts[0].mois?.[kind]) || 0;
-  const left = (back = 0) => Math.max(0, Math.min(limit - used, perMonth - usedMonth) + back);
+  const ofFamily = pool ? pool.familyLeft(kind, ticket.counts[1]) : Infinity;
+  const left = (back = 0) => Math.max(0, Math.min(limit - used, perMonth - usedMonth, ofFamily) + back);
   if (!ticket.ok) {
-    send(res, 429, { success: false, error: ticket.byMonth ? 'MONTH_LIMIT' : ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining: left() });
+    send(res, 429, { success: false, error: ticket.index === 1 ? 'FAMILY_LIMIT' : ticket.byMonth ? 'MONTH_LIMIT' : ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining: left() });
     return null;
   }
   const before = left(ticket.items[0].add[kind] ? 1 : 0);

@@ -6,12 +6,14 @@ import { auth } from '../lib/firebase';
 import { getAdminAuthorizationHeader } from '../lib/adminAuth';
 
 export type PaidTier = 'pro' | 'plus';
+/** Ce qui se paie : Pro, Plus, ou une famille de 4 places KONAN Plus */
+export type PurchaseTier = PaidTier | 'famille';
 export type PaidPeriod = 'mois' | 'semestre';
 export type PaymentProvider = 'wave' | 'orange';
 /** Moyen enregistré sur un paiement (les paiements SasPay sont vérifiés automatiquement). */
 export type PaymentSource = PaymentProvider | 'saspay';
 
-export interface SubscriptionOffer { tier: PaidTier; period: PaidPeriod; days: number; amount: number; normalAmount: number }
+export interface SubscriptionOffer { tier: PurchaseTier; period: PaidPeriod; days: number; amount: number; normalAmount: number }
 export interface SubscriptionConfig {
   enabled: boolean;
   testMode: boolean;
@@ -25,7 +27,7 @@ export interface SubscriptionConfig {
 }
 export interface SaspayPending { sessionId: string; period: PaidPeriod; amount: number; createdAt: string; checkoutUrl: string | null }
 export interface PaymentView {
-  id: string; tier: PaidTier; period: PaidPeriod; provider: PaymentSource; ref: string; amount: number;
+  id: string; tier: PurchaseTier; period: PaidPeriod; provider: PaymentSource; ref: string; amount: number;
   status: 'pending' | 'confirmed' | 'rejected'; declaredAt: string; checkedAt: string | null; rejectMessage: string | null;
 }
 export interface SubscriptionStatus {
@@ -41,6 +43,8 @@ export interface SubscriptionStatus {
   history: PaymentView[];
   /** Paiement SasPay commencé mais pas encore confirmé */
   saspayPending?: SaspayPending | null;
+  /** Place en KONAN Famille : en cours ou terminée, payée par lui ou par quelqu'un d'autre */
+  family?: { active: boolean; owner: boolean };
   /** Compte administrateur : formule choisie avec « Mode Pro » / « Mode Plus », sans paiement */
   admin?: boolean;
 }
@@ -59,6 +63,14 @@ export function subscriptionErrorText(code?: string): string {
     case 'PRO_NOT_FOR_GRADE': return 'KONAN Pro n’est pas encore disponible pour ta classe : il est ouvert de la Seconde à la Terminale et en Licence 1 ENTD. Aucun paiement n’a été enregistré.';
     case 'PRO_NOT_FOR_COUNTRY': return 'KONAN Pro n’est pas encore disponible dans ton pays. Aucun paiement n’a été enregistré.';
     case 'OTHER_TIER_ACTIVE': return 'Tu as déjà KONAN Plus en cours : tu pourras choisir une autre formule à sa fin.';
+    case 'FAMILY_ACTIVE': return 'Ta famille te donne déjà KONAN Plus : tu n’as rien à payer.';
+    case 'IN_OTHER_FAMILY': return 'Tu es déjà dans une famille KONAN. Quitte-la d’abord pour en payer une autre.';
+    case 'BAD_CODE': return 'Ce code ne marche pas. Vérifie-le avec la personne qui te l’a donné.';
+    case 'TOO_MANY_TRIES': return 'Trop d’essais aujourd’hui. Réessaie demain.';
+    case 'FAMILY_ENDED': return 'La formule de cette famille est terminée. La personne qui paie doit la prolonger.';
+    case 'FAMILY_FULL': return 'Les 4 places de cette famille sont déjà prises.';
+    case 'ALREADY_IN_FAMILY': return 'Tu es déjà dans une autre famille. Quitte-la d’abord.';
+    case 'TOO_MANY_CHANGES': return 'Trop de changements dans cette famille ce mois-ci. Réessaie le 1er du mois prochain.';
     case 'TOO_MANY': return 'Trop d’essais aujourd’hui. Réessaie demain.';
     case 'BAD_PROVIDER': return 'Choisis Wave ou Orange Money.';
     case 'MANUAL_PAYMENT_CLOSED': return 'Le paiement se fait maintenant directement en ligne (Wave, Orange Money, MTN, Moov ou Djamo), sans numéro de transaction à recopier.';
@@ -102,7 +114,7 @@ export async function fetchSubscription(): Promise<{ success: true; info: Subscr
   return { success: true, info: { config: r.json.config, status: r.json.status } };
 }
 
-export async function declarePayment(input: { tier: PaidTier; period: PaidPeriod; provider: PaymentProvider; ref: string; payerPhone: string; gradeLevel: string; country: string }):
+export async function declarePayment(input: { tier: PurchaseTier; period: PaidPeriod; provider: PaymentProvider; ref: string; payerPhone: string; gradeLevel: string; country: string }):
   Promise<{ success: true; info: SubscriptionInfo } | { success: false; error: string }> {
   const r = await asStudent({ action: 'declare', ...input });
   if (!r.ok) return { success: false, error: String(r.json?.error || `HTTP ${r.status}`) };
@@ -110,7 +122,7 @@ export async function declarePayment(input: { tier: PaidTier; period: PaidPeriod
 }
 
 /** Ouvre une page de paiement SasPay (le prix est fixé par le serveur). */
-export async function startSaspayPayment(input: { tier: PaidTier; period: PaidPeriod; gradeLevel: string; country: string }):
+export async function startSaspayPayment(input: { tier: PurchaseTier; period: PaidPeriod; gradeLevel: string; country: string }):
   Promise<{ success: true; checkoutUrl: string; sessionId: string } | { success: false; error: string }> {
   const r = await asStudent({ action: 'saspay_start', ...input });
   if (!r.ok || !r.json?.checkoutUrl) return { success: false, error: String(r.json?.error || `HTTP ${r.status}`) };
@@ -122,6 +134,24 @@ export async function checkSaspayPayment(): Promise<{ success: true; info: Subsc
   const r = await asStudent({ action: 'saspay_check' });
   if (!r.ok) return { success: false, error: String(r.json?.error || `HTTP ${r.status}`) };
   return { success: true, info: { config: r.json.config, status: r.json.status } };
+}
+
+// ---------- KONAN Famille ----------
+type FamilyCounter = 'sujet' | 'correction' | 'photoCorrection' | 'count' | 'voice' | 'feynman';
+export interface FamilyState {
+  owner: boolean; seats: number; endsAt: string | null; active: boolean;
+  /** Seulement pour celui qui a payé */
+  code: string | null;
+  members: Array<{ id: string; name: string; me: boolean; owner: boolean }>;
+  /** Réserve commune du mois */
+  left: Record<FamilyCounter, number>;
+  limits: Record<FamilyCounter, number>;
+}
+/** Lit la famille, la rejoint avec un code, la quitte, libère une place ou change le code. */
+export async function askFamily(action: 'state' | 'join' | 'leave' | 'remove' | 'code_new', extra: { code?: string; memberId?: string } = {}):
+  Promise<{ family: FamilyState | null } | { error: string }> {
+  const r = await asStudent({ action: `family_${action}`, ...extra });
+  return r.ok ? { family: r.json.family || null } : { error: String(r.json?.error || `HTTP ${r.status}`) };
 }
 
 // ---------- KONAN Plus : objectif de l'élève (12, 16 / mention, major) ----------

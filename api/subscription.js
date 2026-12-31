@@ -7,6 +7,9 @@
  *   { action: 'declare', tier, period, provider, ref, payerPhone } → « J'ai payé » : activé tout de suite
  *   { action: 'saspay_start', period, gradeLevel, country }       → page de paiement SasPay (checkoutUrl)
  *   { action: 'saspay_check' }                                    → revérifie auprès de SasPay (Pro si SUCCESS)
+ *   { action: 'family_state' }                                    → KONAN Famille : membres, code, réserve du mois
+ *   { action: 'family_join', code } / 'family_leave'               → prendre ou rendre sa place
+ *   { action: 'family_remove', memberId } / 'family_code_new'      → celui qui paie : libérer une place, changer le code
  *   { action: 'goal_get' } / { action: 'goal_set', goal }         → objectif KONAN Plus (12, 16, major)
  * Administrateur (compte Google avec l'autorisation « admin », connexion de moins de 12 h) :
  *   { action: 'admin_list' }                                     → paiements à vérifier + derniers traités
@@ -128,6 +131,19 @@ export default async function handler(req, res) {
       }
       const [plus, saved] = await Promise.all([hasPlusAccess(db, uid, { admin }), readStudyGoal(db, uid)]);
       return send(res, 200, { success: true, plus, goal: plus ? saved.goal : '' });
+    }
+    // --- KONAN Famille : 4 places sous un seul abonnement (les règles sont dans _family.js)
+    if (action.startsWith('family_')) {
+      const db = await getDb();
+      const f = await import('./_family.js');
+      let out;
+      if (action === 'family_state') out = { family: await f.familyState(db, uid) };
+      else if (action === 'family_join') out = await f.joinFamily(db, uid, body.code, { name: payload.name });
+      else if (action === 'family_leave') out = await f.freeSeat(db, uid);
+      else if (action === 'family_remove') out = body.memberId ? await f.freeSeat(db, uid, String(body.memberId)) : { error: 'NOT_FOUND' };
+      else if (action === 'family_code_new') out = await f.renewFamilyCode(db, uid);
+      else return send(res, 400, { success: false, error: 'BAD_ACTION' });
+      return send(res, out.error ? 409 : 200, { success: !out.error, ...out });
     }
     if (action === 'saspay_start') {
       const db = await getDb();

@@ -7,10 +7,11 @@
  * Sur l'ordinateur, le préfixe est toujours « zz_test_ » (zone de test) : voir paymentCollectionPrefix.
  */
 import {
-  PAYMENT_STATUS, PERIOD_DAYS, PRICES, SELLABLE_TIERS,
-  adminDecision, computeEntitlement, expectedAmount, isTrustBlocked, paymentCollectionPrefix,
+  FAMILY_ON_SALE, PAYMENT_STATUS, PERIOD_DAYS, PRICES, SELLABLE_TIERS,
+  adminDecision, computeEntitlement, expectedAmount, familyOf, isTrustBlocked, paidPlan, paymentCollectionPrefix,
   launchGraceUntil, paymentsEnabled, publicStatus, serverTierFrom, validateDeclaration, validateSaspayStart,
 } from './_subscriptionRules.js';
+import { prepareFamily } from './_family.js';
 import {
   SASPAY_CHECK_WINDOW_MS, SASPAY_FOLLOW_MS, SASPAY_MAX_SESSIONS_PER_DAY, createCheckoutSession, getCheckoutStatus,
   isSaspayId, judgeSaspay, nextSaspayCheck, saspayConfig, saspayPaymentId, verifyPayment,
@@ -35,6 +36,7 @@ export function paymentConfig(env = process.env) {
   const offers = SELLABLE_TIERS.flatMap((tier) => Object.keys(PERIOD_DAYS).map((period) => ({
     tier, period, days: PERIOD_DAYS[period], amount: expectedAmount(tier, period), normalAmount: PRICES[tier][period],
   })));
+  if (FAMILY_ON_SALE) offers.push({ tier: 'famille', period: 'mois', days: PERIOD_DAYS.mois, amount: expectedAmount('famille', 'mois'), normalAmount: expectedAmount('famille', 'mois') });
   const saspay = saspayConfig(env, production);
   return {
     enabled: paymentsEnabled(env),
@@ -71,9 +73,27 @@ function subscriptionDoc(payments, nowMs, env = process.env) {
   };
 }
 
-/** État de l'abonnement d'un élève (ce que voit l'élève). */
+/**
+ * Fiche à écrire après un paiement (ou une décision de l'administrateur) : la formule personnelle recalculée, et la
+ * place en famille. Toutes les lectures sont faites ici ; `write` écrit ensuite.
+ */
+async function prepareSubscription(db, tx, uid, { payments, tier, sub, name, nowMs, env }) {
+  const doc = subscriptionDoc(payments, nowMs, env);
+  const family = tier === 'famille' ? await prepareFamily(db, tx, uid, { payments, ownerSub: sub, name, nowMs, env }) : null;
+  const famille = family ? family.famille : sub?.famille;
+  if (famille) doc.famille = famille;
+  return { doc, write() { family?.write(); tx.set(payCol(db, 'subscriptions', env).doc(uid), doc); } };
+}
+
+/** État de l'abonnement d'un élève (ce que voit l'élève). `family` : { active, owner } s'il a une place en Famille. */
 export async function getStatus(db, uid, nowMs = Date.now(), env = process.env) {
-  return publicStatus(await paymentsOf(db, uid, null, env), nowMs, { graceUntilMs: launchGraceUntil(env) });
+  const status = publicStatus(await paymentsOf(db, uid, null, env), nowMs, { graceUntilMs: launchGraceUntil(env) });
+  const snap = await payCol(db, 'subscriptions', env).doc(uid).get();
+  const sub = snap.exists ? snap.data() : null;
+  if (!sub?.famille?.id) return status;
+  const family = { active: Boolean(familyOf(sub, nowMs)), owner: sub.famille.id === uid };
+  if (!family.active || status.tier === 'plus') return { ...status, family };
+  return { ...status, tier: 'plus', endsAt: sub.famille.endsAt, provisional: false, grace: false, family };
 }
 
 /**
@@ -91,7 +111,7 @@ export async function declarePayment(db, uid, body, who = {}, nowMs = Date.now()
   const subRef = payCol(db, 'subscriptions', env).doc(uid);
   try {
     return await db.runTransaction(async (tx) => {
-      await tx.get(subRef); // verrou : sérialise les déclarations d'un même élève
+      const subSnap = await tx.get(subRef); // verrou : sérialise les déclarations d'un même élève
       const existing = await paymentsOf(db, uid, tx, env);
       const check = validateDeclaration(body, existing, { nowMs });
       if (!check.ok) return { ok: false, error: check.error };
@@ -115,9 +135,10 @@ export async function declarePayment(db, uid, body, who = {}, nowMs = Date.now()
         studentEmail: String(who.email || '').slice(0, 120),
         testMode: config.testMode,
       };
-      tx.create(payRef, payment);
       const all = [...existing, payment];
-      tx.set(subRef, subscriptionDoc(all, nowMs, env));
+      const next = await prepareSubscription(db, tx, uid, { payments: all, tier, sub: subSnap.exists ? subSnap.data() : null, name: who.name, nowMs, env });
+      tx.create(payRef, payment);
+      next.write();
       return { ok: true, status: publicStatus(all, nowMs, { graceUntilMs: launchGraceUntil(env) }) };
     }, { maxAttempts: 5 });
   } catch (e) {
@@ -152,7 +173,7 @@ export function saspayPendingView(sessions, nowMs) {
  * L'élève choisit sa formule : on crée la page de paiement SasPay et on la retient dans la base.
  * Le prix vient des règles du serveur. Renvoie { ok, checkoutUrl, sessionId } ou { ok:false, error }.
  */
-export async function startSaspayCheckout(db, uid, body, who = {}, { appUrl = '', nowMs = Date.now(), env = process.env, fetchImpl } = {}) {
+export async function startSaspayCheckout(db, uid, body, who = {}, { appUrl = '', nowMs = Date.now(), env = process.env, fetchImpl, familyOnSale = FAMILY_ON_SALE } = {}) {
   const config = paymentConfig(env);
   if (!config.enabled) return { ok: false, error: 'PAYMENTS_DISABLED' };
   const sp = saspayConfig(env, config.production);
@@ -160,9 +181,13 @@ export async function startSaspayCheckout(db, uid, body, who = {}, { appUrl = ''
   const email = String(who.email || '').trim();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { ok: false, error: 'NO_EMAIL' };
 
-  const [payments, sessions] = await Promise.all([paymentsOf(db, uid, null, env), saspaySessionsOf(db, uid, env)]);
+  const [payments, sessions, subSnap] = await Promise.all([
+    paymentsOf(db, uid, null, env), saspaySessionsOf(db, uid, env), payCol(db, 'subscriptions', env).doc(uid).get(),
+  ]);
   const sessionsLast24h = sessions.filter((s) => nowMs - Date.parse(s.createdAt) < 24 * 3600 * 1000).length;
-  const check = validateSaspayStart(body, payments, { nowMs, sessionsLast24h, maxPerDay: SASPAY_MAX_SESSIONS_PER_DAY });
+  const check = validateSaspayStart(body, payments, {
+    nowMs, sessionsLast24h, maxPerDay: SASPAY_MAX_SESSIONS_PER_DAY, familyOnSale, uid, subscription: subSnap.exists ? subSnap.data() : null,
+  });
   if (!check.ok) return { ok: false, error: check.error };
   const { tier, period, amount } = check.clean;
 
@@ -170,7 +195,7 @@ export async function startSaspayCheckout(db, uid, body, who = {}, { appUrl = ''
   const created = await createCheckoutSession(sp, {
     amount,
     // La page SasPay affiche la VRAIE formule (avant le 2026-12-01 : « KONAN Pro » même pour un achat de Plus)
-    description: `KONAN ${tier === 'plus' ? 'Plus' : 'Pro'} · ${period === 'mois' ? '1 mois' : '6 mois'}`,
+    description: `KONAN ${{ pro: 'Pro', plus: 'Plus', famille: 'Famille' }[tier]} · ${period === 'mois' ? '1 mois' : '6 mois'}`,
     email,
     name: who.name,
     returnUrl: base ? `${base}/?paiement=saspay` : '',
@@ -232,8 +257,7 @@ async function settleSaspaySession(db, session, { nowMs, env, sp, fetchImpl, tim
   const payRef = payCol(db, 'payments', env).doc(paymentId);
   const subRef = payCol(db, 'subscriptions', env).doc(session.uid);
   await db.runTransaction(async (tx) => {
-    const [sessSnap, paySnap] = await Promise.all([tx.get(sessionRef), tx.get(payRef)]);
-    await tx.get(subRef);
+    const [sessSnap, paySnap, subSnap] = await Promise.all([tx.get(sessionRef), tx.get(payRef), tx.get(subRef)]);
     if (paySnap.exists) {
       // Déjà livré (deux vérifications au même moment) : on referme seulement la session
       if (sessSnap.exists && sessSnap.data().status !== 'PAID') tx.update(sessionRef, { status: 'PAID', paymentId, checkedAt: at, nextCheckAt: null });
@@ -262,9 +286,12 @@ async function settleSaspaySession(db, session, { nowMs, env, sp, fetchImpl, tim
       studentEmail: session.studentEmail || '',
       testMode: !isProduction(env) || Boolean(session.sandbox),
     };
+    const next = await prepareSubscription(db, tx, session.uid, {
+      payments: [...existing, payment], tier: session.tier, sub: subSnap.exists ? subSnap.data() : null, name: session.studentName, nowMs, env,
+    });
     tx.create(payRef, payment);
     tx.update(sessionRef, { status: 'PAID', paymentId, checkedAt: at, nextCheckAt: null });
-    tx.set(subRef, subscriptionDoc([...existing, payment], nowMs, env));
+    next.write();
   }, { maxAttempts: 5 });
   return { outcome: 'paid' };
 }
@@ -360,17 +387,24 @@ export async function adminDecide(db, paymentId, action, { reason, adminUid } = 
     const snap = await tx.get(payRef);
     if (!snap.exists) return { ok: false, error: 'NOT_FOUND' };
     const payment = docData(snap);
-    const subRef = payCol(db, 'subscriptions', env).doc(payment.uid);
-    await tx.get(subRef);
+    const subSnap = await tx.get(payCol(db, 'subscriptions', env).doc(payment.uid));
     const others = (await paymentsOf(db, payment.uid, tx, env)).filter((p) => p.id !== id);
     const decision = adminDecision(payment, action, { reason, nowMs, adminUid });
     if (!decision.ok) return decision;
-    tx.update(payRef, decision.patch);
     const all = [...others, { ...payment, ...decision.patch }];
-    const sub = subscriptionDoc(all, nowMs, env);
-    tx.set(subRef, sub);
-    return { ok: true, payment: { ...payment, ...decision.patch }, subscription: sub };
+    const next = await prepareSubscription(db, tx, payment.uid, {
+      payments: all, tier: payment.tier, sub: subSnap.exists ? subSnap.data() : null, name: payment.studentName, nowMs, env,
+    });
+    tx.update(payRef, decision.patch);
+    next.write();
+    return { ok: true, payment: { ...payment, ...decision.patch }, subscription: next.doc };
   }, { maxAttempts: 5 });
+}
+
+/** Formule payée ET famille dont elle vient ('' si c'est son propre abonnement) : pour compter la réserve commune. */
+export async function serverPlan(db, uid, nowMs = Date.now(), env = process.env) {
+  const snap = await payCol(db, 'subscriptions', env).doc(uid).get();
+  return paidPlan(snap.exists ? snap.data() : null, nowMs, launchGraceUntil(env));
 }
 
 /**

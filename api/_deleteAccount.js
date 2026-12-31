@@ -191,6 +191,9 @@ export async function eraseStudentData(db, firestore, uid, { email = '' } = {}) 
   await removeFromLeague(db, firestore, uid);
   await Promise.all(['community_quota', 'photo_checks', 'parent_share'].map((name) => leagueCol(db, name).doc(uid).delete()));
   await Promise.all([uid, `${uid}__apercu`].map((id) => db.collection('holiday_event_2026').doc(id).delete()));
+  // KONAN Famille : sa place se libère (à lire avant d'effacer sa fiche d'abonnement)
+  const { forgetFamilyMember } = await import('./_family.js');
+  await forgetFamilyMember(db, uid);
   // Paiements : l'abonnement et les pages de paiement ; les reçus (payments) sont gardés
   await payCol(db, 'subscriptions').doc(uid).delete();
   await deleteWhere(db, payCol(db, 'saspay_sessions').where('uid', '==', uid), (s) => s.status === 'FAILED');

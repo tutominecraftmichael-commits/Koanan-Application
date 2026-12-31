@@ -204,10 +204,13 @@ export default async function handler(req, res) {
   }
 
   // Feynman = KONAN Pro. Quand le paiement est ouvert, seul un abonnement payé (vérifié par le serveur) y donne accès.
+  let family = ''; // KONAN Plus reçu par sa famille : la réserve commune est comptée aussi
   if (paymentsEnabled() && !admin) {
     try {
-      const { serverPlanTier } = await import('./_subscriptionStore.js');
-      const tier = await serverPlanTier(await getDb(), uid, null);
+      const { serverPlan } = await import('./_subscriptionStore.js');
+      const plan = await serverPlan(await getDb(), uid);
+      const { tier } = plan;
+      family = plan.family;
       if (tier !== 'pro' && tier !== 'plus') return send(res, 403, { success: false, error: 'PRO_REQUIRED' });
     } catch {
       return send(res, 503, { success: false, error: 'SUBSCRIPTION_UNAVAILABLE' });
@@ -247,15 +250,16 @@ export default async function handler(req, res) {
   let ticket;
   try {
     db = await getDb();
+    const { familyPool } = await import('./_family.js');
     ticket = await takeUsage(db, [{
       ref: db.collection('feynman_usage').doc(uid), add: { [kind]: 1 },
       max: admin ? {} : { [kind]: limit }, stop: admin ? {} : { rates: WASTED_PER_DAY }, info: { userId: uid },
-    }]);
+    }, ...familyPool(db, family, { feynman: 1 })]);
   } catch (e) {
     return send(res, 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
   }
   const remaining = Math.max(0, limit - (Number(ticket.counts[0][kind]) || 0));
-  if (!ticket.ok) return send(res, 429, { success: false, error: ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining, kind });
+  if (!ticket.ok) return send(res, 429, { success: false, error: ticket.index === 1 ? 'FAMILY_LIMIT' : ticket.field === 'rates' ? 'TRIES_LIMIT' : 'DAILY_LIMIT', limit, remaining, kind });
 
   let verdict;
   try {
