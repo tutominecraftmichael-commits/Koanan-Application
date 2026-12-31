@@ -25,7 +25,7 @@ const { lateStep, lightenQuests } = await import('../src/lib/lightEvening');
 const { buildDailyQuests, getDailyQuests, questProgress, addQuestLesson, setTomorrowPlanMode, tomorrowAlertDays } = await import('../src/lib/dailyQuests');
 const { buildTomorrowPlan, fitToCap } = await import('../src/lib/tomorrowPlan');
 const { saveCheckIn } = await import('../src/features/checkin/checkInLogic');
-const { saveHomework } = await import('../src/lib/homework');
+const { buildRevisionPlan, saveHomework } = await import('../src/lib/homework');
 
 let failed = 0, count = 0;
 const ok = (name: string, cond: boolean, extra: unknown = '') => { count++; if (!cond) { failed++; console.error(`RATÉ : ${name}`, extra); } };
@@ -109,6 +109,9 @@ ok('devoir dans 2 jours, 12 mini-leçons : 6 par soir', hw(2, 12) === 6);
 ok('devoir demain, 20 mini-leçons : 7 au plus', hw(1, 20) === 7);
 const slow = buildDailyQuests({ ...base, cards: cards3, minutes7: {}, session: { workMinutes: 100, catchUpMinutes: 0, pace: 12 } });
 ok('élève lent, 100 min : 8 mini-leçons au plus', slow.quests.reduce((a, x) => a + x.target, 0) <= 8, slow.quests.map((x) => x.target));
+
+const closed = card('maths', 'Mathématiques', [[['done', 90], ['next', null], ['locked', null], ['locked', null]]]);
+ok('devoir : les leçons pas encore ouvertes comptent dans ce qui reste', buildRevisionPlan('hw', closed, { id: 'h', subjectKey: 'maths', kind: 'devoir', date: '2026-12-17', chapterIds: ['maths-c1'] } as never, TODAY).remaining === 3);
 
 // ---------------------------------------------------------------- « Pour demain »
 const plan = (m: SubjectCardModel, e: ReviewEntry[] = [], extra = {}) => buildTomorrowPlan({ ...base, cards: [m, svt, fr], heavy: false, homework: [], needs: needs(m, e), ...extra });

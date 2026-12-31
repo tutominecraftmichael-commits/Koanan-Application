@@ -15,9 +15,10 @@ import { followsIvorianProgram } from '../../lib/country';
 import { classDaysByCard } from '../../lib/dailyQuests';
 import { greetingAt } from '../../lib/dayPhase';
 import { buildRevisionPlan, daysUntil, HOMEWORK_KIND_LABEL, homeworkPhrase, listHomework, READY_SCORE, saveHomework, type HomeworkItem } from '../../lib/homework';
-import { localYmd } from '../../lib/curriculum/reviewMemory';
+import { getWrongQuestions, localYmd } from '../../lib/curriculum/reviewMemory';
 import { holidayOn } from '../../lib/schoolCalendar';
 import { getMinutesBySubject } from '../../lib/studyChrono';
+import { readNeeds } from '../../lib/studyNeed';
 import { soundFX } from '../../lib/audioEffects';
 import { drawExercises, drawTest, missedPoints, recordRdvAnswer, type QuestionScope, type RdvQuestion } from '../../lib/curriculum/rendezvousQuestions';
 import {
@@ -116,7 +117,11 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
       classDays,
       classStarts: classStarts(cards, subjects, classSlots, grade),
       weights: Object.fromEntries(cards.map((c) => [c.key, subjectWeight(c.title, grade)])),
-      homework: hws.filter((h) => cardOf(h.subjectKey)).map((h) => ({ ...h, readiness: buildRevisionPlan(userId, cardOf(h.subjectKey)!, h).readiness })),
+      homework: hws.filter((h) => cardOf(h.subjectKey)).map((h) => {
+        const plan = buildRevisionPlan(userId, cardOf(h.subjectKey)!, h);
+        return { ...h, readiness: plan.readiness, pending: plan.remaining };
+      }),
+      needs: readNeeds(userId, cards, grade, now.ymd),
       minutes14: getMinutesBySubject(userId, 14),
       lastRdv,
       lost: info.lost ? { subjectKey: info.lost.key } : null,
@@ -347,7 +352,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         pose="explain"
         onClose={onClose}
         say={programmeSpeech(session.tasks, titleOf)}
-        detail={session.short ? 'Environ 20 minutes, puis tu te reposes.' : inTimetable.length ? 'J’ai regardé ton emploi du temps, ta série et ce qu’on a déjà travaillé.' : 'Je n’ai pas ton emploi du temps. J’ai regardé ta série et ce qu’on a déjà travaillé.'}
+        detail={session.short ? 'Environ 20 minutes, puis tu te reposes.' : inTimetable.length ? 'J’ai regardé ton emploi du temps, ta série, tes erreurs et ce qu’on a déjà travaillé.' : 'Je n’ai pas ton emploi du temps. J’ai regardé ta série, tes erreurs et ce qu’on a déjà travaillé.'}
         footer={<button type="button" disabled={!session.tasks.length} onClick={() => startTask({ ...session, step: 'travail' }, 0)} className="k-btn">On commence</button>}
       >
         {session.tasks.map((t, i) => {
@@ -472,8 +477,10 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
   const budget = subjectBudget(session.tasks.length, session.short, session.workedSeconds - task.seconds);
   const left = budget - task.seconds;
 
-  /** Leçons déjà vues par la classe, de la plus fragile à la plus solide (jamais faite : la plus fragile). */
+  /** Leçons déjà vues par la classe, de la plus fragile à la plus solide (jamais faite : la plus fragile ; chaque erreur pas réglée compte). */
   const weakest = (skip: string[]): string | null => {
+    const wrong = getWrongQuestions(userId, card.subjectId, grade).map((e) => e.pointId);
+    const fragile = (id: string, score: number | null) => (score ?? 0) - 8 * wrong.filter((w) => w === id).length;
     const list: { id: string; score: number; far: number }[] = [];
     for (const t of card.tracks) {
       if (!volets.includes(t.volet)) continue;
@@ -484,7 +491,7 @@ export const RendezvousSession: React.FC<RendezvousSessionProps> = (props) => {
         // Devoir : ses chapitres seulement. Sinon celui de la classe, puis les deux d'avant
         if (!inside && (task.kind === 'devoir' || ci > here || ci < here - 2)) return;
         const stop = inside && task.pointId ? c.points.findIndex((p) => p.id === task.pointId) : -1;
-        c.points.forEach((p, i) => { if ((stop < 0 || i <= stop) && !skip.includes(p.id)) list.push({ id: p.id, score: p.score ?? 0, far: here - ci }); });
+        c.points.forEach((p, i) => { if ((stop < 0 || i <= stop) && !skip.includes(p.id)) list.push({ id: p.id, score: fragile(p.id, p.score), far: here - ci }); });
       });
     }
     list.sort((a, b) => a.far - b.far || a.score - b.score);

@@ -249,7 +249,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & {
       )}
       {shortened && (
         <p className="mt-2 text-[13px] font-semibold leading-snug text-blue-700 dark:text-blue-300">
-          {shortened === 'fatigue' ? 'Grosse journée : ton programme est raccourci ce soir.' : 'Il est tard : ton programme est raccourci. Ensuite, au lit.'}
+          {shortened === 'fatigue' ? 'Grosse journée : programme raccourci ce soir.' : 'Il est tard : programme raccourci, puis au lit.'}
         </p>
       )}
       <ul className="divide-y divide-slate-100 dark:divide-slate-800">

@@ -6,6 +6,7 @@
  *   sinon des chapitres précédents.
  * Jamais deux fois la même question dans la séance, sauf une question ratée au début quand la leçon n'en a pas
  * d'autres (réponses mélangées, ou autres nombres). Chaque réponse va dans la mémoire des révisions.
+ * Dans les exercices, après le cours, une question ratée un autre jour passe avant une question jamais vue (2026-12-31).
  */
 import type { CurriculumChapter, CurriculumGradeLevel, InteractiveExercise, StemSubCategory, StemSubjectId } from './types';
 import { getVoletChapters } from './studentProgressService';
@@ -42,9 +43,9 @@ interface Pile { volet: StemSubCategory; chapter: CurriculumChapter; index: numb
 const order = (memory: Memory, e: InteractiveExercise) => { const m = memory[e.id]; return !m ? 0 : m.lastResult === 'ko' ? 1 : 2; };
 
 /** Une question par leçon, tour après tour, dans l'ordre des piles. */
-function draw(piles: Pile[], count: number, asked: Set<string>, memory: Memory, subject: StemSubjectId, old: boolean, opts: { perLesson?: number; first?: string[] } = {}): RdvQuestion[] {
-  const { perLesson = Infinity, first = [] } = opts;
-  const rank = (e: InteractiveExercise) => (first.includes(e.id) ? -1 : order(memory, e));
+function draw(piles: Pile[], count: number, asked: Set<string>, memory: Memory, subject: StemSubjectId, old: boolean, opts: { perLesson?: number; first?: string[]; again?: boolean } = {}): RdvQuestion[] {
+  const { perLesson = Infinity, first = [], again = false } = opts;
+  const rank = (e: InteractiveExercise) => (first.includes(e.id) ? -2 : again && memory[e.id]?.lastResult === 'ko' ? -1 : order(memory, e));
   const lists = piles.map((p) => ({ p, list: shuffle(pointQuestions(p.chapter, p.index)).filter((q) => !asked.has(q.prompt.trim())).sort((a, b) => rank(a) - rank(b)) }));
   const out: RdvQuestion[] = [];
   for (let round = 0; out.length < count && round < perLesson; round++) {
@@ -144,9 +145,9 @@ export function drawExercises(scope: QuestionScope, size: { chapter: number; old
   const piles = pilesOf(scope);
   const taught = piles.filter((p) => focus.includes(p.chapter.points[p.index].id));
   const wanted = size.chapter + size.old;
-  const fresh = draw(taught, Math.ceil(size.chapter * 0.67), asked, memory, scope.subject, false, { first: unclear });
-  fresh.push(...draw(piles.filter((p) => !taught.includes(p)), size.chapter - fresh.length, asked, memory, scope.subject, false, { perLesson: 2 }));
-  fresh.push(...draw(piles, wanted - old.length - fresh.length, asked, memory, scope.subject, false));
+  const fresh = draw(taught, Math.ceil(size.chapter * 0.67), asked, memory, scope.subject, false, { first: unclear, again: true });
+  fresh.push(...draw(piles.filter((p) => !taught.includes(p)), size.chapter - fresh.length, asked, memory, scope.subject, false, { perLesson: 2, again: true }));
+  fresh.push(...draw(piles, wanted - old.length - fresh.length, asked, memory, scope.subject, false, { again: true }));
   if (fresh.length + old.length < wanted && missed.length) {
     const free = new Set([...asked].filter((k) => !missed.includes(k)));
     fresh.push(...draw(piles, wanted - old.length - fresh.length, free, memory, scope.subject, false));

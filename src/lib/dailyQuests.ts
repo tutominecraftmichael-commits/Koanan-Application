@@ -570,7 +570,7 @@ function homeworkInput(uid: string, cards: SubjectCardModel[], today: string): N
       const card = cards.find((c) => c.key === h.subjectKey);
       if (!card) return [];
       const plan = buildRevisionPlan(uid, card, h, today);
-      return [{ id: h.id, subjectKey: h.subjectKey, kind: h.kind, date: h.date, readiness: plan.readiness, pending: plan.today.length + plan.laterCount }];
+      return [{ id: h.id, subjectKey: h.subjectKey, kind: h.kind, date: h.date, readiness: plan.readiness, pending: plan.remaining }];
     });
   } catch {
     return [];
