@@ -72,7 +72,7 @@ export interface AvatarEditorModalProps {
   onPurchased: (gold: number, unlockedItems: string[]) => void;
   onOpenQuests?: () => void;
   onOpenPlans?: () => void;
-  onToast?: (msg: string) => void;
+  onToast?: (msg: string, tone?: import('../../lib/notice').NoticeTone) => void;
 }
 
 const TABS: Array<{ id: EditorTab; label: string }> = [
@@ -188,7 +188,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
       setGoldOverride(r.data.gold);
       onPurchased(r.data.gold, nextOwned);
       setDraft((prev) => ({ ...prev, [confirmItem.field]: confirmItem.item.id }));
-      onToast?.(`« ${confirmItem.item.label} » débloqué et équipé !`);
+      onToast?.(`« ${confirmItem.item.label} » débloqué et équipé !`, 'done');
       setConfirmItem(null);
     } else {
       setErrorMsg(avatarErrorMessage(r.error));
@@ -215,7 +215,6 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
     const r = await saveAvatarConfigApi(draft);
     setSaving(false);
     if (r.ok) {
-      soundFX.playCheckmarkPop();
       onSaved(r.data.avatarConfig);
       onToast?.('Ton personnage est enregistré sur ton profil !');
       onClose();

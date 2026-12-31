@@ -23,6 +23,7 @@ import type { StemSubCategory } from './curriculum/types';
 import type { HomeworkItem } from './homework';
 import { addDays, dateLabel, daysUntil, homeworkPhrase, READY_SCORE } from './homework';
 import { deLabel } from './frenchText';
+import { needScore, type SubjectNeed } from './studyNeed';
 
 // ---------------------------------------------------------------- Heures
 
@@ -366,7 +367,9 @@ export interface ProgrammeInput {
   classStarts?: Record<string, Partial<Record<number, number>>>;
   weights: Record<string, number>;
   /** Devoirs à venir (≥ demain), avec la préparation de leurs chapitres (%). */
-  homework: (Pick<HomeworkItem, 'id' | 'subjectKey' | 'kind' | 'date'> & { readiness: number })[];
+  homework: (Pick<HomeworkItem, 'id' | 'subjectKey' | 'kind' | 'date'> & { readiness: number; /** Mini-leçons encore à travailler */ pending?: number })[];
+  /** Ce dont chaque matière a besoin : niveau sur ce que la classe a vu, erreurs pas réglées, questions à revoir (2026-12-31). */
+  needs?: Record<string, SubjectNeed>;
   minutes14: Record<string, number>;
   /** Dernière séance de rendez-vous par matière. */
   lastRdv: Record<string, string>;
@@ -412,7 +415,9 @@ export function buildProgramme(input: ProgrammeInput): ProgrammeItem[] {
   const items: ProgrammeItem[] = [];
   const taken = (key: string) => items.some((i) => i.subjectKey === key);
 
-  const homework = upcomingHomework(input.homework.filter((h) => cardOf(h.subjectKey)), today);
+  // Deux devoirs le même jour : le moins préparé d'abord
+  const homework = upcomingHomework(input.homework.filter((h) => cardOf(h.subjectKey)), today)
+    .sort((a, b) => a.date.localeCompare(b.date) || a.readiness - b.readiness);
   const near = homework.filter((h) => daysUntil(h.date, today) <= NEAR_DAYS);
   const week = homework.filter((h) => { const n = daysUntil(h.date, today); return n > NEAR_DAYS && n <= WEEK_DAYS; });
 
@@ -427,6 +432,7 @@ export function buildProgramme(input: ProgrammeInput): ProgrammeItem[] {
       why: n <= NEAR_DAYS
         ? `${what} est ${inDays(n)}. Ta préparation est à ${h.readiness} %.`
         : `${what} est ${inDays(n)}. On commence maintenant, sans courir.`,
+      ...(h.pending ? { facts: [h.pending > 1 ? `Il te reste ${h.pending} mini-leçons à travailler avant ce jour-là.` : 'Il te reste une mini-leçon à travailler avant ce jour-là.'] } : {}),
     });
   };
   const addLost = () => {
@@ -445,12 +451,14 @@ export function buildProgramme(input: ProgrammeInput): ProgrammeItem[] {
   // 3. Devoir dans la semaine : d'abord lui, puis une autre matière
   if (week.length && items.length < max) addHomework(week[0]);
 
-  // 4. Matières de cours : la prochaine classe, l'importance dans la série, ce qui n'a pas été vu depuis longtemps
+  // 4. Matières de cours : la prochaine classe, l'importance dans la série, le besoin (leçons mal sues ou pas faites,
+  //    erreurs pas réglées), ce qui n'a pas été vu depuis longtemps
   const pool = input.cards.filter((c) => (weights[c.key] ?? 1) > 0 && !(hasTimetable && !classDays[c.key]?.length));
   const daysSince = (key: string) => (lastRdv[key] ? Math.max(0, -daysUntil(lastRdv[key], today)) : null);
   const score = (key: string) => {
     const n = holiday ? null : nextClassIn(classDays[key], today);
     return (weights[key] ?? 1)
+      + needScore(input.needs?.[key])
       + (n === 1 ? 3 : n === 2 ? 1.5 : n === 3 ? 0.75 : 0)
       + Math.min(14, daysSince(key) ?? 14) * 0.35
       - Math.min(3, (minutes14[key] || 0) / 40)
@@ -467,6 +475,9 @@ export function buildProgramme(input: ProgrammeInput): ProgrammeItem[] {
       const start = input.classStarts?.[key]?.[day];
       out.push(`Tu as cours ${deLabel(cardOf(key)!.school || cardOf(key)!.title)} ${n <= 2 ? inDays(n) : DAY_NAMES[day]}${start === undefined ? '' : ` à ${hourLabel(start)}`}.`);
     }
+    const need = input.needs?.[key];
+    if (need && need.errors >= 2) out.push(need.errors <= 10 ? `Tu as ${need.errors} questions ratées à reprendre.` : 'Tu as des questions ratées à reprendre.');
+    if (need && need.missing >= 2) out.push(`Ta classe a vu ${need.missing} leçons que tu n’as pas encore faites ici.`);
     if (since !== null && since >= 5) out.push(`On ne l’a pas travaillée ensemble depuis ${since} jours.`);
     if (since === null) out.push(minutes14[key] > 0 ? 'On ne l’a pas encore travaillée ensemble.' : 'Tu ne l’as pas travaillée ces deux dernières semaines.');
     if ((weights[key] ?? 1) >= 4) out.push('C’est une grosse matière dans ta série.');

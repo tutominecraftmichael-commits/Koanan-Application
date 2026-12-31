@@ -119,9 +119,9 @@ export function eveningSession(plan: Pick<BurnoutPlan, 'start' | 'end' | 'pauseS
   return { day, start: plan.start, end: plan.start + minutes, minutes, workMinutes, capped, blocks: blocksLabel(minutes, plan.pauseStyle) };
 }
 
-/** Mini-leçons qui tiennent dans le temps de travail (rattrapage compris). */
-export function lessonsCapacity(workMinutes: number): number {
-  return Math.floor(Math.max(0, workMinutes) / SESSION_MINUTES_PER_LESSON);
+/** Mini-leçons qui tiennent dans le temps de travail (rattrapage compris) ; `pace` : minutes par mini-leçon de cet élève. */
+export function lessonsCapacity(workMinutes: number, pace: number = SESSION_MINUTES_PER_LESSON): number {
+  return Math.floor(Math.max(0, workMinutes) / pace);
 }
 
 export interface PreviewSubject { id: string; name: string; color?: string }

@@ -113,10 +113,11 @@ function inferAxisSymbols(spec: FunctionPlotSpec): { xSym: string; ySym: string 
 // 1. COURBES DE FONCTIONS (AVEC LÉGENDE HORS-GRILLE & SOLVEUR ANTI-COLLISION)
 // ----------------------------------------------------------------------------
 
-export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec }) => {
+/** `width` : largeur du dessin. Plus petite = textes plus grands sur un téléphone (dessins de KONE). */
+export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec; width?: number }> = ({ spec, width = 420 }) => {
   const clipId = useSafeId('clip');
 
-  const W = 420;
+  const W = width;
   const padLeft = 42;
   const padRight = 32;
   const padTop = 28;
@@ -127,7 +128,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec 
   const ySpan = spec.yMax - spec.yMin;
   const valid = xSpan > 0 && ySpan > 0;
   const plotH = valid
-    ? Math.round(Math.min(270, Math.max(185, plotW * Math.min(0.95, Math.max(0.58, ySpan / xSpan)))))
+    ? Math.round(Math.min(W < 420 ? 225 : 270, Math.max(185, plotW * Math.min(0.95, Math.max(0.58, ySpan / xSpan)))))
     : 200;
   const H = plotH + padTop + padBottom;
 
@@ -198,7 +199,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec 
   for (let v = Math.ceil(spec.yMin / yStep) * yStep; v <= spec.yMax + 1e-9; v += yStep) {
     yTicks.push(Math.round(v * 1e6) / 1e6);
   }
-  const xEvery = Math.max(1, Math.ceil(xTicks.length / 9));
+  const xEvery = Math.max(1, Math.ceil(xTicks.length / Math.round(W / 46)));
   const yEvery = Math.max(1, Math.ceil(yTicks.length / 7));
 
   // Axes : sur 0 s'il est visible, sinon sur le bord inférieur/gauche
@@ -383,6 +384,10 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec 
     };
   });
 
+  // Dessin étroit : le nom de l'axe passe sous les graduations si la courbe finit à cet endroit
+  const xSymLeft = padLeft + plotW + 10 - xSym.length * 6.5;
+  const xSymLow = W < 420 && axisY + 28 <= H && allCurveSamples.some((c) => c.px > xSymLeft - 4 && c.py > axisY - 24 && c.py < axisY + 2);
+
   const labeledCurves = drawn.filter(c => Boolean(c.label && c.label.trim()));
 
   return (
@@ -478,7 +483,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec 
         {/* Graduations numériques avec halo de lisibilité */}
         <g
           className={`${MUTED_FILL} ${HALO_STROKE}`}
-          fontSize={9.5}
+          fontSize={W < 420 ? 11 : 9.5}
           fontWeight={600}
           fontFamily="'JetBrains Mono', monospace"
           style={{ paintOrder: 'stroke fill', strokeWidth: 3.5, strokeLinejoin: 'round' }}
@@ -503,7 +508,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec 
           fontFamily="'Cambria Math', 'Times New Roman', serif"
           style={{ paintOrder: 'stroke fill', strokeWidth: 4, strokeLinejoin: 'round' }}
         >
-          <text x={padLeft + plotW + 10} y={axisY - 8} textAnchor="end">{xSym}</text>
+          <text x={padLeft + plotW + 10} y={xSymLow ? axisY + 28 : axisY - 8} textAnchor="end">{xSym}</text>
           <text x={axisX + 8} y={padTop - 4} textAnchor="start">{ySym}</text>
         </g>
 
@@ -542,7 +547,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec 
             x={l.labelX}
             y={l.labelY}
             textAnchor={l.anchor}
-            fontSize={10}
+            fontSize={W < 420 ? 12 : 10}
             fontWeight={800}
             className={`${FILL[l.color || 'slate']} ${HALO_STROKE}`}
             style={{ paintOrder: 'stroke fill', strokeWidth: 4, strokeLinejoin: 'round' }}
@@ -556,7 +561,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec 
             x={l.labelX}
             y={l.labelY}
             textAnchor={l.anchor}
-            fontSize={10}
+            fontSize={W < 420 ? 12 : 10}
             fontWeight={800}
             className={`${FILL[l.color || 'slate']} ${HALO_STROKE}`}
             style={{ paintOrder: 'stroke fill', strokeWidth: 4, strokeLinejoin: 'round' }}
@@ -580,7 +585,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec }> = ({ spec 
                 x={p.labelX}
                 y={p.labelY}
                 textAnchor={p.anchor}
-                fontSize={10.5}
+                fontSize={W < 420 ? 12 : 10.5}
                 fontWeight={800}
                 className={`${FILL[p.color]} ${HALO_STROKE}`}
                 style={{ paintOrder: 'stroke fill', strokeWidth: 4.5, strokeLinejoin: 'round' }}

@@ -19,6 +19,15 @@ export const PRICES = {
   plus: { mois: 7500, semestre: 37500 },
 };
 
+/**
+ * KONAN Famille : un seul paiement, 4 places KONAN Plus (api/_family.js). À part de PRICES : elle ne donne pas une
+ * formule personnelle, mais une place dans une famille. Même prix que FAMILY_PLAN (src/lib/subscriptionPlans.ts).
+ */
+export const FAMILY_PRICES = { mois: 15000 };
+export const FAMILY_SEATS = 4;
+/** PAS en vente tant que le suivi des parents ne marche pas (règle du fondateur : ne jamais vendre ce qui n'existe pas). */
+export const FAMILY_ON_SALE = false;
+
 /** Durée de chaque formule en jours. */
 export const PERIOD_DAYS = { mois: 30, semestre: 183 };
 
@@ -99,7 +108,7 @@ export function normalizePayerPhone(raw) {
 
 /** Montant attendu pour une formule : toujours le vrai prix. */
 export function expectedAmount(tier, period) {
-  return PRICES[tier]?.[period] || 0;
+  return (tier === 'famille' ? FAMILY_PRICES : PRICES[tier])?.[period] || 0;
 }
 
 /**
@@ -138,9 +147,20 @@ export function validateDeclaration(body, existing, { nowMs, sellable = SELLABLE
  * pour la formule, le pays et la classe ; pas de numéro de transaction à recopier (SasPay le fournit).
  * `sessionsLast24h` = nombre de sessions SasPay créées par l'élève ces dernières 24 h.
  */
-export function validateSaspayStart(body, existing, { nowMs, sessionsLast24h = 0, maxPerDay = 8, sellable = SELLABLE_TIERS } = {}) {
+export function validateSaspayStart(body, existing, { nowMs, sessionsLast24h = 0, maxPerDay = 8, sellable = SELLABLE_TIERS, familyOnSale = FAMILY_ON_SALE, subscription = null, uid = '' } = {}) {
   const tier = String(body?.tier || 'pro');
   const period = String(body?.period || '');
+  const inFamily = familyOf(subscription, nowMs);
+  if (tier === 'famille') {
+    if (!familyOnSale) return { ok: false, error: 'TIER_NOT_SOLD' };
+    if (!FAMILY_PRICES[period]) return { ok: false, error: 'BAD_PERIOD' };
+    // Payer (ou prolonger) SA famille : oui ; en payer une alors qu'il est déjà dans celle d'un autre : non
+    if (inFamily && inFamily !== uid) return { ok: false, error: 'IN_OTHER_FAMILY' };
+    if (sessionsLast24h >= maxPerDay) return { ok: false, error: 'TOO_MANY' };
+    return { ok: true, clean: { tier, period, amount: expectedAmount(tier, period) } };
+  }
+  // Sa famille lui donne déjà KONAN Plus : il paierait pour rien
+  if (inFamily) return { ok: false, error: 'FAMILY_ACTIVE' };
   if (!PRICES[tier] || !sellable.includes(tier)) return { ok: false, error: 'TIER_NOT_SOLD' };
   if (tier === 'pro' && !proAvailableForCountry(body?.country)) return { ok: false, error: 'PRO_NOT_FOR_COUNTRY' };
   if (tier === 'pro' && !proAvailableForGrade(body?.gradeLevel)) return { ok: false, error: 'PRO_NOT_FOR_GRADE' };
@@ -215,6 +235,25 @@ export function computeEntitlement(payments, nowMs, { startAfterMs = 0 } = {}) {
   return { tier: current.p.tier, endsAt, provisional, coveringId: current.p.id };
 }
 
+/**
+ * Fin de la formule Famille achetée par cet élève (ms), ou null. Les mois payés s'enchaînent ; un paiement refusé ne
+ * compte jamais.
+ */
+export function familyEndsAt(payments) {
+  const blocked = isTrustBlocked(payments);
+  return (payments || [])
+    .filter((p) => p.tier === 'famille' && PERIOD_DAYS[p.period] && Number.isFinite(Date.parse(p.declaredAt)))
+    .filter((p) => p.status === PAYMENT_STATUS.confirmed || (p.status === PAYMENT_STATUS.pending && !blocked))
+    .sort((a, b) => Date.parse(a.declaredAt) - Date.parse(b.declaredAt))
+    .reduce((end, p) => Math.max(Date.parse(p.declaredAt), end || 0) + PERIOD_DAYS[p.period] * DAY_MS, null);
+}
+
+/** Famille en cours d'après la fiche d'abonnement (identifiant du payeur), ou ''. */
+export function familyOf(subscriptionDoc, nowMs) {
+  const f = subscriptionDoc?.famille;
+  return f?.id && Date.parse(f.endsAt || '') > nowMs ? String(f.id) : '';
+}
+
 /** Ce que l'élève voit de son abonnement (jamais le numéro de téléphone complet ni les notes admin). */
 export function publicStatus(payments, nowMs, { graceUntilMs = 0 } = {}) {
   let ent = computeEntitlement(payments, nowMs, { startAfterMs: graceUntilMs });
@@ -269,14 +308,21 @@ export function adminDecision(payment, action, { reason, nowMs, adminUid } = {})
  * Paiement pas encore activé : ancien comportement (formule enregistrée par l'application).
  */
 export function serverTierFrom({ paymentsEnabled, subscriptionDoc, userDoc, nowMs, graceUntilMs = 0 }) {
-  if (paymentsEnabled) {
-    if (graceUntilMs && nowMs < graceUntilMs) return subscriptionDoc?.tier === 'plus' ? 'plus' : 'pro'; // offre de lancement
-    const tier = subscriptionDoc?.tier;
-    const endsAt = Date.parse(subscriptionDoc?.endsAt || '');
-    return (tier === 'pro' || tier === 'plus') && Number.isFinite(endsAt) && endsAt > nowMs ? tier : 'free';
-  }
+  if (paymentsEnabled) return paidPlan(subscriptionDoc, nowMs, graceUntilMs).tier;
   const raw = String(userDoc?.planTier || userDoc?.userAccount?.planTier || 'free').toLowerCase();
   return raw === 'pro' || raw === 'plus' ? raw : 'free';
+}
+
+/**
+ * Formule payée d'après la fiche écrite par le serveur : { tier, family }. `family` n'est rempli que si KONAN Plus
+ * vient de la famille : un élève qui a SON abonnement Plus n'utilise pas la réserve commune.
+ */
+export function paidPlan(subscriptionDoc, nowMs, graceUntilMs = 0) {
+  const grace = graceUntilMs && nowMs < graceUntilMs; // offre de lancement
+  const paid = ['pro', 'plus'].includes(subscriptionDoc?.tier) && Date.parse(subscriptionDoc.endsAt || '') > nowMs ? subscriptionDoc.tier : 'free';
+  const tier = grace ? (subscriptionDoc?.tier === 'plus' ? 'plus' : 'pro') : paid;
+  const family = tier === 'plus' ? '' : familyOf(subscriptionDoc, nowMs);
+  return { tier: family ? 'plus' : tier, family };
 }
 
 /**

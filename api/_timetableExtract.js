@@ -5,20 +5,24 @@
  *    texte libre : jour, heures, texte écrit, matière, type, salle, professeur, semaines, groupe, classe.
  * 2. Le code vérifie et corrige ensuite tout ce qui peut l'être sans IA : heures, jours, sigles des
  *    matières, cases vides, pauses, doublons, cours collés, chevauchements, plusieurs classes.
- * 3. Le résultat est réécrit dans le format texte habituel de Konan (modifiable par l'élève).
+ * 3. Un vrai doute (deux cours en même temps, jour vide…) : l'IA relit le document à ces endroits précis et corrige
+ *    (_timetableReview.js, 2026-12-31).
+ * 4. Le résultat est réécrit dans le format texte habituel de Konan (modifiable par l'élève).
  *
  * Le préfixe « _ » empêche Vercel d'exposer ce fichier comme une route /api.
  */
 import { GoogleGenAI } from '@google/genai';
 import { buildTimetablePrompt, cleanTimetableOutput } from './_timetablePrompt.js';
+import { applyCorrections, buildReviewPrompt, doubtScore, needsReview, readingDoubts, REVIEW_SCHEMA } from './_timetableReview.js';
 
 /**
- * Modèles essayés dans l'ordre (repli automatique s'il est saturé). Depuis le 2026-11-22 : Gemini 3 en premier
- * (plus juste ET deux fois plus rapide que 2.5-flash sur le banc lycée, voir thinkingConfigFor).
+ * Modèles essayés dans l'ordre (repli automatique s'il est saturé). Depuis le 2026-12-31 : « gemini-3.5-flash » et
+ * « gemini-2.5-flash » n'existent plus (Google renvoyait déjà leurs demandes à 3.6 et à 3.5-flash-lite) ; le 3.8 est au
+ * même prix que le 3.6. https://aistudio.google.com/docs/deprecations
  */
-export const STRUCTURED_MODELS = ['gemini-3.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash'];
+export const STRUCTURED_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite'];
 /** Dernier recours en texte libre (ancienne consigne) : un seul modèle léger, pour ménager le quota. */
-export const FALLBACK_TEXT_MODELS = ['gemini-flash-lite-latest'];
+export const FALLBACK_TEXT_MODELS = ['gemini-3.5-flash-lite'];
 /**
  * LMD : grilles denses par semaines avec codes d'ECUE presque identiques (1MAN3250 / 2MAN3250 / 3MAN3250).
  * Tests du 2026-11-22 (EDT ENTD 1, 14 créneaux) :
@@ -26,9 +30,9 @@ export const FALLBACK_TEXT_MODELS = ['gemini-flash-lite-latest'];
  *  - gemini-3.5-flash / flash-latest avec l'ancien réglage « thinkingBudget » : 14/14 mais 110 à 165 s
  *    (les modèles Gemini 3 ignorent ce budget et réfléchissent au maximum) ;
  *  - gemini-3.5-flash avec thinkingLevel « low » : 14/14 en 10,7 s et 15,4 s (et 14/14 en 11,8 s en « minimal »).
- * Le modèle Gemini 3 en réflexion « low » passe donc en premier ; 2.5-flash reste le dernier recours.
+ * Le modèle Gemini 3 en réflexion « low » passe donc en premier ; le plus rapide reste le dernier recours.
  */
-export const LMD_MODELS = ['gemini-3.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash'];
+export const LMD_MODELS = STRUCTURED_MODELS;
 /** Au-delà, on n'essaie plus d'autre modèle (l'élève attend). */
 const TOTAL_DEADLINE_MS = 110_000;
 /** LMD : temps total et temps par modèle. Doit rester sous la limite de la fonction (vercel.json : maxDuration 300 s,
@@ -46,7 +50,9 @@ const LMD_MODEL_TIMEOUT_MS = 90_000;
  * D'où « medium » dès que le PDF a plusieurs pages.
  */
 export function thinkingConfigFor(model, { multiPage = false } = {}) {
-  if (!/gemini-3|latest/.test(model)) return { thinkingBudget: 4096 };
+  if (/gemini-[12]/.test(model)) return { thinkingBudget: 4096 };
+  // Le petit modèle de secours ne réfléchit presque pas tout seul : on le lui demande
+  if (/lite/.test(model)) return { thinkingLevel: 'medium' };
   return { thinkingLevel: multiPage ? 'medium' : 'low' };
 }
 
@@ -149,8 +155,15 @@ export function canonicalSubject(subject, label) {
   return clean;
 }
 
+/**
+ * Vraies matières qui commencent par un mot d'évaluation. Essai réel du 2026-12-31 : « Contrôle de gestion » était toujours
+ * jeté par le code comme une interrogation, sans prévenir l'élève.
+ */
+const REAL_SUBJECT = /^(controles? (de |des |d |du )?(gestion|qualite|la qualite|interne|budget\w*|fiscal\w*|commande|procede\w*|processus|non destructifs?|statistiques?|acces)|evaluations? (de |des |d |du )?(l )?(entreprises?|projets?|financiere?s?|environnement\w*|impacts?|politiques?|risques?|actifs?|performances?|economique\w*|investissements?)|examens? cliniques?|compositions? (francaise|musicale|decorative))\b/;
+
 export function isNonCourseLabel(text) {
   const k = strip(stripWeeks(String(text || '')).replace(/\([^)]*\)/g, ' '));
+  if (REAL_SUBJECT.test(k)) return false;
   if (!k || NON_COURSE.test(k)) return true;
   if (/^(devoirs? et cours de rattrapage|conges? de paques|examens? deuxieme partie|lundi de pentecote|fete du travail)\b/.test(k)) return true;
   // « Devoir surveillé toutes disciplines », « DS commun », « Examen blanc » : évaluation sans matière précise
@@ -362,7 +375,7 @@ function cleanClassCells(cells, legend) {
   }
 
   // 1. Tri, doublons exacts, cours identiques collés (écart ≤ 5 min) fusionnés au sein d'une même semaine
-  slots.sort((a, b) => DAYS.indexOf(a.day) - DAYS.indexOf(b.day) || toMin(a.start) - toMin(b.start) || toMin(a.end) - toMin(a.end));
+  slots.sort((a, b) => DAYS.indexOf(a.day) - DAYS.indexOf(b.day) || toMin(a.start) - toMin(b.start) || toMin(a.end) - toMin(b.end));
   const mergedByWeek = [];
   for (const s of slots) {
     const prev = mergedByWeek[mergedByWeek.length - 1];
@@ -427,9 +440,11 @@ function cleanClassCells(cells, legend) {
 
   // Tableau des codes : un code lu deux fois, ou une matière du tableau absente de la grille → lecture douteuse, l'élève vérifie
   const seenCodes = new Map();
+  const doubled = [];
   for (const l of legendItems) {
     const k = strip(l.abbr);
     if (seenCodes.has(k) && strip(seenCodes.get(k)) !== strip(l.meaning)) {
+      doubled.push(String(l.abbr).trim());
       warnings.push(`Le code ${String(l.abbr).trim()} a été lu pour deux matières (« ${seenCodes.get(k)} » et « ${String(l.meaning).trim()} ») : vérifie les matières de ta grille.`);
     }
     seenCodes.set(k, String(l.meaning).trim());
@@ -437,10 +452,11 @@ function cleanClassCells(cells, legend) {
   const foundSubjects = new Set(merged.map((s) => norm(s.subject)));
   const foundCodes = new Set(merged.map((s) => norm(s.code)).filter(Boolean));
   const missing = legendItems.filter((l) => !foundCodes.has(norm(l.abbr)) && !foundSubjects.has(norm(canonicalSubject(String(l.meaning), ''))) && !isNonCourseLabel(l.meaning));
-  if (missing.length && missing.length < legendItems.length) {
+  const absent = missing.length < legendItems.length ? missing.map((l) => String(l.meaning).trim()) : [];
+  if (absent.length) {
     warnings.push(`${missing.map((l) => `« ${String(l.meaning).trim()} »`).join(', ')} ${missing.length > 1 ? 'figurent' : 'figure'} dans le tableau des matières mais pas dans la grille lue : ajoute ${missing.length > 1 ? 'ces cours' : 'ce cours'} si besoin.`);
   }
-  return { slots: merged, warnings };
+  return { slots: merged, warnings, missing: absent, doubled };
 }
 
 /** Réécrit les créneaux d'une classe dans le format texte de Konan (sans polluer le nom de matière avec les numéros de semaines). */
@@ -474,10 +490,10 @@ export function postProcessTimetable(json, format, classHint) {
   const classes = [];
   const warnings = [];
   rawClasses.forEach((c, i) => {
-    const { slots, warnings: w } = cleanClassCells(flattenClassCells(c), json?.legend);
+    const { slots, warnings: w, missing, doubled } = cleanClassCells(flattenClassCells(c), json?.legend);
     if (!slots.length) return;
     const name = String(c?.name || '').trim() || `Classe ${i + 1}`;
-    classes.push({ name, slots, warnings: w, text: serializeSlots(slots, format), slotCount: slots.length, subjectCount: new Set(slots.map((s) => norm(s.subject))).size });
+    classes.push({ index: i, missing, doubled, name, slots, warnings: w, text: serializeSlots(slots, format), slotCount: slots.length, subjectCount: new Set(slots.map((s) => norm(s.subject))).size });
   });
   // Deux « classes » au contenu identique (même grille répétée) : on n'en garde qu'une
   const unique = classes.filter((c, i) => classes.findIndex((d) => d.text === c.text) === i);
@@ -498,6 +514,8 @@ export function postProcessTimetable(json, format, classHint) {
     chosenClass: chosen ? chosen.name : '',
     classes: unique.map((c) => ({ name: c.name, text: c.text, slotCount: c.slotCount, subjectCount: c.subjectCount })),
     warnings,
+    // Pour la deuxième lecture (jamais envoyé à l'appli)
+    review: chosen ? { index: chosen.index, missing: chosen.missing, doubled: chosen.doubled } : null,
   };
 }
 
@@ -517,9 +535,9 @@ function parseJsonLoose(text) {
  * { text, model, classes:[{name,text,slotCount,subjectCount}], chosenClass, warnings }
  * En dernier recours (réponse JSON impossible), revient à l'ancienne lecture en texte libre.
  * onAnswer : appelé à chaque réponse de l'IA (donc payée), même inutilisable.
+ * ai : remplaçable dans les tests.
  */
-export async function extractTimetable({ apiKey, data, mimeType, format, classHint = '', models, onAnswer = () => {} }) {
-  const ai = new GoogleGenAI({ apiKey });
+export async function extractTimetable({ apiKey, data, mimeType, format, classHint = '', models, onAnswer = () => {}, ai = new GoogleGenAI({ apiKey }) }) {
   const startedAt = Date.now();
   const isLmd = format === 'lmd';
   const deadline = isLmd ? LMD_DEADLINE_MS : TOTAL_DEADLINE_MS;
@@ -530,29 +548,65 @@ export async function extractTimetable({ apiKey, data, mimeType, format, classHi
   const modelList = models || (isLmd ? LMD_MODELS : STRUCTURED_MODELS);
   // PDF de plusieurs pages : réflexion « medium » (en « low », une page entière peut être sautée)
   const multiPage = /pdf/i.test(mimeType || '') && pdfPageCount(data) > 1;
+  /** Demande une réponse JSON ; si ce modèle refuse le format imposé (erreur 400), le format est écrit dans la consigne.
+   *  Une erreur 400 qui parle du fichier lui-même (image ou PDF illisible) n'est pas réessayée. */
+  const askJson = async (model, text, schema, thinkingConfig, timeout) => {
+    const run = (imposed) => ai.models.generateContent({
+      model,
+      contents: [{ role: 'user', parts: [{ inlineData: { data, mimeType } }, { text: imposed ? text : `${text}\n\nFormat exact du JSON (schéma) : ${JSON.stringify(schema)}` }] }],
+      config: {
+        responseMimeType: 'application/json',
+        ...(imposed ? { responseJsonSchema: schema } : {}),
+        // Lecture fine des petits caractères (photos floues, cases étroites) et réflexion réglée par modèle
+        mediaResolution: 'MEDIA_RESOLUTION_HIGH',
+        thinkingConfig,
+        httpOptions: { timeout },
+      },
+    });
+    let response;
+    try {
+      response = await run(true);
+    } catch (err) {
+      const message = String(err?.message || err);
+      if (!/\b400\b|INVALID_ARGUMENT/i.test(message) || /image|pdf|document|page/i.test(message)) throw err;
+      response = await run(false);
+    }
+    onAnswer();
+    return parseJsonLoose(response.text);
+  };
+
+  /** Deuxième lecture, seulement en cas de vrai doute ; gardée seulement si elle laisse moins de doutes qu'avant. */
+  const lookAgain = async (json, result, model) => {
+    const cls = json.classes[result.review.index];
+    const about = (r) => ({ format, missing: r.review?.missing, doubled: r.review?.doubled });
+    const doubts = readingDoubts(cls, about(result));
+    if (!needsReview(doubts) || timeLeft() < 35_000) return result;
+    try {
+      const answer = await askJson(model, buildReviewPrompt(cls, doubts), REVIEW_SCHEMA, { thinkingLevel: 'medium' }, Math.min(isLmd ? 80_000 : 50_000, timeLeft() - 5_000));
+      const better = applyCorrections(cls, answer?.corrections);
+      if (!better) return result;
+      const next = { ...json, classes: json.classes.map((c, i) => (i === result.review.index ? better : c)) };
+      const again = postProcessTimetable(next, format, classHint);
+      if (!again.text || again.review?.index !== result.review.index) return result;
+      return doubtScore(readingDoubts(better, about(again))) < doubtScore(doubts) ? again : result;
+    } catch (err) {
+      console.warn(`[extract-timetable] deuxième lecture impossible : ${String(err?.message || err).slice(0, 120)}`);
+      return result; // la première lecture reste valable
+    }
+  };
+
   let skipToLast = false;
   for (const [index, model] of modelList.entries()) {
     if (timeLeft() < 20_000) break;
     // Le modèle précis a dépassé son temps : le suivant, aussi lent, n'aurait pas le temps ; on passe au plus rapide (le dernier)
     if (skipToLast && index < modelList.length - 1) continue;
     try {
-      const response = await ai.models.generateContent({
-        model,
-        contents: [{ role: 'user', parts: [{ inlineData: { data, mimeType } }, { text: prompt }] }],
-        config: {
-          responseMimeType: 'application/json',
-          responseJsonSchema: RESPONSE_SCHEMA,
-          temperature: 0,
-          // Lecture fine des petits caractères (photos floues, cases étroites) et réflexion réglée par modèle
-          mediaResolution: 'MEDIA_RESOLUTION_HIGH',
-          thinkingConfig: thinkingConfigFor(model, { multiPage }),
-          httpOptions: { timeout: modelTimeout() },
-        },
-      });
-      onAnswer();
-      const json = parseJsonLoose(response.text);
-      const result = json && postProcessTimetable(json, format, classHint);
-      if (result && result.text) return { ...result, model };
+      const json = await askJson(model, prompt, RESPONSE_SCHEMA, thinkingConfigFor(model, { multiPage }), modelTimeout());
+      const first = json && postProcessTimetable(json, format, classHint);
+      if (first?.text) {
+        const { review: _internal, ...result } = await lookAgain(json, first, model);
+        return { ...result, model };
+      }
     } catch (err) {
       if (isLmd && /timeout|timed out|abort|deadline/i.test(String(err?.message || err))) skipToLast = true;
       console.warn(`[extract-timetable] ${model} (JSON) indisponible : ${String(err?.message || err).slice(0, 120)}`);

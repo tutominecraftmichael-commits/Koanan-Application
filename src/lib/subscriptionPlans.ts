@@ -227,9 +227,13 @@ export const PRO_OUTSIDE_PROGRAM_NOTICE =
 
 /**
  * KONAN Famille : 4 places KONAN Plus au prix de 2, 15 000 F par mois (fondateur, 2026-12-31 ; 3 élèves peuvent la prendre).
- * PAS en vente : le serveur ne connaît pas cette formule tant que le suivi des parents sur WhatsApp n'existe pas.
  */
 export const FAMILY_PLAN = { monthly: 15_000, seats: 4 } as const;
+/**
+ * PAS en vente tant que le suivi des parents n'existe pas. À passer à true en même temps que FAMILY_ON_SALE
+ * (api/_subscriptionRules.js) : testFamille.mjs vérifie que les deux sont pareils.
+ */
+export const FAMILY_OPEN: boolean = false;
 
 /** « 1 200 » : séparateur des milliers à la française. */
 export function formatFcfa(amount: number): string {

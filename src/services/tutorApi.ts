@@ -3,6 +3,7 @@
  * La clé IA reste sur le serveur ; la limite de messages par jour est tenue par le serveur.
  */
 import { auth } from '../lib/firebase';
+import type { TutorFigureData } from '../features/tutor/figure';
 
 export type TutorStep = 'diagnostic' | 'explication' | 'verification' | 'conclusion';
 
@@ -14,6 +15,8 @@ export interface TutorMessage {
   etape?: TutorStep;
   notion?: string;
   choix?: string[];
+  /** Dessin de KONE sous son message (vérifié par le serveur, tracé par l’appli) */
+  figure?: TutorFigureData;
   /** KONAN Plus : pièce jointe à ce message de l'élève (photo de l'exercice ou question à l'oral) */
   pieceKind?: 'image' | 'audio';
   /** Énoncé lu sur la photo par KONE (renvoyé au serveur ensuite : l'image n'est envoyée qu'une fois) */
@@ -24,6 +27,8 @@ export interface TutorMessage {
   autoText?: boolean;
   /** Question à l'oral pas encore transcrite */
   pending?: boolean;
+  /** « Bonjour », « merci » et la phrase toute prête de KONE (smallTalk.ts) : affichés, jamais envoyés à l'IA */
+  free?: boolean;
 }
 
 /** Pièce jointe envoyée UNE fois avec un message (KONAN Plus). */
@@ -40,6 +45,11 @@ export interface TutorContext {
   prenom?: string;
   /** Dernières erreurs dans les cours : KONAN trouve plus vite ce qui bloque */
   erreurs?: Array<{ matiere?: string; question: string; reponse?: string }>;
+  /** Leçons de l’appli qui parlent de sa question (2 au plus) */
+  cours?: Array<{ matiere: string; chapitre: string; lecon: string; texte: string }>;
+  /** Chapitre en cours dans chaque matière, et prochains devoirs notés */
+  programme?: string[];
+  devoirs?: string[];
   /** Niveau de batterie de KONÉ (0 à 100) pour adapter son humeur côté serveur */
   koneBattery?: number;
   koneBatteryUpdatedAt?: string;
@@ -64,7 +74,7 @@ export interface TutorStatus {
 }
 
 export type TutorError =
-  | 'PAID_PRO_REQUIRED' | 'DAILY_LIMIT' | 'MONTH_LIMIT' | 'TRIES_LIMIT' | 'TUTOR_BUSY' | 'AI_UNAVAILABLE' | 'TUTOR_OFF'
+  | 'PAID_PRO_REQUIRED' | 'DAILY_LIMIT' | 'MONTH_LIMIT' | 'FAMILY_LIMIT' | 'TRIES_LIMIT' | 'TUTOR_BUSY' | 'AI_UNAVAILABLE' | 'TUTOR_OFF'
   | 'UNAUTHORIZED' | 'TOKEN_EXPIRED' | 'EMPTY_MESSAGE' | 'NETWORK' | 'UNKNOWN'
   | 'VOICE_DAILY_LIMIT' | 'VOICE_MONTH_LIMIT' | 'VOICE_UNAVAILABLE'
   | 'PLUS_REQUIRED' | 'PHOTO_DAILY_LIMIT' | 'BAD_PIECE' | 'PIECE_TOO_LARGE'
@@ -138,7 +148,7 @@ async function koneCall(body: Record<string, unknown>): Promise<number | null> {
   }
 }
 
-export type TutorReply = Pick<TutorMessage, 'niveau' | 'etape' | 'notion' | 'choix'> & {
+export type TutorReply = Pick<TutorMessage, 'niveau' | 'etape' | 'notion' | 'choix' | 'figure'> & {
   texte: string;
   /** Énoncé lu sur la photo, ou transcription de la question à l'oral (KONAN Plus) */
   piece?: string;
@@ -153,8 +163,8 @@ export async function sendTutorMessage(
     const { ok, json } = await call({
       action: 'tutor',
       context,
-      messages: messages.slice(-24).map(({ role, text, niveau, etape, notion, pieceKind, pieceText }) => ({
-        role, text, niveau, etape, notion, ...(pieceKind && pieceText ? { pieceKind, pieceText } : {}),
+      messages: messages.filter((m) => !m.free).slice(-24).map(({ role, text, niveau, etape, notion, figure, pieceKind, pieceText }) => ({
+        role, text, niveau, etape, notion, ...(figure ? { figure } : {}), ...(pieceKind && pieceText ? { pieceKind, pieceText } : {}),
       })),
       ...(piece ? { piece } : {}),
     });

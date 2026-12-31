@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import {
   CalendarCheck, Camera, Check, ClipboardCheck, FileText, HeartHandshake, MessageCircle, Mic, ShieldCheck, Target, TrendingUp, Users, X,
 } from 'lucide-react';
-import { DISPLAY_PLANS, FAMILY_PLAN, PAYMENTS_OPEN, PLUS_VISIBLE, SEMESTER_MONTHS, formatFcfa } from '../../lib/subscriptionPlans';
+import { DISPLAY_PLANS, FAMILY_OPEN, FAMILY_PLAN, PAYMENTS_OPEN, PLUS_VISIBLE, SEMESTER_MONTHS, formatFcfa } from '../../lib/subscriptionPlans';
 
 /**
  * Page « Abonnements » (refaite le 2026-12-28, fondateur : « je n'aime pas, c'est pas bien fait »).
@@ -10,7 +10,7 @@ import { DISPLAY_PLANS, FAMILY_PLAN, PAYMENTS_OPEN, PLUS_VISIBLE, SEMESTER_MONTH
  * touche une formule, ses avantages s'affichent dessous, et UN seul bouton reste en bas.
  *
  * - Prix : tous viennent de lib/subscriptionPlans (Pro et Plus : les mêmes que le serveur).
- * - KONAN Famille reste « Bientôt » : rien n'est vendu tant que le suivi des parents sur WhatsApp n'existe pas.
+ * - KONAN Famille reste « Bientôt » (FAMILY_OPEN) : rien n'est vendu tant que le suivi des parents n'existe pas.
  * - Aucune mention « la plus populaire » : on n'a pas de chiffre qui le prouve.
  */
 
@@ -33,6 +33,12 @@ interface Props {
   onChoosePro: (period: 'mois' | 'semestre') => void;
   /** Payer (ou prolonger) KONAN Plus pour la durée choisie */
   onChoosePlus: (period: 'mois' | 'semestre') => void;
+  /** Payer KONAN Famille */
+  onChooseFamily: () => void;
+  /** Place en Famille : { active, owner } */
+  family?: { active: boolean; owner: boolean };
+  /** Ouvre « Ma famille » (ou la page pour taper un code) */
+  onOpenFamily: () => void;
 }
 
 type PlanKey = 'pro' | 'plus' | 'famille';
@@ -63,7 +69,7 @@ const LOOK: Record<PlanKey, {
     button: '#C2410C', shadow: '#7C2D12', text: 'text-orange-700 dark:text-orange-300',
   },
   famille: {
-    name: 'Famille', pitch: `KONAN Plus pour ${FAMILY_PLAN.seats} élèves`, intro: 'Tout Plus pour chacun, et :',
+    name: 'Famille', pitch: `KONAN Plus pour ${FAMILY_PLAN.seats} élèves`, intro: 'Toutes les fonctions de Plus pour chacun, et :',
     tile: 'border-emerald-600 bg-emerald-50 dark:border-emerald-400 dark:bg-emerald-500/15',
     dot: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300',
     button: '#047857', shadow: '#064E3B', text: 'text-emerald-700 dark:text-emerald-300',
@@ -87,12 +93,13 @@ const FEATURES: Record<PlanKey, Array<{ icon: React.ElementType; title: string; 
   ],
   famille: [
     { icon: Users, title: `${FAMILY_PLAN.seats} comptes séparés`, detail: 'Pour des frères et sœurs, ou un groupe de camarades.' },
+    { icon: ClipboardCheck, title: 'Chaque mois, à partager entre vous', detail: '20 sujets corrigés, 20 devoirs en photo, 600 messages à KONE et 120 réponses à voix haute.' },
     { icon: HeartHandshake, title: 'Les parents suivent sur WhatsApp', detail: 'Les notes et la régularité de chaque élève.' },
     { icon: ShieldCheck, title: 'Avec l’accord des parents', detail: 'Rien n’est envoyé sans leur autorisation.' },
   ],
 };
 
-export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, grace = false, canRenew = true, proAvailable = true, unavailableText, noticeText, onClose, onChoosePro, onChoosePlus }) => {
+export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, grace = false, canRenew = true, proAvailable = true, unavailableText, noticeText, onClose, onChoosePro, onChoosePlus, onChooseFamily, family, onOpenFamily }) => {
   const isPro = currentTier === 'pro';
   const isPlus = currentTier === 'plus';
   const [billing, setBilling] = useState<Billing>('monthly');
@@ -104,7 +111,8 @@ export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, 
 
   const priceOf = (k: PlanKey) => (k === 'famille' ? FAMILY_PLAN.monthly : (k === 'pro' ? PRO : PLUS).prices[billing]);
   const perOf = (k: PlanKey) => (k === 'famille' || !semester ? 'par mois' : 'pour 6 mois');
-  const mine = (k: PlanKey) => (k === 'pro' && isPro) || (k === 'plus' && isPlus);
+  const inFamily = Boolean(family?.active);
+  const mine = (k: PlanKey) => (k === 'famille' ? inFamily : !inFamily && ((k === 'pro' && isPro) || (k === 'plus' && isPlus)));
 
   // Phrase sous le nom de la formule (seulement quand elle apprend quelque chose)
   const priceNote = picked === 'famille'
@@ -115,7 +123,10 @@ export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, 
   let action: (() => void) | null = null;
   let label = '';
   let closed = '';
-  if (picked === 'famille') closed = 'Bientôt disponible';
+  if (picked === 'famille' && family) { action = onOpenFamily; label = 'Voir ma famille'; }
+  else if (picked === 'famille' && FAMILY_OPEN) { action = onChooseFamily; label = 'Choisir Famille'; }
+  else if (picked === 'famille') closed = 'Bientôt disponible';
+  else if (inFamily) closed = 'Déjà compris dans ta famille';
   else if (picked === 'pro' && isPlus) closed = 'Déjà compris dans ton KONAN Plus';
   else if (mine(picked) && !canRenew) closed = 'C’est ta formule';
   else if (picked === 'pro' && !proAvailable) closed = 'Pas encore disponible pour toi';
@@ -165,7 +176,7 @@ export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, 
                       {formatFcfa(priceOf(k))}<span className="text-[13px]"> F</span>
                     </span>
                     <span className="mt-1 text-[11.5px] font-semibold leading-tight text-slate-600 dark:text-slate-300">{perOf(k)}</span>
-                    {(mine(k) || k === 'famille') && (
+                    {(mine(k) || (k === 'famille' && !FAMILY_OPEN)) && (
                       <span className={`absolute -top-[11px] left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full px-2 text-[11.5px] font-bold leading-[20px] ${mine(k) ? 'bg-blue-600 text-white' : 'bg-slate-200 text-slate-800 dark:bg-slate-600 dark:text-white'}`}>
                         {mine(k) ? 'Ta formule' : 'Bientôt'}
                       </span>
@@ -183,7 +194,7 @@ export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, 
                 <ShieldCheck className="mt-px h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" />
                 <span>
                   <b>KONAN {isPlus ? 'Plus' : 'Pro'} jusqu’au {dateFr(endsAt)}.</b>{' '}
-                  {grace ? 'Offert pendant le lancement : si tu t’abonnes, ça commence à la fin de l’offre.'
+                  {inFamily ? 'C’est ta famille qui te le donne.' : grace ? 'Offert pendant le lancement : si tu t’abonnes, ça commence à la fin de l’offre.'
                     : provisional ? 'Ton paiement est en cours de vérification.'
                     : 'Si tu prolonges, tes jours restants sont gardés.'}
                 </span>
@@ -220,13 +231,15 @@ export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, 
           {action && picked === 'plus' && isPro && <p className="m-0 mb-2.5 rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-[12.5px] font-semibold leading-snug text-amber-900 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200">Plus remplace ton Pro tout de suite : tes jours de Pro restants sont perdus.</p>}
           {action ? (
             <button type="button" onClick={action} className="k-btn flat:!min-h-[44px]" style={{ background: look.button, boxShadow: `0 4px 0 ${look.shadow}` }}>
-              {label}{PAYMENTS_OPEN ? ` · ${formatFcfa(priceOf(picked))} F` : ''}
+              {label}{PAYMENTS_OPEN && !(picked === 'famille' && family) ? ` · ${formatFcfa(priceOf(picked))} F` : ''}
             </button>
           ) : (
             <p className="m-0 flex min-h-[50px] items-center justify-center rounded-2xl bg-slate-100 px-3 text-center text-[15px] font-bold text-slate-600 dark:bg-white/[0.07] dark:text-slate-300 flat:min-h-[42px]">{closed}</p>
           )}
           <p className="m-0 mt-2.5 text-center text-[12px] leading-snug text-slate-600 dark:text-slate-400">
-            {picked === 'famille' ? 'Le suivi des parents est en préparation : tu n’as rien à payer.'
+            {picked === 'famille' && !FAMILY_OPEN && !family ? 'Le suivi des parents est en préparation : tu n’as rien à payer.'
+              : picked === 'famille' && !family ? <button type="button" onClick={onOpenFamily} className="min-h-11 cursor-pointer text-[14px] font-bold text-blue-700 dark:text-blue-300">J’ai reçu un code de famille</button>
+              : inFamily ? 'Tu n’as rien à payer.'
               : !action && picked === 'pro' && !proAvailable && !isPlus ? (unavailableText || 'Les cours de ta classe arrivent : tu n’as rien à payer.')
               : PAYMENTS_OPEN ? 'Wave, Orange Money, MTN, Moov ou Djamo'
               : 'KONAN Pro est offert pendant le lancement.'}

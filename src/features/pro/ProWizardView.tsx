@@ -73,7 +73,7 @@ export interface ProWizardViewProps {
   state: AppState;
   onUpdateState: (nextState: AppState) => void;
   onNavigate: (view: ActiveAppView) => void;
-  showToast: (message: string) => void;
+  showToast: (message: string, tone?: import('../../lib/notice').NoticeTone) => void;
 }
 
 /**
@@ -245,7 +245,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
     soundFX.playCheckmarkPop();
     if (selectedCombinedPacings.includes(pacingId)) {
       if (selectedCombinedPacings.length === 1) {
-        showToast('Vous devez conserver au moins 1 méthode active.');
+        showToast('Garde au moins 1 méthode active.', 'info');
         return;
       }
       const updated = selectedCombinedPacings.filter(p => p !== pacingId);
@@ -255,7 +255,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
       }
     } else {
       if (selectedCombinedPacings.length >= 3) {
-        showToast('Konan Pro vous permet de combiner jusqu’à 3 méthodes simultanément.');
+        showToast('Tu peux combiner jusqu’à 3 méthodes.', 'info');
         return;
       }
       const updated = [...selectedCombinedPacings, pacingId];
@@ -267,7 +267,6 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
   };
 
   const handleApplyAiRecommendation = () => {
-    soundFX.playCheckmarkPop();
     const primary = aiRecommendation.primaryId;
     const targetPacings = aiRecommendation.recommendedIds && aiRecommendation.recommendedIds.length > 0
       ? aiRecommendation.recommendedIds
@@ -297,7 +296,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
 
   const handleDeleteSubject = (id: string) => {
     if (subjectsList.length <= 1) {
-      showToast('Conservez au moins 1 matière dans votre programme.');
+      showToast('Garde au moins 1 matière dans ton programme.', 'info');
       return;
     }
     soundFX.playCheckmarkPop();
@@ -345,8 +344,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
     });
     setNewSubjectName('');
     setIsAddingSubject(false);
-    soundFX.playCheckmarkPop();
-    showToast(`Matière "${newSub.name}" ajoutée.`);
+    showToast(`Matière ajoutée : ${newSub.name}.`);
   };
 
   // Déclenchement de la réorganisation algorithmique en Étape 3
@@ -392,8 +390,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
     setReorganizedSessions(newSessions);
     setIsOptimizing(false);
     // REMPLACEMENT EXPLICITE : Pas d'applaudissements / fanfare, pop discret
-    soundFX.playCheckmarkPop();
-    showToast(`⚡ Emploi du temps réorganisé avec succès (${newSessions.length} séances planifiées) !`);
+    showToast(`Emploi du temps réorganisé : ${newSessions.length} séances prévues.`);
   };
 
   const activeTier = state.planTier === 'plus' ? 'plus' : 'pro';
@@ -464,8 +461,7 @@ export const ProWizardView: React.FC<ProWizardViewProps> = ({
 
     onUpdateState(nextState);
     // REMPLACEMENT EXPLICITE : Pas d'applaudissements / fanfare
-    soundFX.playCheckmarkPop();
-    showToast(`🚀 Configuration KONAN ${activeTier.toUpperCase()} enregistrée avec succès !`);
+    showToast('Ton planning est enregistré.');
     onNavigate('dashboard');
   };
 

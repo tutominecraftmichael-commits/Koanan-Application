@@ -3,12 +3,13 @@ import { raceSfx, unlockRaceAudio } from '../../lib/sound/raceSounds';
 import { formatKonanCoins, type HolidayView } from './eventConfig';
 import { CoinBurst, CoinIcon, GiftBox } from './HolidayDecor';
 import { holidayErrorText, type HolidayApi } from './eventState';
+import type { NoticeTone } from '../../lib/notice';
 
 /**
  * Cadeau du jour (J1 → J7) : un paquet à ouvrir par jour calendaire, montants croissants, jamais de pénalité
  * si un jour est manqué ; après le 7e, le cycle recommence.
  */
-export const HolidayLoginRewards: React.FC<{ view: HolidayView; api: HolidayApi; onToast?: (m: string) => void }> = ({ view, api, onToast }) => {
+export const HolidayLoginRewards: React.FC<{ view: HolidayView; api: HolidayApi; onToast?: (m: string, tone?: NoticeTone) => void }> = ({ view, api, onToast }) => {
   const [opening, setOpening] = useState(false);
   const [burst, setBurst] = useState<number | null>(null);
   const { count, claimedToday, rewards } = view.login;
@@ -27,7 +28,7 @@ export const HolidayLoginRewards: React.FC<{ view: HolidayView; api: HolidayApi;
       setBurst(r.coinsAwarded);
       setTimeout(() => setBurst(null), 1500);
     } else if (!r.ok) {
-      onToast?.(holidayErrorText(r.error || ''));
+      onToast?.(holidayErrorText(r.error || ''), 'info');
     }
     setTimeout(() => setOpening(false), 700);
   };

@@ -11,6 +11,7 @@ import {
 import { ProfileBackdrop, ProfileTitleBadge } from './ProfileCosmetics';
 import { CoinIcon, HeartIcon } from './HolidayDecor';
 import { formatClock, holidayErrorText, remainingMs, type HolidayApi } from './eventState';
+import type { NoticeTone } from '../../lib/notice';
 
 const CONSUMABLES: HolidayShopItemId[] = ['heart_1', 'heart_full', 'second_chance', 'quest_boost'];
 const ALL_COSMETIC_IDS: ProfileCosmeticId[] = [...ALL_FRAMES, ...ALL_TITLES, ...ALL_BACKGROUNDS];
@@ -28,7 +29,7 @@ const ItemIcon: React.FC<{ id: HolidayShopItemId }> = ({ id }) => {
  * Fêtes » ; les autres s'achètent.
  */
 export const HolidayShopPanel: React.FC<{
-  view: HolidayView; api: HolidayApi; now: number; studentName: string; photoSrc?: string; onToast?: (m: string) => void;
+  view: HolidayView; api: HolidayApi; now: number; studentName: string; photoSrc?: string; onToast?: (m: string, tone?: NoticeTone) => void;
   /** Après l'événement : seulement les cadres, titres et fonds gagnés, à porter ou retirer. */
   framesOnly?: boolean;
   /**
@@ -49,9 +50,9 @@ export const HolidayShopPanel: React.FC<{
     setBusy(null);
     if (r.ok) {
       raceSfx.coin();
-      onToast?.(id.startsWith('frame_') ? 'Cadre acheté et porté sur ton profil !' : id.startsWith('title_') ? 'Titre acheté et affiché sous ton nom !' : id.startsWith('bg_') ? 'Fond acheté et posé sur ton profil !' : 'Achat effectué !');
+      onToast?.(id.startsWith('frame_') ? 'Cadre acheté et porté sur ton profil !' : id.startsWith('title_') ? 'Titre acheté et affiché sous ton nom !' : id.startsWith('bg_') ? 'Fond acheté et posé sur ton profil !' : 'Achat effectué !', 'done');
     }
-    else onToast?.(holidayErrorText(r.error || ''));
+    else onToast?.(holidayErrorText(r.error || ''), 'info');
   };
 
   const what = (slot: CosmeticSlot) => (slot === 'equipped' ? 'Cadre' : slot === 'title' ? 'Titre' : 'Fond');
@@ -60,8 +61,8 @@ export const HolidayShopPanel: React.FC<{
     setBusy(id || 'none');
     const r = await api.equipCosmetic(slot, id);
     setBusy(null);
-    if (r.ok) { raceSfx.tap(); onToast?.(id ? `${what(slot)} porté sur ton profil.` : `${what(slot)} retiré.`); }
-    else onToast?.(holidayErrorText(r.error || ''));
+    if (r.ok) { onToast?.(id ? `${what(slot)} porté sur ton profil.` : `${what(slot)} retiré.`); }
+    else onToast?.(holidayErrorText(r.error || ''), 'info');
   };
 
   const nameOf = (id: ProfileCosmeticId, slot: CosmeticSlot) =>

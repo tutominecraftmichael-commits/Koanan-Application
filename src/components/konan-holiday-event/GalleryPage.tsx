@@ -8,13 +8,14 @@ import React, { useEffect } from 'react';
 import { ArrowLeft, Images } from 'lucide-react';
 import { HolidayShopPanel } from './HolidayShopPanel';
 import type { HolidayApi } from './eventState';
+import type { NoticeTone } from '../../lib/notice';
 
 export const GalleryPage: React.FC<{
   api: HolidayApi;
   studentName: string;
   photoSrc?: string;
   onClose: () => void;
-  onToast?: (m: string) => void;
+  onToast?: (m: string, tone?: NoticeTone) => void;
 }> = ({ api, studentName, photoSrc, onClose, onToast }) => {
   useEffect(() => { void api.refresh(); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, []);
   const view = api.view;

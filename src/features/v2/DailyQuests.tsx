@@ -15,6 +15,7 @@ import {
   QUEST_EVENT,
   questProgress,
   readQuestsSeen,
+  savedDailyQuests,
   targetClassDay,
   tomorrowPlanMode,
   type QuestProgress,
@@ -231,6 +232,8 @@ export const DailyQuestsCard: React.FC<TimetableProps & {
   // Fondateur 2026-12-26 : plus de barre « Travail ce soir X / Y min » ni d'entraînement imposé quand les leçons sont faites
   const tomorrow = tomorrowPlanMode();
   const started = quests.some((q) => q.done > 0);
+  // Programme raccourci ce soir : on dit pourquoi, tant qu'il reste quelque chose à faire
+  const shortened = done < quests.length ? savedDailyQuests(props.userId)?.shortened : undefined;
   return (
     <section className="k-card px-5 pt-4 pb-3" aria-label={tomorrow ? tomorrowTitle() : 'Programme du jour'}>
       {tomorrow ? (
@@ -243,6 +246,11 @@ export const DailyQuestsCard: React.FC<TimetableProps & {
           <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">Programme du jour</h2>
           <span className="text-[12.5px] font-semibold tabular-nums text-slate-600 dark:text-slate-400">{done} / {quests.length} fait{done > 1 ? 's' : ''}</span>
         </div>
+      )}
+      {shortened && (
+        <p className="mt-2 text-[13px] font-semibold leading-snug text-blue-700 dark:text-blue-300">
+          {shortened === 'fatigue' ? 'Grosse journée : programme raccourci ce soir.' : 'Il est tard : programme raccourci, puis au lit.'}
+        </p>
       )}
       <ul className="divide-y divide-slate-100 dark:divide-slate-800">
         {quests.map((q) => <QuestRow key={q.id} quest={q} onOpen={tomorrow ? props.onOpenQuest : q.homework ? openHomework : undefined} showReason={tomorrow && Boolean(props.onOpenQuest)} />)}

@@ -11,10 +11,14 @@ import { KonanPlush, type PlushMood } from '../../components/common/KonanPlush';
 import { MathRenderer } from '../../components/common/MathRenderer';
 import { prepareExercisePhoto, sendTutorMessage, speakTutor, splitForVoice, type TutorContext, type TutorError, type TutorMessage, type TutorPiece } from '../../services/tutorApi';
 import { getReviewMap } from '../../lib/curriculum/reviewMemory';
-import { STEM_SUBJECTS } from '../../lib/curriculum/types';
+import { STEM_SUBJECTS, type CurriculumGradeLevel } from '../../lib/curriculum/types';
 import { getStudentCountry } from '../../lib/curriculum/subjectVisibility';
 import { isOnline, useOnlineStatus } from '../../lib/useOnlineStatus';
 import { claimHolidayMusic, releaseHolidayMusic } from '../../lib/sound/raceSounds';
+import { TutorFigure } from './TutorFigure';
+import { findLessons, type FoundLesson } from './findLesson';
+import { prepareKnowledge, type TutorKnowledge } from './knowledge';
+import { smallTalkReply } from './smallTalk';
 
 /** KONE réfléchit sur le serveur : sans Internet, il ne peut pas répondre (les cours, eux, restent disponibles). */
 const OFFLINE_TEXT = 'Pas d’Internet : KONE a besoin d’une connexion pour te répondre. Ton message n’a pas été envoyé. Tes cours déjà ouverts restent disponibles hors ligne.';
@@ -30,6 +34,7 @@ const ERRORS: Record<TutorError, string> = {
   PAID_PRO_REQUIRED: 'Le mode « Je ne comprends pas » est réservé aux abonnés KONAN Pro.',
   DAILY_LIMIT: 'Tu as utilisé tous tes messages d’aujourd’hui. KONE t’attend demain pour continuer !',
   MONTH_LIMIT: 'Tu as utilisé tous tes messages de ce mois-ci. KONE revient le 1er du mois prochain !',
+  FAMILY_LIMIT: 'Ta famille a utilisé tous ses messages de ce mois-ci. KONE revient le 1er du mois prochain !',
   TRIES_LIMIT: 'KONE n’a pas réussi à te répondre plusieurs fois aujourd’hui. Il t’attend demain.',
   TUTOR_BUSY: 'KONE a beaucoup d’élèves en ce moment. Réessaie dans quelques minutes.',
   AI_UNAVAILABLE: 'KONE n’a pas pu répondre. Réessaie dans un moment.',
@@ -89,9 +94,12 @@ function writeStored(uid: string, s: Stored | null) {
 
 const newId = () => `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`;
 
+/** « ? », « ! », « : » restent collés au mot d'avant (jamais seuls sur une ligne). Les formules $…$ ne bougent pas. */
+const glue = (text: string) => text.split('$').map((part, i) => (i % 2 ? part : part.replace(/ ([?!:;»])/g, '\u00A0$1').replace(/« /g, '«\u00A0'))).join('$');
+
 /** Texte de KONE : paragraphes, listes « - », gras ** et formules $…$. */
 const RichText: React.FC<{ text: string }> = ({ text }) => {
-  const blocks = useMemo(() => text.split(/\n{2,}/).map((b) => b.split('\n')), [text]);
+  const blocks = useMemo(() => glue(text).split(/\n{2,}/).map((b) => b.split('\n')), [text]);
   return (
     <div className="space-y-2">
       {blocks.map((lines, i) => {
@@ -142,6 +150,8 @@ const Gauge: React.FC<{ niveau: number; notion?: string }> = ({ niveau, notion }
 export interface TutorChatProps {
   uid: string;
   classe: string;
+  /** Classe des cours de l'appli : KONE y retrouve la leçon dont parle l'élève. */
+  grade?: CurriculumGradeLevel | null;
   /** Prénom de l'élève : KONE l'appelle par son prénom */
   prenom?: string;
   /** Leçon d'où vient l'élève (cours guidé) : la discussion repart sur cette notion. */
@@ -174,13 +184,14 @@ const VOICE_KEY = 'konan_tutor_voice';
  * Dernières erreurs de l'élève : cours guidés (mémoire de révision du téléphone) et devoirs corrigés
  * (clé « konan_devoir_errors_<uid> », écrite par ExamSujetView). KONE s'en sert pour trouver ce qui bloque.
  */
-function recentMistakes(uid: string): TutorContext['erreurs'] {
-  type M = { matiere: string; question: string; reponse?: string; at: number };
+function recentMistakes(uid: string, lesson?: FoundLesson): TutorContext['erreurs'] {
+  /** near : 2 = même mini-leçon que sa question, 1 = même matière */
+  type M = { matiere: string; question: string; reponse?: string; at: number; near?: number };
   const list: M[] = [];
   try {
     for (const e of Object.values(getReviewMap(uid))) {
       if (e.lastResult !== 'ko' || !e.prompt) continue;
-      list.push({ matiere: STEM_SUBJECTS[e.subject]?.name || '', question: String(e.prompt).slice(0, 220), reponse: e.wrongAnswer ? String(e.wrongAnswer).slice(0, 120) : undefined, at: Number(e.wrongAt || e.updatedAt || 0) });
+      list.push({ matiere: STEM_SUBJECTS[e.subject]?.name || '', question: String(e.prompt).slice(0, 220), reponse: e.wrongAnswer ? String(e.wrongAnswer).slice(0, 120) : undefined, at: Number(e.wrongAt || e.updatedAt || 0), near: !lesson ? 0 : e.pointId === lesson.pointId ? 2 : e.subject === lesson.subjectId ? 1 : 0 });
     }
   } catch { /* mémoire des cours indisponible */ }
   try {
@@ -192,11 +203,21 @@ function recentMistakes(uid: string): TutorContext['erreurs'] {
       }
     }
   } catch { /* erreurs des devoirs indisponibles */ }
-  return list.sort((a, b) => b.at - a.at).slice(0, 5).map(({ matiere, question, reponse }) => ({ matiere, question, reponse }));
+  return list.sort((a, b) => (b.near || 0) - (a.near || 0) || b.at - a.at).slice(0, 5).map(({ matiere, question, reponse }) => ({ matiere, question, reponse }));
+}
+
+/** Leçons qui parlent de sa question : son dernier message d'abord, sinon le sujet de la discussion. */
+function lessonsAbout(known: TutorKnowledge, messages: TutorMessage[], context: TutorContext): FoundLesson[] {
+  if (!known.index) return [];
+  const mine = messages.filter((m) => m.role === 'eleve' && !m.free).map((m) => `${m.autoText ? '' : m.text} ${m.pieceText || ''}`);
+  const notion = [...messages].reverse().find((m) => m.role === 'konan' && m.notion)?.notion || '';
+  const from = { matiere: context.matiere, skipTitle: context.notion };
+  const now = findLessons(known.index, mine[mine.length - 1] || '', from);
+  return now.length ? now : findLessons(known.index, [notion, ...mine.slice(-3, -1)].join(' '), from);
 }
 
 export const TutorChat: React.FC<TutorChatProps> = ({
-  uid, classe, prenom, context, paid, remaining, limit, monthRemaining = null, voiceRemaining = null, voiceMonthRemaining = null, goalLabel,
+  uid, classe, grade = null, prenom, context, paid, remaining, limit, monthRemaining = null, voiceRemaining = null, voiceMonthRemaining = null, goalLabel,
   plus = false, photoRemaining = null, onPhotoRemainingChange, onRemainingChange, onVoiceRemainingChange,
   candleLevel = 0, onSubscribe, onClose,
 }) => {
@@ -223,6 +244,11 @@ export const TutorChat: React.FC<TutorChatProps> = ({
   useEffect(() => () => clearTimeout(flashTimer.current), []);
   const endRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
+  const lastAnswerRef = useRef<HTMLDivElement>(null);
+
+  // Cours de la classe, chapitre en cours et devoirs : préparés dès l'ouverture, prêts pour le premier message
+  const knowledge = useRef<Promise<TutorKnowledge | null>>(Promise.resolve(null));
+  useEffect(() => { if (paid) knowledge.current = prepareKnowledge(uid, grade).catch(() => null); }, [uid, grade, paid]);
 
   // ---------- KONAN Plus : photo de l'exercice (prête à partir avec le prochain message) ----------
   const [pendingPhoto, setPendingPhoto] = useState<{ piece: TutorPiece; thumb: string } | null>(null);
@@ -393,7 +419,12 @@ export const TutorChat: React.FC<TutorChatProps> = ({
   };
 
   useEffect(() => { writeStored(uid, state.messages.length ? state : null); }, [uid, state]);
-  useEffect(() => { endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' }); }, [state.messages.length, sending]);
+  // Réponse de KONE : on montre son DÉBUT (avec un dessin, elle peut dépasser l'écran) ; sinon, le bas de la discussion
+  const lastRole = state.messages[state.messages.length - 1]?.role;
+  useEffect(() => {
+    if (lastRole === 'konan' && !sending) lastAnswerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    else endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
+  }, [state.messages.length, sending, lastRole]);
   // Échap ferme ; on bloque le défilement de la page derrière
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
@@ -408,7 +439,8 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     return () => releaseHolidayMusic('kone');
   }, []);
 
-  const lastKonan = [...state.messages].reverse().find((m) => m.role === 'konan');
+  const lastKonan = [...state.messages].reverse().find((m) => m.role === 'konan' && !m.free);
+  const started = state.messages.some((m) => !m.free);
   const niveau = lastKonan?.niveau ?? 0;
   const notion = lastKonan?.notion || state.context.notion;
   const outOfMessages = remaining !== null && remaining <= 0;
@@ -426,6 +458,15 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     if ((!typed && !piece) || !canWrite) return;
     // Hors ligne : on ne fait pas semblant d'envoyer, le message reste dans la zone de saisie
     if (!isOnline()) { setError(OFFLINE_TEXT); return; }
+    // « Bonjour », « merci » : KONE répond tout de suite, sans IA et sans compter de message
+    const hello = piece ? null : smallTalkReply(typed, { prenom, matiere: state.context.matiere, notion: state.context.notion, last: lastKonan });
+    if (hello) {
+      stopVoice();
+      setState((s) => ({ ...s, messages: [...s.messages, { id: newId(), role: 'eleve', text: typed, free: true }, { id: newId(), role: 'konan', text: hello, free: true }], updatedAt: Date.now() }));
+      setInput('');
+      setError(null);
+      return;
+    }
     unlockAudio();
     stopVoice();
     const isAudio = piece?.kind === 'audio';
@@ -443,13 +484,18 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     setPendingPhoto(null);
     setError(null);
     setSending(true);
-    // « KONE se souvient » : prénom, pays, batterie d'humeur et dernières erreurs accompagnent chaque message
+    // « KONE se souvient » : prénom, pays, humeur, leçon retrouvée, devoirs et dernières erreurs accompagnent chaque message
+    const known = await Promise.race([knowledge.current, new Promise<null>((r) => setTimeout(() => r(null), 1500))]);
+    const lessons = known?.index ? lessonsAbout(known, messages, state.context) : [];
     const res = await sendTutorMessage(messages, {
       ...state.context,
       classe,
       prenom,
       country: getStudentCountry() || undefined,
-      erreurs: recentMistakes(uid),
+      cours: lessons.map(({ matiere, chapitre, lecon, texte }) => ({ matiere, chapitre, lecon, texte })),
+      programme: known?.programme,
+      devoirs: known?.devoirs,
+      erreurs: recentMistakes(uid, lessons[0]),
       koneBattery: batteryPct,
     }, piece);
     if (typeof res.photoRemaining === 'number') onPhotoRemainingChange?.(res.photoRemaining);
@@ -477,7 +523,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
         })),
       }));
     }
-    const { texte, niveau: lvl, etape, notion: n, choix } = res.reply;
+    const { texte, niveau: lvl, etape, notion: n, choix, figure } = res.reply;
     const before = niveau;
     const next: PlushMood | null = etape === 'conclusion' || (lvl === 3 && before < 3) ? 'celebrate'
       : (lvl ?? 0) > before ? 'happy'
@@ -488,7 +534,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
       clearTimeout(flashTimer.current);
       flashTimer.current = setTimeout(() => setFlash(null), next === 'celebrate' ? 2800 : 2000);
     }
-    const answer: TutorMessage = { id: newId(), role: 'konan', text: texte, niveau: lvl, etape, notion: n, choix };
+    const answer: TutorMessage = { id: newId(), role: 'konan', text: texte, niveau: lvl, etape, notion: n, choix, ...(figure ? { figure } : {}) };
     const show = () => {
       setSending(false);
       setState((s) => ({ ...s, messages: [...s.messages, answer], updatedAt: Date.now() }));
@@ -622,7 +668,8 @@ export const TutorChat: React.FC<TutorChatProps> = ({
             <KonanPlush variant="bust" size={54} mood={mood} battery={batteryPct} talkLevel={talkLevel} />
             <div className="flex-1 min-w-0">
               <p className="text-[15px] font-black text-slate-900 dark:text-white leading-tight">KONÉ</p>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
+              {/* Petit téléphone : une fois la discussion lancée, la place va aux messages */}
+              <p className={`text-xs text-slate-600 dark:text-slate-400 mt-0.5 ${state.messages.length ? 'max-[379px]:hidden' : ''}`}>
                 {candleLit
                   ? 'KONÉ t’explique jusqu’à ce que tu comprennes'
                   : 'KONÉ boude un peu : une mini-leçon rallume ta bougie'}
@@ -654,7 +701,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
               <X className="w-5 h-5" />
             </button>
           </div>
-          {paid && state.messages.length > 0 && <Gauge niveau={niveau} notion={notion} />}
+          {paid && started && <Gauge niveau={niveau} notion={notion} />}
         </div>
 
         {/* Discussion */}
@@ -687,7 +734,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
             </div>
           )}
 
-          {state.messages.map((m) => (
+          {state.messages.map((m, i) => (
             m.role === 'eleve' ? (
               <div key={m.id} className="flex justify-end">
                 <div className="max-w-[85%] px-4 py-2.5 rounded-2xl rounded-br-md bg-blue-600 text-white text-sm leading-relaxed whitespace-pre-wrap break-words space-y-1.5">
@@ -705,7 +752,8 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                 </div>
               </div>
             ) : (
-              <div key={m.id} className="flex items-end gap-2">
+              <div key={m.id} ref={i === state.messages.length - 1 ? lastAnswerRef : undefined} className="scroll-mt-3 space-y-2">
+              <div className="flex items-end gap-2">
                 <img
                 src={faceSrc}
                 alt=""
@@ -716,7 +764,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                   m.etape === 'conclusion' ? 'bg-emerald-50 dark:bg-emerald-500/10 border border-emerald-200 dark:border-emerald-500/30' : 'bg-slate-100 dark:bg-slate-800/80'
                 } ${speakingId === m.id ? 'ring-2 ring-blue-400/70' : ''}`}>
                   <RichText text={m.text} />
-                  {paid && (
+                  {paid && !m.free && (
                     <button
                       type="button"
                       onClick={() => void speak(m)}
@@ -731,6 +779,9 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                     </button>
                   )}
                 </div>
+              </div>
+              {/* Le dessin prend toute la largeur : lisible sur un petit téléphone */}
+              {m.figure && <div className="sm:max-w-[480px] sm:pl-9"><TutorFigure figure={m.figure} /></div>}
               </div>
             )
           ))}
@@ -774,7 +825,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
             </div>
           ) : (
             <>
-              {state.messages.length === 0 && !sending && !pendingPhoto && !recording && (
+              {!started && !sending && !pendingPhoto && !recording && (
                 <div className="flex flex-wrap gap-2">
                   {starters.map((s) => (
                     <button key={s} type="button" onClick={() => send(s)} disabled={!canWrite} className="px-3 py-2 rounded-full border-2 border-blue-200 dark:border-blue-400/40 text-blue-800 dark:text-blue-200 text-xs font-bold hover:bg-blue-50 dark:hover:bg-blue-400/10 disabled:opacity-50 cursor-pointer text-left">

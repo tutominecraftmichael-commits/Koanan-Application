@@ -2310,8 +2310,6 @@ html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:
 /* Barre du bas (bouton principal) qui monte apres le contenu ; bulle de KONAN */
 @keyframes kb-dock-in { from { opacity: 0; transform: translate3d(0, 100%, 0); } to { opacity: 1; transform: none; } }
 .kb-dock { animation: kb-dock-in 420ms cubic-bezier(0.22, 1, 0.36, 1) 260ms backwards; }
-@keyframes kb-toast-in { 0% { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.92); } 70% { opacity: 1; transform: translate3d(0, -2px, 0) scale(1.02); } 100% { opacity: 1; transform: none; } }
-.kb-toast { animation: kb-toast-in 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
 /* Barre qui se remplit de gauche a droite */
 @keyframes kb-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .kb-grow { transform-origin: left center; animation: kb-grow 700ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
@@ -2352,7 +2350,7 @@ html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:
    on garde des fondus doux (aucun deplacement), pour que rien n'apparaisse d'un bloc. */
 @media (prefers-reduced-motion: reduce) {
   .kb-screen, .kb-stagger > *, .kb-mascot-in, .kb-pop { animation-name: kb-fade; }
-  .kb-sheet, .kb-dock, .kb-toast { animation-name: kb-fade; }
+  .kb-sheet, .kb-dock { animation-name: kb-fade; }
   .kb-leave, .kb-leave-up { animation-name: kb-fade-out; }
   .kb-grow, .kb-grow-y, .kb-grow-down, .kb-reveal { animation-name: kb-fade; }
   .kb-ring-pop, .kb-bar-pulse { animation: none; }
@@ -2596,4 +2594,40 @@ html.light .bg-\[\#F9FAFB\] { background-color: #E7ECF3; }
 }
 @media (prefers-reduced-motion: reduce) {
   .k-shoot { animation: none; display: none; }
+}
+
+/* Notification du haut de l'écran (TopNotice) : elle descend doucement, la coche se dessine, puis elle remonte.
+   Sortie : la durée est aussi dans src/lib/notice.ts (LEAVE_MS). */
+.k-notice {
+  box-shadow: 0 18px 40px -14px rgba(15, 23, 42, 0.38), 0 4px 12px -6px rgba(15, 23, 42, 0.18);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  animation: k-notice-in 760ms cubic-bezier(0.33, 1, 0.68, 1) backwards;
+}
+.dark .k-notice { box-shadow: 0 18px 44px -12px rgba(0, 0, 0, 0.75); }
+.k-notice.k-notice-out { animation: k-notice-out 360ms cubic-bezier(0.5, 0, 0.9, 0.5) forwards; }
+.k-notice .k-pop { animation-delay: 280ms; }
+.k-notice-check { stroke-dasharray: 1; animation: k-notice-draw 340ms ease-out 500ms backwards; }
+@keyframes k-notice-in {
+  from { opacity: 0; transform: translate3d(0, calc(-100% - 2rem - env(safe-area-inset-top, 0px)), 0) scale(0.94); }
+  45% { opacity: 1; }
+}
+@keyframes k-notice-out { to { opacity: 0; transform: translate3d(0, calc(-100% - 2rem - env(safe-area-inset-top, 0px)), 0) scale(0.96); } }
+@keyframes k-notice-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+/* Animations réduites (souvent l'économiseur de batterie) : un petit glissement doux, on voit encore d'où elle vient */
+@keyframes k-notice-in-soft { from { opacity: 0; transform: translate3d(0, -14px, 0); } }
+@keyframes k-notice-out-soft { to { opacity: 0; transform: translate3d(0, -14px, 0); } }
+@media (prefers-reduced-motion: reduce) {
+  .k-notice { animation-name: k-notice-in-soft; }
+  .k-notice.k-notice-out { animation-name: k-notice-out-soft; }
+  .k-notice-check { animation: none; }
+}
+
+/* Dessins de KONE (TutorFigure) : les traits se tracent, les noms apparaissent, la courbe se dessine de gauche à droite */
+.k-fig-draw { stroke-dasharray: 1; animation: k-notice-draw 620ms ease-out backwards; }
+.k-fig-fade { animation: k-fade 420ms ease-out backwards; }
+.k-fig-grow { transform-origin: left; animation: kb-grow 620ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.k-fig-plot svg > g[clip-path] > g { animation: k-fig-sweep 1100ms ease-in-out 150ms backwards; }
+@keyframes k-fig-sweep { from { clip-path: inset(-10px 100% -10px 0); } to { clip-path: inset(-10px 0 -10px 0); } }
+@media (prefers-reduced-motion: reduce) {
+  .k-fig-draw, .k-fig-fade, .k-fig-grow, .k-fig-plot svg > g[clip-path] > g { animation: none; }
 }

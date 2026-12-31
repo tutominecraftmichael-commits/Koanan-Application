@@ -37,4 +37,6 @@ export function extractTimetable(options: {
   format?: string;
   classHint?: string;
   models?: string[];
+  onAnswer?: () => void;
+  ai?: unknown;
 }): Promise<StructuredTimetableResult | null>;

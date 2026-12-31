@@ -191,6 +191,8 @@ export interface RevisionPlan {
   targetToday: number;
   /** Mini-leçons encore sous 80 % après aujourd'hui. */
   laterCount: number;
+  /** Tout ce qui reste sous 80 % dans les chapitres du devoir, leçons pas encore ouvertes comprises. */
+  remaining: number;
   /** Toutes les mini-leçons ouvertes du devoir sont à 80 % ou plus. */
   allReady: boolean;
 }
@@ -242,6 +244,7 @@ export function buildRevisionPlan(uid: string, card: SubjectCardModel, hw: Homew
     doneToday,
     targetToday,
     laterCount: Math.max(0, pending.length - todayList.length),
+    remaining: entries.flatMap((e) => e.chapter.points).filter((p) => (p.score ?? 0) < READY_SCORE && !doneIds.has(p.id)).length,
     allReady: reachable.length > 0 && weak.length === 0,
   };
 }

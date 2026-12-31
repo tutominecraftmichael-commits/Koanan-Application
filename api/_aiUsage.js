@@ -23,9 +23,10 @@ export const paidForNothing = (e) => e instanceof SyntaxError || /^(BAD_AI_ANSWE
 
 /**
  * Prend une unité dans un ou plusieurs compteurs (tous, ou aucun).
- * @param docs [{ ref, add: { champ: 1 }, max?: { champ: limite }, month?: { champ: limite }, stop?: { champ: seuil }, redo?: { field, key }, info? }]
+ * @param docs [{ ref, add: { champ: 1 }, max?: { champ: limite }, month?: { champ: limite }, stop?: { champ: seuil }, redo?: { field, key }, info?, partage? }]
  *   month : champ compté aussi sur le mois civil (Infinity : compté, jamais refusé) ; stop : refuse dès que ce champ
- *   atteint le seuil ; redo : même demande déjà comptée aujourd'hui = reprise gratuite.
+ *   atteint le seuil ; redo : même demande déjà comptée aujourd'hui = reprise gratuite ; partage : compteur de la
+ *   famille, qui suit celui de l'élève (premier de la liste) : gratuit quand c'est une reprise, rendu avec lui.
  * @returns { ok: true, counts, items, day } ou { ok: false, index, field, byMonth, counts } (compteur et champ qui refusent)
  */
 export async function takeUsage(db, docs, nowMs = Date.now()) {
@@ -37,16 +38,18 @@ export async function takeUsage(db, docs, nowMs = Date.now()) {
       return d.date === day ? d : { date: day, ...(d.mois?.id === monthOf(day) ? { mois: d.mois } : {}) };
     });
     const items = [];
+    let redone = false;
     for (const [index, d] of docs.entries()) {
       const s = counts[index];
       const { field, key } = d.redo || {};
       const again = Boolean(key) && (s[`cles_${field}`] || []).includes(key) && num(s[`reprises_${field}`]) < REDO_PER_DAY;
-      const add = again ? { [`reprises_${field}`]: 1 } : d.add;
+      if (index === 0) redone = again;
+      const add = again ? { [`reprises_${field}`]: 1 } : d.partage && redone ? {} : d.add;
       const month = Object.keys(d.month || {}).filter((f) => add[f]);
       for (const f of month) if (num(s.mois?.[f]) + add[f] > d.month[f]) return { ok: false, index, field: f, byMonth: true, counts };
       for (const [f, limit] of Object.entries(d.stop || {})) if (num(s[f]) >= limit) return { ok: false, index, field: f, counts };
       for (const [f, n] of Object.entries(add)) if (num(s[f]) + n > (d.max?.[f] ?? Infinity)) return { ok: false, index, field: f, counts };
-      items.push({ ref: d.ref, add, month, ...(key && !again ? { field, key } : {}) });
+      items.push({ ref: d.ref, add, month, partage: Boolean(d.partage), ...(key && !again ? { field, key } : {}) });
     }
     items.forEach((it, i) => {
       const next = { ...counts[i], ...(docs[i].info || {}) };
@@ -63,10 +66,10 @@ export async function takeUsage(db, docs, nowMs = Date.now()) {
 /**
  * Rend ce qui a été pris (l'élève n'a rien reçu).
  * fields : seulement ces champs. wasted : nom du champ où noter un essai payé pour rien ; dans ce cas les compteurs
- * suivants (toute l'appli) ne sont pas rendus, puisque la dépense a eu lieu.
+ * suivants (toute l'appli) ne sont pas rendus, puisque la dépense a eu lieu. Celui de la famille l'est toujours.
  */
 export async function giveBack(db, ticket, { fields = null, wasted = '' } = {}) {
-  const items = wasted ? ticket.items.slice(0, 1) : ticket.items;
+  const items = ticket.items.filter((it, i) => i === 0 || !wasted || it.partage);
   try {
     await db.runTransaction(async (tx) => {
       const snaps = await Promise.all(items.map((it) => tx.get(it.ref)));

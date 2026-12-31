@@ -2,11 +2,11 @@ import React, { useMemo, useState } from 'react';
 import { AlertTriangle, CheckCircle2, Clock, Copy, Loader2, RefreshCw, X } from 'lucide-react';
 import {
   PERIOD_LABEL, checkSaspayPayment, declarePayment, startSaspayPayment, subscriptionErrorText,
-  type PaidPeriod, type PaidTier, type PaymentProvider, type SubscriptionInfo,
+  type PaidPeriod, type PaymentProvider, type PurchaseTier, type SubscriptionInfo,
 } from '../../services/subscriptionApi';
 
 /**
- * Passer à KONAN Pro ou à KONAN Plus :
+ * Passer à KONAN Pro, à KONAN Plus ou payer KONAN Famille (4 places Plus, 1 mois) :
  *  1. l'élève choisit sa durée ;
  *  2. il paie (SasPay, ou Wave / Orange Money au numéro de KONAN) ;
  *  3. la formule est active TOUT DE SUITE (« en vérification » pour un paiement manuel) ;
@@ -17,6 +17,17 @@ import {
 
 const fcfa = (n: number) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} FCFA`;
 const dateFr = (iso: string | null) => (iso ? new Date(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
+
+const PLAN_NAME: Record<PurchaseTier, string> = { pro: 'Pro', plus: 'Plus', famille: 'Famille' };
+const PICKED: Record<PurchaseTier, string> = {
+  pro: 'border-blue-600 bg-blue-50 dark:border-blue-400 dark:bg-blue-500/15',
+  plus: 'border-orange-500 bg-orange-50 dark:bg-orange-500/15',
+  famille: 'border-emerald-600 bg-emerald-50 dark:border-emerald-400 dark:bg-emerald-500/15',
+};
+const PAY_STYLE: Partial<Record<PurchaseTier, React.CSSProperties>> = {
+  plus: { background: '#C2410C', boxShadow: '0 4px 0 #7C2D12' },
+  famille: { background: '#047857', boxShadow: '0 4px 0 #064E3B' },
+};
 
 interface Props {
   info: SubscriptionInfo | null;
@@ -33,8 +44,8 @@ interface Props {
   country?: string;
   /** Classe sans cours guidés ni devoirs : avertissement + case « J'ai compris » obligatoire avant de payer */
   noCoursesNotice?: string;
-  /** Formule achetée dans cette fiche : KONAN Pro ou KONAN Plus */
-  tier?: PaidTier;
+  /** Formule achetée dans cette fiche : KONAN Pro, KONAN Plus ou KONAN Famille */
+  tier?: PurchaseTier;
 }
 
 export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, onClose, onUpdated, onRefresh, initialPeriod = 'mois', gradeLevel = '', country = 'CI', noCoursesNotice, tier = 'pro' }) => {
@@ -42,7 +53,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
   const [lossUnderstood, setLossUnderstood] = useState(false);
   const config = info?.config;
   const status = info?.status || null;
-  const name = tier === 'plus' ? 'Plus' : 'Pro';
+  const name = PLAN_NAME[tier];
   const offers = useMemo(() => (config?.offers || []).filter((o) => o.tier === tier), [config, tier]);
   const providers = useMemo(() => Object.keys(config?.receivers || {}) as PaymentProvider[], [config]);
   const [period, setPeriod] = useState<PaidPeriod>(initialPeriod);
@@ -60,17 +71,21 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
   // Formule en cours (n'importe laquelle) et formule de CETTE fiche en cours (→ « Prolonger »)
   const activeTier = status?.tier === 'pro' || status?.tier === 'plus' ? status.tier : null;
   const hasActive = Boolean(activeTier);
-  const isActive = activeTier === tier;
-  // Élève Pro qui achète Plus : Plus remplace Pro tout de suite (jours de Pro restants perdus)
-  const upgrading = tier === 'plus' && activeTier === 'pro' && !status?.admin;
+  const family = status?.family;
+  const isActive = tier === 'famille' ? Boolean(family?.active && family.owner) : activeTier === tier;
+  // Élève Pro qui achète Plus : Plus remplace Pro tout de suite (jours de Pro restants perdus). Élève Pro ou Plus qui
+  // paie une famille : ses jours à lui continuent de passer en même temps
+  const upgrading = !status?.admin && ((tier === 'plus' && activeTier === 'pro') || (tier === 'famille' && Boolean(activeTier) && !family?.active));
   const proDaysLeft = upgrading && status?.endsAt ? Math.max(0, Math.ceil((Date.parse(status.endsAt) - Date.now()) / 86_400_000)) : 0;
   // Élève Plus sur la fiche Pro : Plus contient déjà tout Pro, rien à acheter ici
   const coveredByPlus = tier === 'pro' && activeTier === 'plus';
   // Compte administrateur : il ne paie pas (il change de formule avec « Mode Pro » / « Mode Plus »)
   const adminAccount = Boolean(status?.admin);
-  const canBuy = !coveredByPlus && !adminAccount;
-  const pickedLook = tier === 'plus' ? 'border-orange-500 bg-orange-50 dark:bg-orange-500/15' : 'border-blue-600 bg-blue-50 dark:border-blue-400 dark:bg-blue-500/15';
-  const payStyle = tier === 'plus' ? { background: '#C2410C', boxShadow: '0 4px 0 #7C2D12' } : undefined;
+  // Sa famille lui donne KONAN Plus : il n'achète rien, sauf s'il prolonge la famille qu'il paie
+  const coveredByFamily = Boolean(family?.active) && !(tier === 'famille' && family?.owner);
+  const canBuy = !coveredByPlus && !coveredByFamily && !adminAccount;
+  const pickedLook = PICKED[tier];
+  const payStyle = PAY_STYLE[tier];
   const mustAccept = (noCoursesNotice && !hasActive && !understood) || (upgrading && !lossUnderstood);
   const pending = status?.pending || null;
   // Dernier paiement refusé, seulement s'il est le plus récent (sinon c'est de l'histoire ancienne)
@@ -178,7 +193,9 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
               ) : (
                 <>
                   <p className="text-sm font-black text-slate-900 dark:text-white">Tu es KONAN {activeTier === 'plus' ? 'Plus' : 'Pro'} jusqu’au {dateFr(status.endsAt)}</p>
-                  {status.grace && !status.history.some((p) => p.status !== 'rejected') ? (
+                  {family?.active ? (
+                    <p className="mt-1 text-xs text-emerald-800 dark:text-emerald-300 inline-flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4" /> {family.owner ? 'Avec la famille que tu paies.' : 'C’est ta famille qui te le donne.'}</p>
+                  ) : status.grace && !status.history.some((p) => p.status !== 'rejected') ? (
                     <p className="mt-1 text-xs text-amber-800 dark:text-amber-200">KONAN Pro t’est offert pendant le lancement. Tu peux déjà t’abonner : ton abonnement commencera à la fin de l’offre, sans perdre un seul jour.</p>
                   ) : status.provisional ? (
                     <p className="mt-1 text-xs text-amber-800 dark:text-amber-200 inline-flex items-start gap-1.5"><Clock className="w-4 h-4 shrink-0" /> Paiement en cours de vérification. Si l’argent n’est pas trouvé, ta formule sera retirée.</p>
@@ -191,7 +208,8 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
           )}
 
           {/* Élève Plus sur la fiche Pro : rien à acheter (Plus contient tout Pro) */}
-          {coveredByPlus && !adminAccount && (
+          {coveredByFamily && !adminAccount && <p className="text-sm text-slate-700 dark:text-slate-300">Tu n’as rien à payer.</p>}
+          {coveredByPlus && !coveredByFamily && !adminAccount && (
             <p className="text-sm text-slate-700 dark:text-slate-300">KONAN Plus contient déjà tout KONAN Pro. Pour prolonger, ouvre « KONAN Plus » dans les Paramètres.</p>
           )}
 
@@ -199,7 +217,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
           {pending && !hasActive && (
             <div className="rounded-2xl p-4 border-2 border-amber-400 bg-amber-50 dark:bg-amber-500/10">
               <p className="text-sm font-black text-slate-900 dark:text-white inline-flex items-center gap-1.5"><Clock className="w-4 h-4" /> Paiement en cours de vérification</p>
-              <p className="mt-1 text-xs text-slate-700 dark:text-slate-300">Tu deviendras KONAN {pending.tier === 'plus' ? 'Plus' : 'Pro'} dès que ton paiement de {fcfa(pending.amount)} (n° {pending.ref}) sera vérifié.</p>
+              <p className="mt-1 text-xs text-slate-700 dark:text-slate-300">Tu deviendras KONAN {PLAN_NAME[pending.tier]} dès que ton paiement de {fcfa(pending.amount)} (n° {pending.ref}) sera vérifié.</p>
             </div>
           )}
 
@@ -207,12 +225,14 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
           {upgrading && canBuy && info && config?.enabled && offer && (
             <div className="rounded-2xl p-3.5 bg-amber-50 dark:bg-amber-500/10 border-2 border-amber-300 dark:border-amber-500/40 space-y-2.5">
               <p className="text-[13px] font-bold leading-snug text-amber-900 dark:text-amber-100">
-                ⚠️ KONAN Plus remplace ton KONAN Pro dès ton paiement.
-                {proDaysLeft > 0 ? ` Il te reste ${proDaysLeft} jour${proDaysLeft > 1 ? 's' : ''} de Pro : ils seront perdus (ni remboursés, ni reportés).` : ' Les jours de Pro qu’il te reste seront perdus (ni remboursés, ni reportés).'}
+                {tier === 'famille'
+                  ? `⚠️ Tu as déjà KONAN ${PLAN_NAME[activeTier!]}${proDaysLeft > 0 ? ` pour ${proDaysLeft} jour${proDaysLeft > 1 ? 's' : ''}` : ''}. Ces jours passent en même temps que ceux de la famille : ils ne s’ajoutent pas après.`
+                  : '⚠️ KONAN Plus remplace ton KONAN Pro dès ton paiement.'}
+                {tier === 'famille' ? '' : proDaysLeft > 0 ? ` Il te reste ${proDaysLeft} jour${proDaysLeft > 1 ? 's' : ''} de Pro : ils seront perdus (ni remboursés, ni reportés).` : ' Les jours de Pro qu’il te reste seront perdus (ni remboursés, ni reportés).'}
               </p>
               <label className="flex items-start gap-2.5 cursor-pointer">
                 <input type="checkbox" checked={lossUnderstood} onChange={(e) => setLossUnderstood(e.target.checked)} className="mt-0.5 w-5 h-5 accent-blue-600 shrink-0" />
-                <span className="text-[13px] font-extrabold text-slate-900 dark:text-white">J’ai compris : je passe à Plus maintenant et je perds mes jours de Pro restants.</span>
+                <span className="text-[13px] font-extrabold text-slate-900 dark:text-white">{tier === 'famille' ? 'J’ai compris : je paie la famille maintenant.' : 'J’ai compris : je passe à Plus maintenant et je perds mes jours de Pro restants.'}</span>
               </label>
             </div>
           )}
@@ -261,8 +281,8 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
               )}
               {checkNote && <p role="status" className="text-xs font-bold text-slate-800 dark:text-slate-200">{checkNote}</p>}
 
-              <p className="text-sm font-bold text-slate-900 dark:text-white">{isActive ? 'Prolonger mon abonnement' : upgrading ? 'Passer à KONAN Plus' : 'Tu paies pour combien de temps ?'}</p>
-              <div className="grid grid-cols-2 gap-2">
+              <p className="text-sm font-bold text-slate-900 dark:text-white">{isActive ? (tier === 'famille' ? 'Prolonger la famille' : 'Prolonger mon abonnement') : tier === 'famille' ? '4 places KONAN Plus' : upgrading ? 'Passer à KONAN Plus' : 'Tu paies pour combien de temps ?'}</p>
+              <div className={`grid gap-2 ${offers.length > 1 ? 'grid-cols-2' : ''}`}>
                 {offers.map((o) => (
                   <button type="button" key={o.period} onClick={() => setPeriod(o.period)}
                     className={`rounded-2xl p-3 text-left border-2 transition ${o.period === offer.period ? pickedLook : 'border-slate-200 dark:border-slate-700 k-keep-white bg-white dark:bg-slate-800/60'}`}>
@@ -288,7 +308,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
                 className="k-btn disabled:opacity-60" style={payStyle}>
                 {redirecting ? <Loader2 className="w-5 h-5 animate-spin" /> : null} Payer {fcfa(offer.amount)}
               </button>
-              <p className="text-[12.5px] leading-snug text-center text-slate-600 dark:text-slate-400">Tu paies sur la page sécurisée de SasPay avec Wave, Orange Money, MTN MoMo, Moov Money ou Djamo. KONAN {name} s’active dès que le paiement est confirmé.</p>
+              <p className="text-[12.5px] leading-snug text-center text-slate-600 dark:text-slate-400">Tu paies sur la page sécurisée de SasPay avec Wave, Orange Money, MTN MoMo, Moov Money ou Djamo. KONAN {name} s’active dès que le paiement est confirmé{tier === 'famille' ? ', et tu reçois le code à donner aux 3 autres' : ''}.</p>
             </div>
           )}
 

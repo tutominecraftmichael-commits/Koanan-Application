@@ -10,7 +10,7 @@ import { useSubjectCards } from './useSubjectCards';
 interface Props {
   userId: string;
   grade: CurriculumGradeLevel | null;
-  onToast?: (message: string) => void;
+  onToast?: (message: string, tone?: import('../../lib/notice').NoticeTone) => void;
 }
 
 /**
@@ -31,10 +31,10 @@ export const EveningPracticeHost: React.FC<Props> = ({ userId, grade, onToast })
       || cards.find((c) => c.subjectId === e.subject))?.title || '';
     try {
       const questions = await buildDailyRevision(userId, grade, subjects, titleOf);
-      if (!questions.length) onToast?.('Rien à réviser pour l’instant. Les questions de tes leçons reviendront ici au bon moment.');
+      if (!questions.length) onToast?.('Rien à réviser pour l’instant. Les questions de tes leçons reviendront ici au bon moment.', 'info');
       else setRun(questions);
     } catch {
-      onToast?.('Connexion trop faible pour charger tes questions. Réessaie dans un instant.');
+      onToast?.('Connexion trop faible pour charger tes questions. Réessaie dans un instant.', 'info');
     } finally {
       setBusy(false);
     }

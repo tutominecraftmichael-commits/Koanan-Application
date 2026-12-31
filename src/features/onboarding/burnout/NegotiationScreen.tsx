@@ -10,6 +10,7 @@
 import React, { useMemo, useState } from 'react';
 import { BedDouble, BookOpen, Check, Clock, Coffee, RotateCcw, SlidersHorizontal, Timer, X } from 'lucide-react';
 import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, type Tone } from './ui';
+import { showNotice } from '../../../lib/notice';
 
 /** Une couleur et une icône par type de proposition (comme les matières dans l'appli). */
 const CARD_LOOK: Record<CardId, { icon: React.ElementType; tone: Tone }> = {
@@ -162,7 +163,6 @@ export const NegotiationScreen: React.FC<{
   const [expanded, setExpanded] = useState<CardId | null>(null);
   const [consequence, setConsequence] = useState<string | null>(null);
   const [sheet, setSheet] = useState(false);
-  const [toast, setToast] = useState(false);
 
   const { rhythm, gains } = useMemo(() => replay(base, events, ctx), [base, events, ctx]);
   const score = scoreOf(rhythm, ctx).score;
@@ -178,10 +178,7 @@ export const NegotiationScreen: React.FC<{
     setEvents(next);
     setConsequence(consequenceOf(prevRhythm, nextRhythm, ctx));
     // Micro-réaction de KONAN quand le rythme devient sain
-    if (before > 35 && after <= 35) {
-      setToast(true);
-      window.setTimeout(() => setToast(false), 2600);
-    }
+    if (before > 35 && after <= 35) showNotice('Si tu tiens ça, ton rythme devient tenable.');
   };
 
   // La carte joue sa sortie (240 ms) avant que la liste ne change
@@ -286,15 +283,6 @@ export const NegotiationScreen: React.FC<{
           </section>
         )}
       </div>
-
-      {toast && (
-        <div className="fixed inset-x-0 bottom-28 z-40 flex justify-center px-5" role="status">
-          <div className="kb-toast flex items-center gap-2.5 rounded-2xl border border-emerald-200 bg-white py-2 pl-2 pr-4 shadow-lg">
-            <IconTile tone="emerald" icon={Check} size={36} />
-            <span className="text-[14.5px] font-medium text-[#0F172A]">Si tu tiens ça, ton rythme devient tenable.</span>
-          </div>
-        </div>
-      )}
 
       <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
         <div className="mx-auto max-w-md">

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   ArrowLeft, Check, ChevronRight, Clock3, CloudOff, CreditCard, Database, Download, LogOut, Moon, Music, RotateCcw, Shield, ShieldCheck,
-  Sun, Target, Upload, Vibrate, Volume2, X,
+  Sun, Target, Upload, Users, Vibrate, Volume2, X,
 } from 'lucide-react';
 import { canVibrate, isMusicOn, isSfxOn, isVibrateOn, setMusicOn, setSfxOn, setVibrateOn } from '../../lib/soundSettings';
 import { studyGoalInfo } from '../../lib/studyGoals';
@@ -108,6 +108,8 @@ interface SettingsModalProps {
   planTier?: 'free' | 'pro' | 'plus';
   /** Ouvre la page des formules (Pro, Plus, Famille) */
   onOpenPlans?: () => void;
+  /** « Ma famille » (absent : pas de place en Famille, et formule pas encore en vente) */
+  onOpenFamily?: () => void;
   /** Compte administrateur : formule essayée sans payer (« Mode Pro » / « Mode Plus ») */
   adminTier?: 'pro' | 'plus';
   onSetAdminTier?: (tier: 'pro' | 'plus') => void;
@@ -129,7 +131,7 @@ const PAGE_TITLE: Record<Page, string> = { main: 'Paramètres', profil: 'Mon nom
 
 export const SettingsModal: React.FC<SettingsModalProps> = ({
   isOpen, onClose, userAccount, studentName, academicLevel, isDemoMode, onLogout, onDeleteAccount, onUpdateProfile,
-  onExportData, onImportData, onResetData, planTier, onOpenPlans, adminTier, onSetAdminTier, onOpenAdmin, subscriptionEndsAt,
+  onExportData, onImportData, onResetData, planTier, onOpenPlans, onOpenFamily, adminTier, onSetAdminTier, onOpenAdmin, subscriptionEndsAt,
   academicGoal, showGoal = false, onOpenGoalModal, onOpenPrivacyModal, nameChangedAt, country,
 }) => {
   const lockedUntil = nextNameChangeAt(nameChangedAt);
@@ -211,7 +213,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
     setNameError('');
     const finalFiliere = editFiliere.trim() || academicLevel || userAccount?.academicLevel || 'Licence Universitaire';
     onUpdateProfile({ name: finalName, academicLevel: finalFiliere, country: editCountry });
-    soundFX.playCheckmarkPop();
     setSaveSuccess(true);
     setTimeout(() => setSaveSuccess(false), 3500);
   };
@@ -275,6 +276,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                     </div>
                   )}
                   {onSetAdminTier && onOpenPlans && <Row icon={<CreditCard className="h-[18px] w-[18px]" />} label="Page des formules" hint="Comme un élève la voit." onClick={() => { onClose(); onOpenPlans(); }} />}
+                  {onOpenFamily && <Row icon={<Users className="h-[18px] w-[18px]" />} label="Ma famille" hint="Les 4 places, le code et ce qui reste ce mois-ci" onClick={() => { onClose(); onOpenFamily(); }} />}
                   {showGoal && onOpenGoalModal && (
                     <Row icon={<Target className="h-[18px] w-[18px]" />} label="Mon objectif" hint={goal ? goal.title : 'KONE s’adapte à ce que tu vises.'} value={goal ? 'Changer' : 'Choisir'} onClick={onOpenGoalModal} />
                   )}

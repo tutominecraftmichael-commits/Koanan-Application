@@ -46,6 +46,7 @@ function pickMimeType(): string {
 const ERRORS: Record<string, string> = {
   DAILY_LIMIT: 'Tu as utilisé tes explications orales d’aujourd’hui. Tu peux écrire ton explication à la place.',
   DAILY_LIMIT_TEXT: 'Tu as utilisé toutes tes explications d’aujourd’hui. KONE t’attend demain !',
+  FAMILY_LIMIT: 'Ta famille a utilisé toutes ses explications de ce mois-ci. KONE t’écoute de nouveau le 1er du mois prochain.',
   TRIES_LIMIT: 'KONE n’a pas réussi à te comprendre plusieurs fois aujourd’hui. Il t’attend demain.',
   AI_UNAVAILABLE: 'KONE n’a pas pu écouter ton explication pour l’instant. Réessaie dans un moment, ou écris-la.',
   UNAUTHORIZED: 'Connecte-toi à ton compte pour utiliser l’explication orale.',
