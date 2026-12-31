@@ -1702,7 +1702,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "order": 7,
       "title": "Un traumatisme humain énorme",
       "summary": "Mesurer les morts, les déplacés, le génocide et les bombardements d’Hiroshima et de Nagasaki.",
-      "conceptExplanation": "La Deuxième Guerre mondiale a fait six fois plus de victimes que la première. On dénombre entre 50 et 60 millions de morts. La leçon donne en exemple la France avec 1,4 million de morts, l’Allemagne avec 2 millions et l’URSS avec 20 millions. La moitié des victimes sont des civils, morts par bombardement, par privation, par manque de médicaments et par le froid.\nLa guerre laisse beaucoup de déplacés, 30 millions de personnes, et des réfugiés. Des victimes de génocide périssent dans les camps d’extermination : 6 millions de Juifs exterminés, ainsi que des Tziganes et des Slaves que les nazis assimilaient à des sous-hommes, des races inférieures.\nLes bombardements sur Hiroshima, avec 60000 morts le 6 août 1945, et Nagasaki, avec 40000 morts le 9 août 1945, au Japon, anéantissent ces deux villes. Il y a aussi de nombreux orphelins, des blessés et des mutilés, et cela entraîne un choc psychologique et moral considérable.",
+      "conceptExplanation": "La Deuxième Guerre mondiale a fait six fois plus de victimes que la première. On dénombre entre 50 et 60 millions de morts. La leçon donne en exemple la France avec environ 600 000 morts, l’Allemagne avec environ 7 millions et l’URSS avec 20 millions. La moitié des victimes sont des civils, morts par bombardement, par privation, par manque de médicaments et par le froid.\nLa guerre laisse beaucoup de déplacés, 30 millions de personnes, et des réfugiés. Des victimes de génocide périssent dans les camps d’extermination : 6 millions de Juifs exterminés, ainsi que des Tziganes et des Slaves que les nazis assimilaient à des sous-hommes, des races inférieures.\nLes bombardements sur Hiroshima, avec 60000 morts le 6 août 1945, et Nagasaki, avec 40000 morts le 9 août 1945, au Japon, anéantissent ces deux villes. Il y a aussi de nombreux orphelins, des blessés et des mutilés, et cela entraîne un choc psychologique et moral considérable.",
       "keyRule": "Entre 50 et 60 millions de morts, dont la moitié de civils : le traumatisme humain dépasse de loin celui de la Première Guerre mondiale.",
       "formulas": [],
       "workedExample": {
@@ -1765,7 +1765,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "stepTitle": "Les morts par pays cités en exemple",
           "stepTheme": "Les morts par pays cités en exemple",
           "stepBadge": "Les morts par pays cités en exemple",
-          "paragraphText": "La leçon illustre le bilan par trois pays.\nFrance : 1,4 million de morts ; Allemagne : 2 millions ; URSS : 20 millions.",
+          "paragraphText": "La leçon illustre le bilan par trois pays.\nFrance : environ 600 000 morts ; Allemagne : environ 7 millions ; URSS : 20 millions.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q3",
             "type": "true_false",
@@ -1870,7 +1870,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
                 "right": "Hiroshima, le 6 août 1945"
               }
             ],
-            "explanation": "La guerre fait entre 50 et 60 millions de morts, six fois plus que la première, dont la moitié de civils. L'URSS compte 20 millions de morts, l'Allemagne 2 millions et la France 1,4 million. On compte aussi 30 millions de déplacés. Hiroshima a 60000 morts le 6 août 1945, Nagasaki 40000 le 9 août."
+            "explanation": "La guerre fait entre 50 et 60 millions de morts, six fois plus que la première, dont la moitié de civils. L'URSS compte 20 millions de morts, l'Allemagne environ 7 millions et la France environ 600 000. On compte aussi 30 millions de déplacés. Hiroshima a 60000 morts le 6 août 1945, Nagasaki 40000 le 9 août."
           }
         }
       ],
@@ -1973,7 +1973,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
               "right": "Hiroshima, le 6 août 1945"
             }
           ],
-          "explanation": "La guerre fait entre 50 et 60 millions de morts, six fois plus que la première, dont la moitié de civils. L'URSS compte 20 millions de morts, l'Allemagne 2 millions et la France 1,4 million. On compte aussi 30 millions de déplacés. Hiroshima a 60000 morts le 6 août 1945, Nagasaki 40000 le 9 août."
+          "explanation": "La guerre fait entre 50 et 60 millions de morts, six fois plus que la première, dont la moitié de civils. L'URSS compte 20 millions de morts, l'Allemagne environ 7 millions et la France environ 600 000. On compte aussi 30 millions de déplacés. Hiroshima a 60000 morts le 6 août 1945, Nagasaki 40000 le 9 août."
         }
       ]
     },
