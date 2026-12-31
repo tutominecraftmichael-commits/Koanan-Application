@@ -9,7 +9,7 @@ import { DISPLAY_PLANS, FAMILY_PLAN, PAYMENTS_OPEN, PLUS_VISIBLE, SEMESTER_MONTH
  * Avant : trois longues cartes à faire défiler. Maintenant : les trois prix se voient d'un coup d'œil, l'élève
  * touche une formule, ses avantages s'affichent dessous, et UN seul bouton reste en bas.
  *
- * - Prix : Pro et Plus viennent de lib/subscriptionPlans (les mêmes que le serveur), Famille = 10 000 F par mois.
+ * - Prix : tous viennent de lib/subscriptionPlans (Pro et Plus : les mêmes que le serveur).
  * - KONAN Famille reste « Bientôt » : rien n'est vendu tant que le suivi des parents sur WhatsApp n'existe pas.
  * - Aucune mention « la plus populaire » : on n'a pas de chiffre qui le prouve.
  */

@@ -12,12 +12,11 @@
  * Le serveur fait foi : l'application de l'élève ne peut jamais se déclarer Pro elle-même.
  */
 
-/** Prix officiels en FCFA. */
+/** Prix officiels en FCFA (les mêmes que PLAN_PRICES, src/lib/subscriptionPlans.ts : testSaspay.mjs le vérifie). */
 export const PRICES = {
-  // Semestre passé de 9 950 à 12 500 F le 2026-11-22 (choix du fondateur : les gros utilisateurs de l'IA
-  // coûtaient plus cher que 1 660 F par mois). Toujours moins cher que 6 × 2 500 F = 15 000 F.
-  pro: { mois: 2500, semestre: 12500 },
-  plus: { mois: 5000, semestre: 25000 },
+  // Fixés par le fondateur le 2026-12-31 (avant : 2 500 et 5 000 F). 6 mois = le prix de 5 mois.
+  pro: { mois: 3300, semestre: 16500 },
+  plus: { mois: 5700, semestre: 28500 },
 };
 
 /** Durée de chaque formule en jours. */

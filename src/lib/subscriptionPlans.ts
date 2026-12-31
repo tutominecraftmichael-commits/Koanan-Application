@@ -61,6 +61,17 @@ export interface PlanDetails {
   paymentProviders: string[];
 }
 
+/**
+ * PRIX (F CFA), fixés par le fondateur le 2026-12-31. 6 mois = le prix de 5 mois (1 mois offert).
+ * Le serveur a les mêmes montants (PRICES, api/_subscriptionRules.js) : scripts/testSaspay.mjs vérifie l'égalité.
+ */
+export const PLAN_PRICES = {
+  pro: { monthly: 3300, semester: 16500 },
+  plus: { monthly: 5700, semester: 28500 },
+} as const;
+
+const paidTagline = (p: { monthly: number; semester: number }) => `${formatFcfa(p.monthly)} F CFA / mois • ${formatFcfa(p.semester)} F CFA / semestre • Paiement Wave ou Orange Money`;
+
 export const PLAN_DETAILS: Record<PlanTier, PlanDetails> = {
   free: {
     id: 'free',
@@ -78,10 +89,10 @@ export const PLAN_DETAILS: Record<PlanTier, PlanDetails> = {
   pro: {
     id: 'pro',
     name: 'KONAN PRO',
-    tagline: '2 500 F CFA / mois • 12 500 F CFA / semestre • Paiement Wave ou Orange Money',
-    priceLabel: '2 500 F',
+    tagline: paidTagline(PLAN_PRICES.pro),
+    priceLabel: `${formatFcfa(PLAN_PRICES.pro.monthly)} F`,
     periodLabel: 'CFA / mois',
-    priceAmount: 2500,
+    priceAmount: PLAN_PRICES.pro.monthly,
     maxPdfImports: 99,
     maxConcurrentMethods: 3,
     allowedMethods: [...FREE_METHODS, ...PRO_METHODS],
@@ -91,10 +102,10 @@ export const PLAN_DETAILS: Record<PlanTier, PlanDetails> = {
   plus: {
     id: 'plus',
     name: 'KONAN PLUS',
-    tagline: '5 000 F CFA / mois • 25 000 F CFA / semestre • Paiement Wave ou Orange Money',
-    priceLabel: '5 000 F',
+    tagline: paidTagline(PLAN_PRICES.plus),
+    priceLabel: `${formatFcfa(PLAN_PRICES.plus.monthly)} F`,
     periodLabel: 'CFA / mois',
-    priceAmount: 5000,
+    priceAmount: PLAN_PRICES.plus.monthly,
     maxPdfImports: 3,
     maxConcurrentMethods: 1,
     allowedMethods: FREE_METHODS,
@@ -154,7 +165,7 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     id: 'pro',
     name: 'KONAN PRO',
     tagline: 'Pour progresser vite',
-    prices: { monthly: 2500, semester: 12500 },
+    prices: PLAN_PRICES.pro,
     includesLabel: 'Tout le Gratuit, plus :',
     note: 'Wave, Orange Money, MTN, Moov',
     available: true,
@@ -170,7 +181,7 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     id: 'plus',
     name: 'KONAN PLUS',
     tagline: 'Pour viser l’excellence',
-    prices: { monthly: 5000, semester: 25000 },
+    prices: PLAN_PRICES.plus,
     includesLabel: 'Tout le Pro, plus :',
     note: 'Wave, Orange Money, MTN, Moov',
     available: true,
@@ -214,10 +225,10 @@ export const PRO_OUTSIDE_PROGRAM_NOTICE =
   + 'Beaucoup de notions de maths et de physique-chimie sont les mêmes, mais pas toutes.';
 
 /**
- * KONAN Famille : 4 places KONAN Plus, 10 000 F par mois (prix fixé par le fondateur, 2026-12-28).
+ * KONAN Famille : 4 places KONAN Plus, 12 000 F par mois (prix fixé par le fondateur, 2026-12-31).
  * PAS en vente : le serveur ne connaît pas cette formule tant que le suivi des parents sur WhatsApp n'existe pas.
  */
-export const FAMILY_PLAN = { monthly: 10_000, seats: 4 } as const;
+export const FAMILY_PLAN = { monthly: 12_000, seats: 4 } as const;
 
 /** « 1 200 » : séparateur des milliers à la française. */
 export function formatFcfa(amount: number): string {
