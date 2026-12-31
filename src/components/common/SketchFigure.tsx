@@ -547,7 +547,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec; width?: numb
             x={l.labelX}
             y={l.labelY}
             textAnchor={l.anchor}
-            fontSize={10}
+            fontSize={W < 420 ? 12 : 10}
             fontWeight={800}
             className={`${FILL[l.color || 'slate']} ${HALO_STROKE}`}
             style={{ paintOrder: 'stroke fill', strokeWidth: 4, strokeLinejoin: 'round' }}
@@ -561,7 +561,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec; width?: numb
             x={l.labelX}
             y={l.labelY}
             textAnchor={l.anchor}
-            fontSize={10}
+            fontSize={W < 420 ? 12 : 10}
             fontWeight={800}
             className={`${FILL[l.color || 'slate']} ${HALO_STROKE}`}
             style={{ paintOrder: 'stroke fill', strokeWidth: 4, strokeLinejoin: 'round' }}
@@ -585,7 +585,7 @@ export const SketchFunctionPlot: React.FC<{ spec: FunctionPlotSpec; width?: numb
                 x={p.labelX}
                 y={p.labelY}
                 textAnchor={p.anchor}
-                fontSize={10.5}
+                fontSize={W < 420 ? 12 : 10.5}
                 fontWeight={800}
                 className={`${FILL[p.color]} ${HALO_STROKE}`}
                 style={{ paintOrder: 'stroke fill', strokeWidth: 4.5, strokeLinejoin: 'round' }}
