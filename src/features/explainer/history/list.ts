@@ -1,4 +1,4 @@
-/** Mini-leçons d'histoire-géo animées : id dans le cours → scénario, chargé à l'ouverture. */
+/** Mini-leçons animées écrites en scénario (histoire-géo, supérieur) : id dans le cours → scénario, chargé à l'ouverture. */
 import type { HistoryLesson } from './types';
 
 export const HISTORY_LESSONS: Record<string, () => Promise<{ default: HistoryLesson }>> = {
@@ -35,4 +35,9 @@ export const HISTORY_LESSONS: Record<string, () => Promise<{ default: HistoryLes
   terminale_hg_histoire_t1_l02_bipolarisation_p06: () => import('./lessons/finUrss'),
   terminale_hg_histoire_t2_l02_accession_ci_independance_p06: () => import('./lessons/independanceCi'),
   terminale_hg_histoire_t2_l03_algerie_independance_p05: () => import('./lessons/algerie'),
+  // Supérieur : ENTD 2
+  lmd_entd_l2_referencement_web_ch2_p2: () => import('./superieur/pageRank'),
+  lmd_entd_l2_finances_publiques_ch3_p2: () => import('./superieur/tva'),
+  lmd_entd_l2_environnement_ch3_p2: () => import('./superieur/iaEnergie'),
+  lmd_entd_l2_droit_penal_ch10_p1: () => import('./superieur/blanchiment'),
 };

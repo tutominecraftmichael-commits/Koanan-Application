@@ -10,9 +10,9 @@ import { HistoryStage } from './HistoryStage';
 import { camOf, fitCam, type Cam } from './mapGeometry';
 import { loadMap, type MapId } from './maps';
 import { spoken } from './speech';
-import type { Actor, BeatPatch, BoxesPatch, ChartPatch, HistoryLesson, MapPatch, MapArea, MapLine, Pin, PropSpec, QuotePatch, Route, ScenePatch, Spot, TapSpec, Tone, VersusPatch, YearsPatch } from './types';
+import type { Actor, BeatPatch, BoxesPatch, ChartPatch, FlowLink, FlowNode, FlowPatch, HistoryLesson, MapPatch, MapArea, MapLine, PickSpec, Pin, PropSpec, QuotePatch, Route, ScenePatch, Spot, TapSpec, Tone, VersusPatch, YearsPatch } from './types';
 
-export type ViewKind = 'map' | 'scene' | 'chart' | 'boxes' | 'versus' | 'quote' | 'years' | 'keep';
+export type ViewKind = 'map' | 'scene' | 'chart' | 'boxes' | 'versus' | 'quote' | 'years' | 'flow' | 'keep';
 /** « neuf » : dessiné pendant cette phrase (il apparaît) ; sinon il était déjà là. */
 type Aged<T> = T & { fresh: boolean };
 
@@ -41,6 +41,15 @@ export interface SceneState {
   /** Le décor vient de changer. */
   cut: boolean;
 }
+export interface FlowState {
+  /** was : place et taille d'avant (il glisse, il grandit). */
+  nodes: (FlowNode & { fresh: boolean; was?: { x: number; y: number; k: number } })[];
+  links: Aged<{ v: FlowLink }>[];
+  zones: NonNullable<FlowPatch['zones']>;
+  calc: string[];
+  calcBefore: number;
+  pick?: PickSpec;
+}
 export interface HistoryState {
   view: ViewKind;
   date: string | null;
@@ -53,6 +62,7 @@ export interface HistoryState {
   versus?: VersusPatch & { shownBefore: number };
   quote?: QuotePatch;
   years?: YearsPatch & { shownBefore: number };
+  flow?: FlowState;
   keep?: HistoryLesson['keep'];
   /** Une question est posée : dates et noms cachés, pour ne pas donner la réponse. */
   masked?: boolean;
@@ -112,6 +122,23 @@ function nextScene(prev: SceneState | undefined, was: boolean, p: ScenePatch): S
   };
 }
 
+const stillFlow = (f: FlowState): FlowState => ({ ...f, nodes: f.nodes.map((n) => ({ ...n, was: undefined, fresh: false })), links: old(f.links), calcBefore: f.calc.length, pick: undefined });
+
+function nextFlow(prev: FlowState | undefined, p: FlowPatch): FlowState {
+  const base: FlowState = prev && !p.clear ? stillFlow(prev) : { nodes: [], links: [], zones: [], calc: [], calcBefore: 0 };
+  const nodes = base.nodes.filter((n) => !p.out?.includes(n.id));
+  for (const n of p.nodes || []) {
+    const i = nodes.findIndex((o) => o.id === n.id);
+    if (i < 0) nodes.push({ x: 50, y: 50, ...n, fresh: true });
+    else nodes[i] = { ...nodes[i], ...n, was: { x: nodes[i].x, y: nodes[i].y, k: nodes[i].k ?? 1 } };
+  }
+  const here = new Set(nodes.map((n) => n.id));
+  const same = (a: FlowLink, b: FlowLink) => a.from === b.from && a.to === b.to;
+  const kept = base.links.filter(({ v }) => here.has(v.from) && here.has(v.to) && !p.unlink?.some((u) => u === '*' || u === `${v.from}>${v.to}`) && !p.links?.some((l) => same(l, v)));
+  const calc = p.calc ?? base.calc;
+  return { nodes, links: [...kept, ...fresh(p.links)], zones: p.zones ?? base.zones, calc, calcBefore: base.calc.every((l, i) => calc[i] === l) ? base.calc.length : 0 };
+}
+
 /** Largeur utile de chaque décor : la même pour toutes ses phrases (les personnages ne changent pas de taille). */
 function spanScenes(states: HistoryState[]): void {
   let group: SceneState[] = [];
@@ -155,6 +182,7 @@ function apply(prev: HistoryState, p: BeatPatch, tap?: TapSpec): HistoryState {
     s.versus = { ...keep, ...p.versus, shownBefore: keep ? shown(keep.on, 9) : 0 };
     s.view = 'versus';
   } else if (s.versus) s.versus = { ...s.versus, shownBefore: 9 };
+  if (p.flow) { s.flow = nextFlow(prev.flow, p.flow); s.view = 'flow'; } else if (s.flow) s.flow = stillFlow(s.flow);
   if (p.quote) { s.quote = p.quote; s.view = 'quote'; }
   if (p.years) {
     const keep = prev.view === 'years' && !p.years.marks ? prev.years : undefined;
@@ -187,6 +215,7 @@ export function mapsOf(l: HistoryLesson): MapId[] {
 function minMs(s: HistoryState): number {
   if (s.view === 'map' && s.map!.routes.some((r) => r.fresh)) return 3600;
   if (s.view === 'scene' && s.scene!.actors.some((a) => Math.abs(a.start - a.x) > 60)) return 3400;
+  if (s.view === 'flow' && s.flow!.links.some((l) => l.fresh)) return 3800;
   return s.view === 'chart' || s.view === 'years' ? 3200 : 2600;
 }
 
@@ -203,7 +232,8 @@ export function buildHistory(id: string, l: HistoryLesson, point: CurriculumPoin
     }
     s = apply(s, b.patch, b.kind === 'tap' ? b.tap : undefined);
     const say = b.patch.voix ?? spoken(b.text);
-    if (b.kind === 'tap') scenes.push({ id: `t${i}`, text: nbsp(b.text), say, state: { ...s, tap: b.tap }, interactive: true });
+    if (b.kind === 'pick') scenes.push({ id: `t${i}`, text: nbsp(b.text), say, state: { ...s, flow: s.flow && { ...s.flow, pick: b.pick } }, interactive: true });
+    else if (b.kind === 'tap') scenes.push({ id: `t${i}`, text: nbsp(b.text), say, state: { ...s, tap: b.tap }, interactive: true });
     else scenes.push({ id: `s${i}`, text: nbsp(b.text), say, state: s, minMs: minMs(s) });
   });
   spanScenes(scenes.map((x) => x.state));
@@ -216,7 +246,7 @@ export function buildHistory(id: string, l: HistoryLesson, point: CurriculumPoin
 export async function loadHistory(id: string, load: () => Promise<{ default: HistoryLesson }>): Promise<ExplainerDef<HistoryState>> {
   const [{ default: l }, { getAuthoredChaptersRaw, loadCurriculumFor }] = await Promise.all([load(), import('../../../lib/curriculum/curriculumRegistry')]);
   const find = () => getAuthoredChaptersRaw().flatMap((c) => c.points).find((p) => p.id === id);
-  const course = find() ? undefined : loadCurriculumFor(id.startsWith('seconde') ? 'seconde_a' : id.startsWith('premiere') ? 'premiere_d' : 'terminale_d', ['histoire_geo']);
+  const course = find() ? undefined : id.startsWith('lmd_') ? loadCurriculumFor(id) : loadCurriculumFor(id.startsWith('seconde') ? 'seconde_a' : id.startsWith('premiere') ? 'premiere_d' : 'terminale_d', ['histoire_geo']);
   await Promise.all([course, ...mapsOf(l).map(loadMap)]);
   const point = find();
   // Sans le cours, pas de questions : la mini-leçon s'ouvre alors sous sa forme écrite

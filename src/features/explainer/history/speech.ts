@@ -57,6 +57,7 @@ const PHRASES: [string, string][] = [
   ['Ngô Dinh Diem', 'Ngo Dine Dième'],
   ['New York', 'Niou Yorque'],
   ['San Francisco', 'Sane Francisco'],
+  ['CO₂', 'cé-o-deux'],
 ];
 
 /** Un mot : les sigles lettre par lettre (E s'écrit « eux » : « eu » se lit « u »), et les noms que le français ferait mal lire. */
@@ -69,6 +70,8 @@ const WORDS: Record<string, string> = {
   Auschwitz: 'Aouchvitss', crash: 'crache', Munich: 'Munique', Istrie: 'Istri', 'marks-or': 'marques-or', Triplice: 'Triplisse',
   scramble: 'scrammbeul', hinterland: 'innterlande', glasnost: 'glassnoste', putsch: 'poutche', 'Têt': 'Tète',
   'Houphouët-Boigny': 'Oufouète Boigni', Senghor: 'Singor', Defferre: 'Defère', Gbeli: 'Gbéli', Cavally: 'Cavali', Ouidah: 'Ouida', almamy: 'almami', Jacqueville: 'Jackville',
+  // Supérieur
+  TVA: 'té-vé-a', PUE: 'pé-u-eux', IA: 'i-a', UEMOA: 'uémoa', PageRank: 'Péje Rannk',
   // « -ent » d'un verbe lu « an »
   oppriment: 'opprime',
 };

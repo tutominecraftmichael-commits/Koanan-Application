@@ -1,5 +1,5 @@
 /**
- * Explications animées d'histoire-géo (fondateur, 2026-12-30 : « il faut que l'utilisateur soit dans les faits, il
+ * Explications animées d'histoire-géo et du supérieur (fondateur, 2026-12-30 : « il faut que l'utilisateur soit dans les faits, il
  * faut qu'il voie ce qui s'est passé »). Un seul moteur dessine tout (cartes, personnages, graphiques, frises) : une
  * leçon n'est qu'un scénario de données, phrase par phrase. Ses questions sont celles du cours (`q(n)`), déjà vérifiées.
  */
@@ -17,6 +17,12 @@ export type Glyph =
   | 'navire' | 'voilier' | 'soldats' | 'captifs' | 'gens' | 'avion' | 'char' | 'train' | 'camion' | 'chameau' | 'pirogue'
   | 'bombe' | 'missile' | 'cacao' | 'cafe' | 'coton' | 'sucre' | 'or' | 'petrole' | 'caisse' | 'fusil' | 'tissu' | 'sel' | 'colombe' | 'livre'
   | 'argent' | 'usine' | 'etoile' | 'feu' | 'arbre' | 'epee' | 'blason' | 'telephone' | 'bois';
+/** Petits dessins des schémas du supérieur (icons.tsx). */
+export type LmdIcon =
+  | 'page' | 'robot' | 'loupe' | 'serveur' | 'datacenter' | 'ordinateur' | 'tele' | 'antenne' | 'nuage' | 'puce' | 'goutte' | 'eclair' | 'froid' | 'gaz' | 'barrage' | 'soleil'
+  | 'etat' | 'banque' | 'boutique' | 'sac' | 'toi' | 'femme' | 'salarie' | 'inconnu' | 'juge' | 'piece' | 'valise' | 'facture' | 'papier' | 'societe' | 'villa' | 'marteau' | 'verrou'
+  | 'plan' | 'cible' | 'vitesse' | 'coche' | 'question' | 'cerveau' | 'musee' | 'ville' | 'horloge' | 'batterie';
+export type IconId = Glyph | LmdIcon;
 
 export type Pin = [at: Spot, label: string, tone?: Tone, glyph?: Glyph];
 export interface Route {
@@ -59,7 +65,8 @@ export interface MapPatch {
 
 export type DecorId =
   | 'savane' | 'village' | 'desert' | 'foret' | 'cote' | 'mer' | 'plantation' | 'champ' | 'ville' | 'usine' | 'salle' | 'assemblee'
-  | 'mur' | 'front' | 'camp' | 'ecole' | 'marche' | 'nil' | 'agora' | 'bureau' | 'rue' | 'port' | 'grotte' | 'chantier' | 'fleuve' | 'quai' | 'ruines' | 'large';
+  | 'mur' | 'front' | 'camp' | 'ecole' | 'marche' | 'nil' | 'agora' | 'bureau' | 'rue' | 'port' | 'grotte' | 'chantier' | 'fleuve' | 'quai' | 'ruines' | 'large'
+  | 'boutique' | 'banque' | 'datacenter';
 
 export interface Actor {
   id: string;
@@ -134,6 +141,60 @@ export interface YearsPatch {
   on?: number;
 }
 
+/** Un acteur du schéma : un rond avec son dessin, son nom dessous. x et y : de 0 à 100, en pourcentage de l'image. */
+export interface FlowNode {
+  id: string;
+  x: number;
+  y: number;
+  icon?: IconId;
+  /** Lettre ou nombre écrit dans le rond, à la place d'un dessin. */
+  txt?: string;
+  label?: string;
+  sub?: string;
+  /** Pastille au-dessus du rond (une valeur). */
+  val?: string;
+  tone?: Tone;
+  /** Taille du rond (1 = normale) : il grandit ou rapetisse sous les yeux. */
+  k?: number;
+  /** Nom à côté du rond, au lieu de dessous. */
+  side?: 'droite' | 'gauche';
+  dim?: boolean;
+  hot?: boolean;
+}
+export interface FlowLink {
+  from: string;
+  to: string;
+  tone?: Tone;
+  /** Ce qui voyage sur la flèche, combien, et le montant écrit dessus. */
+  by?: IconId;
+  n?: number;
+  pay?: string;
+  /** Un seul passage (sinon cela circule sans arrêt). */
+  once?: boolean;
+  label?: string;
+  /** Où se place l'étiquette sur la flèche (0 à 1). */
+  at?: number;
+  /** Épaisseur (3 = normale). */
+  w?: number;
+  dash?: boolean;
+  /** Chemin fermé : croix rouge. */
+  cut?: boolean;
+}
+export interface FlowPatch {
+  /** true : efface le schéma d'avant. */
+  clear?: boolean;
+  /** Nouveaux acteurs, ou ce qui change chez un acteur déjà là. */
+  nodes?: (Partial<FlowNode> & { id: string })[];
+  links?: FlowLink[];
+  /** Acteurs qui s'en vont (leurs flèches aussi) ; flèches à enlever (« a>b », ou « * » pour toutes). */
+  out?: string[];
+  unlink?: string[];
+  /** Cadres derrière les acteurs : [nom, x1, y1, x2, y2, couleur]. */
+  zones?: [string, number, number, number, number, Tone][];
+  /** Lignes de calcul (celles déjà écrites restent). */
+  calc?: string[];
+}
+
 /** Ce que montre une phrase du récit. Rien d'indiqué : l'image d'avant reste. */
 export interface BeatPatch {
   /** Ce que dit la voix, s'il faut autre chose que la lecture du texte (voir speech.ts). */
@@ -148,16 +209,20 @@ export interface BeatPatch {
   versus?: VersusPatch;
   quote?: QuotePatch;
   years?: YearsPatch;
+  flow?: FlowPatch;
 }
 
 /** L'élève touche le bon endroit sur la carte. */
 export interface TapSpec { ok: [Spot, string]; no: [Spot, string][] }
+/** L'élève touche le bon acteur du schéma. */
+export interface PickSpec { ok: string; no: string[] }
 
 export type Beat =
   | { kind: 'say'; text: string; patch: BeatPatch }
   /** Question du cours : numéro de l'étape (0 = première). */
   | { kind: 'q'; step: number }
-  | { kind: 'tap'; text: string; tap: TapSpec; patch: BeatPatch };
+  | { kind: 'tap'; text: string; tap: TapSpec; patch: BeatPatch }
+  | { kind: 'pick'; text: string; pick: PickSpec; patch: BeatPatch };
 
 export interface HistoryLesson {
   title: string;
@@ -170,4 +235,5 @@ export interface HistoryLesson {
 export const say = (text: string, patch: BeatPatch = {}): Beat => ({ kind: 'say', text, patch });
 export const q = (step: number): Beat => ({ kind: 'q', step });
 export const tap = (text: string, ok: [Spot, string], no: [Spot, string][], patch: BeatPatch = {}): Beat => ({ kind: 'tap', text, tap: { ok, no }, patch });
+export const pick = (text: string, ok: string, no: string[], patch: BeatPatch = {}): Beat => ({ kind: 'pick', text, pick: { ok, no }, patch });
 export const lesson = (l: HistoryLesson): HistoryLesson => l;
