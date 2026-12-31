@@ -30,7 +30,7 @@ export default lesson({
       ] },
     }),
     q(1),
-    say('Le pays le plus touché est l’**URSS** : environ **vingt millions** de morts à elle seule.', {
+    say('Le pays le plus touché est l’**URSS** : à elle seule, près de **vingt millions** de morts.', {
       top: 'Le pays le plus touché',
       map: { id: 'monde', view: { see: [[6, 74], [150, 30]] }, fill: { rouge: URSS }, note: TODAY, names: [[[86, 60], 'URSS', 'rouge']] },
     }),
