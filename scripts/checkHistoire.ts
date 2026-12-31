@@ -58,7 +58,13 @@ for (const [id, load] of Object.entries(HISTORY_LESSONS)) {
   }
   def.scenes.forEach((sc, i) => {
     scenes++;
-    if (sc.quiz) questions++;
+    if (sc.quiz) {
+      questions++;
+      // Le lecteur écrit ces textes tels quels : ni formule LaTeX, ni `code`, ni étoiles
+      const quiz = sc.quiz;
+      const raw = [quiz.explain, ...(quiz.kind === 'mcq' ? quiz.options : quiz.kind === 'fill' ? [quiz.sentence.replace('___', ''), ...quiz.bank] : quiz.kind === 'match' ? quiz.pairs.flat() : [])];
+      for (const t of [...raw, sc.text.replace(/\*\*/g, ''), ...(quiz.details || []).map((d) => d.replace(/\*\*/g, ''))]) if (/[$`\\^{}*]|(?<!\p{Lu}{2})_/u.test(t)) bad(`scène ${sc.id} : signe de formule visible dans « ${t.slice(0, 90)} »`);
+    }
     const s = sc.state;
     if (s.view === 'map' && s.map) {
       const known = mapOf(s.map.id)!.countries;

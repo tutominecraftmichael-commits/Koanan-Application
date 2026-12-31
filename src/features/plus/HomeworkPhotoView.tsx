@@ -44,6 +44,7 @@ const PHOTO_STEPS: [number, string][] = [
 const ERRORS: Record<string, string> = {
   PLUS_REQUIRED: 'Corriger un devoir en photo fait partie de KONAN Plus.',
   DAILY_LIMIT: 'Tu as déjà fait corriger 3 devoirs aujourd’hui. Reviens demain !',
+  MONTH_LIMIT: 'Tu as déjà fait corriger 12 devoirs en photo ce mois-ci. Ça revient le 1er du mois prochain !',
   NO_SUJET_IMAGE: 'Ajoute au moins une photo de l’énoncé.',
   NO_IMAGE: 'Ajoute au moins une photo de ta copie.',
   BAD_IMAGE: 'Une des photos ne peut pas être lue. Reprends-la avec l’appareil photo.',
@@ -283,7 +284,7 @@ export const HomeworkPhotoView: React.FC<Props> = ({ userId, classe, country, su
         <Gem className="w-4 h-4" /> Corriger mon devoir
       </button>
       <p className="text-center text-[11.5px] text-slate-500 dark:text-slate-400">
-        {remaining !== null ? `${remaining} correction${remaining > 1 ? 's' : ''} restante${remaining > 1 ? 's' : ''} aujourd’hui` : '3 devoirs corrigés par jour'} · une photo illisible ne compte pas (5 essais au plus)
+        {remaining !== null ? `${remaining} correction${remaining > 1 ? 's' : ''} restante${remaining > 1 ? 's' : ''} aujourd’hui` : '3 devoirs corrigés par jour, 12 par mois'} · une photo illisible ne compte pas (5 essais au plus)
       </p>
     </div>
   );

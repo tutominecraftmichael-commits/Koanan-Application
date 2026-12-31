@@ -6,6 +6,8 @@ import assert from 'node:assert/strict';
 import { fakeDb } from './fakeFirestore.mjs';
 import { checkSaspayForUser, followSaspay, getStatus, saspayPendingFor, startSaspayCheckout } from '../api/_subscriptionStore.js';
 import { nextSaspayCheck } from '../api/_saspay.js';
+import { PRICES } from '../api/_subscriptionRules.js';
+import { PLAN_PRICES } from '../src/lib/subscriptionPlans.ts';
 
 const env = { KONAN_PAYMENTS: 'on', SASPAY_API_KEY: 'sk_test_faux', NODE_ENV: 'development', APP_URL: 'https://konan.example' };
 const who = { name: 'Awa', email: 'awa@example.com' };
@@ -30,7 +32,7 @@ function fakeSaspay() {
     const [, kind, id] = path.match(/^\/(checkout-sessions|payments)\/([^/]+)\//);
     return reply(kind === 'payments' ? sp.verify[id] || { status: 'PENDING' } : sp.state[id] || { status: 'PENDING' });
   };
-  sp.pay = (id, n, amount = '2500.00') => {
+  sp.pay = (id, n, amount = `${PRICES.pro.mois}.00`) => {
     sp.state[id] = { status: 'PAID', transaction_id: uuid(n) };
     sp.verify[uuid(n)] = { id: uuid(n), status: 'SUCCESS', requested_amount: amount, checkout_session: id };
   };
@@ -44,6 +46,12 @@ const start = async (db, sp, uid = 'awa', nowMs = T0, body = {}) => {
 const cron = (db, sp, nowMs, o = {}) => followSaspay(db, { nowMs, env, fetchImpl: sp.fetch, ...o });
 const receipts = (db) => [...db.store.keys()].filter((k) => k.startsWith('zz_test_payments/')).length;
 const tier = async (db, nowMs, uid = 'awa') => (await getStatus(db, uid, nowMs, env)).tier;
+
+// 0. Le prix affiché à l'élève est celui que le serveur demande
+{
+  const shown = Object.fromEntries(Object.entries(PLAN_PRICES).map(([k, p]) => [k, { mois: p.monthly, semestre: p.semester }]));
+  eq('mêmes prix dans l’application et sur le serveur', shown, PRICES);
+}
 
 // 1. L'élève paie et ne revient JAMAIS dans l'appli : le cron active son abonnement
 {

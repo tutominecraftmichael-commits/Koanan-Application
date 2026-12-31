@@ -9,7 +9,7 @@
 import { str } from './_examCommon.js';
 import { fixSciNotation } from './exam-sujet.js';
 
-export const DAILY_PHOTO_CORRECTIONS = 3; // KONAN Plus : 3 devoirs en photo par jour (l'admin : sans limite)
+export const DAILY_PHOTO_CORRECTIONS = 3; // KONAN Plus : 3 devoirs en photo par jour, 12 par mois (EXAMS_PER_MONTH ; l'admin : sans limite)
 export const MAX_SUJET_PHOTOS = 4;
 export const MAX_COPY_PHOTOS = 4;
 

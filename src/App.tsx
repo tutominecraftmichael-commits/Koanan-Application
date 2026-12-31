@@ -121,7 +121,7 @@ import { tryResolveGradeLevel, canonicalGradeLevel, shouldLaunchInteractiveTutor
 import { isExamPrepOpenFor } from './lib/featureFlags';
 import { followsIvorianProgram, normalizeCountry } from './lib/country';
 import { setCurriculumCountry } from './lib/curriculum/subjectVisibility';
-import { PAYMENTS_OPEN, PRO_NO_COURSES_NOTICE, PRO_OUTSIDE_PROGRAM_NOTICE } from './lib/subscriptionPlans';
+import { PAYMENTS_OPEN, PLAN_PRICES, PRO_NO_COURSES_NOTICE, PRO_OUTSIDE_PROGRAM_NOTICE, formatFcfa } from './lib/subscriptionPlans';
 import { gradeInLeague } from './lib/gamification/leagueGrades';
 import { clearAdminSession } from './lib/adminAuth';
 import { isLocalAdminEnvironment } from './lib/adminAccess';
@@ -1346,7 +1346,7 @@ export function App() {
       const rejected = subscriptionInfo?.status?.lastRejected;
       showToast(rejected && subscriptionInfo?.status?.history[0]?.id === rejected.id
         ? 'Ton paiement n’a pas été validé : KONAN Pro est retiré de ton compte.'
-        : 'KONAN Pro n’est plus actif sur ton compte (fin de l’offre gratuite ou de ton abonnement). Abonne-toi (2 500 F par mois) pour retrouver tes avantages Pro.');
+        : `KONAN Pro n’est plus actif sur ton compte (fin de l’offre gratuite ou de ton abonnement). Abonne-toi (${formatFcfa(PLAN_PRICES.pro.monthly)} F par mois) pour retrouver tes avantages Pro.`);
     } else {
       // Déjà appliqué, ou passage à Pro : simple mise à jour de la formule, sans recalcul du planning
       setState((prev) => {

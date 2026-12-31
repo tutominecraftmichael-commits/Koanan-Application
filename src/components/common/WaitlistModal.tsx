@@ -16,7 +16,7 @@ export interface WaitlistModalProps {
 /**
  * « Cette option fait partie de KONAN Plus / Pro » : ce que c'est, le vrai prix, un bouton vers les formules.
  * Refaite le 2026-12-28 : c'était une liste d'attente (« Bientôt disponible », 1 200 F et 2 500 F), alors que Pro
- * et Plus sont en vente à 2 500 F et 5 000 F. Le prix vient maintenant de lib/subscriptionPlans, jamais écrit ici.
+ * et Plus sont en vente. Le prix vient maintenant de lib/subscriptionPlans, jamais écrit ici.
  */
 export const WaitlistModal: React.FC<WaitlistModalProps> = ({
   isOpen, onClose, featureTitle = 'Une option en plus', featureDescription, requiredTier = 'pro', onSeePlans,

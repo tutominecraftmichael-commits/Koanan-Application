@@ -1,5 +1,5 @@
 /**
- * La scène dessinée des explications d'histoire-géo : le fond lourd (pays, décor) dans son propre calque, ce qui bouge
+ * La scène dessinée des explications d'histoire-géo et du supérieur : le fond lourd (pays, décor) dans son propre calque, ce qui bouge
  * par-dessus, la date et le titre en haut. Une seule scène pour toutes les leçons (voir types.ts).
  */
 import React, { useState } from 'react';
@@ -8,8 +8,10 @@ import { LabPanel, StageFx } from '../parts/kit';
 import { useSceneClock } from '../parts/kitBase';
 import { textW } from '../stages/measure';
 import type { StageProps } from '../types';
+import { TableView } from './TableView';
 import type { HistoryState } from './build';
 import { INK, PANEL_BG } from './colors';
+import { FlowView } from './FlowView';
 import { useFrame, type Frame } from './frame';
 import { MapBase, MapOverlay } from './MapView';
 import { PanelView } from './PanelViews';
@@ -47,12 +49,14 @@ export const HistoryStage: React.FC<StageProps<HistoryState>> = ({ state: s, sce
     if (ok && markDone()) onInteractiveDone();
   };
   const last = hits[hits.length - 1];
-  const controls = s.tap && (
+  const flow = s.view === 'flow' ? s.flow : undefined;
+  const goal = s.tap?.ok[1] ?? flow?.nodes.find((n) => n.id === flow.pick?.ok)?.label;
+  const controls = (s.tap || flow?.pick) && (
     <LabPanel
       fill={fill}
-      title="Touche le bon endroit sur la carte"
-      result={!last ? undefined : last === s.tap.ok[1] ? `Oui : ${last}.` : `Ici, c’est ${last}. Cherche encore.`}
-      hint="Chaque « ? » est un lieu."
+      title={s.tap ? 'Touche le bon endroit sur la carte' : 'Touche la bonne réponse sur le dessin'}
+      result={!last ? undefined : last === goal ? `Oui : ${last}.` : `${s.tap ? 'Ici, c’est' : 'Tu as touché :'} ${last}. Cherche encore.`}
+      hint={s.tap ? 'Chaque « ? » est un lieu.' : 'Chaque « ? » est une réponse possible.'}
     />
   );
   const svg = `absolute inset-0 h-full w-full select-none ${fill ? 'overflow-visible' : ''}`;
@@ -69,7 +73,9 @@ export const HistoryStage: React.FC<StageProps<HistoryState>> = ({ state: s, sce
           <g transform={zone}>
             {map && <MapOverlay map={map} e={e} now={now} frame={frame} masked={s.masked} tap={s.tap ? { spec: s.tap, hits, onHit } : undefined} />}
             {scene && <SceneActors scene={scene} e={Math.min(e, 9)} frame={frame} masked={s.masked} />}
-            {panel && <PanelView s={s} frame={frame} e={Math.min(e, 9)} />}
+            {flow && <FlowView s={flow} frame={frame} e={e} now={now} hide={s.masked} hits={hits} onHit={onHit} />}
+            {s.view === 'table' && s.table && <TableView s={s.table} frame={frame} e={Math.min(e, 9)} hide={s.masked} />}
+            {panel && !flow && <PanelView s={s} frame={frame} e={Math.min(e, 9)} />}
             {!s.masked && s.view !== 'keep' && <Band date={s.date} top={s.top} frame={frame} />}
           </g>
         </svg>
