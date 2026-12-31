@@ -2,7 +2,7 @@
  * Lecture des emplois du temps : deuxième lecture ciblée, corrections, modèles de secours. Fausse IA, aucun appel réel.
  * Lancer : node scripts/testEdt.mjs
  */
-import { extractTimetable, postProcessTimetable, STRUCTURED_MODELS, thinkingConfigFor } from '../api/_timetableExtract.js';
+import { extractTimetable, isNonCourseLabel, postProcessTimetable, STRUCTURED_MODELS, thinkingConfigFor } from '../api/_timetableExtract.js';
 import { applyCorrections, buildReviewPrompt, doubtScore, needsReview, readingDoubts } from '../api/_timetableReview.js';
 
 let failed = 0, count = 0;
@@ -109,6 +109,12 @@ ok('dernier recours : texte libre', /LUNDI/.test(r.result?.text || '') && r.resu
 r = await read([new Error('503'), new Error('503'), new Error('503'), new Error('503')]);
 ok('tout en panne : null, rien de compté', r.result === null && r.paid === 0);
 console.warn = warn;
+
+// --- « Contrôle de gestion » est une matière, « Contrôle continu » n'en est pas une (essai réel du 2026-12-31)
+for (const s of ['Contrôle de gestion', 'CONTROLE DE GESTION', 'Contrôle qualité', 'Contrôle interne', 'Évaluation des entreprises', 'Évaluation de projets', 'Composition française', 'Examen clinique', 'Contrôle de maths']) ok(`« ${s} » est un cours`, !isNonCourseLabel(s));
+for (const s of ['Contrôle', 'Contrôles', 'Contrôle continu', 'Contrôle commun', 'Évaluation', 'Évaluations communes', 'Composition', 'Compositions du 1er trimestre', 'Examens semestre 4', 'Examen blanc', 'Devoir surveillé', 'Devoirs surveillés toutes disciplines', 'DS commun']) ok(`« ${s} » n'est pas un cours`, isNonCourseLabel(s));
+const gestion = postProcessTimetable({ classes: [{ name: 'L2', cells: [{ day: 'LUNDI', start: '7h30', end: '10h00', label: '1GES4110', subject: 'Contrôle de gestion', code: '1GES4110', kind: 'cours', weeks: '1-5' }] }], legend: [{ abbr: '1GES4110', meaning: 'Contrôle de gestion' }] }, 'lmd', '');
+ok('« Contrôle de gestion » reste dans la grille lue', /07:30 - 10:00 : Contrôle de gestion \[1GES4110\]/.test(gestion.text), gestion.text);
 
 // --- Modèles : aucun nom retiré par Google
 ok('aucun modèle retiré', STRUCTURED_MODELS.every((m) => !/2\.5|3\.5-flash$|3\.7|latest/.test(m)));

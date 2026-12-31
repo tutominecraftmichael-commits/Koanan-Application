@@ -155,8 +155,15 @@ export function canonicalSubject(subject, label) {
   return clean;
 }
 
+/**
+ * Vraies matières qui commencent par un mot d'évaluation. Essai réel du 2026-12-31 : « Contrôle de gestion » était toujours
+ * jeté par le code comme une interrogation, sans prévenir l'élève.
+ */
+const REAL_SUBJECT = /^(controles? (de |des |d |du )?(gestion|qualite|la qualite|interne|budget\w*|fiscal\w*|commande|procede\w*|processus|non destructifs?|statistiques?|acces)|evaluations? (de |des |d |du )?(l )?(entreprises?|projets?|financiere?s?|environnement\w*|impacts?|politiques?|risques?|actifs?|performances?|economique\w*|investissements?)|examens? cliniques?|compositions? (francaise|musicale|decorative))\b/;
+
 export function isNonCourseLabel(text) {
   const k = strip(stripWeeks(String(text || '')).replace(/\([^)]*\)/g, ' '));
+  if (REAL_SUBJECT.test(k)) return false;
   if (!k || NON_COURSE.test(k)) return true;
   if (/^(devoirs? et cours de rattrapage|conges? de paques|examens? deuxieme partie|lundi de pentecote|fete du travail)\b/.test(k)) return true;
   // « Devoir surveillé toutes disciplines », « DS commun », « Examen blanc » : évaluation sans matière précise
