@@ -9,10 +9,11 @@ import { nbsp } from './frame';
 import { HistoryStage } from './HistoryStage';
 import { camOf, fitCam, type Cam } from './mapGeometry';
 import { loadMap, type MapId } from './maps';
+import { bare, plainText } from './plainText';
 import { spoken } from './speech';
-import type { Actor, BeatPatch, BoxesPatch, ChartPatch, FlowLink, FlowNode, FlowPatch, HistoryLesson, MapPatch, MapArea, MapLine, PickSpec, Pin, PropSpec, QuotePatch, Route, ScenePatch, Spot, TapSpec, Tone, VersusPatch, YearsPatch } from './types';
+import type { Actor, BeatPatch, BoxesPatch, ChartPatch, FlowLink, FlowNode, FlowPatch, HistoryLesson, MapPatch, MapArea, MapLine, PickSpec, Pin, PropSpec, QuotePatch, Route, ScenePatch, Spot, TablePatch, TapSpec, Tone, VersusPatch, YearsPatch } from './types';
 
-export type ViewKind = 'map' | 'scene' | 'chart' | 'boxes' | 'versus' | 'quote' | 'years' | 'flow' | 'keep';
+export type ViewKind = 'map' | 'scene' | 'chart' | 'boxes' | 'versus' | 'quote' | 'years' | 'flow' | 'table' | 'keep';
 /** « neuf » : dessiné pendant cette phrase (il apparaît) ; sinon il était déjà là. */
 type Aged<T> = T & { fresh: boolean };
 
@@ -50,6 +51,8 @@ export interface FlowState {
   calcBefore: number;
   pick?: PickSpec;
 }
+/** before : nombre de lignes déjà vues de chaque tableau. */
+export type TableState = TablePatch & { before: Record<string, number> };
 export interface HistoryState {
   view: ViewKind;
   date: string | null;
@@ -63,6 +66,7 @@ export interface HistoryState {
   quote?: QuotePatch;
   years?: YearsPatch & { shownBefore: number };
   flow?: FlowState;
+  table?: TableState;
   keep?: HistoryLesson['keep'];
   /** Une question est posée : dates et noms cachés, pour ne pas donner la réponse. */
   masked?: boolean;
@@ -183,6 +187,11 @@ function apply(prev: HistoryState, p: BeatPatch, tap?: TapSpec): HistoryState {
     s.view = 'versus';
   } else if (s.versus) s.versus = { ...s.versus, shownBefore: 9 };
   if (p.flow) { s.flow = nextFlow(prev.flow, p.flow); s.view = 'flow'; } else if (s.flow) s.flow = stillFlow(s.flow);
+  if (p.table || s.table) {
+    const known = prev.view === 'table' || !p.table ? prev.table?.tables.flat() ?? [] : [];
+    s.table = { ...(p.table ?? s.table!), before: Object.fromEntries(known.map((t) => [t.id, t.rows.length])) };
+    if (p.table) s.view = 'table';
+  }
   if (p.quote) { s.quote = p.quote; s.view = 'quote'; }
   if (p.years) {
     const keep = prev.view === 'years' && !p.years.marks ? prev.years : undefined;
@@ -194,15 +203,16 @@ function apply(prev: HistoryState, p: BeatPatch, tap?: TapSpec): HistoryState {
 
 /** Une question du cours → une question du lecteur. */
 export function quizOf(e: InteractiveExercise, card: string): { text: string; quiz: ExplainerQuiz } {
-  const prompt = nbsp(e.prompt);
-  const details = card.split('\n').map((l) => l.replace(/^[•-]\s*/, '').trim()).filter(Boolean);
-  const explain = e.explanation;
-  if (e.type === 'match') return { text: 'Relie chaque élément à ce qui lui correspond.', quiz: { kind: 'match', pairs: (e.pairs || []).map((p) => [p.left, p.right]), explain } };
+  const prompt = nbsp(plainText(e.prompt));
+  const details = plainText(card).split('\n').map((l) => l.replace(/^[•-]\s*/, '').trim()).filter(Boolean);
+  const explain = bare(e.explanation);
+  if (e.type === 'match') return { text: 'Relie chaque élément à ce qui lui correspond.', quiz: { kind: 'match', pairs: (e.pairs || []).map((p) => [bare(p.left), bare(p.right)]), explain } };
   const s = shuffleExerciseOptions(e);
   const answer = s.correctAnswerIndex ?? 0;
-  if (e.type === 'true_false') return { text: prompt, quiz: { kind: 'true_false', answer: /^vrai/i.test(s.options?.[answer] || ''), explain, details } };
-  if (e.type === 'fill_words' && e.prompt.split('___').length === 2) return { text: 'Complète la phrase avec le bon mot.', quiz: { kind: 'fill', sentence: prompt, bank: s.options || [], answer, explain, details } };
-  return { text: prompt, quiz: { kind: 'mcq', options: s.options || [], answer, explain, details } };
+  const options = (s.options || []).map(bare);
+  if (e.type === 'true_false') return { text: prompt, quiz: { kind: 'true_false', answer: /^vrai/i.test(options[answer] || ''), explain, details } };
+  if (e.type === 'fill_words' && e.prompt.split('___').length === 2) return { text: 'Complète la phrase avec le bon mot.', quiz: { kind: 'fill', sentence: bare(prompt), bank: options, answer, explain, details } };
+  return { text: prompt, quiz: { kind: 'mcq', options, answer, explain, details } };
 }
 
 export function mapsOf(l: HistoryLesson): MapId[] {
@@ -216,7 +226,7 @@ function minMs(s: HistoryState): number {
   if (s.view === 'map' && s.map!.routes.some((r) => r.fresh)) return 3600;
   if (s.view === 'scene' && s.scene!.actors.some((a) => Math.abs(a.start - a.x) > 60)) return 3400;
   if (s.view === 'flow' && s.flow!.links.some((l) => l.fresh)) return 3800;
-  return s.view === 'chart' || s.view === 'years' ? 3200 : 2600;
+  return s.view === 'chart' || s.view === 'years' || s.view === 'table' ? 3200 : 2600;
 }
 
 export function buildHistory(id: string, l: HistoryLesson, point: CurriculumPoint | undefined): ExplainerDef<HistoryState> {

@@ -19,9 +19,9 @@ export type Glyph =
   | 'argent' | 'usine' | 'etoile' | 'feu' | 'arbre' | 'epee' | 'blason' | 'telephone' | 'bois';
 /** Petits dessins des schémas du supérieur (icons.tsx). */
 export type LmdIcon =
-  | 'page' | 'robot' | 'loupe' | 'serveur' | 'datacenter' | 'ordinateur' | 'tele' | 'antenne' | 'nuage' | 'puce' | 'goutte' | 'eclair' | 'froid' | 'gaz' | 'barrage' | 'soleil'
+  | 'page' | 'robot' | 'loupe' | 'serveur' | 'datacenter' | 'ordinateur' | 'tele' | 'nuage' | 'puce' | 'goutte' | 'eclair' | 'froid' | 'gaz' | 'barrage' | 'soleil'
   | 'etat' | 'banque' | 'boutique' | 'sac' | 'toi' | 'femme' | 'salarie' | 'inconnu' | 'juge' | 'piece' | 'valise' | 'facture' | 'papier' | 'societe' | 'villa' | 'marteau' | 'verrou'
-  | 'plan' | 'cible' | 'vitesse' | 'coche' | 'question' | 'cerveau' | 'musee' | 'ville' | 'horloge' | 'batterie';
+  | 'vitesse' | 'coche' | 'croix' | 'question' | 'cerveau' | 'musee' | 'ville' | 'horloge' | 'batterie' | 'corbeille' | 'sonnette' | 'drapeau';
 export type IconId = Glyph | LmdIcon;
 
 export type Pin = [at: Spot, label: string, tone?: Tone, glyph?: Glyph];
@@ -195,6 +195,26 @@ export interface FlowPatch {
   calc?: string[];
 }
 
+export interface TableSpec {
+  id: string;
+  title?: string;
+  head: string[];
+  rows: string[][];
+  tone?: Tone;
+  /** Couleur d'une ligne (« 2 ») ou d'une case (« 2,1 ») ; ligne « gris » : barrée. */
+  mark?: Record<string, Tone>;
+  /** Colonnes de même largeur (sauf la première) ; les cases arrivent colonne par colonne. */
+  even?: boolean;
+  by?: 'col';
+}
+export interface TablePatch {
+  /** Tableaux côte à côte, puis en dessous (reliés par une flèche). */
+  tables: TableSpec[][];
+  /** Signe entre deux tableaux côte à côte (« × »). */
+  op?: string;
+  note?: string;
+}
+
 /** Ce que montre une phrase du récit. Rien d'indiqué : l'image d'avant reste. */
 export interface BeatPatch {
   /** Ce que dit la voix, s'il faut autre chose que la lecture du texte (voir speech.ts). */
@@ -210,6 +230,7 @@ export interface BeatPatch {
   quote?: QuotePatch;
   years?: YearsPatch;
   flow?: FlowPatch;
+  table?: TablePatch;
 }
 
 /** L'élève touche le bon endroit sur la carte. */

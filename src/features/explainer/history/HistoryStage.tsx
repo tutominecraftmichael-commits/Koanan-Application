@@ -8,6 +8,7 @@ import { LabPanel, StageFx } from '../parts/kit';
 import { useSceneClock } from '../parts/kitBase';
 import { textW } from '../stages/measure';
 import type { StageProps } from '../types';
+import { TableView } from './TableView';
 import type { HistoryState } from './build';
 import { INK, PANEL_BG } from './colors';
 import { FlowView } from './FlowView';
@@ -73,6 +74,7 @@ export const HistoryStage: React.FC<StageProps<HistoryState>> = ({ state: s, sce
             {map && <MapOverlay map={map} e={e} now={now} frame={frame} masked={s.masked} tap={s.tap ? { spec: s.tap, hits, onHit } : undefined} />}
             {scene && <SceneActors scene={scene} e={Math.min(e, 9)} frame={frame} masked={s.masked} />}
             {flow && <FlowView s={flow} frame={frame} e={e} now={now} hide={s.masked} hits={hits} onHit={onHit} />}
+            {s.view === 'table' && s.table && <TableView s={s.table} frame={frame} e={Math.min(e, 9)} hide={s.masked} />}
             {panel && !flow && <PanelView s={s} frame={frame} e={Math.min(e, 9)} />}
             {!s.masked && s.view !== 'keep' && <Band date={s.date} top={s.top} frame={frame} />}
           </g>

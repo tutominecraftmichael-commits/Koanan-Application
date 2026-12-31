@@ -58,6 +58,8 @@ const PHRASES: [string, string][] = [
   ['New York', 'Niou Yorque'],
   ['San Francisco', 'Sane Francisco'],
   ['CO₂', 'cé-o-deux'],
+  ['T0IE', 'té zéro i eux'], ['T0IF', 'té zéro i èfe'], ['Timer0', 'taïmeur zéro'], ['RB0', 'ère-bé zéro'], ['RB4', 'ère-bé quatre'], ['RB7', 'ère-bé sept'],
+  ['von Neumann', 'vone Noïmane'], ['S1', 'esse un'], ['S2', 'esse deux'],
 ];
 
 /** Un mot : les sigles lettre par lettre (E s'écrit « eux » : « eu » se lit « u »), et les noms que le français ferait mal lire. */
@@ -72,6 +74,9 @@ const WORDS: Record<string, string> = {
   'Houphouët-Boigny': 'Oufouète Boigni', Senghor: 'Singor', Defferre: 'Defère', Gbeli: 'Gbéli', Cavally: 'Cavali', Ouidah: 'Ouida', almamy: 'almami', Jacqueville: 'Jackville',
   // Supérieur
   TVA: 'té-vé-a', PUE: 'pé-u-eux', IA: 'i-a', UEMOA: 'uémoa', PageRank: 'Péje Rannk',
+  TCP: 'té-cé-pé', UDP: 'u-dé-pé', IP: 'i-pé', SYN: 'sine', 'SYN-ACK': 'sine aque', ACK: 'aque', LISTEN: 'lissène',
+  NULL: 'nulle', GIE: 'gé-i-eux', INTCON: 'intconne', EEPROM: 'eux-eux promme', PIC: 'pic', STATUS: 'statusse', W: 'double-vé', swapf: 'souape-èfe', movf: 'mouve-èfe', retfie: 'rette-fi', goto: 'gotou', call: 'cole',
+  UAL: 'u-a-èle', RAM: 'rame', ROM: 'romme', Ko: 'kilo-octets', CPI: 'cé-pé-i', MIPS: 'mipse', RISC: 'risque', CISC: 'sisque', PC: 'pé-cé',
   // « -ent » d'un verbe lu « an »
   oppriment: 'opprime',
 };

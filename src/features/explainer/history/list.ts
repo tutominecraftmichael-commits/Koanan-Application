@@ -35,6 +35,16 @@ export const HISTORY_LESSONS: Record<string, () => Promise<{ default: HistoryLes
   terminale_hg_histoire_t1_l02_bipolarisation_p06: () => import('./lessons/finUrss'),
   terminale_hg_histoire_t2_l02_accession_ci_independance_p06: () => import('./lessons/independanceCi'),
   terminale_hg_histoire_t2_l03_algerie_independance_p05: () => import('./lessons/algerie'),
+  // Supérieur : ENTD 1
+  lmd_entd_l1_reseaux_ch5_p1: () => import('./superieur/tcpUdp'),
+  lmd_entd_l1_macroeconomie_ch1_p2: () => import('./superieur/circuit'),
+  lmd_entd_l1_banque_ch3_p1: () => import('./superieur/creationMonetaire'),
+  // Supérieur : SRIT 1
+  lmd_srit_l1_archi_ch1_p1: () => import('./superieur/vonNeumann'),
+  lmd_srit_l1_archi_ch6_p2: () => import('./superieur/pipeline'),
+  // Supérieur : SRIT 2
+  lmd_srit_l2_bases_donnees_ch5_p2: () => import('./superieur/jointure'),
+  lmd_srit_l2_micro_ch2_p5: () => import('./superieur/interruptions'),
   // Supérieur : ENTD 2
   lmd_entd_l2_referencement_web_ch2_p2: () => import('./superieur/pageRank'),
   lmd_entd_l2_finances_publiques_ch3_p2: () => import('./superieur/tva'),
